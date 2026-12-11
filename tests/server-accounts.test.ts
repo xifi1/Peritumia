@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { request as httpRequest } from "node:http";
-import { spawn } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -300,6 +301,43 @@ test(
           .prepare("SELECT 1 FROM invitations WHERE email=?")
           .get("smtp-failure@cabinet.test"),
       );
+      assert.equal(
+        database
+          .prepare("SELECT email_proof FROM users WHERE email=?")
+          .get("member@cabinet.test")?.email_proof,
+        "smtp-invitation",
+      );
+      database
+        .prepare("UPDATE users SET email_proof=NULL WHERE email=?")
+        .run("member@cabinet.test");
+      const memberLogin = { email: "member@cabinet.test", password };
+      assert.equal(
+        (await call({}, "/login", memberLogin)).data.code,
+        "EMAIL_UNVERIFIED",
+      );
+      smtp.state.reject = false;
+      assert.equal(
+        (await call({}, "/verify/request", { email: memberLogin.email }))
+          .status,
+        200,
+      );
+      const renewed = await mail(6, "verify");
+      assert.equal(
+        (await call({}, "/verify/confirm", { token: renewed })).status,
+        200,
+      );
+      assert.equal((await call({}, "/login", memberLogin)).status, 200);
+      const oldCookie = admin.cookie;
+      database
+        .prepare("INSERT OR REPLACE INTO auth_limits VALUES(?,?,?)")
+        .run(
+          createHash("sha256").update("auth-ip:192.0.2.10").digest("hex"),
+          60,
+          Date.now() + 60_000,
+        );
+      assert.equal((await call({}, "/login", memberLogin)).status, 429);
+      assert.equal((await call(admin, "/logout", {})).status, 200);
+      assert.equal((await call({ cookie: oldCookie }, "/me")).status, 401);
       for (const secret of [setup, verify, reset, invitation, password])
         assert(!logs.includes(secret));
     } finally {
@@ -313,3 +351,63 @@ test(
     }
   },
 );
+
+test("La migration retire les preuves de provenance inconnue et préserve ensuite celles de la messagerie", () => {
+  const dir = mkdtempSync(join(tmpdir(), "peritumia-email-proof-"));
+  const file = join(dir, "peritumia.sqlite");
+  let database = new DatabaseSync(file);
+  const migrate = () =>
+    execFileSync(
+      process.execPath,
+      [
+        "--import",
+        "tsx",
+        "--input-type=module",
+        "-e",
+        "await import('./server/auth.ts')",
+      ],
+      {
+        env: {
+          ...process.env,
+          DATA_DIR: dir,
+          DEPLOYMENT_MODE: "local",
+          PUBLIC_APP_URL: "",
+          SMTP_HOST: "",
+        },
+      },
+    );
+  try {
+    database.exec(`CREATE TABLE users(id TEXT PRIMARY KEY,email TEXT UNIQUE,name TEXT,password TEXT,email_verified_at INTEGER);
+      INSERT INTO users VALUES('historique','ancienne@example.test','Ancien','inutilisé',123);
+      CREATE TABLE invitations(id TEXT PRIMARY KEY,workspace_id TEXT,email TEXT,role TEXT,token_hash TEXT,expires INTEGER);
+      INSERT INTO invitations VALUES('ancienne','cabinet','ancienne@example.test','editor','empreinte',0);`);
+    database.close();
+    migrate();
+    database = new DatabaseSync(file);
+    assert.equal(
+      database.prepare("SELECT email_verified_at FROM users").get()
+        ?.email_verified_at,
+      null,
+    );
+    assert.equal(
+      database.prepare("SELECT delivery FROM invitations").get()?.delivery,
+      "unknown",
+    );
+    database
+      .prepare(
+        "UPDATE users SET email_verified_at=456,email_proof='smtp-verification'",
+      )
+      .run();
+    database.close();
+    migrate();
+    database = new DatabaseSync(file);
+    assert.equal(
+      database.prepare("SELECT email_verified_at FROM users").get()
+        ?.email_verified_at,
+      456,
+    );
+  } finally {
+    if (database.isOpen) database.close();
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

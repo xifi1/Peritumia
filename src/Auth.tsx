@@ -36,6 +36,7 @@ export default function Auth() {
   const [loading, setLoading] = useState(true);
   const [register, setRegister] = useState(false);
   const [firstAccount, setFirstAccount] = useState(false);
+  const [legacyClaimRequired, setLegacyClaimRequired] = useState(false);
   const [kind, setKind] = useState("individual");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -74,6 +75,7 @@ export default function Auth() {
         if (alive && revision.current === version && e.status === 401) {
           updateIdentity(undefined);
           setFirstAccount(!!e.firstAccount);
+          setLegacyClaimRequired(!!e.legacyClaimRequired);
           setServerMode(!!e.serverMode);
           setMailEnabled(!!e.mailEnabled);
         } else if (alive && revision.current === version) setError(e.message);
@@ -94,6 +96,33 @@ export default function Auth() {
       window.removeEventListener("peritumia-auth-expired", expired);
     };
   }, []);
+  const activeUser = identity?.user.id;
+  useEffect(() => {
+    if (!activeUser) return;
+    let last = 0;
+    const activity = () => {
+      if (Date.now() - last < 30_000) return;
+      last = Date.now();
+      void api("/account/activity", {}).catch(() => {
+        last = 0;
+      });
+    };
+    const trustedActivity = (event: Event) => {
+      if (event.isTrusted) activity();
+    };
+    const events = ["pointerdown", "keydown", "wheel"] as const;
+    for (const name of events)
+      window.addEventListener(name, trustedActivity, {
+        passive: true,
+        capture: true,
+      });
+    window.addEventListener("peritumia-office-activity", activity);
+    return () => {
+      for (const name of events)
+        window.removeEventListener(name, trustedActivity, true);
+      window.removeEventListener("peritumia-office-activity", activity);
+    };
+  }, [activeUser]);
   useEffect(() => {
     let alive = true;
     if (token)
@@ -303,22 +332,28 @@ export default function Auth() {
                 )}
               </>
             )}
-            {register && firstAccount && serverMode && (
-              <label>
-                Code d’installation
-                <input
-                  name="setupToken"
-                  type="password"
-                  required
-                  autoComplete="off"
-                  maxLength={256}
-                />
-                <span className="field-help">
-                  Fourni par l’administrateur qui a installé le serveur.
-                </span>
-              </label>
-            )}
-            {register && firstAccount && (
+            {register &&
+              firstAccount &&
+              (serverMode || legacyClaimRequired) && (
+                <label>
+                  {legacyClaimRequired
+                    ? "Code de reprise du pilote"
+                    : "Code d’installation"}
+                  <input
+                    name="setupToken"
+                    type="password"
+                    required
+                    autoComplete="off"
+                    maxLength={256}
+                  />
+                  <span className="field-help">
+                    {legacyClaimRequired
+                      ? "Lisez le fichier legacy-claim.key dans le répertoire de données de cette installation."
+                      : "Fourni par l’administrateur qui a installé le serveur."}
+                  </span>
+                </label>
+              )}
+            {register && firstAccount && legacyClaimRequired && (
               <p className="field-help">
                 Premier compte : les données existantes du pilote seront
                 reprises dans votre espace personnel privé.

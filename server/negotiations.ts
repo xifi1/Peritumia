@@ -61,6 +61,15 @@ function fromRow(row: Row): NegotiationPoint {
     updatedAt: row.updated_at,
   };
 }
+function visiblePoints(rows: Row[], versions: Set<string>) {
+  return rows
+    .map(fromRow)
+    .filter(
+      (point) =>
+        versions.has(point.versionId) &&
+        (!point.referenceId || versions.has(point.referenceId)),
+    );
+}
 export function negotiationPoints(draftId: string): NegotiationPoint[] {
   requireDraft(draftId);
   const rows = db
@@ -71,17 +80,21 @@ export function negotiationPoints(draftId: string): NegotiationPoint[] {
     WHERE draft_id=? ORDER BY r.updated_at DESC, r.point_id`,
     )
     .all(draftId, draftId);
-  return (rows as Row[]).map(fromRow);
+  return visiblePoints(
+    rows as Row[],
+    new Set(draftVersions(draftId).map((v) => v.id)),
+  );
 }
 export function negotiationHistory(draftId: string, pointId: string) {
   requireDraft(draftId);
-  return (
+  return visiblePoints(
     db
       .prepare(
         "SELECT * FROM negotiation_revisions WHERE draft_id=? AND point_id=? ORDER BY revision DESC",
       )
-      .all(draftId, z.uuid().parse(pointId)) as Row[]
-  ).map(fromRow);
+      .all(draftId, z.uuid().parse(pointId)) as Row[],
+    new Set(draftVersions(draftId).map((v) => v.id)),
+  );
 }
 export function saveNegotiation(
   draftId: string,
@@ -105,6 +118,11 @@ export function saveNegotiation(
         "SELECT * FROM negotiation_revisions WHERE draft_id=? AND point_id=? ORDER BY revision DESC LIMIT 1",
       )
       .get(draftId, id) as Row | undefined;
+    if (
+      latest &&
+      !visiblePoints([latest], new Set(versions.map((v) => v.id))).length
+    )
+      throw fail("Point de négociation introuvable.", 404);
     if (
       latest?.content === serialized &&
       (expected === latest.revision || expected + 1 === latest.revision)

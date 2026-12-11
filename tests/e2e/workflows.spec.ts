@@ -223,6 +223,9 @@ test("Relire une demande, masquer un nom et le rétablir dans le brouillon", asy
     name: "Relire avant l’envoi à l’IA",
   });
   await expect(dialog).toBeVisible();
+  await expect(dialog.getByText(/Destinataire/)).toContainText(
+    "https://api.openai.com",
+  );
   expect(calls).toBe(0);
   await dialog.getByRole("button", { name: "Revenir sans envoyer" }).click();
   await expect(prompt).toHaveValue(question);

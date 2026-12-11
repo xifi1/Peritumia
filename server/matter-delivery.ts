@@ -1,11 +1,12 @@
 import { Router } from "express";
 import multer from "multer";
+import { admitDocumentUpload } from "./document-upload";
 import { z } from "zod";
 import { createHash } from "node:crypto";
 import { Document, HeadingLevel, Packer, Paragraph } from "docx";
 import JSZip from "jszip";
 import { currentAccess } from "./access";
-import { db, get, getDraftVersion } from "./store";
+import { canReadDraftVersion, db, get, getDraftVersion } from "./store";
 import { htmlToWord } from "./office";
 import "./exhibit-api";
 import type { Draft, Matter, Piece } from "../src/types";
@@ -36,7 +37,7 @@ const fail = (message: string, status = 400) =>
   Object.assign(new Error(message), { status });
 const receive = multer({
   storage: multer.memoryStorage(),
-  limits: { fileSize: 20 * MiB, files: 1, fields: 1, parts: 3 },
+  limits: { fileSize: 20 * MiB, files: 1, fields: 1, fieldSize: 64, parts: 3 },
 }).single("file");
 const itemSchema = z.object({
   id: z.uuid(),
@@ -117,7 +118,10 @@ export function deliverySources(matterId: string): DeliverySource[] {
       name: (safeFilePart(String(d.title)) || "Document") + ".docx",
       size: 0,
       state: "word" as const,
-      revision: String(d.version || "legacy-" + d.updated),
+      revision:
+        d.version && canReadDraftVersion(String(d.id), String(d.version))
+          ? String(d.version)
+          : "legacy-" + d.updated,
     })),
   ];
 }
@@ -169,8 +173,11 @@ async function sourceBytes(matterId: string, file: DeliverySource) {
       : htmlToWord(version.draft.html);
   if (file.revision !== "legacy-" + draft.updatedAt)
     throw fail("La version du document a changé.", 409);
-  const office = get<{ base64: string }>("office", "office:" + file.id);
-  return office?.base64
+  const office = get<{ base64: string; matterId?: string }>(
+    "office",
+    "office:" + file.id,
+  );
+  return office?.base64 && office.matterId === matterId
     ? Buffer.from(office.base64, "base64")
     : htmlToWord(draft.html);
 }
@@ -426,6 +433,7 @@ matterDeliveryApi.post(
     matter(String(req.params.id), true);
     next();
   },
+  admitDocumentUpload,
   receive,
   (req, res) => {
     if (!req.file) throw fail("Choisissez un fichier.");

@@ -1,0 +1,195 @@
+import type { PDFPageProxy } from "pdfjs-dist/types/src/display/api";
+import mammoth from "mammoth";
+import { createWorker } from "tesseract.js";
+import { createCanvas } from "@napi-rs/canvas";
+import { resolve } from "node:path";
+import { checkWordInflation, documentError } from "./document-zip";
+const dataDir = resolve(process.env.DATA_DIR || ".data");
+const maxText = 2_000_000;
+export function textBudget(text: string, remaining = maxText) {
+  if (text.length > remaining)
+    throw documentError("Le texte extrait dépasse la taille maximale admise.");
+  return text;
+}
+export async function convertWord(buffer: Buffer, html: boolean) {
+  await checkWordInflation(buffer);
+  const { value } = html
+    ? await mammoth.convertToHtml({ buffer })
+    : await mammoth.extractRawText({ buffer });
+  return textBudget(value, html ? 1_000_000 : maxText);
+}
+async function openPdf(buffer: Buffer) {
+  const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
+  const loading = pdfjs.getDocument({
+    data: new Uint8Array(buffer),
+    useSystemFonts: true,
+    canvasMaxAreaInBytes: 88_000_000,
+  });
+  const pdf = await loading.promise;
+  if (pdf.numPages > 150) {
+    await loading.destroy();
+    throw new Error(
+      "Limite du pilote : 150 pages par fichier. Divisez ce document.",
+    );
+  }
+  return { pdf, loading };
+}
+
+async function nativeText(page: PDFPageProxy, remaining = maxText) {
+  const reader = page.streamTextContent().getReader();
+  const parts: string[] = [];
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      for (const item of value.items) {
+        if (!("str" in item)) continue;
+        const text = textBudget(
+          item.str + (item.hasEOL ? "\n" : " "),
+          remaining,
+        );
+        remaining -= text.length;
+        parts.push(text);
+      }
+    }
+  } finally {
+    await reader.cancel();
+  }
+  return parts.join("");
+}
+
+// A short native-text preview lets the cabinet identify an attachment before
+// import. Scans are handled by the regular extraction workflow after selection.
+export async function previewAttachmentText(buffer: Buffer, name: string) {
+  if (!name.toLowerCase().endsWith(".pdf")) {
+    if (!/\.(?:docx|md|txt)$/i.test(name)) return "";
+    const pages = await extractDocument(buffer, name);
+    return pages[0]?.text.slice(0, 4000).trim() || "";
+  }
+  const { pdf, loading } = await openPdf(buffer);
+  try {
+    let excerpt = "";
+    for (
+      let i = 1;
+      i <= Math.min(pdf.numPages, 3) && excerpt.length < 4000;
+      i++
+    ) {
+      const page = await pdf.getPage(i);
+      excerpt += (await nativeText(page)) + "\n";
+      page.cleanup();
+    }
+    return excerpt.slice(0, 4000).trim();
+  } finally {
+    await loading.destroy();
+  }
+}
+
+const maxDocumentPixels = 160_000_000;
+export function chargeOcrPixels(
+  budget: { pixels: number },
+  width: number,
+  height: number,
+) {
+  const pixels = Math.ceil(width) * Math.ceil(height);
+  if (
+    !Number.isSafeInteger(pixels) ||
+    width <= 0 ||
+    height <= 0 ||
+    pixels > 22_000_000 ||
+    pixels > budget.pixels
+  )
+    throw documentError(
+      "Le nombre de pixels dépasse le budget de traitement OCR.",
+    );
+  budget.pixels -= pixels;
+}
+async function renderPage(page: PDFPageProxy, budget: { pixels: number }) {
+  const viewport = page.getViewport({ scale: 1.6 });
+  chargeOcrPixels(budget, viewport.width, viewport.height);
+  const canvas = createCanvas(
+    Math.ceil(viewport.width),
+    Math.ceil(viewport.height),
+  );
+  await page.render({
+    canvas: canvas as any,
+    canvasContext: canvas.getContext("2d") as any,
+    viewport,
+  }).promise;
+  return canvas.toBuffer("image/png");
+}
+
+const startOcr = () => createWorker("fra+eng", 1, { cachePath: dataDir });
+
+export async function previewPdfPage(
+  buffer: Buffer,
+  number: number,
+  forceOcr: boolean,
+) {
+  const { pdf, loading } = await openPdf(buffer);
+  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
+  try {
+    if (number > pdf.numPages) throw new Error("Page introuvable.");
+    const page = await pdf.getPage(number);
+    const image = await renderPage(page, { pixels: maxDocumentPixels });
+    if (image.length > 12 * 1024 * 1024)
+      throw documentError(
+        "L’image d’aperçu dépasse la taille maximale admise.",
+      );
+    let text = await nativeText(page);
+    const ocr = forceOcr || text.trim().length < 30;
+    if (ocr) {
+      worker = await startOcr();
+      text = textBudget((await worker.recognize(image)).data.text);
+    }
+    return {
+      number,
+      total: pdf.numPages,
+      text,
+      ocr,
+      image: image.toString("base64"),
+    };
+  } finally {
+    await worker?.terminate();
+    await loading.destroy();
+  }
+}
+
+export async function extractDocument(
+  buffer: Buffer,
+  name: string,
+  ocrPages: number[] = [],
+) {
+  const extension = name.toLowerCase().split(".").pop();
+  if (extension === "txt" || extension === "md")
+    return [{ number: 1, text: textBudget(buffer.toString("utf8")) }];
+  if (extension === "docx")
+    return [{ number: 1, text: await convertWord(buffer, false) }];
+  if (extension !== "pdf")
+    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
+  const { pdf, loading } = await openPdf(buffer);
+  const pages: { number: number; text: string; ocr?: boolean }[] = [];
+  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
+  try {
+    if (ocrPages.some((number) => number > pdf.numPages))
+      throw new Error("Page OCR introuvable.");
+    const budget = { pixels: maxDocumentPixels };
+    let remaining = maxText;
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const page = await pdf.getPage(i);
+      let text = await nativeText(page, remaining);
+      const ocr = ocrPages.includes(i) || text.trim().length < 30;
+      if (ocr) {
+        const image = await renderPage(page, budget);
+        worker ||= await startOcr();
+        text = (await worker.recognize(image)).data.text;
+      }
+      remaining -= textBudget(text, remaining).length;
+      pages.push({ number: i, text, ocr });
+      page.cleanup();
+    }
+    return pages;
+  } finally {
+    await worker?.terminate();
+    await loading.destroy();
+  }
+}

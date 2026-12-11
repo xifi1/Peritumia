@@ -1,6 +1,8 @@
 import { Document, Paragraph, Packer } from "docx";
 import JSZip from "jszip";
 import { test } from "node:test";
+import childProcess from "node:child_process";
+import { syncBuiltinESMExports } from "node:module";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { mkdtempSync, rmSync } from "node:fs";
@@ -142,12 +144,24 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
     run(() => acceptDeposit(matter, slot1.id, r1)),
     /changé/,
   );
-  await run(() =>
-    Promise.all([
-      acceptDeposit(matter, slot2.id, r2),
-      acceptDeposit(matter, slot2.id, r2),
-    ]),
-  );
+  const child = t.mock.method(childProcess, "fork");
+  syncBuiltinESMExports();
+  try {
+    await run(() =>
+      Promise.all([
+        acceptDeposit(matter, slot2.id, r2),
+        acceptDeposit(matter, slot2.id, r2),
+      ]),
+    );
+    assert.equal(
+      child.mock.callCount(),
+      1,
+      "Une seule extraction pour la même réception",
+    );
+  } finally {
+    child.mock.restore();
+    syncBuiltinESMExports();
+  }
   assert.equal(run(() => list("pieces")).length, 1);
   const accepted = run(() => clientFollowup(matter)).requests.find(
     (r) => r.id === b.id,

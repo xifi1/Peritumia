@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { DomUtils, parseDocument } from "htmlparser2";
-import mammoth from "mammoth";
+import { convertWordDocument } from "./documents";
 import { z } from "zod";
 import {
   invalidWordCharacter,
@@ -32,7 +32,7 @@ function escapeHtml(text: string) {
 }
 
 export async function wordPreviewHtml(buffer: Buffer) {
-  const { value } = await mammoth.extractRawText({ buffer });
+  const value = await convertWordDocument(buffer, false);
   // The searchable preview contains body text; the editor and exports read the complete DOCX.
   const maxPreview = 140_000;
   const text = value.slice(0, maxPreview).trimEnd();

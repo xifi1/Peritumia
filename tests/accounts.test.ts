@@ -7,6 +7,7 @@ import {
   rmSync,
   readFileSync,
   readdirSync,
+  statSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
@@ -193,6 +194,35 @@ test(
     };
     try {
       await start();
+      const claimPath = join(dir, "legacy-claim.key");
+      assert.equal(statSync(claimPath).mode & 0o777, 0o600);
+      assert.equal(
+        (await request({}, "/auth/me")).data.legacyClaimRequired,
+        true,
+      );
+      const registration = {
+        name: "Essai",
+        email: "premier@example.test",
+        password: pass,
+      };
+      for (const setupToken of ["", "incorrect"]) {
+        assert.equal(
+          (await request({}, "/auth/register", { ...registration, setupToken }))
+            .status,
+          403,
+        );
+      }
+      const audit = new DatabaseSync(join(dir, "peritumia.sqlite"), {
+        readOnly: true,
+      });
+      assert.equal(
+        audit
+          .prepare("SELECT count(*) n FROM records WHERE workspace_id IS NULL")
+          .get()!.n,
+        3,
+      );
+      assert.equal(audit.prepare("SELECT count(*) n FROM users").get()!.n, 0);
+      const claim = readFileSync(claimPath, "utf8").trim();
       assert.equal((await request({}, "/state")).status, 401);
       assert.equal(
         (await request({}, "/keys", { provider: "openai", key: "bad" })).status,
@@ -201,7 +231,24 @@ test(
       let admin = await signup(a, "admin@example.test", {
         kind: "team",
         workspaceName: "Cabinet A",
+        setupToken: claim,
       });
+      assert.equal(existsSync(claimPath), false);
+      assert.equal(
+        (
+          await request({}, "/auth/register", {
+            ...registration,
+            setupToken: claim,
+          })
+        ).status,
+        409,
+      );
+      assert.equal(
+        audit
+          .prepare("SELECT count(*) n FROM records WHERE workspace_id IS NULL")
+          .get()!.n,
+        0,
+      );
       const team = admin.workspace.id,
         personal = admin.workspaces.find(
           (w: any) => w.kind === "individual",
@@ -291,6 +338,13 @@ test(
       assert.equal(inv.status, 201);
       const token = inv.data.token;
       const bob = await signup(b, "editor@example.test", { invitation: token });
+      assert.equal(
+        audit
+          .prepare("SELECT email_verified_at FROM users WHERE id=?")
+          .get(bob.user.id)!.email_verified_at,
+        null,
+      );
+      audit.close();
       assert.equal(bob.workspace.id, team);
       assert.equal(
         (await request(b, "/account/invitations/accept", { token })).status,
@@ -653,6 +707,228 @@ test(
         [shared.id],
       );
       assert.equal((await state(outside)).matters.length, 0);
+      const original = (
+        await request(a, "/drafts", {
+          title: "Projet privé",
+          html: "<p>Réserve interne</p>",
+          matterId: privateMatter.id,
+        })
+      ).data;
+      const versionsPath = `/office/drafts/${original.id}/versions`;
+      const oldId = (await request(a, versionsPath)).data[0].id;
+      await request(a, "/drafts", {
+        ...original,
+        html: "<p>Version relue</p>",
+      });
+      const head = (await request(a, versionsPath)).data[0].id;
+      const note = {
+        id: randomUUID(),
+        source: {
+          kind: "other",
+          reference: "Référence",
+          url: "https://example.test/avis",
+        },
+        applicableDate: "2026-01-01",
+        officialCheckDate: "",
+        conclusion: "Note de relecture privée",
+      };
+      assert.equal(
+        (await request(a, `${versionsPath}/${head}/reviews`, note)).status,
+        200,
+      );
+      assert.equal(
+        (
+          await request(a, "/drafts", {
+            ...original,
+            html: "<p>Version relue</p>",
+            matterId: shared.id,
+          })
+        ).status,
+        409,
+      );
+      const sharing = `/office/drafts/${original.id}/sharing`;
+      const options = (await request(a, sharing + "?matterId=" + shared.id))
+        .data;
+      assert.equal(options.versions.length, 2);
+      const copy = {
+        requestId: randomUUID(),
+        action: "copy",
+        matterId: shared.id,
+        expectedHead: head,
+        expectedCount: 2,
+        versionId: head,
+      };
+      assert.equal((await request(reader, sharing, copy)).status, 403);
+      const copied = (await request(a, sharing, copy)).data;
+      assert.ok(copied.id && copied.id !== original.id);
+      assert.equal((await request(a, sharing, copy)).data.id, copied.id);
+      // Reconstruct a document already moved on an earlier installation. Old
+      // snapshots have their original matter but no explicit publication.
+      const historical = (
+        await request(a, "/drafts", {
+          title: "Ancien projet",
+          matterId: privateMatter.id,
+          html: "<p>Extrait privé</p>",
+        })
+      ).data;
+      const pastVersions = `/office/drafts/${historical.id}/versions`;
+      const privateVersion = (await request(a, pastVersions)).data[0].id;
+      const point = {
+        id: randomUUID(),
+        expected: 0,
+        content: {
+          clause: "Note privée",
+          request: "",
+          response: "",
+          mandate: "Réserve privée",
+          decision: "",
+          status: "open",
+          versionId: privateVersion,
+          referenceId: "",
+          excerpt: "Extrait privé",
+        },
+      };
+      const negotiationPath = `/drafts/${historical.id}/negotiations`;
+      assert.equal((await request(a, negotiationPath, point)).status, 200);
+      const legacyDatabase = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      legacyDatabase
+        .prepare(
+          "UPDATE records SET data=json_set(data,'$.matterId',?) WHERE id=?",
+        )
+        .run(shared.id, historical.id);
+      legacyDatabase.close();
+      const delivery = `/matters/${shared.id}/delivery`;
+      const readerSources = (await request(reader, delivery)).data.sources;
+      const currentDelivery = readerSources.find(
+        (item: any) => item.id === historical.id,
+      );
+      assert.equal(currentDelivery.revision, "legacy-" + historical.updatedAt);
+      assert.ok(!JSON.stringify(readerSources).includes(privateVersion));
+      assert.equal(
+        (
+          await request(
+            reader,
+            delivery +
+              "/files/" +
+              historical.id +
+              "?revision=" +
+              currentDelivery.revision,
+          )
+        ).status,
+        200,
+      );
+      const notePath = `/matters/${shared.id}/notes`;
+      const reserve = {
+        id: randomUUID(),
+        expected: 0,
+        content: {
+          kind: "check",
+          category: "Réserve de relecture",
+          text: "Réserve confidentielle",
+          resolved: false,
+          source: {
+            kind: "version",
+            draftId: historical.id,
+            versionId: privateVersion,
+          },
+        },
+      };
+      assert.equal((await request(a, notePath, reserve)).status, 200);
+      assert.equal((await request(a, notePath)).data.length, 1);
+      assert.deepEqual((await request(reader, notePath)).data, []);
+      assert.equal(
+        (
+          await request(b, notePath, {
+            ...reserve,
+            expected: 1,
+            content: { ...reserve.content, source: null },
+          })
+        ).status,
+        404,
+      );
+      assert.equal(
+        (
+          await request(a, "/drafts", {
+            ...historical,
+            matterId: shared.id,
+            html: "<p>Texte partageable</p>",
+          })
+        ).status,
+        200,
+      );
+      assert.equal((await request(reader, pastVersions)).data.length, 1);
+      assert.equal(
+        (await request(reader, pastVersions + "/" + privateVersion + "/docx"))
+          .status,
+        404,
+      );
+      assert.deepEqual((await request(reader, negotiationPath)).data, []);
+      assert.deepEqual(
+        (await request(reader, negotiationPath + "/" + point.id + "/history"))
+          .data,
+        [],
+      );
+      assert.equal((await request(a, negotiationPath)).data.length, 1);
+      await request(a, "/drafts/" + historical.id, undefined, "DELETE");
+      const publicVersions = `/office/drafts/${copied.id}/versions`;
+      const publishedVersions = (await request(reader, publicVersions)).data;
+      assert.equal(publishedVersions.length, 1);
+      const preview = (
+        await request(reader, publicVersions + "/" + publishedVersions[0].id)
+      ).data;
+      assert.match(preview.text, /Version relue/);
+      assert.deepEqual(preview.reviews, []);
+      for (const path of [
+        versionsPath,
+        versionsPath + "/" + head,
+        versionsPath + "/" + oldId + "/docx",
+        publicVersions + "/" + oldId + "/docx",
+      ])
+        assert.equal((await request(reader, path)).status, 404);
+      assert.equal(
+        (
+          await request(a, sharing, {
+            ...copy,
+            requestId: randomUUID(),
+            action: "history",
+            expectedCount: 1,
+          })
+        ).status,
+        409,
+      );
+      const oldEditor = (
+        await request(a, "/office/sessions", { draft: original, origin: base })
+      ).data;
+      assert.ok(oldEditor.sessionId);
+      const move = { ...copy, requestId: randomUUID(), action: "history" };
+      const moved = (await request(a, sharing, move)).data;
+      assert.equal(moved.id, original.id);
+      assert.equal(
+        (await request(a, "/office/sessions/" + oldEditor.sessionId + "/state"))
+          .status,
+        410,
+      );
+      const newEditor = (
+        await request(b, "/office/sessions", { draft: moved, origin: base })
+      ).data;
+      assert.ok(newEditor.sessionId);
+      assert.equal((await request(a, sharing, move)).data.id, original.id);
+      assert.equal(
+        (await request(b, "/office/sessions/" + newEditor.sessionId + "/state"))
+          .status,
+        200,
+      );
+      assert.match(
+        (await request(reader, versionsPath + "/" + oldId)).data.text,
+        /Réserve interne/,
+      );
+      assert.equal(
+        (await request(reader, versionsPath + "/" + head)).data.reviews[0]
+          .conclusion,
+        note.conclusion,
+      );
+      await request(a, "/drafts/" + original.id, undefined, "DELETE");
+      await request(a, "/drafts/" + copied.id, undefined, "DELETE");
       const draft = (
         await request(b, "/drafts", {
           title: "Cabinet document",
@@ -1145,11 +1421,31 @@ test(
           .status,
         404,
       );
+      writeFileSync(clockPath, String(3 * 3600000));
+      assert.equal((await request(a, "/auth/me")).status, 200);
+      assert.equal((await request(a, "/state")).status, 200);
+      assert.equal(
+        (await request(outside, "/account/activity", {})).status,
+        200,
+      );
       writeFileSync(clockPath, String(4 * 3600000 + 1));
       assert.equal(
         (await request(a, "/state")).status,
         401,
         "Inactivity expires session",
+      );
+      assert.equal((await request(outside, "/auth/me")).status, 200);
+      for (const hours of [6, 9, 11]) {
+        writeFileSync(clockPath, String(hours * 3600000));
+        assert.equal(
+          (await request(outside, "/account/activity", {})).status,
+          200,
+        );
+      }
+      writeFileSync(clockPath, String(12 * 3600000 + 1));
+      assert.equal(
+        (await request(outside, "/account/activity", {})).status,
+        401,
       );
       writeFileSync(clockPath, "0");
       const sql = new DatabaseSync(join(dir, "peritumia.sqlite"));

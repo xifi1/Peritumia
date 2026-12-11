@@ -328,6 +328,49 @@ test(
         (await sendReviewed(a, chatBody)).text,
         /Source simulée du Compte A/,
       );
+      const agreed = (await request(a, "/chat/preview", chatBody)).json();
+      assert.equal(agreed.researchOrigin, new URL(mock.url).origin);
+      assert.equal(agreed.providerOrigin, "https://api.openai.com");
+      const stale = {
+        ...chatBody,
+        review: {
+          digest: agreed.digest,
+          research: true,
+          aliases: [],
+          edits: {},
+        },
+      };
+      // The second endpoint even shares the same origin; rotating its private
+      // configuration must invalidate the previous document review.
+      assert.equal(
+        (
+          await request(a, "/openlegi/config", {
+            url: mock.url + "?workspace=fictif",
+            token: secrets[1],
+          })
+        ).status,
+        200,
+      );
+      const afterRotation = mock.requests.length;
+      assert.equal((await request(a, "/chat", stale)).status, 409);
+      assert.equal(mock.requests.length, afterRotation);
+      mock.holdNextCall();
+      const duringResearch = sendReviewed(a, chatBody);
+      await until(() => mock.heldCount() > 0);
+      assert.equal(
+        (
+          await request(a, "/keys", {
+            provider: "openai",
+            key: "another-fixture-key",
+          })
+        ).status,
+        200,
+      );
+      mock.release();
+      const stopped = await duringResearch;
+      const last = JSON.parse(stopped.text.trim().split("\n").at(-1)!);
+      assert.equal(last.type, "error");
+      assert.match(last.error, /connexion IA a changé/);
       const sensitive = {
         ...chatBody,
         model: "privacy-review-test",
@@ -354,7 +397,7 @@ test(
       assert.equal(result.type, "done");
       const transmitted = JSON.parse(result.message.content.split("\n\n")[0]);
       assert.equal(transmitted.tools, undefined);
-      assert.equal(transmitted.history[0].content, "Note pour ⟦Cliente A⟧");
+      assert.equal(transmitted.history.at(-1).content, "Note pour ⟦Cliente A⟧");
       assert.equal(
         mock.requests.length,
         count,

@@ -7,7 +7,9 @@ import {
   timingSafeEqual,
 } from "node:crypto";
 import { z } from "zod";
-import { db } from "./store";
+import { renameSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { db, dataDir } from "./store";
 import { serverMode } from "./runtime";
 import { mailEnabled, sendAccountMail } from "./mail";
 import {
@@ -32,6 +34,7 @@ const error = (message: string, status = 400) =>
 const hash = (value: string) =>
   createHash("sha256").update(value).digest("hex");
 const TTL = 4 * 3600000;
+const maximumLifetime = 12 * 3600000;
 db.exec(`CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT UNIQUE NOT NULL,name TEXT NOT NULL,password TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY,name TEXT NOT NULL,kind TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS memberships(user_id TEXT NOT NULL REFERENCES users(id),workspace_id TEXT NOT NULL REFERENCES workspaces(id),role TEXT NOT NULL,PRIMARY KEY(user_id,workspace_id));
@@ -62,7 +65,57 @@ if (
   db.exec("ALTER TABLE users ADD COLUMN email_verified_at INTEGER");
 db.exec(`CREATE TABLE IF NOT EXISTS account_tokens(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),purpose TEXT NOT NULL,expires INTEGER NOT NULL,password_version TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS auth_limits(id TEXT PRIMARY KEY,count INTEGER NOT NULL,until INTEGER NOT NULL);`);
-type LoginSession = { userId: string; workspaceId: string; seen: number };
+// Earlier timestamps could also result from manually delivered invitations.
+// Their channel cannot be recovered from historical rows.
+if (
+  !db
+    .prepare("PRAGMA table_info(users)")
+    .all()
+    .some((c) => c.name === "email_proof")
+)
+  db.exec(
+    "BEGIN IMMEDIATE; ALTER TABLE users ADD COLUMN email_proof TEXT; UPDATE users SET email_verified_at=NULL; COMMIT;",
+  );
+if (
+  !db
+    .prepare("PRAGMA table_info(invitations)")
+    .all()
+    .some((c) => c.name === "delivery")
+)
+  db.exec(
+    "ALTER TABLE invitations ADD COLUMN delivery TEXT NOT NULL DEFAULT 'unknown'",
+  );
+const firstAccount = () => !db.prepare("SELECT 1 FROM users LIMIT 1").get();
+const legacyClaimRequired = () =>
+  !serverMode &&
+  firstAccount() &&
+  !!db
+    .prepare("SELECT 1 FROM records WHERE workspace_id IS NULL LIMIT 1")
+    .get();
+const claimFile = join(dataDir, "legacy-claim.key");
+function prepareLegacyClaim() {
+  if (!legacyClaimRequired()) return;
+  const token = randomBytes(32).toString("base64url");
+  const temporary = join(dataDir, "legacy-claim-" + randomUUID() + ".key");
+  writeFileSync(temporary, token + "\n", { flag: "wx", mode: 0o600 });
+  renameSync(temporary, claimFile);
+  return Buffer.from(hash(token));
+}
+const claimDigest = prepareLegacyClaim();
+function emailVerified(user: Record<string, unknown> | undefined) {
+  return (
+    !!user?.email_verified_at &&
+    ["smtp-verification", "smtp-invitation", "smtp-reset"].includes(
+      String(user.email_proof),
+    )
+  );
+}
+type LoginSession = {
+  userId: string;
+  workspaceId: string;
+  seen: number;
+  expires: number;
+};
 const sessions = new Map<string, LoginSession>();
 const attempts = new Map<string, { count: number; until: number }>();
 const email = z.string().trim().toLowerCase().email().max(254);
@@ -78,7 +131,7 @@ function member(userId: string, workspaceId: string) {
 }
 export function accessFor(sessionId: string): Access | undefined {
   const s = sessions.get(sessionId);
-  if (!s || Date.now() - s.seen >= TTL) {
+  if (!s || Date.now() - s.seen >= TTL || Date.now() >= s.expires) {
     sessions.delete(sessionId);
     return;
   }
@@ -93,6 +146,7 @@ export function accessFor(sessionId: string): Access | undefined {
       return (
         latest === s &&
         latest.workspaceId === s.workspaceId &&
+        Date.now() < latest.expires &&
         Date.now() - latest.seen < TTL &&
         member(s.userId, s.workspaceId)?.role === m.role
       );
@@ -103,20 +157,21 @@ function sessionId(req: express.Request) {
   const cookie = req.headers.cookie?.match(/(?:^|; )pt_auth=([\w-]+)/)?.[1];
   return cookie ? hash(cookie) : "";
 }
-function setCookie(res: express.Response, token: string) {
+function setCookie(res: express.Response, token: string, expires: number) {
   res.removeHeader("Set-Cookie");
   res.cookie("pt_auth", token, {
     httpOnly: true,
     secure: serverMode,
     sameSite: "strict",
     path: "/api",
-    maxAge: TTL,
+    maxAge: Math.min(TTL, expires - Date.now()),
   });
 }
 function login(res: express.Response, userId: string, workspaceId: string) {
   const token = randomBytes(32).toString("base64url");
-  sessions.set(hash(token), { userId, workspaceId, seen: Date.now() });
-  setCookie(res, token);
+  const expires = Date.now() + maximumLifetime;
+  sessions.set(hash(token), { userId, workspaceId, seen: Date.now(), expires });
+  setCookie(res, token, expires);
   return accessFor(hash(token))!;
 }
 function identity(access: Access) {
@@ -181,10 +236,10 @@ function joinInvite(token: string, userId: string, address: string) {
     "INSERT INTO memberships VALUES(?,?,?) ON CONFLICT DO NOTHING",
   ).run(userId, i.workspace_id, i.role);
   db.prepare("DELETE FROM invitations WHERE id=?").run(i.id);
-  db.prepare("UPDATE users SET email_verified_at=? WHERE id=?").run(
-    Date.now(),
-    userId,
-  );
+  if (i.delivery === "smtp")
+    db.prepare(
+      "UPDATE users SET email_verified_at=?, email_proof='smtp-invitation' WHERE id=?",
+    ).run(Date.now(), userId);
   return String(i.workspace_id);
 }
 function limited(key: string, max: number, duration = 15 * 60000) {
@@ -247,7 +302,12 @@ function recoveryToken(token: string, purpose: string) {
 }
 export const authApi = express.Router();
 authApi.use((req, _res, next) => {
-  if (serverMode && req.method === "POST" && limited(`auth-ip:${req.ip}`, 60))
+  if (
+    serverMode &&
+    req.method === "POST" &&
+    !/^\/logout\/?$/i.test(req.path) &&
+    limited(`auth-ip:${req.ip}`, 60)
+  )
     throw error("Trop de tentatives. Réessayez dans quinze minutes.", 429);
   next();
 });
@@ -263,7 +323,7 @@ for (const purpose of ["reset", "verify"] as const) {
     const addressLimited = limited(`mail-address:${address}`, 3);
     if (!ipLimited && !addressLimited) {
       const user = db.prepare("SELECT * FROM users WHERE email=?").get(address);
-      if (user && (purpose === "reset" || !user.email_verified_at))
+      if (user && (purpose === "reset" || !emailVerified(user)))
         sendToken(user, purpose);
     }
     res.json({
@@ -285,7 +345,7 @@ authApi.post("/reset/confirm", async (req, res) => {
     const row = recoveryToken(b.token, "reset"); // Recheck after scrypt; concurrent use must fail.
     userId = String(row.user_id);
     db.prepare(
-      "UPDATE users SET password=?,email_verified_at=? WHERE id=?",
+      "UPDATE users SET password=?,email_verified_at=?,email_proof='smtp-reset' WHERE id=?",
     ).run(digest, Date.now(), userId);
     db.prepare("DELETE FROM account_tokens WHERE user_id=?").run(userId);
     db.exec("COMMIT");
@@ -309,10 +369,9 @@ authApi.post("/verify/confirm", (req, res) => {
   const row = recoveryToken(token, "verify");
   db.exec("BEGIN IMMEDIATE");
   try {
-    db.prepare("UPDATE users SET email_verified_at=? WHERE id=?").run(
-      Date.now(),
-      row.user_id,
-    );
+    db.prepare(
+      "UPDATE users SET email_verified_at=?,email_proof='smtp-verification' WHERE id=?",
+    ).run(Date.now(), row.user_id);
     db.prepare(
       "DELETE FROM account_tokens WHERE user_id=? AND purpose='verify'",
     ).run(row.user_id);
@@ -329,13 +388,11 @@ authApi.get("/me", (req, res) => {
   if (!access)
     return void res.status(401).json({
       error: "Connectez-vous pour ouvrir votre espace.",
-      firstAccount: !db.prepare("SELECT 1 FROM users LIMIT 1").get(),
+      firstAccount: firstAccount(),
+      legacyClaimRequired: legacyClaimRequired(),
       serverMode,
       mailEnabled,
     });
-  sessions.get(id)!.seen = Date.now();
-  const token = req.headers.cookie!.match(/(?:^|; )pt_auth=([\w-]+)/)![1];
-  setCookie(res, token);
   res.json(identity(access));
 });
 authApi.post("/register", async (req, res) => {
@@ -352,7 +409,20 @@ authApi.post("/register", async (req, res) => {
     .parse(req.body);
   rateLimit(req, "registration");
   function checkRegistration() {
-    if (!serverMode) return;
+    if (!serverMode) {
+      if (b.setupToken && !legacyClaimRequired())
+        throw error("Ce code de reprise a déjà été utilisé.", 409);
+      if (
+        legacyClaimRequired() &&
+        (!claimDigest ||
+          !timingSafeEqual(Buffer.from(hash(b.setupToken || "")), claimDigest))
+      )
+        throw error(
+          "Le code de reprise de l’installation est nécessaire.",
+          403,
+        );
+      return;
+    }
     const first = !db.prepare("SELECT 1 FROM users LIMIT 1").get();
     if (first) {
       if (
@@ -423,7 +493,23 @@ authApi.post("/register", async (req, res) => {
     throw e;
   }
   sessions.delete(sessionId(req));
-  if (serverMode && !b.invitation) {
+  if (!serverMode && b.setupToken) {
+    try {
+      rmSync(claimFile, { force: true });
+    } catch {
+      console.warn(
+        "La reprise a abouti. Supprimez le fichier legacy-claim.key désormais périmé.",
+      );
+    }
+  }
+  if (
+    serverMode &&
+    !emailVerified(
+      db
+        .prepare("SELECT email_verified_at,email_proof FROM users WHERE id=?")
+        .get(id),
+    )
+  ) {
     sendToken(db.prepare("SELECT * FROM users WHERE id=?").get(id), "verify");
     return void res.status(201).json({ verificationRequired: true });
   }
@@ -442,7 +528,7 @@ authApi.post("/login", async (req, res) => {
       ?.password !== user!.password
   )
     throw error("Adresse e-mail ou mot de passe incorrect.", 401);
-  if (serverMode && !user!.email_verified_at)
+  if (serverMode && !emailVerified(user))
     return void res.status(403).json({
       error:
         "Vérifiez votre adresse e-mail avant de vous connecter. Vous pouvez demander un nouveau lien de vérification.",
@@ -484,12 +570,16 @@ export const requireAuth: express.RequestHandler = (req, res, next) => {
     return void res
       .status(401)
       .json({ error: "Connectez-vous pour ouvrir votre espace." });
-  sessions.get(id)!.seen = Date.now();
-  const token = req.headers.cookie!.match(/(?:^|; )pt_auth=([\w-]+)/)![1];
-  setCookie(res, token);
   runWithAccess(access, next);
 };
 export const accountApi = express.Router();
+accountApi.post("/activity", (req, res) => {
+  const session = sessions.get(currentAccess().sessionId)!;
+  session.seen = Date.now();
+  const token = req.headers.cookie!.match(/(?:^|; )pt_auth=([\w-]+)/)![1];
+  setCookie(res, token, session.expires);
+  res.json({ ok: true });
+});
 accountApi.get("/onboarding", (_req, res) => {
   const a = currentAccess();
   res.json(
@@ -522,7 +612,7 @@ accountApi.post("/workspace", (req, res) => {
   if (!member(access.userId, id)) throw error("Espace introuvable.", 404);
   // Replace, rather than mutate, to invalidate work and editor capabilities bound to the old context.
   sessions.set(access.sessionId, {
-    userId: access.userId,
+    ...sessions.get(access.sessionId)!,
     workspaceId: id,
     seen: Date.now(),
   });
@@ -546,7 +636,7 @@ accountApi.post("/teams", (req, res) => {
     throw e;
   }
   sessions.set(access.sessionId, {
-    userId: access.userId,
+    ...sessions.get(access.sessionId)!,
     workspaceId: id,
     seen: Date.now(),
   });
@@ -566,7 +656,7 @@ accountApi.post("/invitations/accept", (req, res) => {
     throw e;
   }
   sessions.set(access.sessionId, {
-    userId: access.userId,
+    ...sessions.get(access.sessionId)!,
     workspaceId,
     seen: Date.now(),
   });
@@ -618,13 +708,16 @@ accountApi.post("/invitations", async (req, res) => {
     a.workspaceId,
     b.email,
   );
-  db.prepare("INSERT INTO invitations VALUES(?,?,?,?,?,?)").run(
+  db.prepare(
+    "INSERT INTO invitations(id,workspace_id,email,role,token_hash,expires,delivery) VALUES(?,?,?,?,?,?,?)",
+  ).run(
     id,
     a.workspaceId,
     b.email,
     b.role,
     hash(token),
     expires,
+    mailEnabled ? "smtp" : "manual",
   );
   if (mailEnabled) {
     try {
@@ -732,6 +825,7 @@ setInterval(() => {
   db.prepare("DELETE FROM account_tokens WHERE expires<=?").run(Date.now());
   db.prepare("DELETE FROM auth_limits WHERE until<=?").run(Date.now());
   for (const [id, s] of sessions)
-    if (Date.now() - s.seen >= TTL) sessions.delete(id);
+    if (Date.now() - s.seen >= TTL || Date.now() >= s.expires)
+      sessions.delete(id);
   for (const [id, v] of attempts) if (v.until < Date.now()) attempts.delete(id);
 }, 60000).unref();

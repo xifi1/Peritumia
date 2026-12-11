@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { createServer } from "node:http";
+import { createServer, request as httpRequest } from "node:http";
 import { randomUUID } from "node:crypto";
 import jwt from "jsonwebtoken";
 import { Document, Header, Packer, Paragraph } from "docx";
@@ -17,6 +17,8 @@ test(
   { timeout: 30000 },
   async (t) => {
     const dir = mkdtempSync(join(tmpdir(), "peritumia-office-"));
+    const clockPath = join(dir, "test-clock");
+    writeFileSync(clockPath, "0");
     const secret = "test-only-secret-for-isolated-office-integration";
     const buffer = await Packer.toBuffer(
       new Document({
@@ -61,11 +63,18 @@ test(
     );
     const child = spawn(
       process.execPath,
-      ["--import", "tsx", "server/index.ts"],
+      [
+        "--import",
+        "tsx",
+        "--import",
+        "./tests/mock-clock.ts",
+        "server/index.ts",
+      ],
       {
         env: {
           ...process.env,
           DATA_DIR: dir,
+          TEST_CLOCK: clockPath,
           PORT: "3403",
           OPENLEGI_URL: "",
           OPENLEGI_TOKEN: "",
@@ -75,11 +84,16 @@ test(
     );
     const base = "http://127.0.0.1:3403";
     let cookie = "";
-    const request = (path: string, data?: unknown, method?: string) =>
+    const request = (
+      path: string,
+      data?: unknown,
+      method?: string,
+      sessionCookie = cookie,
+    ) =>
       fetch(base + "/api" + path, {
         method: method || (data ? "POST" : "GET"),
         headers: {
-          Cookie: cookie,
+          Cookie: sessionCookie,
           "x-peritumia-client": "local",
           "Content-Type": "application/json",
         },
@@ -159,7 +173,21 @@ test(
         2,
         "Unchanged saves do not create duplicate versions",
       );
-      await callback({ key: doc.document.key, status: 4 });
+      assert.equal(
+        (await callback({ key: doc.document.key, status: 4 })).status,
+        200,
+      );
+      assert.equal((await fetch(doc.document.url)).status, 410);
+      assert.equal(
+        (await request(`/office/sessions/${opened.sessionId}/state`)).status,
+        410,
+      );
+      // Office can repeat its signed terminal notification after losing the ACK.
+      assert.equal(
+        (await callback({ key: doc.document.key, status: 4 })).status,
+        200,
+      );
+      assert.equal((await fetch(doc.document.url)).status, 410);
       const reopened = await (
         await request("/office/sessions", { draft: saved, origin: base })
       ).json();
@@ -484,6 +512,184 @@ test(
             Buffer.from(await savedFile.arrayBuffer()),
             cabinetWord,
           );
+        },
+      );
+      await t.test(
+        "Les lectures refusées et les accusés de clôture ne prolongent pas une session Word",
+        async () => {
+          const open = async () =>
+            (
+              await request("/office/sessions", {
+                draft: { ...draft, id: randomUUID() },
+                origin: base,
+              })
+            ).json();
+          const idle = await open();
+          const knownRead = await open();
+          const badExport = await open();
+          const delayed = await open();
+          const sharedMatter = await (
+            await request("/matters", {
+              title: "Pièces communes",
+              client: "Client fictif",
+              area: "Civil",
+              visibility: "team",
+            })
+          ).json();
+          const sharedDraft = await (
+            await request("/drafts", {
+              ...draft,
+              id: randomUUID(),
+              matterId: sharedMatter.id,
+            })
+          ).json();
+          const email = "lecteur-word@example.test";
+          const invite = await (
+            await request("/account/invitations", { email, role: "reader" })
+          ).json();
+          const signup = await request(
+            "/auth/register",
+            {
+              email,
+              password: "test-reader-office-123",
+              name: "Lecteur Word",
+              invitation: invite.token,
+            },
+            "POST",
+            "",
+          );
+          const readerCookie = signup.headers.get("set-cookie")!.split(";")[0];
+          const readerOffice = await (
+            await request(
+              "/office/sessions",
+              { draft: sharedDraft, origin: base },
+              "POST",
+              readerCookie,
+            )
+          ).json();
+          assert.equal(readerOffice.config.editorConfig.mode, "view");
+          // HTTP acknowledges the headers before the JSON body is sent. A health
+          // check on the same server gives the router time to enter its body parser.
+          const admittedCallback = async (office: typeof idle) => {
+            const body = JSON.stringify({
+              token: jwt.sign(
+                { key: office.config.document.key, status: 1 },
+                secret,
+              ),
+            });
+            let status!: (code: number) => void, failed!: (e: Error) => void;
+            const result = new Promise<number>((resolve, reject) => {
+              status = resolve;
+              failed = reject;
+            });
+            const outgoing = httpRequest(
+              office.config.editorConfig.callbackUrl,
+              {
+                method: "POST",
+                headers: {
+                  Expect: "100-continue",
+                  "Content-Type": "application/json",
+                  "Content-Length": Buffer.byteLength(body),
+                },
+              },
+              (response) => {
+                response.resume();
+                status(response.statusCode!);
+              },
+            );
+            outgoing.once("error", failed);
+            const received = new Promise<void>((resolve, reject) => {
+              outgoing.once("continue", resolve);
+              outgoing.once("error", reject);
+            });
+            outgoing.flushHeaders();
+            await received;
+            assert.equal((await fetch(base + "/healthz")).status, 200);
+            return () => {
+              outgoing.end(body);
+              return result;
+            };
+          };
+          writeFileSync(clockPath, String(3 * 3600000));
+          assert.equal((await request("/account/activity", {})).status, 200);
+          const docUrl = idle.config.document.url;
+          assert.equal(
+            (await fetch(docUrl.replace(idle.channel, "invalid"))).status,
+            403,
+          );
+          assert.equal((await fetch(new URL("absent", docUrl))).status, 404);
+          assert.equal(
+            (await fetch(knownRead.config.document.url, { method: "HEAD" }))
+              .status,
+            200,
+          );
+          assert.equal(
+            (
+              await request(`/office/sessions/${badExport.sessionId}/export`, {
+                url: "",
+                format: "docx",
+              })
+            ).status,
+            400,
+          );
+          assert.equal(
+            (await request("/account/activity", {}, "POST", readerCookie))
+              .status,
+            200,
+          );
+          const forbidden = await fetch(
+            readerOffice.config.editorConfig.callbackUrl,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                token: jwt.sign(
+                  { key: readerOffice.config.document.key, status: 6 },
+                  secret,
+                ),
+              }),
+            },
+          );
+          assert.equal(forbidden.status, 403);
+          const finishExpired = await admittedCallback(delayed);
+          writeFileSync(clockPath, String(4 * 3600000 + 1000));
+          assert.equal(await finishExpired(), 410);
+          assert.equal((await fetch(delayed.config.document.url)).status, 410);
+          assert.equal(
+            (await fetch(knownRead.config.document.url)).status,
+            200,
+          );
+          assert.equal(
+            (await fetch(readerOffice.config.document.url)).status,
+            410,
+          );
+          assert.equal(
+            (await fetch(badExport.config.document.url)).status,
+            410,
+          );
+          assert.equal((await fetch(docUrl)).status, 410);
+
+          const closing = await open();
+          const confirm = () =>
+            fetch(closing.config.editorConfig.callbackUrl, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                token: jwt.sign(
+                  { key: closing.config.document.key, status: 4 },
+                  secret,
+                ),
+              }),
+            });
+          assert.equal((await confirm()).status, 200);
+          writeFileSync(clockPath, String(4 * 3600000 + 20000));
+          assert.equal((await confirm()).status, 200);
+          writeFileSync(clockPath, String(4 * 3600000 + 33000));
+          assert.equal((await confirm()).status, 410);
+          const revoked = await open();
+          const finishRevoked = await admittedCallback(revoked);
+          assert.equal((await request("/auth/logout", {})).status, 200);
+          assert.equal(await finishRevoked(), 410);
         },
       );
     } finally {

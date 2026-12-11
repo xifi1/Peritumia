@@ -12,6 +12,7 @@ backups/
 .env.docker.lock/
 .env.server.lock/
 .data/
+legacy-claim*.key
 .codex/config.toml
 test-results/
 playwright-report/

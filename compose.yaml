@@ -9,6 +9,7 @@ services:
       - "127.0.0.1:${APP_PORT:-8090}:3001"
     environment:
       AI_ALLOWED_ORIGINS: "${AI_ALLOWED_ORIGINS:-}"
+      OPENLEGI_ALLOWED_ENDPOINTS: "${OPENLEGI_ALLOWED_ENDPOINTS:-}"
       PUBLIC_APP_URL: "http://127.0.0.1:${APP_PORT:-8090}"
       EURO_OFFICE_URL: "http://127.0.0.1:${OFFICE_PORT:-8091}"
       EURO_OFFICE_INTERNAL_URL: "http://editor"

@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { z } from "zod";
-import { legiStatus, requireLegi, legiId } from "./legi-index";
+import { legiStatus, requireLegi, legiId, searchSchema } from "./legi-index";
 import { legiWarning, legiReference } from "../shared/legi";
 import type { ToolDef } from "./providers";
 export const legiApi = Router();
@@ -60,14 +60,25 @@ export const legiTools: ToolDef[] = [
     },
   },
 ];
+const localSearchArguments = z.strictObject({
+  query: searchSchema.shape.query.unwrap(),
+  textId: searchSchema.shape.textId,
+  at: searchSchema.shape.at,
+  nature: searchSchema.shape.nature,
+});
+const localArticleArguments = z.strictObject({ id: legiId });
+
 export function callLegiTool(name: string, args: Record<string, unknown>) {
-  if (name === "rechercher_legi_local")
+  if (name === "rechercher_legi_local") {
+    const search = localSearchArguments.parse(args);
     return JSON.stringify({
       warning: legiWarning,
-      ...requireLegi().search({ ...args, limit: 5, offset: 0 }),
+      ...requireLegi().search({ ...search, limit: 5, offset: 0 }),
     });
+  }
   if (name === "lire_article_legi_local") {
-    const article = requireLegi().article(legiId.parse(args.id));
+    const { id } = localArticleArguments.parse(args);
+    const article = requireLegi().article(id);
     if (article.content.length + article.nota.length > 160000)
       throw new Error(
         "Article trop volumineux pour le contexte IA ; consulter son texte intégral dans la bibliothèque LEGI.",

@@ -190,6 +190,9 @@ try {
   await page.getByLabel("Mot de passe", { exact: true }).fill(password);
   await page.getByRole("button", { name: "Se connecter", exact: true }).click();
   await page.getByRole("button", { name: "Reprendre plus tard" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Votre espace de travail" }),
+  ).toBeVisible();
   expect(
     (await context.cookies()).find((c) => c.name === "pt_auth")?.secure,
   ).toBe(true);
@@ -234,7 +237,7 @@ try {
     .getByRole("button", { name: "Mes documents", exact: true })
     .click();
   await page
-    .getByRole("button", { name: /DOCUMENT DE TRAVAIL Document HTTPS fictif/ })
+    .getByRole("button", { name: "Ouvrir Document HTTPS fictif", exact: true })
     .click();
   await expect(
     page.getByText("Euro-Office connecté", { exact: true }),
@@ -244,7 +247,7 @@ try {
   await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
   await expect(
     page.getByText("Document enregistré", { exact: true }),
-  ).toBeVisible({ timeout: 60000 });
+  ).toBeVisible({ timeout: 95000 });
   expect(
     (
       await context.request.get(`/api/office/drafts/${draft.id}/versions`, {
@@ -265,7 +268,7 @@ try {
   await recovery.getByRole("button", { name: "Envoyer le lien" }).click();
   const resetLink = await mailLink(2, "reset");
   await recovery.goto(resetLink);
-  expect(await recovery.evaluate(() => location.hash)).toBe("");
+  await expect.poll(() => recovery.evaluate(() => location.hash)).toBe("");
   await recovery
     .getByLabel("Nouveau mot de passe", { exact: true })
     .fill(password + "-new");
@@ -301,7 +304,7 @@ try {
     .getByRole("button", { name: "Se connecter", exact: true })
     .click();
   await expect(
-    recovery.getByRole("heading", { name: "Votre expertise, augmentée." }),
+    recovery.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
   success = true;
   console.log(

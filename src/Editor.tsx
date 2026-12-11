@@ -25,6 +25,7 @@ import type { Draft, Matter, Role, TemporaryTemplateWord } from "./types";
 import { api } from "./api";
 import { Busy, Markdown, Modal } from "./components";
 import { markdownHtml } from "./markdown";
+import DraftSharing, { type SharingOptions } from "./DraftSharing";
 
 type Office = {
   sessionId: string;
@@ -74,6 +75,8 @@ export default function Editor({
   onRestoreNames,
   onHistory,
   historyAvailable,
+  savedDraft,
+  dirty,
 }: {
   draft: Draft;
   temporaryWord?: TemporaryTemplateWord;
@@ -88,6 +91,8 @@ export default function Editor({
   onRestoreNames?: () => void;
   onHistory: () => void;
   historyAvailable: boolean;
+  savedDraft?: Draft;
+  dirty: boolean;
 }) {
   const exhibit = useExhibitCheck();
   const [actText, setActText] = useState<string>();
@@ -114,6 +119,10 @@ export default function Editor({
   const [bridgeReady, setBridgeReady] = useState(false);
   const [error, setError] = useState("");
   const [working, setWorking] = useState("");
+  const [sharing, setSharing] = useState<{
+    matterId: string;
+    options: SharingOptions;
+  }>();
   const [retry, setRetry] = useState(0);
   const holder = useRef<HTMLDivElement>(null);
   const editor = useRef<DocEditor | null>(null);
@@ -185,7 +194,10 @@ export default function Editor({
             }
           },
           onDocumentStateChange: (e: { data: boolean }) => {
-            if (!cancelled && e.data) live.current.onChange(live.current.draft);
+            if (!cancelled && e.data) {
+              window.dispatchEvent(new Event("peritumia-office-activity"));
+              live.current.onChange(live.current.draft);
+            }
           },
           onError: () => {
             if (!cancelled) {
@@ -380,6 +392,31 @@ export default function Editor({
       setError((e as Error).message);
     }
   }
+  async function chooseMatter(matterId: string) {
+    if (!savedDraft || savedDraft.matterId === matterId) {
+      onChange({ ...draft, matterId });
+      return;
+    }
+    setWorking("destination");
+    setError("");
+    try {
+      const options = await api<SharingOptions>(
+        `/office/drafts/${savedDraft.id}/sharing?matterId=${encodeURIComponent(matterId)}`,
+      );
+      if (live.current.draft.id !== savedDraft.id) return;
+      if (!options.required)
+        live.current.onChange({ ...live.current.draft, matterId });
+      else if (dirty || live.current.draft !== draft)
+        setError(
+          "Enregistrez vos modifications avant de choisir la version à partager.",
+        );
+      else setSharing({ matterId, options });
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setWorking("");
+    }
+  }
   return (
     <div
       className={`editor-layout euro-office-layout ${assistantHidden ? "assistant-hidden" : ""}`}
@@ -396,7 +433,7 @@ export default function Editor({
             aria-label="Dossier du document"
             value={draft.matterId}
             disabled={readOnly || !!working}
-            onChange={(e) => onChange({ ...draft, matterId: e.target.value })}
+            onChange={(e) => void chooseMatter(e.target.value)}
           >
             <option value="">Sans dossier</option>
             {matters.map((m) => (
@@ -406,6 +443,23 @@ export default function Editor({
             ))}
           </select>
         </div>
+        {sharing && (
+          <DraftSharing
+            draft={draft}
+            matterId={sharing.matterId}
+            options={sharing.options}
+            destination={
+              matters.find((m) => m.id === sharing.matterId)?.title ||
+              "Sans dossier"
+            }
+            onClose={() => setSharing(undefined)}
+            onSaved={(saved) => {
+              setSharing(undefined);
+              if (saved.id === draft.id) setRetry((value) => value + 1);
+              onSaved(saved);
+            }}
+          />
+        )}
         <div className="editor-toolbar">
           <span className="office-label">Document Word</span>
           <div className="grow" />

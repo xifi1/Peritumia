@@ -32,6 +32,12 @@ Cette commande crée `.env.server` avec des permissions `0600`, un secret Euro-O
 | `SMTP_TLS` | `starttls` (habituellement port 587) ou `implicit` (habituellement port 465). TLS avec certificat vérifié est obligatoire. |
 | `SMTP_FROM` | Adresse d’expédition complète autorisée par votre service. |
 | `SMTP_USER`, `SMTP_PASSWORD` | Identifiants SMTP, ou tous deux vides uniquement si votre relais autorise explicitement cette installation sans authentification. |
+| `OPENLEGI_ALLOWED_ENDPOINTS` | Origines HTTPS Openlegi et adresses IP de destination autorisées, séparées par des virgules. Une valeur vide bloque les connexions MCP de tous les espaces, y compris les espaces personnels et les configurations existantes. |
+| `AI_ALLOWED_ORIGINS` | Origines autorisées pour Ollama et Open WebUI, séparées par des virgules. |
+
+Pour autoriser un connecteur de recherche, demandez à votre prestataire son origine HTTPS et une adresse IP stable. Par exemple, la valeur fictive `https://mcp.cabinet.example=192.0.2.10` associe cette origine à une IP de documentation. Remplacez les deux avant usage. Pour IPv6, inscrivez l’adresse après le signe égal sans crochets. Le serveur contacte directement cette IP et vérifie le certificat TLS pour le nom d’hôte d’origine. Un port personnalisé fait partie de l’origine. Le service MCP doit respecter la négociation HTTP sans compression (`Accept-Encoding: identity`). Le chemin du service et les identifiants sont saisis dans les paramètres de l’espace. Une modification de l’adresse par le prestataire nécessite une mise à jour de la configuration puis un redémarrage de l’application. Limitez également les règles de sortie du conteneur aux adresses et ports des services utilisés.
+
+Sur un poste local, le comportement habituel autorise HTTPS et HTTP en boucle locale. Définir `OPENLEGI_ALLOWED_ENDPOINTS` permet d’y appliquer la même politique de destinations HTTPS épinglées.
 
 Pour une valeur contenant `$`, espaces ou caractères spéciaux, utilisez les règles des fichiers `.env` de Docker Compose, notamment les guillemets simples pour une valeur littérale. Ne publiez ni `.env.server`, ni `docker compose config`, ni `docker inspect` : ces sorties peuvent contenir des secrets. Le mot de passe SMTP n’est jamais envoyé au navigateur.
 
@@ -53,7 +59,7 @@ Ouvrez **`https://votre-APP_DOMAIN/app`**. Contrôlez la validité du certificat
 4. Dans **Paramètres → Compte & équipe**, saisissez l’adresse et le rôle du membre puis **Envoyer l’invitation par e-mail**. Un lien personnel valable 7 jours est confié au service SMTP ; aucun token n’est retourné à l’administrateur dans ce mode.
 5. Le destinataire crée son compte depuis ce lien ou l’accepte avec un compte existant de la même adresse. Une invitation ne peut être utilisée qu’une fois. **Révoquer l’invitation** bloque le lien. Pour renvoyer, créez une nouvelle invitation pour la même adresse : elle remplace la précédente.
 
-Après le premier compte, l’inscription libre est fermée en mode serveur. Les invitations administrateur/éditeur/lecteur et les contrôles de dossiers restent appliqués côté serveur. Les adresses des anciens comptes locaux doivent être vérifiées avant leur première connexion en mode serveur ; **Renvoyer le lien de vérification** est disponible à la connexion.
+Après le premier compte, l’inscription libre est fermée en mode serveur. Les invitations administrateur/éditeur/lecteur et les contrôles de dossiers restent appliqués côté serveur. Après une migration, les comptes issus d’une invitation remise manuellement et les anciennes validations dont la provenance est inconnue doivent confirmer leur adresse par messagerie. Utilisez **Renvoyer le lien de vérification** à la connexion. Les preuves enregistrées par une confirmation, une récupération ou une invitation envoyée par SMTP sont conservées.
 
 ## Récupérer un compte
 
@@ -82,7 +88,7 @@ Pour restaurer : créez une installation neuve avec `init`, configurez les nouve
 
 Pour migrer une installation locale existante, sauvegardez-la, restaurez-la dans le nouveau projet serveur et faites vérifier l’adresse de chaque ancien compte. Vérifiez auparavant que les adresses renseignées sont correctes et que leurs boîtes sont contrôlées par les bonnes personnes. En cas d’adresse historique incorrecte, ne publiez pas cette copie sans résolution par l’exploitant. Les migrations de base sont additives ; un retour à une version antérieure nécessite sa sauvegarde, pas uniquement une ancienne image.
 
-L’application fonctionne avec une seule instance Express/SQLite. Les sessions sont en mémoire et expirent après 4 h d’inactivité ou au redémarrage. Ne répliquez pas horizontalement le conteneur. Supervisez l’espace disque, les certificats, la santé des services et les retours/bounces de votre SMTP. Testez périodiquement la restauration et l’envoi d’une invitation fictive vers une boîte de test que vous contrôlez.
+L’application fonctionne avec une seule instance Express/SQLite. Les sessions sont en mémoire et expirent après 4 h sans interaction, après 12 h depuis la connexion ou au redémarrage. Ne répliquez pas horizontalement le conteneur. Supervisez l’espace disque, les certificats, la santé des services et les retours/bounces de votre SMTP. Testez périodiquement la restauration et l’envoi d’une invitation fictive vers une boîte de test que vous contrôlez.
 
 ## Limites à intégrer à votre exploitation
 

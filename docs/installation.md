@@ -34,6 +34,16 @@ Les connexions peuvent être configurées plus tard. La trame initiale ne néces
 
 Dans un cabinet, un administrateur configure les accès communs pour ses membres ; dans l’espace individuel, chacun configure les siens. Les secrets ne sont jamais fournis par le dépôt.
 
+## Reprendre les données du pilote local
+
+Lorsqu’aucun compte n’existe et que la base locale contient d’anciens dossiers, l’écran de création demande un **code de reprise du pilote**. Le serveur crée ce code dans le fichier privé `legacy-claim.key` du répertoire de données. Dans une installation Node lancée avec les paramètres par défaut, le propriétaire système peut le lire dans `.data/legacy-claim.key`. Dans une installation Docker utilisant le fichier d’environnement standard, il peut afficher le code dans son terminal privé avec la commande suivante.
+
+```sh
+docker compose --env-file .env.docker -f compose.yaml exec -T app cat /data/legacy-claim.key
+```
+
+Saisissez le code lors de la création du premier compte. Les dossiers rejoignent son espace personnel. Le serveur consomme le code dans cette opération et supprime le fichier. Si le service redémarre avant la reprise, lisez le nouveau code. Une installation locale vide accepte la création du premier compte sans code de reprise. En mode serveur, le premier compte utilise son code d’installation `SETUP_TOKEN`.
+
 ## Configuration et commandes
 
 `.env.docker.example` explique les quatre paramètres. **Ne publiez pas `.env.docker`**, les sauvegardes, ni la sortie de `docker compose config` ou `docker inspect` : ces sorties peuvent révéler le secret partagé.

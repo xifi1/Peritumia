@@ -229,9 +229,14 @@ test("LEGI : outils IA locaux sans Openlegi, sources retenues et contexte sélec
       "lire_article_legi_local",
     ]);
     expect(done.message.content).toContain("export du 13 juillet 2025");
-    expect(bodies[0].messages[0].content).toContain(
-      "Deuxième paragraphe conservé.",
+    const messages = bodies[0].messages as { role: string; content: string }[];
+    const article = "Deuxième paragraphe conservé.";
+    expect(messages.find((m) => m.role === "system")?.content).not.toContain(
+      article,
     );
+    expect(
+      messages.some((m) => m.role === "user" && m.content.includes(article)),
+    ).toBe(true);
     expect(bodies[0].tools.map((t: any) => t.function.name)).toContain(
       "lire_article_legi_local",
     );

@@ -264,6 +264,13 @@ export default function ChatReviewDialog({
               Autoriser les recherches juridiques complémentaires. Le modèle
               pourra formuler des requêtes et recevoir leurs résultats après ce
               premier envoi.
+              {preview.researchOrigin && (
+                <>
+                  {" "}
+                  Le serveur Openlegi recevra ces requêtes à l’origine{" "}
+                  <strong>{preview.researchOrigin}</strong>.
+                </>
+              )}
             </label>
           ))}
         <details>

@@ -1,4 +1,5 @@
 import { approvalApi } from "./version-approvals";
+import { documentSharingApi } from "./document-sharing";
 import { litigationApi } from "./litigation";
 import { negotiationApi } from "./negotiations";
 import { clientDepositApi, publicClientDepositApi } from "./client-deposits";
@@ -24,7 +25,6 @@ import { nameSubstitution } from "../shared/chat-review";
 import "dotenv/config";
 import { allowedHosts, allowedOrigins, bindHost, serverMode } from "./runtime";
 import express from "express";
-import multer from "multer";
 import { z } from "zod";
 import { createHash, randomUUID } from "node:crypto";
 import { existsSync } from "node:fs";
@@ -47,6 +47,7 @@ import {
 import { currentAccess, requireAdmin } from "./access";
 import {
   getProviderConnection,
+  credentialRevision,
   configureProvider,
   openlegiStatus,
   workspaceOpenlegi,
@@ -61,6 +62,11 @@ import {
   checkConnectionAfterRequest,
 } from "./ai-connection";
 import { extractDocument, previewPdfPage } from "./documents";
+import {
+  admitDocumentUpload,
+  documentRequestSignal,
+  receiveImportedDocument,
+} from "./document-upload";
 import { officeApi, officeBridge, invalidateOffice } from "./office";
 import type {
   Matter,
@@ -122,6 +128,7 @@ app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api", requireAuth);
+app.use("/api/office", documentSharingApi);
 app.use("/api/office", approvalApi);
 app.use("/api/matters", litigationApi);
 app.use("/api", negotiationApi);
@@ -312,73 +319,64 @@ app.delete("/api/conversations/:id", (req, res) => {
   res.json({ ok: true });
 });
 
-const upload = multer({
-  storage: multer.memoryStorage(),
-  limits: { fileSize: 20 * 1024 * 1024, files: 1 },
-});
-let importing = false;
 app.post(
   ["/api/import", "/api/import/page"],
   (req, _res, next) => {
     currentAccess(true);
     next();
   },
-  upload.single("file"),
+  admitDocumentUpload,
+  receiveImportedDocument,
   async (req, res) => {
     if (!req.file) throw fail("Choisissez un fichier.");
-    if (importing)
-      throw fail(
-        "Un document est déjà en cours de traitement. Réessayez à la fin de cet import.",
-        409,
-      );
     const mid = matterId.parse(req.body.matterId || "");
     requireMatter(mid);
     const temporary = req.body.temporary === "true";
-    importing = true;
-    try {
-      const name = Buffer.from(req.file.originalname, "latin1").toString(
-        "utf8",
-      );
-      if (req.path.endsWith("/page")) {
-        if (!name.toLowerCase().endsWith(".pdf"))
-          throw fail("Choisissez un PDF.");
-        const number = z.coerce
-          .number()
-          .int()
-          .min(1)
-          .max(150)
-          .parse(req.body.page);
-        const preview = await previewPdfPage(
-          req.file.buffer,
-          number,
-          req.body.ocr === "true",
-        );
-        currentAccess(true);
-        requireMatter(mid);
-        return void res.json(preview);
-      }
-      const ocrPages = z
-        .array(z.coerce.number().int().min(1).max(150))
+    const signal = documentRequestSignal(res);
+    const name = Buffer.from(req.file.originalname, "latin1").toString("utf8");
+    if (req.path.endsWith("/page")) {
+      if (!name.toLowerCase().endsWith(".pdf"))
+        throw fail("Choisissez un PDF.");
+      const number = z.coerce
+        .number()
+        .int()
+        .min(1)
         .max(150)
-        .parse(req.body.ocrPages ? String(req.body.ocrPages).split(",") : []);
-      const pages = await extractDocument(req.file.buffer, name, ocrPages);
-      if (!pages.some((p) => p.text.trim()))
-        throw fail("Aucun texte exploitable détecté dans ce document.");
-      const piece = {
-        id: randomUUID(),
-        matterId: mid,
-        name,
-        pages,
-        size: req.file.size,
-        contentHash: createHash("sha256").update(req.file.buffer).digest("hex"),
-        createdAt: now(),
-      };
+        .parse(req.body.page);
+      const preview = await previewPdfPage(
+        req.file.buffer,
+        number,
+        req.body.ocr === "true",
+        signal,
+      );
       currentAccess(true);
       requireMatter(mid);
-      res.json(temporary ? piece : saveImportedPiece(piece));
-    } finally {
-      importing = false;
+      return void res.json(preview);
     }
+    const ocrPages = z
+      .array(z.coerce.number().int().min(1).max(150))
+      .max(150)
+      .parse(req.body.ocrPages ? String(req.body.ocrPages).split(",") : []);
+    const pages = await extractDocument(
+      req.file.buffer,
+      name,
+      ocrPages,
+      signal,
+    );
+    if (!pages.some((p) => p.text.trim()))
+      throw fail("Aucun texte exploitable détecté dans ce document.");
+    const piece = {
+      id: randomUUID(),
+      matterId: mid,
+      name,
+      pages,
+      size: req.file.size,
+      contentHash: createHash("sha256").update(req.file.buffer).digest("hex"),
+      createdAt: now(),
+    };
+    currentAccess(true);
+    requireMatter(mid);
+    res.json(temporary ? piece : saveImportedPiece(piece));
   },
 );
 app.patch("/api/pieces/:id", (req, res) => {
@@ -512,14 +510,19 @@ app.post("/api/chat", async (req, res) => {
     selectedLegi,
     localAvailable,
     openlegiConfigured,
+    researchDestination,
+    audience,
     connection,
     context,
     preview,
   } = prepareChat(req.body);
-  if (!connection)
+  if (!connection) {
+    // An already confirmed send must still detect a rotation or revocation.
+    if (req.body.review) reviewChat(preview, req.body.review);
     throw fail(
       "Configurez votre connexion dans Paramètres → Connexions IA pour lancer cette demande.",
     );
+  }
   const {
     review,
     blocks,
@@ -527,6 +530,23 @@ app.post("/api/chat", async (req, res) => {
     history: reviewedHistory,
     research,
   } = reviewChat(preview, req.body.review);
+  const assertCurrent = () => {
+    if (authorizeChat(b) !== audience)
+      throw fail(
+        "Les droits de partage du dossier ont changé. Rouvrez l’aperçu.",
+        409,
+      );
+    checkConnectionAfterRequest(connection);
+    if (
+      research &&
+      credentialRevision("openlegi") !== researchDestination?.revision
+    )
+      throw fail(
+        "La connexion Openlegi a changé. Rouvrez l’aperçu avant l’envoi.",
+        409,
+      );
+  };
+  assertCurrent();
   const openlegi =
     research && openlegiConfigured ? await workspaceOpenlegi() : undefined;
   let onlineUnavailable = false;
@@ -534,11 +554,13 @@ app.post("/api/chat", async (req, res) => {
     ReturnType<NonNullable<typeof openlegi>["getTools"]>
   > = [];
   try {
+    assertCurrent();
     onlineTools = openlegi ? await openlegi.getTools() : [];
   } catch (error) {
     if (!localAvailable) throw error;
     onlineUnavailable = true;
   }
+  assertCurrent();
   const tools = [
     ...(research && localAvailable ? legiTools : []),
     ...onlineTools,
@@ -579,7 +601,7 @@ app.post("/api/chat", async (req, res) => {
     for (let step = 0; step < 7; step++) {
       if (res.destroyed) return;
       const { key, baseUrl } = await resolveConnection(connection);
-      authorizeChat(b);
+      assertCurrent();
       const turn = await generateTurn(
         b.provider,
         key,
@@ -590,8 +612,7 @@ app.post("/api/chat", async (req, res) => {
         baseUrl,
         connection.authMode,
       );
-      authorizeChat(b);
-      checkConnectionAfterRequest(connection);
+      assertCurrent();
       if (!turn.calls.length) {
         if (!turn.text)
           throw fail(
@@ -671,7 +692,7 @@ app.post("/api/chat", async (req, res) => {
           put("conversations", {
             id: conversationId,
             title: b.messages[0].content.slice(0, 90),
-            matterId: b.matterId,
+            matterId: previous?.matterId ?? b.matterId,
             task: b.task,
             workflow: b.workflow,
             legiIds: b.legiIds,
@@ -700,7 +721,11 @@ app.post("/api/chat", async (req, res) => {
       const results = [];
       for (const call of turn.calls) {
         if (res.destroyed) return;
-        authorizeChat(b);
+        assertCurrent();
+        if (!tools.some((tool) => tool.name === call.name))
+          throw fail(
+            "Le modèle a demandé un outil hors du périmètre approuvé.",
+          );
         send({
           type: "status",
           text: `Recherche ${call.name.endsWith("_legi_local") ? "LEGI local" : "Openlegi"} : ${call.name.replaceAll("_", " ")}…`,
@@ -719,11 +744,16 @@ app.post("/api/chat", async (req, res) => {
             }
           } else {
             if (!openlegi) throw fail("Aucune connexion Openlegi personnelle.");
-            text = await openlegi.callTool(call.name, call.arguments);
+            text = await openlegi.callTool(
+              call.name,
+              call.arguments,
+              assertCurrent,
+            );
             sourceText += "\n" + text;
           }
           toolNames.push(call.name);
         } catch {
+          assertCurrent();
           text =
             "Échec de la recherche. Source indisponible : ne pas inventer de référence.";
         }

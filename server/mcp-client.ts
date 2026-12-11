@@ -1,3 +1,10 @@
+import { z } from "zod";
+import {
+  approvedOpenlegiTools,
+  checkedOpenlegiArguments,
+} from "./openlegi-tools";
+import { fetchOpenlegi, openlegiNetworkAddress } from "./openlegi-endpoints";
+import { limitedResponse } from "./response-limits";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import {
   StreamableHTTPClientTransport,
@@ -9,6 +16,28 @@ import {
   McpError,
   type Tool,
 } from "@modelcontextprotocol/sdk/types.js";
+
+// The SDK's listTools() compiles every remote output schema before returning
+// its catalogue. This client only needs the names of synchronous read tools.
+const boundedList = z.custom<unknown[]>(
+  (value) => Array.isArray(value) && value.length <= 2048,
+);
+const catalogue = z.object({
+  tools: boundedList.pipe(
+    z.array(
+      z.object({
+        name: z.string().max(128),
+        execution: z.object({ taskSupport: z.string().optional() }).optional(),
+      }),
+    ),
+  ),
+});
+const toolResult = z.object({
+  isError: z.boolean().optional(),
+  content: boundedList
+    .pipe(z.array(z.object({ type: z.string(), text: z.string().optional() })))
+    .default([]),
+});
 
 type Connection = { client: Client; tools: Tool[]; expired: boolean };
 const unavailable = (message: string) =>
@@ -30,7 +59,7 @@ const closedConnection = (error: unknown) =>
 export function createMcpConnection(
   url: string | undefined,
   headers: Record<string, string> = {},
-  options: { connectTimeoutMs?: number } = {},
+  options: { connectTimeoutMs?: number; maxResponseBytes?: number } = {},
 ) {
   let disposed = false;
   const clients = new Set<Client>();
@@ -41,7 +70,7 @@ export function createMcpConnection(
       );
   };
   const endpoint = url ? new URL(url) : undefined;
-  const privateFetch: typeof fetch = (input, init) => {
+  const privateFetch: typeof fetch = async (input, init) => {
     assertActive();
     const target = new URL(
       input instanceof Request ? input.url : String(input),
@@ -50,7 +79,10 @@ export function createMcpConnection(
       throw unavailable(
         "Le serveur MCP a proposé une adresse externe non autorisée.",
       );
-    return fetch(input, { ...init, redirect: "error" });
+    return limitedResponse(
+      await fetchOpenlegi(input, { ...init, redirect: "error" }),
+      options.maxResponseBytes,
+    );
   };
   let connection: Connection | undefined;
   let pending: Promise<Connection> | undefined;
@@ -67,6 +99,7 @@ export function createMcpConnection(
 
   async function connect(): Promise<Connection> {
     assertActive();
+    if (endpoint) openlegiNetworkAddress(endpoint);
     if (connection) return connection;
     if (pending) return pending;
     if (!url)
@@ -110,7 +143,9 @@ export function createMcpConnection(
           const result = await Promise.race([
             (async () => {
               await next.connect(transport, { timeout: 15000 });
-              return next.listTools(undefined, { timeout: 15000 });
+              return next.request({ method: "tools/list" }, catalogue, {
+                timeout: 15000,
+              });
             })(),
             new Promise<never>((_, reject) => {
               deadline = setTimeout(
@@ -119,9 +154,9 @@ export function createMcpConnection(
               );
             }),
           ]);
-          current.tools = result.tools.filter((t) =>
-            /^(recherch|lister_|get_decision_|dernier_journal_officiel)/.test(
-              t.name,
+          current.tools = approvedOpenlegiTools(
+            result.tools.filter(
+              (tool) => tool.execution?.taskSupport !== "required",
             ),
           );
           assertActive();
@@ -145,17 +180,23 @@ export function createMcpConnection(
     }
   }
 
-  async function callTool(name: string, args: Record<string, unknown>) {
+  async function callTool(
+    name: string,
+    args: Record<string, unknown>,
+    beforeSend?: () => void,
+  ) {
     for (let attempt = 0; attempt < 2; attempt++) {
       const current = await connect();
       // Recheck the newly advertised tools after every reconnection.
       if (!current.tools.some((t) => t.name === name))
         throw new Error("Outil non autorisé.");
+      const validated = checkedOpenlegiArguments(name, args);
+      beforeSend?.();
       let result;
       try {
-        result = await current.client.callTool(
-          { name, arguments: args },
-          undefined,
+        result = await current.client.request(
+          { method: "tools/call", params: { name, arguments: validated } },
+          toolResult,
           { timeout: 45000 },
         );
       } catch (error) {
@@ -186,11 +227,16 @@ export function createMcpConnection(
         throw new Error(
           "La recherche Openlegi a échoué. Essayez d’autres termes ou vérifiez les filtres.",
         );
-      return ((result.content as { type: string; text?: string }[]) || [])
-        .filter((p) => p.type === "text")
-        .map((p) => p.text)
-        .join("\n")
-        .slice(0, 55000);
+      let text = "";
+      let first = true;
+      for (const part of result.content) {
+        if (part.type !== "text" || part.text === undefined) continue;
+        if (!first) text += "\n";
+        first = false;
+        text += part.text.slice(0, 55000 - text.length);
+        if (text.length === 55000) break;
+      }
+      return text;
     }
     throw unavailable("La recherche Openlegi est indisponible.");
   }

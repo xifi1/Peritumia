@@ -1,6 +1,7 @@
 import { useEffect, useRef, useId, type ReactNode } from "react";
 import { X, ArrowUpRight, SpinnerGap, FileText } from "@phosphor-icons/react";
 import ReactMarkdown from "react-markdown";
+import { markdownImageText } from "./markdown";
 import remarkGfm from "remark-gfm";
 import { splitPieceCitations } from "../shared/citations";
 import type { PieceReference } from "./types";
@@ -102,6 +103,7 @@ export function Markdown({
       <ReactMarkdown
         remarkPlugins={onCitation ? [remarkGfm, citationPlugin] : [remarkGfm]}
         components={{
+          img: markdownImageText,
           a: ({ node, ...props }) => {
             const match = props.href?.match(/^#peritumia-citation-(\d+)$/);
             const target = match && targets[Number(match[1])];

@@ -5,6 +5,7 @@ export async function mockOpenlegi() {
   const labels = new Map<string, string>();
   const held: (() => void)[] = [];
   let hold = false;
+  let holdCall = false;
   let initialized = 0;
   const server = createServer(async (req, res) => {
     const token = String(
@@ -65,19 +66,27 @@ export async function mockOpenlegi() {
         hold = false;
         held.push(send);
       } else send();
-    } else if (msg.method === "tools/call")
-      reply({
-        content: [
-          { type: "text", text: `Source simulée du ${labels.get(token)}` },
-        ],
-      });
-    else res.writeHead(404).end();
+    } else if (msg.method === "tools/call") {
+      const send = () =>
+        reply({
+          content: [
+            { type: "text", text: `Source simulée du ${labels.get(token)}` },
+          ],
+        });
+      if (holdCall) {
+        holdCall = false;
+        held.push(send);
+      } else send();
+    } else res.writeHead(404).end();
   });
   await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
   return {
     url: `http://127.0.0.1:${(server.address() as { port: number }).port}/mcp`,
     requests,
     labels,
+    holdNextCall() {
+      holdCall = true;
+    },
     holdNextList() {
       hold = true;
     },

@@ -537,12 +537,24 @@ export default function App({
         );
     });
     setMatterId(c.matterId);
-    setPieceIds(
+    const storedIds =
       c.pieceIds ??
-        state.pieces
-          .filter((p) => p.matterId === c.matterId && c.matterId)
-          .map((p) => p.id),
+      state.pieces
+        .filter((p) => p.matterId === c.matterId && c.matterId)
+        .map((p) => p.id);
+    const shared = state.matters.some(
+      (m) => m.id === c.matterId && m.visibility === "team",
     );
+    const allowedIds = shared
+      ? storedIds.filter((id) =>
+          state.pieces.some((p) => p.id === id && p.matterId === c.matterId),
+        )
+      : storedIds;
+    setPieceIds(allowedIds);
+    if (allowedIds.length < storedIds.length)
+      setNotice(
+        "Les pièces absentes de ce dossier partagé ont été retirées de la sélection pour le prochain envoi.",
+      );
     setTempPieces([]);
     navigate("assistant");
   }
@@ -670,6 +682,7 @@ export default function App({
               ? [usesChatGPT ? "Forfait ChatGPT" : "Clé API"]
               : []),
             model,
+            ...(preview.providerOrigin ? [preview.providerOrigin] : []),
           ].join(" · "),
           client: state.matters.find((m) => m.id === request.matterId)?.client,
           finish: (value) => {
@@ -989,6 +1002,9 @@ export default function App({
       await refreshStatus().catch(() => {});
     }
   }
+  const conversationShared = state.matters.some(
+    (m) => m.id === matterId && m.visibility === "team",
+  );
   const currentMatter = state.matters.find((m) => m.id === selectedMatter);
   const attached = [
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
@@ -2730,6 +2746,8 @@ export default function App({
                 onHistory={() => setHistoryDraft(draft)}
                 historyAvailable={state.drafts.some((d) => d.id === draft.id)}
                 draft={draft}
+                savedDraft={state.drafts.find((d) => d.id === draft.id)}
+                dirty={dirty}
                 temporaryWord={
                   temporaryWord.current?.draftId === draft.id
                     ? temporaryWord.current
@@ -3069,26 +3087,36 @@ export default function App({
               Sélectionnez les pièces à transmettre à votre fournisseur IA avec
               la demande.
             </p>
-            {state.pieces.map((p) => (
-              <label className="piece-checkbox" key={p.id}>
-                <input
-                  type="checkbox"
-                  checked={pieceIds.includes(p.id)}
-                  onChange={(e) =>
-                    setPieceIds((prev) =>
-                      e.target.checked
-                        ? [...prev, p.id]
-                        : prev.filter((id) => id !== p.id),
-                    )
-                  }
-                />
-                <FileText size={18} />
-                <span>
-                  {p.name}
-                  <small>{p.pages.length} page(s)</small>
-                </span>
-              </label>
-            ))}
+            {conversationShared && (
+              <p>
+                Cette conversation partagée peut utiliser les pièces de son
+                dossier.
+              </p>
+            )}
+            {state.pieces
+              .filter(
+                (piece) => !conversationShared || piece.matterId === matterId,
+              )
+              .map((p) => (
+                <label className="piece-checkbox" key={p.id}>
+                  <input
+                    type="checkbox"
+                    checked={pieceIds.includes(p.id)}
+                    onChange={(e) =>
+                      setPieceIds((prev) =>
+                        e.target.checked
+                          ? [...prev, p.id]
+                          : prev.filter((id) => id !== p.id),
+                      )
+                    }
+                  />
+                  <FileText size={18} />
+                  <span>
+                    {p.name}
+                    <small>{p.pages.length} page(s)</small>
+                  </span>
+                </label>
+              ))}
             {tempPieces.map((p) => (
               <div className="piece-checkbox" key={p.id}>
                 <Check size={18} />

@@ -6,7 +6,7 @@ Audit du stockage SQLite, des routes d’authentification, des comptes et cabine
 
 **Il n’y a pas de politique RLS native dans cette base SQLite.** L’isolation est assurée par le serveur applicatif. Le navigateur n’accède pas directement à SQLite. Le contexte authentifié (`server/access.ts`) contient l’utilisateur, l’espace actif et le rôle ; il est transmis via AsyncLocalStorage et revérifié à chaque opération de stockage. Un rôle inconnu ou un contexte expiré/révoqué entraîne un refus.
 
-Les requêtes de lecture, d’historique et de suppression sont bornées par `workspace_id`. Les mises à jour conservent l’espace et le propriétaire existants. Les contrôles de relations vérifient l’accès au dossier/document parent. Le contrôle global d’existence d’un UUID ne renvoie qu’un booléen interne : il empêche de présenter un document étranger comme un nouveau brouillon temporaire.
+Les requêtes de lecture, d’historique et de suppression sont bornées par `workspace_id`. Les mises à jour conservent l’espace et le propriétaire existants. Pour les anciennes versions Word, le serveur vérifie aussi l’accès au dossier d’origine ou la décision explicite de partager cet historique. La copie d’une version enregistrée commence son propre historique sans reprendre ses relectures, visas et points de négociation. Les contrôles de relations vérifient l’accès au dossier/document parent. Le contrôle global d’existence d’un UUID ne renvoie qu’un booléen interne : il empêche de présenter un document étranger comme un nouveau brouillon temporaire.
 
 ## Matrice appliquée
 
@@ -14,7 +14,7 @@ Les requêtes de lecture, d’historique et de suppression sont bornées par `wo
 | --- | --- | --- | --- | --- |
 | Dossier privé ou travail sans dossier | Son propriétaire | Son propriétaire seulement | Son propriétaire seulement | Son propriétaire seulement, en lecture |
 | Dossier partagé, pièces, conversations, documents | Sans partage avec d’autres comptes | Lecture et modification | Lecture et modification | Lecture et export |
-| Versions / DOCX natif | Droits du document parent | Droits du document parent | Droits du document parent | Lecture et export, aucune restauration |
+| Versions / DOCX natif | Droits du document et de la version | Droits du document et de la version | Droits du document et de la version | Lecture et export des versions autorisées, aucune restauration |
 | Gérer les clés IA / Openlegi | Ses propres accès | Accès du cabinet | Refus | Refus |
 | Utiliser les accès du cabinet | Aucun repli vers un cabinet | Autorisé | Autorisé | Recherches en lecture ; aucune écriture persistante |
 | Invitations et rôles | Créer un cabinet pour inviter | Autorisé, dernier administrateur protégé | Refus | Refus |

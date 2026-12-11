@@ -26,7 +26,7 @@ import {
   TableCell,
   WidthType,
 } from "docx";
-import mammoth from "mammoth";
+import { convertWordDocument } from "./documents";
 import {
   dataDir,
   recordExists,
@@ -87,17 +87,21 @@ type OfficeSession = {
   capability: string;
   buffer: Buffer;
   expires: number;
+  absoluteExpiry: number;
   temporary: boolean;
   revision: number;
   closed: boolean;
 };
+const idleLifetime = 4 * 3600000;
+const absoluteLifetime = 12 * 3600000;
+const finalCallbackWindow = 30000;
 const sessions = new Map<string, OfficeSession>();
 const latest = new Map<string, string>();
 const epochs = new Map<string, number>();
 const creating = new Map<string, Promise<OfficeSession>>();
 setInterval(() => {
   for (const [id, s] of sessions)
-    if (s.expires < Date.now()) {
+    if (s.expires <= Date.now()) {
       sessions.delete(id);
       if (latest.get(s.mapKey) === id) latest.delete(s.mapKey);
     }
@@ -114,14 +118,19 @@ function configured() {
 }
 function session(id: string) {
   const s = sessions.get(id);
-  if (!s || s.expires < Date.now())
+  if (!s || s.expires <= Date.now())
     throw failure("La session Euro-Office a expiré. Rouvrez le document.", 410);
   if (!s.access.validate()) {
     sessions.delete(id);
+    if (latest.get(s.mapKey) === id) latest.delete(s.mapKey);
     throw failure("Vos droits sur cette session ont changé.", 410);
   }
-  s.expires = Date.now() + 4 * 3600000;
   return s;
+}
+
+function renew(s: OfficeSession) {
+  if (!s.closed)
+    s.expires = Math.min(Date.now() + idleLifetime, s.absoluteExpiry);
 }
 
 function ownedSession(id: string, write = false) {
@@ -135,6 +144,11 @@ function ownedSession(id: string, write = false) {
   if (write && s.readOnly) throw failure("Document en lecture seule.", 403);
   if (!s.temporary && !get("drafts", s.draftId))
     throw failure("Document introuvable.", 404);
+  if (s.closed || latest.get(s.mapKey) !== id)
+    throw failure(
+      "La session Euro-Office est fermée. Rouvrez le document.",
+      410,
+    );
   return s;
 }
 // A block-level content control exposes its paragraphs and revision tag to the Office plugin.
@@ -298,7 +312,12 @@ async function download(
     throw failure("Le document reçu est invalide.");
   return buffer;
 }
-async function persist(s: OfficeSession, draft: Draft, buffer: Buffer) {
+async function persist(
+  s: OfficeSession,
+  draft: Draft,
+  buffer: Buffer,
+  signedCallback = false,
+) {
   currentAccess(true);
   if (s.readOnly || !s.access.validate())
     throw failure("Enregistrement non autorisé.", 403);
@@ -307,8 +326,12 @@ async function persist(s: OfficeSession, draft: Draft, buffer: Buffer) {
     throw failure("Dossier introuvable.", 404);
   if (!s.temporary && !get("drafts", s.draftId))
     throw failure("Ce document a été supprimé.", 410);
-  const { value: html } = await mammoth.convertToHtml({ buffer });
-  if (sessions.get(s.id) !== s || latest.get(s.mapKey) !== s.id)
+  const html = await convertWordDocument(buffer, true);
+  if (
+    session(s.id) !== s ||
+    latest.get(s.mapKey) !== s.id ||
+    (s.closed && !signedCallback)
+  )
     throw failure("Cette session a été remplacée. Rouvrez le document.", 410);
   currentAccess(true);
   if (draftVersions(s.draftId)[0]?.id !== s.head)
@@ -380,7 +403,7 @@ officeApi.post("/sessions", async (req, res) => {
     !s ||
     !s.access.validate() ||
     s.closed ||
-    s.expires < Date.now() ||
+    s.expires <= Date.now() ||
     s.head !== draftVersions(draft.id)[0]?.id
   ) {
     let pending = creating.get(mapKey);
@@ -416,7 +439,8 @@ officeApi.post("/sessions", async (req, res) => {
           key: randomUUID(),
           capability: randomBytes(32).toString("hex"),
           buffer,
-          expires: Date.now() + 4 * 3600000,
+          expires: Date.now() + idleLifetime,
+          absoluteExpiry: Date.now() + absoluteLifetime,
           temporary: !stored,
           revision: 0,
           closed: false,
@@ -433,7 +457,7 @@ officeApi.post("/sessions", async (req, res) => {
       if (creating.get(mapKey) === pending) creating.delete(mapKey);
     }
   }
-  ownedSession(s.id);
+  renew(ownedSession(s.id));
   const path = `/office-bridge/${s.id}/${s.capability}`;
   const config = {
     documentType: "word",
@@ -497,6 +521,7 @@ officeApi.post("/sessions/:id/save", async (req, res) => {
     .object({ draft: draftSchema, url: z.string().url() })
     .parse(req.body);
   const saved = await persist(s, b.draft, await download(s, b.url));
+  renew(s);
   res.json(saved);
 });
 officeApi.post("/sessions/:id/export", async (req, res) => {
@@ -505,7 +530,7 @@ officeApi.post("/sessions/:id/export", async (req, res) => {
     .object({ url: z.string().url(), format: z.enum(["docx", "pdf"]) })
     .parse(req.body);
   const buffer = await download(s, b.url, b.format);
-  ownedSession(String(req.params.id));
+  renew(ownedSession(String(req.params.id)));
   res
     .type(
       b.format === "pdf"
@@ -516,6 +541,7 @@ officeApi.post("/sessions/:id/export", async (req, res) => {
 });
 officeApi.get("/sessions/:id/state", (req, res) => {
   const s = ownedSession(String(req.params.id));
+  renew(s);
   res.json({
     revision: s.revision,
     draft: s.temporary ? null : get("drafts", s.draftId),
@@ -607,10 +633,18 @@ officeApi.post("/drafts/:id/versions/:versionId/restore", (req, res) => {
 
 // Capability-protected endpoints accessible to the document server, before the main local-only API guard.
 export const officeBridge = express.Router();
+function checkBridgeAccess(s: OfficeSession) {
+  if (session(s.id) !== s || (!s.temporary && !get("drafts", s.draftId)))
+    throw failure("Session ou document indisponible.", 410);
+}
+
 officeBridge.use("/:id/:capability", (req, res, next) => {
   try {
     const s = session(String(req.params.id));
     if (s.capability !== req.params.capability) return void res.sendStatus(403);
+    const callback = req.method === "POST" && req.path === "/callback";
+    if ((s.closed || latest.get(s.mapKey) !== s.id) && !callback)
+      return void res.sendStatus(410);
     res.locals.officeSession = s;
     res.setHeader("Cache-Control", "no-store");
     res.setHeader("Referrer-Policy", "no-referrer");
@@ -625,6 +659,28 @@ officeBridge.use("/:id/:capability", (req, res, next) => {
     res.sendStatus(410);
   }
 });
+// A matched and successful read is activity. The bridge prefix also handles
+// unmatched URLs, so its authorization middleware must never renew a lease.
+officeBridge.get(
+  ["document.docx", "config.json", "index.html", "plugin.js", "sdk.js"].map(
+    (file) => "/:id/:capability/" + file,
+  ),
+  (_req, res, next) => {
+    const s: OfficeSession = res.locals.officeSession;
+    res.once("finish", () => {
+      if (res.statusCode < 200 || res.statusCode >= 300) return;
+      try {
+        runWithAccess(s.access, () => {
+          checkBridgeAccess(s);
+          if (latest.get(s.mapKey) === s.id) renew(s);
+        });
+      } catch {
+        /* The lease or the account may have expired while serving the file. */
+      }
+    });
+    next();
+  },
+);
 officeBridge.get("/:id/:capability/document.docx", (_req, res) =>
   res
     .type(
@@ -646,22 +702,42 @@ officeBridge.post(
       const data = decoded.payload || decoded;
       if (data.key !== s.key || typeof data.status !== "number")
         return void res.status(403).json({ error: 1 });
-      if ([2, 6].includes(data.status)) {
+      // Body parsing and JWT verification occur after admission to the bridge.
+      checkBridgeAccess(s);
+      const terminal = data.status === 2 || data.status === 4;
+      if (s.closed && terminal) return void res.json({ error: 0 });
+      if (latest.get(s.mapKey) !== s.id || (s.closed && data.status !== 6))
+        return void res.status(410).json({ error: 1 });
+      if (terminal) {
+        s.closed = true;
+        s.expires = Math.min(s.expires, Date.now() + finalCallbackWindow);
+        // The final close is acknowledged but never persists an implicit save.
+        // A signed force-save already in flight can finish during this window.
+        return void res.json({ error: 0 });
+      }
+      if (data.status === 6) {
         currentAccess(true);
         if (s.readOnly) throw failure("Document en lecture seule.", 403);
         const buffer = await download(s, data.url);
+        checkBridgeAccess(s);
+        if (latest.get(s.mapKey) !== s.id)
+          return void res.status(410).json({ error: 1 });
         currentAccess(true);
-        // Closing an editor only updates its in-memory snapshot. Native Save (type 1) explicitly persists existing drafts.
-        s.buffer = buffer;
-        if (data.status === 6 && data.forcesavetype === 1 && !s.temporary) {
+        if (data.forcesavetype === 1 && !s.temporary) {
           const draft = get<Draft>("drafts", s.draftId);
-          if (draft) await persist(s, draft, buffer);
-        }
+          if (!draft) throw failure("Document introuvable.", 410);
+          await persist(s, draft, buffer, true);
+        } else s.buffer = buffer;
       }
-      if ([2, 4].includes(data.status)) s.closed = true;
+      if (data.status === 1 || data.status === 6) renew(s);
       res.json({ error: 0 });
-    } catch {
-      res.status(400).json({ error: 1 });
+    } catch (error) {
+      const status = (error as { status?: number })?.status;
+      res
+        .status(
+          status === 410 ? 410 : status === 401 || status === 403 ? 403 : 400,
+        )
+        .json({ error: 1 });
     }
   },
 );
@@ -705,3 +781,4 @@ officeBridge.get("/:id/:capability/plugin.js", (_req, res) =>
 officeBridge.get("/:id/:capability/sdk.js", (_req, res) =>
   res.sendFile(resolve("server/vendor/office-plugins.js")),
 );
+officeBridge.use((_req, res) => res.sendStatus(404));

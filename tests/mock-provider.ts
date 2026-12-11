@@ -157,19 +157,28 @@ globalThis.fetch = async (input, init) => {
       });
     }
     if (body.model === "workflow-test") {
-      assert.match(body.instructions, /PARCOURS MÉTIER : Note juridique/);
-      assert.match(body.instructions, /Fiche \(JSON\)/);
-      assert.match(
+      const context = body.input[0];
+      assert.equal(context.role, "user");
+      const data = JSON.parse(context.content);
+      const workflow = data.documents_et_contexte.find(
+        (item: { rubrique: string }) =>
+          item.rubrique.startsWith("Fiche du modèle"),
+      ).contenu;
+      assert.doesNotMatch(
         body.instructions,
-        body.input.length > 1 ? /ÉTAPE PRODUCTION/ : /ÉTAPE PRÉPARATION/,
+        /PARCOURS MÉTIER|Faits de test|FICHE TEMPORAIRE/,
+      );
+      assert.match(workflow, /PARCOURS MÉTIER : Note juridique/);
+      assert.match(workflow, /Fiche \(JSON\)/);
+      assert.match(
+        workflow,
+        body.input.length > 2 ? /ÉTAPE PRODUCTION/ : /ÉTAPE PRÉPARATION/,
       );
       assert.ok(
-        body.instructions.includes(
-          body.input.length > 1
-            ? "Faits de test conservés"
-            : body.input[0].content === "SECRET TEMPORAIRE"
-              ? "FICHE TEMPORAIRE"
-              : "Faits de test conservés",
+        workflow.includes(
+          body.input.at(-1).content === "SECRET TEMPORAIRE"
+            ? "FICHE TEMPORAIRE"
+            : "Faits de test conservés",
         ),
       );
     }

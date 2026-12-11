@@ -3,6 +3,7 @@ import type { Provider } from "../src/types";
 import { customProvider, type OpenAIAuthMode } from "../shared/providers";
 import { validateProviderUrl } from "./provider-endpoints";
 import { chatGPTPlanError, readChatGPTPlanStream } from "./chatgpt-plan";
+import { limitedResponse, UpstreamResponseTooLarge } from "./response-limits";
 export type ToolDef = { name: string; description?: string; inputSchema: any };
 export type Turn = {
   text: string;
@@ -10,7 +11,7 @@ export type Turn = {
   raw: any;
   truncated: boolean;
 };
-const bases: Partial<Record<Provider, string>> = {
+export const providerBases: Partial<Record<Provider, string>> = {
   openai: "https://api.openai.com/v1",
   anthropic: "https://api.anthropic.com/v1",
   mistral: "https://api.mistral.ai/v1",
@@ -27,7 +28,7 @@ export async function providerRequest(
     throw new Error("La connexion ChatGPT est réservée à OpenAI.");
   const base = customProvider(provider)
     ? validateProviderUrl(provider, baseUrl || "")
-    : bases[provider];
+    : providerBases[provider];
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
   };
@@ -53,9 +54,12 @@ export async function providerRequest(
   }
   if (!response.ok) {
     if (authMode === "oauth") {
-      const problem = await response.json().catch(() => undefined);
+      const problem = await limitedResponse(response)
+        .json()
+        .catch(() => undefined);
       throw chatGPTPlanError(problem?.error?.code, response.status);
     }
+    await response.body?.cancel().catch(() => {});
     const messages: Record<number, string> = {
       401: "Clé API invalide.",
       403: "Ce compte n’a pas accès au modèle demandé.",
@@ -71,8 +75,9 @@ export async function providerRequest(
   if (authMode === "oauth" && path === "/responses")
     return readChatGPTPlanStream(response);
   try {
-    return await response.json();
-  } catch {
+    return await limitedResponse(response).json();
+  } catch (error) {
+    if (error instanceof UpstreamResponseTooLarge) throw error;
     if (authMode === "oauth")
       throw new Error(
         "ChatGPT n’a pas renvoyé un catalogue de modèles lisible.",

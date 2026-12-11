@@ -1,4 +1,9 @@
-import { randomBytes, createCipheriv, createDecipheriv } from "node:crypto";
+import {
+  createHash,
+  randomBytes,
+  createCipheriv,
+  createDecipheriv,
+} from "node:crypto";
 import { readFileSync, writeFileSync, chmodSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { db, dataDir } from "./store";
@@ -7,6 +12,7 @@ import { createPersonalOpenlegi } from "./mcp";
 import { parseOpenlegiConfig, type OpenlegiConfig } from "../shared/openlegi";
 import type { Provider } from "../src/types";
 import { customProvider, type ProviderConnection } from "../shared/providers";
+import { openlegiNetworkAddress } from "./openlegi-endpoints";
 import { validateProviderUrl } from "./provider-endpoints";
 db.exec(
   "CREATE TABLE IF NOT EXISTS credentials (workspace_id TEXT NOT NULL, kind TEXT NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(workspace_id,kind))",
@@ -56,6 +62,20 @@ function readSealed(workspace: string, kind: string) {
     .prepare("SELECT sealed FROM credentials WHERE workspace_id=? AND kind=?")
     .get(workspace, kind);
   return row ? String(row.sealed) : undefined;
+}
+// A fresh authenticated ciphertext is written on every configuration change.
+// Its fingerprint works across restarts without exposing credentials or URLs.
+export function credentialRevision(kind: Provider | "openlegi") {
+  const sealed = readSealed(currentAccess().workspaceId, kind);
+  return sealed ? createHash("sha256").update(sealed).digest("hex") : undefined;
+}
+export function openlegiReviewDestination() {
+  const config = read<OpenlegiConfig>(currentAccess().workspaceId, "openlegi");
+  if (!config) return undefined;
+  return {
+    origin: new URL(config.url).origin,
+    revision: credentialRevision("openlegi"),
+  };
 }
 function read<T>(workspace: string, kind: string): T | undefined {
   const sealed = readSealed(workspace, kind);
@@ -178,6 +198,7 @@ export async function workspaceOpenlegi() {
   const access = currentAccess();
   const config = read<OpenlegiConfig>(access.workspaceId, "openlegi");
   if (!config) return undefined;
+  openlegiNetworkAddress(new URL(config.url));
   const value = entry(access.workspaceId);
   if (!value.controller.current()) {
     value.loading ??= value.controller.configure(config).finally(() => {

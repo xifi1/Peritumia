@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
-import { db, get, draftVersions } from "./store";
+import { canReadDraftVersion, db, get } from "./store";
 import type { Draft, Piece } from "../src/types";
 import {
   checkTypes,
@@ -76,10 +76,16 @@ function verifySource(id: string, src: NoteSource) {
   } else {
     if (
       get<Draft>("drafts", src.draftId)?.matterId !== id ||
-      !draftVersions(src.draftId).some((v) => v.id === src.versionId)
+      !canReadDraftVersion(src.draftId, src.versionId)
     )
       throw fail("Version introuvable dans ce dossier.", 404);
   }
+}
+function canReadNote(source: NoteSource | null) {
+  return (
+    source?.kind !== "version" ||
+    canReadDraftVersion(source.draftId, source.versionId)
+  );
 }
 export function matterNotes(id: string): MatterNote[] {
   requireMatter(id);
@@ -92,7 +98,8 @@ export function matterNotes(id: string): MatterNote[] {
       ...JSON.parse(String(row.content)),
       id: row.id,
       revision: row.revision,
-    }));
+    }))
+    .filter((note) => canReadNote(note.source));
 }
 export function saveMatterNote(matterId: string, body: unknown): MatterNote {
   const { id, expected, content } = input.parse(body);
@@ -106,6 +113,8 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
       .get(matterId, id);
     const encoded = JSON.stringify(content);
     const revision = Number(row?.revision ?? 0);
+    if (row && !canReadNote(JSON.parse(String(row.content)).source))
+      throw fail("Note introuvable.", 404);
     if (
       row?.content === encoded &&
       (expected === revision || expected + 1 === revision)
@@ -121,7 +130,7 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
         "Cet élément a changé. Rouvrez-le pour consulter la dernière version.",
         409,
       );
-    // An existing link can survive the removal of its source. Newly supplied links must resolve.
+    // Piece excerpts can outlive their source. A version note keeps the version's audience.
     if (
       content.source &&
       (!row ||

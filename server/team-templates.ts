@@ -2,7 +2,7 @@ import { z } from "zod";
 import { createHash } from "node:crypto";
 import { db } from "./store";
 import { currentAccess, requireAdmin } from "./access";
-import { inspectWordTemplate } from "./word-template-file";
+import { inspectUploadedTemplate } from "./documents";
 import {
   findWorkflow,
   invalidWordCharacter,
@@ -58,7 +58,11 @@ export function getTemplateWordFile(id: string): Buffer | undefined {
 }
 
 export const maxTemplateBytes = 10 * 1024 * 1024;
-export async function inspectTemplateUpload(name: string, buffer: Buffer) {
+export async function inspectTemplateUpload(
+  name: string,
+  buffer: Buffer,
+  signal?: AbortSignal,
+) {
   requireAdmin();
   if (
     !/\.(docx|dotx)$/i.test(name) ||
@@ -70,7 +74,8 @@ export async function inspectTemplateUpload(name: string, buffer: Buffer) {
     );
   if (buffer.length > maxTemplateBytes)
     throw new Error("Le modèle Word dépasse 10 Mo.");
-  const inspected = await inspectWordTemplate(buffer);
+  const inspected = await inspectUploadedTemplate(buffer, signal);
+  signal?.throwIfAborted();
   requireAdmin();
   if (
     inspected.fields.length > 15 ||

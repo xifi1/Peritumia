@@ -11,6 +11,7 @@ type Mode =
   | "rpc"
   | "auth"
   | "validation"
+  | "bounded"
   | "tool-error"
   | "removed";
 async function fixture(
@@ -19,6 +20,7 @@ async function fixture(
     connection: ReturnType<typeof createMcpConnection>;
     counts: { initializes: number; calls: number; freshCalls: number };
   }) => Promise<void>,
+  maxResponseBytes?: number,
 ) {
   const counts = { initializes: 0, calls: 0, freshCalls: 0 };
   const initialHeaders: (string | string[] | undefined)[] = [];
@@ -72,6 +74,12 @@ async function fixture(
             message: mode === "auth" ? "Session not found" : "Invalid filter",
           },
         });
+      } else if (mode === "bounded") {
+        result({
+          content: [
+            { type: "text", text: "une ligne de catalogue ".repeat(35) },
+          ],
+        });
       } else if (mode === "tool-error") {
         result({
           isError: true,
@@ -106,6 +114,7 @@ async function fixture(
   const connection = createMcpConnection(
     `http://127.0.0.1:${address.port}/mcp`,
     { Authorization: "Bearer test-only" },
+    { maxResponseBytes },
   );
   try {
     await run({ connection, counts });
@@ -167,7 +176,7 @@ test("Openlegi : recherches simultanées, une seule reconnexion, fermeture obsol
 test("Openlegi : deux expirations HTTP 404, arrêt sans boucle ni erreur technique exposée", async () => {
   await fixture("always", async ({ connection, counts }) => {
     await assert.rejects(
-      connection.callTool("rechercher_code", {}),
+      connection.callTool("rechercher_code", { search: "preuve" }),
       /indisponible après reconnexion/,
     );
     assert.equal(counts.initializes, 2);
@@ -180,7 +189,7 @@ test("Openlegi : pas de nouvelle tentative pour authentification, filtre invalid
   for (const mode of ["auth", "validation", "tool-error"] as const)
     await fixture(mode, async ({ connection, counts }) => {
       await assert.rejects(
-        connection.callTool("rechercher_code", {}),
+        connection.callTool("rechercher_code", { search: "preuve" }),
         /Openlegi/,
       );
       assert.equal(counts.initializes, 1);
@@ -190,7 +199,7 @@ test("Openlegi : pas de nouvelle tentative pour authentification, filtre invalid
 test("Openlegi : autorisations des outils revérifiées après reconnexion", async () => {
   await fixture("removed", async ({ connection, counts }) => {
     await assert.rejects(
-      connection.callTool("rechercher_code", {}),
+      connection.callTool("rechercher_code", { search: "preuve" }),
       /Outil non autorisé/,
     );
     assert.equal(counts.initializes, 2);
@@ -248,7 +257,7 @@ test("Openlegi SSE : en-têtes personnels transmis sur le flux et les messages",
   try {
     assert.equal((await client.getTools()).length, 1);
     assert.equal(
-      await client.callTool("rechercher_code", {}),
+      await client.callTool("rechercher_code", { search: "preuve" }),
       "Résultat SSE personnel",
     );
     assert.ok(seen.length >= 5);
@@ -286,4 +295,19 @@ test("Openlegi : un flux SSE sans endpoint expire au lieu de bloquer l’import"
     server.closeAllConnections();
     await new Promise<void>((resolve) => server.close(() => resolve()));
   }
+});
+
+test("Openlegi borne la réponse de l’outil avant que le SDK interprète le JSON", async () => {
+  await fixture(
+    "bounded",
+    async ({ connection, counts }) => {
+      assert.equal((await connection.getTools()).length, 1);
+      await assert.rejects(
+        connection.callTool("rechercher_code", { search: "preuve" }),
+        /indisponible/,
+      );
+      assert.equal(counts.calls, 1);
+    },
+    512,
+  );
 });

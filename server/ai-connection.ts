@@ -1,4 +1,4 @@
-import { getProviderConnection } from "./credentials";
+import { credentialRevision, getProviderConnection } from "./credentials";
 import { currentAccess } from "./access";
 import { getOpenaiOAuthToken, openaiOAuthAccountId } from "./openai-oauth";
 import type {
@@ -8,7 +8,12 @@ import type {
 } from "../shared/providers";
 
 type SelectedConnection =
-  | { authMode: "apiKey"; connection: ProviderConnection }
+  | {
+      authMode: "apiKey";
+      provider: Provider;
+      revision: string;
+      connection: ProviderConnection;
+    }
   | { authMode: "oauth"; accountId: string };
 
 export function selectConnection(
@@ -26,13 +31,23 @@ export function selectConnection(
     return accountId ? { authMode: "oauth", accountId } : undefined;
   }
   const connection = getProviderConnection(provider);
-  return connection ? { authMode: "apiKey", connection } : undefined;
+  return connection
+    ? {
+        authMode: "apiKey",
+        provider,
+        revision: credentialRevision(provider)!,
+        connection,
+      }
+    : undefined;
 }
 
 export async function resolveConnection(
   selected: SelectedConnection,
 ): Promise<ProviderConnection> {
-  if (selected.authMode === "apiKey") return selected.connection;
+  if (selected.authMode === "apiKey") {
+    checkConnectionAfterRequest(selected);
+    return selected.connection;
+  }
   return { key: await getOpenaiOAuthToken(selected.accountId) };
 }
 
@@ -41,6 +56,14 @@ const accountChanged = () =>
     status: 409,
   });
 export function checkConnectionAfterRequest(selected: SelectedConnection) {
+  if (
+    selected.authMode === "apiKey" &&
+    credentialRevision(selected.provider) !== selected.revision
+  )
+    throw Object.assign(
+      new Error("La connexion IA a changé. Rouvrez l’aperçu avant l’envoi."),
+      { status: 409 },
+    );
   if (
     selected.authMode === "oauth" &&
     openaiOAuthAccountId() !== selected.accountId

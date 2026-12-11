@@ -11,9 +11,10 @@ import {
 } from "../shared/client-deposits";
 import type { Piece } from "../src/types";
 import { currentAccess } from "./access";
+import { documentRequestSignal, uploadAdmission } from "./document-upload";
+import { documentError } from "./document-zip";
 import "./client-followup";
-import { extractDocument } from "./documents";
-import { validateDepositedWord } from "./word-template-file";
+import { extractDocument, checkDepositWord } from "./documents";
 import { attachOriginal } from "./matter-delivery";
 import { db, get, saveImportedPiece } from "./store";
 
@@ -204,7 +205,9 @@ export async function receiveDeposit(
   filename: string,
   bytes: Buffer,
   round = "",
+  signal?: AbortSignal,
 ) {
+  signal?.throwIfAborted();
   z.uuid().parse(attempt);
   const name = filename.split(/[\\/]/).at(-1)?.normalize("NFC").trim() || "";
   if (!name || name.length > 240 || /[\u0000-\u001f\u007f]/.test(name))
@@ -214,13 +217,16 @@ export async function receiveDeposit(
   checkFile(name, bytes);
   if (/\.docx$/i.test(name)) {
     try {
-      await validateDepositedWord(bytes);
-    } catch {
+      await checkDepositWord(bytes, signal);
+    } catch (error) {
+      const status = (error as { status?: number })?.status;
+      if (status === 408 || status === 429) throw error;
       throw fail(
         "Ce document Word est illisible, trop volumineux une fois décompressé ou contient un format non pris en charge.",
       );
     }
   }
+  signal?.throwIfAborted();
   return transaction(() => {
     const row = uploadSlot(token, id);
     if (
@@ -284,24 +290,76 @@ export function requestDepositCopy(
     ).run(message, id);
   });
 }
+type Acceptance = {
+  work: Promise<void>;
+  controller: AbortController;
+  callers: number;
+};
+const accepting = new Map<string, Acceptance>();
 export async function acceptDeposit(
   matterId: string,
   id: string,
   receipt: string,
+  signal?: AbortSignal,
 ) {
   const row = reviewItem(matterId, id, receipt, true);
   if (row.state === "accepted") return;
   if (row.state !== "pending") throw conflict();
+  signal?.throwIfAborted();
+  const key = JSON.stringify([matterId, id, receipt]);
+  let entry = accepting.get(key);
+  if (!entry) {
+    if (accepting.size >= 4)
+      throw documentError(
+        "Plusieurs réceptions sont en cours. Réessayez dans un instant.",
+        429,
+      );
+    const controller = new AbortController();
+    const work = finishAcceptance(
+      matterId,
+      id,
+      receipt,
+      controller.signal,
+    ).finally(() => accepting.delete(key));
+    entry = { work, controller, callers: 0 };
+    accepting.set(key, entry);
+  }
+  const shared = entry;
+  shared.callers++;
+  let released = false;
+  const release = () => {
+    if (released) return;
+    released = true;
+    if (!--shared.callers) shared.controller.abort();
+  };
+  signal?.addEventListener("abort", release, { once: true });
+  try {
+    await shared.work;
+    signal?.throwIfAborted();
+    reviewItem(matterId, id, receipt, true);
+  } finally {
+    signal?.removeEventListener("abort", release);
+    release();
+  }
+}
+async function finishAcceptance(
+  matterId: string,
+  id: string,
+  receipt: string,
+  signal: AbortSignal,
+) {
   const file = reviewFile(matterId, id, receipt);
   const hash = digest(file.bytes);
   let pages: Piece["pages"] = [];
   if (/\.(pdf|docx|txt)$/i.test(file.name)) {
     try {
-      pages = await extractDocument(file.bytes, file.name);
-    } catch {
+      pages = await extractDocument(file.bytes, file.name, [], signal);
+    } catch (error) {
+      if ((error as { status?: number })?.status) throw error;
       /* The original is available even when text extraction is unavailable. */
     }
   }
+  signal.throwIfAborted();
   transaction(() => {
     const current = reviewItem(matterId, id, receipt, true);
     if (current.state === "accepted") return;
@@ -343,7 +401,7 @@ const upload = multer({
   storage: multer.memoryStorage(),
   limits: { fileSize: depositMaxBytes, files: 1, fields: 0, parts: 2 },
 }).single("file");
-let activeUploads = 0;
+const admitDepositUpload = uploadAdmission(4);
 publicClientDepositApi.post("/:id", (req, res, next) => {
   const token = tokenOf(req.get("Authorization"));
   const attempt = z.uuid().parse(req.get("X-Deposit-Receipt"));
@@ -360,38 +418,35 @@ publicClientDepositApi.post("/:id", (req, res, next) => {
     attempt === round
   )
     throw conflict();
-  if (activeUploads >= 4)
-    throw fail(
-      "Plusieurs dépôts sont en cours. Réessayez dans un instant.",
-      429,
-    );
-  activeUploads++;
-  upload(req, res, async (err) => {
-    try {
-      if (err)
-        throw fail(
-          err.code === "LIMIT_FILE_SIZE"
-            ? "Le fichier dépasse 20 Mo."
-            : "Envoyez un seul fichier à la fois.",
-          413,
+  admitDepositUpload(req, res, (admissionError) => {
+    if (admissionError) return next(admissionError);
+    upload(req, res, async (err) => {
+      try {
+        if (err)
+          throw fail(
+            err.code === "LIMIT_FILE_SIZE"
+              ? "Le fichier dépasse 20 Mo."
+              : "Envoyez un seul fichier à la fois.",
+            413,
+          );
+        if (!req.file) throw fail("Choisissez un fichier.");
+        await receiveDeposit(
+          token,
+          String(req.params.id),
+          attempt,
+          Buffer.from(req.file.originalname, "latin1").toString("utf8"),
+          req.file.buffer,
+          round,
+          documentRequestSignal(res),
         );
-      if (!req.file) throw fail("Choisissez un fichier.");
-      await receiveDeposit(
-        token,
-        String(req.params.id),
-        attempt,
-        Buffer.from(req.file.originalname, "latin1").toString("utf8"),
-        req.file.buffer,
-        round,
-      );
-      res.json(depositPortal(token));
-    } catch (error) {
-      next(error);
-    } finally {
-      activeUploads--;
-    }
+        res.json(depositPortal(token));
+      } catch (error) {
+        next(error);
+      }
+    });
   });
 });
+const trackAcceptance = uploadAdmission(8);
 export const clientDepositApi = Router();
 clientDepositApi.get("/:matter/client/deposits", (req, res) =>
   res.json(cabinetDeposits(req.params.matter)),
@@ -412,8 +467,14 @@ clientDepositApi.get(
 );
 clientDepositApi.post(
   "/:matter/client/submissions/:id/:receipt/accept",
+  trackAcceptance,
   async (req, res) => {
-    await acceptDeposit(req.params.matter, req.params.id, req.params.receipt);
+    await acceptDeposit(
+      String(req.params.matter),
+      String(req.params.id),
+      String(req.params.receipt),
+      documentRequestSignal(res),
+    );
     res.json({ ok: true });
   },
 );

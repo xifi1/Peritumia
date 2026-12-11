@@ -15,6 +15,7 @@ import {
 } from "./credentials";
 import { allowedOrigins, serverMode } from "./runtime";
 import { db } from "./store";
+import { limitedResponse } from "./response-limits";
 
 const issuer = "https://auth.openai.com";
 const resource = "https://api.openai.com/v1";
@@ -191,7 +192,9 @@ async function requestTokens(params: Record<string, string>) {
       502,
     );
   }
-  const body = await res.json().catch(() => undefined);
+  const body = await limitedResponse(res, 256 * 1024)
+    .json()
+    .catch(() => undefined);
   if (!res.ok)
     throw new TokenError(
       typeof body?.error === "string" ? body.error : body?.error?.code,
@@ -218,8 +221,11 @@ async function identity(
       redirect: "error",
       signal: AbortSignal.timeout(8000),
     });
-    if (!res.ok) throw new Error();
-    const { keys } = await res.json();
+    if (!res.ok) {
+      await res.body?.cancel();
+      throw new Error();
+    }
+    const { keys } = await limitedResponse(res, 256 * 1024).json();
     const key = keys.find(
       (k: JsonWebKey & { kid?: string }) =>
         k.kid === header.kid && k.kty === "RSA" && (!k.use || k.use === "sig"),
@@ -394,8 +400,11 @@ async function revoke(clientId: string, token: string) {
         issuer + "/.well-known/openid-configuration",
         options,
       );
-      if (!doc.ok) throw new Error();
-      const discovery = await doc.json();
+      if (!doc.ok) {
+        await doc.body?.cancel();
+        throw new Error();
+      }
+      const discovery = await limitedResponse(doc, 256 * 1024).json();
       const endpoint = new URL(discovery.revocation_endpoint);
       if (
         discovery.issuer !== issuer ||
@@ -413,6 +422,7 @@ async function revoke(clientId: string, token: string) {
           client_id: clientId,
         }),
       });
+      await res.body?.cancel();
       if (res.status < 500) return res.status === 200;
     } catch {
       /* Retry once while the refresh token is still in memory. */

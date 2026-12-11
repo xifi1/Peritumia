@@ -7,7 +7,7 @@ import type {
 } from "../shared/version-approvals";
 import type { Draft, Matter } from "../src/types";
 import { currentAccess } from "./access";
-import { db, get, getDraftVersion } from "./store";
+import { canReadDraftVersion, db, get, draftVersions } from "./store";
 
 db.exec(`CREATE TABLE IF NOT EXISTS version_approvals (
   id TEXT PRIMARY KEY,
@@ -43,7 +43,7 @@ function writableVersion(draftId: string, versionId: string) {
       403,
       "Le visa entre collègues nécessite un dossier partagé du cabinet.",
     );
-  if (!getDraftVersion(draftId, versionId))
+  if (!canReadDraftVersion(draftId, versionId))
     throw fail(404, "Version introuvable.");
 }
 function candidates() {
@@ -59,14 +59,17 @@ export const approvalApi = Router();
 approvalApi.get("/drafts/:id/approvals", (req, res) => {
   const draftId = z.uuid().parse(req.params.id);
   const shared = !!sharedDraft(draftId);
+  const versions = new Set(draftVersions(draftId).map((v) => v.id));
   const result: ApprovalHistory = {
     shared,
     candidates: shared && currentAccess().role !== "reader" ? candidates() : [],
-    requests: db
-      .prepare(
-        "SELECT * FROM version_approvals WHERE draftId=? ORDER BY rowid DESC",
-      )
-      .all(draftId) as VersionApproval[],
+    requests: (
+      db
+        .prepare(
+          "SELECT * FROM version_approvals WHERE draftId=? ORDER BY rowid DESC",
+        )
+        .all(draftId) as VersionApproval[]
+    ).filter((request) => versions.has(request.versionId)),
   };
   res.json(result);
 });
@@ -84,7 +87,9 @@ approvalApi.get("/assigned-approvals", (_req, res) => {
     access.role === "reader"
       ? []
       : rows.filter(
-          (row) => get("drafts", row.draftId) && sharedDraft(row.draftId),
+          (row) =>
+            canReadDraftVersion(row.draftId, row.versionId) &&
+            sharedDraft(row.draftId),
         ),
   );
 });

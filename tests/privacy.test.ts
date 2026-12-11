@@ -154,6 +154,31 @@ test(
         JSON.stringify(expected),
         /Louis Dupuis|HISTORIQUE À SUPPRIMER/i,
       );
+      assert.doesNotMatch(
+        expected.system,
+        /Fiche \(JSON\)|⟦Client A⟧|preuve\.txt|Courrier pour/,
+      );
+      const contextMessage = JSON.parse(expected.history[0].content);
+      assert.equal(expected.history[0].role, "user");
+      assert.ok(
+        contextMessage.documents_et_contexte.some((item: { contenu: string }) =>
+          item.contenu.includes("Courrier pour ⟦Client A⟧"),
+        ),
+      );
+      const oldPreview = await (
+        await request("/chat/preview", reviewBody)
+      ).json();
+      await request("/keys", {
+        provider: "openai",
+        key: "replacement-fixture-key",
+      });
+      const rotated = await request("/chat", {
+        ...reviewBody,
+        review: { ...review, digest: oldPreview.digest },
+      });
+      assert.equal(rotated.status, 409);
+      const renewed = await (await request("/chat/preview", reviewBody)).json();
+      review.digest = renewed.digest;
       const outdated = await request("/chat", {
         ...reviewBody,
         editorText: "Une autre version",
@@ -200,6 +225,38 @@ test(
       assert.equal(state1.conversations[0].messages.length, 2);
       assert.deepEqual(state1.conversations[0].workflow, body.workflow);
       assert.deepEqual(state1.conversations[0].pieceIds, [piece.id]);
+      const newMatter = await request("/matters", {
+        title: "Dossier partagé",
+        client: "Société fictive",
+        area: "Contrats",
+        visibility: "team",
+      });
+      assert.equal(newMatter.status, 201);
+      const teamMatter = await newMatter.json();
+      const moved = {
+        ...body,
+        conversationId: events.at(-1).conversationId,
+        matterId: teamMatter.id,
+        pieceIds: [],
+      };
+      assert.equal((await request("/chat/preview", moved)).status, 409);
+      assert.equal((await request("/chat", moved)).status, 409);
+      const mixed = { ...body, matterId: teamMatter.id };
+      assert.equal((await request("/chat/preview", mixed)).status, 403);
+      assert.equal((await request("/chat", mixed)).status, 403);
+      const inline = {
+        ...mixed,
+        workflow: undefined,
+        pieceIds: [],
+        temporaryPieces: [
+          { id: piece.id, name: piece.name, pages: piece.pages },
+        ],
+      };
+      assert.equal((await request("/chat/preview", inline)).status, 403);
+      const retained = (await (await request("/state")).json())
+        .conversations[0];
+      assert.equal(retained.matterId, "");
+      assert.equal(retained.id, events.at(-1).conversationId);
       const references = state1.conversations[0].messages[1].pieceReferences;
       assert.deepEqual(references, [
         { id: piece.id, name: "preuve.txt", pages: [1] },

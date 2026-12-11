@@ -1,7 +1,7 @@
 export type ChatBlock = {
   id: string;
   label: string;
-  role: "system" | "user" | "assistant";
+  role: "context" | "system" | "user" | "assistant";
   text: string;
   fixed?: boolean;
   fingerprint?: string;
@@ -12,6 +12,8 @@ export type ChatPreview = {
   blocks: ChatBlock[];
   digest: string;
   hasTools: boolean;
+  providerOrigin?: string;
+  researchOrigin?: string;
 };
 export type ChatReview = {
   digest: string;
@@ -84,11 +86,7 @@ export function reviewedBlocks(
   const mask = nameSubstitution(review.aliases);
   return blocks.map((block) => ({
     ...block,
-    text: mask(
-      !block.fixed && review.edits[block.id] !== undefined
-        ? review.edits[block.id]
-        : block.text,
-    ),
+    text: block.fixed ? block.text : mask(review.edits[block.id] ?? block.text),
   }));
 }
 
@@ -115,11 +113,23 @@ export function providerContent(blocks: ChatBlock[], research: boolean) {
     );
   if (!research) instructions.push(noResearchInstruction);
   const history = populated
-    .filter((b) => b.role !== "system")
+    .filter((b) => b.role === "user" || b.role === "assistant")
     .map((b) => ({
       role: b.role as "user" | "assistant",
       content: b.text,
     }));
+  const context = populated.filter((b) => b.role === "context");
+  if (context.length) {
+    history.unshift({
+      role: "user",
+      content: JSON.stringify({
+        documents_et_contexte: context.map((b) => ({
+          rubrique: b.label,
+          contenu: b.text,
+        })),
+      }),
+    });
+  }
   // Some providers require a conversation to start with a user message.
   if (history[0]?.role === "assistant")
     history.unshift({

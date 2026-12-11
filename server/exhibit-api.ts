@@ -3,8 +3,13 @@ import multer from "multer";
 import { z } from "zod";
 import { createHash, randomUUID } from "node:crypto";
 import { posix } from "node:path";
-import { Readable } from "node:stream";
-import JSZip from "jszip";
+import {
+  openCheckedZip,
+  readZipPart,
+  archiveZipLimits,
+  documentError,
+} from "./document-zip";
+import { admitDocumentUpload, documentRequestSignal } from "./document-upload";
 import { currentAccess } from "./access";
 import { db, get, saveImportedPiece } from "./store";
 import { extractDocument, previewAttachmentText } from "./documents";
@@ -30,6 +35,11 @@ db.exec(`
   CREATE TABLE IF NOT EXISTS barreau_messages (
     matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
     id TEXT NOT NULL, name TEXT NOT NULL, PRIMARY KEY(matter_id,id)
+  );
+  CREATE TABLE IF NOT EXISTS barreau_archives (
+    matter_id TEXT NOT NULL, message_id TEXT NOT NULL, sha256 TEXT NOT NULL,
+    PRIMARY KEY (matter_id,message_id,sha256),
+    FOREIGN KEY (matter_id,message_id) REFERENCES barreau_messages(matter_id,id) ON DELETE CASCADE
   );
   CREATE TABLE IF NOT EXISTS barreau_files (
     matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
@@ -64,7 +74,12 @@ function matterPieces(id: string): RegisteredPiece[] {
     .all(currentAccess().workspaceId, id) as RegisteredPiece[];
 }
 type ArchiveFile = MessageFile & { bytes: Buffer };
-type Archive = { id: string; name: string; files: ArchiveFile[] };
+type Archive = {
+  id: string;
+  originalHash: string;
+  name: string;
+  files: ArchiveFile[];
+};
 
 // ZIPs without a Unicode filename flag may use the original ZIP code page.
 const dosFilenameCharacters =
@@ -84,21 +99,16 @@ function decodeZipFilename(data: Uint8Array | string[]) {
 export async function inspectBarreauZip(
   buffer: Buffer,
   name: string,
+  signal?: AbortSignal,
 ): Promise<Archive> {
   if (buffer.length > 20 * MiB || !name.toLowerCase().endsWith(".zip"))
     throw fail("Choisissez un export ZIP e-Barreau de 20 Mo au maximum.");
-  let zip: JSZip;
-  try {
-    zip = await JSZip.loadAsync(buffer, { decodeFileName: decodeZipFilename });
-  } catch {
-    throw fail("L’archive ZIP est illisible ou protégée.");
-  }
+  const zip = await openCheckedZip(buffer, archiveZipLimits, decodeZipFilename);
   const entries = Object.values(zip.files);
-  if (entries.length > 200)
-    throw fail("L’archive contient trop d’éléments (200 maximum).");
   const files: ArchiveFile[] = [];
-  let total = 0;
+  const budget = { remaining: archiveZipLimits.total };
   for (const entry of entries) {
+    signal?.throwIfAborted();
     if (entry.dir) continue;
     const path = entry.name.replaceAll("\\", "/").normalize("NFC");
     if (
@@ -113,25 +123,19 @@ export async function inspectBarreauZip(
       );
     const name = posix.basename(path);
     if (path.startsWith("__MACOSX/") || name === ".DS_Store") continue;
-    const chunks: Buffer[] = [];
-    let size = 0;
-    const stream = new Readable({ read() {} }).wrap(entry.nodeStream());
-    for await (const chunk of stream) {
-      size += chunk.length;
-      total += chunk.length;
-      if (size > 20 * MiB || total > 48 * MiB)
-        throw fail(
-          "Le contenu décompressé de l’archive dépasse la limite admise.",
-        );
-      chunks.push(chunk);
-    }
-    const bytes = Buffer.concat(chunks);
+    const bytes = await readZipPart(
+      entry,
+      budget,
+      archiveZipLimits.part(),
+      true,
+      signal,
+    );
     const digest = hash(bytes);
     const body = /^corps du message\.pdf$/i.test(name);
     files.push({
       path,
       name,
-      size,
+      size: bytes.length,
       bytes,
       hash: digest,
       body,
@@ -147,7 +151,12 @@ export async function inspectBarreauZip(
   const identity = files
     .map((f) => [f.path, f.hash])
     .sort((a, b) => (a[0] < b[0] ? -1 : 1));
-  return { id: hash(Buffer.from(JSON.stringify(identity))), name, files };
+  return {
+    id: hash(Buffer.from(JSON.stringify(identity))),
+    originalHash: hash(buffer),
+    name,
+    files,
+  };
 }
 
 function describe(file: MessageFile, pieces: RegisteredPiece[]): MessageFile {
@@ -207,6 +216,7 @@ export async function importBarreauZip(
   matterId: string,
   archive: Archive,
   selected: string[],
+  signal = AbortSignal.timeout(180_000),
 ): Promise<Piece[]> {
   requireMatter(matterId, true);
   const wanted = new Set(selected);
@@ -220,6 +230,7 @@ export async function importBarreauZip(
     );
   const previous = matterPieces(matterId);
   const prepared = new Map<string, Piece>();
+  let remainingText = 4_000_000;
   for (const f of archive.files) {
     if (
       !wanted.has(f.path) ||
@@ -231,8 +242,14 @@ export async function importBarreauZip(
     let pages: Piece["pages"] = [];
     if (/\.(pdf|docx|txt|md)$/i.test(f.name)) {
       try {
-        pages = await extractDocument(f.bytes, f.name);
-      } catch {
+        pages = await extractDocument(f.bytes, f.name, [], signal);
+        remainingText -= pages.reduce((sum, p) => sum + p.text.length, 0);
+        if (remainingText < 0)
+          throw documentError(
+            "Le texte extrait du lot dépasse la taille maximale admise.",
+          );
+      } catch (error) {
+        if ((error as { status?: number })?.status) throw error;
         /* Preserve original; the UI signals that its text is unavailable. */
       }
     }
@@ -246,12 +263,16 @@ export async function importBarreauZip(
       createdAt: new Date().toISOString(),
     });
   }
+  signal.throwIfAborted();
   db.exec("BEGIN IMMEDIATE");
   try {
     requireMatter(matterId, true);
     db.prepare(
       "INSERT OR IGNORE INTO barreau_messages(matter_id,id,name) VALUES(?,?,?)",
     ).run(matterId, archive.id, archive.name);
+    db.prepare(
+      "INSERT OR IGNORE INTO barreau_archives(matter_id,message_id,sha256) VALUES(?,?,?)",
+    ).run(matterId, archive.id, archive.originalHash);
     const pieces = matterPieces(matterId);
     const added = new Map<string, Piece>();
     for (const f of archive.files) {
@@ -335,15 +356,18 @@ exhibitApi.post(
     requireMatter(z.uuid().parse(req.params.id), true);
     next();
   },
+  admitDocumentUpload,
   receive,
   async (req, res) => {
     if (!req.file) throw fail("Choisissez un export e-Barreau.");
     const mid = z.uuid().parse(req.params.id);
+    const signal = documentRequestSignal(res);
     const given = req.file.originalname;
     const decoded = Buffer.from(given, "latin1").toString("utf8");
     const archive = await inspectBarreauZip(
       req.file.buffer,
       decoded.includes("\uFFFD") ? given : decoded,
+      signal,
     );
     requireMatter(mid, true);
     if (req.path.endsWith("/preview")) {
@@ -357,7 +381,7 @@ exhibitApi.post(
       const path = z.string().max(512).parse(req.body.path);
       const file = archive.files.find((f) => f.path === path);
       if (!file) throw fail("Fichier absent de cet export.", 404);
-      const text = await previewAttachmentText(file.bytes, file.name);
+      const text = await previewAttachmentText(file.bytes, file.name, signal);
       requireMatter(mid, true);
       res.json({ text });
     } else {
@@ -368,7 +392,7 @@ exhibitApi.post(
         throw fail("La sélection de pièces est illisible.");
       }
       const selected = z.array(z.string().max(512)).max(200).parse(selection);
-      res.json(await importBarreauZip(mid, archive, selected));
+      res.json(await importBarreauZip(mid, archive, selected, signal));
     }
   },
 );

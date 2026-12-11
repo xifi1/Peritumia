@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import JSZip from "jszip";
 import { checkExhibits } from "../shared/exhibits";
 import { runWithAccess, type Access } from "../server/access";
@@ -49,10 +49,8 @@ test("l’archive conserve le message, tous les originaux et la sélection sans 
   zip.file("courrier/Corps du message.pdf", Buffer.from("%PDF-test-message"));
   zip.file("courrier/annexes/preuve.txt", "Facture fictive");
   zip.file("courrier/image.png", Buffer.from([1, 2, 3]));
-  const archive = await inspectBarreauZip(
-    await zip.generateAsync({ type: "nodebuffer" }),
-    "Export 1.zip",
-  );
+  const originalZip = await zip.generateAsync({ type: "nodebuffer" });
+  const archive = await inspectBarreauZip(originalZip, "Export 1.zip");
   assert.equal(archive.files.length, 3);
   assert.equal(archive.files.filter((f) => f.body).length, 1);
   const mid = randomUUID();
@@ -69,6 +67,14 @@ test("l’archive conserve le message, tous les originaux et la sélection sans 
       const [piece] = await importBarreauZip(mid, archive, [
         "courrier/annexes/preuve.txt",
       ]);
+      assert.equal(
+        store.db
+          .prepare(
+            "SELECT sha256 FROM barreau_archives WHERE matter_id=? AND message_id=?",
+          )
+          .get(mid, archive.id)!.sha256,
+        createHash("sha256").update(originalZip).digest("hex"),
+      );
       assert.equal(piece.number, 1);
       assert.equal(piece.pages[0].text, "Facture fictive");
       assert.deepEqual(

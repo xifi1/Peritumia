@@ -1,6 +1,6 @@
 import { currentAccess } from "./access";
 import { randomUUID, createHash } from "node:crypto";
-import type { Draft, DraftVersion, Piece } from "../src/types";
+import type { Draft, DraftVersion, Matter, Piece } from "../src/types";
 import { DatabaseSync } from "node:sqlite";
 import { mkdirSync, chmodSync } from "node:fs";
 import { resolve } from "node:path";
@@ -77,6 +77,28 @@ function row(kind: string, id: string) {
     )
     .get(access.workspaceId, kind, id);
 }
+db.exec(`CREATE TABLE IF NOT EXISTS shared_draft_versions(
+  version_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE
+)`);
+function canReadSnapshot(
+  parent: Draft & { ownerId: string },
+  originalMatter: string,
+  versionId: string,
+  versionOwner: string,
+) {
+  if (originalMatter === parent.matterId) return true;
+  if (
+    db
+      .prepare("SELECT 1 FROM shared_draft_versions WHERE version_id=?")
+      .get(versionId)
+  )
+    return true;
+  if (!originalMatter) return parent.ownerId === currentAccess().userId;
+  const origin = row("matters", originalMatter);
+  return origin
+    ? visible("matters", origin)
+    : versionOwner === currentAccess().userId;
+}
 function visible(kind: string, record: ReturnType<typeof row>): boolean {
   const access = currentAccess();
   if (!record || record.workspace_id !== access.workspaceId) return false;
@@ -88,8 +110,18 @@ function visible(kind: string, record: ReturnType<typeof row>): boolean {
       "drafts",
       row("drafts", String(record.id).replace(/^office:/, "")),
     );
-  if (kind === "draftVersions")
-    return visible("drafts", row("drafts", data.draftId));
+  if (kind === "draftVersions") {
+    const parent = get<Draft & { ownerId: string }>("drafts", data.draftId);
+    return (
+      !!parent &&
+      canReadSnapshot(
+        parent,
+        data.draft?.matterId || "",
+        String(record.id),
+        String(record.owner_id),
+      )
+    );
+  }
   if (data.matterId) return visible("matters", row("matters", data.matterId));
   return record.owner_id === access.userId;
 }
@@ -119,6 +151,23 @@ export function recordExists(kind: string, id: string) {
     .get(kind, id);
 }
 export function put(kind: string, data: { id: string }) {
+  return storeRecord(kind, data);
+}
+function audience(matterId: string, owner: string) {
+  if (!matterId) return owner;
+  const matter = get<Matter & { ownerId: string }>("matters", matterId);
+  if (!matter)
+    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  return matter.visibility === "team" ? "team" : matter.ownerId;
+}
+function widensAudience(previous: Draft, destination: string, owner: string) {
+  if (previous.matterId === destination) return false;
+  const from = audience(previous.matterId, owner);
+  if (from === "team") return false;
+  const to = audience(destination, owner);
+  return to !== from;
+}
+function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
   const access = currentAccess(true);
   requireKind(kind);
   const old = db
@@ -129,6 +178,18 @@ export function put(kind: string, data: { id: string }) {
   if (old && (old.kind !== kind || !visible(kind, old)))
     throw Object.assign(new Error("Élément introuvable."), { status: 404 });
   const target = (data as any).matterId;
+  if (
+    kind === "drafts" &&
+    old &&
+    !shareHistory &&
+    widensAudience(JSON.parse(String(old.data)), target, String(old.owner_id))
+  )
+    throw Object.assign(
+      new Error(
+        "Utilisez « Partager le document » pour choisir les versions à rendre accessibles.",
+      ),
+      { status: 409 },
+    );
   if (target && !get("matters", target))
     throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
   if (kind === "draftVersions" || kind === "office") {
@@ -214,27 +275,58 @@ type StoredVersion = DraftVersion & {
   fingerprint: string;
 };
 export function draftVersions(draftId: string): DraftVersion[] {
-  if (!get("drafts", draftId)) return [];
-  return db
+  const parent = get<Draft & { ownerId: string }>("drafts", draftId);
+  if (!parent) return [];
+  const versions = db
     .prepare(
-      `SELECT id, json_extract(data, '$.number') AS number,
+      `SELECT id,owner_id, json_extract(data,'$.draft.matterId') AS originalMatter,json_extract(data, '$.number') AS number,
     json_extract(data, '$.createdAt') AS createdAt, json_extract(data, '$.title') AS title,
     json_extract(data, '$.restoredFrom') AS restoredFrom FROM records
     WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId')=? ORDER BY rowid DESC`,
     )
     .all(currentAccess().workspaceId, draftId)
-    .map((row) => ({
-      id: String(row.id),
-      draftId,
-      number: Number(row.number),
-      createdAt: String(row.createdAt),
-      title: String(row.title),
-      ...(row.restoredFrom ? { restoredFrom: String(row.restoredFrom) } : {}),
-    }));
+    .filter((v) =>
+      canReadSnapshot(
+        parent,
+        String(v.originalMatter || ""),
+        String(v.id),
+        String(v.owner_id),
+      ),
+    );
+  const ids = new Set(versions.map((v) => v.id));
+  return versions.map((row) => ({
+    id: String(row.id),
+    draftId,
+    number: Number(row.number),
+    createdAt: String(row.createdAt),
+    title: String(row.title),
+    ...(ids.has(row.restoredFrom)
+      ? { restoredFrom: String(row.restoredFrom) }
+      : {}),
+  }));
 }
 export function getDraftVersion(draftId: string, id: string) {
   const version = get<StoredVersion>("draftVersions", id);
   return version?.draftId === draftId ? version : undefined;
+}
+export function canReadDraftVersion(draftId: string, id: string) {
+  const parent = get<Draft & { ownerId: string }>("drafts", draftId);
+  if (!parent) return false;
+  const metadata = db
+    .prepare(
+      `SELECT owner_id, json_extract(data,'$.draft.matterId') AS originalMatter
+    FROM records WHERE kind='draftVersions' AND id=? AND workspace_id=? AND json_extract(data,'$.draftId')=?`,
+    )
+    .get(id, currentAccess().workspaceId, draftId);
+  return (
+    !!metadata &&
+    canReadSnapshot(
+      parent,
+      String(metadata.originalMatter || ""),
+      id,
+      String(metadata.owner_id),
+    )
+  );
 }
 function snapshot(draft: Draft, base64?: string, restoredFrom?: string) {
   const fingerprint = createHash("sha256")
@@ -247,10 +339,15 @@ function snapshot(draft: Draft, base64?: string, restoredFrom?: string) {
     getDraftVersion(draft.id, head.id)?.fingerprint === fingerprint
   )
     return;
+  const sequence = db
+    .prepare(
+      "SELECT COALESCE(MAX(json_extract(data,'$.number')),0)+1 AS n FROM records WHERE kind='draftVersions' AND workspace_id=? AND json_extract(data,'$.draftId')=?",
+    )
+    .get(currentAccess().workspaceId, draft.id)!;
   put("draftVersions", {
     id: randomUUID(),
     draftId: draft.id,
-    number: (head?.number ?? 0) + 1,
+    number: Number(sequence.n),
     createdAt: new Date().toISOString(),
     title: draft.title,
     draft,
@@ -259,14 +356,19 @@ function snapshot(draft: Draft, base64?: string, restoredFrom?: string) {
     ...(restoredFrom ? { restoredFrom } : {}),
   } as StoredVersion);
 }
-function writeDraft(draft: Draft, base64?: string, restoredFrom?: string) {
+function writeDraft(
+  draft: Draft,
+  base64?: string,
+  restoredFrom?: string,
+  shareHistory = false,
+) {
   const old = get<Draft>("drafts", draft.id);
   if (old && !draftVersions(draft.id).length)
     snapshot(
       old,
       get<{ base64: string }>("office", `office:${draft.id}`)?.base64,
     );
-  put("drafts", draft);
+  storeRecord("drafts", draft, shareHistory);
   if (base64)
     put("office", {
       id: `office:${draft.id}`,
@@ -288,6 +390,129 @@ export function saveDraft(draft: Draft, buffer?: Buffer) {
   }
 }
 export const saveOfficeDraft = saveDraft;
+db.exec(`CREATE TABLE IF NOT EXISTS draft_share_operations(
+  id TEXT PRIMARY KEY, source_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  result_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  user_id TEXT NOT NULL, signature TEXT NOT NULL
+)`);
+type ShareDraft = {
+  action: "copy" | "history";
+  requestId: string;
+  matterId: string;
+  versionId: string;
+  expectedHead: string;
+  expectedCount: number;
+};
+export function draftSharingOptions(id: string, destination: string) {
+  const access = currentAccess(true);
+  const source = get<Draft & { ownerId: string }>("drafts", id);
+  if (!source)
+    throw Object.assign(new Error("Document introuvable."), { status: 404 });
+  const required = widensAudience(source, destination, source.ownerId);
+  return {
+    required,
+    fullHistoryAllowed: !!destination || source.ownerId === access.userId,
+    versions: required ? draftVersions(id) : [],
+  };
+}
+export function shareDraft(
+  id: string,
+  input: ShareDraft,
+): { draft: Draft; moved: boolean } {
+  const access = currentAccess(true);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const source = get<Draft & { ownerId: string }>("drafts", id);
+    if (!source)
+      throw Object.assign(new Error("Document introuvable."), { status: 404 });
+    const signature = JSON.stringify([
+      id,
+      input.action,
+      input.matterId,
+      input.versionId,
+      input.expectedHead,
+      input.expectedCount,
+    ]);
+    const prior = db
+      .prepare("SELECT * FROM draft_share_operations WHERE id=?")
+      .get(input.requestId);
+    if (prior) {
+      const saved =
+        prior.user_id === access.userId &&
+        prior.signature === signature &&
+        get<Draft>("drafts", String(prior.result_id));
+      if (!saved)
+        throw Object.assign(new Error("Demande de partage indisponible."), {
+          status: 409,
+        });
+      db.exec("COMMIT");
+      return { draft: saved, moved: false };
+    }
+    const options = draftSharingOptions(id, input.matterId);
+    if (
+      !options.required ||
+      (input.action === "history" && !options.fullHistoryAllowed)
+    )
+      throw Object.assign(
+        new Error("La portée du dossier a changé. Rechargez le document."),
+        { status: 409 },
+      );
+    const versions = options.versions;
+    if (
+      input.expectedHead !== (versions[0]?.id || "") ||
+      input.expectedCount !== versions.length
+    )
+      throw Object.assign(
+        new Error(
+          "L’historique a changé. Rechargez les versions avant de partager.",
+        ),
+        { status: 409 },
+      );
+    const selected = input.versionId
+      ? getDraftVersion(id, input.versionId)
+      : undefined;
+    if (
+      (input.versionId && !selected) ||
+      (!input.versionId && versions.length) ||
+      (input.action === "history" && input.versionId !== input.expectedHead)
+    )
+      throw Object.assign(new Error("Version indisponible pour ce partage."), {
+        status: 409,
+      });
+    const selectedDraft = selected?.draft ?? source;
+    const result = {
+      id: input.action === "copy" ? randomUUID() : id,
+      matterId: input.matterId,
+      title: selectedDraft.title,
+      html: selectedDraft.html,
+      updatedAt: new Date().toISOString(),
+    };
+    const bytes = selected
+      ? selected.base64
+      : get<{ base64: string }>("office", "office:" + id)?.base64;
+    if (input.action === "history") {
+      if (!versions.length) snapshot(source, bytes);
+      const grant = db.prepare(
+        "INSERT OR IGNORE INTO shared_draft_versions(version_id) VALUES(?)",
+      );
+      for (const version of versions.length ? versions : draftVersions(id))
+        grant.run(version.id);
+    }
+    writeDraft(result, bytes, undefined, input.action === "history");
+    db.prepare("INSERT INTO draft_share_operations VALUES(?,?,?,?,?)").run(
+      input.requestId,
+      id,
+      result.id,
+      access.userId,
+      signature,
+    );
+    db.exec("COMMIT");
+    return { draft: result, moved: input.action === "history" };
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
+}
 export function restoreDraftVersion(
   draftId: string,
   versionId: string,

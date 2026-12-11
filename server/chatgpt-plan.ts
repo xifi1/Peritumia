@@ -1,4 +1,5 @@
 import { EventSourceParserStream } from "eventsource-parser/stream";
+import { limitedResponse, UpstreamResponseTooLarge } from "./response-limits";
 
 const quotaMessage =
   "Une limite d’usage ChatGPT est atteinte. Consultez la rubrique Utilisation de votre compte ChatGPT avant de réessayer.";
@@ -47,22 +48,51 @@ export function chatGPTPlanError(code?: string, status?: number) {
   );
 }
 
-export async function readChatGPTPlanStream(response: Response) {
+const planLimits = {
+  bytes: 8 * 1024 * 1024,
+  events: 32768,
+  items: 2048,
+  textBytes: 1024 * 1024,
+};
+
+export async function readChatGPTPlanStream(
+  response: Response,
+  limits = planLimits,
+) {
   const interrupted = () =>
     new Error("ChatGPT a interrompu la réponse avant sa confirmation.");
   if (!response.body) throw interrupted();
-  const events = response.body
-    .pipeThrough(new TextDecoderStream())
-    .pipeThrough(new EventSourceParserStream({ maxBufferSize: 16_000_000 }))
+  const events = limitedResponse(response, limits.bytes)
+    .body!.pipeThrough(new TextDecoderStream())
+    .pipeThrough(new EventSourceParserStream({ maxBufferSize: limits.bytes }))
     .getReader();
   const outputItems = new Map<number, unknown>();
   const text: string[] = [];
+  let eventCount = 0,
+    itemCount = 0,
+    deltaBytes = 0,
+    completedItemBytes = 0;
+  function textSize(item: { content?: unknown } | null) {
+    if (!Array.isArray(item?.content)) return 0;
+    if (item.content.length > limits.items)
+      throw new UpstreamResponseTooLarge();
+    return item.content.reduce(
+      (bytes: number, part) =>
+        bytes +
+        (part?.type === "output_text" && typeof part.text === "string"
+          ? Buffer.byteLength(part.text)
+          : 0),
+      0,
+    );
+  }
   try {
     while (true) {
-      const { done, value } = await events.read().catch(() => {
+      const { done, value } = await events.read().catch((error) => {
+        if (error instanceof UpstreamResponseTooLarge) throw error;
         throw interrupted();
       });
       if (done || value.data === "[DONE]") throw interrupted();
+      if (++eventCount > limits.events) throw new UpstreamResponseTooLarge();
       let event;
       try {
         event = JSON.parse(value.data);
@@ -71,9 +101,20 @@ export async function readChatGPTPlanStream(response: Response) {
       }
       switch (event?.type) {
         case "response.output_text.delta":
-          if (typeof event.delta === "string") text.push(event.delta);
+          if (typeof event.delta === "string") {
+            deltaBytes += Buffer.byteLength(event.delta);
+            if (deltaBytes > limits.textBytes)
+              throw new UpstreamResponseTooLarge();
+            text.push(event.delta);
+          }
           break;
         case "response.output_item.done":
+          completedItemBytes += textSize(event.item);
+          if (
+            ++itemCount > limits.items ||
+            completedItemBytes > limits.textBytes
+          )
+            throw new UpstreamResponseTooLarge();
           outputItems.set(event.output_index, event.item);
           break;
         case "response.completed": {
@@ -82,8 +123,18 @@ export async function readChatGPTPlanStream(response: Response) {
           if (event.response?.status && event.response.status !== "completed")
             throw interrupted();
           const output = event.response?.output;
-          if (Array.isArray(output) && output.length)
+          if (Array.isArray(output) && output.length) {
+            if (output.length > limits.items)
+              throw new UpstreamResponseTooLarge();
+            // The terminal snapshot can be the sole representation of the answer.
+            let bytes = 0;
+            for (const item of output) {
+              bytes += textSize(item);
+              if (bytes > limits.textBytes)
+                throw new UpstreamResponseTooLarge();
+            }
             return { output, status: "completed" };
+          }
           if (outputItems.size)
             return {
               output: [...outputItems]
@@ -112,5 +163,6 @@ export async function readChatGPTPlanStream(response: Response) {
     }
   } finally {
     await events.cancel().catch(() => {});
+    events.releaseLock();
   }
 }

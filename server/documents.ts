@@ -1,143 +1,129 @@
-import type { PDFPageProxy } from "pdfjs-dist/types/src/display/api";
-import mammoth from "mammoth";
-import { createWorker } from "tesseract.js";
-import { createCanvas } from "@napi-rs/canvas";
-import { dataDir } from "./store";
-async function openPdf(buffer: Buffer) {
-  const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
-  const loading = pdfjs.getDocument({
-    data: new Uint8Array(buffer),
-    useSystemFonts: true,
-  });
-  const pdf = await loading.promise;
-  if (pdf.numPages > 150) {
-    await loading.destroy();
-    throw new Error(
-      "Limite du pilote : 150 pages par fichier. Divisez ce document.",
-    );
-  }
-  return { pdf, loading };
-}
+import { fork } from "node:child_process";
+import { DocumentQueue } from "./document-queue";
+import { documentError } from "./document-zip";
+import type { DocumentJob, DocumentReply } from "./document-child";
+import type * as processing from "./document-processing";
 
-async function nativeText(page: PDFPageProxy) {
-  const content = await page.getTextContent();
-  return content.items
-    .map((item) => ("str" in item ? item.str + (item.hasEOL ? "\n" : " ") : ""))
-    .join("");
-}
-
-// A short native-text preview lets the cabinet identify an attachment before
-// import. Scans are handled by the regular extraction workflow after selection.
-export async function previewAttachmentText(buffer: Buffer, name: string) {
-  if (!name.toLowerCase().endsWith(".pdf")) {
-    if (!/\.(?:docx|md|txt)$/i.test(name)) return "";
-    const pages = await extractDocument(buffer, name);
-    return pages[0]?.text.slice(0, 4000).trim() || "";
-  }
-  const { pdf, loading } = await openPdf(buffer);
-  try {
-    let excerpt = "";
-    for (
-      let i = 1;
-      i <= Math.min(pdf.numPages, 3) && excerpt.length < 4000;
-      i++
-    ) {
-      const page = await pdf.getPage(i);
-      excerpt += (await nativeText(page)) + "\n";
-      page.cleanup();
-    }
-    return excerpt.slice(0, 4000).trim();
-  } finally {
-    await loading.destroy();
-  }
-}
-
-async function renderPage(page: PDFPageProxy) {
-  const viewport = page.getViewport({ scale: 1.6 });
-  if (viewport.width * viewport.height > 22000000)
-    throw new Error("Une page dépasse la taille maximale de traitement OCR.");
-  const canvas = createCanvas(
-    Math.ceil(viewport.width),
-    Math.ceil(viewport.height),
-  );
-  await page.render({
-    canvas: canvas as any,
-    canvasContext: canvas.getContext("2d") as any,
-    viewport,
-  }).promise;
-  return canvas.toBuffer("image/png");
-}
-
-const startOcr = () => createWorker("fra+eng", 1, { cachePath: dataDir });
-
-export async function previewPdfPage(
+const queue = new DocumentQueue();
+function processDocument<T>(
+  job: DocumentJob,
   buffer: Buffer,
-  number: number,
-  forceOcr: boolean,
-) {
-  const { pdf, loading } = await openPdf(buffer);
-  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
-  try {
-    if (number > pdf.numPages) throw new Error("Page introuvable.");
-    const page = await pdf.getPage(number);
-    const image = await renderPage(page);
-    let text = await nativeText(page);
-    const ocr = forceOcr || text.trim().length < 30;
-    if (ocr) {
-      worker = await startOcr();
-      text = (await worker.recognize(image)).data.text;
-    }
-    return {
-      number,
-      total: pdf.numPages,
-      text,
-      ocr,
-      image: image.toString("base64"),
-    };
-  } finally {
-    await worker?.terminate();
-    await loading.destroy();
-  }
+  signal?: AbortSignal,
+): Promise<T> {
+  if (buffer.length > 25 * 1024 * 1024)
+    return Promise.reject(
+      documentError("Le fichier dépasse la limite de traitement."),
+    );
+  return queue.run(
+    (active) =>
+      new Promise<T>((resolve, reject) => {
+        // Native PDF, XML and OCR code may not yield. A process boundary makes the
+        // deadline enforceable and also stops the OCR library’s nested workers.
+        const child = fork(
+          new URL("./document-child.ts", import.meta.url),
+          [],
+          {
+            serialization: "advanced",
+            stdio: ["ignore", "ignore", "ignore", "ipc"],
+            execArgv: ["--max-old-space-size=320", "--import", "tsx"],
+          },
+        );
+        let response: DocumentReply | undefined;
+        let error: Error | undefined;
+        const stop = () => child.kill("SIGKILL");
+        active.addEventListener("abort", stop, { once: true });
+        child.once("error", (e) => {
+          error = e;
+          stop();
+        });
+        child.once("message", (msg: DocumentReply) => {
+          response = msg;
+        });
+        child.once("close", () => {
+          active.removeEventListener("abort", stop);
+          if (active.aborted)
+            return reject(
+              documentError(
+                "Traitement du document interrompu ou délai dépassé.",
+                408,
+              ),
+            );
+          if (!response)
+            return reject(
+              error ||
+                documentError(
+                  "Le traitement a dépassé les capacités disponibles.",
+                  413,
+                ),
+            );
+          if (!response.ok)
+            return reject(
+              Object.assign(new Error(response.message), {
+                status: response.status,
+              }),
+            );
+          resolve(response.value as T);
+        });
+        child.send({ job, buffer }, (e) => {
+          if (e) {
+            error = e;
+            stop();
+          }
+        });
+      }),
+    signal,
+  );
 }
-
-export async function extractDocument(
+export function extractDocument(
   buffer: Buffer,
   name: string,
   ocrPages: number[] = [],
+  signal?: AbortSignal,
 ) {
-  const extension = name.toLowerCase().split(".").pop();
-  if (extension === "txt" || extension === "md")
-    return [{ number: 1, text: buffer.toString("utf8") }];
-  if (extension === "docx")
-    return [
-      { number: 1, text: (await mammoth.extractRawText({ buffer })).value },
-    ];
-  if (extension !== "pdf")
-    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
-  const { pdf, loading } = await openPdf(buffer);
-  const pages: { number: number; text: string; ocr?: boolean }[] = [];
-  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
-  try {
-    if (ocrPages.some((number) => number > pdf.numPages))
-      throw new Error("Page OCR introuvable.");
-    for (let i = 1; i <= pdf.numPages; i++) {
-      const page = await pdf.getPage(i);
-      let text = await nativeText(page);
-      const ocr = ocrPages.includes(i) || text.trim().length < 30;
-      if (ocr) {
-        const image = await renderPage(page);
-        worker ||= await startOcr();
-        text = (await worker.recognize(image)).data.text;
-      }
-      pages.push({ number: i, text, ocr });
-      page.cleanup();
-    }
-    return pages;
-  } finally {
-    await worker?.terminate();
-    await loading.destroy();
-  }
+  return processDocument<
+    Awaited<ReturnType<typeof processing.extractDocument>>
+  >({ kind: "extract", name, ocrPages }, buffer, signal);
 }
+export function previewPdfPage(
+  buffer: Buffer,
+  page: number,
+  ocr: boolean,
+  signal?: AbortSignal,
+) {
+  return processDocument<Awaited<ReturnType<typeof processing.previewPdfPage>>>(
+    { kind: "preview-page", page, ocr },
+    buffer,
+    signal,
+  );
+}
+export function previewAttachmentText(
+  buffer: Buffer,
+  name: string,
+  signal?: AbortSignal,
+) {
+  return processDocument<string>(
+    { kind: "preview-text", name },
+    buffer,
+    signal,
+  );
+}
+export function convertWordDocument(
+  buffer: Buffer,
+  html: boolean,
+  signal?: AbortSignal,
+) {
+  return processDocument<string>({ kind: "word", html }, buffer, signal);
+}
+
+export const checkDepositWord = (buffer: Buffer, signal?: AbortSignal) =>
+  processDocument<void>({ kind: "check-deposit" }, buffer, signal);
+export const inspectUploadedTemplate = (buffer: Buffer, signal?: AbortSignal) =>
+  processDocument<{ fields: string[]; contentMarker: boolean }>(
+    { kind: "inspect-template" },
+    buffer,
+    signal,
+  );
+
 export function selectContext(
   pieces: {
     id?: string;

@@ -96,6 +96,32 @@ test("Politiques du stockage : refus par défaut, relations et périmètre SQL",
       );
     });
     await t.test(
+      "Seul le premier transfert d’historique invalide les éditeurs ouverts",
+      () => {
+        as(a, () => {
+          const id = randomUUID();
+          store.saveDraft({
+            id,
+            title: "Projet privé",
+            html: "<p>Révision</p>",
+            matterId: own,
+            updatedAt: "",
+          });
+          const head = store.draftVersions(id)[0].id;
+          const move = {
+            requestId: randomUUID(),
+            action: "history" as const,
+            matterId: shared,
+            versionId: head,
+            expectedHead: head,
+            expectedCount: 1,
+          };
+          assert.equal(store.shareDraft(id, move).moved, true);
+          assert.equal(store.shareDraft(id, move).moved, false);
+        });
+      },
+    );
+    await t.test(
       "Versions et fichiers Word ne peuvent référencer un document étranger",
       () => {
         as(b, () => {

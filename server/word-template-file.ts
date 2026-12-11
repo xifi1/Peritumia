@@ -1,6 +1,6 @@
-import { Readable } from "node:stream";
 import { posix } from "node:path";
-import JSZip from "jszip";
+import type JSZip from "jszip";
+import { openCheckedZip, wordZipLimits, readZipPart } from "./document-zip";
 import { DOMImplementation, DOMParser, XMLSerializer } from "@xmldom/xmldom";
 import { invalidWordCharacter } from "../shared/workflows";
 
@@ -169,13 +169,13 @@ async function openPackage(buffer: Buffer, forDeposit = false) {
     throw new Error(`Le fichier Word doit peser au plus ${maxInputMiB} Mo.`);
   let zip: JSZip;
   try {
-    zip = await JSZip.loadAsync(buffer);
+    zip = await openCheckedZip(buffer, wordZipLimits);
   } catch {
     throw unsupported();
   }
   const entries = Object.values(zip.files);
   if (entries.length > 2000) throw tooLarge();
-  let total = 0;
+  const budget = { remaining: wordZipLimits.total };
   const stories = new Map<string, Document>();
   let manifest: Document | undefined;
   let main = "";
@@ -194,17 +194,14 @@ async function openPackage(buffer: Buffer, forDeposit = false) {
     )
       throw active();
     const isXml = /\.(?:xml|rels|svg)$/i.test(entry.name);
-    const chunks: Buffer[] = [];
-    let size = 0;
-    const stream = new Readable({ read() {} }).wrap(entry.nodeStream());
-    for await (const chunk of stream) {
-      size += chunk.length;
-      total += chunk.length;
-      if (size > (isXml ? 5 : 20) * MiB || total > 40 * MiB) throw tooLarge();
-      if (isXml) chunks.push(chunk);
-    }
+    const bytes = await readZipPart(
+      entry,
+      budget,
+      wordZipLimits.part(entry.name),
+      isXml,
+    );
     if (!isXml) continue;
-    const doc = parseXml(Buffer.concat(chunks));
+    const doc = parseXml(bytes);
     validatePart(doc, entry.name);
     const root = doc.documentElement;
     if (entry.name === "[Content_Types].xml") manifest = doc;
@@ -607,7 +604,7 @@ export async function renderWordTemplate(
   const file = await openPackage(buffer);
   const { marker, changed } = inspectStories(file, values);
   if (content) {
-    const generated = await JSZip.loadAsync(content);
+    const { zip: generated } = await openPackage(content, true);
     const doc = parseXml(
       await generated.file("word/document.xml")!.async("nodebuffer"),
     );
