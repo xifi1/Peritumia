@@ -1,3 +1,6 @@
+export const judilibreExcerptLimit = 40_000;
+export const judilibreSelectionLimit = 3;
+
 export type ChatBlock = {
   id: string;
   label: string;
@@ -87,6 +90,10 @@ export function reviewedBlocks(
   const mask = nameSubstitution(review.aliases);
   return blocks.map((block) => ({
     ...block,
+    label:
+      block.id.startsWith("judilibre-") && Object.hasOwn(review.edits, block.id)
+        ? block.label.replace(/(texte intégral|extrait)$/, "passage modifié")
+        : block.label,
     text: block.fixed ? block.text : mask(review.edits[block.id] ?? block.text),
   }));
 }

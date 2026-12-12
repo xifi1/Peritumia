@@ -13,6 +13,10 @@ import {
 import { matterNotesApi } from "./matter-notes";
 import { matterClosureApi } from "./matter-closure";
 import { saveOpening } from "./intake";
+import { companySearchApi } from "./company-search";
+import { matterCompanyApi } from "./company-api";
+import { bodaccApi } from "./bodacc";
+import { inpiApi } from "./inpi";
 import { hearingApi } from "./hearing-bundle";
 import { signedContractsApi } from "./signed-contracts";
 import { feeApi } from "./matter-fees";
@@ -30,6 +34,8 @@ import { pieceRegister } from "./piece-register";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
 import { legiStatus, requireLegi } from "./legi-index";
 import { legiWatchApi } from "./legi-watch";
+import { judilibreApi, judilibreRevision } from "./judilibre";
+import { judilibreWatchApi } from "./judilibre-watch";
 import { legiWarning, legiReference } from "../shared/legi";
 import { authorizeChat, prepareChat, reviewChat } from "./chat-review";
 import { nameSubstitution } from "../shared/chat-review";
@@ -173,9 +179,14 @@ app.use("/api", signedContractsApi);
 app.use("/api", practiceApi);
 app.use("/api/matters", matterDeliveryApi);
 app.use("/api/intake", intakeApi);
+app.use("/api/companies", companySearchApi);
+app.use("/api/matters", matterCompanyApi, bodaccApi);
+app.use("/api", inpiApi);
 app.use("/api/matters", clientFollowupApi);
 app.use("/api/matters", exhibitApi);
 app.use("/api", deadlineApi);
+app.use("/api/judilibre", judilibreApi);
+app.use("/api/matters", judilibreWatchApi);
 app.use("/api/legi/watch", legiWatchApi);
 app.use("/api/legi", legiApi);
 const providers = z.enum(providerIds);
@@ -549,6 +560,8 @@ app.post("/api/chat", async (req, res) => {
     stored,
     workflow,
     selectedLegi,
+    selectedJudilibre,
+    decisionRevision,
     localAvailable,
     openlegiConfigured,
     researchDestination,
@@ -582,6 +595,11 @@ app.post("/api/chat", async (req, res) => {
         409,
       );
     checkConnectionAfterRequest(connection);
+    if (selectedJudilibre.length && judilibreRevision() !== decisionRevision)
+      throw fail(
+        "La connexion Judilibre a changé. Rouvrez les décisions jointes.",
+        409,
+      );
     if (
       research &&
       researchDestination &&
@@ -678,13 +696,16 @@ app.post("/api/chat", async (req, res) => {
             content;
         const sources = [
           ...localSources.values(),
+          ...selectedJudilibre
+            .filter((d) => includedBlocks.has(d.id))
+            .map((d) => d.source),
           ...extractSources(sourceText).filter(
             (s) => ![...localSources.values()].some((l) => l.url === s.url),
           ),
         ];
         if (!sources.length)
           content +=
-            "\n\n*Aucune source juridique consultable n’a été obtenue via LEGI ou Openlegi pour cette réponse. Les références restent à vérifier.*";
+            "\n\n*Aucune source juridique consultable n’a été obtenue pour cette réponse. Les références restent à vérifier.*";
         if (localSources.size)
           content += `\n\n*${legiWarning(legiStatus().exportDate)}*`;
         const answer: Message = {
@@ -712,7 +733,11 @@ app.post("/api/chat", async (req, res) => {
           ...(Object.keys(review.edits).length
             ? {
                 privateEdits: preview.blocks
-                  .filter((block) => Object.hasOwn(review.edits, block.id))
+                  .filter(
+                    (block) =>
+                      !block.id.startsWith("judilibre-") &&
+                      Object.hasOwn(review.edits, block.id),
+                  )
                   .map((block) => ({
                     fingerprint: block.fingerprint!,
                     text: review.edits[block.id],

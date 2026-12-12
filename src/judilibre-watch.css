@@ -1,0 +1,99 @@
+.judilibre-watch {
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.judilibre-watch > summary {
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.judilibre-watch .watch-panel,
+.judilibre-watch .watch-query,
+.judilibre-watch .watch-form,
+.watch-report,
+.watch-item,
+.judilibre-reference {
+  display: grid;
+  min-width: 0;
+  max-width: 100%;
+  gap: 0.55rem;
+  justify-items: start;
+}
+.judilibre-watch .watch-panel {
+  margin-top: 0.8rem;
+  justify-items: stretch;
+  font-size: 0.92rem;
+}
+.judilibre-watch h3 {
+  font-size: 0.98rem;
+}
+.judilibre-watch .watch-query {
+  border-left: 3px solid var(--line);
+  padding: 0.5rem 0.95rem;
+}
+.judilibre-watch .watch-form label {
+  display: grid;
+  gap: 0.35rem;
+  width: 100%;
+}
+.judilibre-watch .watch-form .litigation-controls label {
+  width: auto;
+}
+.judilibre-watch .litigation-controls {
+  margin: 0.3rem 0;
+}
+.judilibre-watch .litigation-history {
+  margin: 0.25rem 0;
+}
+.judilibre-watch .matter-work-actions {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+}
+.judilibre-watch
+  :is(
+    input,
+    label,
+    select,
+    button,
+    .matter-work-actions,
+    .litigation-controls,
+    details
+  ) {
+  min-width: 0;
+  max-width: 100%;
+}
+.judilibre-watch small {
+  color: var(--muted);
+}
+.judilibre-watch .watch-item,
+.judilibre-reference .watch-item {
+  border-top: 1px solid var(--line);
+  padding: 0.85rem 0;
+  line-height: 1.45;
+}
+.judilibre-watch .watch-item p {
+  margin: 0;
+}
+.judilibre-watch .watch-report {
+  gap: 0.25rem;
+}
+.judilibre-watch .watch-item .text-button,
+.judilibre-reference .text-button {
+  text-align: left;
+  white-space: normal;
+}
+@media (max-width: 640px) {
+  .judilibre-watch .matter-work-actions,
+  .judilibre-watch .litigation-controls {
+    display: grid;
+    justify-items: start;
+  }
+  .judilibre-watch .litigation-controls label {
+    width: 100%;
+  }
+}

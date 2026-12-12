@@ -1,0 +1,145 @@
+.case-companies {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.case-companies .piece-heading,
+.company-toolbar,
+.company-section-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.company-toolbar {
+  justify-content: space-between;
+}
+.company-toolbar label {
+  flex: 1 1 270px;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+.company-toolbar select,
+.company-use select {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.case-company-body,
+.company-identity,
+.company-use[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.company-section-tabs {
+  border-bottom: 1px solid var(--line);
+  gap: 0 24px;
+}
+.company-section-tabs button {
+  color: var(--muted);
+  padding: 12px 0;
+  min-height: 44px;
+  border-bottom: 2px solid transparent;
+  text-align: left;
+  font-size: 14px;
+}
+.company-section-tabs button[aria-pressed="true"] {
+  border-bottom-color: currentColor;
+  color: var(--ink);
+  font-weight: 600;
+}
+.company-identity dl {
+  margin: 0;
+  display: grid;
+  gap: 15px 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(204px, 100%), 1fr));
+}
+.company-identity dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+.company-identity dd {
+  margin: 3px 0 0;
+}
+.company-identity :is(p, table),
+.case-companies > .field-help {
+  margin: 0;
+}
+.company-identity a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.company-table {
+  overflow-x: auto;
+}
+.company-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.company-table :is(th, td) {
+  padding: 9px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid var(--line);
+}
+.company-table tr :first-child {
+  text-align: left;
+  padding-left: 0;
+}
+.company-table caption {
+  text-align: left;
+  font-weight: 600;
+}
+.company-identity summary,
+.company-use summary {
+  cursor: pointer;
+  font-weight: 500;
+  padding: 8px 0;
+}
+.company-brief {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.company-brief h1 {
+  font-size: clamp(22px, 3vw, 30px);
+}
+.company-brief h2 {
+  font-size: 19px;
+}
+.company-use {
+  min-width: 0;
+  font-size: 14px;
+  border-block: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.company-use[open] {
+  gap: 10px;
+  padding-bottom: 12px;
+}
+.company-use button {
+  justify-self: start;
+}
+.company-use p {
+  margin: 0;
+}
+.company-use label {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+}
+@media (max-width: 560px) {
+  .company-section-tabs {
+    gap: 0 14px;
+  }
+  .company-section-tabs button {
+    font-size: 13px;
+  }
+  .company-table table {
+    font-size: 12px;
+  }
+  .company-table :is(th, td) {
+    padding: 8px 3px;
+  }
+}

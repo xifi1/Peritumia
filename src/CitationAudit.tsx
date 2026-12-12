@@ -2,6 +2,7 @@ import { useState, type ReactNode } from "react";
 import { api } from "./api";
 import type { Piece, Draft, Source } from "./types";
 import { documentText } from "./DocumentText";
+import { JudilibreReference, JudilibreWatch } from "./JudilibreWatch";
 import {
   auditReferences,
   compareCitation,
@@ -18,7 +19,10 @@ import {
   type LegiSummary,
 } from "../shared/legi";
 
+import type { JudilibreDecision } from "../shared/judilibre";
+
 type Props = {
+  onAttach?: (decision: JudilibreDecision) => void;
   matterId: string;
   pieces: Piece[];
   drafts: Draft[];
@@ -256,6 +260,7 @@ function DecisionReview({
 }
 
 export default function CitationAudit({
+  onAttach,
   matterId,
   pieces,
   drafts,
@@ -345,8 +350,8 @@ export default function CitationAudit({
       </div>
       <p>
         Repérez articles, décisions et citations entre guillemets. Contrôlez les
-        rapprochements proposés avant de vous y référer. Openlegi est consulté
-        uniquement sur votre demande pour chaque référence.
+        rapprochements proposés avant de vous y référer. Chaque consultation de
+        Judilibre ou d’Openlegi nécessite une demande explicite.
       </p>
       <div className="litigation-controls">
         <label>
@@ -449,6 +454,11 @@ export default function CitationAudit({
                   </details>
                 </>
               )}
+              <JudilibreReference
+                onAttach={onAttach}
+                matterId={matterId}
+                reference={ref}
+              />
               <DecisionReview
                 refItem={ref}
                 matterId={matterId}
@@ -464,6 +474,7 @@ export default function CitationAudit({
           )}
         </>
       )}
+      <JudilibreWatch key={matterId} onAttach={onAttach} matterId={matterId} />
     </section>
   );
 }

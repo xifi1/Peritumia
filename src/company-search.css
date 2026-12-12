@@ -1,0 +1,197 @@
+.company-search,
+.inpi-documents,
+.inpi-modal,
+.inpi-settings {
+  color: var(--ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.company-search > div:not([hidden]),
+.inpi-documents,
+.inpi-modal,
+.inpi-settings,
+.inpi-settings fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.company-search > div:not([hidden]) {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(12px, 2vw, 18px);
+  margin-top: 8px;
+  font-size: 13px;
+}
+.company-query,
+.company-line,
+.company-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.company-line {
+  justify-content: space-between;
+}
+.company-query {
+  align-items: end;
+}
+.company-query label {
+  flex: 1 1 200px;
+}
+.company-controls p {
+  flex-basis: 100%;
+}
+.company-search label,
+.inpi-settings label,
+.inpi-documents label,
+.inpi-modal label {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  color: var(--ink);
+  font-size: 13px;
+}
+:is(.company-search, .inpi-settings, .inpi-documents, .inpi-modal)
+  label
+  :is(input, select) {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+}
+:is(.company-search, .inpi-settings, .inpi-documents, .inpi-modal) button {
+  white-space: normal;
+}
+.inpi-documents > button,
+.inpi-settings button {
+  justify-self: start;
+}
+.company-search article,
+.inpi-list article {
+  border-top: 1px solid var(--line);
+  padding: 14px 0 0;
+  display: grid;
+  gap: 6px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.company-search article a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-underline-offset: 3px;
+}
+.company-search article a,
+.company-search article small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.company-search summary,
+.inpi-documents summary {
+  cursor: pointer;
+  line-height: 1.55;
+  padding: 6px 0;
+}
+.company-search details ul {
+  padding-left: 18px;
+  line-height: 1.7;
+}
+.company-search-table {
+  overflow: auto;
+}
+.company-search-table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+}
+.company-search-table :is(th, td) {
+  border-bottom: 1px solid var(--line);
+  padding: 6px;
+  white-space: nowrap;
+}
+.company-search-table th:first-child {
+  text-align: left;
+}
+.company-help,
+.inpi-archive small {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.company-error,
+.inpi-caution,
+.company-caution,
+.settings-panel.inpi-settings .company-error {
+  border-left: 2px solid #af7946;
+  color: #753814;
+  background: #fff3dd;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.inpi-settings h2 {
+  margin-bottom: 0;
+}
+.inpi-settings fieldset {
+  min-inline-size: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 16px 0 0;
+  max-width: 540px;
+}
+.inpi-settings legend {
+  font-size: 15px;
+  font-weight: 500;
+  padding-right: 10px;
+}
+.inpi-archive .company-line {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.inpi-archive small {
+  display: block;
+}
+.inpi-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 12px;
+}
+.inpi-list {
+  display: grid;
+  gap: 16px;
+  max-height: 60dvh;
+  overflow-y: auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+.inpi-list .company-controls {
+  margin-block: 4px;
+}
+.inpi-modal {
+  padding: clamp(16px, 3vw, 28px);
+}
+.inpi-modal .company-controls:last-child {
+  justify-content: flex-end;
+}
+.inpi-sheet {
+  overflow: auto;
+  max-height: 52dvh;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.inpi-sheet canvas:not([hidden]) {
+  display: block;
+  max-width: none;
+  height: auto;
+}
+@media (max-width: 640px) {
+  .company-query .primary {
+    width: 100%;
+  }
+  .inpi-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .company-search label input,
+  .inpi-filters :is(input, select) {
+    font-size: 16px;
+  }
+}

@@ -6,6 +6,11 @@ Revue du 12 décembre 2026. Les priorités exprimées sont les fonctions métier
 
 - [x] Interface en français, inspirée de la direction graphique Harvey.
 - [x] Six parcours de travail juridique et dossiers clients.
+- [x] [Entreprises des dossiers](docs/entreprises.md) avec rapprochement par SIREN, veille BODACC manuelle, import de pièces publiques INPI et synthèse locale.
+- [x] Vérifier la recherche d’entreprises et la veille BODACC en direct avec un SIREN public, dans une base isolée.
+- [ ] Valider la consultation et l’import avec les identifiants INPI d’un exploitant.
+- [x] [Judilibre via PISTE](docs/judilibre-connexion.md) avec recherche filtrée, consultation des décisions, vérification des références, veille manuelle par dossier et extraits pour l’assistant.
+- [ ] Valider le connecteur avec un abonnement PISTE réel en complément des tests simulés.
 - [x] Openlegi MCP : connexion par espace individuel ou cabinet, saisie/import JSON, recherche, suppression et stockage chiffré.
 - [x] Connexions OpenAI, Anthropic et Mistral avec les clés de l’utilisateur.
 - [x] Connexions Ollama et Open WebUI configurables par espace, avec test de connexion et choix du modèle. [Guide des connexions IA](docs/connexions-ia.md)

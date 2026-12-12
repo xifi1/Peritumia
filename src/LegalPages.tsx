@@ -85,7 +85,7 @@ export const legalPages: Record<string, LegalPage> = {
     title: "Confidentialité",
     description:
       "Découvrez quelles données le site public Peritumia traite, comment gérer votre choix de mesure d’audience et comment exercer vos droits.",
-    updated: <time dateTime="2026-12-11">11 décembre 2026</time>,
+    updated: <time dateTime="2026-12-12">12 décembre 2026</time>,
     content: (
       <>
         <section>
@@ -211,10 +211,16 @@ export const legalPages: Record<string, LegalPage> = {
           <p>
             La consultation du corpus LEGI se fait sur l’installation. Une
             recherche effectuée avec le connecteur Openlegi lui transmet les
-            termes de la requête. Si vous utilisez l’assistant IA, le service
-            sélectionné reçoit la demande et les extraits inclus. L’édition d’un
-            document Word transmet le document complet à l’instance Euro-Office
-            configurée.{" "}
+            termes de la requête. Lorsque vous lancez une recherche, une veille
+            ou un contrôle sur Judilibre, la Cour de cassation reçoit via PISTE
+            les critères saisis ou la référence demandée. Pour rechercher une
+            entreprise, le logiciel transmet les termes saisis à l’API Recherche
+            d’entreprises. Les consultations du BODACC et du registre national
+            des entreprises transmettent le SIREN et, selon l’action choisie,
+            les filtres ou la référence du document à la DILA ou à l’INPI. Si
+            vous utilisez l’assistant IA, le service sélectionné reçoit la
+            demande et les extraits inclus. L’édition d’un document Word
+            transmet le document complet à l’instance Euro-Office configurée.{" "}
             <a href="https://github.com/xifi1/Peritumia/blob/main/docs/privacy.md">
               Consulter le détail des données traitées par le logiciel
             </a>
@@ -226,7 +232,7 @@ export const legalPages: Record<string, LegalPage> = {
   },
   "/licence": {
     title: "Licence open source",
-    updated: <time dateTime="2026-10-01">1er octobre 2026</time>,
+    updated: <time dateTime="2026-12-12">12 décembre 2026</time>,
     description:
       "Consultez la licence GNU AGPLv3 de Peritumia, les conditions de réutilisation et de redistribution du logiciel et les notices des composants tiers.",
     content: (
@@ -288,9 +294,9 @@ export const legalPages: Record<string, LegalPage> = {
           <h2>Services externes</h2>
           <p>
             La licence du code ne fournit pas d’accès à OpenAI, Anthropic,
-            Mistral, Ollama Cloud, Open WebUI ou Openlegi. Vous configurez vos
-            propres accès et restez soumis aux conditions des services que vous
-            choisissez.
+            Mistral, Ollama Cloud, Open WebUI, Openlegi, Judilibre via PISTE ou
+            aux services de l’INPI. Vous configurez vos propres accès et restez
+            soumis aux conditions des services que vous choisissez.
           </p>
         </section>
         <section>

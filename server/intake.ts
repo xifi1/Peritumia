@@ -3,6 +3,9 @@ import { Router } from "express";
 import { z } from "zod";
 import { db, get, put } from "./store";
 import { currentAccess } from "./access";
+import { protectedCompanyName } from "../shared/matter-companies";
+import { syncMatterCompanies } from "./matter-companies";
+import { resolveCompanyHit } from "./company-search";
 import type { Matter } from "../src/types";
 import {
   initialParty,
@@ -48,17 +51,55 @@ const partiesSchema = z
       name,
       role: z.enum(partyRoles),
       aliases: z.array(name).max(12),
+      company: z
+        .object({
+          siren: z.string().regex(/^\d{9}$/),
+          sourceToken: z.uuid().optional(),
+        })
+        .optional(),
     }),
   )
   .min(1)
   .max(30);
 const changes = z.object({
+  removedCompanies: z
+    .array(z.string().regex(/^\d{9}$/))
+    .max(30)
+    .default([]),
   parties: partiesSchema,
   expected: z.number().int().nonnegative(),
 });
 const fail = (message: string, status = 400) =>
   Object.assign(new Error(message), { status });
 const missing = () => fail("Fiche introuvable.", 404);
+
+function verifiedParties(
+  input: z.infer<typeof partiesSchema>,
+  previous?: IntakeSummary,
+): IntakeParty[] {
+  const linked = new Set<string>();
+  return input.map(({ company, ...party }) => {
+    if (!company) return party;
+    if (linked.has(company.siren))
+      throw fail(
+        "Une entreprise ne peut être rattachée qu’une fois à la même fiche.",
+      );
+    linked.add(company.siren);
+    if (company.sourceToken) {
+      const { sourceToken: _, ...snapshot } = resolveCompanyHit(
+        company.siren,
+        company.sourceToken,
+      );
+      return { ...party, company: snapshot };
+    }
+    const saved = previous?.parties.find(
+      (p) => p.company?.siren === company.siren,
+    )?.company;
+    if (!saved)
+      throw fail("Recherchez l’entreprise et sélectionnez-la à nouveau.", 409);
+    return { ...party, company: saved };
+  });
+}
 function transaction<T>(work: () => T) {
   db.exec("BEGIN IMMEDIATE");
   try {
@@ -160,10 +201,16 @@ function normalized(name: string) {
     .sort()
     .join(" ");
 }
+function partyNames(p: IntakeParty) {
+  return [p.name, ...p.aliases, p.company?.name ?? ""]
+    .filter((name) => !p.company || name !== protectedCompanyName)
+    .map(normalized)
+    .filter(Boolean);
+}
 function findMatches(parties: IntakeParty[], exclude?: string) {
   const queries = parties.map((p) => ({
     p,
-    keys: new Set([p.name, ...p.aliases].map(normalized).filter(Boolean)),
+    keys: new Set(partyNames(p)),
   }));
   const result: {
     source: Source;
@@ -174,12 +221,22 @@ function findMatches(parties: IntakeParty[], exclude?: string) {
   for (const source of sources()) {
     if (source.key === exclude) continue;
     for (const party of source.parties) {
-      const names = [party.name, ...party.aliases].map(normalized);
+      const names = partyNames(party);
       for (const { p: query, keys } of queries) {
-        if (!names.some((n) => keys.has(n))) continue;
+        const sameSiren =
+          party.company && party.company.siren === query.company?.siren;
+        if (!sameSiren && !names.some((n) => keys.has(n))) continue;
         const pair = createHash("sha256")
           .update(
-            JSON.stringify([party.name, party.role, query.name, query.role]),
+            JSON.stringify([
+              party.name,
+              party.role,
+              query.name,
+              query.role,
+              ...(party.company || query.company
+                ? [party.company?.siren, query.company?.siren]
+                : []),
+            ]),
           )
           .digest("hex");
         result.push({ source, party, query, key: source.key + "#" + pair });
@@ -200,6 +257,9 @@ function visibleMatches(found: Found): IntakeMatch[] {
         party: party.name,
         role: party.role,
         query: query.name,
+        ...(party.company && party.company.siren === query.company?.siren
+          ? { siren: party.company.siren }
+          : {}),
       });
   }
   return [...matches.values()];
@@ -255,6 +315,7 @@ function createFile(
     new Date().toISOString(),
   );
   const file = summary(findFile(id));
+  if (matterId) syncMatterCompanies(matterId, parties);
   routePrivate(file);
   return file;
 }
@@ -275,7 +336,14 @@ export function saveOpening(matter: Matter, intake: unknown) {
   return transaction(() => {
     const a = currentAccess(true);
     const parties = ensureClient(
-      options.parties ?? [initialParty(matter.client)],
+      options.parties
+        ? verifiedParties(
+            options.parties,
+            options.contactId
+              ? summary(findFile(options.contactId))
+              : undefined,
+          )
+        : [initialParty(matter.client)],
       matter.client,
     );
     if (options.reviewed) {
@@ -323,6 +391,7 @@ export function saveOpening(matter: Matter, intake: unknown) {
         prefix,
         a.userId,
       );
+      syncMatterCompanies(matter.id, parties);
       routePrivate(summary(findFile(String(old.id))));
     } else {
       put("matters", matter);
@@ -333,7 +402,7 @@ export function saveOpening(matter: Matter, intake: unknown) {
 }
 export function newContact(input: unknown) {
   const b = z.object({ id: z.uuid(), parties: partiesSchema }).parse(input);
-  return transaction(() => createFile(b.id, b.parties, null));
+  return transaction(() => createFile(b.id, verifiedParties(b.parties), null));
 }
 export function previewIntake(input: unknown) {
   currentAccess(true);
@@ -345,22 +414,33 @@ export function previewIntake(input: unknown) {
     })
     .parse(input);
   let exclude: string | undefined;
-  if (b.fileId) exclude = ownKey(summary(findFile(b.fileId)));
+  const current = b.fileId ? summary(findFile(b.fileId)) : undefined;
+  if (current) exclude = ownKey(current);
   else if (b.matterId) exclude = "matter/" + matterRow(b.matterId).id;
-  return visibleMatches(findMatches(b.parties, exclude));
+  return visibleMatches(
+    findMatches(verifiedParties(b.parties, current), exclude),
+  );
 }
 export function saveParties(id: string, input: unknown) {
   const b = changes.parse(input);
   return transaction(() => {
     currentAccess(true);
     const old = summary(findFile(id));
-    if (old.matterId) ensureClient(b.parties, matterRow(old.matterId).client);
+    const parties = verifiedParties(b.parties, old);
+    if (old.matterId) ensureClient(parties, matterRow(old.matterId).client);
     if (b.expected !== old.revision)
       throw fail("La fiche a changé. Rechargez-la.", 409);
-    if (JSON.stringify(old.parties) !== JSON.stringify(b.parties))
+    if (JSON.stringify(old.parties) !== JSON.stringify(parties))
       db.prepare(
         "UPDATE intake_files SET parties=?, revision=revision+1 WHERE id=?",
-      ).run(JSON.stringify(b.parties), id);
+      ).run(JSON.stringify(parties), id);
+    if (old.matterId)
+      syncMatterCompanies(
+        old.matterId,
+        parties,
+        old.parties,
+        b.removedCompanies,
+      );
     const file = summary(findFile(id));
     routePrivate(file);
     return file;
@@ -430,7 +510,11 @@ export function reviewLegacy(id: string, input: unknown) {
       db.prepare("SELECT id FROM intake_files WHERE matter_id=?").get(id)
     )
       throw fail("Cette fiche existe déjà. Rechargez-la.", 409);
-    return createFile(randomUUID(), ensureClient(b.parties, m.client), id);
+    return createFile(
+      randomUUID(),
+      ensureClient(verifiedParties(b.parties), m.client),
+      id,
+    );
   });
 }
 export function recordDecision(id: string, input: unknown) {

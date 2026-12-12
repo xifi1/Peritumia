@@ -228,7 +228,10 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
     }
     if (path === "/confidentialite") {
       const notice = page.getByRole("main");
-      await expect(notice.locator('time[datetime="2026-12-11"]')).toBeVisible();
+      await expect(notice.locator('time[datetime="2026-12-12"]')).toBeVisible();
+      await expect(notice).toContainText("Judilibre");
+      await expect(notice).toContainText("BODACC");
+      await expect(notice).toContainText("INPI");
       await expect(notice).not.toContainText(/en cours de finalisation/i);
       await expect(
         notice.locator('a[href="mailto:admin@peritumia.fr"]').first(),

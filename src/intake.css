@@ -19,6 +19,17 @@
   gap: 0.65rem;
   margin-bottom: 0.9rem;
 }
+.intake-company {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-left: 2px solid var(--ink);
+  background: var(--soft);
+  font-size: 13px;
+}
+.intake-company span {
+  color: var(--muted);
+}
 .intake-person + .intake-person {
   border-top: 1px solid var(--line);
   padding-top: 1rem;

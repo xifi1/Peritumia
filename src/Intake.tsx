@@ -1,4 +1,8 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useState, type FormEvent } from "react";
+import {
+  protectedCompanyName,
+  type CompanySnapshot,
+} from "../shared/matter-companies";
 import { api } from "./api";
 import { Modal } from "./components";
 import type { Matter } from "./types";
@@ -17,7 +21,13 @@ import {
 } from "../shared/intake";
 import "./intake.css";
 
-type PartyInput = { name: string; role: PartyRole; aliases: string };
+const CompanySearch = lazy(() => import("./CompanySearch"));
+type PartyInput = {
+  name: string;
+  role: PartyRole;
+  aliases: string;
+  company?: CompanySnapshot & { sourceToken?: string };
+};
 const areas = [
   "Droit civil",
   "Droit commercial",
@@ -65,9 +75,23 @@ export function IntakeEditor({
   function update(i: number, value: Partial<PartyInput>) {
     change(values.map((p, n) => (n === i ? { ...p, ...value } : p)));
   }
+  function confirmRemoval(p: PartyInput) {
+    return (
+      !p.company ||
+      !file?.matterId ||
+      !file.parties.some((old) => old.company?.siren === p.company?.siren) ||
+      window.confirm(
+        "Dissocier cette entreprise à l’enregistrement ? La veille BODACC et son historique seront supprimés. Les pièces INPI resteront dans le dossier.",
+      )
+    );
+  }
   function parties() {
     return values.map((p) => ({
-      ...p,
+      role: p.role,
+      company: p.company && {
+        siren: p.company.siren,
+        sourceToken: p.company.sourceToken,
+      },
       name: p.name.trim(),
       aliases: p.aliases
         .split("\n")
@@ -139,6 +163,12 @@ export function IntakeEditor({
           await api<IntakeSummary>(path, {
             expected: file?.revision ?? 0,
             parties: payload,
+            removedCompanies: file?.parties.flatMap((p) =>
+              p.company &&
+              !payload.some((n) => n.company?.siren === p.company?.siren)
+                ? [p.company.siren]
+                : [],
+            ),
           }),
         );
       }
@@ -192,6 +222,69 @@ export function IntakeEditor({
                   onChange={(e) => update(i, { name: e.target.value })}
                 />
               </label>
+              {p.company && (
+                <div className="intake-company">
+                  <strong>
+                    {p.company.name} · SIREN {p.company.siren}
+                  </strong>
+                  <span>{p.company.address}</span>
+                  {p.company.leaders.length > 0 && (
+                    <span>
+                      Dirigeants déclarés · {p.company.leaders.join(", ")}
+                    </span>
+                  )}
+                  {p.name !== p.company.name && (
+                    <p>
+                      Vérifiez que « {p.name} » correspond à cette entreprise
+                      avant l’enregistrement.
+                    </p>
+                  )}
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() => {
+                      if (confirmRemoval(p)) update(i, { company: undefined });
+                    }}
+                  >
+                    Dissocier l’entreprise
+                  </button>
+                </div>
+              )}
+              <Suspense fallback={<span>Ouverture du répertoire…</span>}>
+                <CompanySearch
+                  onSelect={(company) => {
+                    if (
+                      p.company &&
+                      company.siren !== p.company.siren &&
+                      !confirmRemoval(p)
+                    )
+                      return;
+                    const locked = Boolean(matter || file?.matterId) && i === 0;
+                    if (
+                      locked &&
+                      p.name !== company.name &&
+                      !window.confirm(
+                        "Rattacher « " +
+                          company.name +
+                          " » au client « " +
+                          p.name +
+                          " » ? Le nom du client au dossier restera inchangé.",
+                      )
+                    )
+                      return;
+                    const displayName =
+                      company.name === protectedCompanyName
+                        ? ((!p.company || p.company.siren === company.siren) &&
+                            p.name.trim()) ||
+                          "Entreprise · SIREN " + company.siren
+                        : company.name;
+                    update(i, {
+                      company,
+                      name: locked ? p.name : displayName.slice(0, 200),
+                    });
+                  }}
+                />
+              </Suspense>
               {i > 0 && (
                 <label>
                   Rôle de la partie {i + 1}
@@ -222,7 +315,10 @@ export function IntakeEditor({
                 <button
                   type="button"
                   className="text-button"
-                  onClick={() => change(values.filter((_, n) => n !== i))}
+                  onClick={() => {
+                    if (confirmRemoval(p))
+                      change(values.filter((_, n) => n !== i));
+                  }}
                 >
                   Retirer la partie {i + 1}
                 </button>
@@ -311,6 +407,7 @@ function MatchList({ matches }: { matches: IntakeMatch[] }) {
             {matches.map((m, i) => (
               <li key={i}>
                 {m.query} → {m.party} · {partyRoleLabels[m.role]} · {m.source}
+                {m.siren && <strong> · Même SIREN {m.siren}</strong>}
               </li>
             ))}
           </ul>
@@ -324,7 +421,7 @@ function MatchList({ matches }: { matches: IntakeMatch[] }) {
     </div>
   );
 }
-function Review({
+export function Review({
   fileId,
   onClose,
   onEdit,
@@ -394,6 +491,7 @@ function Review({
               {file.parties.map((p, i) => (
                 <li key={i}>
                   {p.name} · {partyRoleLabels[p.role]}
+                  {p.company && " · SIREN " + p.company.siren}
                   {p.aliases.length ? " · " + p.aliases.join(", ") : ""}
                 </li>
               ))}
@@ -511,11 +609,13 @@ type View =
   | { kind: "edit"; file?: IntakeSummary }
   | { kind: "review"; id: string };
 export function IntakePanel({
+  onChange,
   matter,
   team,
   onCreate,
 }: {
   matter?: Matter;
+  onChange?: () => void;
   team: boolean;
   onCreate?: (file: IntakeSummary) => void;
 }) {
@@ -681,7 +781,10 @@ export function IntakePanel({
           matter={matter}
           team={team}
           onClose={() => setView(undefined)}
-          onSaved={(file) => setView({ kind: "review", id: file.id })}
+          onSaved={(file) => {
+            onChange?.();
+            setView({ kind: "review", id: file.id });
+          }}
         />
       )}
     </div>

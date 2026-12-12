@@ -1,3 +1,4 @@
+import type { CompanySnapshot } from "./matter-companies";
 export const partyRoles = [
   "client",
   "adverse",
@@ -11,7 +12,12 @@ export const partyRoleLabels: Record<PartyRole, string> = {
   representative: "Représentant",
   other: "Autre intervenant",
 };
-export type IntakeParty = { name: string; role: PartyRole; aliases: string[] };
+export type IntakeParty = {
+  name: string;
+  role: PartyRole;
+  aliases: string[];
+  company?: CompanySnapshot;
+};
 export const decisionLabels = {
   homonym: "Homonyme écarté",
   cleared: "Intervention retenue",
@@ -20,6 +26,7 @@ export const decisionLabels = {
 };
 export type DecisionKind = keyof typeof decisionLabels;
 export type IntakeMatch = {
+  siren?: string;
   key: string;
   source: string;
   query: string;

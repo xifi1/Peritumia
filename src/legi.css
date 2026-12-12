@@ -5,6 +5,8 @@
   border-bottom: 1px solid var(--line);
 }
 .sources-page .source-tabs button {
+  min-width: 0;
+  overflow-wrap: anywhere;
   min-height: 44px;
   padding: 8px 0 12px;
   color: #63635d;
@@ -224,6 +226,20 @@
   padding: 5px 8px;
   background: var(--soft);
   border-radius: 5px;
+}
+.judilibre-selected {
+  align-items: center;
+  font-size: 13px;
+}
+.judilibre-selected button {
+  max-width: 100%;
+  min-height: 32px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.sources-page > .judilibre-selected {
+  margin-bottom: 12px;
 }
 .legi-reader-modal {
   width: min(1150px, 95vw);

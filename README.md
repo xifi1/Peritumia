@@ -76,7 +76,7 @@ Le projet Vercel `peritumia` publie uniquement la présentation et les instructi
 
 Le domaine canonique est `https://peritumia.fr`. Les domaines `www.peritumia.fr`, `peritumia.eu`, `www.peritumia.eu` et `peritumia.vercel.app` redirigent vers le même chemin sur ce domaine. La compilation génère le contenu HTML, le titre, la description et l’URL canonique de chaque page à partir du catalogue de routes de `src/PublicPages.tsx`. Le sitemap est annoncé dans `robots.txt`. Après publication, son adresse à soumettre dans la propriété `peritumia.fr` de Google Search Console est `https://peritumia.fr/sitemap.xml`.
 
-Vercel fournit la configuration de Web Analytics à Vite pendant la compilation. Les clés IA, les accès Openlegi et les données de cabinet restent dans l’installation de l’utilisateur.
+Vercel fournit la configuration de Web Analytics à Vite pendant la compilation. Les clés IA, les accès à Openlegi et à Judilibre ainsi que les données de cabinet restent dans l’installation de l’utilisateur.
 
 Le workflow **Deploy public site** publie le commit de `main` après le succès de **CI**. Après les tests du site, `node scripts/stage-vercel-site.mjs <répertoire-vide>` y copie les sources publiques, les images publiées, les manifestes npm et la notice des dépendances générée par `npm run licenses:notices`. Vercel CLI envoie ce répertoire à Vercel, où Vite compile le site avec la configuration du nouveau déploiement. Le workflow vérifie les routes, les redirections et les ressources servies, puis attribue les domaines de production si le commit est toujours le dernier de `main`. Les déploiements Git directs sont désactivés dans `vercel.json`.
 
@@ -303,6 +303,21 @@ Les URL de téléchargement utilisent des jetons aléatoires à durée limitée.
 Le plugin Peritumia relie l’assistant au document par l’API de plugins d’Euro-Office ; aucun CDN n’est chargé. Les bibliothèques de la suite bureautique conservent leurs mentions de licence (voir `server/vendor/README.md`).
 
 Documentation : [installation officielle Euro-Office](https://euro-office.github.io/documentation/installation/docker/), [code de l’API d’intégration](https://github.com/Euro-Office/web-apps/blob/master/apps/api/documents/api.js).
+
+## Entreprises, BODACC et INPI
+
+Dans **Mes dossiers**, [rattachez une entreprise](docs/entreprises.md) à un client ou à un adversaire par nom, SIREN ou SIRET. Le contrôle des parties recherche aussi les SIREN identiques. La fiche du dossier permet de consulter les dirigeants et les chiffres diffusés, de suivre les annonces du BODACC et de prévisualiser puis importer les actes et comptes publics du RNE.
+
+La recherche d’entreprises et le BODACC fonctionnent sans clé. Pour les documents du registre, un administrateur configure les accès de l’espace dans **Paramètres → INPI**. Chaque interrogation externe est explicite. La synthèse juridique et financière est préparée localement à partir des sources retenues. Les mentions d’identité peuvent être reprises dans les modèles et l’éditeur Word.
+
+## Jurisprudence avec Judilibre
+
+Dans **Paramètres → Judilibre**, l’administrateur configure [l’accès PISTE de l’espace](docs/judilibre-connexion.md). Choisissez le bac à sable pour les essais ou la production pour les recherches du cabinet. Les identifiants sont chiffrés sur le serveur. Cette connexion est indépendante d’Openlegi et des fournisseurs IA.
+
+- Dans **Sources juridiques → Judilibre**, [recherchez et consultez une décision](docs/judilibre-recherche.md) de la Cour de cassation ou d’une autre juridiction couverte. Vous pouvez copier la référence ou sélectionner un passage précis.
+- Dans le dossier, [contrôlez un pourvoi ou un ECLI et suivez une recherche](docs/judilibre-veille.md). Chaque interrogation est déclenchée par l’utilisateur. Évitez les noms et faits confidentiels dans les critères.
+- Pour la prochaine demande à l’assistant, joignez jusqu’à trois décisions de 40 000 caractères chacune. Sélectionnez un extrait si nécessaire. Peritumia vérifie la provenance côté serveur sans rappeler PISTE. Relisez, masquez ou retirez le passage dans l’aperçu. Le fournisseur IA reçoit les passages retenus après confirmation.
+- La réponse conserve un lien vers chaque source incluse. Une nouvelle demande nécessite de joindre à nouveau les décisions. Si la session change, si l’accès Judilibre est remplacé ou si la copie temporaire expire, rouvrez la décision.
 
 ## Openlegi
 

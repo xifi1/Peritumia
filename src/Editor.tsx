@@ -13,6 +13,7 @@ import { documentText } from "./DocumentText";
 import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
 import type { DocumentClause } from "../shared/clauses";
 import LegiBrowser from "./LegiBrowser";
+import CompanyUse from "./CompanyUse";
 import { legiCitation } from "../shared/legi";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -793,6 +794,26 @@ export default function Editor({
         >
           <Quotes size={17} /> Citer un article LEGI
         </button>
+        {!readOnly && draft.matterId && (
+          <CompanyUse
+            key={draft.matterId}
+            matterId={draft.matterId}
+            disabled={!bridgeReady || !!working}
+            onUse={async (text) => {
+              if (live.current.draft.matterId !== draft.matterId)
+                throw new Error("Le dossier a changé. Rouvrez la fiche.");
+              const p = document.createElement("p");
+              p.textContent = text;
+              setWorking("Insertion de la mention…");
+              try {
+                await call("append", p.outerHTML);
+                onChange(live.current.draft);
+              } finally {
+                setWorking("");
+              }
+            }}
+          />
+        )}
         {!readOnly && (
           <CabinetMemory
             disabled={!bridgeReady || !!working}

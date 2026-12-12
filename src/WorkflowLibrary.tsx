@@ -1,4 +1,5 @@
 import TeamTemplateEditor from "./TeamTemplateEditor";
+import CompanyUse from "./CompanyUse";
 import { api } from "./api";
 import ContractAssemblyForm from "./ContractAssemblyForm";
 import {
@@ -303,6 +304,24 @@ function Preparation({
             ))}
           </select>
         </label>
+        {matterId && template.fields.length > 0 && (
+          <CompanyUse
+            key={matterId}
+            matterId={matterId}
+            fields={template.fields}
+            disabled={!!working}
+            onUse={(text, id) => {
+              const field = template.fields.find((f) => f.id === id);
+              if (!field) throw new Error("Choisissez un champ de ce modèle.");
+              const next = [answers[id], text]
+                .filter(Boolean)
+                .join(field.multiline ? "\n" : " · ");
+              if (next.length > 10000)
+                throw new Error("Cette mention dépasse la limite du champ.");
+              setAnswers((old) => ({ ...old, [id]: next }));
+            }}
+          />
+        )}
         <div className="workflow-fields">
           {template.fields.map((f) => {
             const required = f.required || clauseFieldNames.has(f.label.trim());

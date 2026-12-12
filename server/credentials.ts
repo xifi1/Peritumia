@@ -14,6 +14,8 @@ import type { Provider } from "../src/types";
 import { customProvider, type ProviderConnection } from "../shared/providers";
 import { openlegiNetworkAddress } from "./openlegi-endpoints";
 import { validateProviderUrl } from "./provider-endpoints";
+import type { JudilibreSettings } from "../shared/judilibre";
+import type { InpiSettings } from "../shared/inpi";
 db.exec(
   "CREATE TABLE IF NOT EXISTS credentials (workspace_id TEXT NOT NULL, kind TEXT NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(workspace_id,kind))",
 );
@@ -65,9 +67,23 @@ function readSealed(workspace: string, kind: string) {
 }
 // A fresh authenticated ciphertext is written on every configuration change.
 // Its fingerprint works across restarts without exposing credentials or URLs.
-export function credentialRevision(kind: Provider | "openlegi") {
+export function credentialRevision(
+  kind: Provider | "openlegi" | "judilibre" | "inpi",
+) {
   const sealed = readSealed(currentAccess().workspaceId, kind);
   return sealed ? createHash("sha256").update(sealed).digest("hex") : undefined;
+}
+export function readInpiCredential() {
+  return read<InpiSettings>(currentAccess().workspaceId, "inpi");
+}
+export function writeInpiCredential(value?: InpiSettings) {
+  write(requireAdmin().workspaceId, "inpi", value);
+}
+export function readJudilibreCredential() {
+  return read<JudilibreSettings>(currentAccess().workspaceId, "judilibre");
+}
+export function writeJudilibreCredential(value?: JudilibreSettings) {
+  write(requireAdmin().workspaceId, "judilibre", value);
 }
 export function openlegiReviewDestination() {
   const config = read<OpenlegiConfig>(currentAccess().workspaceId, "openlegi");

@@ -1,0 +1,244 @@
+.judi-settings,
+.judi-search,
+.judi-reader {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+}
+.judi-settings,
+.judi-reader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.judi-search .source-search {
+  margin: 18px 0 24px;
+}
+.judi-search fieldset,
+.judi-settings fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.judi-search .judi-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.judi-settings legend {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  padding: 0;
+}
+.judi-settings .judi-line h2 {
+  margin: 0;
+}
+.judi-filters,
+.judi-credentials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 20px;
+  margin-bottom: 20px;
+}
+.judi-credentials {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.judi-credentials .judi-full {
+  grid-column: 1/-1;
+}
+.judi-reader label,
+.judi-credentials label,
+.judi-filters label {
+  display: grid;
+  min-width: 0;
+  gap: 7px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.judi-credentials :is(input, select),
+.judi-filters :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 400;
+  padding: 10px;
+}
+.judi-filters select:disabled {
+  opacity: 0.65;
+}
+.judi-search .source-query input {
+  min-width: 0;
+  color: var(--ink);
+}
+.judi-line,
+.judi-actions,
+.judi-connection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+.judi-line {
+  justify-content: space-between;
+}
+.judi-actions {
+  font-size: 13px;
+}
+.judi-actions p {
+  flex-basis: 100%;
+}
+.judi-actions .text-button,
+.judi-link {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 13px;
+  text-underline-offset: 3px;
+}
+.judi-actions .text-button,
+.judi-line .text-button {
+  padding: 6px 0;
+  min-height: 32px;
+}
+.judi-connection {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.judi-connection > div {
+  flex: 1 1 190px;
+}
+.judi-connection p,
+.judi-hint,
+.judi-meta {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.judi-search form .judi-hint {
+  margin-top: 12px;
+}
+.judi-settings fieldset .judi-hint {
+  margin-bottom: 16px;
+}
+.judi-alert,
+.judi-notice {
+  font-size: 13px;
+  padding: 12px 16px;
+  color: var(--ink);
+  background: var(--soft);
+  border-left: 2px solid var(--line-strong);
+}
+.judi-alert,
+.settings-panel.judi-settings .judi-alert {
+  color: #753814;
+  background: #fff3dd;
+  border-color: #c2824a;
+}
+.judi-search :is(.judi-notice, .judi-alert) {
+  margin: 14px 0;
+}
+.judi-search section > .judi-line {
+  margin-bottom: 16px;
+}
+.judi-search h3 {
+  font-weight: 500;
+  line-height: 1.5;
+  scroll-margin-top: 24px;
+}
+.judi-hit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+  font-size: 14px;
+}
+.judi-hit h4 {
+  margin: 0;
+}
+.judi-hit h4 button {
+  font-weight: 600;
+  padding: 0;
+  text-align: left;
+  line-height: 1.5;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.judi-hit h4 button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.judi-reader {
+  padding: clamp(16px, 3vw, 28px);
+}
+.judi-reader h3 {
+  font-size: 18px;
+  line-height: 1.45;
+  margin: 0 0 6px;
+}
+.judi-reader textarea {
+  width: 100%;
+  min-width: 0;
+}
+.judi-reader .judi-decision {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(12px, 2vw, 22px);
+  min-height: 180px;
+  height: clamp(200px, 40dvh, 580px);
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  resize: vertical;
+}
+.judi-reader > .judi-actions:last-child {
+  justify-content: flex-end;
+}
+:is(.judi-line, .judi-actions, .judi-connection, .judi-settings, .judi-search)
+  button {
+  white-space: normal;
+}
+@media (max-width: 950px) {
+  .judi-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .judi-filters,
+  .judi-credentials {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .judi-reader .judi-decision,
+  .judi-search .source-query > input {
+    font-size: 16px;
+  }
+  .judi-reader > .judi-actions:last-child button,
+  .judi-connection button {
+    width: 100%;
+  }
+  .judi-actions,
+  .judi-line {
+    gap: 8px 12px;
+  }
+  .judi-search .source-query {
+    flex-wrap: wrap;
+  }
+  .judi-search .source-query button {
+    width: 100%;
+  }
+  .judi-search nav.judi-actions {
+    gap: 8px;
+  }
+  .judi-search nav.judi-actions button {
+    padding: 8px;
+  }
+}

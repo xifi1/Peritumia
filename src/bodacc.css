@@ -1,0 +1,70 @@
+.bodacc-watch {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+  max-width: 100%;
+  margin: 1.1rem 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+.bodacc-watch :is(h4, p, fieldset) {
+  margin: 0;
+}
+.bodacc-watch :is(small, label) {
+  color: var(--muted);
+  line-height: 1.5;
+}
+.bodacc-watch :is(button, input, select, label, fieldset, details, article) {
+  min-width: 0;
+  max-width: 100%;
+}
+.bodacc-watch :is(.bodacc-row, .bodacc-query) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: end;
+}
+.bodacc-watch .bodacc-query {
+  border: 1px solid var(--line);
+  padding: 0.8rem;
+  border-radius: 6px;
+}
+.bodacc-watch label,
+.bodacc-watch .bodacc-report,
+.bodacc-watch .bodacc-notice {
+  display: grid;
+  gap: 0.35rem;
+}
+.bodacc-watch .bodacc-report {
+  border-left: 3px solid var(--line);
+  padding-left: 0.8rem;
+}
+.bodacc-watch .bodacc-notice,
+.bodacc-watch .bodacc-history {
+  border-top: 1px solid var(--line);
+  padding-top: 0.65rem;
+}
+.bodacc-watch .bodacc-history {
+  margin-top: 0.6rem;
+}
+.bodacc-watch .bodacc-warning {
+  color: #85400a;
+}
+.bodacc-watch summary {
+  cursor: pointer;
+}
+.bodacc-watch .text-button {
+  white-space: normal;
+  text-align: left;
+}
+@media (max-width: 640px) {
+  .bodacc-watch .bodacc-query label,
+  .bodacc-watch .bodacc-row label {
+    width: 100%;
+  }
+  .bodacc-watch .bodacc-query {
+    padding: 0.65rem;
+  }
+}

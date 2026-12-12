@@ -1,6 +1,12 @@
 import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import "./workflow-journeys.css";
+import "./legi.css";
+import type { JudilibreDecision } from "../shared/judilibre";
+import {
+  judilibreSelectionLimit,
+  judilibreExcerptLimit,
+} from "../shared/chat-review";
 import AccountSettings from "./AccountSettings";
 import { IntakeEditor, IntakePanel } from "./Intake";
 import type { IntakeSummary } from "../shared/intake";
@@ -37,7 +43,6 @@ import PieceViewer from "./PieceViewer";
 import { ActiveTimer } from "./TimeTracking";
 import MatterControls from "./MatterControls";
 import { CabinetMemory } from "./CabinetMemory";
-import LitigationTools from "./LitigationTools";
 import { AssignedApprovals } from "./VersionApprovalPanel";
 import DocumentHistory from "./DocumentHistory";
 import { documentText } from "./DocumentText";
@@ -122,6 +127,11 @@ import {
   type PassageEdit,
 } from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
+const MatterCompanies = lazy(() => import("./MatterCompanies"));
+const InpiSettings = lazy(() => import("./InpiSettings"));
+const LitigationTools = lazy(() => import("./LitigationTools"));
+const JudilibreSearch = lazy(() => import("./JudilibreSearch"));
+const JudilibreSettings = lazy(() => import("./JudilibreSettings"));
 const LegiBrowser = lazy(() => import("./LegiBrowser"));
 const DocumentReviews = lazy(() => import("./DocumentReviews"));
 const HearingBundle = lazy(() => import("./HearingBundle"));
@@ -228,7 +238,56 @@ export default function App({
     window.scrollTo(0, 0);
   }, [page]);
   const legiLoad = useRef(0);
-  const [sourceMode, setSourceMode] = useState<"local" | "openlegi">("local");
+  const [sourceMode, setSourceMode] = useState<
+    "local" | "openlegi" | "judilibre"
+  >("local");
+  const [decisions, setDecisions] = useState<JudilibreDecision[]>([]);
+  function attachDecision(decision: JudilibreDecision, fromMatter?: string) {
+    if (
+      !decision.sourceToken ||
+      !decision.text.trim() ||
+      decision.text.length > judilibreExcerptLimit
+    ) {
+      setError(
+        "Rouvrez la décision et sélectionnez un passage de 40 000 caractères maximum.",
+      );
+      return;
+    }
+    const switchMatter = fromMatter && fromMatter !== matterId;
+    if (switchMatter) {
+      if (
+        (prompt.trim() ||
+          messages.length ||
+          pieceIds.length ||
+          tempPieces.length ||
+          workflow ||
+          decisions.length ||
+          legiArticles.length) &&
+        !window.confirm(
+          "Ouvrir une nouvelle conversation pour ce dossier ? Les éléments non enregistrés de la session en cours seront perdus.",
+        )
+      )
+        return;
+      newSession(tasks[0], fromMatter);
+      // Joining public case law must never silently select the matter's files.
+      setPieceIds([]);
+    }
+    const others = switchMatter
+      ? []
+      : decisions.filter((d) => d.id !== decision.id);
+    if (others.length >= judilibreSelectionLimit) {
+      setError(
+        "Vous avez déjà sélectionné trois décisions. Retirez-en une avant d’en ajouter une autre.",
+      );
+      return;
+    }
+    setError("");
+    setDecisions([...others, decision]);
+    if (fromMatter) navigate("assistant");
+    setNotice(
+      "Décision jointe à votre prochaine demande. Vous pourrez relire le passage avant l’envoi.",
+    );
+  }
   const [legiArticles, setLegiArticles] = useState<LegiArticle[]>([]);
   const [onboarding, setOnboarding] = useState<OnboardingProgress>();
   const [state, setState] = useState<State>(empty);
@@ -307,6 +366,7 @@ export default function App({
   const [historyDraft, setHistoryDraft] = useState<Draft>();
   const [editorRevision, setEditorRevision] = useState(0);
   const [noteEditor, setNoteEditor] = useState<NoteEditor>();
+  const [companyRevision, setCompanyRevision] = useState(0);
   const [notebookRevision, setNotebookRevision] = useState(0);
   const [highlight, setHighlight] = useState<PiecePassage>();
   const [attaching, setAttaching] = useState<MatterNote>();
@@ -393,6 +453,12 @@ export default function App({
     attach: false,
   });
   const draftVersion = useRef(0);
+  function updatePiece(piece: Piece) {
+    setState((old) => ({
+      ...old,
+      pieces: [piece, ...old.pieces.filter((p) => p.id !== piece.id)],
+    }));
+  }
   async function refresh() {
     const data = await api<State>("/state");
     setState(data);
@@ -512,6 +578,7 @@ export default function App({
     setConversationId(undefined);
     legiLoad.current++;
     setLegiArticles([]);
+    setDecisions([]);
     setPrompt("");
     setMatterId(mid);
     setPieceIds(
@@ -529,6 +596,7 @@ export default function App({
     setConversationId(undefined);
     legiLoad.current++;
     setLegiArticles([]);
+    setDecisions([]);
     setTempPieces([]);
     setPieceIds([]);
     setPrompt("");
@@ -548,6 +616,7 @@ export default function App({
     setTask(tasks.find((t) => t.title === c.task) || tasks[0]);
     setConversationId(c.id);
     setLegiArticles([]);
+    setDecisions([]);
     const generation = ++legiLoad.current;
     void Promise.allSettled(
       (c.legiIds || []).map((id) => api<LegiArticle>(`/legi/articles/${id}`)),
@@ -597,6 +666,7 @@ export default function App({
     setConversationId(undefined);
     legiLoad.current++;
     setLegiArticles([]);
+    setDecisions([]);
     setTempPieces(value.temporaryPieces);
     setPieceIds(
       value.workflow.documentIds.filter(
@@ -671,6 +741,14 @@ export default function App({
         editorText !== undefined || fresh ? undefined : conversationId,
       pieceIds: editorText !== undefined ? [] : pieceIds,
       legiIds: legiArticles.map((a) => a.id),
+      judilibre:
+        editorText !== undefined
+          ? []
+          : decisions.map(({ id, sourceToken, text }) => ({
+              id,
+              sourceToken,
+              text,
+            })),
       temporaryPieces: editorText !== undefined ? [] : tempPieces,
       editorText,
       workflow: submittedWorkflow,
@@ -738,6 +816,14 @@ export default function App({
               setEditorEdits(event.message.privateEdits || []);
             } else {
               setMessages([...history, event.message]);
+              setDecisions((current) =>
+                current.filter(
+                  (d) =>
+                    !request.judilibre.some(
+                      (s) => s.sourceToken === d.sourceToken,
+                    ),
+                ),
+              );
               setConversationId(event.conversationId);
               if (!temporary) void refresh();
             }
@@ -1297,9 +1383,37 @@ export default function App({
       </section>
     </>
   );
+  const decisionChips = decisions.length > 0 && (
+    <div
+      className="legi-selected judilibre-selected"
+      role="group"
+      aria-label="Décisions Judilibre sélectionnées"
+    >
+      <span>
+        Judilibre · prochain envoi ({decisions.length}/{judilibreSelectionLimit}
+        )
+      </span>
+      {decisions.map((d) => (
+        <button
+          key={d.id}
+          type="button"
+          aria-label={`Retirer ${d.title}`}
+          title="Retirer cette décision"
+          disabled={!!busy}
+          onClick={() =>
+            setDecisions((items) => items.filter((item) => item.id !== d.id))
+          }
+        >
+          {d.environment === "sandbox" ? "Essai · " : ""}
+          {d.title} ×
+        </button>
+      ))}
+    </div>
+  );
   function composer(home = false) {
     return (
       <div className={`composer ${home ? "home-composer" : ""}`}>
+        {decisionChips}
         {legiArticles.length > 0 && (
           <div
             className="legi-selected"
@@ -2425,6 +2539,7 @@ export default function App({
             </div>
             {!readOnly && (
               <IntakePanel
+                onChange={() => setCompanyRevision((n) => n + 1)}
                 key={currentMatter?.id ?? "registry"}
                 matter={currentMatter}
                 team={scope === "team"}
@@ -2620,6 +2735,7 @@ export default function App({
                 </Suspense>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
                   <a href="#dossier-pieces">Pièces</a>
+                  <a href="#dossier-entreprises">Entreprises</a>
                   <a href="#dossier-audience">Dossier de plaidoirie</a>
                   <a href="#dossier-contrats-signes">Contrats signés</a>
                   <a href="#dossier-remises">Remise et Télérecours</a>
@@ -2635,6 +2751,23 @@ export default function App({
                   <a href="#dossier-aide">Aide juridictionnelle</a>
                   <a href="#dossier-travaux">Travaux</a>
                 </nav>
+                <Suspense fallback={<Busy text="Ouverture des entreprises…" />}>
+                  <MatterCompanies
+                    key={currentMatter.id}
+                    matter={currentMatter}
+                    revision={companyRevision}
+                    readOnly={readOnly}
+                    team={scope === "team"}
+                    onImport={updatePiece}
+                    onSettings={() => {
+                      setSettingsTab("inpi");
+                      navigate("settings");
+                    }}
+                    onDraft={(text, title) =>
+                      createDraft(text, title, currentMatter.id, false)
+                    }
+                  />
+                </Suspense>
                 <MatterPieces
                   key={`pieces-${currentMatter.id}`}
                   matter={currentMatter}
@@ -2652,15 +2785,7 @@ export default function App({
                       label: p.label || p.name,
                     })
                   }
-                  onChange={(piece) =>
-                    setState((old) => ({
-                      ...old,
-                      pieces: [
-                        piece,
-                        ...old.pieces.filter((p) => p.id !== piece.id),
-                      ],
-                    }))
-                  }
+                  onChange={updatePiece}
                 />
                 <Suspense
                   fallback={<Busy text="Ouverture du dossier de plaidoirie…" />}
@@ -2708,17 +2833,26 @@ export default function App({
                     setHistoryDraft(d);
                   }}
                 />
-                <LitigationTools
-                  drafts={state.drafts.filter(
-                    (d) => d.matterId === currentMatter.id,
-                  )}
-                  key={"litigation-" + currentMatter.id}
-                  matterId={currentMatter.id}
-                  pieces={state.pieces.filter(
-                    (p) => p.matterId === currentMatter.id,
-                  )}
-                  readOnly={readOnly}
-                />
+                <Suspense
+                  fallback={<Busy text="Ouverture des outils du dossier…" />}
+                >
+                  <LitigationTools
+                    onAttach={
+                      readOnly || busy || uploading
+                        ? undefined
+                        : (d) => attachDecision(d, currentMatter.id)
+                    }
+                    drafts={state.drafts.filter(
+                      (d) => d.matterId === currentMatter.id,
+                    )}
+                    key={"litigation-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    pieces={state.pieces.filter(
+                      (p) => p.matterId === currentMatter.id,
+                    )}
+                    readOnly={readOnly}
+                  />
+                </Suspense>
                 <ClientFollowup
                   onPiecesChanged={refresh}
                   key={"client-" + currentMatter.id}
@@ -2949,8 +3083,8 @@ export default function App({
               <div>
                 <h1>Sources juridiques</h1>
                 <p>
-                  Consultez la bibliothèque LEGI locale ou interrogez Openlegi.
-                  Aucune clé IA n’est nécessaire.
+                  Consultez la bibliothèque LEGI locale, Openlegi ou les
+                  décisions de Judilibre. Aucune clé IA n’est nécessaire.
                 </p>
               </div>
               {sourceMode === "openlegi" && (
@@ -2983,14 +3117,22 @@ export default function App({
               >
                 Openlegi en ligne
               </button>
+              <button
+                aria-pressed={sourceMode === "judilibre"}
+                onClick={() => setSourceMode("judilibre")}
+              >
+                Judilibre
+              </button>
             </div>
-            {legiArticles.length > 0 && (
+            {decisionChips}
+            {(legiArticles.length > 0 || decisions.length > 0) && (
               <button
                 className="secondary"
                 onClick={() => navigate("assistant")}
               >
-                Continuer avec l’assistant · {legiArticles.length} source(s)
-                LEGI
+                Continuer avec l’assistant ·{" "}
+                {legiArticles.length + decisions.length} source(s)
+                {decisions.length === 0 && " LEGI"}
               </button>
             )}
             {sourceMode === "local" ? (
@@ -3023,6 +3165,16 @@ export default function App({
                       matterId,
                     )
                   }
+                />
+              </Suspense>
+            ) : sourceMode === "judilibre" ? (
+              <Suspense fallback={<Busy text="Ouverture de Judilibre…" />}>
+                <JudilibreSearch
+                  onAttach={readOnly || busy ? undefined : attachDecision}
+                  onSettings={() => {
+                    setSettingsTab("judilibre");
+                    navigate("settings");
+                  }}
                 />
               </Suspense>
             ) : (
@@ -3169,6 +3321,8 @@ export default function App({
               {[
                 { id: "ai", name: "Connexions IA", icon: Key },
                 { id: "data", name: "Données & Openlegi", icon: ShieldCheck },
+                { id: "judilibre", name: "Judilibre", icon: Scales },
+                { id: "inpi", name: "INPI", icon: Buildings },
                 { id: "team", name: "Compte & équipe", icon: Users },
               ].map((t) => (
                 <button
@@ -3183,6 +3337,24 @@ export default function App({
               ))}
             </div>
             {settingsTab === "ai" && aiSettings}
+            {settingsTab === "inpi" && (
+              <Suspense fallback={<Busy text="Ouverture des réglages INPI…" />}>
+                <InpiSettings canManage={canManage} />
+              </Suspense>
+            )}
+            {settingsTab === "judilibre" && (
+              <Suspense
+                fallback={<Busy text="Ouverture des réglages Judilibre…" />}
+              >
+                <JudilibreSettings
+                  canManage={canManage}
+                  onSearch={() => {
+                    setSourceMode("judilibre");
+                    navigate("sources");
+                  }}
+                />
+              </Suspense>
+            )}
             {settingsTab === "data" && (
               <>
                 <OpenlegiSettings

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { api } from "./api";
 import type { Piece, Draft } from "./types";
 import CitationAudit from "./CitationAudit";
+import type { JudilibreDecision } from "../shared/judilibre";
 import PleadingProposals from "./PleadingProposals";
 import { CaseExport } from "./CaseExport";
 import PieceViewer from "./PieceViewer";
@@ -23,6 +24,7 @@ import {
 import "./litigation.css";
 
 export default function LitigationTools({
+  onAttach,
   matterId,
   drafts,
   pieces,
@@ -32,6 +34,7 @@ export default function LitigationTools({
   drafts: Draft[];
   pieces: Piece[];
   readOnly: boolean;
+  onAttach?: (decision: JudilibreDecision) => void;
 }) {
   const [state, setState] = useState<LitigationState>();
   const [error, setError] = useState("");
@@ -124,6 +127,7 @@ export default function LitigationTools({
   return (
     <>
       <CitationAudit
+        onAttach={onAttach}
         matterId={matterId}
         drafts={drafts}
         pieces={pieces}

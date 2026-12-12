@@ -9,6 +9,16 @@ export const featureCatalog = [
           "Gardez la trace d’une consultation, même sans mandat. À l’ouverture d’un dossier, vérifiez les noms des parties parmi les contacts antérieurs et consignez votre décision en cas de correspondance.",
       },
       {
+        title: "Fiches entreprises et veille BODACC",
+        description:
+          "Identifiez un client ou un adversaire par son SIREN, vérifiez les dirigeants déclarés et consultez les annonces commerciales à la demande. Reprenez la société dans vos modèles ou préparez une synthèse sourcée.",
+      },
+      {
+        title: "Actes et comptes du RNE",
+        description:
+          "Avec les accès INPI du cabinet, prévisualisez les PDF publics d’une entreprise et importez les actes ou comptes choisis dans les pièces du dossier.",
+      },
+      {
         title: "Fiche du premier rendez-vous",
         description:
           "Comparez les voies amiables et contentieuses avec le client. Remettez-lui une fiche PDF d’une page avec vos estimations de coût et de délai, son choix et la prochaine démarche.",
@@ -96,9 +106,14 @@ export const featureCatalog = [
           "Avec votre connexion Openlegi, recherchez des sources Légifrance sans clé IA. Dans l’assistant, suivez les étapes d’une recherche et ouvrez les références proposées.",
       },
       {
+        title: "Décisions et veille Judilibre",
+        description:
+          "Avec votre accès PISTE, filtrez la jurisprudence par juridiction, chambre, date et solution. Lisez la décision, joignez un passage à votre question ou relancez une veille dans le dossier.",
+      },
+      {
         title: "Vérification des références",
         description:
-          "Repérez les articles et décisions cités, contrôlez les correspondances et consignez votre conclusion. Les requêtes Openlegi se font sur confirmation.",
+          "Repérez les articles et décisions cités, contrôlez les correspondances et consignez votre conclusion. Vous décidez quand interroger Openlegi ou vérifier un pourvoi ou un ECLI sur Judilibre.",
       },
       {
         title: "Bibliothèque LEGI locale",

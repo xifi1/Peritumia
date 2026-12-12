@@ -60,7 +60,8 @@ const article = new RegExp(
   "gi",
 );
 const ids = /\b(LEGIARTI|JURITEXT|CETATEXT)\d{12}\b/gi;
-const pourvoi = /\b\d{2}[-‑–]\d{2}\.?\d{3}\b/g;
+const pourvoi =
+  /\b(\d{2})[ \u00a0\u202f]*[-‐‑‒–—−﹣－][ \u00a0\u202f]*(\d{2})[.\u00a0\u202f]?(\d{3})\b/g;
 const administrative =
   /\b(?:Conseil d[’']État|Conseil d[’']Etat|CE|CAA|Tribunal administratif|Cour administrative d[’']appel)\b[^;\r\n«»]{0,86}?\bn[°ºo]\s*(\d{2}[a-z]{2}\d{4,5}|\d{5,7})\b/gi;
 const ecli = /\bECLI:FR:[A-Z0-9]{2,12}:\d{4}:[A-Z0-9.]{3,48}(?<!\.)\b/gi;
@@ -103,11 +104,7 @@ export function auditReferences(pages: { number: number; text: string }[]) {
       );
     }
     for (const m of page.text.matchAll(pourvoi))
-      add(
-        m,
-        "judicial",
-        m[0].replace(/[‑–]/, "-").replace(/(\d{2}-\d{2})(\d{3})/, "$1.$2"),
-      );
+      add(m, "judicial", m[1] + "-" + m[2] + "." + m[3]);
     for (const m of page.text.matchAll(administrative))
       add(m, "administrative", m[1].toUpperCase());
     for (const m of page.text.matchAll(ecli))

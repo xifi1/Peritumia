@@ -58,7 +58,7 @@ export type PieceReference = {
 export type Source = {
   title: string;
   url: string;
-  origin?: "legi" | "openlegi";
+  origin?: "legi" | "openlegi" | "judilibre";
 };
 export type Message = {
   role: "user" | "assistant";
