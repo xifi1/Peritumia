@@ -153,6 +153,9 @@ const files = [
 exec(
   "git",
   "archive",
+  // Default attribute lookup unpacks the entire tree, including millions of
+  // omitted LEGI blobs on a partial checkout. Only read attributes locally.
+  "--worktree-attributes",
   "--format=tar.gz",
   "--prefix=" + root + "/",
   "--output=" + join(out, archive),

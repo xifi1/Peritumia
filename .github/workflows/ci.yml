@@ -156,6 +156,7 @@ jobs:
       - name: Include SQLCipher, verify the inventory and prepare release evidence
         env:
           IMAGE: ${{ steps.installation.outputs.image }}
+          GIT_NO_LAZY_FETCH: "1"
         run: node scripts/release-evidence.mjs "$IMAGE" runtime.spdx.json evidence
       - name: Check the runtime inventory for critical vulnerabilities with fixes
         uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
