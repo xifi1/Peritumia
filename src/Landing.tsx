@@ -15,6 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
+const releaseTag = "v0.1.0-beta.2";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -368,15 +369,26 @@ export default function Landing() {
               className="lp-release-note"
               aria-label="Disponibilité du code"
             >
-              <h3>Accéder au code source</h3>
+              <p className="lp-eyebrow">Préversion · {releaseTag}</p>
+              <h3>De la réception des pièces à la clôture du dossier</h3>
               <p>
-                Le dépôt public contient les sources de Peritumia et les scripts
-                d’installation. Le code original est sous licence AGPL-3.0-only.
+                Essayez la préparation d’audience et le suivi des échéances sur
+                un dossier fictif. Le dépôt public contient les sources de
+                Peritumia. Le code original est sous licence AGPL-3.0-only.
               </p>
-              <a className="lp-text-link" href={repositoryUrl}>
-                Dépôt GitHub
-                <ArrowUpRight size={17} aria-hidden="true" />
-              </a>
+              <div className="lp-release-links">
+                <a
+                  className="lp-text-link"
+                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
+                >
+                  Archive et empreinte SHA-256
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a className="lp-text-link" href={repositoryUrl}>
+                  Dépôt GitHub
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+              </div>
             </aside>
           </div>
           <fieldset className="lp-install-choice">
@@ -412,9 +424,9 @@ export default function Landing() {
                 <article aria-labelledby="local-install-title">
                   <h3 id="local-install-title">Découvrir à votre rythme.</h3>
                   <p>
-                    Récupérez le dépôt, puis lancez ces commandes depuis son
-                    dossier. L’accès reste limité à votre machine. Sur Windows,
-                    utilisez WSL2.
+                    Décompressez l’archive source légère, puis lancez ces
+                    commandes dans le dossier obtenu. L’accès reste limité à
+                    votre machine. Sur Windows, utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
                     <code>{`./scripts/peritumia.sh init

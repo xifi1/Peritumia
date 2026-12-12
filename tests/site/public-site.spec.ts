@@ -24,6 +24,16 @@ test("Site public : installation sans compte ni appel API", async ({
     .getByRole("link", { name: "Installer Peritumia", exact: true })
     .click();
   await expect(page).toHaveURL(/#installation$/);
+  const release = page.getByRole("complementary", {
+    name: "Disponibilité du code",
+  });
+  await expect(release).toContainText("Préversion · v0.1.0-beta.2");
+  await expect(
+    release.getByRole("link", { name: "Archive et empreinte SHA-256" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.2",
+  );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
   ).toBeInViewport();
@@ -333,6 +343,9 @@ test("Démo publique : six clauses, sources du dossier et choix d’installation
   await page.getByRole("radio", { name: "Sur le serveur du cabinet" }).check();
   await expect(page.getByLabel("Initialisation du serveur")).toBeVisible();
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
+  await expect(
+    page.getByText(/Décompressez l’archive source légère/),
+  ).toBeVisible();
   await expect(page.getByLabel("Commandes d’installation")).toBeVisible();
   await expect(page.getByLabel("Initialisation du serveur")).toHaveCount(0);
   expect(apiRequests).toEqual([]);

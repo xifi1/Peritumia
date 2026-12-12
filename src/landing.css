@@ -176,7 +176,12 @@
 .lp-release-note h3 {
   font-size: 17px;
 }
-.lp-release-note p,
+.lp-release-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+}
+.lp-release-note p:not(.lp-eyebrow),
 .lp-install-options article > p:not(.lp-eyebrow),
 .lp-install-steps p {
   color: var(--lp-muted);

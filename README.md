@@ -1,12 +1,14 @@
 # Peritumia
 
-Première version de test locale d’un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu ; les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
+Peritumia est un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu. Les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
+
+**[Télécharger la bêta 2 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.2)** pour essayer le parcours de la réception des pièces à la clôture d’un dossier fictif. Choisissez `peritumia-0.1.0-beta.2-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez la bêta 1, sauvegardez votre installation avant la mise à niveau.
 
 ## Lancer
 
 L’installation recommandée utilise **Docker et Docker Compose**, sans installer Node.js sur votre machine (macOS, Linux, ou Windows via WSL2). Prévoir 6 Go de RAM pour Docker et 15 Go d’espace libre.
 
-Pour essayer le pilote avec Euro-Office, récupérez les sources en laissant de côté le corpus juridique facultatif de 9,51 Go.
+Pour obtenir la dernière révision de `main` avec Git, récupérez les sources en laissant de côté le corpus juridique facultatif de 9,51 Go.
 
 ```sh
 git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
@@ -14,7 +16,7 @@ cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
 ```
 
-Démarrez ensuite les deux services depuis le dossier `Peritumia`.
+Pour une première installation, démarrez les deux services depuis le dossier extrait ou cloné.
 
 ```sh
 ./scripts/peritumia.sh init
