@@ -375,8 +375,8 @@ export default function Landing() {
                 La bêta 7 ajoute les clés d’accès, le suivi des 42 mesures de
                 l’ANSSI et le contrôle des pièces sur le serveur du cabinet.
                 Avant la mise à jour, vérifiez votre sauvegarde et suivez le
-                guide de migration. Le code original est sous licence
-                AGPL-3.0-only.
+                guide de migration. Le dépôt public contient les sources de
+                Peritumia. Le code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
