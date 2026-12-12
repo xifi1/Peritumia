@@ -4,6 +4,7 @@ import { currentAccess } from "./access";
 import { pendingDeposits } from "./client-deposits";
 import { listDeadlines } from "./deadlines";
 import { list } from "./store";
+import { pendingSteps } from "./procedures";
 import { assignedApprovals } from "./version-approvals";
 
 export function pendingActions(): PendingAction[] {
@@ -47,5 +48,8 @@ export function pendingActions(): PendingAction[] {
       receivedAt: row.receivedAt,
     });
   }
+  for (const [matterId, matterTitle] of titles)
+    for (const step of pendingSteps(matterId))
+      actions.push({ kind: "procedure", matterId, matterTitle, ...step });
   return actions;
 }

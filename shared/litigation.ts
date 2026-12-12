@@ -12,6 +12,7 @@ export type PleadingPoint = {
   source: PiecePassage | null;
   reply: string;
   evidenceId: string | null;
+  evidenceSource?: PiecePassage | null;
   status: ReplyStatus;
 };
 export type PleadingSet = {

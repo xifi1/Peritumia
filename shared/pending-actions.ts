@@ -3,6 +3,7 @@ export type PendingAction = {
   matterTitle: string;
   title: string;
 } & (
+  | { kind: "procedure"; id: string }
   | { kind: "deadline"; id: string; dueDate: string }
   | { kind: "deposit"; id: string; receipt: string; receivedAt: string | null }
   | {

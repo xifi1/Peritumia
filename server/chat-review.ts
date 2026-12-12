@@ -1,3 +1,5 @@
+import { aiPolicy } from "./matter-policy";
+import { policyFor } from "./store";
 import { createHash } from "node:crypto";
 import { z } from "zod";
 import { currentAccess } from "./access";
@@ -96,6 +98,8 @@ export function authorizeChat(b: z.infer<typeof chatSchema>) {
   for (const id of b.pieceIds) {
     const piece = get<Piece>("pieces", id);
     if (!piece) throw fail("Pièce introuvable.", 404);
+    if (piece.matterId !== b.matterId && policyFor(piece.matterId).revision)
+      throw fail("Les pièces protégées doivent rester dans leur dossier.", 403);
     if (matter?.visibility === "team" && piece.matterId !== matter.id)
       throw fail(
         "Une conversation partagée accepte uniquement les pièces enregistrées dans son dossier.",
@@ -122,13 +126,21 @@ export function prepareChat(input: unknown) {
     );
   const corpus = legiStatus();
   const localAvailable = corpus.ready;
-  const researchDestination = openlegiReviewDestination();
-  const openlegiConfigured = !!researchDestination;
+
   const connection = selectConnection(
     b.provider,
     b.openaiAuthMode,
     b.openaiAccountId,
   );
+  const providerUrl =
+    connection?.authMode === "apiKey"
+      ? connection.connection.baseUrl || providerBases[b.provider]
+      : providerBases[b.provider];
+  const providerOrigin = providerUrl ? new URL(providerUrl).origin : undefined;
+  const policy = aiPolicy(b.matterId, b.provider, providerOrigin);
+  const researchDestination =
+    policy?.local || policy?.client ? undefined : openlegiReviewDestination();
+  const openlegiConfigured = !!researchDestination;
   const stored = b.pieceIds
     .map((id) => get<Piece>("pieces", id))
     .filter((p): p is Piece => !!p);
@@ -218,11 +230,6 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
     connection?.authMode === "oauth"
       ? connection.accountId
       : connection?.revision;
-  const providerUrl =
-    connection?.authMode === "apiKey"
-      ? connection.connection.baseUrl || providerBases[b.provider]
-      : providerBases[b.provider];
-  const providerOrigin = providerUrl ? new URL(providerUrl).origin : undefined;
   const hasTools = localAvailable || openlegiConfigured;
   // Rebuild this snapshot under the current identity at confirmation. No case data is cached.
   const digest = createHash("sha256")
@@ -233,6 +240,7 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
         sessionId,
         b,
         destination,
+        policy,
         researchDestination,
         audience,
         hasTools,
@@ -245,10 +253,12 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
     blocks,
     hasTools,
     providerOrigin,
+    requiredMask: policy?.client?.trim() || undefined,
     researchOrigin: researchDestination?.origin,
   };
   return {
     b,
+    policy,
     stored,
     workflow,
     selectedLegi,
@@ -280,6 +290,22 @@ export function reviewChat(preview: ChatPreview, input?: unknown) {
   )
     throw fail("Cette section ne peut pas être modifiée.");
   const blocks = reviewedBlocks(preview.blocks, review);
+  if (preview.requiredMask) {
+    const norm = (value: string) =>
+      value.normalize("NFC").toLocaleLowerCase("fr");
+    const client = norm(preview.requiredMask);
+    if (
+      !review.aliases.some((a) => norm(a.original) === client) ||
+      blocks.some(
+        (b) =>
+          !b.fixed &&
+          [client, JSON.stringify(client).slice(1, -1)].some((v) =>
+            norm(b.text).includes(v),
+          ),
+      )
+    )
+      throw fail("Le nom du client doit être masqué avant l’envoi.", 403);
+  }
   if (!blocks.at(-1)?.text.trim()) throw fail("Précisez la demande à envoyer.");
   const research = allowsResearch(preview.hasTools, review);
   const { system, history } = providerContent(blocks, research);

@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -107,13 +108,13 @@ export function clientFollowup(matterId: string): FollowupData {
   return { facts, requests: requestedPieces(matterId) };
 }
 function transaction<T>(fn: () => T) {
-  db.exec("BEGIN IMMEDIATE");
+  db.exec("SAVEPOINT change_followup");
   try {
     const result = fn();
-    db.exec("COMMIT");
+    db.exec("RELEASE change_followup");
     return result;
   } catch (e) {
-    db.exec("ROLLBACK");
+    db.exec("ROLLBACK TO change_followup; RELEASE change_followup");
     throw e;
   }
 }
@@ -276,6 +277,7 @@ clientFollowupApi.post("/:id/client/word", async (req, res) => {
     );
   }
   prepareClientLetter(req.params.id, selection);
+  requireMatterExport(req.params.id);
   res
     .attachment(
       `${selection.kind === "update" ? "point-etape" : "relance-pieces"}.docx`,

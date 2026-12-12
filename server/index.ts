@@ -1,3 +1,5 @@
+import { betaWorkshopApi } from "./beta-workshop";
+import { proceduresApi } from "./procedures";
 import { approvalApi } from "./version-approvals";
 import { pendingActions } from "./pending-actions";
 import { documentSharingApi } from "./document-sharing";
@@ -76,6 +78,14 @@ import {
   documentRequestSignal,
   receiveImportedDocument,
 } from "./document-upload";
+import { betaReviewApi } from "./beta-review";
+import { betaLitigationApi } from "./beta-litigation";
+import {
+  requireMatterExport,
+  auditMatter,
+  matterPolicyApi,
+} from "./matter-policy";
+import { isRestrictedMatter, policyFor } from "./store";
 import { officeApi, officeBridge, invalidateOffice } from "./office";
 import type {
   Matter,
@@ -137,6 +147,14 @@ app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api", requireAuth);
+app.use("/api", betaWorkshopApi);
+app.use(
+  "/api/matters",
+  matterPolicyApi(invalidateOffice),
+  proceduresApi,
+  betaReviewApi,
+  betaLitigationApi,
+);
 app.get("/api/pending-actions", (_req, res) => res.json(pendingActions()));
 app.use("/api/account/deposit-notice", depositNoticeApi);
 app.use("/api/office", documentSharingApi);
@@ -264,7 +282,9 @@ app.use("/api/team-templates", teamTemplateApi);
 app.get("/api/state", (_req, res) =>
   res.json({
     teamTemplates: teamTemplates(),
-    matters: list<Matter>("matters"),
+    matters: list<Matter>("matters").map((m) =>
+      isRestrictedMatter(m.id) ? { ...m, restricted: true } : m,
+    ),
     pieces: list<Piece>("pieces"),
     drafts: list<Draft>("drafts"),
     conversations: list<Conversation>("conversations"),
@@ -281,13 +301,18 @@ app.post("/api/matters", (req, res) => {
     })
     .parse(req.body);
   const prefix = `DOS-${new Date().getFullYear()}-`;
+  // Reserve the next reference without exposing the contents of other members' dossiers.
   const sequence =
-    Math.max(
-      0,
-      ...list<Matter>("matters")
-        .filter((m) => m.reference.startsWith(prefix))
-        .map((m) => Number(m.reference.slice(prefix.length))),
-    ) + 1;
+    1 +
+    Number(
+      db
+        .prepare(
+          `SELECT max(CAST(substr(json_extract(data,'$.reference'),?) AS INTEGER)) AS n
+  FROM records WHERE kind='matters' AND workspace_id=? AND json_extract(data,'$.reference') LIKE ?`,
+        )
+        .get(prefix.length + 1, currentAccess().workspaceId, prefix + "%")?.n ??
+        0,
+    );
   const data = {
     ...b,
     id: randomUUID(),
@@ -447,6 +472,7 @@ app.get("/api/matters/:id/piece-register.docx", async (req, res) => {
   if (!pieces.length) throw fail("Le dossier ne contient aucune pièce.");
   const buffer = await pieceRegister(matter, pieces);
   requireMatter(id);
+  requireMatterExport(id);
   res.attachment(`bordereau-${matter.reference}.docx`).send(buffer);
 });
 app.delete("/api/pieces/:id", (req, res) => {
@@ -530,6 +556,7 @@ app.post("/api/chat", async (req, res) => {
     connection,
     context,
     preview,
+    policy,
   } = prepareChat(req.body);
   if (!connection) {
     // An already confirmed send must still detect a rotation or revocation.
@@ -546,7 +573,10 @@ app.post("/api/chat", async (req, res) => {
     research,
   } = reviewChat(preview, req.body.review);
   const assertCurrent = () => {
-    if (authorizeChat(b) !== audience)
+    if (
+      authorizeChat(b) !== audience ||
+      (policy && policyFor(b.matterId).revision !== policy.revision)
+    )
       throw fail(
         "Les droits de partage du dossier ont changé. Rouvrez l’aperçu.",
         409,
@@ -554,7 +584,8 @@ app.post("/api/chat", async (req, res) => {
     checkConnectionAfterRequest(connection);
     if (
       research &&
-      credentialRevision("openlegi") !== researchDestination?.revision
+      researchDestination &&
+      credentialRevision("openlegi") !== researchDestination.revision
     )
       throw fail(
         "La connexion Openlegi a changé. Rouvrez l’aperçu avant l’envoi.",
@@ -562,6 +593,8 @@ app.post("/api/chat", async (req, res) => {
       );
   };
   assertCurrent();
+  if (b.matterId)
+    auditMatter(b.matterId, "Demande IA confirmée · " + b.provider);
   const openlegi =
     research && openlegiConfigured ? await workspaceOpenlegi() : undefined;
   let onlineUnavailable = false;
@@ -652,7 +685,8 @@ app.post("/api/chat", async (req, res) => {
         if (!sources.length)
           content +=
             "\n\n*Aucune source juridique consultable n’a été obtenue via LEGI ou Openlegi pour cette réponse. Les références restent à vérifier.*";
-        if (localSources.size) content += `\n\n*${legiWarning(legiStatus().exportDate)}*`;
+        if (localSources.size)
+          content += `\n\n*${legiWarning(legiStatus().exportDate)}*`;
         const answer: Message = {
           role: "assistant",
           content,

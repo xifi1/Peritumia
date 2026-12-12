@@ -130,7 +130,7 @@ function sources(): Source[] {
           ? (JSON.parse(String(r.parties)) as IntakeParty[])
           : [initialParty(m.client)],
         owner: String(r.owner_id),
-        shared: m.visibility === "team",
+        shared: m.visibility === "team" && !!get("matters", m.id),
       };
     }),
     ...contacts.map((r) => {

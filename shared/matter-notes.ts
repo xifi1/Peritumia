@@ -12,6 +12,11 @@ export type VersionLink = {
 };
 export type NoteSource = PiecePassage | VersionLink;
 export const factStatuses = ["Établi", "Allégué", "Contesté"] as const;
+export const proofRoles = ["À vérifier", "Confirme", "Contredit"] as const;
+export type FactEvidence = {
+  role: (typeof proofRoles)[number];
+  source: PiecePassage;
+};
 export const checkTypes = [
   "Justificatif manquant",
   "Réserve de relecture",
@@ -22,6 +27,8 @@ export type Fact = {
   text: string;
   date: string;
   status: (typeof factStatuses)[number];
+  people?: string;
+  evidence?: FactEvidence[];
   source: PiecePassage | null;
 };
 export type Check = {

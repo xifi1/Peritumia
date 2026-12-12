@@ -104,3 +104,84 @@
     font-size: 0.78rem;
   }
 }
+.case-review,
+.case-proof,
+.case-stamp fieldset {
+  margin: 0.9rem 0;
+  border: 1px solid var(--line);
+  padding: clamp(0.65rem, 2vw, 1.15rem);
+  border-radius: 8px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.case-proposal,
+.case-review,
+.case-proof,
+.case-openlegi,
+.case-pdf {
+  display: grid;
+  align-items: start;
+  justify-items: start;
+  gap: 0.6rem;
+}
+.case-pdf {
+  padding: 0.5rem 0;
+}
+.case-pdf + .case-pdf {
+  border-top: 1px solid var(--line);
+}
+.case-stamp .case-pdf label:first-child {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.case-stamp .case-pdf input[type="checkbox"] {
+  width: auto;
+}
+.case-stamp img {
+  width: 100%;
+  border: 1px solid var(--line);
+}
+.case-audit > *,
+.case-proposal > *,
+.case-review > *,
+.case-stamp :is(label, input, select),
+.litigation-controls :is(label, input, select),
+.case-review select,
+.case-proof > *,
+.case-audit select,
+.case-pdf > * {
+  max-width: 100%;
+  min-width: 0;
+}
+.case-review .case-proposal,
+.case-proposal label,
+.case-proof label {
+  display: grid;
+  gap: 0.45rem;
+  width: 100%;
+}
+.case-proposal :is(input, textarea, select) {
+  width: 100%;
+  min-width: 0;
+}
+.case-audit details p {
+  white-space: pre-wrap;
+  max-height: 18rem;
+  overflow: auto;
+}
+.case-warning {
+  color: #85400a;
+  font-size: 0.9rem;
+}
+.case-review p,
+.case-proposal label,
+.case-openlegi small {
+  color: var(--muted);
+}
+.case-review p {
+  font-size: 0.92rem;
+}
+.matter-notebook .litigation-controls {
+  margin: 0.65rem 0;
+}

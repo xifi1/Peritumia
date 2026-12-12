@@ -6,6 +6,7 @@ import type { Draft, Piece } from "../src/types";
 import {
   checkTypes,
   factStatuses,
+  proofRoles,
   type MatterNote,
   type NoteSource,
 } from "../shared/matter-notes";
@@ -41,6 +42,11 @@ const input = z.object({
       text,
       date: z.union([z.iso.date(), z.literal("")]),
       status: z.enum(factStatuses),
+      people: z.string().trim().max(400).optional(),
+      evidence: z
+        .array(z.object({ role: z.enum(proofRoles), source: piece }))
+        .max(12)
+        .optional(),
       source: piece.nullable(),
     }),
     z.object({
@@ -131,13 +137,29 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
         409,
       );
     // Piece excerpts can outlive their source. A version note keeps the version's audience.
-    if (
-      content.source &&
-      (!row ||
-        JSON.stringify(content.source) !==
-          JSON.stringify(JSON.parse(String(row.content)).source))
-    )
-      verifySource(matterId, content.source);
+    const old = row
+      ? (JSON.parse(String(row.content)) as MatterNote)
+      : undefined;
+    const retained = new Set(
+      [
+        old?.source,
+        ...(old?.kind === "fact" ? (old.evidence ?? []) : []).map(
+          (e) => e.source,
+        ),
+      ].map((s) => JSON.stringify(s)),
+    );
+    const links = content.kind === "fact" ? (content.evidence ?? []) : [];
+    if (links.length && !content.source)
+      throw fail("Choisissez une source principale.", 400);
+    const seen = new Set<string>();
+    for (const source of [content.source, ...links.map((e) => e.source)]) {
+      if (!source) continue;
+      const key = JSON.stringify(source);
+      if (seen.has(key))
+        throw fail("Ce passage est déjà rattaché à ce fait.", 400);
+      if (!retained.has(key)) verifySource(matterId, source);
+      seen.add(key);
+    }
     db.prepare(
       `INSERT INTO matter_notes VALUES(?,?,?,?) ON CONFLICT(matter_id,id) DO UPDATE SET revision=excluded.revision, content=excluded.content`,
     ).run(matterId, id, revision + 1, encoded);

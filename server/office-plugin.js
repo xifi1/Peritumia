@@ -16,7 +16,88 @@
     const { id, command, html } = event.data;
     if (typeof id !== "string") return;
     const reply = (value) => send({ type: "result", id, value });
-    if (command === "exhibitText") {
+    if (command === "revisionSnapshot") {
+      window.Asc.plugin.callCommand(
+        function () {
+          const doc = Api.GetDocument();
+          return doc.GetAllParagraphs().map(function (p, index) {
+            return {
+              index: index,
+              key: p.GetInternalId(),
+              text: p.GetText({ Numbering: false }).replace(/[\r\n]+$/, ""),
+            };
+          });
+        },
+        false,
+        false,
+        reply,
+      );
+    } else if (command === "replacePassage") {
+      const edit = event.data.occurrence;
+      if (
+        !edit ||
+        typeof edit.text !== "string" ||
+        typeof edit.before !== "string" ||
+        !edit.before.trim() ||
+        !Number.isInteger(edit.index) ||
+        !Number.isInteger(edit.offset) ||
+        !edit.key ||
+        edit.offset < 0 ||
+        typeof edit.after !== "string" ||
+        !edit.after.trim() ||
+        edit.after.length > 8000 ||
+        /[\r\n\t]/.test(edit.after)
+      )
+        return reply(false);
+      window.Asc.scope.passage = edit;
+      window.Asc.plugin.callCommand(
+        function () {
+          const edit = Asc.scope.passage;
+          const doc = Api.GetDocument();
+          const p = doc.GetAllParagraphs()[edit.index];
+          // Check both the stable paragraph identity and the precise range.
+          // A duplicated paragraph can never redirect a pending replacement.
+          if (
+            !p ||
+            p.GetInternalId() !== edit.key ||
+            p.GetText({ Numbering: false }).replace(/[\r\n]+$/, "") !==
+              edit.text
+          )
+            return false;
+          const range = p.GetRange(
+            edit.offset,
+            edit.offset + edit.before.length,
+          );
+          if (!range || range.GetText() !== edit.before) return false;
+          const track = edit.track && !doc.IsTrackRevisions();
+          try {
+            if (track) doc.SetTrackRevisions(true);
+            if (track && !doc.IsTrackRevisions()) return false;
+            range.Select();
+            const selection = doc.GetRangeBySelect();
+            if (!selection || selection.GetText() !== edit.before) return false;
+            return doc.EnterText(edit.after);
+          } finally {
+            if (track) doc.SetTrackRevisions(false);
+          }
+        },
+        false,
+        true,
+        reply,
+      );
+    } else if (command === "commentCount") {
+      window.Asc.plugin.callCommand(
+        function () {
+          const doc = Api.GetDocument();
+          return typeof doc.GetAllComments === "function"
+            ? doc.GetAllComments().length
+            : null;
+        },
+        false,
+        false,
+        reply,
+      );
+    } else if (command === "exhibitText") {
       window.Asc.plugin.callCommand(
         function () {
           return Api.GetDocument()

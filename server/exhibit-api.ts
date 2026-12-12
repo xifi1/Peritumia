@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
 import { z } from "zod";
@@ -428,6 +429,7 @@ exhibitApi.get("/:id/barreau/:messageId/original", (req, res) => {
     )
     .get(req.params.id, req.params.messageId, path);
   if (!row) throw fail("Fichier du message introuvable.", 404);
+  requireMatterExport(req.params.id);
   res
     .attachment(posix.basename(path))
     .type("application/octet-stream")

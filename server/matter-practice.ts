@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
@@ -189,11 +190,10 @@ practiceApi.get("/matters/:id/options.pdf", (req, res) => {
       .status(404)
       .json({ error: "Aucune fiche de rendez-vous enregistrée." });
   if (String(saved.revision) !== req.query.revision)
-    return res
-      .status(409)
-      .json({
-        error:
-          "La fiche a changé. Actualisez-la et relisez-la avant de la télécharger.",
-      });
+    return res.status(409).json({
+      error:
+        "La fiche a changé. Actualisez-la et relisez-la avant de la télécharger.",
+    });
+  requireMatterExport(req.params.id);
   res.attachment("fiche-rendez-vous.pdf").send(resolutionPdf(record, saved));
 });

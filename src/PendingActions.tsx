@@ -19,15 +19,18 @@ type Props = {
   revision: number;
   onAccepted: () => void;
   onPiece: (piece: Piece, page?: number) => void;
+  onProcedure: (mid: string) => void;
   onVersion: (draftId: string, versionId: string) => void;
 };
 
 const icons = {
+  procedure: FileText,
   approval: FileText,
   deposit: Paperclip,
   deadline: CalendarBlank,
 };
 const labels = {
+  procedure: "Poursuivre la procédure",
   approval: "Viser le document",
   deposit: "Examiner la pièce",
   deadline: "Traiter l’échéance",
@@ -35,6 +38,7 @@ const labels = {
 const shortDate = new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium" });
 
 function actionDate(action: PendingAction, day: string) {
+  if (action.kind === "procedure") return "À traiter";
   if (action.kind === "deadline") {
     const date = shortDate.format(new Date(action.dueDate + "T12:00:00"));
     if (action.dueDate === day) return "Aujourd’hui";
@@ -59,10 +63,11 @@ export default function PendingActions({
   onAccepted,
   onPiece,
   onVersion,
+  onProcedure,
 }: Props) {
   const [rows, setRows] = useState<PendingAction[]>();
   const [selected, setSelected] =
-    useState<Exclude<PendingAction, { kind: "approval" }>>();
+    useState<Exclude<PendingAction, { kind: "approval" | "procedure" }>>();
   const [error, setError] = useState("");
   const [expanded, setExpanded] = useState(false);
   const [refresh, setRefresh] = useState(0);
@@ -134,7 +139,9 @@ export default function PendingActions({
             onClick={() =>
               row.kind === "approval"
                 ? onVersion(row.draftId, row.versionId)
-                : setSelected(row)
+                : row.kind === "procedure"
+                  ? onProcedure(row.matterId)
+                  : setSelected(row)
             }
           >
             <Icon size={20} />

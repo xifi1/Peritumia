@@ -199,7 +199,7 @@ export default function Auth() {
   if (identity && !token)
     return (
       <App
-        key={`${identity.user.id}:${identity.workspace.id}:${identity.workspace.role}`}
+        key={`${identity.user.id}:${identity.workspace.id}:${identity.workspace.role}:${identity.accessEpoch ?? 0}`}
         identity={identity}
         onIdentityChange={setIdentity}
         onLogout={logout}

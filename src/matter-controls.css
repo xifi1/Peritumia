@@ -1,0 +1,96 @@
+.control-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+}
+.matter-controls {
+  margin: 8px 0 16px;
+}
+.control-body,
+.control-body fieldset,
+.control-body form,
+.control-run {
+  display: grid;
+  min-width: 0;
+  gap: 14px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: left;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.control-body fieldset,
+.control-run {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.control-body legend,
+.control-body summary {
+  font-weight: 600;
+}
+.control-body summary {
+  cursor: pointer;
+  padding: 9px 0;
+}
+.control-body label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  color: var(--ink);
+  font-size: 14px;
+}
+.control-body label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+}
+.control-body :is(input:not([type="checkbox"]), textarea, select) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 9px 11px;
+  font: inherit;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.control-body input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.control-body :is(small, p) {
+  color: var(--muted);
+  margin: 0;
+}
+.control-body details > *:not(summary) {
+  margin-block: 10px;
+}
+.control-body [role="alert"] {
+  color: #a63523;
+}
+.control-body button {
+  justify-self: start;
+  max-width: 100%;
+  white-space: normal;
+}
+@media (max-width: 600px) {
+  .control-body fieldset,
+  .control-run {
+    padding: 10px;
+  }
+  .control-body :is(input:not([type="checkbox"]), textarea, select) {
+    font-size: 16px;
+  }
+}

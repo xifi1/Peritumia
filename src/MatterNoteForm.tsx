@@ -3,6 +3,7 @@ import { Modal } from "./components";
 import { api } from "./api";
 import {
   factStatuses,
+  proofRoles,
   checkTypes,
   type MatterNote,
   type NoteContent,
@@ -21,7 +22,25 @@ export default function MatterNoteForm({
   onClose: () => void;
   onSaved: () => void;
 }) {
-  const [content, set] = useState(editor.content);
+  const [content, set] = useState<NoteContent>(() => {
+    const { content, original } = editor;
+    if (
+      content.kind !== "fact" ||
+      original?.kind !== "fact" ||
+      !original.source ||
+      !content.source ||
+      content.source === original.source
+    )
+      return content;
+    return {
+      ...content,
+      source: original.source,
+      evidence: [
+        ...(original.evidence ?? []),
+        { source: content.source, role: "À vérifier" },
+      ],
+    };
+  });
   const [id] = useState(() => editor.original?.id ?? crypto.randomUUID());
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
@@ -77,6 +96,14 @@ export default function MatterNoteForm({
         {content.kind === "fact" ? (
           <>
             <label>
+              Personnes ou organisations concernées
+              <input
+                maxLength={400}
+                value={content.people ?? ""}
+                onChange={(e) => set({ ...content, people: e.target.value })}
+              />
+            </label>
+            <label>
               Date du fait (si connue)
               <input
                 type="date"
@@ -100,6 +127,71 @@ export default function MatterNoteForm({
                 ))}
               </select>
             </label>
+            {content.evidence?.map(({ role, source }, i) => (
+              <fieldset key={i} className="case-proof">
+                <legend>
+                  Passage associé n° {i + 1} · page / bloc {source.page}
+                </legend>
+                <blockquote className="note-quote">{source.quote}</blockquote>
+                <label>
+                  Lien avec le fait
+                  <select
+                    value={role}
+                    onChange={(e) =>
+                      set({
+                        ...content,
+                        evidence: content.evidence!.map((proof, index) =>
+                          index === i
+                            ? { ...proof, role: e.target.value as typeof role }
+                            : proof,
+                        ),
+                      })
+                    }
+                  >
+                    {proofRoles.map((value) => (
+                      <option key={value}>{value}</option>
+                    ))}
+                  </select>
+                </label>
+                <div className="matter-work-actions">
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() =>
+                      set({
+                        ...content,
+                        evidence: content.evidence!.filter(
+                          (_, index) => index !== i,
+                        ),
+                      })
+                    }
+                  >
+                    Retirer ce passage
+                  </button>
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() =>
+                      set({
+                        ...content,
+                        source,
+                        evidence: content.evidence!.filter(
+                          (_, index) => index !== i,
+                        ),
+                      })
+                    }
+                  >
+                    Remplacer la source principale par ce passage
+                  </button>
+                </div>
+              </fieldset>
+            ))}
+            {(content.evidence?.length ?? 0) > 12 && (
+              <p role="alert">
+                Conservez au maximum 12 passages en complément de la source
+                principale.
+              </p>
+            )}
           </>
         ) : (
           <label>

@@ -90,6 +90,11 @@ export default function VersionApprovalPanel({
   const [error, setError] = useState("");
   const requests = history.requests.filter((r) => r.versionId === version.id);
   const active = requests.find((r) => r.state !== "cancelled");
+  const approved = requests.filter((r) => r.state === "approved");
+  const needsSecond = history.requiredApprovals === 2 && approved.length === 1;
+  const eligible = history.candidates.filter(
+    (c) => !approved.some((r) => r.reviewerId === c.id),
+  );
   if (!history.shared && !requests.length) return null;
   async function submit(state?: Exclude<ApprovalState, "pending">) {
     setBusy(true);
@@ -129,7 +134,11 @@ export default function VersionApprovalPanel({
       </div>
       {requests.map((r) => (
         <article className="source-review" key={r.id}>
-          <strong>{approvalLabels[r.state]}</strong>
+          <strong>
+            {needsSecond && r.state === "approved"
+              ? "Premier visa obtenu"
+              : approvalLabels[r.state]}
+          </strong>
           <p>
             {r.requesterName} a soumis cette version à {r.reviewerName} le{" "}
             {new Date(r.requestedAt).toLocaleDateString("fr-FR")}.
@@ -143,8 +152,11 @@ export default function VersionApprovalPanel({
       {!active && <p>Cette version reste à relire.</p>}
       {!readOnly &&
         history.shared &&
-        !active &&
-        (history.candidates.length ? (
+        (!active ||
+          (needsSecond &&
+            active.state === "approved" &&
+            active.requesterId === userId)) &&
+        (eligible.length ? (
           <form
             className="piece-form"
             onSubmit={(e) => {
@@ -160,15 +172,18 @@ export default function VersionApprovalPanel({
                 onChange={(e) => setReviewer(e.target.value)}
               >
                 <option value="">Choisir un collègue</option>
-                {history.candidates.map((c) => (
+                {eligible.map((c) => (
                   <option key={c.id} value={c.id}>
                     {c.name}
                   </option>
                 ))}
               </select>
             </label>
-            <button className="secondary" disabled={busy || !reviewerId}>
-              Demander le visa
+            <button
+              className="secondary"
+              disabled={busy || !eligible.some((c) => c.id === reviewerId)}
+            >
+              {needsSecond ? "Demander le second visa" : "Demander le visa"}
             </button>
           </form>
         ) : (

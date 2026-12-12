@@ -1,6 +1,13 @@
 import { downloadBlob } from "./download";
-import ExhibitCheck, { useExhibitCheck, wordText } from "./ExhibitCheck";
+import ExhibitCheck, { useExhibitCheck, wordAnalysis } from "./ExhibitCheck";
 import ActConsistency from "./ActConsistency";
+import PassageReview from "./PassageReview";
+import { CabinetMemory } from "./CabinetMemory";
+import {
+  selectedPassage,
+  type Passage,
+  type Replacement,
+} from "../shared/passage-revision";
 import type { ExhibitOccurrence } from "../shared/exhibits";
 import { documentText } from "./DocumentText";
 import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
@@ -28,6 +35,7 @@ import { markdownHtml } from "./markdown";
 import DraftSharing, { type SharingOptions } from "./DraftSharing";
 
 type Office = {
+  openingMatter?: string;
   sessionId: string;
   channel: string;
   url: string;
@@ -95,7 +103,11 @@ export default function Editor({
   dirty: boolean;
 }) {
   const exhibit = useExhibitCheck();
-  const [actText, setActText] = useState<string>();
+  const [actText, setActText] = useState<{
+    text: string;
+    comments?: number;
+    revisions?: number;
+  }>();
   const [assistantHidden, setAssistantHidden] = useState(() => {
     try {
       return localStorage.getItem("pt.editor.assistantHidden") === "true";
@@ -114,8 +126,12 @@ export default function Editor({
   const [legiOpen, setLegiOpen] = useState(false);
   const [instruction, setInstruction] = useState("");
   const [selection, setSelection] = useState("");
+  const [target, setTarget] = useState<Passage>();
+  const [batch, setBatch] = useState(false);
+  const [questionId, setQuestionId] = useState(0);
   const [loading, setLoading] = useState(true);
   const [ready, setReady] = useState(false);
+  const changes = useRef({ pending: false, generation: 0, saved: 0 });
   const [bridgeReady, setBridgeReady] = useState(false);
   const [error, setError] = useState("");
   const [working, setWorking] = useState("");
@@ -151,6 +167,7 @@ export default function Editor({
     setError("");
     setLoading(true);
     setReady(false);
+    changes.current = { pending: false, generation: 0, saved: 0 };
     setBridgeReady(false);
     const mount = document.createElement("div");
     mount.id = `euro-office-${crypto.randomUUID()}`;
@@ -175,12 +192,14 @@ export default function Editor({
     }
     window.addEventListener("message", message);
     async function start() {
+      const openingMatter = live.current.draft.matterId;
       const data = await api<Office>("/office/sessions", {
         draft: live.current.draft,
         templateSource: live.current.temporaryWord?.source,
         origin: window.location.origin,
       });
       if (cancelled) return;
+      data.openingMatter = openingMatter;
       office.current = data;
       await loadOffice(data.url);
       if (cancelled) return;
@@ -194,7 +213,10 @@ export default function Editor({
             }
           },
           onDocumentStateChange: (e: { data: boolean }) => {
-            if (!cancelled && e.data) {
+            if (cancelled) return;
+            changes.current.pending = e.data;
+            if (e.data) {
+              changes.current.generation++;
               window.dispatchEvent(new Event("peritumia-office-activity"));
               live.current.onChange(live.current.draft);
             }
@@ -220,7 +242,10 @@ export default function Editor({
                   `/office/sessions/${data.sessionId}/save`,
                   { draft: job.draft, url: event.data.url },
                 );
-                if (!cancelled) live.current.onSaved(saved);
+                if (!cancelled) {
+                  live.current.onSaved(saved);
+                  if (saved.matterId !== openingMatter) setRetry((n) => n + 1);
+                }
               } else {
                 const r = await fetch(
                   `/api/office/sessions/${data.sessionId}/export`,
@@ -278,6 +303,7 @@ export default function Editor({
       window.removeEventListener("message", message);
       editor.current?.destroyEditor();
       editor.current = null;
+      office.current = null;
       plugin.current = null;
       for (const p of pending.current.values()) {
         clearTimeout(p.timer);
@@ -292,6 +318,9 @@ export default function Editor({
   function call(
     command:
       | "read"
+      | "revisionSnapshot"
+      | "commentCount"
+      | "replacePassage"
       | "append"
       | "clauseSelection"
       | "insertClause"
@@ -300,7 +329,7 @@ export default function Editor({
       | "exhibitText",
     html?: string,
     clause?: InsertClause,
-    occurrence?: ExhibitOccurrence,
+    occurrence?: ExhibitOccurrence | Replacement,
   ): Promise<any> {
     if (!plugin.current || !office.current)
       return Promise.reject(
@@ -330,6 +359,43 @@ export default function Editor({
       );
     });
   }
+  async function saveProtected(session: Office) {
+    const edits = changes.current;
+    try {
+      // Wait for the editing service to acknowledge the last local change.
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      const limit = Date.now() + 15000;
+      while (edits.pending && Date.now() < limit && office.current === session)
+        await new Promise((resolve) => setTimeout(resolve, 150));
+      if (office.current !== session) return;
+      if (edits.pending)
+        throw new Error(
+          "Euro-Office synchronise encore le document. Réessayez dans quelques instants.",
+        );
+      const generation = edits.generation;
+      const snapshot = live.current.draft;
+      const saved = await api<Draft>(
+        "/office/sessions/" + session.sessionId + "/save",
+        { draft: snapshot, changed: generation !== edits.saved },
+      );
+      if (office.current !== session) return;
+      edits.saved = generation;
+      if (edits.generation !== generation || live.current.draft !== snapshot) {
+        setError(
+          "Une version a été enregistrée. Enregistrez aussi vos dernières modifications.",
+        );
+        return;
+      }
+      live.current.onSaved(saved);
+      if (saved.matterId !== session.openingMatter) setRetry((n) => n + 1);
+    } catch (error) {
+      if (office.current === session) setError((error as Error).message);
+    } finally {
+      if (office.current === session) setWorking("");
+    }
+  }
+  const restricted =
+    office.current?.config.document?.permissions?.download === false;
   function requestDownload(action: "save" | "docx" | "pdf") {
     if (!editor.current || download.current) return;
     setError("");
@@ -338,6 +404,10 @@ export default function Editor({
         ? "Enregistrement du document…"
         : "Préparation du téléchargement…",
     );
+    if (action === "save" && restricted && office.current) {
+      void saveProtected(office.current);
+      return;
+    }
     const timer = setTimeout(() => {
       download.current = null;
       setWorking("");
@@ -365,13 +435,19 @@ export default function Editor({
     );
     setError("");
     try {
-      const text = ready
-        ? await call("exhibitText")
-        : temporaryWord
-          ? await wordText(await temporaryBlob())
-          : documentText(draft.html);
-      if (kind === "act") setActText(text);
-      else await exhibit.inspect(text, draft.matterId);
+      const current = ready
+        ? {
+            text: await call("exhibitText"),
+            comments:
+              kind === "act"
+                ? ((await call("commentCount").catch(() => null)) ?? undefined)
+                : undefined,
+          }
+        : temporaryWord?.base64
+          ? await wordAnalysis(await temporaryBlob())
+          : { text: documentText(draft.html) };
+      if (kind === "act") setActText(current);
+      else await exhibit.inspect(current.text, draft.matterId);
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -382,6 +458,13 @@ export default function Editor({
     setError("");
     try {
       const context = await call("read");
+      setBatch(false);
+      setQuestionId((id) => id + 1);
+      setTarget(
+        context.selection
+          ? selectedPassage(await call("revisionSnapshot"), context.selection)
+          : undefined,
+      );
       setSelection(context.selection);
       live.current.onAsk(
         instruction,
@@ -393,6 +476,15 @@ export default function Editor({
     }
   }
   async function chooseMatter(matterId: string) {
+    if (!savedDraft && draft.matterId && draft.matterId !== matterId) {
+      try {
+        await api("/matters/" + draft.matterId + "/transfer", { matterId });
+      } catch (e) {
+        setError((e as Error).message);
+        return;
+      }
+      if (live.current.draft !== draft) return;
+    }
     if (!savedDraft || savedDraft.matterId === matterId) {
       onChange({ ...draft, matterId });
       return;
@@ -519,7 +611,7 @@ export default function Editor({
           <button
             title="Exporter en Word"
             aria-label="Exporter en Word"
-            disabled={!ready || !!working}
+            disabled={!ready || !!working || restricted}
             onClick={() => requestDownload("docx")}
           >
             <DownloadSimple />
@@ -527,7 +619,7 @@ export default function Editor({
           <button
             title="Exporter en PDF"
             aria-label="Exporter en PDF"
-            disabled={!ready || !!working}
+            disabled={!ready || !!working || restricted}
             onClick={() => requestDownload("pdf")}
           >
             <FilePdf />
@@ -541,6 +633,12 @@ export default function Editor({
             Enregistrer
           </button>
         </div>
+        {ready && restricted && (
+          <small>
+            Les exports sont limités par les règles du dossier. Vous pouvez
+            enregistrer vos modifications et consulter l’historique.
+          </small>
+        )}
         {error && (
           <div className="office-error" role="alert">
             <p>{error}</p>
@@ -564,7 +662,13 @@ export default function Editor({
             >
               <h2>Aperçu en lecture seule</h2>
               <p>{documentText(draft.html) || "Ce document est vide."}</p>
-              {temporaryWord && (
+              {temporaryWord && !temporaryWord.base64 && (
+                <p>
+                  Les règles de ce dossier limitent le téléchargement. Rouvrez
+                  ce projet dans Euro-Office pour l’enregistrer.
+                </p>
+              )}
+              {temporaryWord?.base64 && (
                 <a
                   className="secondary"
                   href="#"
@@ -574,6 +678,11 @@ export default function Editor({
                     if (working) return;
                     setWorking("Préparation du fichier Word…");
                     try {
+                      if (draft.matterId)
+                        await api(
+                          "/matters/" + draft.matterId + "/temporary-export",
+                          {},
+                        );
                       await exhibit.beforeDownload(
                         await temporaryBlob(),
                         draft.title + ".docx",
@@ -626,7 +735,9 @@ export default function Editor({
       )}
       {actText !== undefined && (
         <ActConsistency
-          text={actText}
+          matterId={draft.matterId}
+          text={actText.text}
+          marks={actText}
           onClose={() => setActText(undefined)}
           onLocate={
             bridgeReady
@@ -682,6 +793,51 @@ export default function Editor({
         >
           <Quotes size={17} /> Citer un article LEGI
         </button>
+        {!readOnly && (
+          <CabinetMemory
+            disabled={!bridgeReady || !!working}
+            insert={async (text) => {
+              const safe = text
+                .split(/\r?\n/)
+                .map((line) => {
+                  const p = document.createElement("p");
+                  p.textContent = line;
+                  return p.outerHTML;
+                })
+                .join("");
+              await call("append", safe);
+              onChange(live.current.draft);
+            }}
+          />
+        )}
+        {!readOnly && (
+          <PassageReview
+            key={retry + "-" + questionId}
+            busy={!!busy || !bridgeReady || !!working}
+            answer={answer}
+            selection={target}
+            read={() => call("revisionSnapshot")}
+            ask={(q, t) => {
+              setBatch(true);
+              setTarget(undefined);
+              setSelection("");
+              live.current.onAsk(q, t);
+            }}
+            replace={async (edit) => {
+              if (
+                (await call("replacePassage", undefined, undefined, edit)) !==
+                true
+              )
+                throw new Error(
+                  "Le passage a changé ou Word ne peut pas le sélectionner avec certitude. Relisez le document et sélectionnez-le à nouveau.",
+                );
+              onChange(live.current.draft);
+            }}
+            restore={batch ? onRestoreNames : undefined}
+            canSave={ready && !!draft.title.trim()}
+            save={() => requestDownload("save")}
+          />
+        )}
         {legiOpen && (
           <Modal
             wide
@@ -720,9 +876,16 @@ export default function Editor({
           ))}
         </div>
         {busy && <Busy text={busy} />}
-        {answer && (
+        {answer && !batch && (
           <div className="writing-answer">
             <Markdown text={answer} />
+            {selection && !target && (
+              <p className="field-help">
+                La sélection est ambiguë ou couvre plusieurs lignes. Choisissez
+                les paragraphes dans « Réviser des passages » pour cibler le
+                remplacement.
+              </p>
+            )}
             {onRestoreNames && (
               <button
                 type="button"

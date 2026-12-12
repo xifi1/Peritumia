@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
-import type { Piece } from "./types";
+import type { Piece, Draft } from "./types";
+import CitationAudit from "./CitationAudit";
+import PleadingProposals from "./PleadingProposals";
+import { CaseExport } from "./CaseExport";
 import PieceViewer from "./PieceViewer";
 import type { PiecePassage } from "../shared/matter-notes";
 import { feeDate, formatFee } from "../shared/matter-fees";
@@ -21,10 +24,12 @@ import "./litigation.css";
 
 export default function LitigationTools({
   matterId,
+  drafts,
   pieces,
   readOnly,
 }: {
   matterId: string;
+  drafts: Draft[];
   pieces: Piece[];
   readOnly: boolean;
 }) {
@@ -118,6 +123,12 @@ export default function LitigationTools({
     ));
   return (
     <>
+      <CitationAudit
+        matterId={matterId}
+        drafts={drafts}
+        pieces={pieces}
+        sourceLink={sourceLink}
+      />
       <section
         id="dossier-conclusions"
         className="matter-notebook litigation"
@@ -174,6 +185,24 @@ export default function LitigationTools({
               </label>
             </div>
             <p>Conclusions sources · {sourceLink(selected.pieceId)}</p>
+            {editable && (
+              <PleadingProposals
+                key={selected.id}
+                current={selected}
+                previous={previous}
+                pieces={pieces}
+                sourceLink={sourceLink}
+                onSave={actions.onSave}
+              />
+            )}
+            {!!selected.points.length && (
+              <CaseExport
+                path={"/matters/" + matterId + "/reply.docx"}
+                filename="Projet-de-reponse.docx"
+                label="Exporter le projet de réponse (Word)"
+                body={{ id: selected.id, revision: selected.revision }}
+              />
+            )}
             <p>
               {selected.points.filter((p) => p.status !== "Répondu").length} à
               finaliser sur {selected.points.length}.
@@ -209,7 +238,17 @@ export default function LitigationTools({
                         {p.reply || "Aucune réponse rédigée."}
                       </td>
                       <td data-label="Pièce d’appui">
-                        {p.evidenceId ? sourceLink(p.evidenceId) : "Aucune"}
+                        {p.evidenceSource && (
+                          <blockquote className="note-quote">
+                            {p.evidenceSource.quote}
+                          </blockquote>
+                        )}
+                        {p.evidenceId
+                          ? sourceLink(
+                              p.evidenceId,
+                              p.evidenceSource ?? undefined,
+                            )
+                          : "Aucune"}
                       </td>
                       <td data-label="État">
                         <small>

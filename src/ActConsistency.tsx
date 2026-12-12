@@ -1,6 +1,8 @@
 import { useMemo, useRef, useState } from "react";
 import { Modal } from "./components";
 import { checkAct, type ActFinding } from "../shared/act-consistency";
+import { checkQuality, type AnnexText } from "../shared/act-quality";
+import { api } from "./api";
 import "./contract-review.css";
 
 const kinds = {
@@ -8,22 +10,52 @@ const kinds = {
   annex: "Annexe citée introuvable",
   field: "Champ à compléter",
   range: "Plage de numéros à vérifier",
+  quality: "Point à relire avant signature",
 };
 export default function ActConsistency({
   text,
+  marks,
+  matterId,
   onClose,
   onLocate,
 }: {
   text: string;
+  matterId?: string;
+  marks?: { comments?: number; revisions?: number };
   onClose: () => void;
   onLocate?: (occurrence: ActFinding) => Promise<boolean>;
 }) {
   const [files, setFiles] = useState<string[]>([]);
-  const findings = useMemo(() => checkAct(text, files), [text, files]);
+  const [annexes, setAnnexes] = useState<AnnexText[]>([]);
+  const [options, setOptions] = useState<{ id: string; name: string }[]>();
+  const [ids, setIds] = useState<string[]>([]);
+  const findings = useMemo(
+    () => [
+      ...checkAct(text, [...files, ...annexes.map((a) => a.name)]),
+      ...checkQuality(text, annexes),
+    ],
+    [text, files, annexes],
+  );
+  const markAlerts = Number(!!marks?.comments) + Number(!!marks?.revisions);
+  const count = findings.length + markAlerts;
   const [selected, setSelected] = useState<ActFinding>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const passage = useRef<HTMLDivElement>(null);
+  async function loadAnnexes() {
+    setBusy(true);
+    setError("");
+    setSelected(undefined);
+    const base = "/matters/" + matterId + "/reviews/annexes";
+    try {
+      if (options) setAnnexes(await api<AnnexText[]>(base, { pieceIds: ids }));
+      else setOptions(await api(base));
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
   function showPassage(f: ActFinding) {
     setSelected(f);
     requestAnimationFrame(() => {
@@ -51,8 +83,16 @@ export default function ActConsistency({
     <Modal title="Contrôler la cohérence de l’acte" wide onClose={onClose}>
       <div className="act-consistency">
         <p>
-          Le contrôle recherche les renvois à des articles et annexes numérotés
-          et les champs de modèle dans le texte disponible.
+          Avant signature, vérifiez les renvois, les champs de modèle, les
+          définitions et les écarts de dates, de montants, de délais ou de noms
+          de parties. La détection repose sur des formulations courantes et
+          reste à confirmer dans l’original.
+        </p>
+        <p className="field-help">
+          Commentaires · {marks?.comments ?? "non vérifiés"} · Marques de
+          révision · {marks?.revisions ?? "non vérifiées"}
+          {(marks?.comments === undefined || marks?.revisions === undefined) &&
+            " · Contrôlez la version enregistrée depuis l’historique pour examiner le fichier Word."}
         </p>
         <details>
           <summary>Vérifier des annexes jointes séparément</summary>
@@ -74,23 +114,90 @@ export default function ActConsistency({
           </p>
           {files.length > 0 && <p>{files.join(" · ")}</p>}
         </details>
+        {matterId && (
+          <details
+            onToggle={(e) => {
+              if (e.currentTarget.open && !options && !busy) void loadAnnexes();
+            }}
+          >
+            <summary>Comparer l’acte aux pièces du dossier</summary>
+            <p className="field-help">
+              Sélectionnez jusqu’à cinq annexes pour comparer leurs mentions
+              chiffrées et noms de parties avec l’acte.
+            </p>
+            {options?.length === 0 && <p>Aucune pièce dans ce dossier.</p>}
+            {options?.map((o) => (
+              <label key={o.id} className="act-annex">
+                <input
+                  type="checkbox"
+                  checked={ids.includes(o.id)}
+                  disabled={busy || (!ids.includes(o.id) && ids.length >= 5)}
+                  onChange={(e) => {
+                    setIds(
+                      e.target.checked
+                        ? [...ids, o.id]
+                        : ids.filter((id) => id !== o.id),
+                    );
+                    setAnnexes([]);
+                    setSelected(undefined);
+                  }}
+                />
+                {o.name}
+              </label>
+            ))}
+            {options?.length !== 0 && (
+              <button
+                className="secondary"
+                disabled={busy || (!!options && !ids.length)}
+                onClick={() => void loadAnnexes()}
+              >
+                {busy
+                  ? "Lecture…"
+                  : options
+                    ? "Comparer les annexes"
+                    : "Charger les pièces"}
+              </button>
+            )}
+            {annexes.map((a, i) => (
+              <p key={i}>
+                {a.name} · {a.pages.filter((p) => p.text.trim()).length}/
+                {a.pages.length} pages ou blocs avec texte
+              </p>
+            ))}
+          </details>
+        )}
         <p role="status">
-          {findings.length
-            ? `${findings.length} point${findings.length > 1 ? "s" : ""} à vérifier.`
+          {count
+            ? `${count} point${count > 1 ? "s" : ""} à vérifier.`
             : "Aucune anomalie identifiée par ces contrôles."}
         </p>
         <ul className="act-findings">
-          {findings.map((f) => (
-            <li key={f.kind + "-" + f.paragraphIndex + "-" + f.offset}>
+          {!!marks?.comments && (
+            <li>
+              <strong>Commentaires présents</strong>Vérifiez les commentaires et
+              les réponses dans Word avant diffusion.
+            </li>
+          )}
+          {!!marks?.revisions && (
+            <li>
+              <strong>Modifications suivies présentes</strong>Examinez les
+              marques de révision dans Word avant diffusion.
+            </li>
+          )}
+          {findings.map((f, i) => (
+            <li
+              key={f.kind + "-" + f.paragraphIndex + "-" + f.offset + "-" + i}
+            >
               <strong>
                 {f.missingTargets?.length
                   ? "Numéros introuvables dans le renvoi : " +
                     f.missingTargets.join(", ")
-                  : kinds[f.kind]}
+                  : f.reason || kinds[f.kind]}
               </strong>
               <span>
                 Paragraphe {f.paragraphIndex + 1} · {f.reference}
               </span>
+              {f.related && <span>{f.related}</span>}
               <button
                 className="text-button"
                 disabled={busy}

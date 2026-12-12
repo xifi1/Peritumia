@@ -2,7 +2,9 @@
 
 Peritumia est un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu. Les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
 
-**[Télécharger la bêta 2 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.2)** pour essayer le parcours de la réception des pièces à la clôture d’un dossier fictif. Choisissez `peritumia-0.1.0-beta.2-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez la bêta 1, sauvegardez votre installation avant la mise à niveau.
+**[Télécharger la bêta 3 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.3)** pour essayer la revue documentaire, les procédures et le double visa sur des dossiers fictifs. Choisissez `peritumia-0.1.0-beta.3-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez une version antérieure, sauvegardez votre installation avant la mise à niveau.
+
+[Guide des douze nouveautés de la bêta 3](docs/beta3.md) · [Revue et négociation](docs/revue-beta3.md) · [Contentieux et pièces](docs/contentieux-beta3.md) · [Rédaction et suivi du temps](docs/atelier-beta3.md)
 
 ## Lancer
 
@@ -342,7 +344,7 @@ SQLite ne dispose pas de RLS native dans cette application : les politiques sont
 ```sh
 npm run build
 npm test
-# Les tests démarrent leur propre API et interface, ports 3411 / 5175 :
+# Deux lots avec des bases distinctes, sur les ports 3411 et 5175. Euro-Office doit être prêt.
 npm run test:e2e
 # Installation complète et restauration dans des projets Docker temporaires :
 npm run test:docker

@@ -1,4 +1,11 @@
 import {
+  auditMatter,
+  mayExport,
+  requireMatterExport,
+  requireDraftExport,
+} from "./matter-policy";
+import { assertMatterTransfer, policyFor } from "./store";
+import {
   citedArticles,
   reviewsForVersion,
   recordReview,
@@ -83,6 +90,7 @@ type OfficeSession = {
   head?: string;
   id: string;
   draftId: string;
+  matterId: string;
   key: string;
   capability: string;
   buffer: Buffer;
@@ -91,6 +99,7 @@ type OfficeSession = {
   temporary: boolean;
   revision: number;
   closed: boolean;
+  saving?: { nonce: string; receive: (buffer: Buffer | null) => void };
 };
 const idleLifetime = 4 * 3600000;
 const absoluteLifetime = 12 * 3600000;
@@ -340,9 +349,11 @@ async function persist(
       409,
     );
   const saved = { ...draft, html, updatedAt: new Date().toISOString() };
+  assertMatterTransfer(s.matterId, saved.matterId);
   saveOfficeDraft(saved, buffer);
   s.head = draftVersions(saved.id)[0]?.id;
   s.buffer = buffer;
+  s.matterId = draft.matterId;
   s.temporary = false;
   s.revision++;
   return saved;
@@ -436,6 +447,7 @@ officeApi.post("/sessions", async (req, res) => {
           head,
           id: randomUUID(),
           draftId: draft.id,
+          matterId: stored?.matterId ?? draft.matterId,
           key: randomUUID(),
           capability: randomBytes(32).toString("hex"),
           buffer,
@@ -458,6 +470,10 @@ officeApi.post("/sessions", async (req, res) => {
     }
   }
   renew(ownedSession(s.id));
+  const mid = stored?.matterId ?? s.matterId;
+  const allowDownload =
+    !mid || (mayExport(mid) && !policyFor(mid).doubleApproval);
+  if (mid) auditMatter(mid, "Ouverture du document Word");
   const path = `/office-bridge/${s.id}/${s.capability}`;
   const config = {
     documentType: "word",
@@ -471,8 +487,8 @@ officeApi.post("/sessions", async (req, res) => {
       url: `${c.callbackBase}${path}/document.docx`,
       permissions: {
         edit: !s.readOnly,
-        download: true,
-        print: true,
+        download: allowDownload,
+        print: allowDownload,
         review: !s.readOnly,
         comment: !s.readOnly,
         chat: false,
@@ -515,13 +531,99 @@ officeApi.post("/sessions", async (req, res) => {
     },
   });
 });
+// Editors without download permission save through a signed server callback.
+// Each pending command is bound to the existing session and a one-use nonce.
+async function protectedBuffer(s: OfficeSession, changed: boolean) {
+  if (s.saving) throw failure("Un enregistrement est déjà en cours.", 409);
+  const c = configured();
+  const nonce = randomUUID();
+  const command = { c: "forcesave", key: s.key, userdata: nonce };
+  const token = jwt.sign(command, c.jwtSecret, {
+    algorithm: "HS256",
+    expiresIn: "1m",
+  });
+  const authorization = jwt.sign({ payload: command }, c.jwtSecret, {
+    algorithm: "HS256",
+    expiresIn: "1m",
+  });
+  let receive!: (data: Buffer | null) => void;
+  const result = new Promise<Buffer | null>((resolve) => {
+    receive = resolve;
+  });
+  s.saving = { nonce, receive };
+  const timer = setTimeout(() => receive(null), 40000);
+  try {
+    for (let i = 0; i < 5; i++) {
+      ownedSession(s.id, true);
+      const response = await fetch(
+        new URL("/command", c.internalUrl || c.url),
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: "Bearer " + authorization,
+          },
+          body: JSON.stringify({ ...command, token }),
+          redirect: "error",
+          signal: AbortSignal.timeout(10000),
+        },
+      );
+      if (!response.ok)
+        throw failure(
+          "La sauvegarde interne Euro-Office est indisponible.",
+          502,
+        );
+      const info = (await response.json()) as { error?: number };
+      if (info.error === 4) {
+        if (!changed) return s.buffer;
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+        continue;
+      }
+      if (info.error !== 0)
+        throw failure(
+          "Euro-Office a refusé la sauvegarde interne (" + info.error + ").",
+          502,
+        );
+      const bytes = await result;
+      if (!bytes)
+        throw failure(
+          "La confirmation Euro-Office a expiré. Vérifiez la connexion puis réessayez.",
+          504,
+        );
+      return bytes;
+    }
+    throw failure(
+      "Les modifications sont encore en cours de synchronisation. Réessayez dans quelques instants.",
+      409,
+    );
+  } finally {
+    clearTimeout(timer);
+    delete s.saving;
+  }
+}
 officeApi.post("/sessions/:id/save", async (req, res) => {
   const s = ownedSession(String(req.params.id), true);
   const b = z
-    .object({ draft: draftSchema, url: z.string().url() })
+    .object({
+      draft: draftSchema,
+      url: z.string().url().optional(),
+      changed: z.boolean().optional(),
+    })
+    .refine((x) => x.url !== undefined || x.changed !== undefined)
     .parse(req.body);
-  const saved = await persist(s, b.draft, await download(s, b.url));
-  renew(s);
+  const before = s.matterId;
+  if (
+    !b.url &&
+    (!s.matterId ||
+      (mayExport(s.matterId) && !policyFor(s.matterId).doubleApproval))
+  )
+    throw failure("Enregistrement interne indisponible.", 409);
+  const source = b.url
+    ? await download(s, b.url)
+    : await protectedBuffer(s, b.changed!);
+  const saved = await persist(ownedSession(s.id, true), b.draft, source);
+  if (before !== saved.matterId) invalidateOffice(saved.id);
+  else renew(s);
   res.json(saved);
 });
 officeApi.post("/sessions/:id/export", async (req, res) => {
@@ -531,6 +633,10 @@ officeApi.post("/sessions/:id/export", async (req, res) => {
     .parse(req.body);
   const buffer = await download(s, b.url, b.format);
   renew(ownedSession(String(req.params.id)));
+  requireMatterExport(
+    get<Draft>("drafts", s.draftId)?.matterId ?? s.matterId,
+    "",
+  );
   res
     .type(
       b.format === "pdf"
@@ -617,6 +723,7 @@ officeApi.get("/drafts/:id/versions/:versionId/docx", async (req, res) => {
     : await htmlToWord(version.draft.html);
   if (!getDraftVersion(id, version.id))
     throw failure("Version introuvable.", 404);
+  requireDraftExport(id, version.id);
   res.attachment(`version-${version.number}.docx`).send(buffer);
 });
 officeApi.post("/drafts/:id/versions/:versionId/restore", (req, res) => {
@@ -723,7 +830,10 @@ officeBridge.post(
         if (latest.get(s.mapKey) !== s.id)
           return void res.status(410).json({ error: 1 });
         currentAccess(true);
-        if (data.forcesavetype === 1 && !s.temporary) {
+        if (data.forcesavetype === 0) {
+          if (s.saving && data.userdata === s.saving.nonce)
+            s.saving.receive(buffer);
+        } else if (data.forcesavetype === 1 && !s.temporary) {
           const draft = get<Draft>("drafts", s.draftId);
           if (!draft) throw failure("Document introuvable.", 410);
           await persist(s, draft, buffer, true);

@@ -1,3 +1,4 @@
+import { requireDraftExport } from "./matter-policy";
 import { Router } from "express";
 import { z } from "zod";
 import { Document, Packer, Paragraph } from "docx";
@@ -205,5 +206,6 @@ negotiationApi.get("/drafts/:id/negotiations/:pointId/history", (req, res) =>
 );
 negotiationApi.post("/drafts/:id/negotiations/export", async (req, res) => {
   const file = await negotiationWord(req.params.id, req.body);
+  requireDraftExport(req.params.id);
   res.attachment("points-de-negociation.docx").send(file);
 });

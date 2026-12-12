@@ -21,6 +21,7 @@ export type DeliverySelection = {
 };
 
 export type Handover = {
+  versions?: string[];
   id: string;
   date: string;
   recipient: string;

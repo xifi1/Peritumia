@@ -7,7 +7,14 @@ import type {
 } from "../shared/version-approvals";
 import type { Draft, Matter } from "../src/types";
 import { currentAccess } from "./access";
-import { canReadDraftVersion, db, get, draftVersions } from "./store";
+import {
+  policyFor,
+  allowedMember,
+  canReadDraftVersion,
+  db,
+  get,
+  draftVersions,
+} from "./store";
 
 db.exec(`CREATE TABLE IF NOT EXISTS version_approvals (
   id TEXT PRIMARY KEY,
@@ -18,8 +25,9 @@ db.exec(`CREATE TABLE IF NOT EXISTS version_approvals (
   requestedAt TEXT NOT NULL, state TEXT NOT NULL,
   decidedAt TEXT, comment TEXT NOT NULL DEFAULT ''
 );
-CREATE UNIQUE INDEX IF NOT EXISTS active_version_approval
-  ON version_approvals(versionId) WHERE state <> 'cancelled';
+DROP INDEX IF EXISTS active_version_approval;
+CREATE UNIQUE INDEX IF NOT EXISTS pending_version_approval ON version_approvals(versionId) WHERE state='pending';
+CREATE UNIQUE INDEX IF NOT EXISTS reviewer_version_approval ON version_approvals(versionId,reviewerId) WHERE state <> 'cancelled';
 CREATE INDEX IF NOT EXISTS approvals_by_draft ON version_approvals(draftId);
 CREATE INDEX IF NOT EXISTS approvals_for_reviewer ON version_approvals(reviewerId,state);`);
 
@@ -46,14 +54,22 @@ function writableVersion(draftId: string, versionId: string) {
   if (!canReadDraftVersion(draftId, versionId))
     throw fail(404, "Version introuvable.");
 }
-function candidates() {
+function requiredApprovals(draftId: string) {
+  return policyFor(get<Draft>("drafts", draftId)!.matterId).doubleApproval
+    ? 2
+    : 1;
+}
+function candidates(draftId: string) {
+  const mid = get<Draft>("drafts", draftId)!.matterId;
   const access = currentAccess();
-  return db
-    .prepare(
-      `SELECT u.id,u.name FROM memberships m JOIN users u ON u.id=m.user_id
+  return (
+    db
+      .prepare(
+        `SELECT u.id,u.name FROM memberships m JOIN users u ON u.id=m.user_id
     WHERE m.workspace_id=? AND m.user_id<>? AND m.role IN ('editor','admin') ORDER BY u.name,u.id`,
-    )
-    .all(access.workspaceId, access.userId) as { id: string; name: string }[];
+      )
+      .all(access.workspaceId, access.userId) as { id: string; name: string }[]
+  ).filter((r) => allowedMember(mid, r.id));
 }
 export const approvalApi = Router();
 approvalApi.get("/drafts/:id/approvals", (req, res) => {
@@ -62,7 +78,9 @@ approvalApi.get("/drafts/:id/approvals", (req, res) => {
   const versions = new Set(draftVersions(draftId).map((v) => v.id));
   const result: ApprovalHistory = {
     shared,
-    candidates: shared && currentAccess().role !== "reader" ? candidates() : [],
+    requiredApprovals: requiredApprovals(draftId),
+    candidates:
+      shared && currentAccess().role !== "reader" ? candidates(draftId) : [],
     requests: (
       db
         .prepare(
@@ -106,7 +124,7 @@ approvalApi.post("/drafts/:id/versions/:version/approvals", (req, res) => {
     .object({ id: z.uuid(), reviewerId: z.uuid() })
     .parse(req.body);
   const requesterId = currentAccess().userId;
-  const reviewer = candidates().find((x) => x.id === reviewerId);
+  const reviewer = candidates(draftId).find((x) => x.id === reviewerId);
   if (!reviewer)
     throw fail(
       400,
@@ -122,6 +140,24 @@ approvalApi.post("/drafts/:id/versions/:version/approvals", (req, res) => {
   ) {
     return void res.json(existing);
   }
+  const previous = db
+    .prepare(
+      "SELECT requesterId, reviewerId,state FROM version_approvals WHERE versionId=? AND state <> 'cancelled'",
+    )
+    .all(versionId);
+  if (
+    previous.length >= requiredApprovals(draftId) ||
+    previous.some(
+      (r) =>
+        r.requesterId !== requesterId ||
+        r.reviewerId === reviewerId ||
+        r.state !== "approved",
+    )
+  )
+    throw fail(
+      409,
+      "Un visa a déjà été demandé sur cette version. Rechargez son historique.",
+    );
   const requester = db
     .prepare("SELECT name FROM users WHERE id=?")
     .get(requesterId)!;

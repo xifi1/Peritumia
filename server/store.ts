@@ -1,3 +1,5 @@
+import type { MatterPolicy } from "../shared/matter-policy";
+import { providerIds } from "../shared/providers";
 import { currentAccess } from "./access";
 import { randomUUID, createHash } from "node:crypto";
 import type { Draft, DraftVersion, Matter, Piece } from "../src/types";
@@ -80,6 +82,38 @@ function row(kind: string, id: string) {
 db.exec(`CREATE TABLE IF NOT EXISTS shared_draft_versions(
   version_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE
 )`);
+db.exec(`CREATE TABLE IF NOT EXISTS matter_policies(
+ matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
+ policy TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS matter_events(
+ id INTEGER PRIMARY KEY, matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+ at TEXT NOT NULL, who TEXT NOT NULL, event TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS matter_events_recent ON matter_events(matter_id,id);`);
+export function policyFor(id: string): MatterPolicy {
+  const saved = db
+    .prepare("SELECT policy FROM matter_policies WHERE matter_id=?")
+    .get(id);
+  return saved
+    ? JSON.parse(String(saved.policy))
+    : {
+        revision: 0,
+        members: null,
+        ai: "allowed",
+        providers: [...providerIds],
+        maskClient: false,
+        exporter: null,
+        doubleApproval: false,
+      };
+}
+export function isRestrictedMatter(id: string) {
+  return policyFor(id).members !== null;
+}
+export function allowedMember(id: string, userId: string) {
+  const members = policyFor(id).members;
+  return members === null || members.includes(userId);
+}
 function canReadSnapshot(
   parent: Draft & { ownerId: string },
   originalMatter: string,
@@ -104,7 +138,11 @@ function visible(kind: string, record: ReturnType<typeof row>): boolean {
   if (!record || record.workspace_id !== access.workspaceId) return false;
   const data = JSON.parse(String(record.data));
   if (kind === "matters")
-    return data.visibility === "team" || record.owner_id === access.userId;
+    return (
+      record.owner_id === access.userId ||
+      (data.visibility === "team" &&
+        allowedMember(String(record.id), access.userId))
+    );
   if (kind === "office")
     return visible(
       "drafts",
@@ -160,8 +198,26 @@ function audience(matterId: string, owner: string) {
     throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
   return matter.visibility === "team" ? "team" : matter.ownerId;
 }
+export function assertMatterTransfer(source: string, destination: string) {
+  if (source && source !== destination) {
+    const policy = policyFor(source);
+    if (
+      policy.members ||
+      policy.exporter ||
+      policy.doubleApproval ||
+      policy.ai !== "allowed" ||
+      policy.maskClient ||
+      policy.providers.length !== providerIds.length
+    )
+      throw Object.assign(
+        new Error("Le document doit rester dans son dossier protégé."),
+        { status: 403 },
+      );
+  }
+}
 function widensAudience(previous: Draft, destination: string, owner: string) {
   if (previous.matterId === destination) return false;
+  assertMatterTransfer(previous.matterId, destination);
   const from = audience(previous.matterId, owner);
   if (from === "team") return false;
   const to = audience(destination, owner);

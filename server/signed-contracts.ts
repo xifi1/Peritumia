@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
 import { z } from "zod";
@@ -67,6 +68,7 @@ export function contractPortfolio(matterId?: string): SignedContract[] {
     AND (?='' OR matter_id=?) ORDER BY json_extract(terms,'$.noticeBy'),json_extract(terms,'$.title'),signed_contracts.id`,
     )
     .all(access.workspaceId, access.userId, matterId || "", matterId || "")
+    .filter((r) => get("matters", String(r.matter_id)))
     .map(fromRow);
 }
 
@@ -243,6 +245,7 @@ signedContractsApi.get(
       req.params.id,
       z.enum(["signed", "proof"]).parse(req.params.file),
     );
+    requireMatterExport(req.params.mid);
     res.attachment(asset.name).type("application/pdf").send(asset.bytes);
   },
 );

@@ -6,6 +6,7 @@ import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import BarreauMessages from "./BarreauMessages";
 import PdfImportReview from "./PdfImportReview";
+import ExhibitStamp from "./ExhibitStamp";
 
 function normalize(text: string) {
   return text
@@ -154,6 +155,7 @@ export default function MatterPieces({
   const [editing, setEditing] = useState<Piece>();
   const [file, setFile] = useState<File>();
   const [exporting, setExporting] = useState(false);
+  const [stamping, setStamping] = useState(false);
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const needle = normalize(query);
@@ -238,8 +240,20 @@ export default function MatterPieces({
           >
             Exporter le bordereau Word
           </button>
+          {pieces.some((p) => !p.opponentNumber && /\.pdf$/i.test(p.name)) && (
+            <button className="text-button" onClick={() => setStamping(true)}>
+              Tamponner les pièces PDF
+            </button>
+          )}
         </div>
       </div>
+      {stamping && (
+        <ExhibitStamp
+          matterId={matter.id}
+          readOnly={readOnly}
+          onClose={() => setStamping(false)}
+        />
+      )}
       <input
         ref={input}
         hidden

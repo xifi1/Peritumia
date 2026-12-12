@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
@@ -575,6 +576,7 @@ clientDepositApi.get(
   "/:matter/client/submissions/:id/:receipt/file",
   (req, res) => {
     const f = reviewFile(req.params.matter, req.params.id, req.params.receipt);
+    requireMatterExport(req.params.matter);
     res.attachment(f.name).type("application/octet-stream").send(f.bytes);
   },
 );

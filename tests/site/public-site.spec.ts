@@ -27,12 +27,12 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.2");
+  await expect(release).toContainText("Préversion · v0.1.0-beta.3");
   await expect(
     release.getByRole("link", { name: "Archive et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.2",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.3",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -144,7 +144,9 @@ test("Catalogue mobile : accès depuis la navigation et lecture à largeur rédu
   await expect(page).toHaveTitle("Démo de comparaison de contrats | Peritumia");
 });
 
-test("Site public : routes inconnues, API et fichiers privés absents", async ({ request }) => {
+test("Site public : routes inconnues, API et fichiers privés absents", async ({
+  request,
+}) => {
   for (const path of [
     "/api/auth/me",
     "/depot",
@@ -153,7 +155,9 @@ test("Site public : routes inconnues, API et fichiers privés absents", async ({
     "/.env",
     "/server/index.ts",
   ]) {
-    expect((await request.get(path, { maxRedirects: 0 })).status(), path).toBe(404);
+    expect((await request.get(path, { maxRedirects: 0 })).status(), path).toBe(
+      404,
+    );
   }
 });
 
@@ -239,7 +243,9 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
       const choices = page.getByRole("region", {
         name: "Choix de mesure d’audience",
       });
-      await choices.getByRole("button", { name: "Refuser", exact: true }).click();
+      await choices
+        .getByRole("button", { name: "Refuser", exact: true })
+        .click();
       await expect(choices).toBeHidden();
     }
     if (path === "/licence") {

@@ -38,6 +38,7 @@ const point = z
     source: passage,
     reply: z.string().trim().max(8000),
     evidenceId: z.uuid().nullable(),
+    evidenceSource: passage.nullable().optional(),
     status: z.enum(replyStatuses),
   })
   .refine((p) => p.status !== "Répondu" || !!p.reply);
@@ -215,6 +216,15 @@ export function saveLitigation(matterId: string, body: unknown) {
           verifyPassage(matterId, item.source);
         if (item.evidenceId && item.evidenceId !== old?.evidenceId)
           requirePiece(matterId, item.evidenceId);
+        if (item.evidenceSource) {
+          if (item.evidenceSource.pieceId !== item.evidenceId)
+            fail("Le passage cité doit appartenir à la pièce d’appui.");
+          if (
+            JSON.stringify(item.evidenceSource) !==
+            JSON.stringify(old?.evidenceSource)
+          )
+            verifyPassage(matterId, item.evidenceSource);
+        }
         points = replaceItem(points, item);
       } else {
         points = points.filter((p) => p.id !== input.pointId);

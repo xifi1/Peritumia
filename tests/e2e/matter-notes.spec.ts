@@ -5,6 +5,7 @@ const headers = { "x-peritumia-client": "local" };
 test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau et à la version relue", async ({
   page,
   browser,
+  baseURL,
 }) => {
   test.setTimeout(150000);
   const request = page.context().request;
@@ -173,9 +174,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
       data: { email, role: "reader" },
     })
   ).json();
-  const colleague = await browser.newContext({
-    baseURL: "http://127.0.0.1:5175",
-  });
+  const colleague = await browser.newContext({ baseURL });
   try {
     await register(colleague.request, { email, invitation: invitation.token });
     const next = await colleague.newPage();

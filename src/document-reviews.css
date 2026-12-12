@@ -1,0 +1,224 @@
+.review-body {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.modal > .review-body {
+  padding: clamp(16px, 3vw, 28px);
+}
+.review-body :is(h3, p, blockquote) {
+  margin: 0;
+  line-height: 1.55;
+}
+.review-body h3 {
+  font-size: 15px;
+}
+.review-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.review-toolbar > :first-child {
+  margin-right: auto;
+}
+.review-toolbar :is(input, select) {
+  max-width: 100%;
+  min-width: 0;
+  width: auto;
+}
+.review-toolbar button {
+  white-space: normal;
+}
+.review-body fieldset,
+.review-extract {
+  display: grid;
+  min-width: 0;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  margin: 0;
+  border-radius: var(--radius);
+}
+.review-body legend {
+  color: var(--muted);
+  padding: 0 6px;
+  font-size: 12px;
+}
+.review-body .text-button {
+  justify-self: start;
+}
+.review-body label {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+}
+.review-body label :is(input, textarea, select) {
+  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+}
+.review-body textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+.review-fields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.review-full {
+  grid-column: 1/-1;
+}
+.review-pieces {
+  max-height: 150px;
+  overflow: auto;
+  background: var(--surface);
+  padding: 10px 14px;
+}
+.review-body .review-choice {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-block: 5px;
+  line-height: 1.6;
+}
+.review-choice input[type="checkbox"] {
+  width: 16px;
+  flex-shrink: 0;
+  accent-color: var(--ink);
+}
+.review-warning {
+  color: #753814;
+  background: #fff3dd;
+  padding: 10px;
+}
+.review-body .review-scroll {
+  overflow: auto;
+  max-height: 48dvh;
+  border: 1px solid var(--line);
+}
+.review-scroll table {
+  border-spacing: 0;
+  border-collapse: separate;
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.review-scroll :is(th, td) {
+  min-width: 174px;
+  max-width: 280px;
+  vertical-align: top;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 0;
+}
+.review-scroll th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  background: var(--surface);
+}
+.review-scroll thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--soft);
+}
+.review-scroll tbody th {
+  position: sticky;
+  left: 0;
+  max-width: 180px;
+  min-width: 152px;
+}
+.review-scroll thead th:first-child {
+  left: 0;
+  z-index: 2;
+}
+.review-scroll td button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  min-height: 72px;
+  padding: 12px;
+}
+.review-scroll td button:hover {
+  background: var(--soft);
+}
+.review-scroll td button:focus-visible {
+  outline-offset: -3px;
+}
+.review-scroll button span {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.review-scroll small {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+  font-weight: 400;
+  font-size: 12px;
+}
+.review-scroll .review-alert {
+  color: #894207;
+}
+.review-scroll .review-verified {
+  color: #17643e;
+}
+.review-extract {
+  background: var(--surface);
+}
+.review-extract span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.review-body blockquote {
+  white-space: pre-wrap;
+  max-height: 14em;
+  overflow: auto;
+  padding-left: 12px;
+  border-left: 2px solid var(--line-strong);
+}
+.review-body summary {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+  .review-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .review-scroll tbody th,
+  .review-scroll thead th:first-child {
+    left: auto;
+    min-width: 110px;
+  }
+  .review-toolbar :is(input, select) {
+    width: 100%;
+  }
+}
+.modal.wide:has(.review-scroll) {
+  width: min(1200px, calc(100vw - 30px));
+}
+.review-body label.review-choice {
+  flex-direction: row;
+  align-items: center;
+}
+.review-body .review-column {
+  border-top: 1px solid var(--line);
+}
+.review-body .review-column:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.review-body .review-column summary {
+  padding: 12px 0;
+  margin: 0;
+}
+.review-body .review-column button {
+  margin: 12px 0;
+}

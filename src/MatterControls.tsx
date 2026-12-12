@@ -1,0 +1,764 @@
+import { useEffect, useState } from "react";
+import { LockSimple, ListChecks } from "@phosphor-icons/react";
+import { api } from "./api";
+import { Modal } from "./components";
+import type { Matter, Draft } from "./types";
+import { providerIds, providerNames } from "../shared/providers";
+import type { MatterPolicy, PolicyView } from "../shared/matter-policy";
+import {
+  stepLabels,
+  type Procedure,
+  type ProcedureStep,
+  type ProcedureView,
+} from "../shared/procedures";
+import "./matter-controls.css";
+type Props = {
+  matter: Matter;
+  user: string;
+  readOnly: boolean;
+  refresh: () => Promise<void>;
+  drafts: Draft[];
+  onDraft: (draft: Draft) => void;
+  onVersion: (draftId: string, id: string) => void;
+};
+const stamp = (time: string) => new Date(time).toLocaleString("fr-FR");
+function Rules({
+  view,
+  user,
+  team,
+  save,
+}: {
+  view: PolicyView;
+  user: string;
+  team: boolean;
+  save: (p: MatterPolicy) => void;
+}) {
+  const [p, set] = useState(view.policy);
+  const update = (patch: Partial<MatterPolicy>) => set({ ...p, ...patch });
+  const writers = view.members.filter(
+    (r) => r.role !== "reader" && (!p.members || p.members.includes(r.id)),
+  );
+  return (
+    <>
+      <p>
+        Les règles s’appliquent aux membres et aux fichiers de ce dossier. Le
+        nom du client et les variantes à masquer doivent être vérifiés avant
+        tout envoi.
+      </p>
+      <fieldset disabled={!view.editable}>
+        {team && (
+          <>
+            <legend>Accès au dossier</legend>
+            <label>
+              <input
+                type="checkbox"
+                checked={!!p.members}
+                onChange={(e) =>
+                  update({
+                    members: e.target.checked
+                      ? [...new Set([user, view.ownerId])]
+                      : null,
+                    exporter: null,
+                  })
+                }
+              />{" "}
+              Limiter l’accès aux membres sélectionnés
+            </label>
+            {p.members &&
+              view.members.map((r) => (
+                <label key={r.id}>
+                  <input
+                    type="checkbox"
+                    checked={p.members!.includes(r.id)}
+                    disabled={r.id === view.ownerId || r.id === user}
+                    onChange={(e) =>
+                      update({
+                        members: e.target.checked
+                          ? [...p.members!, r.id]
+                          : p.members!.filter((id) => id !== r.id),
+                        exporter: p.exporter === r.id ? null : p.exporter,
+                      })
+                    }
+                  />
+                  {r.name} ·{" "}
+                  {r.role === "reader"
+                    ? "Lecture"
+                    : r.role === "editor"
+                      ? "Rédaction"
+                      : "Administration"}
+                </label>
+              ))}
+          </>
+        )}
+        <label>
+          Responsable des exports
+          <select
+            value={p.exporter ?? ""}
+            onChange={(e) => update({ exporter: e.target.value || null })}
+          >
+            <option value="">Tous les membres autorisés</option>
+            {writers.map((r) => (
+              <option key={r.id} value={r.id}>
+                {r.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        {team && (
+          <label>
+            <input
+              type="checkbox"
+              checked={p.doubleApproval}
+              onChange={(e) => update({ doubleApproval: e.target.checked })}
+            />{" "}
+            Exiger deux visas distincts pour exporter une version Word
+          </label>
+        )}
+        {p.doubleApproval && (
+          <small>
+            Trois rédacteurs sont nécessaires. Utilisez l’historique pour
+            demander les visas successifs puis télécharger la version approuvée.
+          </small>
+        )}
+      </fieldset>
+      <fieldset disabled={!view.editable}>
+        <legend>Assistance IA</legend>
+        <label>
+          Connexions autorisées
+          <select
+            value={p.ai}
+            onChange={(e) =>
+              update({ ai: e.target.value as MatterPolicy["ai"] })
+            }
+          >
+            <option value="allowed">Fournisseurs sélectionnés</option>
+            <option value="local">
+              Ollama sur le serveur local uniquement
+            </option>
+            <option value="none">Interdire l’IA</option>
+          </select>
+        </label>
+        {p.ai === "allowed" && (
+          <div className="control-actions">
+            {providerIds.map((id) => (
+              <label key={id}>
+                <input
+                  type="checkbox"
+                  checked={p.providers.includes(id)}
+                  onChange={(e) =>
+                    update({
+                      providers: e.target.checked
+                        ? [...p.providers, id]
+                        : p.providers.filter((i) => i !== id),
+                    })
+                  }
+                />
+                {providerNames[id]}
+              </label>
+            ))}
+          </div>
+        )}
+        {p.ai !== "none" && (
+          <label>
+            <input
+              type="checkbox"
+              checked={p.maskClient}
+              onChange={(e) => update({ maskClient: e.target.checked })}
+            />{" "}
+            Masquer obligatoirement le nom du client dans les demandes
+          </label>
+        )}
+      </fieldset>
+      {view.editable && (
+        <>
+          <small>
+            Enregistrez les documents ouverts avant de modifier les règles. Les
+            sessions Word du dossier seront fermées.
+          </small>
+          <button className="primary" onClick={() => save(p)}>
+            Enregistrer les règles
+          </button>
+        </>
+      )}
+      {view.editable && (
+        <details>
+          <summary>Journal du dossier · 100 derniers événements</summary>
+          {view.audit.map((e) => (
+            <p key={e.id}>
+              {e.event}
+              <br />
+              <small>
+                {stamp(e.at)} · {e.who}
+              </small>
+            </p>
+          ))}
+        </details>
+      )}
+    </>
+  );
+}
+const blankStep = (): ProcedureStep => ({
+  id: crypto.randomUUID(),
+  title: "",
+  kind: "task",
+});
+function Builder({
+  initial,
+  save,
+  close,
+}: {
+  initial: Procedure;
+  save: (p: Procedure) => void;
+  close: () => void;
+}) {
+  const [p, set] = useState(initial);
+  const steps = p.steps;
+  const patch = (i: number, fields: Partial<ProcedureStep>) =>
+    set({
+      ...p,
+      steps: steps.map((s, k) => (k === i ? { ...s, ...fields } : s)),
+    });
+  function arrange(i: number, to?: number) {
+    const list = steps.slice();
+    const [item] = list.splice(i, 1);
+    if (to !== undefined) list.splice(to, 0, item);
+    set({
+      ...p,
+      steps: list.map((s, j) => {
+        const valid = (v?: string) =>
+          v === "end" || list.slice(j + 1).some((l) => l.id === v)
+            ? v
+            : undefined;
+        return { ...s, yes: valid(s.yes), no: valid(s.no) };
+      }),
+    });
+  }
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        save(p);
+      }}
+    >
+      <p>
+        Le modèle est partagé dans l’espace de travail. Utilisez des champs
+        génériques et vérifiez les renvois après chaque déplacement.
+      </p>
+      <label>
+        Nom du modèle
+        <input
+          required
+          maxLength={150}
+          value={p.title}
+          onChange={(e) => set({ ...p, title: e.target.value })}
+        />
+      </label>
+      {steps.map((s, i) => (
+        <fieldset key={s.id}>
+          <legend>Étape {i + 1}</legend>
+          <label>
+            Action
+            <select
+              value={s.kind}
+              onChange={(e) =>
+                patch(i, {
+                  kind: e.target.value as ProcedureStep["kind"],
+                  yes: undefined,
+                  no: undefined,
+                  text: undefined,
+                })
+              }
+            >
+              {Object.entries(stepLabels).map(([v, t]) => (
+                <option key={v} value={v}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Intitulé
+            <input
+              required
+              maxLength={150}
+              value={s.title}
+              onChange={(e) => patch(i, { title: e.target.value })}
+            />
+          </label>
+          {s.kind === "draft" && (
+            <label>
+              Texte du projet · {"{{client}}, {{reference}}, {{dossier}}"}
+              <textarea
+                required
+                rows={6}
+                maxLength={8000}
+                value={s.text || ""}
+                onChange={(e) => patch(i, { text: e.target.value })}
+              />
+            </label>
+          )}
+          {s.kind === "choice" &&
+            (["yes", "no"] as const).map((k) => (
+              <label key={k}>
+                {k === "yes" ? "Si oui" : "Si non"}
+                <select
+                  value={s[k] || ""}
+                  onChange={(e) =>
+                    patch(i, { [k]: e.target.value || undefined })
+                  }
+                >
+                  <option value="">Étape suivante</option>
+                  {steps.slice(i + 1).map((t, j) => (
+                    <option key={t.id} value={t.id}>
+                      {i + j + 2}. {t.title}
+                    </option>
+                  ))}
+                  <option value="end">Terminer</option>
+                </select>
+              </label>
+            ))}
+          <div className="control-actions">
+            <button
+              type="button"
+              className="text-button"
+              disabled={!i}
+              onClick={() => arrange(i, i - 1)}
+            >
+              Monter
+            </button>
+            <button
+              type="button"
+              className="text-button"
+              disabled={i === steps.length - 1}
+              onClick={() => arrange(i, i + 1)}
+            >
+              Descendre
+            </button>
+            <button
+              type="button"
+              className="danger-text"
+              disabled={steps.length < 2}
+              onClick={() => arrange(i)}
+            >
+              Retirer l’étape
+            </button>
+          </div>
+        </fieldset>
+      ))}
+      <div className="control-actions">
+        <button
+          type="button"
+          className="secondary"
+          disabled={steps.length >= 30}
+          onClick={() => set({ ...p, steps: [...steps, blankStep()] })}
+        >
+          Ajouter une étape
+        </button>
+        <button className="primary">Enregistrer le modèle</button>
+        <button type="button" className="text-button" onClick={close}>
+          Annuler
+        </button>
+      </div>
+    </form>
+  );
+}
+type Run = ProcedureView["runs"][number];
+function Running({
+  run: r,
+  view,
+  act,
+  props,
+}: {
+  run: Run;
+  view: ProcedureView;
+  act: (cmd: object) => void;
+  props: Props;
+}) {
+  const [note, setNote] = useState("");
+  const [stop, setStop] = useState(false);
+  const s = r.plan.steps[r.point],
+    assigned = r.assignments[r.point],
+    mine = assigned === props.user;
+  const draft = props.drafts.find((d) => d.id === r.draftId);
+  const call = (action: string, data: object = {}) =>
+    act({ action, id: r.id, revision: r.revision, ...data });
+  const label = !s
+    ? "Terminée"
+    : s.kind === "draft"
+      ? "Créer le projet"
+      : s.kind === "review"
+        ? "Valider après relecture"
+        : "Terminer l’étape";
+  return (
+    <section className="control-run">
+      <strong>
+        {r.plan.title} ·{" "}
+        {s ? r.point + 1 + " / " + r.plan.steps.length : "Terminée"}
+      </strong>
+      {s && (
+        <>
+          <p>
+            {stepLabels[s.kind]} · {s.title}
+          </p>
+          <label>
+            Responsable
+            <select
+              value={assigned}
+              disabled={props.readOnly || (!mine && !view.manager)}
+              onChange={(e) => call("assign", { user: e.target.value })}
+            >
+              {!view.members.some((m) => m.id === assigned) && (
+                <option value={assigned}>À réattribuer</option>
+              )}
+              {view.members.map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        </>
+      )}
+      {r.version && r.draftId && (
+        <div className="control-actions">
+          {draft && (
+            <button className="secondary" onClick={() => props.onDraft(draft)}>
+              Ouvrir le projet
+            </button>
+          )}
+          <button
+            className="text-button"
+            onClick={() => props.onVersion(r.draftId!, r.version!.id)}
+          >
+            Relire la version {r.version.number}
+          </button>
+        </div>
+      )}
+      {s && mine && !props.readOnly && (
+        <>
+          {s.kind === "piece" && !r.received ? (
+            r.requestId ? (
+              <p>
+                Confirmez la réception dans le suivi client, puis rouvrez la
+                procédure.
+              </p>
+            ) : (
+              <button className="primary" onClick={() => call("prepare")}>
+                Ajouter au suivi client
+              </button>
+            )
+          ) : (
+            <>
+              {s.kind === "draft" && (
+                <details>
+                  <summary>Aperçu du modèle</summary>
+                  <p style={{ whiteSpace: "pre-wrap" }}>{s.text}</p>
+                </details>
+              )}
+              <label>
+                Note de suivi (facultative)
+                <textarea
+                  rows={2}
+                  maxLength={1000}
+                  value={note}
+                  onChange={(e) => setNote(e.target.value)}
+                />
+              </label>
+              <div className="control-actions">
+                {s.kind === "choice" ? (
+                  [true, false].map((answer) => (
+                    <button
+                      className="secondary"
+                      key={String(answer)}
+                      onClick={() => call("validate", { answer, note })}
+                    >
+                      {answer ? "Oui" : "Non"}
+                    </button>
+                  ))
+                ) : (
+                  <button
+                    className="primary"
+                    onClick={() =>
+                      call("validate", { version: r.version?.id, note })
+                    }
+                  >
+                    {label}
+                  </button>
+                )}
+              </div>
+            </>
+          )}
+        </>
+      )}
+      <details>
+        <summary>Historique des étapes</summary>
+        {r.log.map((l, i) => (
+          <p key={i}>
+            {l.action}
+            {l.note && " · " + l.note}
+            <br />
+            <small>
+              {l.who} · {stamp(l.at)}
+            </small>
+          </p>
+        ))}
+        {s && !props.readOnly && (mine || view.manager) && (
+          <button
+            className="danger-text"
+            onClick={() => (stop ? call("cancel") : setStop(true))}
+          >
+            {stop ? "Confirmer l’arrêt" : "Arrêter la procédure"}
+          </button>
+        )}
+      </details>
+    </section>
+  );
+}
+function Plans({
+  view,
+  submit,
+  props,
+}: {
+  view: ProcedureView;
+  submit: (cmd: object) => Promise<boolean>;
+  props: Props;
+}) {
+  const [edit, setEdit] = useState<Procedure>();
+  const [selected, select] = useState(view.templates[0].id);
+  const [owners, assign] = useState<Record<string, string>>({});
+  const plan =
+    view.templates.find((t) => t.id === selected) ?? view.templates[0];
+  if (edit)
+    return (
+      <Builder
+        initial={edit}
+        close={() => setEdit(undefined)}
+        save={async (plan) => {
+          if (await submit({ action: "save", plan })) {
+            select(plan.id);
+            setEdit(undefined);
+            assign({});
+          }
+        }}
+      />
+    );
+  return (
+    <>
+      {view.runs.map((r) => (
+        <Running
+          key={r.id + r.revision}
+          run={r}
+          view={view}
+          act={submit}
+          props={props}
+        />
+      ))}
+      {!props.readOnly && (
+        <details open={!view.runs.some((r) => r.plan.steps[r.point])}>
+          <summary>Lancer une procédure</summary>
+          <p>
+            Les étapes sont confirmées une par une. Aucun courrier n’est envoyé
+            automatiquement.
+          </p>
+          <label>
+            Modèle de procédure
+            <select
+              value={plan.id}
+              onChange={(e) => {
+                select(e.target.value);
+                assign({});
+              }}
+            >
+              {view.templates.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.title} · v{t.revision}
+                </option>
+              ))}
+            </select>
+          </label>
+          <div className="control-actions">
+            <button
+              className="text-button"
+              onClick={() =>
+                setEdit({
+                  id: crypto.randomUUID(),
+                  title: "",
+                  revision: 0,
+                  steps: [blankStep()],
+                })
+              }
+            >
+              Nouveau modèle
+            </button>
+            <button
+              className="text-button"
+              onClick={() =>
+                setEdit({
+                  ...plan,
+                  id: crypto.randomUUID(),
+                  title: plan.title + " · copie",
+                  revision: 0,
+                })
+              }
+            >
+              Dupliquer
+            </button>
+            {plan.editable && (
+              <button className="text-button" onClick={() => setEdit(plan)}>
+                Modifier le modèle
+              </button>
+            )}
+          </div>
+          {plan.steps.map((s, i) => (
+            <label key={s.id}>
+              {i + 1}. {s.title}
+              <select
+                value={owners[s.id] ?? props.user}
+                onChange={(e) => assign({ ...owners, [s.id]: e.target.value })}
+              >
+                {view.members.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+          <button
+            className="primary"
+            onClick={() =>
+              submit({
+                action: "start",
+                id: crypto.randomUUID(),
+                template: plan.id,
+                revision: plan.revision,
+                assignments: plan.steps.map((s) => owners[s.id] ?? props.user),
+              })
+            }
+          >
+            Démarrer la procédure
+          </button>
+        </details>
+      )}
+    </>
+  );
+}
+export default function MatterControls(props: Props) {
+  const { matter, user } = props,
+    base = "/matters/" + matter.id;
+  const [view, setView] = useState<PolicyView>();
+  const [runs, setRuns] = useState<ProcedureView>();
+  const [open, show] = useState<"policy" | "procedures">();
+  const [busy, work] = useState(false);
+  const [error, warn] = useState("");
+  const [notice, report] = useState("");
+  useEffect(() => {
+    const ctrl = new AbortController();
+    api<PolicyView>(base + "/policy?open=1", undefined, undefined, ctrl.signal)
+      .then((result) => {
+        if (!ctrl.signal.aborted)
+          setView((old) =>
+            old && old.policy.revision >= result.policy.revision ? old : result,
+          );
+      })
+      .catch(() => {});
+    return () => ctrl.abort();
+  }, [base]);
+  async function load(kind: "policy" | "procedures", body?: object) {
+    show(kind);
+    work(true);
+    warn("");
+    report("");
+    try {
+      if (kind === "policy")
+        setView(await api<PolicyView>(base + "/policy", body));
+      else setRuns(await api<ProcedureView>(base + "/procedures", body));
+      if (body) {
+        report(
+          kind === "policy" ? "Règles enregistrées." : "Procédure enregistrée.",
+        );
+        try {
+          await props.refresh();
+        } catch {
+          warn(
+            "Enregistrement effectué. Actualisez le dossier pour voir les changements.",
+          );
+        }
+      }
+      return true;
+    } catch (e) {
+      warn((e as Error).message);
+      return false;
+    } finally {
+      work(false);
+    }
+  }
+  return (
+    <div className="control-actions matter-controls">
+      <button className="text-button" onClick={() => load("policy")}>
+        <LockSimple size={16} />
+        Confidentialité du dossier
+      </button>
+      <button className="text-button" onClick={() => load("procedures")}>
+        <ListChecks size={17} />
+        Procédures
+      </button>
+      {view?.policy.doubleApproval && <small>Double visa</small>}
+      {open && (
+        <Modal
+          wide
+          title={
+            open === "policy"
+              ? "Confidentialité du dossier"
+              : "Procédures du dossier"
+          }
+          onClose={() => {
+            if (!busy) {
+              show(undefined);
+              setRuns(undefined);
+            }
+          }}
+        >
+          <fieldset className="control-body" disabled={busy}>
+            {busy && <p role="status">Chargement…</p>}
+            {!busy && notice && <p role="status">{notice}</p>}
+            {error && (
+              <p role="alert">
+                {error}{" "}
+                <button className="text-button" onClick={() => load(open)}>
+                  Actualiser
+                </button>
+              </p>
+            )}
+            {open === "policy" && view && (
+              <Rules
+                key={view.policy.revision}
+                view={view}
+                team={matter.visibility === "team"}
+                user={user}
+                save={(p) => load("policy", p)}
+              />
+            )}
+            {open === "procedures" && runs && (
+              <Plans
+                view={runs}
+                submit={(cmd) => load("procedures", cmd)}
+                props={{
+                  ...props,
+                  onDraft: (d) => {
+                    show(undefined);
+                    props.onDraft(d);
+                  },
+                  onVersion: (d, v) => {
+                    show(undefined);
+                    props.onVersion(d, v);
+                  },
+                }}
+              />
+            )}
+          </fieldset>
+        </Modal>
+      )}
+    </div>
+  );
+}

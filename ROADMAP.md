@@ -178,3 +178,16 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Créer le compte rendu Word depuis le dossier de plaidoirie et rattacher le renvoi confirmé à la version source dans l’échéancier.
 - [x] Vérifier les accusés de remise et attribuer les points en attente avant de clôturer un dossier. Retrouver les dossiers clos, consulter leur historique et les rouvrir.
 - [x] Rejouer la [passation fictive](docs/essai-passation.md) avec deux comptes de test et vérifier l’extrait source et le bordereau Word. La séance avec un professionnel reste suivie au quatrième lot.
+
+### Treizième lot — revue documentaire et procédures du cabinet
+
+Les [douze améliorations de la bêta 3](docs/beta3.md) sont regroupées dans une seule préversion.
+
+- [x] Comparer les pièces dans un tableau personnalisable, justifier les cellules et exporter en Word et Excel.
+- [x] Contrôler les références juridiques, préparer la réponse aux conclusions, confronter plusieurs preuves et tamponner les PDF.
+- [x] Appliquer des règles de négociation et approfondir les contrôles de cohérence avant signature.
+- [x] Réviser les passages choisis dans Word et réutiliser les extraits validés de la mémoire du cabinet.
+- [x] Configurer des procédures conditionnelles, attribuer les étapes et conserver la trace des validations.
+- [x] Mesurer le temps, valider une diligence au tarif du collaborateur et suivre le budget.
+- [x] Limiter l’accès, les fournisseurs IA et les exports par dossier, imposer le masquage du nom du client et deux visas sur la même version.
+- [ ] Mesurer la qualité des propositions et le temps de relecture en conditions pilotes avec des professionnels volontaires.

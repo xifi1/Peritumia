@@ -3,6 +3,7 @@ import type { WorkflowRun } from "../shared/workflows";
 import type { Provider } from "../shared/providers";
 export type { Provider } from "../shared/providers";
 export type Matter = {
+  restricted?: boolean;
   id: string;
   title: string;
   client: string;
@@ -122,6 +123,7 @@ export type Workspace = {
   role: Role;
 };
 export type Identity = {
+  accessEpoch?: number;
   user: { id: string; name: string; email: string };
   workspace: Workspace;
   workspaces: Workspace[];

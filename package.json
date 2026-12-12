@@ -1,6 +1,6 @@
 {
   "name": "peritumia",
-  "version": "0.1.0-beta.2",
+  "version": "0.1.0-beta.3",
   "description": "Espace de travail juridique assisté par IA — pilote local",
   "main": "index.js",
   "scripts": {
@@ -10,7 +10,7 @@
     "bundle:site": "vite build --mode public-site --outDir dist-site",
     "start": "tsx server/index.ts",
     "test": "tsx --test tests/*.test.ts",
-    "test:e2e": "playwright test",
+    "test:e2e": "node scripts/test-browser.mjs",
     "test:site": "playwright test --config playwright.site.config.ts",
     "office:setup": "node scripts/setup-euro-office.mjs",
     "test:docker": "./scripts/test-installation.sh",

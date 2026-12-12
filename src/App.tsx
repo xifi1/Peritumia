@@ -34,6 +34,9 @@ import {
   type PiecePassage,
 } from "../shared/matter-notes";
 import PieceViewer from "./PieceViewer";
+import { ActiveTimer } from "./TimeTracking";
+import MatterControls from "./MatterControls";
+import { CabinetMemory } from "./CabinetMemory";
 import LitigationTools from "./LitigationTools";
 import { AssignedApprovals } from "./VersionApprovalPanel";
 import DocumentHistory from "./DocumentHistory";
@@ -120,6 +123,7 @@ import {
 } from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
 const LegiBrowser = lazy(() => import("./LegiBrowser"));
+const DocumentReviews = lazy(() => import("./DocumentReviews"));
 const HearingBundle = lazy(() => import("./HearingBundle"));
 const MatterDelivery = lazy(() => import("./MatterDelivery"));
 const MatterClosure = lazy(() => import("./MatterClosure"));
@@ -1807,6 +1811,14 @@ export default function App({
                     )
                   }
                   onPiece={openPiece}
+                  onProcedure={(id) => {
+                    setSelectedMatter(id);
+                    setFilter("");
+                    setShowClosed(
+                      !!state.matters.find((m) => m.id === id)?.closedAt,
+                    );
+                    navigate("matters");
+                  }}
                   onVersion={openVersion}
                 />
                 {composer(true)}
@@ -2556,7 +2568,9 @@ export default function App({
                     <LockSimple size={16} />
                     {currentMatter.visibility === "private"
                       ? "Privé"
-                      : "Partagé avec le cabinet"}
+                      : currentMatter.restricted
+                        ? "Accès restreint"
+                        : "Partagé avec le cabinet"}
                   </span>
                   <button
                     className="danger-text"
@@ -2573,6 +2587,21 @@ export default function App({
                     Supprimer le dossier
                   </button>
                 </div>
+                <MatterControls
+                  key={"controls-" + currentMatter.id}
+                  matter={currentMatter}
+                  user={identity.user.id}
+                  drafts={state.drafts.filter(
+                    (d) => d.matterId === currentMatter.id,
+                  )}
+                  readOnly={readOnly}
+                  refresh={async () => {
+                    setNotebookRevision((n) => n + 1);
+                    await refresh();
+                  }}
+                  onDraft={openDraft}
+                  onVersion={openVersion}
+                />
                 <Suspense fallback={<Busy text="Ouverture du bilan…" />}>
                   <MatterClosure
                     key={"closure-" + currentMatter.id}
@@ -2595,6 +2624,8 @@ export default function App({
                   <a href="#dossier-contrats-signes">Contrats signés</a>
                   <a href="#dossier-remises">Remise et Télérecours</a>
                   <a href="#dossier-suivi">Chronologie et passation</a>
+                  <a href="#dossier-revue">Revue documentaire</a>
+                  <a href="#dossier-citations">Références juridiques</a>
                   <a href="#dossier-conclusions">Conclusions adverses</a>
                   <a href="#dossier-execution">Exécution des décisions</a>
                   <a href="#dossier-client">Suivi client</a>
@@ -2634,6 +2665,15 @@ export default function App({
                 <Suspense
                   fallback={<Busy text="Ouverture du dossier de plaidoirie…" />}
                 >
+                  <DocumentReviews
+                    key={"reviews-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    pieces={state.pieces.filter(
+                      (p) => p.matterId === currentMatter.id,
+                    )}
+                    readOnly={readOnly}
+                    onPiece={openPiece}
+                  />
                   <HearingBundle
                     key={"hearing-" + currentMatter.id}
                     matter={currentMatter}
@@ -2669,6 +2709,9 @@ export default function App({
                   }}
                 />
                 <LitigationTools
+                  drafts={state.drafts.filter(
+                    (d) => d.matterId === currentMatter.id,
+                  )}
                   key={"litigation-" + currentMatter.id}
                   matterId={currentMatter.id}
                   pieces={state.pieces.filter(
@@ -2769,6 +2812,7 @@ export default function App({
                 }
               />
             )}
+            <CabinetMemory onOpen={openVersion} />
             {state.drafts.length ? (
               <div className="document-register">
                 {state.drafts.map((d) => (
@@ -2881,7 +2925,10 @@ export default function App({
                   setDirty(true);
                 }}
                 onSaved={(d) => void officeDraftSaved(d)}
-                onAsk={(q, t) => void send(q, t)}
+                onAsk={(q, t) => {
+                  setEditorAnswer("");
+                  void send(q, t);
+                }}
                 busy={busy}
                 answer={editorAnswer}
                 onRestoreNames={
@@ -3308,6 +3355,7 @@ export default function App({
           onClose={() => setPieceView(undefined)}
         />
       )}
+      <ActiveTimer key={identity.workspace.id + identity.user.id} />
       {historyDraft && (
         <DocumentHistory
           key={historyDraft.id}

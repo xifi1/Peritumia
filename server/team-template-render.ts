@@ -10,7 +10,8 @@ import {
 } from "../shared/workflows";
 import { currentAccess } from "./access";
 import { htmlToWord } from "./office";
-import { get, saveDraft } from "./store";
+import { get, saveDraft, policyFor } from "./store";
+import { mayExport, requireMatterExport } from "./matter-policy";
 import { getTeamTemplate, getTemplateWordFile } from "./team-templates";
 import { renderWordTemplate } from "./word-template-file";
 import { workflowSchema } from "./workflows";
@@ -148,7 +149,16 @@ export async function createTemplateWordDraft(
   );
   const html = await wordPreviewHtml(buffer);
   checkMatter();
-  if (temporary) return { base64: buffer.toString("base64"), html };
+  if (temporary) {
+    // Office builds its own document from the source. Keep a text-only preview when the file may not leave.
+    if (
+      matterId &&
+      (!mayExport(matterId) || policyFor(matterId).doubleApproval)
+    )
+      return { base64: "", html };
+    requireMatterExport(matterId, "");
+    return { base64: buffer.toString("base64"), html };
+  }
   const draft = {
     id: randomUUID(),
     matterId,

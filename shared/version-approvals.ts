@@ -23,6 +23,7 @@ export type VersionApproval = {
 
 export type ApprovalHistory = {
   shared: boolean;
+  requiredApprovals?: number;
   candidates: { id: string; name: string }[];
   requests: VersionApproval[];
 };

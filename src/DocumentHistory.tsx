@@ -1,4 +1,4 @@
-import ExhibitCheck, { useExhibitCheck, wordText } from "./ExhibitCheck";
+import ExhibitCheck, { useExhibitCheck, wordAnalysis } from "./ExhibitCheck";
 import ActConsistency from "./ActConsistency";
 import VersionApprovalPanel from "./VersionApprovalPanel";
 import {
@@ -8,6 +8,7 @@ import {
 import type { Identity } from "./types";
 import SourceReviewPanel from "./SourceReviewPanel";
 import VersionComparison from "./VersionComparison";
+import { PublishExcerpt } from "./CabinetMemory";
 import type { VersionPreview } from "../shared/source-reviews";
 import { useEffect, useState } from "react";
 import { ArrowCounterClockwise, DownloadSimple } from "@phosphor-icons/react";
@@ -39,7 +40,7 @@ export default function DocumentHistory({
   onRestored: (draft: Draft) => void;
 }) {
   const exhibit = useExhibitCheck();
-  const [actText, setActText] = useState<string>();
+  const [actText, setActText] = useState<Awaited<ReturnType<typeof wordAnalysis>>>();
   const [versions, setVersions] = useState<DraftVersion[]>([]);
   const [selected, setSelected] = useState("");
   const [preview, setPreview] = useState<VersionPreview>();
@@ -176,7 +177,7 @@ export default function DocumentHistory({
         throw new Error(
           (await response.json()).error || "Lecture du document impossible.",
         );
-      setActText(await wordText(await response.blob()));
+      setActText(await wordAnalysis(await response.blob()));
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -186,7 +187,7 @@ export default function DocumentHistory({
   const versionLabels = new Map(
     approvals?.requests
       .filter((r) => r.state !== "cancelled")
-      .map((r) => [r.versionId, approvalLabels[r.state]]),
+      .reverse().map((r) => [r.versionId, r.state==="approved" && approvals.requiredApprovals===2 && approvals.requests.filter(v=>v.versionId===r.versionId&&v.state==="approved").length===1 ? "Premier visa obtenu" : approvalLabels[r.state]] as const),
   );
   return (
     <Modal
@@ -200,7 +201,7 @@ export default function DocumentHistory({
         <ExhibitCheck review={exhibit.review} close={exhibit.close} />
       )}
       {actText !== undefined && (
-        <ActConsistency text={actText} onClose={() => setActText(undefined)} />
+        <ActConsistency text={actText.text} marks={actText} matterId={draft.matterId} onClose={() => setActText(undefined)} />
       )}
       <div className="document-history">
         <p>
@@ -270,6 +271,7 @@ export default function DocumentHistory({
         )}
         {preview && preview.id === selected && (
           <div key={selected}>
+            {draft.matterId && !readOnly && identity.workspace.role==="admin" && <PublishExcerpt draft={draft} preview={preview}/>}
             <VersionComparison
               base={base}
               selected={preview}

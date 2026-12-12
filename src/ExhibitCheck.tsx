@@ -11,6 +11,10 @@ import {
 import { downloadBlob } from "./download";
 
 export async function wordText(file: Blob) {
+  return (await wordAnalysis(file)).text;
+}
+
+export async function wordAnalysis(file: Blob) {
   const { default: JSZip } = await import("jszip");
   const zip = await JSZip.loadAsync(await file.arrayBuffer());
   async function readXml(path: string) {
@@ -58,8 +62,31 @@ export async function wordText(file: Blob) {
     ...(await targets(main, ["footnotes", "endnotes", "header", "footer"])),
   ];
   const sections: string[] = [];
+  let revisions = 0,
+    comments = 0,
+    references = 0;
+  for (const path of new Set(await targets(main, ["comments"]))) {
+    comments += (await readXml(path)).getElementsByTagNameNS(
+      "*",
+      "comment",
+    ).length;
+  }
   for (const part of new Set(parts)) {
     const xml = await readXml(part);
+    references += xml.getElementsByTagNameNS("*", "commentReference").length;
+    for (const name of [
+      "ins",
+      "del",
+      "moveFrom",
+      "moveTo",
+      "rPrChange",
+      "pPrChange",
+      "tblPrChange",
+      "trPrChange",
+      "tcPrChange",
+      "sectPrChange",
+    ])
+      revisions += xml.getElementsByTagNameNS("*", name).length;
     const paragraphs = Array.from(xml.getElementsByTagNameNS("*", "p"));
     for (const p of paragraphs) {
       sections.push(
@@ -69,7 +96,11 @@ export async function wordText(file: Blob) {
       );
     }
   }
-  return sections.join("\n");
+  return {
+    text: sections.join("\n"),
+    comments: Math.max(comments, references),
+    revisions,
+  };
 }
 
 type Review = {

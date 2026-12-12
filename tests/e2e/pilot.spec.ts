@@ -72,9 +72,9 @@ test("Dossier, import, éditeur, export et persistance", async ({
       ),
     });
     await expect(
-      page.getByText("piece-test.txt", { exact: true }),
+      page.getByRole("button", { name: /^piece-test\.txt\s/ }),
     ).toBeVisible();
-    await page.getByText("piece-test.txt", { exact: true }).click();
+    await page.getByRole("button", { name: /^piece-test\.txt\s/ }).click();
     await expect(page.getByText(/Réunion de travail le 15 juin/)).toBeVisible();
     await page.getByRole("button", { name: "Fermer", exact: true }).click();
     await page

@@ -14,6 +14,11 @@ export type DocumentJob =
   | { kind: "word"; html: boolean }
   | { kind: "pdf-page-count" }
   | { kind: "hearing-pdfs" }
+  | {
+      kind: "stamp-pdf";
+      number: number;
+      stamp: import("../shared/exhibit-stamp").Stamp;
+    }
   | { kind: "check-deposit" }
   | { kind: "redaction-page"; page: number }
   | { kind: "redacted-copy"; areas: RedactionArea[] }
@@ -29,6 +34,11 @@ process.once(
     try {
       let value;
       switch (job.kind) {
+        case "stamp-pdf":
+          value = await (
+            await import("./exhibit-stamp")
+          ).stampPdf(buffer, job.number, job.stamp);
+          break;
         case "redaction-page":
           value = await (
             await import("./pdf-redaction")

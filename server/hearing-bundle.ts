@@ -1,3 +1,5 @@
+import { approvalCount, requireMatterExport } from "./matter-policy";
+import { policyFor } from "./store";
 import { Router } from "express";
 import { z } from "zod";
 import JSZip from "jszip";
@@ -44,12 +46,17 @@ function requireMatter(id: string) {
   if (!matter) throw fail("Dossier introuvable.", 404);
   return matter;
 }
-function approval(versionId: string) {
-  return (db
+function approval(versionId: string, id: string) {
+  const state = (db
     .prepare(
-      "SELECT state FROM version_approvals WHERE versionId=? AND state <> 'cancelled' LIMIT 1",
+      "SELECT state FROM version_approvals WHERE versionId=? AND state <> 'cancelled' ORDER BY rowid DESC LIMIT 1",
     )
     .get(versionId)?.state ?? null) as HearingVersion["approval"];
+  return state === "approved" &&
+    policyFor(id).doubleApproval &&
+    approvalCount(versionId) < 2
+    ? "pending"
+    : state;
 }
 export function hearingOptions(id: string): HearingOptions {
   requireMatter(id);
@@ -59,7 +66,10 @@ export function hearingOptions(id: string): HearingOptions {
     versions: sources
       .filter((s) => s.kind === "document")
       .flatMap((s) =>
-        draftVersions(s.id).map((v) => ({ ...v, approval: approval(v.id) })),
+        draftVersions(s.id).map((v) => ({
+          ...v,
+          approval: approval(v.id, id),
+        })),
       ),
   };
 }
@@ -119,7 +129,7 @@ export async function hearingArchive(
     );
     const version = draft && getDraftVersion(draft.id, form.versionId);
     if (!version) throw fail("La version choisie est indisponible.", 409);
-    const state = approval(version.id);
+    const state = approval(version.id, id);
     if (state === "pending" || state === "corrections")
       throw fail(
         "Le visa de cette version est en attente ou demande des corrections.",
@@ -230,6 +240,7 @@ export async function hearingArchive(
     const result = await archive.generateAsync({ type: "nodebuffer" });
     if (active.aborted) throw fail("Préparation interrompue.", 408);
     checkedSelection();
+    requireMatterExport(id, form.versionId);
     return result;
   }, signal);
 }

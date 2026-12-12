@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
-import { canReadDraftVersion, db, get, list } from "./store";
+import { allowedMember, canReadDraftVersion, db, get, list } from "./store";
 import type { Matter, Piece } from "../src/types";
 import {
   reminderDate,
@@ -51,10 +51,12 @@ export function deadlineMembers(matterId: string): DeadlineMembers {
     .all(workspaceId, matter.visibility || "private", userId);
   return {
     currentUserId: userId,
-    members: members.map((row) => ({
-      id: String(row.id),
-      name: String(row.name),
-    })),
+    members: members
+      .filter((row) => allowedMember(matterId, String(row.id)))
+      .map((row) => ({
+        id: String(row.id),
+        name: String(row.name),
+      })),
   };
 }
 

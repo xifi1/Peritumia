@@ -31,7 +31,32 @@ export default function ChatReviewDialog({
   onClose: () => void;
   onConfirm: (review: ChatReview) => void;
 }) {
-  const [aliases, setAliases] = useState(initialAliases);
+  const [aliases, setAliases] = useState(() => {
+    const original = preview.requiredMask;
+    if (
+      !original ||
+      initialAliases.some(
+        (a) =>
+          a.original.localeCompare(original, "fr", {
+            sensitivity: "accent",
+          }) === 0,
+      )
+    )
+      return initialAliases;
+    const candidates = [
+      "Partie A",
+      "Dossier 1",
+      "X01",
+      "P02",
+      "Y03",
+      ...Array.from({ length: 51 }, (_, i) => "Réf " + i),
+    ];
+    const alias =
+      candidates.find(
+        (alias) => !aliasError([...initialAliases, { original, alias }]),
+      ) ?? "Partie masquée";
+    return [...initialAliases, { original, alias }];
+  });
   const [original, setOriginal] = useState("");
   const [alias, setAlias] = useState("");
   const [error, setError] = useState("");
@@ -120,6 +145,12 @@ export default function ChatReviewDialog({
           Destinataire <strong>{destination}</strong>. Vérifiez la demande et
           les extraits retenus pour cet envoi.
         </p>
+        {preview.requiredMask && (
+          <p>
+            Le nom du client est masqué pour ce dossier. Vérifiez aussi les
+            variantes et les autres données sensibles.
+          </p>
+        )}
         <fieldset>
           <legend>Masquer un nom ou une coordonnée</legend>
           <div className="review-alias-inputs">
@@ -172,6 +203,12 @@ export default function ChatReviewDialog({
               <button
                 type="button"
                 className="text-button"
+                disabled={
+                  !!preview.requiredMask &&
+                  a.original.localeCompare(preview.requiredMask, "fr", {
+                    sensitivity: "accent",
+                  }) === 0
+                }
                 aria-label={"Retirer le pseudonyme " + a.alias}
                 onClick={() => setAliases(aliases.filter((item) => item !== a))}
               >

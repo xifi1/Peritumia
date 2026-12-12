@@ -10,6 +10,7 @@ import { z } from "zod";
 import { renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { db, dataDir } from "./store";
+import { checkAdminTransfer } from "./matter-policy";
 import { serverMode } from "./runtime";
 import { mailEnabled, sendAccountMail } from "./mail";
 import {
@@ -129,6 +130,7 @@ function member(userId: string, workspaceId: string) {
     .prepare("SELECT role FROM memberships WHERE user_id=? AND workspace_id=?")
     .get(userId, workspaceId);
 }
+import { memberEpoch } from "./access";
 export function accessFor(sessionId: string): Access | undefined {
   const s = sessions.get(sessionId);
   if (!s || Date.now() - s.seen >= TTL || Date.now() >= s.expires) {
@@ -137,6 +139,7 @@ export function accessFor(sessionId: string): Access | undefined {
   }
   const m = member(s.userId, s.workspaceId);
   if (!m || !roleSchema.safeParse(m.role).success) return;
+  const epoch = memberEpoch(s.workspaceId, s.userId);
   return {
     ...s,
     role: String(m.role) as Role,
@@ -145,6 +148,7 @@ export function accessFor(sessionId: string): Access | undefined {
       const latest = sessions.get(sessionId);
       return (
         latest === s &&
+        memberEpoch(s.workspaceId, s.userId) === epoch &&
         latest.workspaceId === s.workspaceId &&
         Date.now() < latest.expires &&
         Date.now() - latest.seen < TTL &&
@@ -185,6 +189,7 @@ function identity(access: Access) {
     .all(access.userId);
   return {
     user,
+    accessEpoch: memberEpoch(access.workspaceId, access.userId),
     workspace: workspaces.find((w) => w.id === access.workspaceId),
     workspaces,
   };
@@ -770,6 +775,8 @@ function changeMember(userId: string, role?: Role) {
     ) <= 1
   )
     throw error("Le cabinet doit conserver au moins un administrateur.");
+  if (current.role === "admin" && role !== "admin")
+    checkAdminTransfer(a.workspaceId, userId);
   if (role)
     db.prepare(
       "UPDATE memberships SET role=? WHERE workspace_id=? AND user_id=?",

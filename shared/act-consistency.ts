@@ -1,8 +1,10 @@
 import type { ExhibitOccurrence } from "./exhibits";
 
 export type ActFinding = ExhibitOccurrence & {
-  kind: "article" | "annex" | "field" | "range";
+  kind: "article" | "annex" | "field" | "range" | "quality";
   missingTargets?: string[];
+  reason?: string;
+  related?: string;
 };
 const articleId = String.raw`(?:1er|\d+(?:[.-]\d+)*)(?:\s+(?:bis|ter|quater))?`;
 const annexId = String.raw`(?:\d+(?:[.-]\d+)*|[IVXLCDM]+|[A-Z])`;

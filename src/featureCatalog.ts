@@ -14,6 +14,11 @@ export const featureCatalog = [
           "Comparez les voies amiables et contentieuses avec le client. Remettez-lui une fiche PDF d’une page avec vos estimations de coût et de délai, son choix et la prochaine démarche.",
       },
       {
+        title: "Procédures du cabinet",
+        description:
+          "Composez une suite de tâches, de demandes de pièces, de projets Word et de décisions. Désignez un responsable par étape et retrouvez les actions sur la vue d’ensemble.",
+      },
+      {
         title: "Travaux du dossier",
         description:
           "Retrouvez les pièces, les conversations et les documents d’une affaire. Recherchez un travail par titre ou filtrez la liste pour reprendre une analyse, une recherche ou un document Word.",
@@ -21,12 +26,17 @@ export const featureCatalog = [
       {
         title: "Réponse aux conclusions adverses",
         description:
-          "Reliez chaque point adverse à son passage, à votre réponse et à une pièce d’appui. À réception de nouvelles écritures, retrouvez les points ajoutés et ceux qui restent à traiter.",
+          "Validez les passages repérés dans les écritures adverses et associez vos réponses aux pièces d’appui. Comparez les versions et exportez un projet Word.",
       },
       {
         title: "Chronologie et passation",
         description:
           "Datez les faits et reliez-les aux passages qui les étayent. Transmettez une question, un justificatif manquant ou une réserve sur une version Word et suivez son traitement.",
+      },
+      {
+        title: "Faits contestés",
+        description:
+          "Rapprochez plusieurs passages qui étayent ou contredisent un fait. Vérifiez les sources, puis exportez une chronologie Word.",
       },
       {
         title: "Clôture et réouverture",
@@ -55,6 +65,11 @@ export const featureCatalog = [
           "Déposez un courriel .eml ou le ZIP d’un échange e-Barreau, puis choisissez les pièces jointes à inscrire au bordereau. Deux messages portant la même pièce conservent leurs originaux et partagent son numéro.",
       },
       {
+        title: "Tamponnage des pièces PDF",
+        description:
+          "Prévisualisez la position du tampon, puis téléchargez les copies numérotées à partir du bordereau. Les originaux restent intacts.",
+      },
+      {
         title: "Dossier de plaidoirie",
         description:
           "Choisissez la version des écritures, renseignez le numéro de RG et sélectionnez les pièces communiquées. Téléchargez la page de garde, les écritures et les pièces dans l’ordre du bordereau.",
@@ -81,6 +96,11 @@ export const featureCatalog = [
           "Avec votre connexion Openlegi, recherchez des sources Légifrance sans clé IA. Dans l’assistant, suivez les étapes d’une recherche et ouvrez les références proposées.",
       },
       {
+        title: "Vérification des références",
+        description:
+          "Repérez les articles et décisions cités, contrôlez les correspondances et consignez votre conclusion. Les requêtes Openlegi se font sur confirmation.",
+      },
+      {
         title: "Bibliothèque LEGI locale",
         description:
           "Après import du corpus, recherchez un article par mot-clé ou numéro et filtrez par date d’application dans cet export daté. Consultez ses versions, copiez sa citation ou retenez-le pour l’assistant ou un document.",
@@ -89,6 +109,11 @@ export const featureCatalog = [
         title: "Veille sur les articles cités",
         description:
           "Après un nouvel import LEGI, retrouvez les documents concernés par une modification. Comparez les rédactions et consignez la version retenue pour les faits du dossier.",
+      },
+      {
+        title: "Tableau de revue documentaire",
+        description:
+          "Choisissez les pièces et les colonnes, vérifiez les extraits proposés et exportez les résultats en Excel ou en Word.",
       },
       {
         title: "Analyse et comparaison de contrats",
@@ -117,6 +142,11 @@ export const featureCatalog = [
           "Dans Euro-Office, travaillez la mise en page, les tableaux, les commentaires et le suivi des modifications. Interrogez l’assistant sur une sélection ou sur le document, puis exportez en DOCX ou en PDF.",
       },
       {
+        title: "Révision par passage",
+        description:
+          "Relisez côte à côte le passage d’origine et la proposition de l’assistant. Dans Euro-Office, appliquez les corrections retenues avec ou sans suivi des modifications.",
+      },
+      {
         title: "Historique et comparaison des versions",
         description:
           "Comparez les paragraphes de deux versions enregistrées, sans IA. Téléchargez une version Word ou restaurez-la tout en conservant les versions précédentes.",
@@ -125,6 +155,11 @@ export const featureCatalog = [
         title: "Négociation par clause",
         description:
           "Conservez les demandes reçues, les instructions du client et les contre-propositions au fil des versions. Choisissez les points à partager et exportez leur réponse en Word.",
+      },
+      {
+        title: "Règles de négociation",
+        description:
+          "Définissez les positions du cabinet et les solutions de repli, examinez les écarts et soumettez les dérogations à validation.",
       },
       {
         title: "Contrôle de cohérence d’un acte",
@@ -156,6 +191,11 @@ export const featureCatalog = [
         title: "Modèles et papier à en-tête",
         description:
           "Composez une trame avec vos champs, rubriques et pièces attendues, ou importez un papier à en-tête DOCX ou DOTX. Testez et publiez le modèle pour générer des documents Word sans IA.",
+      },
+      {
+        title: "Mémoire du cabinet",
+        description:
+          "Préparez un extrait anonymisé à partir d’une version enregistrée. Retrouvez la source et réutilisez les extraits accessibles.",
       },
       {
         title: "Clausier de rédaction",
@@ -204,6 +244,11 @@ export const featureCatalog = [
           "Reliez la date limite de préavis à la clause du contrat signé. Le portefeuille rassemble les décisions et notifications à traiter, avec leur responsable et leur justificatif.",
       },
       {
+        title: "Temps passé et budget",
+        description:
+          "Démarrez un minuteur, corrigez la durée si nécessaire et validez la diligence au tarif du collaborateur avant de l’ajouter au relevé. Suivez le budget du dossier.",
+      },
+      {
         title: "Honoraires et provisions",
         description:
           "Consignez la convention, les diligences, les provisions et les travaux supplémentaires acceptés. Exportez le relevé Word à joindre à la facture du client.",
@@ -249,6 +294,11 @@ export const featureCatalog = [
         title: "Espace personnel et cabinet",
         description:
           "Gardez un dossier privé ou partagez-le avec le cabinet. Invitez les membres avec un rôle d’administrateur, d’éditeur ou de lecteur. En mode serveur, les invitations et la récupération de compte passent par e-mail.",
+      },
+      {
+        title: "Confidentialité par dossier",
+        description:
+          "Délimitez l’équipe, les connexions IA et les exports. Imposez le masquage du nom du client et deux visas successifs sur une même version Word. Consultez le journal du dossier.",
       },
       {
         title: "Choix du fournisseur IA",

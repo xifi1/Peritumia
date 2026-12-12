@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
+import { TimePanel } from "./TimeTracking";
 import { downloadBlob } from "./download";
 import type { Matter } from "./types";
 import {
@@ -36,6 +37,14 @@ export default function MatterFees({
   const [conflict, setConflict] = useState(false);
   const [reload, setReload] = useState(0);
   const base = "/matters/" + matter.id + "/fees";
+  useEffect(() => {
+    function reloadFees(event: Event) {
+      if ((event as CustomEvent).detail === matter.id) setReload((n) => n + 1);
+    }
+    window.addEventListener("peritumia-reload-fees", reloadFees);
+    return () =>
+      window.removeEventListener("peritumia-reload-fees", reloadFees);
+  }, [matter.id]);
   useEffect(() => {
     let active = true;
     setError("");
@@ -177,6 +186,7 @@ export default function MatterFees({
       {!statement && !error && <p role="status">Chargement du relevé…</p>}
       {statement && (
         <>
+          {!readOnly && <TimePanel matter={matter} statement={statement} />}
           {!meaningful && <p>Aucune mission ni diligence renseignée.</p>}
           {statement.scope && (
             <p>

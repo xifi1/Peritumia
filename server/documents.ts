@@ -134,6 +134,14 @@ export const pdfPageCount = (bytes: Buffer, signal?: AbortSignal) =>
 export const combineHearingPdfs = (archive: Buffer, signal?: AbortSignal) =>
   processDocument<Buffer>({ kind: "hearing-pdfs" }, archive, signal);
 
+export const stampExhibit = (
+  buffer: Buffer,
+  number: number,
+  stamp: import("../shared/exhibit-stamp").Stamp,
+  signal?: AbortSignal,
+) =>
+  processDocument<Buffer>({ kind: "stamp-pdf", number, stamp }, buffer, signal);
+
 export const checkDepositWord = (buffer: Buffer, signal?: AbortSignal) =>
   processDocument<void>({ kind: "check-deposit" }, buffer, signal);
 export const redactionPage = (buffer: Buffer, page: number) =>

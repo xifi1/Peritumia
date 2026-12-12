@@ -1,0 +1,115 @@
+.workshop {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.workshop > *,
+.workshop-entry > * {
+  min-width: 0;
+}
+.modal-form.workshop > p,
+.modal-form.workshop > label {
+  margin-bottom: 0;
+}
+.modal-form.workshop .modal-footer {
+  margin-top: 4px;
+  padding-top: 16px;
+}
+.modal-form.workshop p[role="alert"] {
+  color: #963b2b;
+}
+.workshop-list {
+  max-height: min(38vh, 360px);
+  overflow: auto;
+  border-block: 1px solid var(--line);
+}
+.workshop .workshop-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-block: 8px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+.workshop .workshop-check input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0;
+}
+.workshop-text {
+  white-space: pre-wrap;
+  line-height: 1.65;
+}
+.workshop-entry {
+  display: grid;
+  gap: 10px;
+  padding-block: 14px;
+  border-top: 1px solid var(--line);
+}
+.workshop .matter-work-actions,
+.workshop .modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.writing-assistant > button + button {
+  margin-top: 6px;
+}
+.workshop-time {
+  display: grid;
+  gap: 12px;
+  padding-block: 12px;
+}
+.workshop-time .matter-work-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.workshop-budget {
+  display: grid;
+  gap: 6px;
+}
+.workshop-budget progress {
+  width: 100%;
+  height: 7px;
+  accent-color: var(--ink);
+}
+.workshop-budget > strong {
+  color: #92400e;
+}
+button.workshop-timer {
+  position: fixed;
+  z-index: 12;
+  bottom: 16px;
+  right: 22px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.app-shell:has(.workshop-timer) .writing-assistant {
+  padding-bottom: 76px;
+}
+.workshop label {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+}
+.workshop :is(input:not([type="checkbox"]), textarea, select) {
+  width: 100%;
+  min-width: 0;
+}
+.workshop textarea {
+  min-height: 82px;
+}
+@media (max-width: 580px) {
+  .workshop .modal-footer {
+    flex-direction: column;
+  }
+  button.workshop-timer {
+    bottom: 10px;
+    right: 10px;
+    padding-inline: 12px;
+    font-size: 12px;
+  }
+}

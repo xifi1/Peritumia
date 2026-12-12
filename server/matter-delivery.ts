@@ -1,3 +1,4 @@
+import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
 import { admitDocumentUpload } from "./document-upload";
@@ -321,6 +322,12 @@ async function makeBatch(
   const bytes = await zip.generateAsync({ type: "nodebuffer" });
   matter(matterId, !filing);
   resolveSources(order, deliverySources(matterId));
+  const versions = files
+    .filter((f) => f.kind === "document")
+    .map((f) => f.revision);
+  requireMatterExport(matterId);
+  for (const version of versions) requireMatterExport(matterId, version);
+  if (details) details.versions = versions;
   return { bytes, names };
 }
 
@@ -470,6 +477,7 @@ matterDeliveryApi.post(
     );
     const copy = await redactedCopy(bytes, areasSchema.parse(req.body.areas));
     matter(req.params.id, true);
+    requireMatterExport(req.params.id);
     res
       .set("X-Redaction-Sha256", digest(copy))
       .attachment("Copie-expurgee.pdf")
@@ -493,6 +501,10 @@ matterDeliveryApi.get("/:id/delivery/files/:fileId", async (req, res) => {
   resolveSources(selection, [file]);
   const buffer = await sourceBytes(mid, file);
   resolveSources(selection, deliverySources(mid));
+  requireMatterExport(
+    mid,
+    file.kind === "document" ? file.revision : undefined,
+  );
   res
     .attachment(safeFilePart(file.name) || "Document")
     .type("application/octet-stream")
@@ -556,6 +568,10 @@ matterDeliveryApi.get(
       .get(mid, id);
     if (!row?.data) throw fail("Fichier indisponible.", 404);
     const details: Handover = JSON.parse(String(row.details));
+    requireMatterExport(mid);
+    if (!receipt)
+      for (const version of details.versions ?? [""])
+        requireMatterExport(mid, version);
     res
       .attachment(
         receipt ? details.receipt!.name : "Remise-" + details.date + ".zip",

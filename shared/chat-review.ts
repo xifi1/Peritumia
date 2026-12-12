@@ -9,6 +9,7 @@ export type ChatBlock = {
 export type PassageEdit = { fingerprint: string; text: string };
 export type Alias = { original: string; alias: string };
 export type ChatPreview = {
+  requiredMask?: string;
   blocks: ChatBlock[];
   digest: string;
   hasTools: boolean;

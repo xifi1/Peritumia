@@ -1,4 +1,10 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useMemo } from "react";
+import {
+  datedPassages,
+  factWarnings,
+  plain,
+} from "../shared/litigation-analysis";
+import { CaseExport } from "./CaseExport";
 import { api } from "./api";
 import type { Piece, Draft } from "./types";
 import {
@@ -40,6 +46,18 @@ export default function MatterNotebook({
     [busy, setBusy] = useState(false),
     [reload, setReload] = useState(0);
   const [resolved, setResolved] = useState(false);
+  const [people, setPeople] = useState("");
+  const [divergent, setDivergent] = useState(false);
+  const [scan, setScan] = useState(false);
+  const [scope, setScope] = useState("");
+  const [limit, setLimit] = useState(8);
+  const proposals = useMemo(
+    () =>
+      scan
+        ? datedPassages(scope ? pieces.filter((p) => p.id === scope) : pieces)
+        : [],
+    [scan, pieces, scope],
+  );
   useEffect(() => {
     let active = true;
     setLoading(true);
@@ -75,7 +93,32 @@ export default function MatterNotebook({
         ),
     );
   }
-  const missing = facts.filter((n) => !n.source || !sourcePiece(n.source));
+  const missing = facts.filter(
+    (n) =>
+      (!n.source || !sourcePiece(n.source)) &&
+      !n.evidence?.some((e) => e.role !== "Contredit" && sourcePiece(e.source)),
+  );
+  const visible = facts.filter(
+    (n) =>
+      plain(n.people ?? "").includes(plain(people)) &&
+      (!divergent || factWarnings(n).length),
+  );
+  const suggestions = proposals.filter(
+    ({ source, date }) =>
+      !facts.some(
+        (n) =>
+          (n.date === date &&
+            n.source?.pieceId === source.pieceId &&
+            n.source.page === source.page &&
+            n.source.offset === source.offset) ||
+          n.evidence?.some(
+            (e) =>
+              e.source.pieceId === source.pieceId &&
+              e.source.page === source.page &&
+              e.source.offset === source.offset,
+          ),
+      ),
+  );
   function link(s: NoteSource | null) {
     if (!s) return null;
     if (s.kind === "version") {
@@ -137,10 +180,36 @@ export default function MatterNotebook({
             : n.category}
         </small>
         <h3>{n.text}</h3>
+        {n.kind === "fact" && n.people && (
+          <small>Personnes concernées · {n.people}</small>
+        )}
+        {n.kind === "fact" && factWarnings(n).length > 0 && (
+          <strong className="case-warning">
+            À confronter · {factWarnings(n).join(" · ")}
+          </strong>
+        )}
         {n.source?.kind === "piece" && (
           <blockquote className="note-quote">{n.source.quote}</blockquote>
         )}
         {link(n.source)}
+        {n.kind === "fact" &&
+          n.evidence?.map((e) => (
+            <div
+              key={
+                e.source.pieceId +
+                ":" +
+                e.source.page +
+                ":" +
+                e.source.offset +
+                ":" +
+                e.source.quote.length
+              }
+            >
+              <strong>{e.role}</strong>
+              <blockquote className="note-quote">{e.source.quote}</blockquote>
+              {link(e.source)}
+            </div>
+          ))}
         {n.kind === "fact" && !n.source && (
           <small>Sans pièce justificative</small>
         )}
@@ -164,7 +233,9 @@ export default function MatterNotebook({
             )}
             {!!pieces.length && n.source?.kind !== "version" && (
               <label>
-                Relier à un passage
+                {n.kind === "fact" && n.source
+                  ? "Ajouter une preuve"
+                  : "Relier à un passage"}
                 <select
                   value=""
                   onChange={(e) => {
@@ -237,8 +308,152 @@ export default function MatterNotebook({
         <p role="status">Chargement du suivi…</p>
       ) : error ? null : timeline ? (
         <>
+          <div className="litigation-controls">
+            {!readOnly && !!pieces.length && (
+              <button
+                className="secondary"
+                aria-expanded={scan}
+                onClick={() => setScan(!scan)}
+              >
+                {scan
+                  ? "Masquer les événements proposés"
+                  : "Repérer les événements"}
+              </button>
+            )}
+            {!!facts.length && (
+              <>
+                <label>
+                  Personne ou organisation
+                  <input
+                    type="search"
+                    value={people}
+                    onChange={(e) => setPeople(e.target.value)}
+                  />
+                </label>
+                <label>
+                  Confrontation
+                  <select
+                    value={divergent ? "warnings" : "all"}
+                    onChange={(e) =>
+                      setDivergent(e.target.value === "warnings")
+                    }
+                  >
+                    <option value="all">Tous les faits</option>
+                    <option value="warnings">Divergences à examiner</option>
+                  </select>
+                </label>
+                {!!visible.length && (
+                  <CaseExport
+                    path={"/matters/" + matterId + "/chronologie.docx"}
+                    filename="Chronologie.docx"
+                    label="Exporter la chronologie affichée (Word)"
+                    body={visible.map(({ id, revision }) => ({ id, revision }))}
+                  />
+                )}
+              </>
+            )}
+          </div>
+          {scan && (
+            <div className="case-review">
+              <h3>Événements à confirmer</h3>
+              <p>
+                Les dates sont repérées localement dans les passages. Vérifiez
+                le contexte et les personnes avant d’ajouter un fait. Une
+                différence de date ou de montant mérite une relecture.
+              </p>
+              <label className="note-filter">
+                Rechercher les dates dans
+                <select
+                  value={scope}
+                  onChange={(e) => {
+                    setScope(e.target.value);
+                    setLimit(8);
+                  }}
+                >
+                  <option value="">Toutes les pièces</option>
+                  {pieces.map((p) => (
+                    <option key={p.id} value={p.id}>
+                      {p.label || p.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              {!suggestions.length && <p>Aucun autre événement daté repéré.</p>}
+              {suggestions.slice(0, limit).map(({ source, date }, i) => (
+                <div className="matter-note" key={i}>
+                  <strong>{date.split("-").reverse().join("/")}</strong>
+                  <blockquote className="note-quote">{source.quote}</blockquote>
+                  {link(source)}
+                  <button
+                    className="text-button"
+                    onClick={() =>
+                      onEdit({
+                        matterId,
+                        content: {
+                          kind: "fact",
+                          date,
+                          source,
+                          text: source.quote,
+                          status: "Allégué",
+                        },
+                      })
+                    }
+                  >
+                    Examiner ce fait
+                  </button>
+                  {!!facts.length && (
+                    <label>
+                      Associer ce passage à un fait existant
+                      <select
+                        value=""
+                        onChange={(event) => {
+                          const original = facts.find(
+                            (f) => f.id === event.target.value,
+                          );
+                          if (original)
+                            onEdit({
+                              matterId,
+                              original,
+                              content: { ...original, source },
+                            });
+                        }}
+                      >
+                        <option value="">Choisir un fait à confronter</option>
+                        {facts.map((f) => (
+                          <option key={f.id} value={f.id}>
+                            {f.date
+                              ? f.date.split("-").reverse().join("/")
+                              : "Sans date"}{" "}
+                            · {f.text.slice(0, 130)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
+                </div>
+              ))}
+              {suggestions.length > limit && (
+                <button
+                  className="secondary"
+                  onClick={() => setLimit(limit + 8)}
+                >
+                  Afficher la suite ({suggestions.length - limit})
+                </button>
+              )}
+              {proposals.length === 300 && (
+                <p>
+                  Seules les 300 premières dates sont proposées. Ciblez une
+                  pièce pour affiner la recherche.
+                </p>
+              )}
+            </div>
+          )}
           {facts.length ? (
-            facts.map(item)
+            visible.length ? (
+              visible.map(item)
+            ) : (
+              <p>Aucun fait ne correspond aux filtres.</p>
+            )
           ) : (
             <p>
               Sélectionnez un passage dans une pièce pour y rattacher un fait.

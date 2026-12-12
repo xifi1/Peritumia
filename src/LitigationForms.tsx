@@ -297,6 +297,8 @@ export function PointForm({
             reply,
             status,
             evidenceId: evidenceId || null,
+            evidenceSource:
+              evidenceId === point?.evidenceId ? point.evidenceSource : null,
           },
         };
       }}

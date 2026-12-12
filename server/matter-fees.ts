@@ -1,3 +1,4 @@
+import {requireMatterExport} from "./matter-policy";
 import { Router } from "express";
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { z } from "zod";
@@ -70,7 +71,7 @@ export function feeStatement(id: string): FeeStatement {
 export function saveFeeStatement(id: string, input: unknown): FeeStatement {
   currentAccess(true);
   const { expected, content } = update.parse(input);
-  db.exec("BEGIN IMMEDIATE");
+  db.exec("SAVEPOINT fee_statement");
   try {
     const { revision, ...old } = feeStatement(id);
     const encoded = JSON.stringify(content);
@@ -78,7 +79,7 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
       (expected === revision || expected + 1 === revision) &&
       JSON.stringify(old) === encoded
     ) {
-      db.exec("COMMIT");
+      db.exec("RELEASE fee_statement");
       return { ...content, revision };
     }
     if (expected !== revision)
@@ -92,10 +93,10 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
       `INSERT INTO matter_fees VALUES (?, ?, ?)
       ON CONFLICT(matter_id) DO UPDATE SET revision=excluded.revision, content=excluded.content`,
     ).run(id, revision + 1, encoded);
-    db.exec("COMMIT");
+    db.exec("RELEASE fee_statement");
     return { ...content, revision: revision + 1 };
   } catch (error) {
-    db.exec("ROLLBACK");
+    db.exec("ROLLBACK TO fee_statement; RELEASE fee_statement");
     throw error;
   }
 }
@@ -164,6 +165,7 @@ feeApi.get("/:id/fees.docx", async (req, res) => {
   const statement = feeStatement(matter.id);
   const doc = await feeStatementWord(matter, statement);
   requireMatter(matter.id);
+  requireMatterExport(req.params.id);
   res
     .attachment(`releve-honoraires-${matter.reference || matter.id}.docx`)
     .send(doc);
