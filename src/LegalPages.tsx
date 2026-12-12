@@ -218,9 +218,15 @@ export const legalPages: Record<string, LegalPage> = {
             d’entreprises. Les consultations du BODACC et du registre national
             des entreprises transmettent le SIREN et, selon l’action choisie,
             les filtres ou la référence du document à la DILA ou à l’INPI. Si
-            vous utilisez l’assistant IA, le service sélectionné reçoit la
-            demande et les extraits inclus. L’édition d’un document Word
-            transmet le document complet à l’instance Euro-Office configurée.{" "}
+            vous activez une veille périodique, les requêtes correspondantes
+            sont répétées par le serveur jusqu’à l’arrêt ou la suspension du
+            suivi. Le cabinet choisit les versions, justificatifs et
+            informations accessibles au destinataire d’un espace client. Un
+            abonnement à l’agenda permet à tout détenteur du lien de lire les
+            dates attribuées et leurs repères, sans intitulé de dossier. Si vous
+            utilisez l’assistant IA, le service sélectionné reçoit la demande et
+            les extraits inclus. L’édition d’un document Word transmet le
+            document complet à l’instance Euro-Office configurée.{" "}
             <a href="https://github.com/xifi1/Peritumia/blob/main/docs/privacy.md">
               Consulter le détail des données traitées par le logiciel
             </a>

@@ -27,12 +27,12 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.3");
+  await expect(release).toContainText("Préversion · v0.1.0-beta.4");
   await expect(
     release.getByRole("link", { name: "Archive et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.3",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.4",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),

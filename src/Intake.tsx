@@ -3,7 +3,8 @@ import {
   protectedCompanyName,
   type CompanySnapshot,
 } from "../shared/matter-companies";
-import { api } from "./api";
+import { api, uploadForm, uploadPiece } from "./api";
+import { identifyDocument } from "../shared/office-intake";
 import { Modal } from "./components";
 import type { Matter } from "./types";
 import {
@@ -66,6 +67,34 @@ export function IntakeEditor({
   const [matches, setMatches] = useState<IntakeMatch[]>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [title, setTitle] = useState("");
+  const [area, setArea] = useState(areas[0]);
+  const [source, setSource] = useState<{
+    file: File;
+    hash: string;
+    hints: ReturnType<typeof identifyDocument>;
+  }>();
+  async function prepare(file: File) {
+    setError("");
+    setBusy(true);
+    try {
+      const piece = await uploadPiece(file, "", true);
+      const hints = identifyDocument(piece);
+      setSource({ file, hash: piece.contentHash!, hints });
+      setTitle((old) => old || hints.title);
+      setArea(hints.area);
+      const next = [...values];
+      if (!next[0].name && hints.name)
+        next[0] = { ...next[0], name: hints.name };
+      if (hints.adverse && next.length === 1 && hints.adverse !== next[0].name)
+        next.push({ name: hints.adverse, role: "adverse", aliases: "" });
+      change(next);
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
   const [requestId] = useState(() => crypto.randomUUID());
   function change(parties: PartyInput[]) {
     setValues(parties);
@@ -137,7 +166,7 @@ export function IntakeEditor({
       }
       const payload = parties();
       if (opening) {
-        const created = await api<Matter>("/matters", {
+        const input = {
           ...Object.fromEntries(fields),
           client: payload[0].name,
           intake: {
@@ -146,7 +175,35 @@ export function IntakeEditor({
             expected: file?.revision,
             reviewed: reviewed?.map((m) => m.key),
           },
-        });
+        };
+        const created = source
+          ? await uploadForm<Matter>(
+              "/api/matters/from-document",
+              source.file,
+              {
+                payload: JSON.stringify({
+                  ...input,
+                  confirmed: {
+                    hash: source.hash,
+                    dates: source.hints.dates.flatMap((c, i) =>
+                      fields.has("chooseDate" + i)
+                        ? [
+                            {
+                              date: c.date,
+                              page: c.page,
+                              label: fields.get("dateTitle" + i),
+                            },
+                          ]
+                        : [],
+                    ),
+                    requests: source.hints.exhibits.filter((_, i) =>
+                      fields.has("chooseExhibit" + i),
+                    ),
+                  },
+                }),
+              },
+            )
+          : await api<Matter>("/matters", input);
         await onMatter?.(created);
       } else if (mode === "contact") {
         onSaved?.(
@@ -193,11 +250,145 @@ export function IntakeEditor({
       }}
     >
       <form className="modal-form intake-form" onSubmit={save}>
+        {opening && !file && (
+          <details
+            className="intake-from-file"
+            open={source ? true : undefined}
+          >
+            <summary>Préremplir depuis un document</summary>
+            {!source ? (
+              <label>
+                Assignation, contrat, Kbis ou écritures
+                <input
+                  type="file"
+                  disabled={busy}
+                  accept=".pdf,.docx,.txt,.md"
+                  onChange={(event) => {
+                    const el = event.currentTarget;
+                    const f = el.files?.[0];
+                    el.value = "";
+                    if (f) void prepare(f);
+                  }}
+                />
+              </label>
+            ) : (
+              <>
+                <p>
+                  <strong>{source.file.name}</strong> · Le texte extrait sera
+                  classé en pièce n° 1. Conservez votre original.
+                </p>
+                <p>
+                  Relisez les données proposées et vérifiez le sens des parties
+                  avant de créer le dossier.
+                </p>
+                {source.hints.identifiers.length > 0 && (
+                  <p>
+                    SIREN ou SIRET repéré ·{" "}
+                    {source.hints.identifiers.join(", ")}. Utilisez la recherche
+                    d’entreprises pour vérifier le rattachement.
+                  </p>
+                )}
+                {source.hints.adverse && values.length === 2 && (
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() =>
+                      change([
+                        { ...values[1], role: "client" },
+                        { ...values[0], role: "adverse" },
+                      ])
+                    }
+                  >
+                    Inverser client et adversaire
+                  </button>
+                )}
+                <label>
+                  Juridiction
+                  <input
+                    name="court"
+                    maxLength={200}
+                    defaultValue={source.hints.court}
+                  />
+                </label>
+                <label>
+                  Numéro de RG
+                  <input
+                    name="docket"
+                    maxLength={45}
+                    defaultValue={source.hints.docket}
+                  />
+                </label>
+                <label>
+                  Coordonnées à conserver
+                  <textarea
+                    name="contacts"
+                    rows={2}
+                    maxLength={1000}
+                    defaultValue={source.hints.contacts.join("\n")}
+                  />
+                </label>
+                {source.hints.dates.length > 0 && (
+                  <fieldset>
+                    <legend>Dates à confirmer</legend>
+                    <p>
+                      Seules les dates cochées deviennent vos échéances, avec un
+                      rappel la veille.
+                    </p>
+                    {source.hints.dates.map((c, i) => (
+                      <div className="opening-date" key={i}>
+                        <label>
+                          <input type="checkbox" name={"chooseDate" + i} />
+                          {c.date.split("-").reverse().join("/")} · page ou bloc{" "}
+                          {c.page}
+                        </label>
+                        <small>{c.excerpt}</small>
+                        <input
+                          aria-label={"Intitulé de la date " + (i + 1)}
+                          name={"dateTitle" + i}
+                          maxLength={240}
+                          defaultValue={c.label}
+                        />
+                      </div>
+                    ))}
+                  </fieldset>
+                )}
+                {source.hints.exhibits.length > 0 && (
+                  <fieldset>
+                    <legend>Justificatifs à demander au client</legend>
+                    {source.hints.exhibits.map((s, i) => (
+                      <label key={i}>
+                        <input type="checkbox" name={"chooseExhibit" + i} />
+                        {s}
+                      </label>
+                    ))}
+                  </fieldset>
+                )}
+                <button
+                  type="button"
+                  className="text-button"
+                  disabled={busy}
+                  onClick={() => setSource(undefined)}
+                >
+                  Retirer le document et garder l’intitulé et les parties
+                </button>
+              </>
+            )}
+            {!source && (
+              <small>
+                Lecture locale du texte disponible. Les données restent à
+                vérifier. Aucune consultation externe automatique.
+              </small>
+            )}
+            {busy && !source && <p role="status">Lecture en cours…</p>}
+          </details>
+        )}
         {opening && (
           <label>
             Intitulé du dossier
             <input
               name="title"
+              value={title}
+              onChange={(e) => setTitle(e.target.value)}
               autoFocus
               required
               maxLength={200}
@@ -252,6 +443,8 @@ export function IntakeEditor({
               )}
               <Suspense fallback={<span>Ouverture du répertoire…</span>}>
                 <CompanySearch
+                  key={source?.hash || "manual"}
+                  initialQuery={source?.hints.identifiers[i]}
                   onSelect={(company) => {
                     if (
                       p.company &&
@@ -341,7 +534,11 @@ export function IntakeEditor({
           <div className="form-grid">
             <label>
               Matière
-              <select name="area">
+              <select
+                name="area"
+                value={area}
+                onChange={(e) => setArea(e.target.value)}
+              >
                 {areas.map((a) => (
                   <option key={a}>{a}</option>
                 ))}

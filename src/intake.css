@@ -66,3 +66,42 @@
 .intake-registry > p {
   margin: 0;
 }
+.intake-from-file {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  min-width: 0;
+}
+.intake-from-file summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.intake-from-file > * + * {
+  margin-top: 12px !important;
+}
+.intake-from-file fieldset {
+  min-width: 0;
+  border: 1px solid var(--line-strong);
+  padding: 10px;
+}
+.intake-from-file fieldset label {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 6px 0;
+}
+.intake-from-file input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+.intake-from-file .opening-date {
+  display: grid;
+  gap: 4px;
+  padding-block: 6px;
+}
+.intake-from-file small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.55;
+}

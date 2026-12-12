@@ -167,7 +167,8 @@ function replaceItem<T extends { id: string }>(items: T[], next: T) {
 export function saveLitigation(matterId: string, body: unknown) {
   requireMatter(matterId, true);
   const input = command.parse(body);
-  db.exec("BEGIN IMMEDIATE");
+  // The strategy view can save a response and its reviewed sources atomically.
+  db.exec("SAVEPOINT save_litigation");
   try {
     const state = litigationState(matterId);
     const latest = state.sets.at(-1);
@@ -283,10 +284,10 @@ export function saveLitigation(matterId: string, body: unknown) {
       store(matterId, "obligation", input.expected, old, next);
     }
     const result = litigationState(matterId);
-    db.exec("COMMIT");
+    db.exec("RELEASE save_litigation");
     return result;
   } catch (error) {
-    db.exec("ROLLBACK");
+    db.exec("ROLLBACK TO save_litigation; RELEASE save_litigation");
     throw error;
   }
 }

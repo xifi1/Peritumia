@@ -24,6 +24,7 @@ import {
   type WatchEnvironment,
 } from "../shared/judilibre-watch";
 import type { LegalRef } from "../shared/citation-audit";
+import { AddPrecedent } from "./Precedents";
 import { JudilibreReader } from "./JudilibreSearch";
 import "./judilibre-watch.css";
 
@@ -106,8 +107,12 @@ type MatterProps = {
 export function JudilibreReference({
   matterId,
   reference,
+  onSelect,
   onAttach,
-}: MatterProps & { reference: LegalRef }) {
+}: MatterProps & {
+  reference: LegalRef;
+  onSelect?: (d: JudilibreDecision) => void;
+}) {
   const [results, setResults] = useState<
     JudilibreResults & { environment: WatchEnvironment }
   >();
@@ -184,7 +189,21 @@ export function JudilibreReference({
           expectedEnvironment={results?.environment}
           onClose={() => setDecision("")}
           renderCheck={(value) => (
-            <CitationComparison decision={value} reference={reference} />
+            <>
+              <CitationComparison decision={value} reference={reference} />
+              {onSelect && matchesDocket(reference.query, value) && (
+                <button
+                  className="secondary"
+                  type="button"
+                  onClick={() => {
+                    onSelect(value);
+                    setDecision("");
+                  }}
+                >
+                  Retenir pour le contrôle de cette version
+                </button>
+              )}
+            </>
           )}
         />
       )}
@@ -481,8 +500,9 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
       {view && (
         <>
           <p>
-            Enregistrez plusieurs recherches dans ce dossier. Chaque
-            interrogation est manuelle. Les résultats et les marques de lecture
+            Enregistrez plusieurs recherches dans ce dossier. Les recherches
+            sont manuelles par défaut. Une veille programmée peut aussi
+            consulter la première page. Les résultats et les marques de lecture
             sont communs aux membres autorisés du dossier.
           </p>
           {!view.configured && (
@@ -791,6 +811,9 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
           onAttach={onAttach}
           id={decision}
           expectedEnvironment={view?.environment}
+          renderCheck={(value) =>
+            writable ? <AddPrecedent mid={matterId} decision={value} /> : null
+          }
           onClose={() => setDecision("")}
         />
       )}

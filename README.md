@@ -2,9 +2,9 @@
 
 Peritumia est un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu. Les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
 
-**[Télécharger la bêta 3 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.3)** pour essayer la revue documentaire, les procédures et le double visa sur des dossiers fictifs. Choisissez `peritumia-0.1.0-beta.3-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez une version antérieure, sauvegardez votre installation avant la mise à niveau.
+**[Télécharger la bêta 4 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.4)** pour essayer l’analyse du dossier, le contrôle des sources et le partage avec le client sur des dossiers fictifs. Choisissez `peritumia-0.1.0-beta.4-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez une version antérieure, sauvegardez votre installation avant la mise à niveau.
 
-[Guide des douze nouveautés de la bêta 3](docs/beta3.md) · [Revue et négociation](docs/revue-beta3.md) · [Contentieux et pièces](docs/contentieux-beta3.md) · [Rédaction et suivi du temps](docs/atelier-beta3.md)
+[Guide des douze nouveautés de la bêta 4](docs/beta4.md) · [Analyse du dossier](docs/analyse-dossier.md) · [Jurisprudence, visas et veilles](docs/veille-beta4.md) · [Espace client](docs/espace-client.md) · [Bêta 3](docs/beta3.md) · [Revue et négociation](docs/revue-beta3.md) · [Contentieux et pièces](docs/contentieux-beta3.md) · [Rédaction et suivi du temps](docs/atelier-beta3.md)
 
 ## Lancer
 
@@ -105,6 +105,10 @@ La prévisualisation Vite permet de vérifier le HTML public et le sitemap. Apr�
 5. Ouvrir une réponse dans l’éditeur Euro-Office, modifier, **Enregistrer**, exporter en `.docx` ou en PDF.
 
 ## Fonctionnel dans cette version
+
+Depuis **Tout l’espace** ou Ctrl K / ⌘ K, recherchez les pièces, contacts de dossiers, messages, décisions et travaux accessibles. Dans **Mes dossiers**, choisissez **Nouveau dossier → Préremplir depuis un document** ou **Classer un message**. L’échéancier propose un export iCalendar et, sur serveur HTTPS, un abonnement en lecture seule aux dates attribuées.
+
+Dans un dossier, **Explorer le dossier** rassemble synthèse, graphe des faits, contradictions, contre-arguments et préparation des objections adverses. Les nouveaux [tableaux Judilibre, contrôles par version et veilles](docs/veille-beta4.md) complètent ces parcours. Dans le suivi client, [partagez des versions précises et recueillez les instructions](docs/espace-client.md) à l’aide d’un lien expirant et d’un code séparé.
 
 - Six parcours : recherche, analyse/comparaison contractuelle, rédaction de contrats, actes de procédure, réponse aux conclusions, synthèse de dossier.
 - 45 modèles en contentieux, contrats et conseil. Les conversations conservées reprennent la fiche, les pièces sélectionnées et l’étape du plan. La préparation temporaire reste en mémoire.
@@ -308,14 +312,14 @@ Documentation : [installation officielle Euro-Office](https://euro-office.github
 
 Dans **Mes dossiers**, [rattachez une entreprise](docs/entreprises.md) à un client ou à un adversaire par nom, SIREN ou SIRET. Le contrôle des parties recherche aussi les SIREN identiques. La fiche du dossier permet de consulter les dirigeants et les chiffres diffusés, de suivre les annonces du BODACC et de prévisualiser puis importer les actes et comptes publics du RNE.
 
-La recherche d’entreprises et le BODACC fonctionnent sans clé. Pour les documents du registre, un administrateur configure les accès de l’espace dans **Paramètres → INPI**. Chaque interrogation externe est explicite. La synthèse juridique et financière est préparée localement à partir des sources retenues. Les mentions d’identité peuvent être reprises dans les modèles et l’éditeur Word.
+La recherche d’entreprises et le BODACC fonctionnent sans clé. Pour les documents du registre, un administrateur configure les accès de l’espace dans **Paramètres → INPI**. Les consultations se font sur demande ou selon les [veilles périodiques autorisées](docs/veille-beta4.md). La synthèse juridique et financière est préparée localement à partir des sources retenues. Les mentions d’identité peuvent être reprises dans les modèles et l’éditeur Word.
 
 ## Jurisprudence avec Judilibre
 
 Dans **Paramètres → Judilibre**, l’administrateur configure [l’accès PISTE de l’espace](docs/judilibre-connexion.md). Choisissez le bac à sable pour les essais ou la production pour les recherches du cabinet. Les identifiants sont chiffrés sur le serveur. Cette connexion est indépendante d’Openlegi et des fournisseurs IA.
 
 - Dans **Sources juridiques → Judilibre**, [recherchez et consultez une décision](docs/judilibre-recherche.md) de la Cour de cassation ou d’une autre juridiction couverte. Vous pouvez copier la référence ou sélectionner un passage précis.
-- Dans le dossier, [contrôlez un pourvoi ou un ECLI et suivez une recherche](docs/judilibre-veille.md). Chaque interrogation est déclenchée par l’utilisateur. Évitez les noms et faits confidentiels dans les critères.
+- Dans le dossier, [contrôlez un pourvoi ou un ECLI et suivez une recherche](docs/judilibre-veille.md). Le contrôle est manuel par défaut. Une programmation quotidienne ou hebdomadaire est possible sur autorisation explicite. Évitez les noms et faits confidentiels dans les critères.
 - Pour la prochaine demande à l’assistant, joignez jusqu’à trois décisions de 40 000 caractères chacune. Sélectionnez un extrait si nécessaire. Peritumia vérifie la provenance côté serveur sans rappeler PISTE. Relisez, masquez ou retirez le passage dans l’aperçu. Le fournisseur IA reçoit les passages retenus après confirmation.
 - La réponse conserve un lien vers chaque source incluse. Une nouvelle demande nécessite de joindre à nouveau les décisions. Si la session change, si l’accès Judilibre est remplacé ou si la copie temporaire expire, rouvrez la décision.
 

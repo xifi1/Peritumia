@@ -7,6 +7,7 @@ import {
 } from "react";
 import { api } from "./api";
 import { DepositMailbox, makeDepositLink } from "./ClientDeposits";
+import { ClientPortal } from "./ClientPortal";
 import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import type {
@@ -147,6 +148,11 @@ export default function ClientFollowup({
           </button>
         )}
       </div>
+      <ClientPortal
+        matter={matter}
+        readOnly={readOnly}
+        onChange={() => setReload((n) => n + 1)}
+      />
       {!edit && !showList && alert}
       <div className="client-collection-heading">
         <h3>Pièces attendues</h3>

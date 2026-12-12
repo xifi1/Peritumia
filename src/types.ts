@@ -3,6 +3,9 @@ import type { WorkflowRun } from "../shared/workflows";
 import type { Provider } from "../shared/providers";
 export type { Provider } from "../shared/providers";
 export type Matter = {
+  court?: string;
+  docket?: string;
+  contacts?: string;
   restricted?: boolean;
   id: string;
   title: string;

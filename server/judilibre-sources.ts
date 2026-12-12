@@ -77,31 +77,46 @@ export const judilibreSelections = z
     (items) => new Set(items.map((item) => item.id)).size === items.length,
   );
 
+export function retainedDecision(
+  id: string,
+  token: string,
+  revision: Revision,
+) {
+  const { userId, workspaceId, sessionId } = currentAccess(true);
+  const entry = cache.get(token);
+  if (
+    !entry ||
+    entry.expires <= Date.now() ||
+    revision === undefined ||
+    entry.revision !== revision ||
+    entry.userId !== userId ||
+    entry.workspaceId !== workspaceId ||
+    entry.sessionId !== sessionId ||
+    entry.decision.id !== id
+  )
+    throw Object.assign(
+      new Error(
+        "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
+      ),
+      { status: 409 },
+    );
+  return entry.decision;
+}
+
 export function resolveJudilibreSelections(
   items: z.infer<typeof judilibreSelections>,
   revision: Revision,
 ) {
-  const { userId, workspaceId, sessionId } = currentAccess(true);
+  currentAccess(true);
   return items.map(({ id, sourceToken, text }) => {
-    const entry = cache.get(sourceToken);
-    if (
-      !entry ||
-      entry.expires <= Date.now() ||
-      revision === undefined ||
-      entry.revision !== revision ||
-      entry.userId !== userId ||
-      entry.workspaceId !== workspaceId ||
-      entry.sessionId !== sessionId ||
-      entry.decision.id !== id ||
-      !entry.decision.text.includes(text)
-    )
+    const d = retainedDecision(id, sourceToken, revision);
+    if (!d.text.includes(text))
       throw Object.assign(
         new Error(
           "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
         ),
         { status: 409 },
       );
-    const d = entry.decision;
     const label =
       d.environment === "sandbox"
         ? "Judilibre · bac à sable (essai uniquement)"

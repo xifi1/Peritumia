@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { CalendarSubscription, exportDates } from "./CalendarSubscription";
 import { api } from "./api";
 import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
@@ -158,18 +159,24 @@ export function DeadlineForm({
   matterId,
   pieces,
   initialPage,
+  suggestion,
+  onSaved,
   original,
   onClose,
 }: {
   matterId: string;
   pieces: Piece[];
   initialPage?: number;
+  suggestion?: { date: string; label: string; excerpt: string };
+  onSaved?: () => void;
   original?: Deadline;
   onClose: () => void;
 }) {
   const [id] = useState(() => original?.id || crypto.randomUUID());
-  const [title, setTitle] = useState(original?.title ?? "");
-  const [date, setDate] = useState(original?.dueDate ?? "");
+  const [title, setTitle] = useState(
+    original?.title ?? suggestion?.label ?? "",
+  );
+  const [date, setDate] = useState(original?.dueDate ?? suggestion?.date ?? "");
   const invalidDate = Boolean(
     original?.hearingDate && date && date <= original.hearingDate,
   );
@@ -198,6 +205,7 @@ export function DeadlineForm({
         reminderDays: assignment.reminderDays,
         completed: original?.completed ?? false,
       });
+      onSaved?.();
       onClose();
     } catch (cause) {
       setError((cause as Error).message);
@@ -211,6 +219,11 @@ export function DeadlineForm({
       onClose={onClose}
     >
       <form className="note-form deadline-form" onSubmit={submit}>
+        {suggestion && (
+          <p>
+            Vérifiez la date proposée dans cet extrait. « {suggestion.excerpt} »
+          </p>
+        )}
         <label>
           Intitulé de l’échéance
           <input
@@ -372,6 +385,7 @@ export function DeadlinePanel({
           )}
         </div>
       )}
+      {!target && !matter && !readOnly && <CalendarSubscription />}
       {!target && matter && (done || rows.some((r) => r.completed)) && (
         <label className="note-filter">
           Afficher les échéances
@@ -433,6 +447,9 @@ export function DeadlinePanel({
               {r.assigneeName}
             </small>
             <h3>{r.title}</h3>
+            {!r.completed && r.calendarCode && (
+              <small>Repère agenda · {r.calendarCode}</small>
+            )}
             {!matter && onMatter && (
               <button
                 className="text-button"
@@ -468,6 +485,18 @@ export function DeadlinePanel({
               <small>
                 Rappel pour {r.assigneeName} le {formatDate(r.remindOn)}
               </small>
+            )}
+            {!r.completed && (
+              <button
+                className="text-button"
+                onClick={() =>
+                  void exportDates(r.id, r.matterId).catch((e) =>
+                    setFailure(e.message),
+                  )
+                }
+              >
+                Exporter la date (.ics)
+              </button>
             )}
             {matter && !readOnly && (
               <div className="matter-work-actions">

@@ -19,7 +19,7 @@ import {
   previewAttachmentText,
 } from "./documents";
 import type { MessageArchive } from "./eml";
-import type { Piece } from "../src/types";
+import type { Matter, Piece } from "../src/types";
 import type { BarreauMessage, MessageFile } from "../shared/exhibits";
 
 const MiB = 1024 * 1024;
@@ -67,8 +67,9 @@ db.exec(`
 
 function requireMatter(id: string, write = false) {
   currentAccess(write);
-  if (!get("matters", z.uuid().parse(id)))
-    throw fail("Dossier introuvable.", 404);
+  const matter = get<Matter>("matters", z.uuid().parse(id));
+  if (!matter) throw fail("Dossier introuvable.", 404);
+  return matter;
 }
 type RegisteredPiece = Pick<
   Piece,
@@ -233,6 +234,7 @@ export async function importBarreauZip(
   archive: MessageArchive,
   selected: string[],
   signal = AbortSignal.timeout(180_000),
+  triage?: "message" | "attachments",
 ): Promise<Piece[]> {
   requireMatter(matterId, true);
   const wanted = new Set(selected);
@@ -244,6 +246,8 @@ export async function importBarreauZip(
     throw fail(
       "La sélection ne correspond pas aux pièces jointes de ce message.",
     );
+  if (triage === "message")
+    for (const f of archive.files) if (f.body) wanted.add(f.path);
   const previous = matterPieces(matterId);
   const prepared = new Map<string, Piece>();
   let remainingText = 4_000_000;
@@ -256,7 +260,19 @@ export async function importBarreauZip(
       continue;
     // The original remains downloadable even for formats without text extraction.
     let pages: Piece["pages"] = [];
-    if (/\.(pdf|docx|txt|md)$/i.test(f.name)) {
+    if (f.body && archive.email) {
+      pages = [
+        {
+          number: 1,
+          text: [
+            archive.name,
+            archive.email.sender,
+            archive.email.date,
+            archive.email.excerpt,
+          ].join("\n"),
+        },
+      ];
+    } else if (/\.(pdf|docx|txt|md)$/i.test(f.name)) {
       try {
         pages = await extractDocument(f.bytes, f.name, [], signal);
         remainingText -= pages.reduce((sum, p) => sum + p.text.length, 0);
@@ -282,7 +298,9 @@ export async function importBarreauZip(
   signal.throwIfAborted();
   db.exec("BEGIN IMMEDIATE");
   try {
-    requireMatter(matterId, true);
+    const destination = requireMatter(matterId, true);
+    if (triage && destination.closedAt)
+      throw fail("Ce dossier est clos. Choisissez un dossier actif.", 409);
     db.prepare(
       "INSERT OR IGNORE INTO barreau_messages(matter_id,id,name) VALUES(?,?,?)",
     ).run(matterId, archive.id, archive.name);
@@ -345,6 +363,46 @@ export function removeBarreauMessage(matterId: string, messageId: string) {
 }
 
 export const exhibitApi = Router();
+exhibitApi.post(
+  "/mail-triage",
+  (_req, _res, next) => {
+    currentAccess(true);
+    next();
+  },
+  admitDocumentUpload,
+  receive,
+  async (req, res) => {
+    if (!req.file)
+      throw fail("Choisissez un courriel .eml ou un export ZIP e-Barreau.");
+    const name = Buffer.from(req.file.originalname, "latin1").toString("utf8");
+    const signal = documentRequestSignal(res);
+    const msg = await (
+      /\.eml$/i.test(name) ? inspectEmailMessage : inspectBarreauZip
+    )(req.file.buffer, name, signal);
+    const main = msg.files.find((f) => f.body)!;
+    const pages = msg.email
+      ? [
+          {
+            number: 1,
+            text: [
+              msg.name,
+              msg.email.sender,
+              msg.email.date,
+              msg.email.excerpt,
+            ].join("\n"),
+          },
+        ]
+      : await extractDocument(main.bytes, main.name, [], signal);
+    currentAccess(true);
+    res.json({
+      name: msg.name,
+      id: msg.id,
+      email: msg.email,
+      files: msg.files.map(({ bytes, ...f }) => f),
+      pages,
+    });
+  },
+);
 exhibitApi.get("/:id/exhibit-index", (req, res) => {
   requireMatter(req.params.id);
   res.json(
@@ -372,7 +430,12 @@ exhibitApi.delete("/:id/barreau/:messageId", (req, res) => {
   res.json({ ok: true });
 });
 exhibitApi.post(
-  ["/:id/barreau/preview", "/:id/barreau/preview-file", "/:id/barreau/import"],
+  [
+    "/:id/barreau/preview",
+    "/:id/barreau/preview-file",
+    "/:id/barreau/import",
+    "/:id/barreau/file-message",
+  ],
   (req, _res, next) => {
     requireMatter(z.uuid().parse(req.params.id), true);
     next();
@@ -415,7 +478,19 @@ exhibitApi.post(
         throw fail("La sélection de pièces est illisible.");
       }
       const selected = z.array(z.string().max(512)).max(200).parse(selection);
-      res.json(await importBarreauZip(mid, archive, selected, signal));
+      res.json(
+        await importBarreauZip(
+          mid,
+          archive,
+          selected,
+          signal,
+          req.path.endsWith("/file-message")
+            ? req.query.body === "0"
+              ? "attachments"
+              : "message"
+            : undefined,
+        ),
+      );
     }
   },
 );

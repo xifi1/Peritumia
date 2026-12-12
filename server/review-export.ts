@@ -108,7 +108,7 @@ function worksheet(rows: string[][], widths: number[]) {
     '"/></worksheet>'
   );
 }
-function workbook(summary: string[][], sources: string[][]) {
+export function workbook(summary: string[][], sources: string[][]) {
   const file = new JSZip();
   const rels =
     "http://schemas.openxmlformats.org/officeDocument/2006/relationships";

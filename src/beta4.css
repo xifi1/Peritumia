@@ -1,0 +1,183 @@
+.universal-search,
+.triage-flow {
+  display: grid;
+  gap: 15px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.search-fields {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+.search-fields > * {
+  min-width: 0;
+}
+.search-toggle.search-toggle,
+.triage-flow .search-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-direction: row;
+  font-size: 13px;
+  font-weight: 400;
+}
+.search-toggle.search-toggle input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  flex-shrink: 0;
+}
+.search-results {
+  overflow: auto;
+  max-height: 49vh;
+  min-width: 0;
+}
+.search-results button {
+  display: grid;
+  position: relative;
+  gap: 5px;
+  text-align: left;
+  width: 100%;
+  padding: 14px 32px 14px 10px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.search-results svg {
+  position: absolute;
+  right: 9px;
+  top: 13px;
+}
+.search-results button:hover,
+.search-results button:focus-visible {
+  background: var(--soft);
+}
+.search-results small,
+.search-results span,
+.triage-flow small {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.search-detail,
+.triage-paper {
+  display: grid;
+  gap: 10px;
+  background: var(--surface);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+.search-detail > * {
+  justify-self: start;
+}
+.search-detail p,
+.triage-paper p,
+.matter-contact {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+  line-height: 1.55;
+}
+.search-detail p,
+.triage-paper p {
+  max-height: 29vh;
+  overflow: auto;
+}
+.search-detail h3 {
+  margin: 0;
+}
+.matter-contact {
+  font-size: 13px;
+}
+.workspace-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 6px 0 15px;
+}
+.workspace-tools button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.workspace-tools kbd,
+.workspace-finder kbd {
+  font: inherit;
+  font-size: 11px;
+  padding: 1px 5px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.workspace-finder {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 7px;
+  min-width: 30px;
+}
+.workspace-finder:hover {
+  color: var(--ink);
+  background: var(--soft);
+}
+.triage-flow input[type="file"] {
+  min-width: 0;
+  max-width: 100%;
+}
+.triage-flow .matter-work-actions {
+  flex-wrap: wrap;
+}
+.triage-flow button {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .workspace-finder kbd,
+  .workspace-finder span {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  .search-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .workspace-finder {
+    padding: 5px;
+  }
+  .triage-paper {
+    padding: 10px;
+  }
+  .workspace-tools kbd {
+    display: none;
+  }
+}
+.triage-flow .opening-date {
+  margin: 8px 0;
+  padding: 9px 14px;
+  border-left: 2px solid var(--line-strong);
+  background: var(--surface);
+}
+.triage-flow .opening-date p {
+  margin: 0 0 5px;
+}
+.calendar-sub {
+  padding: 10px 0;
+  margin-bottom: 12px;
+  line-height: 1.55;
+  border-bottom: 1px solid var(--line);
+}
+.calendar-sub summary {
+  font-weight: 500;
+  cursor: pointer;
+}
+.calendar-sub input[readonly] {
+  width: 100%;
+  margin-block: 10px;
+  padding: 8px;
+}
+.calendar-sub .search-toggle {
+  margin: 12px 0;
+}

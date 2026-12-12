@@ -1,0 +1,240 @@
+.case-analysis {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+  container-type: inline-size;
+}
+.case-analysis :is(input:not([type="checkbox"]), textarea, select) {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  padding: 9px 10px;
+  display: block;
+  margin-top: 5px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--paper);
+  font: inherit;
+  color: var(--ink);
+}
+.case-analysis :is(button, input[type="checkbox"], summary) {
+  cursor: pointer;
+}
+.case-analysis button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.case-analysis .text-button {
+  text-align: left;
+}
+.case-analysis button:disabled {
+  cursor: default;
+}
+.case-analysis label {
+  min-width: 0;
+}
+.case-analysis small {
+  font-size: 13px;
+  color: var(--muted);
+  display: block;
+}
+.case-analysis summary {
+  padding: 8px 0;
+  font-weight: 500;
+}
+.case-analysis h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+.case-analysis p {
+  margin: 5px 0;
+}
+.case-analysis a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.case-analysis li {
+  margin: 0 0 0.4rem;
+}
+.case-analysis [role="alert"] {
+  color: #8e3024;
+}
+.ca-row,
+.ca-tabs,
+.ca-choice,
+.ca-scroll label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.ca-row:has(> label) {
+  align-items: end;
+}
+.ca-choice,
+.ca-scroll label {
+  flex-wrap: nowrap;
+  align-items: start;
+  padding: 5px 0;
+}
+.ca-row > label {
+  flex: 1 1 190px;
+}
+.ca-tabs {
+  border-bottom: 1px solid var(--line);
+  gap: 0 22px;
+}
+.ca-tabs button {
+  color: var(--muted);
+  min-height: 44px;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  text-align: left;
+}
+.ca-tabs button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: currentColor;
+}
+.ca-selection {
+  margin: 8px 0 15px;
+}
+.ca-scroll {
+  max-height: 210px;
+  overflow: auto;
+}
+.ca-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+.ca-columns,
+.ca-stats,
+.ca-net {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ca-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+.ca-stats button {
+  display: flex;
+  gap: 10px;
+  padding: 14px;
+  align-items: center;
+  text-align: left;
+  background: var(--soft);
+}
+.ca-stats strong {
+  font: 30px/1 var(--serif);
+}
+.ca-stats svg {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.ca-columns > section,
+.ca-item {
+  padding: 14px 0 5px;
+  border-top: 1px solid var(--line);
+}
+.ca-source {
+  margin: 10px 0;
+  padding-left: 13px;
+  border-left: 2px solid var(--line-strong);
+  display: grid;
+  gap: 5px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.ca-source q {
+  white-space: pre-line;
+}
+.ca-source .text-button {
+  justify-self: start;
+}
+.ca-net {
+  align-items: center;
+  gap: 44px;
+}
+.ca-node,
+.ca-links button {
+  position: relative;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: left;
+}
+.ca-node strong {
+  display: block;
+  font: 24px/1.25 var(--serif);
+  margin: 7px 0;
+}
+.ca-node {
+  background: var(--soft);
+}
+.ca-links {
+  display: grid;
+  gap: 9px;
+  position: relative;
+  grid-template-columns: minmax(0, 1fr);
+}
+.ca-links button {
+  background: var(--paper);
+}
+.ca-links button:hover,
+.ca-stats button:hover {
+  background: #e8e7df;
+}
+.ca-node:after,
+.ca-links button:before,
+.ca-links:before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 23px;
+  border-top: 1px solid var(--line-strong);
+}
+.ca-node:after {
+  left: 100%;
+}
+.ca-links button:before {
+  right: 100%;
+}
+.ca-links:before {
+  width: 0;
+  left: -22px;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--line-strong);
+}
+@container (max-width:620px) {
+  .ca-columns,
+  .ca-stats,
+  .ca-net {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ca-stats button {
+    padding: 8px 12px;
+  }
+  .ca-net {
+    gap: 16px;
+  }
+  .ca-node:after {
+    display: none;
+  }
+  .ca-links {
+    margin-left: 24px;
+  }
+  .ca-links:before {
+    top: -16px;
+  }
+  .ca-tabs {
+    gap: 0 14px;
+  }
+  .ca-row > button {
+    min-height: 40px;
+  }
+}

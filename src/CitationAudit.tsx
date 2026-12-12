@@ -2,6 +2,8 @@ import { useState, type ReactNode } from "react";
 import { api } from "./api";
 import type { Piece, Draft, Source } from "./types";
 import { documentText } from "./DocumentText";
+import { Precedents } from "./Precedents";
+import { ScheduledResearch } from "./ResearchInbox";
 import { JudilibreReference, JudilibreWatch } from "./JudilibreWatch";
 import {
   auditReferences,
@@ -33,7 +35,10 @@ const unavailable = (detail: string): CheckResult => ({
   status: "Non vérifiable",
   detail,
 });
-async function checkArticle(ref: LegalRef, at: string): Promise<Finding> {
+export async function checkArticle(
+  ref: LegalRef,
+  at: string,
+): Promise<Finding> {
   try {
     let id = ref.query;
     if (!id.startsWith("LEGIARTI")) {
@@ -99,7 +104,7 @@ function Result({ value }: { value: CheckResult }) {
   );
 }
 
-function DecisionReview({
+export function DecisionReview({
   refItem,
   matterId,
   pieces,
@@ -350,8 +355,10 @@ export default function CitationAudit({
       </div>
       <p>
         Repérez articles, décisions et citations entre guillemets. Contrôlez les
-        rapprochements proposés avant de vous y référer. Chaque consultation de
-        Judilibre ou d’Openlegi nécessite une demande explicite.
+        rapprochements proposés avant de vous y référer. Les consultations sont
+        manuelles sauf en cas de veille programmée avec votre accord. Pour
+        consigner une relecture avant visa, ouvrez l’historique de la version
+        Word.
       </p>
       <div className="litigation-controls">
         <label>
@@ -475,6 +482,8 @@ export default function CitationAudit({
         </>
       )}
       <JudilibreWatch key={matterId} onAttach={onAttach} matterId={matterId} />
+      <Precedents key={"table-" + matterId} mid={matterId} />
+      <ScheduledResearch key={"alerts-" + matterId} mid={matterId} />
     </section>
   );
 }

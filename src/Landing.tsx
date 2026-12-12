@@ -15,7 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.3";
+const releaseTag = "v0.1.0-beta.4";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [

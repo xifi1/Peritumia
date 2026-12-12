@@ -248,7 +248,8 @@ function Board({ matterId, siren, readOnly, onChange }: Props) {
         <>
           <p>
             Seuls le SIREN {siren}, les filtres et la pagination seront transmis
-            au BODACC. Chaque page fait l’objet d’une demande manuelle.
+            au BODACC. Hors veille programmée, chaque page est consultée à votre
+            demande.
           </p>
           <fieldset disabled={busy} className="bodacc-query">
             <legend>Recherche dans les publications</legend>

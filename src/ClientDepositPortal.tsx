@@ -12,6 +12,7 @@ import {
   type DepositPortal,
 } from "../shared/client-deposits";
 import DepositNotice from "./DepositNotice";
+import { PortalPage } from "./ClientPortalPage";
 import "./client-deposits.css";
 
 const currentToken = () => window.location.hash.slice(1);
@@ -21,9 +22,30 @@ function subscribeToken(onChange: () => void) {
 }
 export default function ClientDepositPortal() {
   const token = useSyncExternalStore(subscribeToken, currentToken);
+  const portal = token.startsWith("espace/");
+  useEffect(() => {
+    document.title = portal
+      ? "Espace client | Peritumia"
+      : "Dépôt de justificatifs | Peritumia";
+  }, [portal]);
+  if (portal)
+    return (
+      <PortalPage
+        key={token}
+        prefix={token.slice(7)}
+        deposit={(key) => <DepositForm token={key} embedded />}
+      />
+    );
   return <DepositForm key={token} token={token} />;
 }
-function DepositForm({ token }: { token: string }) {
+function DepositForm({
+  token,
+  embedded = false,
+}: {
+  token: string;
+  embedded?: boolean;
+}) {
+  const Container = embedded ? "section" : "main";
   const activeUpload = useRef<AbortController | null>(null);
   useEffect(() => () => activeUpload.current?.abort(), []);
   const [data, setData] = useState<DepositPortal>();
@@ -105,9 +127,15 @@ function DepositForm({ token }: { token: string }) {
     }
   }
   return (
-    <main className="client-deposit-page">
-      <p className="deposit-brand">Peritumia</p>
-      <h1>Déposer mes justificatifs</h1>
+    <Container className={embedded ? "portal-section" : "client-deposit-page"}>
+      {embedded ? (
+        <h2>Déposer mes justificatifs</h2>
+      ) : (
+        <>
+          <p className="deposit-brand">Peritumia</p>
+          <h1>Déposer mes justificatifs</h1>
+        </>
+      )}
       {loading && <p role="status">Ouverture du dépôt…</p>}
       {error && (
         <p role="alert" className="workflow-error">
@@ -116,11 +144,16 @@ function DepositForm({ token }: { token: string }) {
       )}
       {data && (
         <>
-          <p>
-            Le cabinet vous invite à transmettre les documents ci-dessous. Le
-            lien expire le {new Date(data.expiresAt).toLocaleString("fr-FR")}.
-          </p>
-          <DepositNotice notice={data.privacyNotice} />
+          {!embedded && (
+            <>
+              <p>
+                Le cabinet vous invite à transmettre les documents ci-dessous.
+                Le lien expire le{" "}
+                {new Date(data.expiresAt).toLocaleString("fr-FR")}.
+              </p>
+              <DepositNotice notice={data.privacyNotice} />
+            </>
+          )}
           <ul className="deposit-public-items">
             {data.items.map((item) => (
               <li key={item.id}>
@@ -171,6 +204,6 @@ function DepositForm({ token }: { token: string }) {
           Actualiser le dépôt
         </button>
       )}
-    </main>
+    </Container>
   );
 }

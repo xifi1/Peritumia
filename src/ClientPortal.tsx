@@ -1,0 +1,430 @@
+import { useState, useEffect, type FormEvent } from "react";
+import { api } from "./api";
+import type { Matter } from "./types";
+import { Modal } from "./components";
+import {
+  eventLabels,
+  type PortalOverview,
+  type PortalAccess,
+} from "../shared/client-portal";
+import { when, titleOf, FeeLines } from "./PortalShared";
+
+type Props = { matter: Matter; readOnly: boolean; onChange: () => void };
+export function ClientPortal(props: Props) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button
+        type="button"
+        className="text-button portal-launch"
+        onClick={() => setOpen(true)}
+      >
+        Espace client
+      </button>
+      {open && <PortalManager {...props} close={() => setOpen(false)} />}
+    </>
+  );
+}
+function PortalManager({
+  matter,
+  readOnly,
+  onChange,
+  close,
+}: Props & { close: () => void }) {
+  const path = "/matters/" + matter.id + "/client/portal";
+  const [overview, setData] = useState<PortalOverview>();
+  const [handoff, setHandoff] = useState<PortalAccess>();
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [refresh, setRefresh] = useState(0);
+  const [creating, setCreating] = useState(false);
+  const [copied, setCopied] = useState("");
+  const [documents, setDocuments] = useState<Record<string, boolean>>({});
+  const [requests, setRequests] = useState<string[]>([]);
+  const [notice, setNotice] = useState("");
+  useEffect(() => {
+    const c = new AbortController();
+    setBusy(true);
+    api<PortalOverview>(path, undefined, "GET", c.signal)
+      .then((data) => {
+        if (!c.signal.aborted) {
+          setData(data);
+          setError("");
+        }
+      })
+      .catch((e) => {
+        if (!c.signal.aborted) setError(e.message);
+      })
+      .finally(() => {
+        if (!c.signal.aborted) setBusy(false);
+      });
+    return () => c.abort();
+  }, [path, refresh]);
+  function reload() {
+    setRefresh((n) => n + 1);
+    setCreating(false);
+    setDocuments({});
+    setRequests([]);
+  }
+  async function publish(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (!overview || busy) return;
+    const data = new FormData(e.currentTarget);
+    setError("");
+    setBusy(true);
+    try {
+      const result = await api<PortalAccess>(path, {
+        recipient: data.get("recipient"),
+        days: Number(data.get("days")),
+        next: data.get("next"),
+        instruction: data.get("instruction"),
+        fees: data.has("fees") ? overview.fees.revision : null,
+        documents: Object.entries(documents).map(([id, final]) => ({
+          id,
+          final,
+        })),
+        requests: overview.requests
+          .filter((r) => requests.includes(r.id))
+          .map(({ id, revision }) => ({ id, revision })),
+        confirmed: data.has("confirmed"),
+      });
+      setHandoff(result);
+      setCopied("");
+      onChange();
+      reload();
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function revoke(id: string) {
+    if (
+      !window.confirm(
+        "Fermer immédiatement cet espace et le dépôt associé ? Les fichiers déjà téléchargés resteront accessibles à leur destinataire.",
+      )
+    )
+      return;
+    setBusy(true);
+    setError("");
+    try {
+      await api(path + "/" + id + "/revoke", {});
+      setNotice("Accès révoqué.");
+      onChange();
+      reload();
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function copy(label: string, value: string) {
+    try {
+      await navigator.clipboard.writeText(value);
+      setCopied(label + " copié.");
+    } catch {
+      setCopied("Sélectionnez le champ pour le copier manuellement.");
+    }
+  }
+  const url = handoff
+    ? window.location.origin + "/depot#espace/" + handoff.token
+    : "";
+  const provider = overview?.requests.find((r) =>
+    requests.includes(r.id),
+  )?.provider;
+  const alert = error && (
+    <p role="alert" className="workflow-error">
+      {error}
+    </p>
+  );
+  function dismiss() {
+    if (
+      !busy &&
+      (!handoff ||
+        window.confirm(
+          "Le lien et le code ne seront plus affichés. Les avez-vous conservés ?",
+        ))
+    )
+      close();
+  }
+  return (
+    <Modal title="Espace client" wide onClose={dismiss}>
+      <div className="modal-form portal-manager">
+        {handoff ? (
+          <>
+            <h3>Accès créé jusqu’au {when(handoff.expiresAt)}</h3>
+            <p>
+              Conservez ces deux éléments maintenant. Transmettez-les séparément
+              au destinataire, par exemple le lien par courriel et le code par
+              téléphone. Peritumia n’envoie aucun message.
+            </p>
+            {["Lien", "Code"].map((label, i) => {
+              const value = i ? handoff.code : url;
+              return (
+                <div key={label} className="portal-line">
+                  <label>
+                    {label} de l’espace client
+                    <input
+                      readOnly
+                      value={value}
+                      onFocus={(e) => e.target.select()}
+                    />
+                  </label>
+                  <button
+                    className="secondary"
+                    onClick={() => void copy(label, value)}
+                  >
+                    Copier le {label.toLowerCase()}
+                  </button>
+                </div>
+              );
+            })}
+            {/^localhost$|^127\.|^\[::1\]$/.test(location.hostname) && (
+              <p>
+                Cet accès local fonctionne uniquement sur cette machine. Pour
+                une consultation distante, utilisez une installation du cabinet
+                accessible en HTTPS.
+              </p>
+            )}
+            <p role="status">{copied}</p>
+            <button className="primary" onClick={() => setHandoff(undefined)}>
+              J’ai conservé le lien et le code
+            </button>
+          </>
+        ) : !creating ? (
+          <>
+            <p>
+              Un accès par destinataire. Seules les versions et informations que
+              vous choisissez seront visibles. Pour modifier la sélection,
+              révoquez l’accès puis créez-en un nouveau.
+            </p>
+            <div className="matter-work-actions">
+              {overview?.publishable && !readOnly && (
+                <button
+                  className="primary"
+                  disabled={busy}
+                  onClick={() => {
+                    setNotice("");
+                    setCreating(true);
+                  }}
+                >
+                  Créer un accès client
+                </button>
+              )}
+              <button className="secondary" disabled={busy} onClick={reload}>
+                Actualiser les échanges
+              </button>
+            </div>
+            {alert}
+            {busy && <p role="status">Actualisation…</p>}
+            {notice && <p role="status">{notice}</p>}
+            {overview && !overview.publishable && (
+              <p>
+                La publication est réservée aux rédacteurs habilités à exporter
+                un dossier ouvert.
+              </p>
+            )}
+            {overview?.history.length === 0 && (
+              <p>Aucun accès créé pour ce dossier.</p>
+            )}
+            {overview?.history.map((row) => {
+              const expired = Date.parse(row.expiresAt) <= Date.now();
+              const p = row.publication;
+              return (
+                <section className="portal-section" key={row.id}>
+                  <div className="portal-line">
+                    <div>
+                      <h3>{row.recipient}</h3>
+                      <small>
+                        {row.revoked ? "Révoqué" : expired ? "Expiré" : "Actif"}{" "}
+                        · du {when(row.publishedAt)} au {when(row.expiresAt)}
+                      </small>
+                    </div>
+                    {!readOnly && !row.revoked && !expired && (
+                      <button
+                        className="secondary"
+                        disabled={busy}
+                        onClick={() => void revoke(row.id)}
+                      >
+                        Révoquer l’accès
+                      </button>
+                    )}
+                  </div>
+                  <details>
+                    <summary>Contenu publié</summary>
+                    {p.next && <p>Étapes · {p.next}</p>}
+                    {p.instruction && <p>Instruction · {p.instruction}</p>}
+                    {p.documents.map((d) => (
+                      <p key={d.id}>{titleOf(d)}</p>
+                    ))}
+                    {p.labels.map((label, i) => (
+                      <p key={i}>Justificatif · {label}</p>
+                    ))}
+                    {p.fees && <FeeLines fees={p.fees} />}
+                  </details>
+                  <details open>
+                    <summary>Historique · {row.events.length}</summary>
+                    <ol className="portal-log">
+                      {row.events.map((ev, i) => {
+                        const doc = p.documents.find(
+                          (d) => d.id === ev.documentId,
+                        );
+                        return (
+                          <li key={i}>
+                            <small>{when(ev.at)}</small>{" "}
+                            <strong>{eventLabels[ev.kind]}</strong>
+                            {doc && <div>{titleOf(doc)}</div>}
+                            {ev.text && <p>{ev.text}</p>}
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  </details>
+                </section>
+              );
+            })}
+          </>
+        ) : (
+          overview && (
+            <form onSubmit={publish}>
+              <fieldset disabled={busy} className="portal-fields">
+                <div className="portal-line">
+                  <label>
+                    Destinataire du partage
+                    <input
+                      name="recipient"
+                      maxLength={130}
+                      defaultValue={matter.client}
+                      required
+                    />
+                  </label>
+                  <label>
+                    Validité en jours
+                    <input
+                      name="days"
+                      type="number"
+                      min={1}
+                      max={30}
+                      defaultValue={7}
+                      required
+                    />
+                  </label>
+                </div>
+                <label>
+                  Prochaines étapes
+                  <textarea
+                    name="next"
+                    maxLength={2000}
+                    rows={3}
+                    placeholder="Décrivez les étapes à communiquer au client."
+                  />
+                </label>
+                <label>
+                  Instruction à faire confirmer
+                  <textarea
+                    name="instruction"
+                    maxLength={1500}
+                    rows={2}
+                    placeholder="Ex. Vous me demandez de solliciter un renvoi."
+                  />
+                </label>
+                <h3>Documents Word à transmettre</h3>
+                <p>
+                  Vérifiez le contenu, les commentaires, les révisions et les
+                  métadonnées de chaque version. Les versions en attente de visa
+                  ou de correction sont indisponibles.
+                </p>
+                {!overview.documents.length && (
+                  <small>Aucune version enregistrée au dossier.</small>
+                )}
+                {overview.documents.map((d) => (
+                  <div key={d.id} className="portal-line">
+                    <label className="portal-check">
+                      <input
+                        type="checkbox"
+                        disabled={!d.available}
+                        checked={d.id in documents}
+                        onChange={(e) => {
+                          const next = { ...documents };
+                          if (e.target.checked) next[d.id] = false;
+                          else delete next[d.id];
+                          setDocuments(next);
+                        }}
+                      />
+                      {d.title} · v{d.number} · {when(d.createdAt)}
+                      {!d.available && " · Indisponible"}
+                    </label>
+                    {d.id in documents && (
+                      <select
+                        aria-label={"Statut de " + d.title + " v" + d.number}
+                        value={documents[d.id] ? "final" : "project"}
+                        onChange={(e) =>
+                          setDocuments({
+                            ...documents,
+                            [d.id]: e.target.value === "final",
+                          })
+                        }
+                      >
+                        <option value="project">Projet</option>
+                        <option value="final">Définitif</option>
+                      </select>
+                    )}
+                  </div>
+                ))}
+                {!!overview.requests.length && (
+                  <>
+                    <h3>Justificatifs à demander</h3>
+                    <small>
+                      Choisissez les demandes d’un même destinataire.
+                    </small>
+                    {overview.requests.map((r) => (
+                      <label key={r.id} className="portal-check">
+                        <input
+                          type="checkbox"
+                          disabled={!!provider && r.provider !== provider}
+                          checked={requests.includes(r.id)}
+                          onChange={(e) =>
+                            setRequests(
+                              e.target.checked
+                                ? [...requests, r.id]
+                                : requests.filter((id) => id !== r.id),
+                            )
+                          }
+                        />
+                        {r.label} · {r.provider}
+                      </label>
+                    ))}
+                  </>
+                )}
+                {overview.fees.lines.length > 0 && (
+                  <>
+                    <h3>Honoraires</h3>
+                    <FeeLines fees={overview.fees} />
+                    <label className="portal-check">
+                      <input type="checkbox" name="fees" />
+                      Partager ces lignes du relevé
+                    </label>
+                  </>
+                )}
+                <label className="portal-check">
+                  <input name="confirmed" required type="checkbox" />
+                  J’ai contrôlé le destinataire, les documents et les
+                  informations que je publie.
+                </label>
+                {alert}
+                <div className="modal-footer">
+                  <button type="button" className="secondary" onClick={reload}>
+                    Annuler
+                  </button>
+                  <button type="submit" className="primary">
+                    Publier la sélection
+                  </button>
+                </div>
+              </fieldset>
+            </form>
+          )
+        )}
+      </div>
+    </Modal>
+  );
+}

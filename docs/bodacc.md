@@ -1,6 +1,6 @@
 # Suivre les annonces BODACC d’une entreprise
 
-Dans la fiche d’une entreprise rattachée à une partie du dossier, **Veille BODACC** affiche les relevés déjà conservés. La première ouverture laisse la liste vide. La veille fonctionne sur demande, sans interrogation périodique.
+Dans la fiche d’une entreprise rattachée à une partie du dossier, **Veille BODACC** affiche les relevés déjà conservés. La veille fonctionne sur demande. Une [programmation facultative](veille-beta4.md) permet au serveur de consulter la première page à intervalles réguliers.
 
 ## Interroger les publications
 

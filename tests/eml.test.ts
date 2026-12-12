@@ -87,7 +87,30 @@ test("les courriels demeurent distincts et leurs pièces identiques conservent l
       assert.doesNotMatch(first.email!.excerpt, /https|<img|invisible/);
       assert.equal(first.files[3].name, "facture.pdf");
       assert.deepEqual(first.files[2].bytes, calendar);
-      const [piece] = await importBarreauZip(id, first, [first.files[1].path]);
+      const closed = randomUUID();
+      const closedMatter = { id: closed, closedAt: new Date().toISOString() };
+      store.put("matters", closedMatter);
+      for (const mode of ["message", "attachments"] as const) {
+        await assert.rejects(
+          importBarreauZip(
+            closed,
+            first,
+            [first.files[1].path],
+            undefined,
+            mode,
+          ),
+          { status: 409 },
+        );
+      }
+      assert.equal(storedBarreauMessages(closed).length, 0);
+      assert.equal(store.list("pieces").length, 0);
+      const [piece] = await importBarreauZip(
+        id,
+        first,
+        [first.files[1].path],
+        undefined,
+        "attachments",
+      );
       const [duplicate] = await importBarreauZip(id, second, [
         second.files[1].path,
       ]);

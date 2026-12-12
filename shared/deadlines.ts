@@ -13,6 +13,7 @@ export type Deadline = DeadlineInput & {
   revision: number;
   matterId: string;
   matterTitle: string;
+  calendarCode?: string;
   assigneeName: string;
   sourceLabel: string;
   hearingDate?: string;

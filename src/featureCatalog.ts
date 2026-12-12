@@ -4,6 +4,26 @@ export const featureCatalog = [
     title: "Dossiers et premiers contacts",
     features: [
       {
+        title: "Ouverture depuis un document",
+        description:
+          "Partez d’un Kbis, d’une assignation ou d’un contrat. Vérifiez les parties, le numéro RG et les dates avant d’ouvrir le dossier et de classer la pièce.",
+      },
+      {
+        title: "Recherche dans tout l’espace",
+        description:
+          "Avec Ctrl K ou ⌘ K, retrouvez un dossier, un passage de pièce, un courriel, une décision ou un travail accessible. Élargissez la recherche aux termes voisins.",
+      },
+      {
+        title: "Synthèse et graphe des faits",
+        description:
+          "Retrouvez les changements depuis votre dernière lecture, suivez les liens entre les intervenants et les pièces et expliquez les contradictions relevées dans les extraits.",
+      },
+      {
+        title: "Contre-arguments et avocat adverse",
+        description:
+          "Confrontez chaque moyen aux pièces et aux décisions retenues. Préparez les objections et les questions d’audience avant de reprendre les réponses validées dans Word.",
+      },
+      {
         title: "Premiers contacts et conflits d’intérêts",
         description:
           "Gardez la trace d’une consultation, même sans mandat. À l’ouverture d’un dossier, vérifiez les noms des parties parmi les contacts antérieurs et consignez votre décision en cas de correspondance.",
@@ -109,6 +129,21 @@ export const featureCatalog = [
         title: "Décisions et veille Judilibre",
         description:
           "Avec votre accès PISTE, filtrez la jurisprudence par juridiction, chambre, date et solution. Lisez la décision, joignez un passage à votre question ou relancez une veille dans le dossier.",
+      },
+      {
+        title: "Tableau de jurisprudence",
+        description:
+          "Comparez les décisions Judilibre, justifiez les réponses par des extraits et distinguez les montants demandés des montants accordés. Exportez la sélection en Word et Excel.",
+      },
+      {
+        title: "Veilles périodiques",
+        description:
+          "Activez une veille quotidienne ou hebdomadaire par dossier sur Judilibre, le BODACC, l’Annuaire, l’INPI ou Openlegi. Attribuez les nouveautés à un membre du cabinet.",
+      },
+      {
+        title: "Contrôle avant visa",
+        description:
+          "Consignez l’origine et la portée des références sur une version Word. Repérez les citations nouvelles ou modifiées avant d’accorder un visa.",
       },
       {
         title: "Vérification des références",
@@ -232,6 +267,16 @@ export const featureCatalog = [
         title: "Actions à traiter",
         description:
           "Depuis l’accueil, ouvrez la version Word à viser, vérifiez un justificatif déposé par le client ou traitez une échéance qui vous est attribuée.",
+      },
+      {
+        title: "Espace client à durée limitée",
+        description:
+          "Partagez des versions Word et un relevé d’honoraires. Le client peut déposer ses pièces, commenter un document et confirmer une instruction avec son lien et son code.",
+      },
+      {
+        title: "Du message à l’agenda",
+        description:
+          "Vérifiez le dossier proposé et les dates d’un courriel ou d’un export e-Barreau. Confirmez une échéance, importez le calendrier ou abonnez-vous aux dates attribuées sur serveur HTTPS.",
       },
       {
         title: "Justificatifs et suivi client",

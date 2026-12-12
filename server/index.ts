@@ -12,7 +12,12 @@ import {
 } from "./client-deposits";
 import { matterNotesApi } from "./matter-notes";
 import { matterClosureApi } from "./matter-closure";
-import { saveOpening } from "./intake";
+import { calendarApi, publicCalendar, setupCalendar } from "./calendar";
+import { createMatter, openingApi } from "./opening";
+import { publicClientPortalApi, clientPortalApi } from "./client-portal";
+import { researchApi, startResearchTimer } from "./research";
+import { workspaceSearchApi } from "./workspace-search";
+import { caseAnalysisApi } from "./case-analysis";
 import { companySearchApi } from "./company-search";
 import { matterCompanyApi } from "./company-api";
 import { bodaccApi } from "./bodacc";
@@ -149,10 +154,22 @@ app.get("/healthz", (_req, res) => {
   db.prepare("SELECT 1").get();
   res.json({ ready: true });
 });
+setupCalendar();
+app.use("/agenda", publicCalendar);
 app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
+app.use("/api/client-portal", publicClientPortalApi);
 app.use("/api", requireAuth);
+app.use("/api/calendar", calendarApi);
+app.use("/api", workspaceSearchApi);
+app.use(
+  "/api/matters",
+  openingApi,
+  clientPortalApi,
+  researchApi,
+  caseAnalysisApi,
+);
 app.use("/api", betaWorkshopApi);
 app.use(
   "/api/matters",
@@ -302,36 +319,7 @@ app.get("/api/state", (_req, res) =>
   }),
 );
 app.post("/api/matters", (req, res) => {
-  currentAccess(true);
-  const b = z
-    .object({
-      title: z.string().trim().min(1).max(200),
-      client: z.string().trim().min(1).max(200),
-      area: z.string().max(100),
-      visibility: z.enum(["private", "team"]).default("private"),
-    })
-    .parse(req.body);
-  const prefix = `DOS-${new Date().getFullYear()}-`;
-  // Reserve the next reference without exposing the contents of other members' dossiers.
-  const sequence =
-    1 +
-    Number(
-      db
-        .prepare(
-          `SELECT max(CAST(substr(json_extract(data,'$.reference'),?) AS INTEGER)) AS n
-  FROM records WHERE kind='matters' AND workspace_id=? AND json_extract(data,'$.reference') LIKE ?`,
-        )
-        .get(prefix.length + 1, currentAccess().workspaceId, prefix + "%")?.n ??
-        0,
-    );
-  const data = {
-    ...b,
-    id: randomUUID(),
-    reference: `${prefix}${String(sequence).padStart(3, "0")}`,
-    createdAt: now(),
-    updatedAt: now(),
-  };
-  res.status(201).json(saveOpening(data, req.body.intake));
+  res.status(201).json(createMatter(req.body));
 });
 app.delete("/api/matters/:id", (req, res) => {
   currentAccess(true);
@@ -873,8 +861,9 @@ app.use(
     res.status(err.status || 400).json({ error: message });
   },
 );
-app.listen(port, bindHost, () =>
+app.listen(port, bindHost, () => {
+  startResearchTimer();
   console.log(
     `Peritumia : ${process.env.PUBLIC_APP_URL || `http://127.0.0.1:${port}`}`,
-  ),
-);
+  );
+});

@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
@@ -60,6 +61,11 @@ export function deadlineMembers(matterId: string): DeadlineMembers {
   };
 }
 
+export const calendarCode = (mid: string, id: string) =>
+  createHash("sha256")
+    .update(mid + "/" + id)
+    .digest("hex")
+    .slice(0, 32);
 function unpack(row: Record<string, unknown>, matterTitle: string): Deadline {
   return {
     ...JSON.parse(String(row.content)),
@@ -67,6 +73,10 @@ function unpack(row: Record<string, unknown>, matterTitle: string): Deadline {
     revision: Number(row.revision),
     matterId: String(row.matter_id),
     matterTitle,
+    calendarCode: calendarCode(String(row.matter_id), String(row.id)).slice(
+      0,
+      6,
+    ),
     sourceLabel: String(row.source_label),
     assigneeName: String(row.assignee_name),
     remindOn: row.remind_on === null ? null : String(row.remind_on),

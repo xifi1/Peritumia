@@ -324,7 +324,11 @@ function ensureClient(parties: IntakeParty[], client: string) {
     throw fail("Le client du dossier doit figurer parmi les parties.");
   return parties;
 }
-export function saveOpening(matter: Matter, intake: unknown) {
+export function saveOpening(
+  matter: Matter,
+  intake: unknown,
+  attach?: () => void,
+) {
   const options = z
     .object({
       parties: partiesSchema.optional(),
@@ -397,6 +401,7 @@ export function saveOpening(matter: Matter, intake: unknown) {
       put("matters", matter);
       createFile(randomUUID(), parties, matter.id);
     }
+    attach?.();
     return matter;
   });
 }

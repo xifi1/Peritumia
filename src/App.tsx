@@ -1,5 +1,8 @@
 import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
+import "./beta4.css";
+import type { WorkspaceHit } from "../shared/workspace-search";
+import ResearchInbox from "./ResearchInbox";
 import "./workflow-journeys.css";
 import "./legi.css";
 import type { JudilibreDecision } from "../shared/judilibre";
@@ -137,6 +140,9 @@ const DocumentReviews = lazy(() => import("./DocumentReviews"));
 const HearingBundle = lazy(() => import("./HearingBundle"));
 const MatterDelivery = lazy(() => import("./MatterDelivery"));
 const MatterClosure = lazy(() => import("./MatterClosure"));
+const MailTriage = lazy(() => import("./MailTriage"));
+const WorkspaceSearch = lazy(() => import("./WorkspaceSearch"));
+const CaseAnalysis = lazy(() => import("./CaseAnalysis"));
 const Editor = lazy(() => import("./Editor"));
 const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
@@ -359,6 +365,24 @@ export default function App({
   const [error, setError] = useState("");
   const [filter, setFilter] = useState("");
   const [showClosed, setShowClosed] = useState(false);
+  const [triage, showTriage] = useState(false);
+  const [finder, showFinder] = useState(false);
+  useEffect(() => {
+    function shortcut(e: KeyboardEvent) {
+      if (
+        !(e.ctrlKey || e.metaKey) ||
+        e.altKey ||
+        e.key.toLowerCase() !== "k" ||
+        document.querySelector("dialog[open]")
+      )
+        return;
+      e.preventDefault();
+      setMenuOpen(false);
+      showFinder(true);
+    }
+    window.addEventListener("keydown", shortcut);
+    return () => window.removeEventListener("keydown", shortcut);
+  }, []);
   const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
   const [openingContact, setOpeningContact] = useState<IntakeSummary>();
   const [pieceView, setPieceView] = useState<Piece>();
@@ -1042,15 +1066,95 @@ export default function App({
     navigate("editor");
     return true;
   }
+  function visitMatter(id: string) {
+    setFilter("");
+    setSelectedMatter(id);
+    setShowClosed(!!state.matters.find((m) => m.id === id)?.closedAt);
+    navigate("matters");
+  }
+  async function openHit(hit: WorkspaceHit) {
+    showFinder(false);
+    try {
+      if (hit.kind === "memory" && hit.version) {
+        await openVersion(hit.id, hit.version);
+        return;
+      }
+      if (hit.kind === "conversation" && busy) {
+        setNotice("Terminez ou arrêtez la demande en cours.");
+        return;
+      }
+      const fresh = await api<State>("/state");
+      setState(fresh);
+      if (hit.kind === "draft") {
+        const d = fresh.drafts.find((x) => x.id === hit.id);
+        if (d) {
+          await openDraft(d);
+          return;
+        }
+      } else if (hit.kind === "piece") {
+        const p = fresh.pieces.find((x) => x.id === hit.id);
+        if (p) {
+          openPiece(p, hit.page);
+          return;
+        }
+      } else if (hit.kind === "conversation") {
+        const c = fresh.conversations.find((x) => x.id === hit.id);
+        if (c) {
+          loadConversation(c);
+          return;
+        }
+      } else if (hit.mid && fresh.matters.some((m) => m.id === hit.mid)) {
+        visitMatter(hit.mid);
+        if (hit.kind === "email" || hit.kind === "decision") {
+          const anchor =
+            hit.kind === "email" ? "message-" + hit.id : "dossier-citations";
+          const root = mainContent.current;
+          if (root) {
+            const show = () => {
+              const el = document.getElementById(anchor);
+              if (!el) return false;
+              if (el instanceof HTMLDetailsElement) el.open = true;
+              el.scrollIntoView({ block: "start" });
+              return true;
+            };
+            const observer = new MutationObserver(() => {
+              if (show()) observer.disconnect();
+            });
+            observer.observe(root, { childList: true, subtree: true });
+            requestAnimationFrame(() => {
+              if (show()) observer.disconnect();
+            });
+            setTimeout(() => observer.disconnect(), 3500);
+          }
+        }
+        return;
+      }
+      setNotice("Cet élément n’est plus disponible dans cet espace.");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
   async function afterMatterCreation(m: Matter) {
     setModal(null);
     setOpeningContact(undefined);
-    await refresh();
+    setState((old) => ({
+      ...old,
+      matters: [m, ...old.matters.filter((x) => x.id !== m.id)],
+    }));
+    const synced = await refresh().then(
+      () => true,
+      () => false,
+    );
     setShowClosed(false);
     setFilter("");
     setSelectedMatter(m.id);
     navigate("matters");
-    setNotice("Dossier créé.");
+    setNotice(
+      synced
+        ? "Dossier créé."
+        : "Dossier créé. Rechargez la page pour retrouver les pièces.",
+    );
+    window.dispatchEvent(new Event(deadlinesChanged));
   }
   async function saveKey() {
     setSettingsBusy(true);
@@ -1793,6 +1897,16 @@ export default function App({
           </div>
           <div className="topbar-actions">
             <button
+              className="workspace-finder"
+              aria-label="Recherche dans tout l’espace"
+              title="Tout l’espace · Ctrl K ou ⌘ K"
+              onClick={() => showFinder(true)}
+            >
+              <MagnifyingGlass size={17} />
+              <span>Tout l’espace</span>
+              <kbd>⌘ K</kbd>
+            </button>
+            <button
               className="top-search"
               onClick={() => {
                 setSelectedMatter("");
@@ -1913,6 +2027,7 @@ export default function App({
             </div>
             {!readOnly && (
               <>
+                <ResearchInbox onOpen={visitMatter} />
                 <PendingActions
                   pieces={state.pieces}
                   revision={approvalRevision}
@@ -2515,6 +2630,8 @@ export default function App({
                       currentMatter.reference,
                       currentMatter.client,
                       currentMatter.area,
+                      currentMatter.court,
+                      currentMatter.docket && "RG " + currentMatter.docket,
                     ]
                       .filter(Boolean)
                       .join(" · ")}
@@ -2537,6 +2654,13 @@ export default function App({
                 </button>
               )}
             </div>
+            {!readOnly && !currentMatter && (
+              <div className="workspace-tools">
+                <button className="secondary" onClick={() => showTriage(true)}>
+                  Classer un message
+                </button>
+              </div>
+            )}
             {!readOnly && (
               <IntakePanel
                 onChange={() => setCompanyRevision((n) => n + 1)}
@@ -2702,6 +2826,12 @@ export default function App({
                     Supprimer le dossier
                   </button>
                 </div>
+                {currentMatter.contacts && (
+                  <details className="matter-contact">
+                    <summary>Coordonnées du dossier</summary>
+                    {currentMatter.contacts}
+                  </details>
+                )}
                 <MatterControls
                   key={"controls-" + currentMatter.id}
                   matter={currentMatter}
@@ -2734,6 +2864,7 @@ export default function App({
                   />
                 </Suspense>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
+                  <a href="#dossier-analyse">Analyse et stratégie</a>
                   <a href="#dossier-pieces">Pièces</a>
                   <a href="#dossier-entreprises">Entreprises</a>
                   <a href="#dossier-audience">Dossier de plaidoirie</a>
@@ -2751,6 +2882,29 @@ export default function App({
                   <a href="#dossier-aide">Aide juridictionnelle</a>
                   <a href="#dossier-travaux">Travaux</a>
                 </nav>
+                <Suspense fallback={<Busy text="Ouverture de l’analyse…" />}>
+                  <CaseAnalysis
+                    key={currentMatter.id}
+                    matter={currentMatter}
+                    pieces={state.pieces.filter(
+                      (p) => p.matterId === currentMatter.id,
+                    )}
+                    readOnly={readOnly}
+                    onOpen={openPiece}
+                    onDraft={(text, title) =>
+                      createDraft(text, title, currentMatter.id, false)
+                    }
+                    onAsk={
+                      busy || uploading || readOnly
+                        ? undefined
+                        : (prompt, ids) => {
+                            newSession(tasks[0], currentMatter.id);
+                            setPrompt(prompt);
+                            setPieceIds(ids);
+                          }
+                    }
+                  />
+                </Suspense>
                 <Suspense fallback={<Busy text="Ouverture des entreprises…" />}>
                   <MatterCompanies
                     key={currentMatter.id}
@@ -3424,6 +3578,34 @@ export default function App({
           </div>
         )}
       </main>
+      {triage && !readOnly && (
+        <Suspense fallback={null}>
+          <MailTriage
+            matters={state.matters}
+            onPiece={updatePiece}
+            visit={(id) => {
+              showTriage(false);
+              visitMatter(id);
+            }}
+            onClose={() => showTriage(false)}
+            onAsk={
+              busy || uploading
+                ? undefined
+                : (mid, ids, task) => {
+                    showTriage(false);
+                    newSession(tasks[0], mid);
+                    setPrompt(task);
+                    setPieceIds(ids);
+                  }
+            }
+          />
+        </Suspense>
+      )}
+      {finder && (
+        <Suspense fallback={null}>
+          <WorkspaceSearch onClose={() => showFinder(false)} onOpen={openHit} />
+        </Suspense>
+      )}
       {modal === "matter" && (
         <IntakeEditor
           mode="matter"

@@ -24,7 +24,7 @@ Le fichier original est conservé avec son empreinte SHA-256. Le texte est extra
 
 Dissocier une entreprise ne supprime pas les pièces du dossier. Les imports en cours sont interrompus si le rattachement est supprimé ou remplacé entre-temps. Supprimer la pièce retire son original et son lien de provenance INPI.
 
-**Retraits de documents.** L’INPI peut retirer un PDF de la diffusion publique. Actualisez la liste et vérifiez le statut du document avant de le rediffuser. Les guides techniques de l’INPI demandent aux rediffuseurs de traiter les suppressions signalées par le registre. Peritumia ne synchronise pas ces retraits en arrière-plan et ne détruit pas automatiquement les originaux déjà classés.
+**Retraits de documents.** L’INPI peut retirer un PDF de la diffusion publique. Actualisez la liste et vérifiez le statut du document avant de le rediffuser. Les guides techniques de l’INPI demandent aux rediffuseurs de traiter les suppressions signalées par le registre. La [veille programmée facultative](veille-beta4.md) peut signaler une évolution de la liste des PDF publics. Elle ne synchronise pas les retraits et ne détruit pas les originaux déjà classés.
 
 ## Données, sécurité et limites
 

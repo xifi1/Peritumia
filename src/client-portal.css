@@ -1,0 +1,152 @@
+.portal-launch {
+  margin: 0.45rem 0 1.1rem;
+}
+.portal-manager,
+.portal-public {
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.portal-manager h3,
+.portal-public h2 {
+  margin: 0.4rem 0;
+  font: 1.65rem/1.2 var(--serif);
+}
+.portal-section {
+  border-top: 1px solid var(--line);
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+}
+.portal-line,
+.portal-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.portal-buttons {
+  justify-content: flex-start;
+}
+.portal-manager .portal-line > label,
+.portal-line > div {
+  flex: 1 1 11rem;
+  min-width: 0;
+}
+.portal-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0;
+  border: none;
+  min-width: 0;
+  margin: 0;
+}
+.portal-fields label,
+.portal-manager .portal-line label {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.portal-manager label.portal-check,
+.portal-public label.portal-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  line-height: 1.5;
+}
+.portal-manager label.portal-check input,
+.portal-public label.portal-check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+  margin: 0.2rem 0;
+  accent-color: var(--ink);
+}
+.portal-fields :is(input:not([type="checkbox"]), textarea, select),
+.portal-manager input[readonly] {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+}
+.portal-manager summary,
+.portal-public summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+.portal-log {
+  padding: 0;
+  list-style: none;
+  max-height: 17rem;
+  overflow: auto;
+}
+.portal-log li,
+.portal-public article,
+.portal-fees .portal-line {
+  border-bottom: 1px solid var(--line);
+  padding: 0.9rem 0;
+}
+.portal-log li:last-child,
+.portal-public article:last-child {
+  border-bottom: none;
+}
+.portal-public small,
+.portal-manager small {
+  color: var(--muted);
+}
+.portal-public p,
+.portal-manager p {
+  white-space: pre-line;
+}
+.portal-public .portal-text {
+  max-height: 24rem;
+  overflow: auto;
+  background: var(--paper);
+  padding: 1rem;
+  border: 1px solid var(--line);
+}
+.portal-public button:not(.primary) {
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    500 1rem "DM Sans",
+    sans-serif;
+}
+.portal-public button:hover:not(:disabled) {
+  filter: brightness(0.93);
+}
+.portal-public button:disabled {
+  opacity: 0.55;
+}
+.portal-public [role="alert"] {
+  color: #892a18;
+}
+.portal-error {
+  position: sticky;
+  bottom: 1rem;
+  padding: 1rem;
+  background: var(--paper);
+  border: 1px solid currentColor;
+}
+.portal-login {
+  padding: 1.5rem 0;
+  max-width: 32rem;
+}
+.portal-login input {
+  letter-spacing: 0.08em;
+}
+.portal-public .deposit-brand {
+  margin-top: 1rem;
+}
+.portal-public .portal-fees summary {
+  font: 1.65rem/1.2 var(--serif);
+}
+.portal-manager .portal-line select {
+  flex: 0 1 9rem;
+}

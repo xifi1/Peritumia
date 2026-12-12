@@ -24,7 +24,7 @@ Les personnes autorisées à rédiger dans le dossier peuvent gérer et interrog
 
 ## Interroger et relire
 
-**Interroger Judilibre** transmet les critères affichés à l’environnement indiqué. Aucune actualisation automatique, alerte par courriel ou tâche de fond n’est programmée. Ouvrir un dossier, relire l’historique, changer de filtre ou marquer une décision comme lue ne déclenche aucune requête auprès du fournisseur.
+**Interroger Judilibre** transmet les critères affichés à l’environnement indiqué. Par défaut, aucune tâche de fond n’est programmée. Une personne habilitée peut [autoriser une veille périodique](veille-beta4.md) avec alertes dans Peritumia. Ouvrir un dossier, relire l’historique, changer de filtre ou marquer une décision comme lue ne déclenche aucune requête auprès du fournisseur.
 
 Chaque interrogation traite une page de 20 décisions au maximum, des plus récentes aux plus anciennes. Si d’autres résultats sont disponibles, cliquez sur **Interroger la page suivante** avec le numéro affiché. Le premier bouton reprend toujours la première page. En présence de nombreux résultats, resserrez la période ou les critères. Les pages peuvent évoluer entre deux appels. La veille ne couvre que les réponses effectivement reçues.
 

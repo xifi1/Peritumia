@@ -6,10 +6,10 @@ Revue du 12 décembre 2026. Les priorités exprimées sont les fonctions métier
 
 - [x] Interface en français, inspirée de la direction graphique Harvey.
 - [x] Six parcours de travail juridique et dossiers clients.
-- [x] [Entreprises des dossiers](docs/entreprises.md) avec rapprochement par SIREN, veille BODACC manuelle, import de pièces publiques INPI et synthèse locale.
+- [x] [Entreprises des dossiers](docs/entreprises.md) avec rapprochement par SIREN, veille BODACC manuelle ou programmée, import de pièces publiques INPI et synthèse locale.
 - [x] Vérifier la recherche d’entreprises et la veille BODACC en direct avec un SIREN public, dans une base isolée.
 - [ ] Valider la consultation et l’import avec les identifiants INPI d’un exploitant.
-- [x] [Judilibre via PISTE](docs/judilibre-connexion.md) avec recherche filtrée, consultation des décisions, vérification des références, veille manuelle par dossier et extraits pour l’assistant.
+- [x] [Judilibre via PISTE](docs/judilibre-connexion.md) avec recherche filtrée, consultation des décisions, vérification des références, veille manuelle ou programmée par dossier et extraits pour l’assistant.
 - [ ] Valider le connecteur avec un abonnement PISTE réel en complément des tests simulés.
 - [x] Openlegi MCP : connexion par espace individuel ou cabinet, saisie/import JSON, recherche, suppression et stockage chiffré.
 - [x] Connexions OpenAI, Anthropic et Mistral avec les clés de l’utilisateur.
@@ -196,3 +196,15 @@ Les [douze améliorations de la bêta 3](docs/beta3.md) sont regroupées dans un
 - [x] Mesurer le temps, valider une diligence au tarif du collaborateur et suivre le budget.
 - [x] Limiter l’accès, les fournisseurs IA et les exports par dossier, imposer le masquage du nom du client et deux visas sur la même version.
 - [ ] Mesurer la qualité des propositions et le temps de relecture en conditions pilotes avec des professionnels volontaires.
+
+### Quatorzième lot — intelligence du dossier et stratégie juridique
+
+Les [douze évolutions de la bêta 4](docs/beta4.md) étendent les parcours du cabinet.
+
+- [x] Reprendre un dossier depuis un repère de lecture, explorer le graphe des faits et rapprocher les versions contradictoires des pièces.
+- [x] Relier les moyens aux preuves et à la jurisprudence, essayer les objections adverses et préparer les réponses validées.
+- [x] Comparer les décisions Judilibre, consigner le contrôle de portée sur une version et programmer les veilles choisies.
+- [x] Rechercher dans les travaux accessibles et ouvrir un dossier sur pièce après relecture.
+- [x] Classer un message, transformer une date en échéance et exporter ou suivre les dates dans un agenda.
+- [x] Publier une sélection pour un client et recueillir des instructions avec un accès révocable.
+- [ ] Faire relire un dossier complet par des professionnels et mesurer les omissions, faux rapprochements et corrections nécessaires avant diffusion.

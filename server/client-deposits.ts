@@ -19,7 +19,7 @@ import { documentError } from "./document-zip";
 import { clientFollowup } from "./client-followup";
 import { extractDocument, checkDepositWord } from "./documents";
 import { attachOriginal } from "./matter-delivery";
-import { db, get, saveImportedPiece } from "./store";
+import { db, get, saveImportedPiece, policyFor } from "./store";
 
 db.exec(`CREATE TABLE IF NOT EXISTS workspace_deposit_notices (
   workspace_id TEXT PRIMARY KEY REFERENCES workspaces(id) ON DELETE CASCADE,
@@ -29,6 +29,11 @@ CREATE TABLE IF NOT EXISTS client_deposit_links (
   id TEXT PRIMARY KEY, matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
   token_hash TEXT NOT NULL UNIQUE, provider TEXT NOT NULL, expires_at TEXT NOT NULL,
   revoked INTEGER NOT NULL DEFAULT 0, UNIQUE(id, matter_id)
+);
+CREATE TABLE IF NOT EXISTS client_portals (
+  link_id TEXT PRIMARY KEY REFERENCES client_deposit_links(id) ON DELETE CASCADE,
+  workspace_id TEXT NOT NULL, actor TEXT NOT NULL, policy_revision INTEGER NOT NULL,
+  published_at TEXT NOT NULL, publication TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS client_deposit_items (
   id TEXT PRIMARY KEY, link_id TEXT NOT NULL, matter_id TEXT NOT NULL, request_id TEXT NOT NULL,
@@ -144,53 +149,86 @@ export function updateDepositNotice(
     return { revision, notice };
   });
 }
-const linkSchema = z.object({
+export const depositSelection = z.object({
   days: z.number().int().min(1).max(30),
   requests: z
     .array(z.object({ id: z.uuid(), revision: z.number().int().positive() }))
-    .min(1)
     .max(30)
     .refine((rows) => new Set(rows.map((r) => r.id)).size === rows.length),
 });
 export function createDepositLink(matterId: string, input: unknown) {
-  const { days, requests } = linkSchema.parse(input);
-  return transaction(() => {
-    matter(matterId, true);
-    const read = db.prepare(
-      "SELECT provider,label FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=? AND received=0",
-    );
-    const rows = requests.map((r) => {
-      const row = read.get(matterId, r.id, r.revision);
-      if (!row) throw conflict();
-      return { ...r, label: String(row.label), provider: String(row.provider) };
-    });
-    if (!rows.every((r) => r.provider === rows[0].provider))
-      throw fail("Choisissez un seul destinataire par lien.");
-    const id = randomUUID(),
-      token = randomBytes(32).toString("base64url");
-    const expiresAt = new Date(Date.now() + days * 86_400_000).toISOString();
-    db.prepare(
-      "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at) VALUES(?,?,?,?,?)",
-    ).run(id, matterId, digest(token), rows[0].provider, expiresAt);
-    const insert = db.prepare(
-      "INSERT INTO client_deposit_items(id,link_id,matter_id,request_id,request_revision,label) VALUES(?,?,?,?,?,?)",
-    );
-    for (const r of rows)
-      insert.run(randomUUID(), id, matterId, r.id, r.revision, r.label);
-    return { id, token, expiresAt };
-  });
+  const selection = depositSelection.parse(input);
+  if (!selection.requests.length)
+    throw fail("Choisissez au moins un justificatif.");
+  return transaction(() => issueDepositLink(matterId, selection, ""));
 }
-function tokenLink(token: string) {
+// Called within the publication transaction so a portal and its optional
+// collection always share the very same expiry and revocation boundary.
+export function issueDepositLink(
+  matterId: string,
+  { days, requests }: z.infer<typeof depositSelection>,
+  recipient: string,
+) {
+  matter(matterId, true);
+  const read = db.prepare(
+    "SELECT provider,label FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=? AND received=0",
+  );
+  const rows = requests.map((r) => {
+    const row = read.get(matterId, r.id, r.revision);
+    if (!row) throw conflict();
+    return { ...r, label: String(row.label), provider: String(row.provider) };
+  });
+  if (!rows.every((r) => r.provider === rows[0].provider))
+    throw fail("Choisissez un seul destinataire par lien.");
+  const id = randomUUID(),
+    token = randomBytes(32).toString("base64url");
+  const expiresAt = new Date(Date.now() + days * 86_400_000).toISOString();
+  db.prepare(
+    "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at) VALUES(?,?,?,?,?)",
+  ).run(id, matterId, digest(token), rows[0]?.provider ?? recipient, expiresAt);
+  const insert = db.prepare(
+    "INSERT INTO client_deposit_items(id,link_id,matter_id,request_id,request_revision,label) VALUES(?,?,?,?,?,?)",
+  );
+  for (const r of rows)
+    insert.run(randomUUID(), id, matterId, r.id, r.revision, r.label);
+  return { id, token, expiresAt };
+}
+export function tokenLink(token: string) {
   if (!/^[\w-]{43}$/.test(token)) throw unavailable();
   const row = db
     .prepare(
-      `SELECT l.id,l.expires_at,m.workspace_id FROM client_deposit_links l
+      `SELECT l.id,l.expires_at,l.matter_id,m.workspace_id FROM client_deposit_links l
        JOIN records m ON m.id=l.matter_id AND m.kind='matters'
        WHERE l.token_hash=? AND l.revoked=0 AND l.expires_at>?`,
     )
     .get(digest(token), new Date().toISOString());
   if (!row) throw unavailable();
+  const portal = db
+    .prepare(
+      "SELECT workspace_id,actor,policy_revision FROM client_portals WHERE link_id=?",
+    )
+    .get(row.id);
+  if (portal) {
+    const policy = policyFor(String(row.matter_id));
+    const valid = db
+      .prepare(
+        `SELECT 1 FROM records r JOIN memberships m ON m.workspace_id=r.workspace_id
+      WHERE r.id=? AND m.user_id=? AND m.role IN ('editor','admin')
+      AND (r.owner_id=m.user_id OR json_extract(r.data,'$.visibility')='team')
+      AND json_extract(r.data,'$.closedAt') IS NULL`,
+      )
+      .get(row.matter_id, portal.actor);
+    if (
+      !valid ||
+      portal.workspace_id !== row.workspace_id ||
+      policy.revision !== portal.policy_revision ||
+      (policy.members && !policy.members.includes(String(portal.actor))) ||
+      (policy.exporter && policy.exporter !== portal.actor)
+    )
+      throw unavailable();
+  }
   return {
+    matterId: String(row.matter_id),
     id: String(row.id),
     expiresAt: String(row.expires_at),
     workspaceId: String(row.workspace_id),
@@ -227,26 +265,28 @@ export function cabinetDeposits(matterId: string): CabinetDeposit[] {
   matter(matterId);
   const links = db
     .prepare(
-      "SELECT id,provider,expires_at,revoked FROM client_deposit_links WHERE matter_id=? ORDER BY rowid DESC",
+      "SELECT id,provider,expires_at,revoked,EXISTS(SELECT 1 FROM client_portals WHERE link_id=l.id) AS portal FROM client_deposit_links l WHERE matter_id=? ORDER BY rowid DESC",
     )
     .all(matterId);
   const items = db
     .prepare(itemQuery + " WHERE i.matter_id=? ORDER BY i.rowid")
     .all(matterId);
-  return links.map((l) => ({
-    id: String(l.id),
-    provider: String(l.provider),
-    expiresAt: String(l.expires_at),
-    revoked: !!l.revoked,
-    items: items
-      .filter((i) => i.link_id === l.id)
-      .map((i) => ({
-        ...asItem(i),
-        name: String(i.name),
-        size: Number(i.size),
-        receipt: String(i.receipt),
-      })),
-  }));
+  return links
+    .filter((l) => !l.portal || items.some((i) => i.link_id === l.id))
+    .map((l) => ({
+      id: String(l.id),
+      provider: String(l.provider),
+      expiresAt: String(l.expires_at),
+      revoked: !!l.revoked,
+      items: items
+        .filter((i) => i.link_id === l.id)
+        .map((i) => ({
+          ...asItem(i),
+          name: String(i.name),
+          size: Number(i.size),
+          receipt: String(i.receipt),
+        })),
+    }));
 }
 export function pendingDeposits(visibleMatterIds: string[]) {
   return db

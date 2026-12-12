@@ -48,6 +48,21 @@ export default function LitigationTools({
   }>();
   const path = "/matters/" + matterId + "/litigation";
   useEffect(() => {
+    const sync = (event: Event) => {
+      const { id, set } = (event as CustomEvent).detail;
+      if (id === matterId)
+        setState(
+          (old) =>
+            old && {
+              ...old,
+              sets: old.sets.map((item) => (item.id === set.id ? set : item)),
+            },
+        );
+    };
+    window.addEventListener("case-analysis-saved", sync);
+    return () => window.removeEventListener("case-analysis-saved", sync);
+  }, [matterId]);
+  useEffect(() => {
     let active = true;
     setState(undefined);
     setError("");
@@ -67,6 +82,9 @@ export default function LitigationTools({
     onSave: async (command: unknown) => {
       const updated = await api<LitigationState>(path, command);
       setState(updated);
+      window.dispatchEvent(
+        new CustomEvent("case-litigation-saved", { detail: matterId }),
+      );
       if (editor?.kind === "set") {
         setChosenSet("");
         setFilter("all");
