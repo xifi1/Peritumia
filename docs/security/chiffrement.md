@@ -2,7 +2,7 @@
 
 # Chiffrer, sauvegarder et récupérer une installation
 
-Ce guide couvre le format de stockage introduit dans la **bêta 6** et les commandes de la **bêta 7**. La [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5) conserve la base et les archives en clair. Une mise à jour du code ne convertit aucune donnée existante. Utilisez des dossiers fictifs pendant les essais.
+Ce guide couvre le format de stockage introduit dans la **bêta 6** et les commandes de la **bêta 8**. La [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5) conserve la base et les archives en clair. Une mise à jour du code ne convertit aucune donnée existante. Utilisez des dossiers fictifs pendant les essais.
 
 **Le kit privé de secours permet de déchiffrer les sauvegardes.** Conservez deux copies contrôlées dans des lieux distincts, hors du serveur, du dépôt et des sauvegardes. Limitez leur accès aux personnes habilitées. Une personne disposant du kit et de l’archive peut lire tous les dossiers, y compris les identifiants de services enregistrés.
 

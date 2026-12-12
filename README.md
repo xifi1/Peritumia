@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.7"><img src="https://img.shields.io/badge/v0.1.0--beta.7-645544" alt="Version 0.1.0 bêta 7"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.8"><img src="https://img.shields.io/badge/v0.1.0--beta.8-645544" alt="Version 0.1.0 bêta 8"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
 </p>
@@ -56,13 +56,13 @@ Dans la [démo guidée](https://peritumia.fr/demo), comparez deux versions d’u
 ## Lancer
 
 > [!IMPORTANT]
-> La [bêta 7](docs/beta7.md) est destinée aux essais sur données fictives. Depuis la bêta 6, [préparez les clés d’accès et vérifiez la restauration](docs/beta7.md#avant-de-changer-de-version) avant la mise à jour. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+> La [bêta 8](docs/beta8.md) est destinée aux essais sur données fictives. Avant de mettre à jour une installation existante, [sauvegardez vos données et testez la restauration](docs/beta8.md#avant-de-changer-de-version). **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
 Installez **Docker avec Docker Compose v2 ou supérieur** sur macOS, Linux ou Windows avec WSL2. Prévoyez 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-**[Télécharger la bêta 7](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.7/peritumia-0.1.0-beta.7-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.7/peritumia-0.1.0-beta.7-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.7)
+**[Télécharger la bêta 8](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.8/peritumia-0.1.0-beta.8-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.8/peritumia-0.1.0-beta.8-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.8)
 
-Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.7-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
+Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.8-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
 
 <details>
 <summary>Obtenir la dernière révision de <code>main</code> avec Git</summary>
@@ -92,9 +92,11 @@ Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votr
 
 ## Sécurité du cabinet
 
-La **bêta 7** ajoute les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
+La **bêta 8** met à jour les images Docker de Peritumia, Euro-Office, ClamAV et Caddy. Un [contrôle quotidien](docs/security/images.md) signale les vulnérabilités détectées. Pour appliquer les correctifs, reconstruisez les images sur votre installation.
 
-Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/beta7.md) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
+La [bêta 7](docs/beta7.md) a introduit les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
+
+Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/beta8.md) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
 
 ## Données et intelligence artificielle
 

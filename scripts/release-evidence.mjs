@@ -1,195 +1,237 @@
-// Called from the CI job that actually ran the installation lifecycle.
+// Scan the same native module that was exercised by the installation tests.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-const [image, input, out] = process.argv.slice(2);
+
 const exec = (file, ...args) =>
   execFileSync(file, args, { encoding: "utf8" }).trim();
 const read = (name) => readFileSync(name, "utf8");
 const { version } = JSON.parse(read("package.json"));
 assert.match(version, /^\d+\.\d+\.\d+(?:-[a-zA-Z0-9.]+)?$/);
-assert.match(image, /^peritumia-test-[0-9]+-[0-9]+-app:local$/);
-const commit = exec("git", "rev-parse", "HEAD");
-if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
-if (process.env.GITHUB_REF_TYPE === "tag") {
-  assert.equal(process.env.GITHUB_REF_NAME, "v" + version);
-}
-const sbom = JSON.parse(read(input));
-assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
-const dependency = (s) => sbom.packages.find(({ name }) => name === s);
-for (const name of [
-  "better-sqlite3",
-  "express",
-  "libssl3",
-  "tesseract-ocr-fra",
-])
-  assert.ok(dependency(name), "Missing package " + name);
-const dockerId = exec(
-  "docker",
-  "image",
-  "inspect",
-  "--format",
-  "{{.Id}}",
-  image,
-);
-assert.match(dockerId, /^sha256:[a-f0-9]{64}$/);
-const native = JSON.parse(
-  exec(
+export function inspectRuntime(image, sbom) {
+  assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
+  const dependency = (s) => sbom.packages.find(({ name }) => name === s);
+  for (const name of [
+    "better-sqlite3",
+    "express",
+    "libssl3t64",
+    "tesseract-ocr-fra",
+  ])
+    assert.ok(dependency(name), "Missing package " + name);
+  for (const name of ["npm", "npx", "corepack", "yarn"]) {
+    assert.ok(
+      !dependency(name),
+      "Unexpected package manager in the runtime: " + name,
+    );
+  }
+  const dockerId = exec(
     "docker",
-    "run",
-    "--rm",
-    "--network",
-    "none",
-    "--read-only",
-    "--cap-drop",
-    "ALL",
+    "image",
+    "inspect",
+    "--format",
+    "{{.Id}}",
     image,
-    "node",
-    "-e",
-    [
-      "const binding='./node_modules/better-sqlite3/build/Release/peritumia-sqlcipher-'+process.versions.modules+'.node';",
-      "const db=require('better-sqlite3')(':memory:',{nativeBinding:require('node:path').resolve(binding)});",
-      "const sha256=require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync(binding)).digest('hex');",
-      "console.log(JSON.stringify({version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sha256,node:process.version,platform:process.platform,arch:process.arch}));",
-    ].join(""),
-  ),
-);
-const sqlSource = read("scripts/build-sqlcipher.mjs");
-assert.match(native.version, /^\d+\.\d+\.\d+$/);
-assert.ok(sqlSource.includes('const version = "' + native.version + '"'));
-const digest = sqlSource.match(/const digest =\s*"([a-f0-9]{64})"/)[1];
-const sql = "SPDXRef-Peritumia-SQLCipher";
-sbom.packages.push({
-  SPDXID: sql,
-  name: "sqlcipher",
-  versionInfo: native.version,
-  downloadLocation:
-    "https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v" +
-    native.version,
-  filesAnalyzed: false,
-  checksums: [{ algorithm: "SHA256", checksumValue: digest }],
-  licenseConcluded: "NOASSERTION",
-  licenseDeclared: "BSD-3-Clause",
-  copyrightText: "NOASSERTION",
-  externalRefs: [
-    {
-      referenceCategory: "PACKAGE-MANAGER",
-      referenceType: "purl",
-      referenceLocator: "pkg:github/sqlcipher/sqlcipher@v" + native.version,
-    },
-  ],
-});
-sbom.relationships.push({
-  spdxElementId: dependency("better-sqlite3").SPDXID,
-  relationshipType: "STATIC_LINK",
-  relatedSpdxElement: sql,
-});
-const images = [
-  ...new Set(
-    ["Dockerfile", "compose.server.yaml", "compose.yaml"].flatMap(
-      (file) => read(file).match(/[a-z0-9.\/:-]+@sha256:[a-f0-9]{64}/g) ?? [],
-    ),
-  ),
-];
-assert.ok(images.length >= 4);
-mkdirSync(out, { mode: 0o700 });
-const write = (name, data) =>
-  writeFileSync(join(out, name), data, { flag: "wx", mode: 0o600 });
-write("runtime.spdx.json", JSON.stringify(sbom, null, 2) + "\n");
-write(
-  "build.json",
-  JSON.stringify({ commit, version, dockerId, images, native }, null, 2) + "\n",
-);
-// An explicit selection avoids loading the multi-gigabyte XML reference corpus.
-const root = "peritumia-" + version;
-const archive = root + "-source.tar.gz";
-const files = [
-  ".dockerignore",
-  ".env.docker.example",
-  ".env.example",
-  ".env.server.example",
-  ".gitattributes",
-  ".github",
-  ".gitignore",
-  ".gitleaks.toml",
-  ".vercelignore",
-  "CONTRIBUTING.md",
-  "Dockerfile",
-  "LICENSE",
-  "LISEZ-MOI.txt",
-  "NOTICE",
-  "README.md",
-  "ROADMAP.md",
-  "SECURITY.md",
-  "THIRD_PARTY_NOTICES.md",
-  "compose.euro-office.yaml",
-  "compose.isolation.yaml",
-  "compose.secret.yaml",
-  "compose.server.yaml",
-  "compose.syslog.yaml",
-  "compose.yaml",
-  "deploy",
-  "docs",
-  "index.html",
-  "legi/README.md",
-  "package-lock.json",
-  "package.json",
-  "playwright.config.ts",
-  "playwright.docker.config.ts",
-  "playwright.site.config.ts",
-  "public",
-  "scripts",
-  "server",
-  "shared",
-  "src",
-  "tests",
-  "third-party",
-  "tsconfig.json",
-  "vercel.json",
-  "vite.config.ts",
-];
-exec(
-  "git",
-  "archive",
-  // Default attribute lookup unpacks the entire tree, including millions of
-  // omitted LEGI blobs on a partial checkout. Only read attributes locally.
-  "--worktree-attributes",
-  "--format=tar.gz",
-  "--prefix=" + root + "/",
-  "--output=" + join(out, archive),
-  commit,
-  "--",
-  ...files,
-);
-const inventory = exec("tar", "tzf", join(out, archive)).split("\n");
-for (const file of [
-  "LISEZ-MOI.txt",
-  "docs/beta7.md",
-  "scripts/peritumia.sh",
-  "scripts/backup-cabinet.mjs",
-  "scripts/release-evidence.mjs",
-  "compose.isolation.yaml",
-  "deploy/clamd.conf",
-  "legi/README.md",
-])
-  assert.ok(inventory.includes(root + "/" + file), "Missing " + file);
-for (const file of inventory)
-  assert.doesNotMatch(
-    file,
-    /\/(?:\.env(?:\.(?!(?:[\w.]+\.)?example$).+)?$|\.data\/|legi\/global\/)|\.(?:key|ptbackup|sqlite)$/,
   );
-const checksum = (file) =>
-  createHash("sha256")
-    .update(readFileSync(join(out, file)))
-    .digest("hex") +
-  "  " +
-  file +
-  "\n";
-write(archive + ".sha256", checksum(archive));
-write(
-  "SHA256SUMS",
-  [archive, "runtime.spdx.json", "build.json"].map(checksum).join(""),
-);
-console.log("Artefacts prêts pour", commit);
+  assert.match(dockerId, /^sha256:[a-f0-9]{64}$/);
+  const native = JSON.parse(
+    exec(
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--read-only",
+      "--cap-drop",
+      "ALL",
+      dockerId,
+      "node",
+      "-e",
+      [
+        "const fs=require('node:fs');",
+        "for(const tool of ['npm','npx','corepack','yarn','yarnpkg'])for(const dir of process.env.PATH.split(':'))if(fs.existsSync(dir+'/'+tool))throw Error('Unexpected '+tool);",
+        "const binding='./node_modules/better-sqlite3/build/Release/peritumia-sqlcipher-'+process.versions.modules+'.node';",
+        "const db=require('better-sqlite3')(':memory:',{nativeBinding:require('node:path').resolve(binding)});",
+        "const sha256=require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync(binding)).digest('hex');",
+        "console.log(JSON.stringify({version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sha256,node:process.version,platform:process.platform,arch:process.arch}));",
+      ].join(""),
+    ),
+  );
+  const sqlSource = read("scripts/build-sqlcipher.mjs");
+  assert.match(native.version, /^\d+\.\d+\.\d+$/);
+  assert.ok(sqlSource.includes('const version = "' + native.version + '"'));
+  const digest = sqlSource.match(/const digest =\s*"([a-f0-9]{64})"/)[1];
+  const sql = "SPDXRef-Peritumia-SQLCipher";
+  sbom.packages.push({
+    SPDXID: sql,
+    name: "sqlcipher",
+    versionInfo: native.version,
+    downloadLocation:
+      "https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v" +
+      native.version,
+    filesAnalyzed: false,
+    checksums: [{ algorithm: "SHA256", checksumValue: digest }],
+    licenseConcluded: "NOASSERTION",
+    licenseDeclared: "BSD-3-Clause",
+    copyrightText: "NOASSERTION",
+    externalRefs: [
+      {
+        referenceCategory: "PACKAGE-MANAGER",
+        referenceType: "purl",
+        referenceLocator: "pkg:github/sqlcipher/sqlcipher@v" + native.version,
+      },
+    ],
+  });
+  sbom.relationships.push({
+    spdxElementId: dependency("better-sqlite3").SPDXID,
+    relationshipType: "STATIC_LINK",
+    relatedSpdxElement: sql,
+  });
+
+  return { dockerId, native };
+}
+
+// Only called after every scan has completed and the release gate has passed.
+export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
+  assert.match(image, /^peritumia-test-[0-9]+-[0-9]+-app:local$/);
+  const commit = exec("git", "rev-parse", "HEAD");
+  if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
+  if (process.env.GITHUB_REF_TYPE === "tag") {
+    assert.equal(process.env.GITHUB_REF_NAME, "v" + version);
+  }
+  assert.equal(audit.eligible, true);
+  assert.equal(audit.images.runtime.id, dockerId);
+  assert.equal(
+    exec("docker", "image", "inspect", "--format", "{{.Id}}", image),
+    dockerId,
+  );
+  const images = [
+    ...new Set(
+      [
+        "Dockerfile",
+        ...["clamav", "caddy", "euro-office"].map(
+          (n) => "deploy/images/" + n + "/Dockerfile",
+        ),
+      ].flatMap(
+        (file) => read(file).match(/[a-z0-9.\/:-]+@sha256:[a-f0-9]{64}/g) ?? [],
+      ),
+    ),
+  ];
+  assert.ok(images.length >= 6);
+  for (const name of ["caddy", "clamav", "euro-office"]) {
+    assert.ok(images.includes(audit.images[name].reference));
+  }
+  mkdirSync(out, { mode: 0o700 });
+  const write = (name, data) =>
+    writeFileSync(join(out, name), data, { flag: "wx", mode: 0o600 });
+  write("runtime.spdx.json", sbom);
+  write(
+    "build.json",
+    JSON.stringify(
+      { commit, version, dockerId, images, native, audit },
+      null,
+      2,
+    ) + "\n",
+  );
+  // An explicit selection avoids loading the multi-gigabyte XML reference corpus.
+  const root = "peritumia-" + version;
+  const archive = root + "-source.tar.gz";
+  const files = [
+    ".dockerignore",
+    ".env.docker.example",
+    ".env.example",
+    ".env.server.example",
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    ".gitleaks.toml",
+    ".vercelignore",
+    "CONTRIBUTING.md",
+    "Dockerfile",
+    "LICENSE",
+    "LISEZ-MOI.txt",
+    "NOTICE",
+    "README.md",
+    "ROADMAP.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "compose.euro-office.yaml",
+    "compose.isolation.yaml",
+    "compose.secret.yaml",
+    "compose.server.yaml",
+    "compose.syslog.yaml",
+    "compose.yaml",
+    "deploy",
+    "docs",
+    "index.html",
+    "legi/README.md",
+    "package-lock.json",
+    "package.json",
+    "playwright.config.ts",
+    "playwright.docker.config.ts",
+    "playwright.site.config.ts",
+    "public",
+    "scripts",
+    "server",
+    "shared",
+    "src",
+    "tests",
+    "third-party",
+    "tsconfig.json",
+    "vercel.json",
+    "vite.config.ts",
+  ];
+  exec(
+    "git",
+    "archive",
+    // Default attribute lookup unpacks the entire tree, including millions of
+    // omitted LEGI blobs on a partial checkout. Only read attributes locally.
+    "--worktree-attributes",
+    "--format=tar.gz",
+    "--prefix=" + root + "/",
+    "--output=" + join(out, archive),
+    commit,
+    "--",
+    ...files,
+  );
+  const inventory = exec("tar", "tzf", join(out, archive)).split("\n");
+  for (const file of [
+    "LISEZ-MOI.txt",
+    "docs/beta7.md",
+    "docs/beta8.md",
+    "docs/security/images.md",
+    "scripts/install-image-tools.sh",
+    "scripts/peritumia.sh",
+    "scripts/backup-cabinet.mjs",
+    "scripts/release-evidence.mjs",
+    "scripts/audit-images.mjs",
+    "scripts/image-sources.mjs",
+    "scripts/validate-vex.mjs",
+    "compose.isolation.yaml",
+    "deploy/clamd.conf",
+    "deploy/images/caddy/Dockerfile",
+    "deploy/images/clamav/Dockerfile",
+    "deploy/images/euro-office/Dockerfile",
+    "legi/README.md",
+  ])
+    assert.ok(inventory.includes(root + "/" + file), "Missing " + file);
+  for (const file of inventory)
+    assert.doesNotMatch(
+      file,
+      /\/(?:\.env(?:\.(?!(?:[\w.]+\.)?example$).+)?$|\.data\/|legi\/global\/)|\.(?:key|ptbackup|sqlite)$/,
+    );
+  const checksum = (file) =>
+    createHash("sha256")
+      .update(readFileSync(join(out, file)))
+      .digest("hex") +
+    "  " +
+    file +
+    "\n";
+  write(archive + ".sha256", checksum(archive));
+  write(
+    "SHA256SUMS",
+    [archive, "runtime.spdx.json", "build.json"].map(checksum).join(""),
+  );
+  console.log("Artefacts prêts pour", commit);
+}

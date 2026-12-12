@@ -240,3 +240,10 @@ La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. L
 - [x] Préparer la conservation hors site, la vérification des sauvegardes, l’inventaire des composants et les preuves de provenance des versions.
 - [ ] Répéter la [mise à niveau](docs/beta7.md) chez l’hébergeur et valider les sauvegardes hors site, la collecte des journaux, les postes et les habilitations avec le cabinet.
 - [ ] Conserver les protections GitHub actuelles et organiser les vérifications indépendantes lors du passage en version stable de production, selon le [plan du cabinet](docs/security/cabinet.md).
+
+## 10. Images Docker — bêta 8
+
+- [x] Actualiser les images de Peritumia, Euro-Office, ClamAV et Caddy et vérifier leurs sources.
+- [x] Inventorier et [analyser les quatre images](docs/security/images.md) chaque jour et avant publication.
+- [x] Bloquer la préparation de la version si une alerte élevée ou critique dispose d’un correctif.
+- [ ] Réexaminer les alertes restantes sur les images construites chez l’hébergeur et [tester la mise à jour](docs/beta8.md) sur des données fictives.

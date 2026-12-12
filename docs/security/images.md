@@ -1,0 +1,70 @@
+# Vérifier les images Docker
+
+Ce guide concerne les sources qui contiennent le dossier `deploy/images/`. Les archives déjà publiées conservent leurs images et leur procédure d’origine.
+
+## Ce qui est contrôlé
+
+| Image locale | Construction | Vérifications |
+| --- | --- | --- |
+| Peritumia | [Node.js 24 et Debian 13](../../Dockerfile) | Le conteneur final reçoit Node, sa licence et les dépendances d’exécution. Le contrôle vérifie la version chargée de SQLCipher, la présence de Node et l’absence de npm, npx, Yarn et Corepack. |
+| Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mises à jour de sécurité des paquets Ubuntu déjà installés de nginx, D-Bus et glibc. Les profils local et serveur utilisent la même recette. |
+| ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | Mise à jour de la bibliothèque système. Le moteur et FreshClam utilisent la même image. La commande `clamd --version` complète l’inventaire des paquets Debian. |
+| Caddy | [Image du proxy et compilateur Go](../../deploy/images/caddy/Dockerfile) | Le proxy est recompilé à partir du module officiel avec des dépendances Go actualisées. La construction compare la version, la somme du module source et la liste des modules à celles du binaire officiel et actualise Alpine. |
+
+Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Les paquets système peuvent évoluer entre deux constructions. Conserver les identifiants des images finales et les inventaires de la construction examinée. Les vérifications GitHub s’exécutent sur Linux AMD64. Pour une installation ARM64, contrôler séparément les images construites sur cette architecture.
+
+## Lire le rapport
+
+La [CI de publication](../../.github/workflows/ci.yml) teste l’installation, la reprise et le serveur HTTPS avant de scanner les images locales. Le [contrôle quotidien](../../.github/workflows/image-audit.yml) reconstruit les quatre images sans cache à 04 h 17 UTC sur la branche par défaut. Il peut aussi être lancé manuellement depuis GitHub Actions. Il ne modifie aucun déploiement.
+
+L’artefact `image-audit` de chaque analyse contient les éléments suivants.
+
+- `SUMMARY.md` donne les totaux par gravité et disponibilité du correctif. Une alerte correspond à un couple paquet et avis de sécurité. Un avis peut donc être compté plusieurs fois.
+- `audit.json` indique l’identifiant de chaque image, les empreintes des fichiers, la date de la base Grype et les avis bloquants avec les versions installées et corrigées.
+- Les quatre fichiers `*.spdx.json` recensent les composants détectés par Syft et les ajouts contrôlés. Les quatre fichiers `*.grype.json` permettent de traiter aussi les avis sans correctif, les états inconnus et les éventuelles correspondances ignorées par le moteur.
+
+La préparation des fichiers de publication et leur attestation exigent quatre analyses réussies avec la même base Grype valide datant de moins de 48 heures. **Toute alerte élevée ou critique pour laquelle Grype connaît un correctif interrompt le contrôle.** Le rapport reste disponible si le seuil est franchi. Les avis sans correctif demandent une analyse d’exposition, une décision documentée et un nouvel examen lors des mises à jour. Le registre [OpenVEX](vex/README.md) fournit des justifications liées à une image et un composant précis. Il ne sert pas de liste d’exclusion.
+
+Cette règle s’applique à la chaîne de livraison du dépôt. Les permissions de création manuelle de tags ou de publications GitHub restent inchangées.
+
+## Corriger et revérifier
+
+1. Examiner les propositions [Dependabot](../../.github/dependabot.yml) sur les quatre Dockerfile. Les vérifications ont lieu les jours ouvrés et les sauts de version majeure restent à examiner séparément. Relire les modifications de version, d’empreinte et de compatibilité des deux architectures. Suivre la [procédure de mise à jour des notices](../legal/licensing.md) pour l’éditeur et le proxy.
+2. Si une alerte concerne un paquet système, reconstruire sans cache. Si elle persiste, vérifier le dépôt de la distribution ou la dépendance compilée concernée. Exécuter les essais après toute correction.
+3. Enregistrer les inventaires, vérifier les écarts et conserver le rapport avec les preuves de publication. Une image corrigée doit ensuite être reconstruite sur l’installation du cabinet. Ni Dependabot ni le contrôle quotidien ne remplacent les conteneurs en service.
+
+Pour un cabinet existant, sauvegarder et éprouver la restauration avant la mise à jour. Depuis le répertoire des nouvelles sources, après arrêt selon le guide d’installation, reconstruire sans cache. Conserver le même projet Compose et les mêmes fichiers de configuration. Pour un serveur, inclure les éventuels profils de secrets et de collecte des journaux utilisés sur le site.
+
+```sh
+# Profil local
+docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache app editor
+./scripts/peritumia.sh up
+
+# Profil serveur
+docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache app editor scanner-updates proxy
+./scripts/peritumia-server.sh check
+./scripts/peritumia-server.sh up
+```
+
+## Reproduire le contrôle quotidien hors production
+
+Depuis la racine du dépôt, utiliser Docker, Node.js 24, curl et shasum. Le script d’installation des outils accepte Linux AMD64 et macOS ARM64. Les noms ci-dessous sont réservés au test. Les commandes construisent uniquement des images et ne démarrent pas le cabinet.
+
+```sh
+set -eu
+work="$(mktemp -d)"
+export GRYPE_DB_CACHE_DIR="$work/db"
+export SYFT_CHECK_FOR_APP_UPDATE=false GRYPE_CHECK_FOR_APP_UPDATE=false
+sh scripts/install-image-tools.sh "$work/tools"
+export PATH="$work/tools:$PATH"
+node scripts/image-sources.mjs
+node scripts/validate-vex.mjs
+docker build --pull --no-cache -t pt-daily-app:local .
+for name in clamav caddy euro-office; do
+  docker build --pull --no-cache -t "pt-daily-$name:local" "deploy/images/$name"
+done
+echo "$work/rapport"
+node scripts/audit-images.mjs pt-daily-app:local pt-daily "$work/rapport"
+```
+
+Un code de sortie 2 indique un seuil de gravité franchi. Un autre code non nul indique un échec technique. Examiner le rapport et les journaux avant toute nouvelle tentative.

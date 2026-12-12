@@ -2,6 +2,7 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import {
+  appendFileSync,
   mkdtempSync,
   mkdirSync,
   writeFileSync,
@@ -35,7 +36,9 @@ try {
 }
 const dc = (...args: string[]) =>
   exec(binary, [...prefix, "-p", project, "-f", configFile, ...args], {
-    timeout: 600000,
+    // Include a cold Go build and leave time for Compose to return the
+    // diagnostics from its own 600-second readiness deadline.
+    timeout: (args[0] === "build" ? 1800 : 660) * 1000,
     maxBuffer: 16 * 1024 * 1024,
   });
 const smtpDir = join(dir, "smtp");
@@ -145,13 +148,17 @@ const messages = () => {
   }
 };
 async function mailLink(index: number, kind: string) {
+  const pattern = new RegExp(`#${kind}=([A-Za-z0-9_-]{43})`);
+  let token: string | undefined;
   await expect
-    .poll(() => messages().length, { timeout: 15000 })
-    .toBeGreaterThan(index);
-  const token = messages()[index].text.match(
-    new RegExp(`#${kind}=([A-Za-z0-9_-]{43})`),
-  )?.[1];
-  expect(Boolean(token)).toBe(true);
+    .poll(
+      () => {
+        token = messages()[index]?.text.match(pattern)?.[1];
+        return Boolean(token);
+      },
+      { timeout: 15000 },
+    )
+    .toBe(true);
   return `${base}/app#${kind}=${token}`;
 }
 // Use a disposable authenticator in Chromium, never bypass the server's WebAuthn checks.
@@ -223,7 +230,7 @@ let success = false;
 let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
 try {
   console.log("Construction et démarrage du projet HTTPS isolé…");
-  await dc("build", "app");
+  await dc("build", "app", "editor", "scanner-updates", "proxy");
   await dc("run", "--rm", "--no-deps", "-T", "fixture-key");
   await dc(
     "run",
@@ -437,6 +444,34 @@ try {
   await expect(
     recovery.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
+  if (process.env.GITHUB_ACTIONS === "true" && process.env.GITHUB_OUTPUT) {
+    // Bind the audit to the images used by this run, even after Compose down.
+    for (const [service, name] of [
+      ["scanner", "clamav"],
+      ["scanner-updates", "clamav"],
+      ["editor", "euro-office"],
+      ["proxy", "caddy"],
+    ]) {
+      const container = (await dc("ps", "-q", service)).stdout.trim();
+      const image = rendered.services[service].image;
+      expect(image).toBe(`${project}-${name}:local`);
+      const actual = await exec("docker", [
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        container,
+      ]);
+      const expected = await exec("docker", [
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        image,
+      ]);
+      expect(actual.stdout.trim()).toBe(expected.stdout.trim());
+    }
+    appendFileSync(process.env.GITHUB_OUTPUT, `project=${project}\n`);
+  }
   success = true;
   console.log(
     "HTTPS, WebAuthn, cookie Secure, SMTP TLS, vérification, invitation, Euro-Office réel et récupération mobile : validés.",

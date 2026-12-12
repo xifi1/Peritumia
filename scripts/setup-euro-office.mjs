@@ -37,6 +37,7 @@ const result = spawnSync(
     "-f",
     "compose.euro-office.yaml",
     "up",
+    "--build",
     "-d",
   ],
   { stdio: "inherit" },

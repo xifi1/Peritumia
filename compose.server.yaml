@@ -61,7 +61,9 @@ services:
     logging:
       options: { max-size: "10m", max-file: "3" }
   scanner:
-    image: &scannerImage clamav/clamav:stable-debian@sha256:486d0e5f2f54efe773304043ea26b74b1e4d64d7d22c54b32e596ad3634c58fd
+    # Keep both literal references in sync so Dependabot can update them.
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-clamav:local
+    pull_policy: never
     networks: [inspection]
     restart: unless-stopped
     user: clamav
@@ -87,7 +89,9 @@ services:
     logging:
       options: { max-size: "10m", max-file: "3" }
   scanner-updates:
-    image: *scannerImage
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-clamav:local
+    pull_policy: never
+    build: ./deploy/images/clamav
     networks: [updates]
     restart: unless-stopped
     user: clamav
@@ -118,7 +122,9 @@ services:
       options: { max-size: "10m", max-file: "3" }
   editor:
     networks: [office, word]
-    image: ghcr.io/euro-office/documentserver@sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-euro-office:local
+    pull_policy: never
+    build: ./deploy/images/euro-office
     restart: unless-stopped
     depends_on:
       app:
@@ -149,7 +155,9 @@ services:
     cap_drop: [ALL]
     cap_add: [NET_BIND_SERVICE]
     pids_limit: 128
-    image: caddy:2.11.4-alpine@sha256:6aeddd44c3078b0f9a35206472a11420648a79c184603ef95957d0a20044cb2b
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-caddy:local
+    pull_policy: never
+    build: ./deploy/images/caddy
     restart: unless-stopped
     depends_on:
       app:

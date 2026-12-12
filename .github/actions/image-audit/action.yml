@@ -1,0 +1,45 @@
+name: Audit Docker images
+description: Inspect four local images without filtering vulnerabilities by fix status
+inputs:
+  image:
+    description: Tested application image
+    required: true
+  project:
+    description: Compose project of the server images
+    required: true
+  package:
+    description: Prepare release files only after successful installation tests and scans
+    default: "false"
+outputs:
+  eligible:
+    description: Whether all images passed
+    value: ${{ steps.check.outputs.eligible }}
+runs:
+  using: composite
+  steps:
+    - name: Verify scanner binaries and update vulnerability database
+      shell: bash
+      run: sh scripts/install-image-tools.sh "$RUNNER_TEMP/image-tools"
+    - name: Scan complete inventories
+      id: check
+      shell: bash
+      env:
+        IMAGE: ${{ inputs.image }}
+        PROJECT: ${{ inputs.project }}
+        PACKAGE: ${{ inputs.package }}
+        GIT_NO_LAZY_FETCH: "1"
+        GRYPE_CHECK_FOR_APP_UPDATE: "false"
+        SYFT_CHECK_FOR_APP_UPDATE: "false"
+      run: |
+        export PATH="$RUNNER_TEMP/image-tools:$PATH"
+        args=()
+        if [[ "$PACKAGE" == true ]]; then args+=(--ci); fi
+        node scripts/audit-images.mjs "$IMAGE" "$PROJECT" image-audit "${args[@]}"
+    - name: Retain all reports even if a scan blocks publication
+      if: ${{ !cancelled() }}
+      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      with:
+        name: image-audit
+        path: image-audit/
+        if-no-files-found: error
+        retention-days: 30

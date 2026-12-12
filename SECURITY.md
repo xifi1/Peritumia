@@ -27,6 +27,10 @@ Les essais doivent viser votre propre installation isolée et des données ficti
 
 Si un kit de secours a été exposé, traitez toutes les sauvegardes associées comme potentiellement compromises. Dans la bêta 6, la rotation de la clé de la base (`rotate-key`) conserve le même destinataire de secours. Suivez le [guide de chiffrement](docs/security/chiffrement.md) pour remplacer le kit (`rotate-recovery`) depuis un hôte de confiance, puis créez et vérifiez une nouvelle sauvegarde. Les anciennes archives restent accessibles avec l’ancien kit. Renouvelez aussi les identifiants des services externes qui ont pu être exposés.
 
+## Contrôle des images Docker
+
+La [procédure de contrôle](docs/security/images.md) couvre Peritumia, ClamAV, Caddy et Euro-Office. Un contrôle incomplet ou une alerte élevée ou critique avec correctif disponible bloque la préparation des fichiers de publication. Les analyses [OpenVEX](docs/security/vex/README.md) documentent les conclusions applicables à une image précise et ne retirent aucune alerte du contrôle.
+
 ## Limites de l’installation actuelle
 
 Le Compose local reste lié à la boucle locale. Le [profil serveur de cabinet](docs/serveur-cabinet.md) ajoute un proxy HTTPS, des cookies Secure, des inscriptions sur invitation, une vérification d’adresse et une [double authentification obligatoire](docs/security/comptes.md) par mot de passe et clé WebAuthn. La récupération par e-mail réinitialise uniquement le mot de passe. Inscrivez une seconde clé sur un autre appareil. Seul Caddy doit exposer le service et remplacer les en-têtes proxy. Ne publiez pas directement le port Express. Le SSO, la supervision de l’infrastructure et un audit externe restent à organiser selon l’exploitation. SQLite n’a pas de RLS native ici. Le serveur applique les [contrôles d’accès](docs/security/access-control.md).
@@ -42,6 +46,6 @@ Depuis la **bêta 6**, ces protections concernent les installations initialisée
 
 La compromission d’un hôte actif peut exposer les données et les clés. Chiffrez aussi les disques hébergeant les caches et journaux d’Euro-Office. Protégez les exports et les instantanés. L’index public LEGI reste en clair. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
 
-Les sources de la bêta 7 incluent un [centre de sécurité](docs/security/centre.md), une [vérification des pièces](docs/security/pieces.md) et un [guide de réponse aux incidents](docs/security/cabinet.md). L’activation des sauvegardes hors site et du collecteur incombe à l’exploitant. Les règles GitHub en exemple sont désactivées. L’évaluation indépendante est prévue pour le passage en version stable de production.
+Les sources de la bêta 8 incluent un [centre de sécurité](docs/security/centre.md), une [vérification des pièces](docs/security/pieces.md) et un [guide de réponse aux incidents](docs/security/cabinet.md). L’activation des sauvegardes hors site et du collecteur incombe à l’exploitant. Les règles GitHub en exemple sont désactivées. L’évaluation indépendante est prévue pour le passage en version stable de production.
 
 Les scans de dépendances et de secrets complètent les tests ; leur réussite ne certifie pas l’absence de vulnérabilité. Les logs et rapports de scan susceptibles de révéler des identifiants doivent rester privés et expurgés.

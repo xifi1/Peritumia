@@ -15,7 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.7";
+const releaseTag = "v0.1.0-beta.8";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -370,10 +370,10 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>La sécurité du cabinet</h3>
+              <h3>Une installation Docker renforcée</h3>
               <p>
-                La bêta 7 ajoute les clés d’accès, le suivi des 42 mesures de
-                l’ANSSI et le contrôle des pièces sur le serveur du cabinet.
+                La bêta 8 renforce la sécurité des quatre images Docker
+                utilisées par Peritumia, Euro-Office, ClamAV et Caddy.
                 Avant la mise à jour, vérifiez votre sauvegarde et suivez le
                 guide de migration. Le dépôt public contient les sources de
                 Peritumia. Le code original est sous licence AGPL-3.0-only.
@@ -388,7 +388,7 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta7.md`}
+                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta8.md`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />

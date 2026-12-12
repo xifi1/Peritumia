@@ -1,0 +1,29 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/xifi1/Peritumia/blob/main/docs/security/vex/peritumia-0.1.0-beta.7-linux-amd64.openvex.json",
+  "author": "Peritumia",
+  "timestamp": "2026-12-12T21:10:09.000Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "@id": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+        "name": "CVE-2026-140241",
+        "aliases": ["GHSA-72fp-85cc-g945"]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/peritumia-test-1797108553-3488-app@sha256%3Ab89c834ac7a98d0925c7a6c27c3aeaa4d0b720dcd981bceaf09e733566f56a06?arch=amd64&tag=local",
+          "hashes": {
+            "sha-256": "b89c834ac7a98d0925c7a6c27c3aeaa4d0b720dcd981bceaf09e733566f56a06"
+          },
+          "subcomponents": [{ "@id": "pkg:npm/tar@7.5.22" }]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Le défaut de tar 7.5.22 suppose l’absence de ZstdDecompress dans Node.js. L’image Linux AMD64 testée utilise Node.js v24.24.0 qui fournit cette fonction native. La branche d’erreur décrite dans cet avis est donc inaccessible avec ce moteur.",
+      "status_notes": "https://github.com/xifi1/Peritumia/blob/main/docs/security/vex/README.md#cve-2026-140241"
+    }
+  ]
+}

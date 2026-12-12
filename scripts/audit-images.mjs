@@ -1,0 +1,313 @@
+// Scan the final application and the exact service digests selected by Compose.
+// This file has no npm dependencies, so it can also run in the daily workflow.
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import {
+  appendFileSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+import { serviceImages } from "./image-sources.mjs";
+import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
+
+const names = ["runtime", "clamav", "caddy", "euro-office"];
+const levels = ["Critical", "High", "Medium", "Low", "Negligible", "Unknown"];
+const states = ["fixed", "not-fixed", "wont-fix", "unknown", ""];
+
+// Check the effective user configuration before Grype adds its built-in
+// kernel-header matcher rules to the JSON report. Never log credentials.
+export function checkFilters(config) {
+  for (const field of ["ignore", "exclude", "vex-documents"]) {
+    if (!config.split(/\r?\n/).includes(field + ": []"))
+      throw new Error(
+        "Configuration Grype incompatible avec le contrôle intégral (" +
+          field +
+          ")",
+      );
+  }
+}
+
+export function summarize(report, now = Date.now()) {
+  const { descriptor, matches } = report;
+  assert.equal(descriptor.name, "grype");
+  assert.equal(descriptor.db.status.valid, true);
+  const age = now - Date.parse(descriptor.db.status.built);
+  assert.ok(
+    age >= -300_000 && age <= 48 * 3600_000,
+    "Base Grype périmée ou invalide",
+  );
+  const config = descriptor.configuration;
+  assert.equal(config["only-fixed"], false);
+  assert.equal(config["only-notfixed"], false);
+  assert.equal(config["ignore-wontfix"], "");
+  assert.deepEqual(config["vex-documents"], []);
+  assert.deepEqual(config.exclude, []);
+  assert.ok(Array.isArray(matches));
+  const counts = Object.fromEntries(levels.map((level) => [level, 0]));
+  const fixes = { available: 0, unavailable: 0, unknown: 0 };
+  const blocking = [];
+  for (const { vulnerability: v, artifact } of matches) {
+    assert.ok(v.id && artifact.name && levels.includes(v.severity));
+    assert.ok(states.includes(v.fix.state), "État de correction Grype inconnu");
+    counts[v.severity]++;
+    if (v.fix.state !== "fixed") {
+      if (!v.fix.state || v.fix.state === "unknown") fixes.unknown++;
+      else fixes.unavailable++;
+      continue;
+    }
+    fixes.available++;
+    if (v.severity === "High" || v.severity === "Critical") {
+      blocking.push({
+        id: v.id,
+        severity: v.severity,
+        package: artifact.name,
+        installed: artifact.version,
+        fixedIn: v.fix.versions,
+      });
+    }
+  }
+  return {
+    grype: descriptor.version,
+    database: descriptor.db.status.built,
+    counts,
+    fixes,
+    blocking,
+    suppressed: report.ignoredMatches?.length ?? 0,
+  };
+}
+
+export function eligible(images) {
+  return names.every(
+    (name) =>
+      images[name]?.blocking?.length === 0 &&
+      images[name].database &&
+      images[name].database === images.runtime.database,
+  );
+}
+
+function run(cmd, args, options = {}) {
+  return execFileSync(cmd, args, {
+    encoding: "utf8",
+    stdio: ["ignore", "pipe", "inherit"],
+    ...options,
+  })?.trim();
+}
+const sha256 = (file) =>
+  createHash("sha256").update(readFileSync(file)).digest("hex");
+
+// Upstream installs the ClamAV binaries outside the Debian package database.
+// Include the executable's version even when Syft only found OS packages.
+export function includeClamAV(sbom, reference, output) {
+  const version = /^ClamAV (\d+\.\d+\.\d+)(?:\/|$)/.exec(output)?.[1];
+  assert.ok(
+    version && reference.startsWith("clamav/clamav:" + version + "-debian@"),
+  );
+  const root = sbom.relationships.find(
+    (r) => r.relationshipType === "DESCRIBES",
+  );
+  assert.ok(root, "Racine SPDX manquante");
+  if (
+    sbom.packages.some((p) => p.name === "clamav" && p.versionInfo === version)
+  )
+    return;
+  const SPDXID = "SPDXRef-Peritumia-ClamAV";
+  sbom.packages.push({
+    SPDXID,
+    name: "clamav",
+    versionInfo: version,
+    filesAnalyzed: false,
+    downloadLocation:
+      "https://github.com/Cisco-Talos/clamav/tree/clamav-" + version,
+    licenseConcluded: "NOASSERTION",
+    licenseDeclared: "NOASSERTION",
+    copyrightText: "NOASSERTION",
+    externalRefs: [
+      {
+        referenceCategory: "PACKAGE-MANAGER",
+        referenceType: "purl",
+        referenceLocator: "pkg:github/Cisco-Talos/clamav@" + version,
+      },
+    ],
+  });
+  sbom.relationships.push({
+    spdxElementId: root.relatedSpdxElement,
+    relationshipType: "CONTAINS",
+    relatedSpdxElement: SPDXID,
+  });
+}
+
+function scan(name, image, reference, dir) {
+  const inventory = join(dir, name + ".spdx.json");
+  const results = join(dir, name + ".grype.json");
+  const id = run("docker", ["image", "inspect", "--format", "{{.Id}}", image]);
+  assert.match(id, /^sha256:[a-f0-9]{64}$/);
+  run("syft", [
+    "scan",
+    "docker:" + image,
+    "-q",
+    "-o",
+    "spdx-json=" + inventory,
+  ]);
+  const sbom = JSON.parse(readFileSync(inventory, "utf8"));
+  assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
+  assert.ok(sbom.packages.length > 1, "Inventaire vide");
+  let runtime;
+  if (name === "runtime") {
+    runtime = inspectRuntime(image, sbom);
+    assert.equal(runtime.dockerId, id);
+    assert.ok(
+      sbom.packages.some(
+        (p) => p.name === "node" && "v" + p.versionInfo === runtime.native.node,
+      ),
+    );
+  } else if (name === "clamav") {
+    const output = run("docker", [
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--read-only",
+      "--cap-drop",
+      "ALL",
+      "--user",
+      "clamav",
+      "--entrypoint",
+      "clamd",
+      id,
+      "--version",
+    ]);
+    includeClamAV(sbom, reference, output);
+  } else {
+    const component =
+      name === "caddy"
+        ? "github.com/caddyserver/caddy/v2"
+        : "euro-office-documentserver";
+    assert.ok(
+      sbom.packages.some((p) => p.name === component),
+      "Inventaire incomplet pour " + component,
+    );
+  }
+  if (name === "runtime" || name === "clamav") {
+    writeFileSync(inventory, JSON.stringify(sbom, null, 2) + "\n");
+  }
+  // No --only-fixed, --ignore-* or automatic VEX exemptions. Use the same
+  // validated database snapshot for all reports in a single run.
+  run("grype", ["sbom:" + inventory, "-q", "-o", "json=" + results], {
+    env: { ...process.env, GRYPE_DB_AUTO_UPDATE: "false" },
+  });
+  assert.equal(
+    run("docker", ["image", "inspect", "--format", "{{.Id}}", image]),
+    id,
+  );
+  const result = summarize(JSON.parse(readFileSync(results, "utf8")));
+  const summary = {
+    image,
+    reference,
+    id,
+    packages: sbom.packages.length,
+    inventorySha256: sha256(inventory),
+    reportSha256: sha256(results),
+    ...result,
+  };
+  return { summary, runtime };
+}
+
+export function markdown({ images, eligible: ready }) {
+  const lines = [
+    "## Images Docker · " + (ready ? "contrôle réussi" : "publication bloquée"),
+    "",
+    "Les colonnes de gravité incluent aussi les alertes sans correctif. Chaque ligne du rapport Grype correspond à un couple paquet et avis.",
+    "",
+    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Bloquantes |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+  ];
+  for (const name of names) {
+    const item = images[name];
+    if (!item) {
+      lines.push("| " + name + " | **Échec du contrôle** |");
+      continue;
+    }
+    const { counts, fixes, blocking } = item;
+    lines.push(
+      "| " +
+        [
+          name,
+          ...levels.map((level) => counts[level]),
+          fixes.available,
+          fixes.unavailable,
+          fixes.unknown,
+          blocking.length,
+        ].join(" | ") +
+        " |",
+    );
+  }
+  lines.push(
+    "",
+    "Les inventaires SPDX, rapports Grype et détails des blocages figurent dans l’artefact image-audit.",
+  );
+  return lines.join("\n") + "\n";
+}
+
+function main() {
+  const [image, project, dir, mode] = process.argv.slice(2);
+  assert.ok(
+    image &&
+      project &&
+      dir &&
+      process.argv.length <= 6 &&
+      [undefined, "--ci"].includes(mode),
+    "node scripts/audit-images.mjs IMAGE PROJET_SERVEUR NOUVEAU_DOSSIER [--ci]",
+  );
+  assert.match(image, /^[a-z0-9][a-z0-9_.-]*:[a-zA-Z0-9_.-]+$/);
+  assert.match(project, /^[a-z0-9][a-z0-9_-]+$/);
+  const refs = serviceImages();
+  checkFilters(run("grype", ["config", "--load"]));
+  mkdirSync(dir, { mode: 0o700 });
+  const images = {};
+  let runtime;
+  for (const name of names) {
+    try {
+      console.log("Inventaire et analyse de " + name);
+      const local =
+        name === "runtime" ? image : project + "-" + name + ":local";
+      const result = scan(name, local, refs[name], dir);
+      images[name] = result.summary;
+      if (name === "runtime") runtime = result.runtime;
+    } catch (error) {
+      console.error("Échec du contrôle de " + name, error.message);
+    }
+  }
+  const audit = { images, eligible: eligible(images) };
+  const table = markdown(audit);
+  writeFileSync(join(dir, "audit.json"), JSON.stringify(audit, null, 2) + "\n");
+  writeFileSync(join(dir, "SUMMARY.md"), table);
+  console.log(table);
+  if (process.env.GITHUB_STEP_SUMMARY)
+    appendFileSync(process.env.GITHUB_STEP_SUMMARY, table);
+  if (process.env.GITHUB_OUTPUT)
+    appendFileSync(
+      process.env.GITHUB_OUTPUT,
+      "eligible=" + audit.eligible + "\n",
+    );
+  assert.equal(Object.keys(images).length, names.length, "Analyse incomplète");
+  assert.equal(
+    new Set(Object.values(images).map((i) => i.database)).size,
+    1,
+    "Bases Grype différentes",
+  );
+  if (!audit.eligible) {
+    process.exitCode = 2;
+    return;
+  }
+  if (mode === "--ci") {
+    const sbom = readFileSync(join(dir, "runtime.spdx.json"));
+    packageRelease(image, "evidence", sbom, runtime, audit);
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href)
+  main();

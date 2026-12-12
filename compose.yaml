@@ -51,7 +51,9 @@ services:
     logging:
       options: { max-size: "10m", max-file: "3" }
   editor:
-    image: ghcr.io/euro-office/documentserver@sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-euro-office:local
+    pull_policy: never
+    build: ./deploy/images/euro-office
     restart: unless-stopped
     depends_on:
       app:

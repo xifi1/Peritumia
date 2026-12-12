@@ -6,7 +6,8 @@ Cette installation Docker exécute Peritumia et Euro-Office sur votre machine. L
 
 - **Bêta 5.** L’[archive de la bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les dossiers et sauvegardes y restent en clair.
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
-- **Bêta 7.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).
+- **Bêta 8.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
@@ -15,13 +16,13 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Docker Engine ou Docker Desktop, avec Docker Compose v2 ou supérieur. Le script accepte aussi la commande autonome `docker-compose`.
 - macOS, Linux, ou Windows avec Docker Desktop et un terminal **WSL2**. Les scripts s’exécutent dans un shell POSIX, pas directement dans PowerShell.
 - Prévoir **6 Go de RAM pour Docker** et **15 Go d’espace libre**, davantage pour les documents et sauvegardes. Euro-Office seul demande au moins 4 Go de RAM ; sa première initialisation peut prendre plusieurs minutes.
-- Accès aux sources du dépôt, à GitHub pour SQLCipher, aux dépôts Debian, à Docker Hub, GHCR et npm pendant la construction. Node.js est fourni par l’image.
+- Accès aux sources du dépôt, à GitHub pour SQLCipher, aux dépôts Debian et Ubuntu, à Docker Hub, GHCR et npm pendant la construction. Compose construit localement Peritumia et Euro-Office. Node.js est fourni par l’image finale de Peritumia. npm reste dans l’étape de compilation. Consultez le [guide des images](security/images.md) pour appliquer les correctifs sans réutiliser le cache.
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
-## Passage à la bêta 7
+## Passage à la bêta 8
 
-Lisez la [procédure de mise à jour](beta7.md) avant de démarrer ces sources sur une installation existante. En mode serveur, les appareils doivent prendre en charge WebAuthn et les comptes ont besoin d’un domaine HTTPS stable. Les sessions en cours sont interrompues au redémarrage. La mise à jour des empreintes de mots de passe est progressive. Pour revenir à la version précédente, restaurez une copie antérieure compatible et réexaminez les révocations.
+Lisez la [procédure de mise à jour](beta8.md) avant de démarrer ces sources sur une installation existante. Prévoyez le temps de reconstruire les images de Peritumia et d’Euro-Office. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
 
 ## Première installation
 
@@ -222,10 +223,11 @@ Pour une installation déjà chiffrée issue d’un clonage Git, lisez les notes
 ./scripts/peritumia.sh check-backup /chemin/prive/avant-mise-a-jour /support/kit.recovery.key
 ```
 
-Après vérification, retirez le kit puis mettez les sources à jour.
+Après un essai de restauration, retirez le kit puis mettez les sources à jour. Pour reconstruire les images sans cache avec la configuration par défaut, utilisez les commandes suivantes.
 
 ```sh
 git pull --ff-only
+docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache app editor
 ./scripts/peritumia.sh up
 ```
 

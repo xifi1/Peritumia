@@ -1,0 +1,209 @@
+// Offline by default. Only --refresh contacts GitHub and GHCR (OCI metadata
+// and provenance, never image layers). Run from the repository root.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+
+const read = (file) => readFileSync(file, "utf8").replaceAll("\r\n", "\n");
+const office = "ghcr.io/euro-office/documentserver";
+const upstream = "https://github.com/Euro-Office/DocumentServer";
+const digest = /^sha256:[a-f0-9]{64}$/;
+const ledger = "third-party/euro-office-source.json";
+const notices = "THIRD_PARTY_NOTICES.md";
+const refreshHint =
+  "Exécuter node scripts/image-sources.mjs --refresh et vérifier le diff.";
+
+// Compose uses local derivatives. Their upstream references live only in
+// the corresponding Dockerfiles so Dependabot can refresh each pin once.
+function reference(service, pattern) {
+  const file = "deploy/images/" + service + "/Dockerfile";
+  const stages = read(file)
+    .split("\n")
+    .filter((line) => /^\s*FROM\s/i.test(line));
+  const caddy = service === "caddy";
+  assert.equal(stages.length, caddy ? 3 : 1, file);
+  if (caddy) {
+    assert.match(
+      stages[1],
+      /^FROM golang:1\.\d+\.\d+-alpine\d+\.\d+@sha256:[a-f0-9]{64} AS build$/,
+    );
+    assert.equal(stages[2], "FROM upstream AS runtime");
+  }
+  const match = /^FROM ([^@\s]+)@(sha256:[a-f0-9]{64})( AS upstream)?$/.exec(
+    stages[0],
+  );
+  assert.ok(
+    match,
+    file + " doit épingler une image par son empreinte SHA-256.",
+  );
+  assert.match(match[1], pattern);
+  assert.equal(Boolean(match[3]), caddy);
+  return match[1] + "@" + match[2];
+}
+
+export function serviceImages() {
+  return {
+    caddy: reference("caddy", /^caddy:2\.\d+\.\d+-alpine$/),
+    clamav: reference("clamav", /^clamav\/clamav:1\.\d+\.\d+-debian$/),
+    "euro-office": reference(
+      "euro-office",
+      /^ghcr\.io\/euro-office\/documentserver:v9\.\d+\.\d+$/,
+    ),
+  };
+}
+
+async function json(url, headers = {}, expected) {
+  const res = await fetch(url, { headers, signal: AbortSignal.timeout(30000) });
+  if (!res.ok) throw new Error(new URL(url).hostname + " HTTP " + res.status);
+  const bytes = await res.bytes();
+  if (expected)
+    assert.equal(
+      "sha256:" + createHash("sha256").update(bytes).digest("hex"),
+      expected,
+    );
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+
+async function provenance(ref) {
+  const [tag, indexDigest] = ref.slice(office.length + 1).split("@");
+  const { token } = await json(
+    "https://ghcr.io/token?service=ghcr.io&scope=repository:euro-office/documentserver:pull",
+  );
+  const headers = {
+    Authorization: "Bearer " + token,
+    Accept:
+      "application/vnd.oci.image.index.v1+json, application/vnd.oci.image.manifest.v1+json",
+  };
+  const get = (kind, hash, id = hash) => {
+    assert.match(hash, digest);
+    return json(
+      "https://ghcr.io/v2/euro-office/documentserver/" + kind + "/" + id,
+      headers,
+      hash,
+    );
+  };
+  const { manifests } = await get("manifests", indexDigest, tag);
+  const api = "https://api.github.com/repos/Euro-Office/DocumentServer/";
+  const { sha } = await json(api + "commits/" + tag);
+  assert.match(sha, /^[a-f0-9]{40}$/);
+  const { tree, truncated } = await json(api + "git/trees/" + sha);
+  assert.equal(truncated, false);
+  const submodules = tree
+    .filter((entry) => entry.type === "commit")
+    .map(({ path, sha: commit }) => ({ path, commit }));
+  assert.ok(submodules.length);
+  const platformAttestations = {};
+  for (const arch of ["amd64", "arm64"]) {
+    const image = manifests.find(
+      (m) => m.platform.os === "linux" && m.platform.architecture === arch,
+    );
+    assert.match(image.digest, digest);
+    const manifest = manifests.find(
+      (m) =>
+        m.annotations?.["vnd.docker.reference.type"] ===
+          "attestation-manifest" &&
+        m.annotations["vnd.docker.reference.digest"] === image.digest,
+    );
+    const { layers } = await get("manifests", manifest.digest);
+    const slsa = "https://slsa.dev/provenance/v1";
+    const layer = layers.find(
+      (l) => l.annotations?.["in-toto.io/predicate-type"] === slsa,
+    );
+    const proof = await get("blobs", layer.digest);
+    assert.equal(proof.predicateType, slsa);
+    assert.ok(
+      proof.subject.some((s) => "sha256:" + s.digest.sha256 === image.digest),
+    );
+    const args =
+      proof.predicate.buildDefinition.externalParameters.request.args;
+    const recorded = args["build-arg:BUILD_COMMITS"].trim().split(/\s+/);
+    assert.deepEqual(
+      recorded.sort(),
+      [
+        "DocumentServer=" + sha,
+        ...submodules.map((m) => m.path + "=" + m.commit),
+      ].sort(),
+    );
+    platformAttestations[arch] = manifest.digest;
+  }
+  const source = upstream + "/tree/" + sha;
+  return {
+    reviewedAt: new Date().toISOString().slice(0, 10),
+    image: office,
+    tag,
+    indexDigest,
+    upstreamProvenanceRevision: sha,
+    source,
+    buildInstructions: source + "/build",
+    platformAttestations,
+    submodules,
+    limitation:
+      "Upstream OCI provenance inspected; binary not independently rebuilt or compared.",
+  };
+}
+
+function check(images, record, text) {
+  assert.equal(
+    record.image + ":" + record.tag + "@" + record.indexDigest,
+    images["euro-office"],
+    refreshHint,
+  );
+  assert.match(record.upstreamProvenanceRevision, /^[a-f0-9]{40}$/);
+  assert.equal(
+    record.source,
+    upstream + "/tree/" + record.upstreamProvenanceRevision,
+  );
+  assert.equal(record.buildInstructions, record.source + "/build");
+  for (const arch of ["amd64", "arm64"])
+    assert.match(record.platformAttestations[arch], digest);
+  assert.notEqual(
+    record.platformAttestations.amd64,
+    record.platformAttestations.arm64,
+  );
+  const names = new Set(record.submodules.map((m) => m.path));
+  assert.equal(names.size, record.submodules.length);
+  assert.ok(names.has("server") && names.has("core"));
+  for (const m of record.submodules) assert.match(m.commit, /^[a-f0-9]{40}$/);
+  const caddy = images.caddy.slice("caddy:".length).split("-")[0];
+  for (const needle of [
+    images["euro-office"],
+    record.upstreamProvenanceRevision,
+    "Caddy " + caddy,
+    "caddyserver/caddy/tree/v" + caddy + ")",
+    "caddyserver/caddy/blob/v" + caddy + "/LICENSE",
+  ])
+    assert.ok(text.includes(needle), refreshHint);
+}
+
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  const images = serviceImages();
+  const record = JSON.parse(read(ledger));
+  const text = read(notices);
+  if (process.argv[2] === "--refresh") {
+    const next = await provenance(images["euro-office"]);
+    const caddy = images.caddy.slice("caddy:".length).split("-")[0];
+    const updated = text
+      .replace(
+        /ghcr\.io\/euro-office\/documentserver(?::v[\d.]+)?@sha256:[a-f0-9]{64}/,
+        images["euro-office"],
+      )
+      .replaceAll(
+        record.upstreamProvenanceRevision,
+        next.upstreamProvenanceRevision,
+      )
+      .replace(
+        /(Caddy |caddyserver\/caddy\/(?:tree|blob)\/v)\d+\.\d+\.\d+/g,
+        "$1" + caddy,
+      );
+    check(images, next, updated);
+    writeFileSync(ledger, JSON.stringify(next, null, 2) + "\n");
+    writeFileSync(notices, updated);
+  } else {
+    assert.equal(process.argv.length, 2);
+    check(images, record, text);
+  }
+}

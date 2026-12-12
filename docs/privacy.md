@@ -16,7 +16,7 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 
 ## Installation personnelle ou cabinet
 
-**Version installée.** La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette version. Cette page décrit les sources de la **bêta 7**. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
+**Version installée.** La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette version. Cette page décrit les sources de la **bêta 8**. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
 
 | Données | Destination et usage | Conservation et limites |
 | --- | --- | --- |

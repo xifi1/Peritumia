@@ -22,7 +22,7 @@ Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les a
 
 ## Sécurité et récupération
 
-Dans les sources de la bêta 7, ouvrez le [centre de sécurité](security/centre.md) pour gérer les sessions, restreindre les fournisseurs IA, suivre les alertes et préparer une reprise. La page **Compte & équipe** reste accessible aux membres qui ne gèrent pas le cabinet.
+Dans les sources de la bêta 8, ouvrez le [centre de sécurité](security/centre.md) pour gérer les sessions, restreindre les fournisseurs IA, suivre les alertes et préparer une reprise. La page **Compte & équipe** reste accessible aux membres qui ne gèrent pas le cabinet.
 
 La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) conserve la base et ses sauvegardes en clair. Pour migrer, conservez ensemble la base historique et son fichier `credentials.key` dans un emplacement chiffré. Suivez le [guide de migration et de récupération](security/chiffrement.md) avant de démarrer la **bêta 6**.
 
@@ -36,7 +36,7 @@ Les archives chiffrées contiennent la base et son enveloppe de récupération. 
 
 ## Euro-Office
 
-`npm run office:setup` crée une configuration privée dans `.data/euro-office.json`, génère un secret JWT aléatoire et démarre l’image officielle, épinglée par empreinte dans `compose.euro-office.yaml`. L’éditeur écoute sur **http://127.0.0.1:8085**. Son premier démarrage peut prendre quelques minutes : `curl http://127.0.0.1:8085/healthcheck` doit répondre `true`.
+`npm run office:setup` crée une configuration privée dans `.data/euro-office.json`, génère un secret JWT aléatoire et démarre une [image construite localement](../deploy/images/euro-office/Dockerfile) à partir de l’image officielle épinglée, avec les mises à jour de sécurité du système. L’éditeur écoute sur **http://127.0.0.1:8085**. Son premier démarrage peut prendre quelques minutes : `curl http://127.0.0.1:8085/healthcheck` doit répondre `true`.
 
 Avec l’installation Docker Compose complète, ces adresses sont configurées automatiquement. Les indications suivantes concernent uniquement le développement avec Node sur l’hôte. Sur la machine de développement initiale, Docker utilise Colima. L’adresse de rappel est `http://host.lima.internal:3001`. Avec Docker Desktop, adapter `callbackBase` dans la configuration privée à `http://host.docker.internal:3001`. `url` doit être accessible au navigateur ET au serveur Peritumia. Redémarrer l’API après modification. Le secret partagé ne doit jamais être exposé dans le client ou versionné.
 

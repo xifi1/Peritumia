@@ -1,0 +1,152 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {
+  checkFilters,
+  eligible,
+  includeClamAV,
+  markdown,
+  summarize,
+} from "./audit-images.mjs";
+
+const now = Date.parse("2026-12-12T12:00:00Z");
+const database = "2026-12-12T06:00:00Z";
+const names = ["runtime", "clamav", "caddy", "euro-office"];
+test("Refus des règles locales qui masqueraient une alerte avant le calcul du seuil", () => {
+  const config = "ignore: []\nexclude: []\nvex-documents: []";
+  checkFilters(config);
+  for (const field of ["ignore", "exclude", "vex-documents"]) {
+    assert.throws(() =>
+      checkFilters(config.replace(field + ": []", field + ":\n  - custom")),
+    );
+  }
+  assert.throws(() => checkFilters(""));
+});
+function report(...pairs) {
+  return {
+    descriptor: {
+      name: "grype",
+      version: "test",
+      db: { status: { valid: true, built: database } },
+      configuration: {
+        "only-fixed": false,
+        "only-notfixed": false,
+        "ignore-wontfix": "",
+        "vex-documents": [],
+        exclude: [],
+      },
+    },
+    matches: pairs.map(([severity, state], i) => ({
+      vulnerability: {
+        id: "CVE-TEST-" + i,
+        severity,
+        fix: { state, versions: state === "fixed" ? ["2.0"] : [] },
+      },
+      artifact: { name: "pkg-" + i, version: "1.0" },
+    })),
+  };
+}
+const clean = () =>
+  Object.fromEntries(names.map((n) => [n, summarize(report(), now)]));
+
+test("Toute image bloque une livraison si un avis élevé ou critique dispose d’un correctif", () => {
+  for (const name of names) {
+    for (const severity of ["High", "Critical"]) {
+      const images = clean();
+      images[name] = summarize(report([severity, "fixed"]), now);
+      assert.equal(eligible(images), false);
+      assert.deepEqual(images[name].blocking, [
+        {
+          id: "CVE-TEST-0",
+          severity,
+          package: "pkg-0",
+          installed: "1.0",
+          fixedIn: ["2.0"],
+        },
+      ]);
+      assert.match(
+        markdown({ images, eligible: false }),
+        /publication bloquée/,
+      );
+    }
+  }
+});
+
+test("Les alertes sans correction, indéterminées ou de gravité inférieure restent dénombrées", () => {
+  const images = clean();
+  images.clamav = summarize(
+    report(
+      ["High", "wont-fix"],
+      ["Critical", "not-fixed"],
+      ["High", "unknown"],
+      ["Unknown", ""],
+      ["Medium", "fixed"],
+      ["Low", "fixed"],
+      ["Negligible", "not-fixed"],
+    ),
+    now,
+  );
+  assert.deepEqual(images.clamav.fixes, {
+    available: 2,
+    unavailable: 3,
+    unknown: 2,
+  });
+  assert.equal(eligible(images), true);
+  assert.ok(
+    markdown({ images, eligible: true }).includes(
+      "| clamav | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 0 |",
+    ),
+  );
+});
+
+test("Un contrôle absent ou utilisant une autre base interdit la livraison", () => {
+  for (const name of names) {
+    const images = clean();
+    images[name].database = "2026-12-11T08:00:00Z";
+    assert.equal(eligible(images), false);
+    delete images[name];
+    assert.equal(eligible(images), false);
+    assert.match(markdown({ images, eligible: false }), /Échec du contrôle/);
+  }
+});
+
+test("Une base non valide, trop ancienne ou des résultats filtrés sont refusés", () => {
+  for (const override of [
+    { "only-fixed": true },
+    { "only-notfixed": true },
+    { "ignore-wontfix": "wont-fix" },
+    { "vex-documents": ["exemption"] },
+    { exclude: ["test"] },
+  ]) {
+    const result = report();
+    Object.assign(result.descriptor.configuration, override);
+    assert.throws(() => summarize(result, now));
+  }
+  assert.throws(() => summarize(report(), now + 48 * 3600_000));
+  assert.throws(() => summarize(report(), now - 24 * 3600_000));
+  const result = report();
+  result.descriptor.db.status.valid = false;
+  assert.throws(() => summarize(result, now));
+  assert.throws(() => summarize(report(["High", "invalid"]), now));
+  assert.throws(() => summarize(report(["Urgent", "fixed"]), now));
+  assert.throws(() => summarize({ ...report(), matches: null }, now));
+});
+
+test("La version réelle de ClamAV complète le SPDX et doit correspondre à l’image épinglée", () => {
+  const sbom = {
+    packages: [],
+    relationships: [
+      { relationshipType: "DESCRIBES", relatedSpdxElement: "root" },
+    ],
+  };
+  const reference = "clamav/clamav:1.5.5-debian@sha256:" + "a".repeat(64);
+  assert.throws(() => includeClamAV(sbom, reference, "ClamAV 1.5.4"));
+  assert.throws(() => includeClamAV(sbom, reference, ""));
+  includeClamAV(sbom, reference, "ClamAV 1.5.5/1234/Date");
+  includeClamAV(sbom, reference, "ClamAV 1.5.5");
+  assert.equal(sbom.packages.length, 1);
+  assert.equal(sbom.packages[0].versionInfo, "1.5.5");
+  assert.equal(
+    sbom.relationships[1].relatedSpdxElement,
+    sbom.packages[0].SPDXID,
+  );
+});

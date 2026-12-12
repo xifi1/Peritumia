@@ -267,7 +267,7 @@ fi
 case "$ACTION" in
   check)
     server_mode || die "Cette vérification concerne le mode serveur."
-    dc build app
+    dc build app proxy
     dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts
     dc run --rm --no-deps -T proxy caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
     ;;
@@ -279,7 +279,11 @@ case "$ACTION" in
       done
       [ "$(value APP_DOMAIN)" != "$(value OFFICE_DOMAIN)" ] || die "Les domaines doivent être distincts."
     fi
-    dc build app
+    if server_mode; then
+      dc build app editor scanner-updates proxy
+    else
+      dc build app editor
+    fi
     if server_mode; then dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts; fi
     MODE=$(maintenance state)
     case "$MODE" in

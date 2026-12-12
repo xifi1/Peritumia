@@ -33,7 +33,9 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y tcl libssl-dev
       - run: npm ci --ignore-scripts
       - run: npm run licenses:check
-      - run: node --test scripts/backup-cabinet.test.mjs
+      - run: node --test scripts/*.test.mjs
+      - run: node scripts/image-sources.mjs
+      - run: node scripts/validate-vex.mjs
       - run: npm audit --audit-level=high
       - run: npm run build
       - run: npm test
@@ -84,7 +86,7 @@ jobs:
           export EURO_OFFICE_JWT_SECRET
           echo "::add-mask::$EURO_OFFICE_JWT_SECRET"
           trap 'docker compose down --volumes' EXIT
-          docker compose up --detach --wait --wait-timeout 360 editor
+          docker compose up --build --detach --wait --wait-timeout 360 editor
           test "$(curl --fail --silent --show-error --max-time 10 "$EURO_OFFICE_URL/healthcheck")" = true
           # Euro-Office calls the test API on the runner through its bridge gateway.
           gateway="$(docker network inspect "${COMPOSE_PROJECT_NAME}_default" --format '{{(index .IPAM.Config 0).Gateway}}')"
@@ -145,28 +147,16 @@ jobs:
       - run: npm run test:docker
         id: installation
       - run: npm run test:server
-      - name: Inventory the tested runtime, including native dependencies
-        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        id: https
+      - name: Check tested images and prepare eligible releases
+        id: audit
+        uses: ./.github/actions/image-audit
         with:
           image: ${{ steps.installation.outputs.image }}
-          format: spdx-json
-          output-file: runtime.spdx.json
-          upload-artifact: false
-          upload-release-assets: false
-      - name: Include SQLCipher, verify the inventory and prepare release evidence
-        env:
-          IMAGE: ${{ steps.installation.outputs.image }}
-          GIT_NO_LAZY_FETCH: "1"
-        run: node scripts/release-evidence.mjs "$IMAGE" runtime.spdx.json evidence
-      - name: Check the runtime inventory for critical vulnerabilities with fixes
-        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
-        with:
-          sbom: evidence/runtime.spdx.json
-          severity-cutoff: critical
-          only-fixed: true
-          fail-build: true
-          output-format: table
+          project: ${{ steps.https.outputs.project }}
+          package: "true"
       - name: Retain the tested source package and inventory
+        if: steps.audit.outputs.eligible == 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: peritumia-release

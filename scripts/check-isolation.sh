@@ -12,6 +12,8 @@ for profile in compose.yaml compose.server.yaml; do
   render --env-file .env.server.example -f "$profile" --profile maintenance config --format json |
     jq -e '
       .services as $s |
+      ($s.editor.build.context | endswith("/deploy/images/euro-office")) and
+      $s.editor.pull_policy == "never" and
       all([$s.documents,$s.maintenance][];
           .network_mode == "none" and .read_only and .cap_drop == ["ALL"] and
           (.security_opt | index("no-new-privileges:true")) and
@@ -34,7 +36,10 @@ for profile in compose.yaml compose.server.yaml; do
          all([$s.scanner,$s["scanner-updates"]][]; (.healthcheck.test | length > 0) and (.healthcheck.disable != true)) and
          ($s.scanner.volumes | any(.source == "scanner-data" and .read_only)) and
          ([$s|to_entries[] | select(.value.ports) | .key] == ["proxy"]) and
-         all([$s.editor.image,$s.proxy.image,$s.scanner.image][];test("@sha256:[a-f0-9]{64}$"))
+         ($s.scanner.image == $s["scanner-updates"].image) and
+         ($s["scanner-updates"].build.context | endswith("/deploy/images/clamav")) and
+         ($s.proxy.build.context | endswith("/deploy/images/caddy")) and
+         all([$s.proxy,$s.scanner,$s["scanner-updates"]][]; .pull_policy == "never")
        else true end)' > /dev/null
 done
 export PERITUMIA_SYSLOG_HOST=collector.example:6514 PERITUMIA_SYSLOG_CA=/demo/ca.crt PERITUMIA_SYSLOG_CERT=/demo/cert.crt PERITUMIA_SYSLOG_KEY=/demo/key.key PERITUMIA_MASTER_FILE=/demo/master

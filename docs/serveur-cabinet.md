@@ -2,11 +2,12 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Ce guide concerne la **bêta 7**. Depuis la bêta 6, conservez vos volumes, le nom DNS de l’application et le kit existant. Avant de mettre à jour, sauvegardez et vérifiez la restauration, prévenez tous les membres du passage obligatoire aux clés d’accès et préparez un second authentificateur. Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
+Ce guide concerne la [bêta 8](beta8.md). Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Avant la mise à jour, sauvegardez et testez la restauration. Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 
 - Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2 récent. Pour dimensionner un premier essai avec l’antivirus, nous conseillons 10 Go de RAM et 20 Go libres. Mesurez la charge réelle des imports et de l’éditeur. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
+- Pendant la construction des [quatre images](security/images.md), autoriser les registres Docker Hub et GHCR, les dépôts Debian, Ubuntu et Alpine, GitHub, npm ainsi que `proxy.golang.org` et `sum.golang.org` pour la compilation du proxy. Cette opération peut prendre plusieurs minutes.
 - Des volumes sur disque chiffré, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
 - Deux noms DNS distincts, par exemple `juridique.votre-cabinet.fr` et `office.votre-cabinet.fr`, avec des enregistrements A et, si utilisé, AAAA pointant vers le serveur. Ne publiez pas d’AAAA vers une machine inaccessible.
 - Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie. Express et Euro-Office restent sur le réseau interne.
@@ -128,11 +129,12 @@ Le script arrête le proxy, Euro-Office et l’application, vérifie la base pui
 - Conservez séparément et sous protection **`.env.server`**, les réglages DNS, le secret Euro-Office et les identifiants SMTP. Ces éléments, les volumes Caddy et Euro-Office, la clé de démarrage et le kit privé sont exclus de la sauvegarde. Consultez le [périmètre détaillé](installation.md#stockage-et-sauvegarde).
 - Vérifiez régulièrement la restauration sur une destination isolée. Testez aussi la délivrance d’une invitation fictive vers une boîte que vous contrôlez. Évitez les envois réels et les tâches de veille externes sur une copie de travail.
 
-Pour mettre à jour un déploiement Git, commencez par une sauvegarde vérifiée. Après lecture des notes de version, exécutez les commandes suivantes.
+Pour mettre à jour un déploiement Git, commencez par une sauvegarde vérifiée. Les commandes suivantes reconstruisent les quatre images sans cache avec la configuration par défaut. Adaptez le chemin de `.env.server` et conservez les éventuels fichiers Compose supplémentaires pour les secrets et les journaux.
 
 ```sh
 ./scripts/peritumia-server.sh stop
 git pull --ff-only
+docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache app editor scanner-updates proxy
 ./scripts/peritumia-server.sh check
 ./scripts/peritumia-server.sh up
 ./scripts/peritumia-server.sh status

@@ -32,4 +32,8 @@ Les notices générées au build regroupent la licence du projet et celles des p
 
 `npm run licenses:check` contrôle le choix de licence dans `package.json` et le verrou, la déclaration `NOTICE`, le texte AGPL intégral, l’inventaire tiers et l’empreinte du bootstrap Office non modifié. Ces contrôles préviennent les dérives de fichiers ; ils ne certifient pas la conformité de chaque mode de distribution ou intégration.
 
-Références : [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html), notamment articles 1, 4 à 7 et 13 ; [identifiant SPDX AGPL-3.0-only](https://spdx.org/licenses/AGPL-3.0-only.html) ; [version Euro-Office épinglée](https://github.com/Euro-Office/DocumentServer/tree/4ba0c0f202ae484eb202f24c59ddf5f4a7004161).
+Le contrôle hors ligne `node scripts/image-sources.mjs` compare les références des images fournisseurs dans les trois Dockerfile de services, les notices et la [provenance Euro-Office](../../third-party/euro-office-source.json). Il fait aussi partie de `npm test`.
+
+Lors d’une proposition de mise à jour de Caddy ou d’Euro-Office par Dependabot, lancer `node scripts/image-sources.mjs --refresh` depuis la racine du dépôt. Le script interroge GitHub et son registre public. Il compare les empreintes des métadonnées OCI et les révisions déclarées pour les deux architectures avec le commit et les sous-modules de la version Euro-Office. Vérifier le diff des notices et du fichier de provenance avant de les inclure dans la proposition. Ce rapprochement ne remplace ni une vérification de signature de l’éditeur ni une recompilation indépendante.
+
+Consulter également les articles 1, 4 à 7 et 13 de l’[AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html) et l’[identifiant SPDX AGPL-3.0-only](https://spdx.org/licenses/AGPL-3.0-only.html).

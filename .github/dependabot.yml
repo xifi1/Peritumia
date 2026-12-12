@@ -1,13 +1,19 @@
 version: 2
 updates:
+  # Update tagged SHA-256 pins by PR, including rebuilds of the same tag.
+  # Keep major upgrades separate from routine security refreshes.
   - package-ecosystem: docker
-    directory: /
+    directories:
+      - /
+      - /deploy/images/caddy
+      - /deploy/images/clamav
+      - /deploy/images/euro-office
     schedule:
-      interval: weekly
-  - package-ecosystem: docker-compose
-    directory: /
-    schedule:
-      interval: weekly
+      interval: daily
+    open-pull-requests-limit: 6
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: npm
     directory: /
     schedule:
