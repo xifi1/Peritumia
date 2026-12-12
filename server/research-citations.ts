@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { createHash } from "node:crypto";
@@ -25,8 +26,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS research_citation_checks(
  version_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
  ref TEXT NOT NULL, seq INTEGER NOT NULL, data TEXT NOT NULL, PRIMARY KEY(version_id,ref,seq)
 )`);
-const fail = (msg: string, status = 409) =>
-  Object.assign(new Error(msg), { status });
+const fail = (msg: string, status = 409) => new PublicError(msg, status);
 function entries(did: string, vid: string) {
   const version = getDraftVersion(z.uuid().parse(did), z.uuid().parse(vid));
   if (!version) throw fail("Version introuvable.", 404);

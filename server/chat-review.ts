@@ -1,3 +1,6 @@
+import { PublicError } from "./public-error";
+import { requireAiEnabled } from "./security-log";
+import { riskMessage, sensitiveValues } from "../shared/sensitive";
 import { aiPolicy } from "./matter-policy";
 import { judilibreRevision } from "./judilibre";
 import {
@@ -36,7 +39,7 @@ const uuid = z.uuid();
 const matterId = z.union([uuid, z.literal("")]);
 const providers = z.enum(providerIds);
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const messageSchema = z.object({
   role: z.enum(["user", "assistant"]),
   content: z.string().max(100000),
@@ -84,6 +87,7 @@ const reviewSchema = z.object({
     )
     .max(100),
   research: z.boolean(),
+  sensitiveConfirmed: z.boolean().optional(),
 });
 
 export function authorizeChat(b: z.infer<typeof chatSchema>) {
@@ -118,6 +122,10 @@ export function authorizeChat(b: z.infer<typeof chatSchema>) {
 export function prepareChat(input: unknown) {
   const b = chatSchema.parse(input);
   const audience = authorizeChat(b);
+  const securityRevision = requireAiEnabled(
+    currentAccess().workspaceId,
+    b.provider,
+  );
   const selectedLegi = [...new Set(b.legiIds)].map((id) =>
     requireLegi().article(id),
   );
@@ -249,6 +257,7 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
     .update(
       JSON.stringify([
         workspaceId,
+        securityRevision,
         userId,
         sessionId,
         b,
@@ -271,6 +280,7 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
   };
   return {
     b,
+    securityRevision,
     policy,
     stored,
     workflow,
@@ -322,7 +332,10 @@ export function reviewChat(preview: ChatPreview, input?: unknown) {
       throw fail("Le nom du client doit être masqué avant l’envoi.", 403);
   }
   if (!blocks.at(-1)?.text.trim()) throw fail("Précisez la demande à envoyer.");
-  const research = allowsResearch(preview.hasTools, review);
+  const findings = sensitiveValues(blocks);
+  const warning = riskMessage(findings, review.sensitiveConfirmed);
+  if (warning) throw fail(warning, 403);
+  const research = !findings.length && allowsResearch(preview.hasTools, review);
   const { system, history } = providerContent(blocks, research);
   return { review, blocks, system, history, research };
 }

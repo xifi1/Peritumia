@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
@@ -60,7 +61,7 @@ const input = z.object({
 });
 
 const fail = (message: string, status: number) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 function requireMatter(id: string, write = false) {
   currentAccess(write);
   if (!get("matters", id)) throw fail("Dossier introuvable.", 404);

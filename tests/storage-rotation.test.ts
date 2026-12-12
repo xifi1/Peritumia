@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import {
+  copyFileSync,
   existsSync,
   mkdirSync,
   mkdtempSync,
@@ -9,6 +10,7 @@ import {
   readFileSync,
   rmSync,
   statSync,
+  symlinkSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
@@ -154,6 +156,203 @@ test("L’initialisation refuse les clés de démarrage dans le répertoire des 
       ["provided.key"],
     );
   }
+});
+
+test("En cabinet, aucun nouveau mode automatique ne crée de clé locale, même par le canal de maintenance", (t) => {
+  const { root, data, kit, cli, masterKeys } = installation(t);
+  const server = { DEPLOYMENT_MODE: "server" };
+  for (const action of [
+    "init",
+    "migrate",
+    "restore",
+    "recover",
+    "change-mode",
+  ]) {
+    assert.throws(() => cli(server, action), /--manual ou --automatic/);
+    for (const options of [[], ["--pipe"]]) {
+      assert.throws(
+        () => cli(server, action, "--automatic", ...options),
+        /PERITUMIA_MASTER_FILE/,
+      );
+    }
+  }
+  const external = join(root, "master.key");
+  const alias = join(root, "source");
+  symlinkSync(process.cwd(), alias, "dir");
+  for (const file of [
+    "relative.key",
+    join(alias, "server", "fiction.key"),
+    join(data, "inside.key"),
+  ]) {
+    assert.throws(
+      () =>
+        cli({ ...server, PERITUMIA_MASTER_FILE: file }, "init", "--automatic"),
+      /chemin absolu|hors du projet|répertoire des données/,
+    );
+  }
+  writeFileSync(external, randomBytes(31), { mode: 0o400 });
+  assert.throws(
+    () =>
+      cli(
+        { ...server, PERITUMIA_MASTER_FILE: external },
+        "init",
+        "--automatic",
+      ),
+    /32 octets/,
+  );
+  assert.throws(
+    () =>
+      cli(
+        { ...server, PERITUMIA_RECOVERY_FILE: join(alias, "fiction.key") },
+        "init",
+        "--manual",
+      ),
+    /hors du projet/,
+  );
+  assert.deepEqual(masterKeys(), []);
+  assert.equal(existsSync(kit), false);
+  assert.deepEqual(readdirSync(data), []);
+});
+
+test("Un cabinet bêta 6 peut sauvegarder, passer en manuel puis fournir sa clé externe et restaurer", (t) => {
+  const { root, kit, cli, masterKeys, ring } = installation(t);
+  const server = { DEPLOYMENT_MODE: "server" };
+  cli({}, "init");
+  const local = ring();
+  cli(server, "init");
+  cli(server, "verify");
+  const archive = join(root, "archive");
+  cli(server, "backup", archive);
+  assert.deepEqual(masterKeys(), [local.salt + ".key"]);
+
+  const manual = { ...server, PERITUMIA_PASSPHRASE_FILE: join(root, "phrase") };
+  writeFileSync(
+    manual.PERITUMIA_PASSPHRASE_FILE,
+    randomBytes(32).toString("base64"),
+    { mode: 0o600 },
+  );
+  cli(manual, "change-mode", "--manual");
+  assert.deepEqual(masterKeys(), []);
+  assert.throws(
+    () => cli(manual, "change-mode", "--automatic"),
+    /PERITUMIA_MASTER_FILE/,
+  );
+  assert.equal(ring().mode, "manual");
+  const external = {
+    ...server,
+    PERITUMIA_MASTER_FILE: join(root, "external.key"),
+  };
+  writeFileSync(external.PERITUMIA_MASTER_FILE, randomBytes(32), {
+    mode: 0o400,
+  });
+  cli({ ...manual, ...external }, "change-mode", "--automatic");
+  cli(external, "verify");
+  assert.equal(ring().recipient.id, local.recipient.id);
+  assert.deepEqual(masterKeys(), []);
+  const target = { ...server, DATA_DIR: join(root, "restored") };
+  cli(target, "check-backup", archive, kit);
+  assert.throws(
+    () => cli(target, "restore", archive, kit, "--automatic"),
+    /PERITUMIA_MASTER_FILE/,
+  );
+  assert.equal(cli(target, "state"), "new");
+  cli({ ...target, ...external }, "restore", archive, kit, "--automatic");
+  cli({ ...target, ...external }, "verify");
+  assert.deepEqual(masterKeys(), []);
+});
+
+test("La maintenance isolée initialise depuis le kit transmis par le lanceur et le secret monté", (t) => {
+  const { root, data, kit, keys, cli, masterKeys } = installation(t);
+  const dir = join(root, "run", "secrets");
+  mkdirSync(dir, { recursive: true });
+  const external = {
+    DEPLOYMENT_MODE: "server",
+    PERITUMIA_MASTER_FILE: join(dir, "peritumia-master"),
+  };
+  writeFileSync(external.PERITUMIA_MASTER_FILE, randomBytes(32), {
+    mode: 0o400,
+  });
+  const recovery = cli({}, "keygen", "--output-pipe");
+  const result = execFileSync(
+    process.execPath,
+    ["scripts/data-maintenance.mjs", "init", "--pipe", "--automatic"],
+    {
+      env: {
+        ...external,
+        HOME: root,
+        DATA_DIR: data,
+        NODE_ENV: "production",
+        DOTENV_CONFIG_PATH: join(root, "no.env"),
+        PERITUMIA_KEY_DIR: keys,
+      },
+      input: "\n" + Buffer.from(recovery).toString("base64") + "\n",
+      stdio: "pipe",
+      encoding: "utf8",
+      timeout: 20000,
+    },
+  );
+  assert.equal(result.includes(JSON.parse(recovery).privateKey), false);
+  assert.equal(existsSync(kit), false);
+  cli(external, "verify");
+  assert.deepEqual(masterKeys(), []);
+});
+
+test("Le lanceur vérifie le secret de l’hôte avant la construction Docker et transmet le profil serveur", (t) => {
+  const { root } = installation(t);
+  const project = join(root, "project");
+  const scripts = join(project, "scripts");
+  mkdirSync(scripts, { recursive: true });
+  for (const name of ["peritumia.sh", "peritumia-server.sh"])
+    copyFileSync(join("scripts", name), join(scripts, name));
+  writeFileSync(join(project, ".env.server"), "DEPLOYMENT_MODE=server\n");
+  const log = join(root, "calls");
+  writeFileSync(
+    join(root, "docker"),
+    `#!/bin/sh
+printf '%s\\n' "$*" >> "$HOME/calls"
+case "$*" in *" maintenance state") echo automatic ;; esac
+`,
+    { mode: 0o700 },
+  );
+  writeFileSync(join(root, "logger"), "#!/bin/sh\nexit 0\n", { mode: 0o700 });
+  const launch = (
+    master: string,
+    command: string,
+    env: NodeJS.ProcessEnv = {},
+  ) =>
+    execFileSync("/bin/sh", [join(scripts, "peritumia-server.sh"), command], {
+      env: {
+        HOME: root,
+        PATH: root + ":/bin:/usr/bin",
+        PERITUMIA_MASTER_FILE: master,
+        ...env,
+      },
+      stdio: "pipe",
+    });
+  const alias = join(root, "alias");
+  symlinkSync(project, alias, "dir");
+  writeFileSync(join(project, "internal.key"), randomBytes(32), {
+    mode: 0o600,
+  });
+  assert.throws(
+    () => launch(join(alias, "internal.key"), "check"),
+    /hors du projet/,
+  );
+  for (const name of ["PERITUMIA_PASSPHRASE_FILE", "PERITUMIA_RECOVERY_FILE"])
+    assert.throws(
+      () => launch("", "check", { [name]: join(alias, "internal.key") }),
+      /hors du projet/,
+    );
+  assert.doesNotMatch(readFileSync(log, "utf8"), /build| run /);
+  const file = join(root, "external.key");
+  writeFileSync(file, randomBytes(32), { mode: 0o600 });
+  launch(file, "verify");
+  const calls = readFileSync(log, "utf8");
+  assert.match(
+    calls,
+    /compose.secret.yaml.*-e DEPLOYMENT_MODE=server maintenance verify --pipe --automatic/,
+  );
+  assert.equal(calls.includes(file), false);
 });
 
 test("La restauration ne transforme jamais implicitement le démarrage manuel en démarrage automatique", (t) => {

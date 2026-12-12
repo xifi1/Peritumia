@@ -124,6 +124,28 @@ function Rules({
       <fieldset disabled={!view.editable}>
         <legend>Assistance IA</legend>
         <label>
+          <input
+            type="checkbox"
+            checked={!!p.confidential}
+            onChange={(e) =>
+              update(
+                e.target.checked
+                  ? { confidential: true, ai: "none", maskClient: true }
+                  : { confidential: false },
+              )
+            }
+          />{" "}
+          Mode confidentiel renforcé
+        </label>
+        {p.confidential && (
+          <small>
+            Les envois IA externes et les liens de dépôt simples sont interdits.
+            L’activation révoque les liens clients existants. Pour partager,
+            vérifiez l’identité du destinataire puis communiquez le code de
+            l’espace client sur un autre canal.
+          </small>
+        )}
+        <label>
           Connexions autorisées
           <select
             value={p.ai}
@@ -131,7 +153,9 @@ function Rules({
               update({ ai: e.target.value as MatterPolicy["ai"] })
             }
           >
-            <option value="allowed">Fournisseurs sélectionnés</option>
+            {!p.confidential && (
+              <option value="allowed">Fournisseurs sélectionnés</option>
+            )}
             <option value="local">
               Ollama sur le serveur local uniquement
             </option>
@@ -163,6 +187,7 @@ function Rules({
             <input
               type="checkbox"
               checked={p.maskClient}
+              disabled={p.confidential}
               onChange={(e) => update({ maskClient: e.target.checked })}
             />{" "}
             Masquer obligatoirement le nom du client dans les demandes
@@ -175,7 +200,21 @@ function Rules({
             Enregistrez les documents ouverts avant de modifier les règles. Les
             sessions Word du dossier seront fermées.
           </small>
-          <button className="primary" onClick={() => save(p)}>
+          <button
+            className="primary"
+            onClick={() => {
+              if (
+                view.policy.confidential !== p.confidential &&
+                !window.confirm(
+                  p.confidential
+                    ? "Activer le mode confidentiel et révoquer les liens clients existants ?"
+                    : "Retirer la protection renforcée de ce dossier ?",
+                )
+              )
+                return;
+              save(p);
+            }}
+          >
             Enregistrer les règles
           </button>
         </>

@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -29,7 +30,7 @@ CREATE TABLE IF NOT EXISTS active_timers(
  PRIMARY KEY (workspace_id,user_id)
 )`);
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const revision = z.number().int().nonnegative();
 const hourly = z.number().int().min(0).max(999999999);
 const settings = z.object({

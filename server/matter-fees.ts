@@ -1,4 +1,5 @@
-import {requireMatterExport} from "./matter-policy";
+import { PublicError } from "./public-error";
+import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { z } from "zod";
@@ -55,8 +56,7 @@ const update = z.object({
 });
 function requireMatter(id: string) {
   const matter = get<Matter>("matters", id);
-  if (!matter)
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  if (!matter) throw new PublicError("Dossier introuvable.", 404);
   return matter;
 }
 export function feeStatement(id: string): FeeStatement {
@@ -83,11 +83,9 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
       return { ...content, revision };
     }
     if (expected !== revision)
-      throw Object.assign(
-        new Error(
-          "Un autre membre a modifié le relevé. Rechargez-le avant de reprendre la modification.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "Un autre membre a modifié le relevé. Rechargez-le avant de reprendre la modification.",
+        409,
       );
     db.prepare(
       `INSERT INTO matter_fees VALUES (?, ?, ?)

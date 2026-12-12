@@ -13,6 +13,7 @@ L’[inventaire des licences npm](third-party/npm-inventory.json) couvre le verr
 - `lightningcss` et ses variantes : MPL-2.0, outils de développement non modifiés. Une redistribution de ces fichiers doit conserver les conditions MPL et l’accès à leurs sources. Les fichiers Peritumia ne sont pas renommés sous MPL.
 - `busboy@1.6.0`, `streamsearch@1.1.0` et `png-js@2.0.0` : métadonnée absente du verrou, licence MIT confirmée par le fichier LICENSE livré.
 - `duck@0.1.12` : métadonnée « BSD » précisée en BSD-2-Clause après lecture des deux clauses du fichier livré.
+- `@simplewebauthn/browser` et `@simplewebauthn/server` fournissent les contrôles WebAuthn. Le paquet `@zxcvbn-ts/language-common` inclut des données dérivées du corpus de Mark Burnett et de la liste de mots de l’Electronic Frontier Foundation. Son fichier NOTICE.md est reproduit dans les notices de distribution.
 
 Certaines archives npm n’ont pas de fichier autonome : variantes natives d’esbuild/canvas/rolldown, brotli, dfa, fontkit, hash.js, isarray et tr46. Le générateur conserve leurs métadonnées d’attribution et la section de licence du README lorsqu’elle existe ; il ne fabrique pas de notice manquante. Voir les réserves de redistribution dans [la revue de publication](docs/legal/open-source-review.md). Les licences embarquées dans les binaires natifs et les dépendances système ne sont pas déduites de la seule métadonnée npm.
 

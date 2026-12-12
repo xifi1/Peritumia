@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import type { Piece } from "../src/types";
@@ -92,7 +93,7 @@ const command = z.discriminatedUnion("action", [
 ]);
 
 function fail(message: string, status = 400): never {
-  throw Object.assign(new Error(message), { status });
+  throw new PublicError(message, status);
 }
 function requireMatter(matterId: string, write = false) {
   currentAccess(write);

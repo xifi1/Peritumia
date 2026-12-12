@@ -90,7 +90,7 @@ export default function AccountRecovery({
                 type="password"
                 autoComplete="new-password"
                 required
-                minLength={12}
+                minLength={15}
                 maxLength={128}
                 aria-describedby="reset-password-help"
               />
@@ -102,12 +102,13 @@ export default function AccountRecovery({
                 type="password"
                 autoComplete="new-password"
                 required
-                minLength={12}
+                minLength={15}
                 maxLength={128}
               />
             </label>
             <p className="field-help" id="reset-password-help">
-              Au moins 12 caractères. Toutes vos sessions seront fermées.
+              Au moins 15 caractères. Toutes vos sessions seront fermées. Vos
+              clés d’accès restent obligatoires si vous en avez inscrit.
             </p>
           </>
         )}

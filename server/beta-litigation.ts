@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { Document, HeadingLevel, Packer, Paragraph } from "docx";
@@ -103,7 +104,7 @@ betaLitigationApi.post("/:id/citation-lookup", async (req, res) => {
   });
 });
 function fail(message: string, status = 409): never {
-  throw Object.assign(new Error(message), { status });
+  throw new PublicError(message, status);
 }
 function exportMatter(matterId: string) {
   currentAccess();

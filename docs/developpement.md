@@ -8,7 +8,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent à la **bêta 6**. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la **bêta 7**. Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 Utilisez une version à jour de Node.js 24 (24.19 ou plus récente) ou 26 (26.7 ou plus récente). Les essais initiaux ont porté sur Node 24.19.0 et 26.7.0. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
@@ -50,18 +50,32 @@ Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
 
 ## Vérification
 
+Pour les revues de code et les essais de sécurité, consultez la [grille de vérification OWASP Top 10](security/owasp.md).
+
 ```sh
+npm run licenses:check
+npm audit --audit-level=high
 npm run build
 npm test
+node --test scripts/backup-cabinet.test.mjs
+npm run test:site
 # Deux lots avec des bases distinctes, sur les ports 3411 et 5175. Euro-Office doit être prêt.
 npm run test:e2e
 # Installation complète et restauration dans des projets Docker temporaires :
 npm run test:docker
+# Docker Compose et jq sont requis pour vérifier les flux et les montages.
+./scripts/check-isolation.sh
+# Pile HTTPS temporaire avec serveur SMTP de test, WebAuthn virtuel et ClamAV
+npm run test:server
 # Quatre dossiers fictifs, imports et trames Word sans appel IA :
 npm run test:metier
 npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
+
+Pour la [bêta 7](beta7.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
+
+Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 
 Sur les pull requests et les pushs sur `main`, GitHub Actions découvre automatiquement les tests de `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les parcours de l’application tournent en deux groupes sur des bases temporaires, avec Euro-Office et le petit corpus LEGI de test. Pour afficher les parcours d’un groupe, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/2`. Le contrôle du corpus LEGI complet reste optionnel et celui des redirections Vercel nécessite un site déployé.
 

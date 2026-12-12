@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { PDFDocument, PDFName } from "pdf-lib";
 import JSZip from "jszip";
 
@@ -15,14 +16,14 @@ export async function combineHearingPdfs(zipBytes: Buffer) {
       !source.getPageCount() ||
       target.getPageCount() + source.getPageCount() > 1000
     )
-      throw new Error(
+      throw new PublicError(
         "Limite de 1 000 pages par cahier. Choisissez les fichiers séparés.",
       );
     if (
       source.catalog.has(PDFName.of("AcroForm")) ||
       source.catalog.has(PDFName.of("Perms"))
     )
-      throw new Error(
+      throw new PublicError(
         "Un PDF contient un formulaire ou une signature à conserver dans le fichier original.",
       );
     const pages = await target.copyPages(source, source.getPageIndices());
@@ -31,6 +32,8 @@ export async function combineHearingPdfs(zipBytes: Buffer) {
   target.setTitle("Bordereau et pièces communiquées");
   const pdf = await target.save();
   if (pdf.length > 64 * 1024 * 1024)
-    throw new Error("Cahier trop volumineux. Choisissez les fichiers séparés.");
+    throw new PublicError(
+      "Cahier trop volumineux. Choisissez les fichiers séparés.",
+    );
   return Buffer.from(pdf);
 }

@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { z } from "zod";
 import { createHash } from "node:crypto";
 import { db } from "./store";
@@ -53,7 +54,9 @@ export function getTemplateWordFile(id: string): Buffer | undefined {
     )
     .get(...revisionKey(id));
   if (!row)
-    throw new Error("Le fichier Word de cette publication est indisponible.");
+    throw new PublicError(
+      "Le fichier Word de cette publication est indisponible.",
+    );
   return Buffer.from(row.content as Uint8Array);
 }
 
@@ -69,11 +72,11 @@ export async function inspectTemplateUpload(
     /[\x00-\x1f/\\]/.test(name) ||
     name.length > 255
   )
-    throw new Error(
+    throw new PublicError(
       "Choisissez un fichier Word .docx ou .dotx avec un nom valide.",
     );
   if (buffer.length > maxTemplateBytes)
-    throw new Error("Le modèle Word dépasse 10 Mo.");
+    throw new PublicError("Le modèle Word dépasse 10 Mo.");
   const inspected = await inspectUploadedTemplate(buffer, signal);
   signal?.throwIfAborted();
   requireAdmin();
@@ -81,7 +84,7 @@ export async function inspectTemplateUpload(
     inspected.fields.length > 15 ||
     inspected.fields.some((f) => f.length > 180)
   )
-    throw new Error(
+    throw new PublicError(
       "Le fichier Word peut référencer jusqu’à 15 champs de 180 caractères chacun.",
     );
   if (
@@ -89,7 +92,7 @@ export async function inspectTemplateUpload(
       inspected.fields.map((f) => f.normalize("NFC").toLocaleLowerCase("fr")),
     ).size !== inspected.fields.length
   )
-    throw new Error(
+    throw new PublicError(
       "Utilisez la même casse pour chaque occurrence d’un champ dans le fichier Word.",
     );
   return {
@@ -157,25 +160,27 @@ export function publishTemplate(
   const { workspaceId } = requireAdmin();
   const data = schema.parse(input);
   if (upload && data.removeWordFile)
-    throw new Error("Choisissez de remplacer ou de retirer le fichier Word.");
+    throw new PublicError(
+      "Choisissez de remplacer ou de retirer le fichier Word.",
+    );
   if (
     [data.title, ...data.fields.map((field) => field.label)].some((value) =>
       invalidWordCharacter.test(value),
     )
   )
-    throw new Error(
+    throw new PublicError(
       "Un titre ou un libellé du modèle contient un caractère incompatible avec Word.",
     );
   const base = data.baseId === null ? undefined : findWorkflow(data.baseId);
   if (data.baseId !== null && base?.kind !== "draft")
-    throw new Error("Choisissez une trame de rédaction existante.");
+    throw new PublicError("Choisissez une trame de rédaction existante.");
   if (
     new Set(data.fields.map((f) => f.id)).size !== data.fields.length ||
     new Set(
       data.fields.map((f) => f.label.normalize("NFC").toLocaleLowerCase("fr")),
     ).size !== data.fields.length
   )
-    throw new Error(
+    throw new PublicError(
       "Donnez à chaque champ un libellé et un identifiant distincts.",
     );
   for (const [index, section] of data.sections.entries()) {
@@ -184,15 +189,15 @@ export function publishTemplate(
         section.title + section.instruction + (section.body ?? ""),
       )
     )
-      throw new Error(
+      throw new PublicError(
         `Rubrique ${index + 1} : le texte contient un caractère incompatible avec Word.`,
       );
     if (!section.body && !section.instruction)
-      throw new Error(
+      throw new PublicError(
         `Rubrique ${index + 1} : indiquez une consigne ou un texte type.`,
       );
     const error = workflowSectionError(section, data.fields);
-    if (error) throw new Error(`Rubrique ${index + 1} : ${error}`);
+    if (error) throw new PublicError(`Rubrique ${index + 1} : ${error}`);
   }
   db.exec("BEGIN IMMEDIATE");
   try {
@@ -205,15 +210,13 @@ export function publishTemplate(
         previous.baseId !== data.baseId ||
         previous.family !== data.family)
     )
-      throw Object.assign(new Error("Modèle introuvable dans cet espace."), {
-        status: 404,
-      });
+      throw new PublicError("Modèle introuvable dans cet espace.", 404);
     const family = data.family;
     const revision = (previous?.revision ?? 0) + 1;
     const wordFile =
       upload?.meta ?? (data.removeWordFile ? undefined : previous?.wordFile);
     if (!wordFile && (!data.fields.length || !data.sections.length))
-      throw new Error(
+      throw new PublicError(
         "Ajoutez au moins un champ et une rubrique au modèle sans fichier Word.",
       );
     if (wordFile) {
@@ -222,11 +225,11 @@ export function publishTemplate(
         (name) => !labels.has(name.normalize("NFC")),
       );
       if (missing.length)
-        throw new Error(
+        throw new PublicError(
           `La fiche doit contenir les champs du fichier Word : ${missing.join(", ")}.`,
         );
       if (labels.has("Contenu"))
-        throw new Error(
+        throw new PublicError(
           "Le nom « Contenu » est réservé aux rubriques du document Word.",
         );
     }
@@ -235,7 +238,7 @@ export function publishTemplate(
     const description = data.description ?? source?.description;
     const output = data.output ?? source?.output;
     if (!category || !description || !output)
-      throw new Error(
+      throw new PublicError(
         "Renseignez la catégorie, la description et le livrable du modèle.",
       );
     const template: TeamTemplate = {
@@ -261,7 +264,7 @@ export function publishTemplate(
         ),
       );
       if (keys.size !== data.expectedPieces.length)
-        throw new Error(
+        throw new PublicError(
           "Chaque pièce attendue doit avoir un libellé distinct.",
         );
       if (data.expectedPieces.length)
@@ -280,16 +283,18 @@ export function publishTemplate(
       upload?.digest ??
       (wordFile && previous ? digestFor(previous.id) : undefined);
     if (wordFile && !digest)
-      throw new Error("Le fichier Word de cette publication est indisponible.");
+      throw new PublicError(
+        "Le fichier Word de cette publication est indisponible.",
+      );
     const published = getTeamTemplate(template.id);
     if (published) {
       if (
         JSON.stringify(published) !== JSON.stringify(template) ||
         digestFor(published.id) !== digest
       )
-        throw Object.assign(
-          new Error("Une autre version a été publiée. Rechargez les modèles."),
-          { status: 409 },
+        throw new PublicError(
+          "Une autre version a été publiée. Rechargez les modèles.",
+          409,
         );
       db.exec("COMMIT");
       return published;

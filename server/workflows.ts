@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { selectContext } from "./documents";
 import { z } from "zod";
 import {
@@ -15,8 +16,7 @@ export const workflowSchema = z.object({
   documentIds: z.array(z.string().uuid()).max(100),
   planApproved: z.boolean().default(false),
 });
-const fail = (message: string) =>
-  Object.assign(new Error(message), { status: 400 });
+const fail = (message: string) => new PublicError(message, 400);
 type Document = {
   id?: string;
   name: string;

@@ -1,0 +1,42 @@
+# Shared definitions only. The maintenance profile runs on demand via compose run.
+services:
+  isolated:
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-app:local
+    network_mode: none
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 128
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777
+  maintenance:
+    extends: isolated
+    profiles: [maintenance]
+    entrypoint: [node, scripts/data-maintenance.mjs]
+    environment:
+      PERITUMIA_KEY_DIR: /unlock
+      PERITUMIA_BACKUP_MAX_HOURS: "${PERITUMIA_BACKUP_MAX_HOURS:-24}"
+    volumes:
+      - app-data:/data
+      - unlock:/unlock
+    logging:
+      driver: none
+  documents:
+    extends: isolated
+    restart: unless-stopped
+    mem_limit: 1536m
+    memswap_limit: 1536m
+    entrypoint: [node, --import, tsx, server/document-worker.ts]
+    environment:
+      PERITUMIA_DOCUMENT_SOCKET: /run/peritumia-documents/worker.sock
+      PERITUMIA_OCR_DIR: /usr/share/tesseract-ocr/5/tessdata
+    volumes:
+      - documents-ipc:/run/peritumia-documents
+    healthcheck:
+      test: ["CMD-SHELL", "test -S /run/peritumia-documents/worker.sock"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    logging:
+      options: { max-size: "10m", max-file: "3" }

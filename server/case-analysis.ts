@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { createHash } from "node:crypto";
@@ -30,7 +31,7 @@ function fail(
   message = "Le dossier a changé. Actualisez l’analyse avant de poursuivre.",
   status = 409,
 ): never {
-  throw Object.assign(new Error(message), { status });
+  throw new PublicError(message, status);
 }
 const hash = (v: unknown) =>
   createHash("sha256").update(JSON.stringify(v)).digest("hex");

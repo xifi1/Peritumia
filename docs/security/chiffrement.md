@@ -2,13 +2,13 @@
 
 # Chiffrer, sauvegarder et récupérer une installation
 
-Ce guide concerne la **bêta 6**. La [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5) conserve la base et les archives en clair. Une mise à jour du code ne convertit aucune donnée existante. Utilisez des dossiers fictifs pendant les essais.
+Ce guide couvre le format de stockage introduit dans la **bêta 6** et les commandes de la **bêta 7**. La [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5) conserve la base et les archives en clair. Une mise à jour du code ne convertit aucune donnée existante. Utilisez des dossiers fictifs pendant les essais.
 
 **Le kit privé de secours permet de déchiffrer les sauvegardes.** Conservez deux copies contrôlées dans des lieux distincts, hors du serveur, du dépôt et des sauvegardes. Limitez leur accès aux personnes habilitées. Une personne disposant du kit et de l’archive peut lire tous les dossiers, y compris les identifiants de services enregistrés.
 
 ## Choisir le mode de démarrage
 
-Les exemples utilisent le [lanceur Docker local](../installation.md). Pour un [serveur de cabinet](../serveur-cabinet.md), remplacez `peritumia.sh` par `peritumia-server.sh` et préparez les domaines, la messagerie et le proxy selon le guide serveur.
+Les exemples utilisent le [lanceur Docker local](../installation.md). Pour un [serveur de cabinet](../serveur-cabinet.md), suivez le [guide d’exploitation](exploitation.md). Le serveur impose un mode explicite et un emplacement privé hors du projet pour tout nouveau kit. Le démarrage automatique d’un nouveau serveur exige un secret externe. Les exemples locaux avec mode implicite ne s’appliquent qu’au profil local.
 
 | Mode | Sur une installation neuve, après `init` | Conséquence |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Les exemples utilisent le [lanceur Docker local](../installation.md). Pour un [s
 | Automatique | `./scripts/peritumia.sh up` | L’application retrouve une clé aléatoire dans le volume distinct `unlock`. Une copie de ce volume et de `app-data` permet le déchiffrement. |
 | Automatique avec secret externe | Exportez `PERITUMIA_MASTER_FILE` dans le terminal avant `up` et chaque commande ultérieure. | L’application lit 32 octets aléatoires bruts dans un fichier fourni par l’exploitant. Le lanceur ajoute [compose.secret.yaml](../../compose.secret.yaml). |
 
-Le secret externe doit se trouver sur un chemin absolu accessible au moteur Docker. Vérifiez que seul le propriétaire peut le lire et que le compte `node` du conteneur y a accès. Un agent de votre gestionnaire de secrets peut déposer le fichier sur un montage en mémoire. Peritumia ne gère ni l’authentification auprès de ce service, ni sa politique de rotation. Remplacer le fichier seul rend la clé précédente inaccessible.
+Le secret externe doit se trouver hors du projet, sur un chemin absolu accessible au moteur Docker. Le fichier Compose du secret le monte sur l’application et sur le service de maintenance. Vérifiez que seul le propriétaire peut le lire et que le compte `node` du conteneur y a accès. Un agent de votre gestionnaire de secrets peut déposer le fichier sur un montage en mémoire. Peritumia ne gère ni l’authentification auprès de ce service, ni sa politique de rotation. Remplacer le fichier seul rend la clé précédente inaccessible.
 
 En mode manuel, le lanceur masque la saisie dans le terminal. Utilisez une phrase à forte entropie de 20 à 1 024 octets sur une seule ligne. La phrase transite par l’entrée standard et par un fichier éphémère dans `/dev/shm`, supprimé à la lecture. Après un redémarrage de l’hôte, si le conteneur attend déjà le déverrouillage, lancez `stop` puis `up`. La phrase ne remplace jamais le kit pour restaurer une archive.
 

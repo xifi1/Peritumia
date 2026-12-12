@@ -19,5 +19,9 @@ printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
 npx playwright test --config playwright.docker.config.ts --output="$TEST_DIR/results"
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" ./scripts/peritumia.sh stop
+PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh drill "$DOCKER_TEST_BACKUP" "$PERITUMIA_RECOVERY_FILE"
+if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then
+  printf 'image=%s-app:local\n' "$PROJECT" >> "$GITHUB_OUTPUT"
+fi
 printf 'Test réussi. Volumes conservés pour inspection ; nettoyage :\n'
 printf 'docker compose --env-file "%s" down -v\n' "$DOCKER_TEST_ENV" "$DOCKER_RESTORE_ENV"

@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { normalizeProviderUrl, type Provider } from "../shared/providers";
 
 export function validateProviderUrl(
@@ -15,7 +16,7 @@ export function validateProviderUrl(
   // endpoints. Workspace administrators cannot probe arbitrary internal services.
   if (env.DEPLOYMENT_MODE === "server") {
     if (!allowed.includes(url.origin))
-      throw new Error(
+      throw new PublicError(
         "Cette adresse IA n’est pas autorisée par l’installation. Demandez à l’exploitant de renseigner AI_ALLOWED_ORIGINS.",
       );
   } else if (
@@ -23,7 +24,7 @@ export function validateProviderUrl(
     !["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) &&
     !allowed.includes(url.origin)
   ) {
-    throw new Error(
+    throw new PublicError(
       "Utilisez HTTPS, une adresse de boucle locale, ou une origine autorisée par AI_ALLOWED_ORIGINS pour le réseau privé.",
     );
   }

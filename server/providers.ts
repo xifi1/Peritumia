@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import type { Provider } from "../src/types";
 import { customProvider, type OpenAIAuthMode } from "../shared/providers";
@@ -25,7 +26,7 @@ export async function providerRequest(
   authMode?: OpenAIAuthMode,
 ) {
   if (authMode === "oauth" && provider !== "openai")
-    throw new Error("La connexion ChatGPT est réservée à OpenAI.");
+    throw new PublicError("La connexion ChatGPT est réservée à OpenAI.");
   const base = customProvider(provider)
     ? validateProviderUrl(provider, baseUrl || "")
     : providerBases[provider];
@@ -48,7 +49,7 @@ export async function providerRequest(
       redirect: "error",
     });
   } catch {
-    throw new Error(
+    throw new PublicError(
       "Le fournisseur IA ne répond pas. Réessayez dans un instant.",
     );
   }
@@ -67,7 +68,7 @@ export async function providerRequest(
       429: "Quota ou limite de requêtes atteint chez le fournisseur.",
       400: "Requête refusée : vérifiez le modèle choisi et réduisez la taille des pièces si nécessaire.",
     };
-    throw new Error(
+    throw new PublicError(
       messages[response.status] ||
         `Le fournisseur IA a renvoyé une erreur (${response.status}).`,
     );
@@ -79,10 +80,10 @@ export async function providerRequest(
   } catch (error) {
     if (error instanceof UpstreamResponseTooLarge) throw error;
     if (authMode === "oauth")
-      throw new Error(
+      throw new PublicError(
         "ChatGPT n’a pas renvoyé un catalogue de modèles lisible.",
       );
-    throw new Error(
+    throw new PublicError(
       "Réponse IA incompatible : une réponse JSON est attendue. Pour Open WebUI, désactivez le streaming forcé du modèle.",
     );
   }
@@ -104,7 +105,7 @@ export async function listProviderModels(
   const plan = authMode === "oauth";
   const catalog = plan ? data?.models : data?.data;
   if (!Array.isArray(catalog))
-    throw new Error(
+    throw new PublicError(
       "Le serveur IA n’a pas renvoyé une liste de modèles compatible.",
     );
   if (plan)
@@ -138,7 +139,7 @@ export async function generateTurn(
   authMode?: OpenAIAuthMode,
 ): Promise<Turn> {
   if (authMode === "oauth" && provider !== "openai")
-    throw new Error("La connexion ChatGPT est réservée à OpenAI.");
+    throw new PublicError("La connexion ChatGPT est réservée à OpenAI.");
   if (provider === "openai") {
     const plan = authMode === "oauth";
     const functions = tools.map((t) => ({
@@ -200,7 +201,9 @@ export async function generateTurn(
               throw new Error();
             return { id: p.call_id, name: p.name, arguments: args };
           } catch {
-            throw new Error("OpenAI a renvoyé un appel d’outil invalide.");
+            throw new PublicError(
+              "OpenAI a renvoyé un appel d’outil invalide.",
+            );
           }
         }),
       raw: r.output || [],
@@ -261,7 +264,7 @@ export async function generateTurn(
   );
   const message = r?.choices?.[0]?.message;
   if (!message || typeof message !== "object")
-    throw new Error(
+    throw new PublicError(
       "Le serveur IA n’a pas renvoyé de message compatible. Vérifiez le modèle et l’URL de l’API.",
     );
   const calls: Turn["calls"] = [];
@@ -285,7 +288,7 @@ export async function generateTurn(
       calls.push({ id: call.id, name: call.function.name, arguments: args });
     }
   } catch {
-    throw new Error(
+    throw new PublicError(
       "Le modèle a renvoyé un appel d’outil invalide. Choisissez un modèle compatible avec les appels d’outils.",
     );
   }

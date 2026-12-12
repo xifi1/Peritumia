@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash, randomUUID } from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
@@ -79,9 +80,9 @@ export function createMatter(body: unknown, source?: Piece) {
         (d) => !candidates.some((c) => c.page === d.page && c.date === d.date),
       )
     )
-      throw Object.assign(
-        new Error("Le document a changé. Vérifiez à nouveau les dates."),
-        { status: 409 },
+      throw new PublicError(
+        "Le document a changé. Vérifiez à nouveau les dates.",
+        409,
       );
     const piece = saveImportedPiece({ ...source, matterId: data.id });
     for (const d of opts.dates)
@@ -129,7 +130,7 @@ openingApi.post(
   admitDocumentUpload,
   receive,
   async (req, res) => {
-    if (!req.file) throw new Error("Choisissez une pièce.");
+    if (!req.file) throw new PublicError("Choisissez une pièce.");
     const { buffer, originalname, size } = req.file;
     const name = Buffer.from(originalname, "latin1").toString("utf8");
     const payload = z
@@ -150,7 +151,7 @@ openingApi.post(
       documentRequestSignal(res),
     );
     if (!pages.some((p) => p.text.trim()))
-      throw new Error("Aucun texte exploitable détecté.");
+      throw new PublicError("Aucun texte exploitable détecté.");
     const piece: Piece = {
       id: randomUUID(),
       matterId: "",

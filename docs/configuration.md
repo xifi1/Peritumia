@@ -14,13 +14,15 @@ Pour installer l’application, choisissez le guide adapté à votre environneme
 - L’administrateur crée une invitation pour une adresse e-mail et un rôle, puis envoie l’invitation par e-mail en mode serveur (copie du lien en mode local sans SMTP). Le destinataire l’ouvre dans un autre profil de navigateur, crée son compte ou se connecte et accepte. Le lien expire après 7 jours et ne s’utilise qu’une fois ; il peut être révoqué.
 - L’administrateur gère les membres et les connexions. L’éditeur crée et modifie les travaux accessibles. Le lecteur consulte et exporte sans modifier. Le dernier administrateur ne peut pas être retiré ou rétrogradé.
 - Un dossier privé reste visible par son créateur ; un dossier partagé est accessible aux membres du cabinet. Les pièces, documents et conversations héritent du dossier. Lorsqu’un document privé est partagé, le sélecteur propose de copier une version enregistrée. Déplacer l’original avec ses versions et ses relectures demande un choix explicite. Sans dossier, un travail reste privé à son créateur. Les administrateurs n’accèdent pas automatiquement aux dossiers privés des autres membres.
-- Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite (Secure en mode serveur) et expirent après 4 h sans interaction, 12 h depuis la connexion ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
+- Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite (Secure en mode serveur) et expirent après 30 min sans interaction sur le serveur ou 4 h en local, 12 h depuis la connexion ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
 - En mode clé API, le serveur utilise la clé de l’espace actif. En mode ChatGPT, il utilise le compte que le membre a relié à cet espace. Les autres membres ne peuvent pas consommer son quota. Openlegi utilise la connexion de l’espace.
 - Ne versionnez jamais `.data/`, les fichiers d’environnement, les clés ou les sauvegardes.
 
 Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les accès par identifiant direct, les exports, la révocation d’Euro-Office, le changement de mot de passe et la persistance chiffrée après redémarrage. Les fournisseurs IA et MCP y sont simulés.
 
 ## Sécurité et récupération
+
+Dans les sources de la bêta 7, ouvrez le [centre de sécurité](security/centre.md) pour gérer les sessions, restreindre les fournisseurs IA, suivre les alertes et préparer une reprise. La page **Compte & équipe** reste accessible aux membres qui ne gèrent pas le cabinet.
 
 La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) conserve la base et ses sauvegardes en clair. Pour migrer, conservez ensemble la base historique et son fichier `credentials.key` dans un emplacement chiffré. Suivez le [guide de migration et de récupération](security/chiffrement.md) avant de démarrer la **bêta 6**.
 
@@ -103,7 +105,7 @@ L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-del
 
 Après confirmation dans l’assistant, la demande, l’historique et les extraits dans leur version relue sont transmis au fournisseur IA choisi. Les recherches complémentaires autorisées peuvent adresser des requêtes juridiques à Openlegi. Le mode temporaire concerne la conservation par Peritumia, sans promesse sur la politique de conservation des fournisseurs. Le processus peut encore attendre une réponse distante après une annulation côté navigateur ; aucune nouvelle étape n’est lancée après détection de la déconnexion.
 
-Le domaine, l’hébergement et la localisation sont choisis par l’exploitant. Le mode serveur ajoute HTTPS, la récupération et la vérification d’adresse par e-mail ; le MFA, le SSO et la collaboration simultanée restent à préparer. En mode local sans SMTP, les invitations sont des liens à transmettre manuellement. En mode serveur, elles sont envoyées par e-mail. La publication open source et l’auto-hébergement sont suivis dans la [feuille de route](../ROADMAP.md).
+Le domaine, l’hébergement et la localisation sont choisis par l’exploitant. Le mode serveur ajoute HTTPS, la récupération et la vérification d’adresse par e-mail ; la [clé d’accès WebAuthn](security/comptes.md) est obligatoire pour tous les membres du serveur. Le SSO et la collaboration simultanée restent à préparer. En mode local sans SMTP, les invitations sont des liens à transmettre manuellement. En mode serveur, elles sont envoyées par e-mail. La publication open source et l’auto-hébergement sont suivis dans la [feuille de route](../ROADMAP.md).
 
 ## Isolation et audit des accès
 

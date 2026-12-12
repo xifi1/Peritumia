@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -34,7 +35,7 @@ const change = z.object({
 const digest = (data: unknown) =>
   createHash("sha256").update(JSON.stringify(data)).digest("hex");
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const displayDate = (date: string) => date.split("-").reverse().join("/");
 
 function review(matterId: string) {

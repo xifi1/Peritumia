@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -53,7 +54,7 @@ db.exec(`
   );
 `);
 const fail = (message: string, status = 409): never => {
-  throw Object.assign(new Error(message), { status });
+  throw new PublicError(message, status);
 };
 function authorized(mid: string, write = false) {
   const access = currentAccess(write);

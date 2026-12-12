@@ -15,7 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.6";
+const releaseTag = "v0.1.0-beta.7";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -370,13 +370,13 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Des dossiers chiffrés au repos</h3>
+              <h3>La sécurité du cabinet</h3>
               <p>
-                La bêta 6 chiffre la base et les sauvegardes. Conservez le kit
-                de secours hors ligne. Si vous utilisez la bêta 5, suivez le
-                guide de migration avant de démarrer cette version. Le dépôt
-                public contient les sources de Peritumia. Le code original est
-                sous licence AGPL-3.0-only.
+                La bêta 7 ajoute les clés d’accès, le suivi des 42 mesures de
+                l’ANSSI et le contrôle des pièces sur le serveur du cabinet.
+                Avant la mise à jour, vérifiez votre sauvegarde et suivez le
+                guide de migration. Le code original est sous licence
+                AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
@@ -388,7 +388,7 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/${releaseTag}/docs/security/chiffrement.md`}
+                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta7.md`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />

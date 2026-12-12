@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import type {
@@ -32,7 +33,7 @@ CREATE INDEX IF NOT EXISTS approvals_by_draft ON version_approvals(draftId);
 CREATE INDEX IF NOT EXISTS approvals_for_reviewer ON version_approvals(reviewerId,state);`);
 
 const fail = (status: number, message: string) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 function sharedDraft(id: string) {
   const draft = get<Draft>("drafts", id);
   if (!draft) throw fail(404, "Document introuvable.");

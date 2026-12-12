@@ -1,7 +1,10 @@
-import { fork } from "node:child_process";
+import { runParser } from "./document-process";
+import { isolatedParser, unavailableWorker } from "./document-protocol";
+import { documentSecurityStatus, screenDocument } from "./document-security";
+import type { MessageArchive } from "./eml";
 import { DocumentQueue } from "./document-queue";
 import { documentError } from "./document-zip";
-import type { DocumentJob, DocumentReply } from "./document-child";
+import type { DocumentJob } from "./document-child";
 import type * as processing from "./document-processing";
 import type { RedactionArea } from "../shared/pdf-redaction";
 
@@ -11,69 +14,34 @@ function processDocument<T>(
   buffer: Buffer,
   signal?: AbortSignal,
 ): Promise<T> {
+  if (
+    "name" in job &&
+    (!job.name ||
+      job.name.length > 512 ||
+      /[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]/.test(job.name))
+  )
+    return Promise.reject(documentError("Nom de fichier invalide.", 400));
   if (buffer.length > 25 * 1024 * 1024)
     return Promise.reject(
       documentError("Le fichier dépasse la limite de traitement."),
     );
-  return queue.run(
-    (active) =>
-      new Promise<T>((resolve, reject) => {
-        // Native PDF, XML and OCR code may not yield. A process boundary makes the
-        // deadline enforceable and also stops the OCR library’s nested workers.
-        const child = fork(
-          new URL("./document-child.ts", import.meta.url),
-          [],
-          {
-            serialization: "advanced",
-            stdio: ["ignore", "ignore", "ignore", "ipc"],
-            execArgv: ["--max-old-space-size=320", "--import", "tsx"],
-          },
-        );
-        let response: DocumentReply | undefined;
-        let error: Error | undefined;
-        const stop = () => child.kill("SIGKILL");
-        active.addEventListener("abort", stop, { once: true });
-        child.once("error", (e) => {
-          error = e;
-          stop();
-        });
-        child.once("message", (msg: DocumentReply) => {
-          response = msg;
-        });
-        child.once("close", () => {
-          active.removeEventListener("abort", stop);
-          if (active.aborted)
-            return reject(
-              documentError(
-                "Traitement du document interrompu ou délai dépassé.",
-                408,
-              ),
-            );
-          if (!response)
-            return reject(
-              error ||
-                documentError(
-                  "Le traitement a dépassé les capacités disponibles.",
-                  413,
-                ),
-            );
-          if (!response.ok)
-            return reject(
-              Object.assign(new Error(response.message), {
-                status: response.status,
-              }),
-            );
-          resolve(response.value as T);
-        });
-        child.send({ job, buffer }, (e) => {
-          if (e) {
-            error = e;
-            stop();
-          }
-        });
-      }),
-    signal,
-  );
+  return queue.run(async (active) => {
+    await screenDocument(buffer, active);
+    const worker = documentSecurityStatus().worker;
+    if (worker === "unconfigured") throw unavailableWorker();
+    const value =
+      worker === "isolated"
+        ? await isolatedParser<T>(job, buffer, active)
+        : await runParser<T>(job, buffer, active);
+    if (job.kind === "inspect-eml" || job.kind === "inspect-zip") {
+      // Scan individual attachments, including formats without a preview,
+      // before any extracted content leaves the quarantine boundary.
+      for (const file of (value as MessageArchive).files) {
+        if (file.bytes.length) await screenDocument(file.bytes, active);
+      }
+    }
+    return value;
+  }, signal);
 }
 export function extractDocument(
   buffer: Buffer,
@@ -106,6 +74,47 @@ export function inspectEmailMessage(
     { kind: "inspect-eml", name },
     buffer,
     signal,
+  );
+}
+
+export function inspectBarreauZip(
+  buffer: Buffer,
+  name: string,
+  signal?: AbortSignal,
+) {
+  return processDocument<MessageArchive>(
+    { kind: "inspect-zip", name },
+    buffer,
+    signal,
+  );
+}
+
+export function renderWordTemplate(
+  buffer: Buffer,
+  values: ReadonlyMap<string, string>,
+  content: Buffer | null,
+) {
+  return processDocument<Buffer>(
+    {
+      kind: "render-template",
+      values: [...values],
+      content: content?.toString("base64") ?? null,
+    },
+    buffer,
+  );
+}
+export function renderClientLetterhead(
+  buffer: Buffer,
+  values: ReadonlyMap<string, string>,
+  content: Buffer,
+) {
+  return processDocument<Buffer>(
+    {
+      kind: "render-letterhead",
+      values: [...values],
+      content: content.toString("base64"),
+    },
+    buffer,
   );
 }
 

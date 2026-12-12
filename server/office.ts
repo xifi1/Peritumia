@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import {
   auditMatter,
   mayExport,
@@ -34,6 +35,7 @@ import {
   WidthType,
 } from "docx";
 import { convertWordDocument } from "./documents";
+import { screenDocument } from "./document-security";
 import {
   dataDir,
   recordExists,
@@ -75,6 +77,7 @@ const cfg:
   : existsSync(configPath)
     ? JSON.parse(readFileSync(configPath, "utf8"))
     : undefined;
+export const officeBrowserUrl = cfg?.url;
 const pluginGuid = "asc.{187C3752-C1B9-49A1-902A-E4E9B73B1146}";
 const draftSchema = z.object({
   id: z.string().uuid(),
@@ -115,8 +118,7 @@ setInterval(() => {
       if (latest.get(s.mapKey) === id) latest.delete(s.mapKey);
     }
 }, 60000).unref();
-const failure = (text: string, status = 400) =>
-  Object.assign(new Error(text), { status });
+const failure = (text: string, status = 400) => new PublicError(text, status);
 function configured() {
   if (!cfg)
     throw failure(
@@ -319,6 +321,7 @@ async function download(
       : buffer.subarray(0, 4).toString() !== "%PDF"
   )
     throw failure("Le document reçu est invalide.");
+  await screenDocument(buffer);
   return buffer;
 }
 async function persist(
@@ -434,6 +437,7 @@ officeApi.post("/sessions", async (req, res) => {
             templateSource.contentHtml,
           );
         } else buffer = await htmlToWord(stored?.html || draft.html);
+        await screenDocument(buffer);
         if (
           (epochs.get(draft.id) ?? 0) !== epoch ||
           head !== draftVersions(draft.id)[0]?.id
@@ -721,6 +725,7 @@ officeApi.get("/drafts/:id/versions/:versionId/docx", async (req, res) => {
   const buffer = version.base64
     ? Buffer.from(version.base64, "base64")
     : await htmlToWord(version.draft.html);
+  await screenDocument(buffer);
   if (!getDraftVersion(id, version.id))
     throw failure("Version introuvable.", 404);
   requireDraftExport(id, version.id);

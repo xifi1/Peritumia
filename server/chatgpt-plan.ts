@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { EventSourceParserStream } from "eventsource-parser/stream";
 import { limitedResponse, UpstreamResponseTooLarge } from "./response-limits";
 
@@ -39,7 +40,7 @@ export function chatGPTPlanError(code?: string, status?: number) {
       ? code
       : undefined;
   return Object.assign(
-    new Error(
+    new PublicError(
       (knownCode && messages[knownCode]) ||
         statusMessages[status ?? 0] ||
         "Le compte ChatGPT n’a pas pu traiter cette demande.",
@@ -60,7 +61,7 @@ export async function readChatGPTPlanStream(
   limits = planLimits,
 ) {
   const interrupted = () =>
-    new Error("ChatGPT a interrompu la réponse avant sa confirmation.");
+    new PublicError("ChatGPT a interrompu la réponse avant sa confirmation.");
   if (!response.body) throw interrupted();
   const events = limitedResponse(response, limits.bytes)
     .body!.pipeThrough(new TextDecoderStream())

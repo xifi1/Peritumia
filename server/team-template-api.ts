@@ -1,7 +1,9 @@
+import { PublicError } from "./public-error";
 import express from "express";
 import multer from "multer";
 import { admitDocumentUpload, documentRequestSignal } from "./document-upload";
 import { requireAdmin } from "./access";
+import { screenDocument } from "./document-security";
 import {
   getTeamTemplate,
   getTemplateWordFile,
@@ -33,11 +35,7 @@ const adminUpload: express.RequestHandler = (req, res, next) => {
         error instanceof multer.MulterError &&
         error.code === "LIMIT_FILE_SIZE"
       )
-        return next(
-          Object.assign(new Error("Le modèle Word dépasse 10 Mo."), {
-            status: 413,
-          }),
-        );
+        return next(new PublicError("Le modèle Word dépasse 10 Mo.", 413));
       next(error);
     });
   });
@@ -54,7 +52,7 @@ function inspect(file: Express.Multer.File, res: express.Response) {
 }
 
 teamTemplateApi.post("/inspect", adminUpload, async (req, res) => {
-  if (!req.file) throw new Error("Choisissez un fichier Word.");
+  if (!req.file) throw new PublicError("Choisissez un fichier Word.");
   const upload = await inspect(req.file, res);
   res.json(upload.meta);
 });
@@ -62,22 +60,26 @@ teamTemplateApi.post("/inspect", adminUpload, async (req, res) => {
 teamTemplateApi.post("/", adminUpload, async (req, res) => {
   let input = req.body;
   if (req.is("multipart/form-data")) {
-    if (!req.file) throw new Error("Choisissez un fichier Word à importer.");
+    if (!req.file)
+      throw new PublicError("Choisissez un fichier Word à importer.");
     try {
       input = JSON.parse(req.body.template);
     } catch {
-      throw new Error("Les données du modèle sont illisibles.");
+      throw new PublicError("Les données du modèle sont illisibles.");
     }
   }
   const upload = req.file ? await inspect(req.file, res) : undefined;
   res.status(201).json(publishTemplate(input, upload));
 });
 
-teamTemplateApi.get("/:id/file", (req, res) => {
+teamTemplateApi.get("/:id/file", async (req, res) => {
   const template = getTeamTemplate(req.params.id);
   if (!template?.wordFile)
-    throw Object.assign(new Error("Modèle Word introuvable."), { status: 404 });
+    throw new PublicError("Modèle Word introuvable.", 404);
   const buffer = getTemplateWordFile(template.id)!;
+  await screenDocument(buffer);
+  if (!getTeamTemplate(req.params.id)?.wordFile)
+    throw new PublicError("Modèle Word introuvable.", 404);
   res.attachment(template.wordFile.name).send(buffer);
 });
 

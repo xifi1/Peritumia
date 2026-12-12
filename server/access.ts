@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { AsyncLocalStorage } from "node:async_hooks";
 export type Role = "admin" | "editor" | "reader";
 export type Access = {
@@ -24,25 +25,20 @@ export function currentAccess(write = false) {
     !["admin", "editor", "reader"].includes(access.role) ||
     !access.validate()
   )
-    throw Object.assign(
-      new Error("Votre session ou vos droits ont changé. Reconnectez-vous."),
-      { status: 401 },
+    throw new PublicError(
+      "Votre session ou vos droits ont changé. Reconnectez-vous.",
+      401,
     );
   if (write && access.role === "reader")
-    throw Object.assign(
-      new Error("Cet espace est accessible en lecture seule."),
-      { status: 403 },
-    );
+    throw new PublicError("Cet espace est accessible en lecture seule.", 403);
   return access;
 }
 export function requireAdmin() {
   const access = currentAccess();
   if (access.role !== "admin")
-    throw Object.assign(
-      new Error(
-        "Seul un administrateur peut gérer cet espace et ses connexions.",
-      ),
-      { status: 403 },
+    throw new PublicError(
+      "Seul un administrateur peut gérer cet espace et ses connexions.",
+      403,
     );
   return access;
 }

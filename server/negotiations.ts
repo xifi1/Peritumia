@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { requireDraftExport } from "./matter-policy";
 import { Router } from "express";
 import { z } from "zod";
@@ -19,7 +20,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS negotiation_revisions (
 )`);
 
 const fail = (message: string, status: number) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const conflict = () =>
   fail("Ce point a changé. Rechargez le tableau avant de poursuivre.", 409);
 const plain = (limit: number) =>

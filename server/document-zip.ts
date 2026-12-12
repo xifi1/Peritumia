@@ -1,6 +1,7 @@
 import { Readable } from "node:stream";
 import { crc32 } from "node:zlib";
 import JSZip from "jszip";
+import { PublicError } from "./public-error";
 
 const MiB = 1024 * 1024;
 export const wordZipLimits = {
@@ -20,7 +21,7 @@ type Limits = typeof wordZipLimits;
 const utf8 = new TextDecoder("utf-8", { fatal: true });
 const endSignature = Buffer.from([0x50, 0x4b, 0x05, 0x06]);
 export const documentError = (message: string, status = 413) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const invalid = () =>
   documentError(
     "L’archive contient un répertoire ZIP ambigu, invalide ou non pris en charge.",
@@ -50,7 +51,7 @@ export class ZipEntryNames {
       if (
         !name ||
         name.length > 512 ||
-        /^(?:\/|\w+:)|[\x00-\x1f\x7f]/.test(name) ||
+        /^(?:\/|\w+:)|[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]/.test(name) ||
         name.split("/").some((p) => !p || p === "." || p === "..")
       )
         throw invalid();

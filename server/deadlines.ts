@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -32,7 +33,7 @@ const bodySchema = z.object({
 });
 
 const fail = (message: string, status: number) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 function requireMatter(id: string, write = false) {
   currentAccess(write);
   const matter = get<Matter>("matters", id);

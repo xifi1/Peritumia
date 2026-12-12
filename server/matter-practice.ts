@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { z } from "zod";
@@ -74,8 +75,7 @@ const sheet = z
 
 function matter(id: string) {
   const record = get<Matter>("matters", id);
-  if (!record)
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  if (!record) throw new PublicError("Dossier introuvable.", 404);
   return record;
 }
 
@@ -109,11 +109,9 @@ function save(
       return revision;
     }
     if (expected !== revision)
-      throw Object.assign(
-        new Error(
-          "Cette fiche a été modifiée. Rechargez la version enregistrée avant de la modifier.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "Cette fiche a été modifiée. Rechargez la version enregistrée avant de la modifier.",
+        409,
       );
     db.prepare(
       `INSERT INTO matter_practice VALUES (?,?,?,?,?) ON CONFLICT(matter_id,kind,item_id) DO UPDATE SET revision=excluded.revision,content=excluded.content`,

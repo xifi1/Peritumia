@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
@@ -14,7 +15,7 @@ import { matterNotes } from "./matter-notes";
 import { htmlToWord } from "./office";
 import { db, get } from "./store";
 import { getTeamTemplate, getTemplateWordFile } from "./team-templates";
-import { renderClientLetterhead } from "./word-template-file";
+import { renderClientLetterhead } from "./documents";
 
 db.exec(`CREATE TABLE IF NOT EXISTS client_piece_requests (
   matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
@@ -25,7 +26,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS client_piece_requests (
 )`);
 
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const validText = (limit: number) =>
   z
     .string()

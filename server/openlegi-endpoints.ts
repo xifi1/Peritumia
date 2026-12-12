@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { request as httpsRequest } from "node:https";
 import { isIP } from "node:net";
 import { Readable } from "node:stream";
@@ -20,11 +21,9 @@ export function openlegiNetworkAddress(url: URL, env = process.env) {
     const host = url.hostname.replace(/^\[|\]$/g, "");
     if (!isIP(host) || host === address) return address;
   }
-  throw Object.assign(
-    new Error(
-      "Cette destination Openlegi n’est pas autorisée par l’installation. Vérifiez OPENLEGI_ALLOWED_ENDPOINTS avec l’exploitant.",
-    ),
-    { status: 403 },
+  throw new PublicError(
+    "Cette destination Openlegi n’est pas autorisée par l’installation. Vérifiez OPENLEGI_ALLOWED_ENDPOINTS avec l’exploitant.",
+    403,
   );
 }
 

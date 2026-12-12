@@ -160,10 +160,13 @@ export function DepositMailbox({
                             const r = await fetch("/api" + base + "/file", {
                               headers: { "x-peritumia-client": "local" },
                             });
-                            if (!r.ok)
+                            if (!r.ok) {
+                              const problem = await r.json().catch(() => null);
                               throw new Error(
-                                "Fichier indisponible. Actualisez les dépôts.",
+                                problem?.error ||
+                                  "Fichier indisponible. Actualisez les dépôts.",
                               );
+                            }
                             downloadBlob(await r.blob(), i.name);
                           })
                         }

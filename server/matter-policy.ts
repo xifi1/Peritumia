@@ -1,3 +1,5 @@
+import { PublicError } from "./public-error";
+import { recordSecurity } from "./security-log";
 import { Router } from "express";
 import { z } from "zod";
 import type { Matter, Draft } from "../src/types";
@@ -13,7 +15,7 @@ import {
 } from "./store";
 
 const fail = (message: string, status = 403) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 function matter(id: string) {
   const record = get<Matter & { ownerId: string }>("matters", id);
   if (!record) throw fail("Dossier introuvable.", 404);
@@ -73,6 +75,7 @@ const schema = z.object({
   ai: z.enum(["allowed", "none", "local"]),
   providers: z.array(z.enum(providerIds)).max(providerIds.length),
   maskClient: z.boolean(),
+  confidential: z.boolean().optional(),
   exporter: z.uuid().nullable(),
   doubleApproval: z.boolean(),
 });
@@ -85,6 +88,16 @@ export function changePolicy(id: string, body: unknown) {
     );
   const next = schema.parse(body);
   const old = policyFor(id);
+  if (old.confidential && next.confidential === undefined)
+    throw fail(
+      "Confirmez explicitement la modification du mode confidentiel.",
+      409,
+    );
+  if (next.confidential) {
+    if (next.ai === "allowed")
+      throw fail("Le mode confidentiel interdit les fournisseurs externes.");
+    next.maskClient = true;
+  }
   if (next.revision !== old.revision)
     throw fail("Les règles ont changé. Actualisez le dossier.", 409);
   if (m.visibility !== "team" && (next.members || next.doubleApproval))
@@ -156,6 +169,19 @@ export function changePolicy(id: string, body: unknown) {
         JSON.stringify(removed.map((r) => r.id)),
       );
     }
+    if (
+      next.confidential &&
+      !old.confidential &&
+      db
+        .prepare(
+          "SELECT 1 FROM sqlite_master WHERE name=\'client_deposit_links\'",
+        )
+        .get()
+    )
+      db.prepare(
+        "UPDATE client_deposit_links SET revoked=1 WHERE matter_id=? AND revoked=0",
+      ).run(id);
+    recordSecurity("policy", a, "success", { reference: id });
     auditMatter(id, "Règles modifiées · révision " + next.revision);
     db.exec("RELEASE change_policy");
   } catch (e) {
@@ -220,6 +246,7 @@ export function requireMatterExport(id: string, versionId?: string) {
         "Deux visas sont requis. Téléchargez une version approuvée depuis l’historique.",
       );
   }
+  recordSecurity("export", currentAccess(), "success", { reference: id });
   auditMatter(
     id,
     versionId ? "Export autorisé · version Word" : "Export autorisé",
@@ -234,7 +261,11 @@ export function aiPolicy(id: string, provider: Provider, origin?: string) {
   if (!id) return;
   const m = matter(id);
   const p = policyFor(id);
-  if (p.ai === "none" || !p.providers.includes(provider))
+  if (
+    (p.confidential && p.ai !== "local") ||
+    p.ai === "none" ||
+    !p.providers.includes(provider)
+  )
     throw fail("Ce fournisseur IA est interdit pour ce dossier.");
   if (
     p.ai === "local" &&

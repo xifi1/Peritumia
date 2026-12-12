@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { posix } from "node:path";
 import type JSZip from "jszip";
 import { openCheckedZip, wordZipLimits, readZipPart } from "./document-zip";
@@ -17,13 +18,13 @@ const dotType =
 const MiB = 1024 * 1024;
 const serializer = new XMLSerializer();
 const unsupported = () =>
-  new Error("Choisissez un document Word DOCX ou un modèle DOTX valide.");
+  new PublicError("Choisissez un document Word DOCX ou un modèle DOTX valide.");
 const active = () =>
-  new Error(
+  new PublicError(
     "Importez une copie Word sans macros, objets incorporés ni ressources externes à charger.",
   );
 const tooLarge = () =>
-  new Error("Le contenu du modèle Word dépasse la taille admise.");
+  new PublicError("Le contenu du modèle Word dépasse la taille admise.");
 const isWord = (el: Element, local: string) =>
   (el.namespaceURI === word || el.namespaceURI === strictWord) &&
   el.localName === local;
@@ -166,7 +167,9 @@ function validatePart(doc: Document, filename: string) {
 async function openPackage(buffer: Buffer, forDeposit = false) {
   const maxInputMiB = forDeposit ? 20 : 10;
   if (!buffer.length || buffer.length > maxInputMiB * MiB)
-    throw new Error(`Le fichier Word doit peser au plus ${maxInputMiB} Mo.`);
+    throw new PublicError(
+      `Le fichier Word doit peser au plus ${maxInputMiB} Mo.`,
+    );
   let zip: JSZip;
   try {
     zip = await openCheckedZip(buffer, wordZipLimits);
@@ -354,7 +357,9 @@ function inspectStories(file: Package, answers?: ReadonlyMap<string, string>) {
             label.length > 180 ||
             /\{\{|\}\}/.test(text.slice(pos, token.index))
           )
-            throw new Error("Vérifiez les champs {{Libellé}} du fichier Word.");
+            throw new PublicError(
+              "Vérifiez les champs {{Libellé}} du fichier Word.",
+            );
           advance(token.index, true);
           while (offset >= parts[i].length) {
             i++;
@@ -368,7 +373,7 @@ function inspectStories(file: Package, answers?: ReadonlyMap<string, string>) {
               groups.length !== 1 ||
               text.trim() !== token[0]
             )
-              throw new Error(
+              throw new PublicError(
                 "Placez {{Contenu}} une seule fois dans un paragraphe vide du corps du document.",
               );
             marker = paragraph;
@@ -379,7 +384,7 @@ function inspectStories(file: Package, answers?: ReadonlyMap<string, string>) {
                 answers.get(label)?.trim() || "[À COMPLÉTER]"
               ).replace(/\r\n?/g, "\n");
               if (invalidWordCharacter.test(value))
-                throw new Error(
+                throw new PublicError(
                   "Une réponse contient un caractère incompatible avec Word.",
                 );
               expanded += value.length;
@@ -390,7 +395,9 @@ function inspectStories(file: Package, answers?: ReadonlyMap<string, string>) {
           advance(token.index + token[0].length, false);
         }
         if (/\{\{|\}\}/.test(text.slice(pos)))
-          throw new Error("Vérifiez les champs {{Libellé}} du fichier Word.");
+          throw new PublicError(
+            "Vérifiez les champs {{Libellé}} du fichier Word.",
+          );
         if (answers) {
           advance(text.length, true);
           nodes.forEach((el, index) => {
@@ -776,7 +783,9 @@ export async function renderClientLetterhead(
   const { fields } = inspectStories(letterhead);
   for (const field of fields)
     if (!values.get(field)?.trim())
-      throw new Error(`Renseignez le champ du papier à en-tête : ${field}.`);
+      throw new PublicError(
+        `Renseignez le champ du papier à en-tête : ${field}.`,
+      );
   inspectStories(letterhead, values);
   let media = 0,
     story = 0;
@@ -819,7 +828,7 @@ export async function renderClientLetterhead(
             "dataBinding",
           ].some((name) => isWord(child, name))
         )
-          throw new Error(
+          throw new PublicError(
             "Acceptez les révisions et retirez les commentaires et le texte masqué des en-têtes et pieds de page.",
           );
         for (const attr of Array.from(child.attributes))
@@ -867,7 +876,7 @@ export async function renderClientLetterhead(
             type !== "hyperlink" ||
             r.getAttribute("TargetMode") !== "External"
           )
-            throw new Error(
+            throw new PublicError(
               "Ce papier à en-tête contient un objet qui ne peut pas être repris dans le courrier.",
             );
           newRels.documentElement.appendChild(child);

@@ -2,7 +2,7 @@
 # Docker-only installation and maintenance. macOS, Linux and Windows via WSL2.
 set -eu
 umask 077
-ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+ROOT=$(CDPATH='' cd -P -- "$(dirname -- "$0")/.." && pwd -P)
 cd "$ROOT"
 ENV_FILE=${PERITUMIA_ENV_FILE:-$ROOT/.env.docker}
 case "$ENV_FILE" in /*) ;; *) ENV_FILE="$ROOT/$ENV_FILE" ;; esac
@@ -16,15 +16,22 @@ else
 fi
 docker info >/dev/null 2>&1 || die "Démarrez Docker avant de continuer."
 server_mode() { [ -f "$ENV_FILE" ] && [ "$(value DEPLOYMENT_MODE)" = server ]; }
+base_image() {
+  image=$(sed -n 's/^FROM \(node:[^ ]*@sha256:[a-f0-9]\{64\}\) AS base$/\1/p' "$ROOT/Dockerfile")
+  [ -n "$image" ] || die "Image Node épinglée introuvable."
+  printf '%s' "$image"
+}
 dc() {
   config="$ROOT/compose.yaml"
   if server_mode; then config="$ROOT/compose.server.yaml"; fi
   if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then
     case "$PERITUMIA_MASTER_FILE" in /*) ;; *) die "Utilisez un chemin absolu pour la clé externe." ;; esac
-    compose --env-file "$ENV_FILE" -f "$config" -f "$ROOT/compose.secret.yaml" "$@"
-  else
-    compose --env-file "$ENV_FILE" -f "$config" "$@"
+    set -- -f "$ROOT/compose.secret.yaml" "$@"
   fi
+  if server_mode && [ -n "${PERITUMIA_SYSLOG_HOST:-$(value PERITUMIA_SYSLOG_HOST)}" ]; then
+    set -- -f "$ROOT/compose.syslog.yaml" "$@"
+  fi
+  compose --env-file "$ENV_FILE" -f "$config" "$@"
 }
 value() { sed -n "s/^$1=//p" "$ENV_FILE"; }
 # The operator's recovery key lives outside Compose and outside the app volume.
@@ -35,7 +42,13 @@ MODE=""
 PASS=""
 SAVED_STTY=""
 KIT=""
-maintenance() { dc run --rm --no-deps -T app node scripts/data-maintenance.mjs "$@"; }
+maintenance() {
+  if server_mode; then
+    dc run --rm --no-deps -T -e DEPLOYMENT_MODE=server maintenance "$@"
+  else
+    dc run --rm --no-deps -T maintenance "$@"
+  fi
+}
 require_stopped() {
   [ -z "$(dc ps --status running --services)" ] || die "Arrêtez les services de cette installation avec stop."
 }
@@ -49,6 +62,10 @@ private_file() {
     400:1|600:1) ;;
     *) die "Le fichier secret doit être privé (permissions 0600 ou 0400)." ;;
   esac
+}
+outside_project() {
+  parent=$(CDPATH='' cd -P -- "$(dirname -- "$1")" && pwd -P) || die "Support privé absent."
+  case "$parent/" in "$ROOT/"*) die "Le fichier secret doit rester hors du projet." ;; esac
 }
 ask_pass() {
   if [ -n "${PERITUMIA_PASSPHRASE_FILE:-}" ]; then
@@ -75,16 +92,33 @@ ask_pass() {
   [ "$size" -ge 20 ] && [ "$size" -le 1024 ] || die "Phrase secrète de 20 à 1024 octets requise."
 }
 choose_mode() {
+  if server_mode; then
+    [ -n "$1" ] || die "Mode cabinet. Choisissez --manual ou --automatic avec une clé externe."
+    if [ "$1" = --automatic ]; then
+      [ -n "${PERITUMIA_MASTER_FILE:-}" ] || die "En mode cabinet, --automatic nécessite PERITUMIA_MASTER_FILE hors du projet."
+    fi
+  fi
   case "$1" in
     --manual) MODE=manual; ask_pass confirm ;;
     ''|--automatic) MODE=automatic ;;
     *) die "Précisez --manual ou --automatic." ;;
   esac
 }
-fresh_kit() {
+installation_image() {
   project=$(value COMPOSE_PROJECT_NAME)
   project=${project:-peritumia}
   case "$project" in ''|*[!a-z0-9_-]*) die "Nom de projet invalide." ;; esac
+}
+fresh_kit() {
+  installation_image
+  if server_mode; then
+    case "${PERITUMIA_RECOVERY_FILE:-}" in
+      /*) ;;
+      *) die "Branchez un support de secours distinct et indiquez un nouveau chemin absolu PERITUMIA_RECOVERY_FILE." ;;
+    esac
+    outside_project "$PERITUMIA_RECOVERY_FILE"
+    [ ! -e "$PERITUMIA_RECOVERY_FILE" ] && [ ! -L "$PERITUMIA_RECOVERY_FILE" ] || die "Le nom du kit existe déjà."
+  fi
   KIT=${PERITUMIA_RECOVERY_FILE:-"${XDG_CONFIG_HOME:-$HOME/.config}/peritumia/recovery/$project-$(date +%Y%m%d-%H%M%S).recovery.key"}
   mkdir -p "$(dirname "$KIT")"
   # Run without network, mounts, or a Docker log file. Never show the key.
@@ -113,6 +147,7 @@ unlock(){
   send_input "" "" | dc exec -T app node scripts/data-maintenance.mjs unlock
 }
 ready() {
+  if server_mode; then dc up -d --wait --wait-timeout 600 scanner; fi
   if [ "$MODE" = manual ]; then
     dc up -d app
     unlock
@@ -121,18 +156,43 @@ ready() {
   if server_mode; then dc up -d proxy; fi
 }
 usage() {
-  printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up [--manual]|stop|status|logs" \
-    "migrate [--manual] : conversion hors ligne d’une base en clair" \
+  printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up [--manual|--automatic]|stop|status|logs" \
+    "migrate [--manual|--automatic] : conversion hors ligne d’une base en clair" \
     "backup [dossier] : sauvegarde chiffrée et authentifiée" \
     "restore dossier kit [--manual|--automatic] : restauration sur volume vide" \
     "check-backup dossier kit : contrôle sans publication" \
+    "drill dossier kit : exercice de reprise sur volume temporaire sans réseau" \
+    "check-storage : contrôle Linux des volumes et du swap" \
     "verify | recovery-check kit | recover kit [--manual|--automatic]" \
-    "rotate-key | rotate-recovery | change-mode --manual|--automatic"
+    "rotate-key | rotate-recovery | change-mode --manual|--automatic" \
+    "En cabinet, utilisez ./scripts/peritumia-server.sh et choisissez --manual ou --automatic au premier démarrage, à la migration et à la restauration." \
+    "En cabinet, --automatic exige PERITUMIA_MASTER_FILE. Tout nouveau kit exige PERITUMIA_RECOVERY_FILE. Utilisez des chemins absolus hors du projet."
 }
 ACTION=${1:-help}
+STARTED=$(date +%s)
 case "$ACTION" in
-  up|backup|verify|migrate|recover|rotate-*|restore|change-mode)
-    if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then private_file "$PERITUMIA_MASTER_FILE"; fi ;;
+  check|up|backup|verify|migrate|recover|rotate-*|restore|change-mode|recovery-check|check-backup)
+    # Validate the host path before any Docker build can send its context.
+    # The maintenance container only sees /run/secrets/peritumia-master.
+    if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then
+      case "$PERITUMIA_MASTER_FILE" in /*) ;; *) die "Utilisez un chemin absolu pour la clé externe." ;; esac
+      outside_project "$PERITUMIA_MASTER_FILE"
+      private_file "$PERITUMIA_MASTER_FILE"
+      [ "$(wc -c < "$PERITUMIA_MASTER_FILE")" -eq 32 ] || die "La clé externe doit contenir 32 octets bruts."
+    fi
+    if server_mode; then
+      case "$ACTION" in
+        recover|recovery-check) input_kit=${2:-} ;;
+        restore|check-backup) input_kit=${3:-} ;;
+        *) input_kit="" ;;
+      esac
+      for secret_file in "${PERITUMIA_PASSPHRASE_FILE:-}" "${PERITUMIA_RECOVERY_FILE:-}" "$input_kit"; do
+        if [ -e "$secret_file" ]; then
+          outside_project "$secret_file"
+          private_file "$secret_file"
+        fi
+      done
+    fi ;;
 esac
 case "$ACTION" in help|--help|-h) usage; exit 0 ;; esac
 # Inspection must remain available while another command waits for startup.
@@ -159,13 +219,23 @@ finish() {
   fi
   if [ -n "$SAVED_STTY" ]; then stty "$SAVED_STTY" </dev/tty; fi
   rmdir "$LOCK"
+  case "$ACTION" in
+    init|init-server|up|stop|verify|rotate-key|rotate-recovery|change-mode|backup|check-backup|restore|recover|recovery-check|migrate|drill|check-storage)
+      outcome=failure
+      if [ "$code" -eq 0 ]; then outcome=success; fi
+      event=$(printf '{"at":"%s","service":"maintenance","operation":"%s","outcome":"%s","seconds":%s}' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" "$ACTION" "$outcome" "$(($(date +%s)-STARTED))")
+      printf '%s\n' "$event" >&2
+      if server_mode; then
+        logger -t peritumia-maintenance "$event" || printf '%s\n' "Journal système indisponible. Contrôlez la collecte." >&2
+      fi ;;
+  esac
   exit "$code"
 }
 trap finish EXIT
 trap 'exit 130' HUP INT TERM
 if [ "$ACTION" = init-server ]; then
   if [ -f "$ENV_FILE" ]; then printf '%s\n' "Configuration existante conservée : $ENV_FILE"; exit 0; fi
-  secrets=$(docker run --rm node:24-bookworm-slim node -e "const c=require('node:crypto'); process.stdout.write(c.randomBytes(32).toString('hex')+' '+c.randomBytes(32).toString('hex'))")
+  secrets=$(docker run --rm --network none --log-driver none --read-only "$(base_image)" node -e "const c=require('node:crypto'); process.stdout.write(c.randomBytes(32).toString('hex')+' '+c.randomBytes(32).toString('hex'))")
   office_secret=${secrets%% *}
   setup_secret=${secrets#* }
   sed -e "s/^EURO_OFFICE_JWT_SECRET=.*/EURO_OFFICE_JWT_SECRET=$office_secret/" -e "s/^SETUP_TOKEN=.*/SETUP_TOKEN=$setup_secret/" "$ROOT/.env.server.example" > "$ENV_FILE"
@@ -187,7 +257,7 @@ if [ "$ACTION" = init ]; then
     [ "$port" -ge 1024 ] && [ "$port" -le 65535 ] || die "Ports attendus : 1024 à 65535."
   done
   [ "$app_port" != "$office_port" ] || die "Les deux ports doivent être distincts."
-  secret=$(docker run --rm node:24-bookworm-slim node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))")
+  secret=$(docker run --rm --network none --log-driver none --read-only "$(base_image)" node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))")
   printf 'COMPOSE_PROJECT_NAME=%s\nAPP_PORT=%s\nOFFICE_PORT=%s\nEURO_OFFICE_JWT_SECRET=%s\n' "$project" "$app_port" "$office_port" "$secret" > "$ENV_FILE"
   chmod 600 "$ENV_FILE"
   printf '%s\n' "Configuration privée créée : $ENV_FILE" "Lancez ./scripts/peritumia.sh up, puis ouvrez http://127.0.0.1:$app_port/app."
@@ -236,7 +306,18 @@ case "$ACTION" in
     fi
     printf '\nPeritumia est prêt : http://127.0.0.1:%s/app\n' "$(value APP_PORT)"
     ;;
-  stop) if server_mode; then dc stop -t 15 proxy; fi; dc stop -t 60 editor; dc stop -t 30 app ;;
+  stop)
+    if server_mode; then dc stop -t 15 proxy; fi
+    dc stop -t 60 editor
+    dc stop -t 30 app
+    dc stop -t 30 documents
+    if server_mode; then dc stop -t 30 scanner scanner-updates; fi ;;
+  check-storage)
+    app_id=$(dc ps -q app)
+    [ -n "$app_id" ] || die "Application indisponible."
+    path=$(docker container inspect --format '{{range .Mounts}}{{if eq .Destination "/data"}}{{.Source}}{{end}}{{end}}' "$app_id")
+    [ -n "$path" ] || die "Montage des données introuvable."
+    "$ROOT/scripts/check-office-storage.sh" "$(dc ps -q editor)" "$path" ;;
   backup)
     target=${2:-"$ROOT/backups/$(date +%Y%m%d-%H%M%S)"}
     [ ! -e "$target" ] || die "Le dossier de sauvegarde existe déjà."
@@ -246,7 +327,7 @@ case "$ACTION" in
       automatic) ;;
       *) die "Migrez ou initialisez la base avant une sauvegarde chiffrée." ;;
     esac
-    RESTART=$(dc ps --status running --services)
+    RESTART=$(dc ps --status running --services | sed -n '/^app$/p;/^proxy$/p;/^editor$/p')
     if server_mode; then dc stop -t 15 proxy; fi
     dc stop -t 60 editor
     dc stop -t 30 app
@@ -257,11 +338,24 @@ case "$ACTION" in
     mv "$target/data.ptbackup.partial" "$target/data.ptbackup"
     printf '%s\n' "Sauvegarde chiffrée terminée dans $target. Le kit de secours reste indispensable."
     ;;
+  drill)
+    [ -s "${2:-}/data.ptbackup" ] && [ -n "${3:-}" ] || die "Indiquez le dossier de sauvegarde et le kit."
+    private_file "$3"
+    installation_image
+    # Anonymous encrypted data volume removed by --rm. Throwaway key in RAM only.
+    send_input "$3" "$2/data.ptbackup" | docker run --rm -i --network none --log-driver none \
+      --read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 128 \
+      -v /data --tmpfs /unlock:rw,noexec,nosuid,nodev,size=1m,uid=1000,mode=700 \
+      -e PERITUMIA_KEY_DIR=/unlock -e "PERITUMIA_BACKUP_MAX_HOURS=$(value PERITUMIA_BACKUP_MAX_HOURS)" \
+      "${project}-app:local" sh -ec 'node scripts/data-maintenance.mjs restore --pipe --automatic && node scripts/data-maintenance.mjs verify'
+    ;;
   restore|check-backup)
     [ -n "${2:-}" ] && [ -n "${3:-}" ] || die "Indiquez le dossier de sauvegarde et le fichier de secours."
     require_stopped
     dc build app
-    if [ -n "${4:-}" ]; then choose_mode "$4"; fi
+    if [ "$ACTION" = restore ] && { server_mode || [ -n "${4:-}" ]; }; then
+      choose_mode "${4:-}"
+    fi
     transfer "$ACTION" "$3" "$2/data.ptbackup" "$MODE"
     ;;
   migrate|rotate-key|rotate-recovery|change-mode|recover|recovery-check|verify)
@@ -273,14 +367,15 @@ case "$ACTION" in
         [ "$MODE" = legacy ] || die "Aucune base en clair à migrer."
         choose_mode "${2:-}"
         fresh_kit ;;
-      recover|recovery-check)
+      recovery-check) KIT=${2:?Indiquez le kit de secours} ;;
+      recover)
         KIT=${2:?Indiquez le kit de secours}
         if [ "$ACTION" = recover ] && [ "$MODE" = manual ] && [ -z "${3:-}" ]; then ask_pass confirm
         else choose_mode "${3:-}"; fi ;;
       change-mode)
         case "${2:-}" in
           --manual) [ "$MODE" = automatic ] || die "Le mode automatique est requis."; choose_mode --manual ;;
-          --automatic) [ "$MODE" = manual ] || die "Le mode manuel est requis."; ask_pass; MODE=automatic ;;
+          --automatic) [ "$MODE" = manual ] || die "Le mode manuel est requis."; ask_pass; choose_mode --automatic ;;
           *) die "Indiquez --manual ou --automatic." ;;
         esac ;;
       *)

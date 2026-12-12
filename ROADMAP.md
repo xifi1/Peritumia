@@ -230,3 +230,13 @@ La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. L
 - [x] Permettre aux administrateurs de consulter l’état du chiffrement et de préparer une récupération sans transmettre de secret au navigateur.
 - [ ] Refaire un exercice de restauration sur l’hébergement retenu, avec des données fictives et des sauvegardes de plusieurs générations.
 - [ ] Faire examiner la conception et la mise en œuvre du chiffrement par un spécialiste indépendant.
+
+## 9. Sécurité du cabinet — bêta 7
+
+- [x] Protéger les comptes du serveur par WebAuthn, limiter les sessions et permettre leur révocation.
+- [x] Contrôler les pièces avant traitement, isoler la conversion et l’OCR et bloquer les imports du serveur si le scanner est indisponible.
+- [x] Renforcer la confidentialité d’un dossier, la revue avant transmission et les restrictions sur les fournisseurs IA.
+- [x] Regrouper les alertes, le journal vérifiable, les actions d’urgence et le suivi des contrôles dans le centre de sécurité.
+- [x] Préparer la conservation hors site, la vérification des sauvegardes, l’inventaire des composants et les preuves de provenance des versions.
+- [ ] Répéter la [mise à niveau](docs/beta7.md) chez l’hébergeur et valider les sauvegardes hors site, la collecte des journaux, les postes et les habilitations avec le cabinet.
+- [ ] Conserver les protections GitHub actuelles et organiser les vérifications indépendantes lors du passage en version stable de production, selon le [plan du cabinet](docs/security/cabinet.md).

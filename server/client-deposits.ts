@@ -1,4 +1,5 @@
-import { requireMatterExport } from "./matter-policy";
+import { PublicError } from "./public-error";
+import { mayExport, requireMatterExport } from "./matter-policy";
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { Router } from "express";
 import multer from "multer";
@@ -16,6 +17,7 @@ import type { Piece } from "../src/types";
 import { currentAccess, requireAdmin } from "./access";
 import { documentRequestSignal, uploadAdmission } from "./document-upload";
 import { documentError } from "./document-zip";
+import { screenDocument } from "./document-security";
 import { clientFollowup } from "./client-followup";
 import { extractDocument, checkDepositWord } from "./documents";
 import { attachOriginal } from "./matter-delivery";
@@ -59,8 +61,24 @@ if (
 )
   db.exec("ALTER TABLE client_deposit_items ADD COLUMN received_at TEXT");
 
+// Historical simple links have no attributable author. Never infer one from
+// matter ownership or from the name of the intended recipient.
+if (
+  !db
+    .prepare("PRAGMA table_info(client_deposit_links)")
+    .all()
+    .some((column) => column.name === "issued_by")
+) {
+  db.exec(`BEGIN IMMEDIATE;
+    ALTER TABLE client_deposit_links ADD COLUMN issued_by TEXT;
+    UPDATE client_deposit_links SET issued_by=(
+      SELECT p.actor FROM client_portals p JOIN records m ON m.id=client_deposit_links.matter_id
+      WHERE p.link_id=client_deposit_links.id AND p.workspace_id=m.workspace_id
+    );
+    COMMIT;`);
+}
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const conflict = () =>
   fail("Cette demande a changé. Actualisez la liste.", 409);
 const unavailable = () =>
@@ -158,6 +176,12 @@ export const depositSelection = z.object({
 });
 export function createDepositLink(matterId: string, input: unknown) {
   const selection = depositSelection.parse(input);
+  matter(matterId, true);
+  if (policyFor(matterId).confidential)
+    throw fail(
+      "Ce dossier confidentiel nécessite l’espace client avec code séparé. Vérifiez le destinataire sur un autre canal.",
+      403,
+    );
   if (!selection.requests.length)
     throw fail("Choisissez au moins un justificatif.");
   return transaction(() => issueDepositLink(matterId, selection, ""));
@@ -184,8 +208,15 @@ export function issueDepositLink(
     token = randomBytes(32).toString("base64url");
   const expiresAt = new Date(Date.now() + days * 86_400_000).toISOString();
   db.prepare(
-    "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at) VALUES(?,?,?,?,?)",
-  ).run(id, matterId, digest(token), rows[0]?.provider ?? recipient, expiresAt);
+    "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at,issued_by) VALUES(?,?,?,?,?,?)",
+  ).run(
+    id,
+    matterId,
+    digest(token),
+    rows[0]?.provider ?? recipient,
+    expiresAt,
+    currentAccess(true).userId,
+  );
   const insert = db.prepare(
     "INSERT INTO client_deposit_items(id,link_id,matter_id,request_id,request_revision,label) VALUES(?,?,?,?,?,?)",
   );
@@ -208,6 +239,8 @@ export function tokenLink(token: string) {
       "SELECT workspace_id,actor,policy_revision FROM client_portals WHERE link_id=?",
     )
     .get(row.id);
+  if (!portal && policyFor(String(row.matter_id)).confidential)
+    throw unavailable();
   if (portal) {
     const policy = policyFor(String(row.matter_id));
     const valid = db
@@ -357,17 +390,24 @@ export async function receiveDeposit(
   signal?.throwIfAborted();
   z.uuid().parse(attempt);
   const name = filename.split(/[\\/]/).at(-1)?.normalize("NFC").trim() || "";
-  if (!name || name.length > 240 || /[\u0000-\u001f\u007f]/.test(name))
+  if (
+    !name ||
+    name.length > 240 ||
+    /[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/.test(name)
+  )
     throw fail("Nom de fichier invalide.");
   if (!bytes.length || bytes.length > depositMaxBytes)
     throw fail("Le fichier doit contenir entre un octet et 20 Mo.", 413);
+  // Keep the original in bounded request memory only until the scanner
+  // approves it. A failure leaves both the upload slot and receipt reusable.
+  await screenDocument(bytes, signal, tokenLink(token).workspaceId);
   checkFile(name, bytes);
   if (/\.docx$/i.test(name)) {
     try {
       await checkDepositWord(bytes, signal);
     } catch (error) {
       const status = (error as { status?: number })?.status;
-      if (status === 408 || status === 429) throw error;
+      if (status === 408 || status === 429 || status === 503) throw error;
       throw fail(
         "Ce document Word est illisible, trop volumineux une fois décompressé ou contient un format non pris en charge.",
       );
@@ -496,6 +536,7 @@ async function finishAcceptance(
   signal: AbortSignal,
 ) {
   const file = reviewFile(matterId, id, receipt);
+  await screenDocument(file.bytes, signal);
   const hash = digest(file.bytes);
   let pages: Piece["pages"] = [];
   if (/\.(pdf|docx|txt)$/i.test(file.name)) {
@@ -614,8 +655,19 @@ clientDepositApi.post("/:matter/client/deposits/:id/revoke", (req, res) => {
 });
 clientDepositApi.get(
   "/:matter/client/submissions/:id/:receipt/file",
-  (req, res) => {
+  async (req, res) => {
     const f = reviewFile(req.params.matter, req.params.id, req.params.receipt);
+    if (!mayExport(req.params.matter))
+      throw fail(
+        "Seul le responsable des exports peut télécharger ce dépôt.",
+        403,
+      );
+    await screenDocument(f.bytes);
+    if (
+      reviewItem(req.params.matter, req.params.id, req.params.receipt, false)
+        .state !== "pending"
+    )
+      throw conflict();
     requireMatterExport(req.params.matter);
     res.attachment(f.name).type("application/octet-stream").send(f.bytes);
   },

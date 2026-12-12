@@ -158,7 +158,11 @@ function DepositForm({
             {data.items.map((item) => (
               <li key={item.id}>
                 <h2>{item.label}</h2>
-                <p role="status">{depositLabels[item.state]}</p>
+                <p role="status">
+                  {busy === item.id
+                    ? "Vérification en cours. Gardez cette page ouverte."
+                    : depositLabels[item.state]}
+                </p>
                 {item.message && (
                   <p>
                     <strong>Message du cabinet</strong> · {item.message}
@@ -170,6 +174,7 @@ function DepositForm({
                       Fichier pour {item.label}
                       <input
                         required
+                        disabled={!!busy}
                         type="file"
                         name="file"
                         accept={depositFormats}
@@ -184,7 +189,7 @@ function DepositForm({
                     </small>
                     <button className="primary" disabled={!!busy}>
                       {busy === item.id
-                        ? "Transmission…"
+                        ? "Envoi et vérification…"
                         : "Transmettre le fichier"}
                     </button>
                   </form>

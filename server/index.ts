@@ -1,3 +1,9 @@
+import { PublicError } from "./public-error";
+import { sensitiveValues } from "../shared/sensitive";
+import { securityApi } from "./security-center";
+import { recordSecurity, requireAiEnabled } from "./security-log";
+import { appHeaders, clientError } from "./security-http";
+import { officeBrowserUrl } from "./office";
 import { betaWorkshopApi } from "./beta-workshop";
 import { proceduresApi } from "./procedures";
 import { approvalApi } from "./version-approvals";
@@ -120,6 +126,7 @@ app.disable("x-powered-by");
 // Only the bundled Caddy proxy can expose this port in server mode.
 if (serverMode) app.set("trust proxy", 1);
 app.use("/office-bridge", officeBridge);
+app.use(appHeaders(officeBrowserUrl));
 const port = Number(process.env.PORT || 3001);
 app.use((req, res, next) => {
   if (serverMode && req.path === "/healthz") return next();
@@ -158,11 +165,57 @@ app.get("/healthz", (_req, res) => {
 });
 setupCalendar();
 app.use("/agenda", publicCalendar);
-app.use("/api/auth", authApi);
+app.use(
+  "/api/auth",
+  (req, res, next) => {
+    if (req.method === "POST" && req.path === "/login")
+      res.on("finish", () => {
+        if (res.statusCode >= 400)
+          recordSecurity("login", undefined, "failure");
+      });
+    next();
+  },
+  authApi,
+);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api/client-portal", publicClientPortalApi);
 app.use("/api", requireAuth);
+app.use("/api", (req, res, next) => {
+  const access = currentAccess();
+  const path = req.path.toLowerCase().replace(/\/$/, "");
+  const event =
+    req.method === "GET"
+      ? undefined
+      : /^\/matters\/[^/]+\/client\/(portal|deposits)$/.test(path)
+        ? "share"
+        : /^\/matters\/[^/]+\/client\/(portal|deposits)\/[^/]+\/revoke$/.test(
+              path,
+            )
+          ? "unshare"
+          : /^\/(keys|openlegi\/config|openai\/oauth(\/start)?|judilibre\/settings|inpi\/settings)$/.test(
+                path,
+              )
+            ? "provider"
+            : req.method === "DELETE" && /^\/matters\/[^/]+$/.test(path)
+              ? "deletion"
+              : undefined;
+  res.locals.actor = { workspaceId: access.workspaceId, userId: access.userId };
+  if (event)
+    res.on("finish", () => {
+      try {
+        recordSecurity(
+          event,
+          access,
+          res.statusCode < 400 ? "success" : "failure",
+        );
+      } catch {
+        recordSecurity("error", undefined, "failure");
+      }
+    });
+  next();
+});
+app.use("/api/security", securityApi);
 app.use("/api/calendar", calendarApi);
 app.use("/api", workspaceSearchApi);
 app.use(
@@ -213,7 +266,7 @@ const now = () => new Date().toISOString();
 const uuid = z.string().uuid();
 const matterId = z.union([uuid, z.literal("")]);
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 function requireMatter(id: string) {
   if (id && !get("matters", id)) throw fail("Dossier introuvable.", 404);
 }
@@ -298,6 +351,7 @@ app.post("/api/models", async (req, res) => {
       openaiAccountId: z.uuid().optional(),
     })
     .parse(req.body);
+  requireAiEnabled(currentAccess().workspaceId, b.provider);
   const connection = selectConnection(
     b.provider,
     b.openaiAuthMode,
@@ -579,6 +633,7 @@ app.post("/api/chat", async (req, res) => {
     context,
     preview,
     policy,
+    securityRevision,
   } = prepareChat(req.body);
   if (!connection) {
     // An already confirmed send must still detect a rotation or revocation.
@@ -595,6 +650,7 @@ app.post("/api/chat", async (req, res) => {
     research,
   } = reviewChat(preview, req.body.review);
   const assertCurrent = () => {
+    requireAiEnabled(currentAccess().workspaceId, b.provider, securityRevision);
     if (
       authorizeChat(b) !== audience ||
       (policy && policyFor(b.matterId).revision !== policy.revision)
@@ -677,6 +733,28 @@ app.post("/api/chat", async (req, res) => {
       if (res.destroyed) return;
       const { key, baseUrl } = await resolveConnection(connection);
       assertCurrent();
+      recordSecurity("ai", currentAccess(), "success", {
+        reference: b.matterId || undefined,
+        transmission: {
+          provider: b.provider,
+          model: b.model,
+          mode: connection.authMode,
+          references: [
+            ...pages.keys(),
+            ...selectedLegi
+              .filter((a) => includedBlocks.has(a.id))
+              .map((a) => a.id),
+            ...selectedJudilibre
+              .filter((d) => includedBlocks.has(d.id))
+              .map((d) => d.id),
+            ...blocks
+              .filter((block) => !!block.text.trim() && !!block.fingerprint)
+              .map((block) =>
+                createHash("sha256").update(block.text).digest("hex"),
+              ),
+          ],
+        },
+      });
       const turn = await generateTurn(
         b.provider,
         key,
@@ -827,11 +905,23 @@ app.post("/api/chat", async (req, res) => {
             }
           } else {
             if (!openlegi) throw fail("Aucune connexion Openlegi personnelle.");
+            if (
+              sensitiveValues([{ text: JSON.stringify(call.arguments) }]).length
+            )
+              throw fail(
+                "Recherche suspendue pour protéger les coordonnées.",
+                403,
+              );
             text = await openlegi.callTool(
               call.name,
               call.arguments,
               assertCurrent,
             );
+            if (sensitiveValues([{ text }]).length)
+              throw fail(
+                "Résultat non transmis pour protéger les données sensibles.",
+                403,
+              );
             sourceText += "\n" + text;
           }
           toolNames.push(call.name);
@@ -848,10 +938,12 @@ app.post("/api/chat", async (req, res) => {
       "La recherche a atteint la limite de 6 étapes. Posez une question plus ciblée.",
     );
   } catch (error) {
-    send({
-      type: "error",
-      error: error instanceof Error ? error.message : "La demande a échoué.",
-    });
+    const problem = clientError(error);
+    if (problem.incident)
+      recordSecurity("error", res.locals.actor, "failure", {
+        incident: problem.incident,
+      });
+    send({ type: "error", error: problem.error });
     res.end();
   }
 });
@@ -873,13 +965,22 @@ app.use(
       res.end();
       return;
     }
-    const message =
-      err instanceof z.ZodError
-        ? "Vérifiez les champs de la demande."
-        : err.code === "LIMIT_FILE_SIZE"
-          ? "Le fichier dépasse 20 Mo."
-          : err.message || "Une erreur est survenue.";
-    res.status(err.status || 400).json({ error: message });
+    const problem = clientError(err);
+    try {
+      if (problem.incident)
+        recordSecurity("error", res.locals.actor, "failure", {
+          incident: problem.incident,
+        });
+      else if (problem.status === 403 && res.locals.actor)
+        recordSecurity(
+          _req.originalUrl.startsWith("/api/chat") ? "aiDenied" : "denied",
+          res.locals.actor,
+          "failure",
+        );
+    } catch {
+      recordSecurity("error", undefined, "failure");
+    }
+    res.status(problem.status).json({ error: problem.error });
   },
 );
 app.listen(port, bindHost, () => {

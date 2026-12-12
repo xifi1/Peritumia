@@ -1,14 +1,28 @@
 name: ${COMPOSE_PROJECT_NAME:-peritumia}
 services:
+  maintenance:
+    extends: { file: compose.isolation.yaml, service: maintenance }
+  documents:
+    extends: { file: compose.isolation.yaml, service: documents }
   app:
     image: ${COMPOSE_PROJECT_NAME:-peritumia}-app:local
     build: .
     init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 256
+    depends_on:
+      documents:
+        condition: service_healthy
     restart: unless-stopped
     ports:
       - "127.0.0.1:${APP_PORT:-8090}:3001"
     environment:
       PERITUMIA_KEY_DIR: /unlock
+      PERITUMIA_DOCUMENT_SOCKET: /run/peritumia-documents/worker.sock
+      PERITUMIA_BACKUP_MAX_HOURS: "${PERITUMIA_BACKUP_MAX_HOURS:-24}"
+      PERITUMIA_CSP_MODE: "${PERITUMIA_CSP_MODE:-enforce}"
       AI_ALLOWED_ORIGINS: "${AI_ALLOWED_ORIGINS:-}"
       OPENLEGI_ALLOWED_ENDPOINTS: "${OPENLEGI_ALLOWED_ENDPOINTS:-}"
       PUBLIC_APP_URL: "http://127.0.0.1:${APP_PORT:-8090}"
@@ -18,7 +32,8 @@ services:
       EURO_OFFICE_JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run ./scripts/peritumia.sh init first}"
     volumes:
       - app-data:/data
-      - unlock:/unlock
+      - unlock:/unlock:ro
+      - documents-ipc:/run/peritumia-documents:ro
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777
     healthcheck:
@@ -63,6 +78,7 @@ services:
     logging:
       options: { max-size: "10m", max-file: "3" }
 volumes:
+  documents-ipc:
   app-data:
   unlock:
   office-data:

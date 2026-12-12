@@ -124,8 +124,10 @@ function RecoveryGuide({
             <p>
               Ajoutez <code>--manual</code> pour définir une phrase secrète au
               démarrage ou <code>--automatic</code> pour choisir le
-              déverrouillage automatique. Ce choix est obligatoire si la
-              sauvegarde vient d’une installation en mode manuel.
+              déverrouillage automatique. Ce choix est obligatoire sur le
+              serveur et lorsque la sauvegarde vient d’une installation en mode
+              manuel. Sur le serveur, préparez un nouveau fichier de secours
+              hors hôte et conservez le nom de domaine des clés d’accès.
             </p>
             <code>{script} restore DOSSIER_SAUVEGARDE FICHIER_SECOURS</code>
             <p>

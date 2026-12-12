@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash, randomUUID } from "node:crypto";
 import { z } from "zod";
 import type { Draft, Matter } from "../src/types";
@@ -44,7 +45,7 @@ const formatDate = (value: string) =>
     timeZone: "UTC",
   }).format(new Date(value + "T00:00:00Z"));
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 
 export async function saveHearingReport(matterId: string, input: unknown) {
   const { userId } = currentAccess(true);

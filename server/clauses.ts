@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { currentAccess, requireAdmin } from "./access";
@@ -32,11 +33,9 @@ export function publishedClause(id: string, revision: number): Clause {
     )
     .get(currentAccess().workspaceId, id, revision);
   if (!row)
-    throw Object.assign(
-      new Error(
-        "Cette version publiée est introuvable dans le clausier de cet espace.",
-      ),
-      { status: 404 },
+    throw new PublicError(
+      "Cette version publiée est introuvable dans le clausier de cet espace.",
+      404,
     );
   return {
     ...JSON.parse(String(row.data)),
@@ -76,11 +75,9 @@ export function changeClause(input: unknown, publishing: boolean): Clause {
       (row?.stamp ?? null) !== request.expected ||
       (publishing && row?.status !== "draft")
     )
-      throw Object.assign(
-        new Error(
-          "Cette clause a changé. Rechargez le clausier avant de poursuivre.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "Cette clause a changé. Rechargez le clausier avant de poursuivre.",
+        409,
       );
     const data: ClauseText =
       "content" in request

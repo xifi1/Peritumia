@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
@@ -6,6 +7,7 @@ import { createHash } from "node:crypto";
 import { db, get } from "./store";
 import { currentAccess } from "./access";
 import { pdfPageCount } from "./documents";
+import { screenDocument } from "./document-security";
 import { documentRequestSignal, uploadAdmission } from "./document-upload";
 import { safeFilePart } from "../shared/matter-delivery";
 import { contractToday, type SignedContract } from "../shared/signed-contracts";
@@ -19,7 +21,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS signed_contracts (
   PRIMARY KEY(matter_id,id))`);
 
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const text = (limit: number) => z.string().trim().min(1).max(limit);
 const contractSchema = z
   .object({
@@ -239,12 +241,14 @@ signedContractsApi.get("/matters/:mid/signed-contracts", (req, res) =>
 );
 signedContractsApi.get(
   "/matters/:mid/signed-contracts/:id/:file",
-  (req, res) => {
+  async (req, res) => {
     const asset = contractFile(
       req.params.mid,
       req.params.id,
       z.enum(["signed", "proof"]).parse(req.params.file),
     );
+    await screenDocument(asset.bytes);
+    checkMatter(req.params.mid);
     requireMatterExport(req.params.mid);
     res.attachment(asset.name).type("application/pdf").send(asset.bytes);
   },

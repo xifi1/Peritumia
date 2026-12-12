@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess, requireAdmin } from "./access";
@@ -49,7 +50,7 @@ AFTER DELETE ON document_review_rows BEGIN
 END;`);
 
 const fail = (status: number, message: string) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const conflict = () =>
   fail(
     409,

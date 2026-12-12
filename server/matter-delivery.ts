@@ -1,7 +1,9 @@
+import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
-import { admitDocumentUpload } from "./document-upload";
+import { admitDocumentUpload, documentRequestSignal } from "./document-upload";
+import { screenDocument } from "./document-security";
 import { z } from "zod";
 import { areasSchema } from "./pdf-redaction";
 import { redactedCopy, redactionPage } from "./documents";
@@ -37,7 +39,7 @@ const batchLimit = 128 * MiB;
 const digest = (data: Buffer | string) =>
   createHash("sha256").update(data).digest("hex");
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const receive = multer({
   storage: multer.memoryStorage(),
   limits: { fileSize: 20 * MiB, files: 1, fields: 1, fieldSize: 64, parts: 3 },
@@ -160,7 +162,18 @@ export function attachOriginal(
   ).run(piece.id, buffer);
 }
 
-export async function sourceBytes(matterId: string, file: DeliverySource) {
+export async function sourceBytes(
+  matterId: string,
+  file: DeliverySource,
+  signal?: AbortSignal,
+) {
+  const buffer = await originalBytes(matterId, file);
+  await screenDocument(buffer, signal);
+  matter(matterId);
+  return buffer;
+}
+
+async function originalBytes(matterId: string, file: DeliverySource) {
   if (file.kind === "piece") {
     const piece = get<Piece>("pieces", file.id);
     if (!piece || piece.matterId !== matterId)
@@ -527,8 +540,9 @@ matterDeliveryApi.post(
   },
   admitDocumentUpload,
   receive,
-  (req, res) => {
+  async (req, res) => {
     if (!req.file) throw fail("Choisissez un fichier.");
+    await screenDocument(req.file.buffer, documentRequestSignal(res));
     const mid = z.uuid().parse(req.params.id);
     if (req.params.pieceId) {
       attachOriginal(mid, z.uuid().parse(req.params.pieceId), req.file.buffer);
@@ -553,7 +567,7 @@ matterDeliveryApi.post("/:id/delivery/handovers", async (req, res) =>
 );
 matterDeliveryApi.get(
   "/:id/delivery/handovers/:handoverId/:asset",
-  (req, res) => {
+  async (req, res) => {
     const mid = req.params.id;
     matter(mid);
     const id = z.uuid().parse(req.params.handoverId);
@@ -568,6 +582,11 @@ matterDeliveryApi.get(
       .get(mid, id);
     if (!row?.data) throw fail("Fichier indisponible.", 404);
     const details: Handover = JSON.parse(String(row.details));
+    const data = Buffer.from(row.data as Uint8Array);
+    if (receipt) {
+      await screenDocument(data);
+      matter(mid);
+    }
     requireMatterExport(mid);
     if (!receipt)
       for (const version of details.versions ?? [""])
@@ -577,7 +596,7 @@ matterDeliveryApi.get(
         receipt ? details.receipt!.name : "Remise-" + details.date + ".zip",
       )
       .type(receipt ? "application/octet-stream" : "application/zip")
-      .send(Buffer.from(row.data as Uint8Array));
+      .send(data);
   },
 );
 export async function teleArchive(matterId: string, input: unknown) {

@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { z } from "zod";
 import { currentAccess } from "./access";
 import { db, getDraftVersion } from "./store";
@@ -17,7 +18,7 @@ export function reviewsForVersion(
   versionId: string,
 ): SourceReview[] {
   if (!getDraftVersion(draftId, versionId))
-    throw Object.assign(new Error("Version introuvable."), { status: 404 });
+    throw new PublicError("Version introuvable.", 404);
   return db
     .prepare(
       "SELECT data FROM source_reviews WHERE version_id=? ORDER BY rowid DESC",
@@ -40,8 +41,7 @@ export function recordReview(
 ) {
   const access = currentAccess(true);
   const version = getDraftVersion(draftId, versionId);
-  if (!version)
-    throw Object.assign(new Error("Version introuvable."), { status: 404 });
+  if (!version) throw new PublicError("Version introuvable.", 404);
   const data = z
     .object({
       id: z.uuid(),
@@ -70,9 +70,9 @@ export function recordReview(
       saved.conclusion === data.conclusion
     )
       return saved;
-    throw Object.assign(
-      new Error("Une autre relecture utilise déjà cet identifiant."),
-      { status: 409 },
+    throw new PublicError(
+      "Une autre relecture utilise déjà cet identifiant.",
+      409,
     );
   }
   let reference: string, url: string, article: SourceReview["article"];

@@ -29,11 +29,11 @@ Si un kit de secours a été exposé, traitez toutes les sauvegardes associées 
 
 ## Limites de l’installation actuelle
 
-Le Compose local reste lié à la boucle locale. Le [profil serveur de cabinet](docs/serveur-cabinet.md) ajoute un proxy HTTPS, des cookies Secure, des inscriptions sur invitation, une vérification d’adresse et une récupération par e-mail. Il suppose que seul Caddy expose le service et remplace les en-têtes proxy ; ne publiez pas directement le port Express. Le MFA, le SSO, la supervision et un audit externe restent à organiser selon l’exploitation. SQLite n’a pas de RLS native ici ; les [contrôles d’accès](docs/security/access-control.md) sont appliqués par le serveur.
+Le Compose local reste lié à la boucle locale. Le [profil serveur de cabinet](docs/serveur-cabinet.md) ajoute un proxy HTTPS, des cookies Secure, des inscriptions sur invitation, une vérification d’adresse et une [double authentification obligatoire](docs/security/comptes.md) par mot de passe et clé WebAuthn. La récupération par e-mail réinitialise uniquement le mot de passe. Inscrivez une seconde clé sur un autre appareil. Seul Caddy doit exposer le service et remplacer les en-têtes proxy. Ne publiez pas directement le port Express. Le SSO, la supervision de l’infrastructure et un audit externe restent à organiser selon l’exploitation. SQLite n’a pas de RLS native ici. Le serveur applique les [contrôles d’accès](docs/security/access-control.md).
 
 La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes avec une clé présente sur l’hôte. Le contenu des dossiers et les sauvegardes restent en clair. Avant toute migration, protégez ces copies et conservez la clé historique avec la base.
 
-Dans la **bêta 6**, ces protections concernent les installations initialisées ou migrées au nouveau format.
+Depuis la **bêta 6**, ces protections concernent les installations initialisées ou migrées au nouveau format.
 
 - SQLCipher chiffre la base au repos. Les identifiants des services externes restent chiffrés en AES-256-GCM avec une clé stockée dans la base.
 - Le déverrouillage automatique utilise une clé distincte hors du répertoire des données. Docker utilise par défaut le volume `unlock` et accepte aussi un [fichier privé externe](docs/installation.md#clé-de-démarrage-externe). Une copie des deux volumes peut suffire à ouvrir la base. En mode manuel, le serveur dérive la clé de déverrouillage d’une phrase secrète avec scrypt.
@@ -41,5 +41,7 @@ Dans la **bêta 6**, ces protections concernent les installations initialisées 
 - Les sauvegardes chiffrées et authentifiées contiennent la base et son enveloppe de récupération. Protégez séparément les paramètres de l’installation et les secrets SMTP. Vérifiez la provenance et la date avant restauration. Une ancienne archive valide peut être présentée comme récente.
 
 La compromission d’un hôte actif peut exposer les données et les clés. Chiffrez aussi les disques hébergeant les caches et journaux d’Euro-Office. Protégez les exports et les instantanés. L’index public LEGI reste en clair. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
+
+Les sources de la bêta 7 incluent un [centre de sécurité](docs/security/centre.md), une [vérification des pièces](docs/security/pieces.md) et un [guide de réponse aux incidents](docs/security/cabinet.md). L’activation des sauvegardes hors site et du collecteur incombe à l’exploitant. Les règles GitHub en exemple sont désactivées. L’évaluation indépendante est prévue pour le passage en version stable de production.
 
 Les scans de dépendances et de secrets complètent les tests ; leur réussite ne certifie pas l’absence de vulnérabilité. Les logs et rapports de scan susceptibles de révéler des identifiants doivent rester privés et expurgés.

@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { createHash, randomUUID } from "node:crypto";
@@ -37,8 +38,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS research_schedules(
  CREATE INDEX IF NOT EXISTS research_alert_list ON research_alerts(mid,handled,at);`);
 const hash = (v: unknown) =>
   createHash("sha256").update(JSON.stringify(v)).digest("hex");
-const fail = (msg: string, status = 409) =>
-  Object.assign(new Error(msg), { status });
+const fail = (msg: string, status = 409) => new PublicError(msg, status);
 function matter(mid: string, write = false) {
   currentAccess(write);
   const m = get<Matter & { ownerId: string }>("matters", z.uuid().parse(mid));

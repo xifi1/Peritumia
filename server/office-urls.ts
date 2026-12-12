@@ -1,5 +1,6 @@
+import { PublicError } from "./public-error";
 const failure = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 
 // URLs returned by the editor are untrusted input. Only its own cache is downloadable, without redirects.
 export function officeDownloadUrl(

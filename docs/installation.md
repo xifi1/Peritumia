@@ -5,7 +5,8 @@ Cette installation Docker exécute Peritumia et Euro-Office sur votre machine. L
 **Choisissez le parcours correspondant à votre version.**
 
 - **Bêta 5.** L’[archive de la bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les dossiers et sauvegardes y restent en clair.
-- **Bêta 6.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
+- **Bêta 7.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
@@ -17,6 +18,10 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Accès aux sources du dépôt, à GitHub pour SQLCipher, aux dépôts Debian, à Docker Hub, GHCR et npm pendant la construction. Node.js est fourni par l’image.
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
+
+## Passage à la bêta 7
+
+Lisez la [procédure de mise à jour](beta7.md) avant de démarrer ces sources sur une installation existante. En mode serveur, les appareils doivent prendre en charge WebAuthn et les comptes ont besoin d’un domaine HTTPS stable. Les sessions en cours sont interrompues au redémarrage. La mise à jour des empreintes de mots de passe est progressive. Pour revenir à la version précédente, restaurez une copie antérieure compatible et réexaminez les révocations.
 
 ## Première installation
 

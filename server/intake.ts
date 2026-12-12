@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash, randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -70,7 +71,7 @@ const changes = z.object({
   expected: z.number().int().nonnegative(),
 });
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const missing = () => fail("Fiche introuvable.", 404);
 
 function verifiedParties(

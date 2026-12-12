@@ -1,9 +1,10 @@
+import { fictitiousKey } from "./helpers/fictitious-key";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { request as httpRequest } from "node:http";
 import { execFileSync, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdtempSync, rmSync, readFileSync } from "node:fs";
+import { mkdtempSync, rmSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
@@ -16,6 +17,8 @@ test(
   async () => {
     const dir = mkdtempSync(join(tmpdir(), "peritumia-server-test-"));
     const smtp = smtpFixture(dir);
+    const clockPath = join(dir, "test-clock");
+    writeFileSync(clockPath, "0");
     await new Promise<void>((r) => smtp.server.listen(0, "127.0.0.1", r));
     const port = 3448,
       setup = "test-setup-code-".repeat(4),
@@ -23,12 +26,19 @@ test(
     const base = `http://127.0.0.1:${port}`;
     const child = spawn(
       process.execPath,
-      ["--import", "tsx", "server/index.ts"],
+      [
+        "--import",
+        "tsx",
+        "--import",
+        "./tests/mock-clock.ts",
+        "server/index.ts",
+      ],
       {
         env: {
           ...process.env,
           DOTENV_CONFIG_PATH: join(dir, "absent"),
           DATA_DIR: dir,
+          TEST_CLOCK: clockPath,
           PORT: String(port),
           DEPLOYMENT_MODE: "server",
           PUBLIC_APP_URL: "https://app.cabinet.test",
@@ -61,13 +71,14 @@ test(
       path: string,
       body?: unknown,
       extra: Record<string, string> = {},
+      method = body === undefined ? "GET" : "POST",
     ) {
       return await new Promise<{ status: number; data: any; cookie?: string }>(
         (resolve, reject) => {
           const r = httpRequest(
             `${base}/api${path.startsWith("/account/") || path.startsWith("/openai/") ? path : "/auth" + path}`,
             {
-              method: body === undefined ? "GET" : "POST",
+              method,
               headers: {
                 host: "app.cabinet.test",
                 "x-forwarded-proto": "https",
@@ -112,12 +123,25 @@ test(
     }
     let database: DatabaseSync | undefined;
     try {
-      for (let i = 0; i < 200; i++) {
+      // Concurrent suites also build native fixtures and initialise SQLCipher.
+      // Wait for readiness before making any authenticated requests.
+      const deadline = Date.now() + 20000;
+      let ready = false;
+      while (Date.now() < deadline && child.exitCode === null) {
         try {
-          if ((await fetch(base + "/healthz")).ok) break;
+          ready = (
+            await fetch(base + "/healthz", {
+              signal: AbortSignal.timeout(1000),
+            })
+          ).ok;
+          if (ready) break;
         } catch {}
-        await pause(25);
+        await pause(50);
       }
+      assert.ok(
+        ready,
+        `Le serveur de test ne répond pas (code ${child.exitCode}).`,
+      );
       assert.equal((await call({}, "/me")).status, 401);
       assert.equal(
         (await call({}, "/me", undefined, { "x-forwarded-proto": "http" }))
@@ -160,17 +184,82 @@ test(
         "EMAIL_UNVERIFIED",
       );
       assert.equal(
-        (await call({}, "/verify/confirm", { token: verify })).status,
+        (await call(admin, "/verify/confirm", { token: verify })).status,
         200,
       );
       assert.equal(
         (await call({}, "/verify/confirm", { token: verify })).status,
         400,
       );
-      const logged = await call(admin, "/login", details);
+      const key = fictitiousKey(),
+        spare = fictitiousKey(),
+        memberKey = fictitiousKey();
+      const enrol = await call(admin, "/login", details);
+      assert.equal(enrol.data.mfa.mode, "create");
+      assert(!enrol.cookie);
+      assert.equal((await call(admin, "/me")).status, 401);
+      assert.equal((await call(admin, "/account/members")).status, 401);
+      const createdKey = await call(admin, "/complete", key(enrol.data.mfa));
+      assert.equal(createdKey.data.mfa.mode, "get");
+      assert(!createdKey.cookie);
+      const proof = key(createdKey.data.mfa);
+      const logged = await call(admin, "/complete", proof);
+      assert.equal((await call({}, "/complete", proof)).status, 403);
+      assert.equal((await call({}, "/me")).status, 401);
       assert.equal(logged.status, 200);
       assert.match(logged.cookie!, /Secure/);
       assert.match(logged.cookie!, /HttpOnly/);
+      assert.match(logged.cookie!, /Max-Age=1[78]\d\d/);
+      const unverified = await call({}, "/login", details);
+      assert.equal(
+        (await call({}, "/complete", key(unverified.data.mfa, false))).status,
+        403,
+      );
+      assert.equal(
+        (await call(admin, "/account/keys/options", {})).status,
+        428,
+      );
+      const check = await call(admin, "/account/confirm", {});
+      assert.equal(
+        (await call(admin, "/account/confirm/complete", key(check.data.mfa)))
+          .status,
+        200,
+      );
+      const addition = await call(admin, "/account/keys/options", {});
+      assert.equal(
+        (
+          await call(admin, "/account/keys/complete", {
+            ...spare(addition.data.mfa),
+            name: "Secours",
+          })
+        ).status,
+        200,
+      );
+      const devices: Client = {};
+      const next = await call(devices, "/login", details);
+      assert.equal(
+        (await call(devices, "/complete", spare(next.data.mfa))).status,
+        200,
+      );
+      const info = await call(admin, "/account/security");
+      assert.equal(info.data.keys.length, 2);
+      assert.equal(info.data.devices.length, 2);
+      const other = info.data.devices.find((x: any) => !x.current);
+      assert.equal(
+        (await call(admin, "/account/sessions/revoke", { id: other.id }))
+          .status,
+        200,
+      );
+      assert.equal((await call(devices, "/me")).status, 401);
+      writeFileSync(clockPath, String(6 * 60_000));
+      assert.equal((await call(admin, "/account/invitations", {})).status, 428);
+      const fresh = await call(admin, "/account/confirm", {});
+      assert.equal(
+        (await call(admin, "/account/confirm/complete", key(fresh.data.mfa)))
+          .status,
+        200,
+      );
+      writeFileSync(clockPath, "0");
       const plan = await call(admin, "/openai/oauth");
       assert.equal(plan.status, 200);
       assert.equal(plan.data.available, false);
@@ -204,16 +293,23 @@ test(
         ).status,
         403,
       );
+      const pendingMember = await call(invited, "/register", {
+        name: "Membre",
+        email: "member@cabinet.test",
+        password,
+        invitation,
+      });
+      assert.equal(pendingMember.status, 201);
+      assert.equal((await call(invited, "/me")).status, 401);
+      const secondFactor = await call(
+        invited,
+        "/complete",
+        memberKey(pendingMember.data.mfa),
+      );
       assert.equal(
-        (
-          await call(invited, "/register", {
-            name: "Membre",
-            email: "member@cabinet.test",
-            password,
-            invitation,
-          })
-        ).status,
-        201,
+        (await call(invited, "/complete", memberKey(secondFactor.data.mfa)))
+          .status,
+        200,
       );
       assert.equal(
         (
@@ -246,13 +342,16 @@ test(
       assert.deepEqual(results.map((r) => r.status).sort(), [200, 400]);
       assert.equal((await call(admin, "/me")).status, 401);
       assert.equal((await call({}, "/login", details)).status, 401);
+      const afterReset = await call(admin, "/login", {
+        email: details.email,
+        password: newPassword,
+      });
+      assert.equal(afterReset.status, 200);
+      assert(!afterReset.cookie);
+      assert.equal((await call(admin, "/me")).status, 401);
+      assert.equal(afterReset.data.mfa.mode, "get");
       assert.equal(
-        (
-          await call(admin, "/login", {
-            email: details.email,
-            password: newPassword,
-          })
-        ).status,
+        (await call(admin, "/complete", spare(afterReset.data.mfa))).status,
         200,
       );
       await call({}, "/reset/request", { email: details.email });
@@ -328,6 +427,53 @@ test(
         200,
       );
       assert.equal((await call({}, "/login", memberLogin)).status, 200);
+      const deleteKey = (name: string) => {
+        const target = info.data.keys.find(
+          (k: { name: string }) => k.name === name,
+        );
+        return call(
+          admin,
+          "/account/keys/" + target.id,
+          undefined,
+          {},
+          "DELETE",
+        );
+      };
+      const refreshProof = async () => {
+        const challenge = await call(admin, "/account/confirm", {});
+        const result = await call(
+          admin,
+          "/account/confirm/complete",
+          key(challenge.data.mfa),
+        );
+        assert.equal(result.status, 200);
+      };
+      assert.equal((await deleteKey("Secours")).status, 428);
+      await refreshProof();
+      assert.equal((await deleteKey("Secours")).status, 200);
+      await refreshProof();
+      assert.equal((await deleteKey("Clé principale")).status, 409);
+      const onlyKey = await call({}, "/login", details);
+      assert.equal(onlyKey.data.mfa.options.allowCredentials.length, 1);
+      writeFileSync(clockPath, String(3 * 60_000));
+      assert.equal(
+        (await call({}, "/complete", key(onlyKey.data.mfa))).status,
+        403,
+      );
+      writeFileSync(clockPath, "0");
+      const expiry: Client = {};
+      const expiring = await call(expiry, "/login", details);
+      assert.equal(
+        (await call(expiry, "/complete", key(expiring.data.mfa))).status,
+        200,
+      );
+      writeFileSync(clockPath, String(29 * 60_000));
+      assert.equal((await call(expiry, "/me")).status, 200);
+      assert.equal((await call(admin, "/account/activity", {})).status, 200);
+      writeFileSync(clockPath, String(31 * 60_000));
+      assert.equal((await call(expiry, "/me")).status, 401);
+      assert.equal((await call(admin, "/me")).status, 200);
+      writeFileSync(clockPath, "0");
       const oldCookie = admin.cookie;
       database
         .prepare("INSERT OR REPLACE INTO auth_limits VALUES(?,?,?)")

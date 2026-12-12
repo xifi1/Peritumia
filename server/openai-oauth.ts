@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import {
   createHash,
   createPublicKey,
@@ -33,14 +34,7 @@ const noPlan =
   "L’utilisation du forfait ChatGPT n’a pas été autorisée. Reconnectez le compte et accordez cette permission.";
 const expired =
   "La demande de connexion a expiré. Recommencez depuis Peritumia.";
-class OAuthError extends Error {
-  constructor(
-    message: string,
-    readonly status = 400,
-  ) {
-    super(message);
-  }
-}
+class OAuthError extends PublicError {}
 const random = () => randomBytes(32).toString("base64url");
 type Tokens = {
   access: string;

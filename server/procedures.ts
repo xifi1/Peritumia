@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -21,8 +22,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS procedure_templates(
  id TEXT NOT NULL, owner TEXT NOT NULL, plan TEXT NOT NULL, PRIMARY KEY(workspace_id,id));
 CREATE TABLE IF NOT EXISTS matter_runs(
  matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE, id TEXT NOT NULL, run TEXT NOT NULL, PRIMARY KEY(matter_id,id));`);
-const fail = (msg: string, status = 400) =>
-  Object.assign(new Error(msg), { status });
+const fail = (msg: string, status = 400) => new PublicError(msg, status);
 const stale = () => fail("La procédure a changé. Actualisez le dossier.", 409);
 const title = z
   .string()

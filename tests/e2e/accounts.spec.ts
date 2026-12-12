@@ -153,7 +153,9 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       .click();
     await member.getByRole("button", { name: "Compte & équipe" }).click();
     await expect(
-      member.getByRole("region", { name: "Notice de confidentialité des dépôts" }),
+      member.getByRole("region", {
+        name: "Notice de confidentialité des dépôts",
+      }),
     ).toHaveCount(0);
     for (const width of [390, 320]) {
       await member.setViewportSize({ width, height: 844 });
@@ -228,6 +230,26 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       path: "test-results/account-admin-desktop.png",
       fullPage: true,
     });
+    const remove = page
+      .locator(".account-member")
+      .filter({ hasText: memberEmail })
+      .getByRole("button", { name: "Retirer", exact: true });
+    const preview = page.waitForEvent("dialog");
+    const action = remove.click();
+    const dialog = await preview;
+    const message = dialog.message();
+    await dialog.dismiss();
+    await action;
+    expect(message).toContain("Retirer Alex Lecteur du cabinet");
+    expect(message).toContain("Liens clients");
+    expect(message).toContain("Abonnements à l’agenda");
+    await expect(remove).toBeVisible();
+    page.once("dialog", (dialog) => dialog.accept());
+    await remove.click();
+    await expect(remove).toHaveCount(0);
+    expect(
+      (await context.request.get("/api/state", { headers })).status(),
+    ).toBe(401);
   } finally {
     await context.close();
     await mock.close();

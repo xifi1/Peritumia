@@ -140,7 +140,8 @@ import {
 import { markdownHtml } from "./markdown";
 const MatterCompanies = lazy(() => import("./MatterCompanies"));
 const InpiSettings = lazy(() => import("./InpiSettings"));
-const SecuritySettings = lazy(() => import("./SecuritySettings"));
+const SecurityCenter = lazy(() => import("./SecurityCenter"));
+const AccountSecurity = lazy(() => import("./AccountSecurity"));
 const LitigationTools = lazy(() => import("./LitigationTools"));
 const JudilibreSearch = lazy(() => import("./JudilibreSearch"));
 const JudilibreSettings = lazy(() => import("./JudilibreSettings"));
@@ -3490,7 +3491,10 @@ export default function App({
             {settingsTab === "ai" && aiSettings}
             {settingsTab === "security" && canManage && (
               <Suspense fallback={<Busy text="Ouverture de la sécurité…" />}>
-                <SecuritySettings server={status?.localOnly === false} />
+                <SecurityCenter
+                  key={identity.workspace.id}
+                  server={status?.localOnly === false}
+                />
               </Suspense>
             )}
             {settingsTab === "inpi" && (
@@ -3569,6 +3573,11 @@ export default function App({
                   </p>
                 </section>
               </>
+            )}
+            {settingsTab === "team" && !canManage && (
+              <Suspense fallback={null}>
+                <AccountSecurity key={identity.workspace.id} />
+              </Suspense>
             )}
             {settingsTab === "team" && (
               <AccountSettings

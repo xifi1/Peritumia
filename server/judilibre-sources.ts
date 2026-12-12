@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { currentAccess } from "./access";
@@ -94,11 +95,9 @@ export function retainedDecision(
     entry.sessionId !== sessionId ||
     entry.decision.id !== id
   )
-    throw Object.assign(
-      new Error(
-        "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
-      ),
-      { status: 409 },
+    throw new PublicError(
+      "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
+      409,
     );
   return entry.decision;
 }
@@ -111,11 +110,9 @@ export function resolveJudilibreSelections(
   return items.map(({ id, sourceToken, text }) => {
     const d = retainedDecision(id, sourceToken, revision);
     if (!d.text.includes(text))
-      throw Object.assign(
-        new Error(
-          "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "Source Judilibre expirée ou modifiée. Retirez-la et rouvrez la décision avant de la joindre à nouveau.",
+        409,
       );
     const label =
       d.environment === "sandbox"

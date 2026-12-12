@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { z } from "zod";
 import { sirenSchema } from "../shared/company-search";
 import type {
@@ -41,7 +42,7 @@ const responseLimits = {
   pdf: 4 * Math.ceil(pdfLimit / 3) + 64, // includes a possible PDF data URI wrapper
 };
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const invalid = () =>
   fail("Réponse INPI incomplète ou illisible. Relancez la consultation.", 502);
 const unavailable = () =>

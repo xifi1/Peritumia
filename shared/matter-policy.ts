@@ -5,6 +5,7 @@ export type MatterPolicy = {
   ai: "allowed" | "none" | "local";
   providers: Provider[];
   maskClient: boolean;
+  confidential?: boolean;
   exporter: string | null;
   doubleApproval: boolean;
 };

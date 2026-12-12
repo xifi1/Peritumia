@@ -1,3 +1,4 @@
+import { riskMessage, sensitiveValues } from "../shared/sensitive";
 import { useMemo, useState } from "react";
 import { Modal } from "./components";
 import {
@@ -74,26 +75,52 @@ export default function ChatReviewDialog({
   });
   const [research, setResearch] = useState(false);
   const [editing, setEditing] = useState("");
-  const review = { digest: preview.digest, edits, aliases, research };
+  const [accepted, setAccepted] = useState("");
   const effective = useMemo(
     () => reviewedBlocks(preview.blocks, { edits, aliases }),
     [preview.blocks, edits, aliases],
   );
+  const findings = useMemo(() => sensitiveValues(effective), [effective]);
+  const key = JSON.stringify(findings);
+  const review = {
+    digest: preview.digest,
+    edits,
+    aliases,
+    research: research && !findings.length,
+    sensitiveConfirmed: accepted === key,
+  };
+  const warning = riskMessage(findings, review.sensitiveConfirmed);
+  function maskAll() {
+    const next = [...aliases];
+    for (const f of findings) {
+      if (
+        f.kind === "Clé privée" ||
+        f.kind === "Secret d’accès" ||
+        next.length >= 100
+      )
+        continue;
+      const item = { original: f.value, alias: "Donnée " + (next.length + 1) };
+      if (!aliasError([...next, item])) next.push(item);
+    }
+    setAliases(next);
+    setAccepted("");
+    setError("");
+  }
   const suggestions = useMemo(() => {
     const content = preview.blocks
       .filter((b) => !b.fixed)
       .map((b) => b.text)
       .join("\n");
-    const email =
-      content.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) ?? [];
+    const email = findings.filter((f) => !f.block).map((f) => f.value);
     return [
       ...new Set([
         ...(client && content.includes(client) ? [client] : []),
         ...email,
       ]),
     ].slice(0, 8);
-  }, [preview.blocks, client]);
-  const changed = !!aliases.length || !!Object.keys(edits).length;
+  }, [preview.blocks, client, findings]);
+  const changed =
+    !!findings.length || !!aliases.length || !!Object.keys(edits).length;
   const full = providerContent(
     effective,
     allowsResearch(preview.hasTools, review),
@@ -150,6 +177,34 @@ export default function ChatReviewDialog({
             Le nom du client est masqué pour ce dossier. Vérifiez aussi les
             variantes et les autres données sensibles.
           </p>
+        )}
+        {findings.length > 0 && (
+          <fieldset className="dlp-check">
+            <legend>Vérification locale avant envoi</legend>
+            <p>
+              {[...new Set(findings.map((f) => f.kind))].join(" · ")}. Relisez
+              aussi les informations que la détection automatique peut manquer.
+            </p>
+            {findings.some(
+              (f) => !["Clé privée", "Secret d’accès"].includes(f.kind),
+            ) && (
+              <button type="button" className="secondary" onClick={maskAll}>
+                Pseudonymiser les identifiants détectés
+              </button>
+            )}
+            {!findings.some((f) => f.block) && (
+              <label className="review-option">
+                <input
+                  type="checkbox"
+                  checked={accepted === key}
+                  onChange={(e) => setAccepted(e.target.checked ? key : "")}
+                />
+                Je confirme que les coordonnées restantes peuvent être
+                transmises à ce destinataire.
+              </label>
+            )}
+            {warning && <p role="status">{warning}</p>}
+          </fieldset>
         )}
         <fieldset>
           <legend>Masquer un nom ou une coordonnée</legend>
@@ -327,7 +382,11 @@ export default function ChatReviewDialog({
           <button
             type="button"
             className="primary"
-            disabled={!last.text.trim() || !!(original.trim() || alias.trim())}
+            disabled={
+              !!warning ||
+              !last.text.trim() ||
+              !!(original.trim() || alias.trim())
+            }
             onClick={() => onConfirm(review)}
           >
             Confirmer l’envoi

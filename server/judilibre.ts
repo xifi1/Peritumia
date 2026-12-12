@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess, requireAdmin } from "./access";
@@ -53,7 +54,7 @@ const settings = z.discriminatedUnion("mode", [
 ]);
 
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const invalid = () =>
   fail(
     "La réponse de Judilibre est incomplète ou illisible. Relancez la demande.",

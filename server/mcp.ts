@@ -1,11 +1,10 @@
+import { PublicError } from "./public-error";
 import { createMcpConnection } from "./mcp-client";
 import { parseOpenlegiConfig, type OpenlegiStatus } from "../shared/openlegi";
 const missing = () =>
-  Object.assign(
-    new Error(
-      "Ajoutez votre connexion Openlegi dans Paramètres → Données & Openlegi.",
-    ),
-    { status: 400 },
+  new PublicError(
+    "Ajoutez votre connexion Openlegi dans Paramètres → Données & Openlegi.",
+    400,
   );
 
 // One controller per workspace. No environment or owner configuration fallback.
@@ -40,12 +39,12 @@ export function createPersonalOpenlegi() {
       try {
         const tools = await candidate.getTools();
         if (pending !== candidate || disposed)
-          throw Object.assign(
-            new Error("La configuration a été annulée ou remplacée."),
-            { status: 409 },
+          throw new PublicError(
+            "La configuration a été annulée ou remplacée.",
+            409,
           );
         if (!tools.length)
-          throw new Error(
+          throw new PublicError(
             "Ce serveur ne propose aucun outil Openlegi compatible.",
           );
         const previous = active;

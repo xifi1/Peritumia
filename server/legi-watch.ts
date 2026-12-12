@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { legiReference, type LegiArticle } from "../shared/legi";
@@ -18,11 +19,8 @@ db.exec(`CREATE TABLE IF NOT EXISTS legi_watch_decisions (
   change_id TEXT NOT NULL, data TEXT NOT NULL, PRIMARY KEY(version_id, change_id)
 )`);
 const missing = () =>
-  Object.assign(new Error("Alerte introuvable pour ce document."), {
-    status: 404,
-  });
-const conflict = (message: string) =>
-  Object.assign(new Error(message), { status: 409 });
+  new PublicError("Alerte introuvable pour ce document.", 404);
+const conflict = (message: string) => new PublicError(message, 409);
 const changeKey = z.string().regex(/^[0-9a-f]{64}$/);
 function hasChanges() {
   return !!requireLegi()
@@ -172,9 +170,9 @@ export function decideCitation(
             ? index.article(fields.choice)
             : undefined;
     if (!selected?.exportDate)
-      throw Object.assign(
-        new Error("Choisissez une version disponible pour cette alerte."),
-        { status: 400 },
+      throw new PublicError(
+        "Choisissez une version disponible pour cette alerte.",
+        400,
       );
     const reviewer = String(
       db.prepare("SELECT name FROM users WHERE id=?").get(access.userId)!.name,

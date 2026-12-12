@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { db, get } from "./store";
@@ -16,7 +17,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS matter_companies (
   PRIMARY KEY (matter_id, siren)
 )`);
 const fail = (message: string, status = 409) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 
 function authorize(mid: string, write: boolean) {
   currentAccess(write);

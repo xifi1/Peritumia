@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -39,7 +40,7 @@ db.exec(`
 `);
 
 const fail = (message: string, status = 409) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const noticeId = z.string().regex(/^[ABC]\d{9,16}$/);
 const familyCode = z.enum(
   Object.keys(bodaccFamilies) as [BodaccFamily, ...BodaccFamily[]],

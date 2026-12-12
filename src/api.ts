@@ -4,6 +4,7 @@ export async function api<T = any>(
   body?: unknown,
   method?: string,
   signal?: AbortSignal,
+  retried = false,
 ): Promise<T> {
   const response = await fetch(`/api${path}`, {
     signal,
@@ -20,6 +21,15 @@ export async function api<T = any>(
     );
   });
   if (!response.ok) {
+    if (
+      !retried &&
+      response.status === 428 &&
+      result.code === "REAUTH_REQUIRED"
+    ) {
+      await (await import("./AccountSecurity")).confirmIdentity();
+      signal?.throwIfAborted();
+      return api<T>(path, body, method, signal, true);
+    }
     if (response.status === 401 && !path.startsWith("/auth/"))
       window.dispatchEvent(new Event("peritumia-auth-expired"));
     throw Object.assign(new Error(result.error || "La demande a échoué."), {

@@ -2,18 +2,18 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Ce guide concerne la **bêta 6**. Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
+Ce guide concerne la **bêta 7**. Depuis la bêta 6, conservez vos volumes, le nom DNS de l’application et le kit existant. Avant de mettre à jour, sauvegardez et vérifiez la restauration, prévenez tous les membres du passage obligatoire aux clés d’accès et préparez un second authentificateur. Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 
-- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2, au moins 6 Go de RAM et 15 Go libres. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
+- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2 récent. Pour dimensionner un premier essai avec l’antivirus, nous conseillons 10 Go de RAM et 20 Go libres. Mesurez la charge réelle des imports et de l’éditeur. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
 - Des volumes sur disque chiffré, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
 - Deux noms DNS distincts, par exemple `juridique.votre-cabinet.fr` et `office.votre-cabinet.fr`, avec des enregistrements A et, si utilisé, AAAA pointant vers le serveur. Ne publiez pas d’AAAA vers une machine inaccessible.
 - Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie. Express et Euro-Office restent sur le réseau interne.
-- Un service SMTP autorisant l’expéditeur choisi. Configurez les enregistrements SPF/DKIM/DMARC selon sa documentation. L’accès sortant à SMTP, aux autorités de certificats et aux services IA/MCP configurés doit être possible.
+- Un service SMTP autorisant l’expéditeur choisi. Configurez les enregistrements SPF/DKIM/DMARC selon sa documentation. Les sorties vers SMTP, les autorités de certificats, les mises à jour ClamAV et les services IA/MCP choisis doivent être autorisées selon la [matrice des flux](security/exploitation.md).
 - Ce profil prévoit **un seul proxy Caddy directement exposé**, sans CDN ou proxy intermédiaire. Ne publiez pas le port 3001 : l’application fait confiance à un seul saut proxy, dont Caddy remplace les en-têtes transmis par le client.
 
-Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de certification, utilisez un VPN et une infrastructure TLS adaptée ; le profil automatique fourni ne configure pas les challenges DNS ni votre autorité privée.
+Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de certification, utilisez un VPN et une infrastructure TLS adaptée. Le profil automatique fourni ne configure pas les challenges DNS ni votre autorité privée.
 
 ## Configurer l’installation
 
@@ -37,6 +37,9 @@ Cette commande crée `.env.server` avec des permissions `0600`, un secret Euro-O
 | `SMTP_USER`, `SMTP_PASSWORD` | Identifiants SMTP, ou tous deux vides uniquement si votre relais autorise explicitement cette installation sans authentification. |
 | `OPENLEGI_ALLOWED_ENDPOINTS` | Origines HTTPS Openlegi et adresses IP de destination autorisées, séparées par des virgules. Une valeur vide bloque les connexions MCP de tous les espaces, y compris les espaces personnels et les configurations existantes. |
 | `AI_ALLOWED_ORIGINS` | Origines autorisées pour Ollama et Open WebUI, séparées par des virgules. |
+| `PERITUMIA_BACKUP_MAX_HOURS` | Seuil de retard de la sauvegarde, 24 heures par défaut. |
+| `PERITUMIA_CSP_MODE` | `enforce` par défaut. Réserver `report` au diagnostic temporaire sur données fictives. |
+| `PERITUMIA_SYSLOG_HOST`, `PERITUMIA_SYSLOG_CA`, `PERITUMIA_SYSLOG_CERT`, `PERITUMIA_SYSLOG_KEY` | Collecteur TLS facultatif. Voir [le guide d’exploitation](security/exploitation.md). |
 
 Pour autoriser un connecteur de recherche, demandez à votre prestataire son origine HTTPS et une adresse IP stable. Par exemple, la valeur fictive `https://mcp.cabinet.example=192.0.2.10` associe cette origine à une IP de documentation. Remplacez les deux avant usage. Pour IPv6, inscrivez l’adresse après le signe égal sans crochets. Le serveur contacte directement cette IP et vérifie le certificat TLS pour le nom d’hôte d’origine. Un port personnalisé fait partie de l’origine. Le service MCP doit respecter la négociation HTTP sans compression (`Accept-Encoding: identity`). Le chemin du service et les identifiants sont saisis dans les paramètres de l’espace. Une modification de l’adresse par le prestataire nécessite une mise à jour de la configuration puis un redémarrage de l’application. Limitez également les règles de sortie du conteneur aux adresses et ports des services utilisés.
 
@@ -54,22 +57,28 @@ Vérifiez la configuration avant de démarrer.
 
 ## Démarrer une installation neuve
 
+Indiquez un nom de fichier neuf sur un support privé chiffré, amovible et distinct de la destination des sauvegardes. Vérifiez le montage avant d’utiliser ce chemin. Le lanceur contrôle que le dossier existe hors du projet. Il ne peut pas prouver son emplacement physique.
+
+```sh
+export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
+```
+
 Choisissez le mode de déverrouillage **avant le premier démarrage**.
 
 - Pour exiger l’intervention d’un exploitant au démarrage, utilisez `./scripts/peritumia-server.sh up --manual`. Choisissez dans le terminal une phrase secrète de 20 à 1 024 octets, indépendante des mots de passe des comptes.
-- Pour permettre un redémarrage sans intervention, utilisez `./scripts/peritumia-server.sh up`. Par défaut, la clé de démarrage est conservée dans un volume `unlock` distinct de `app-data`. Pour utiliser une [clé de démarrage externe](installation.md#clé-de-démarrage-externe), exportez `PERITUMIA_MASTER_FILE` avec le chemin absolu du fichier privé de 32 octets fourni par votre gestionnaire de secrets avant le premier lancement.
+- Pour permettre un redémarrage sans intervention, exportez `PERITUMIA_MASTER_FILE` avec le chemin absolu de la [clé de démarrage externe](installation.md#clé-de-démarrage-externe) de 32 octets bruts fournie par votre gestionnaire de secrets. Excluez cette clé des copies du serveur. Utilisez `./scripts/peritumia-server.sh up --automatic`. Gardez la variable définie pour toutes les opérations de cette installation.
 
-Le lanceur crée la base SQLCipher et indique le chemin du fichier de secours dans le terminal. Vous pouvez choisir à l’avance un chemin de fichier neuf avec `PERITUMIA_RECOVERY_FILE`. Vérifiez le kit à l’arrêt, placez-le dans le coffre hors ligne et retirez sa copie du serveur. Le [guide de chiffrement](security/chiffrement.md) explique comment conserver et tester les moyens de récupération sans transmettre de secret au navigateur.
+Le lanceur crée la base SQLCipher et indique le chemin du fichier de secours dans le terminal. Vérifiez le kit à l’arrêt, démontez son support et placez-le dans le coffre hors ligne. Une installation existante peut toujours redémarrer avec `up` sans option. Si elle utilisait la clé de volume locale de la bêta 6, planifiez la transition en mode manuel avant de réunir les volumes dans un instantané. Vérifiez ensuite le kit et la restauration. Le [guide de chiffrement](security/chiffrement.md) explique comment conserver et tester les moyens de récupération sans transmettre de secret au navigateur.
 
-`up` vérifie le SMTP, attend l’application et Euro-Office, puis démarre Caddy. Les certificats sont obtenus et renouvelés automatiquement lorsque le DNS et les ports permettent la validation. Contrôlez `./scripts/peritumia-server.sh status` et les messages effectivement reçus, y compris les indésirables. En mode manuel, après un redémarrage de l’hôte, arrêtez les conteneurs avec `./scripts/peritumia-server.sh stop` puis lancez `./scripts/peritumia-server.sh up` pour saisir la phrase.
+`up` vérifie le SMTP, démarre le scanner et son service de mises à jour, attend le service documentaire, l’application et Euro-Office, puis démarre Caddy. Les certificats sont obtenus et renouvelés automatiquement lorsque le DNS et les ports permettent la validation. Contrôlez `./scripts/peritumia-server.sh status` et les messages effectivement reçus, y compris les indésirables. En mode manuel, après un redémarrage de l’hôte, arrêtez les conteneurs avec `./scripts/peritumia-server.sh stop` puis lancez `./scripts/peritumia-server.sh up` pour saisir la phrase.
 
 Ouvrez **`https://votre-APP_DOMAIN/app`**. Contrôlez la validité du certificat sur les deux domaines. Caddy conserve les certificats dans des volumes dédiés. `status` ne garantit pas à lui seul leur délivrance ; les erreurs ACME apparaissent dans `logs`.
 
 ## Premier compte et invitations
 
-1. Sur la page de connexion, choisissez **Créer un compte**. Renseignez votre identité, votre adresse e-mail, un mot de passe d’au moins 12 caractères, le nom du cabinet et le `SETUP_TOKEN` lu dans le fichier privé du serveur.
+1. Sur la page de connexion, choisissez **Créer un compte**. Renseignez votre identité, votre adresse e-mail, un mot de passe d’au moins 15 caractères, le nom du cabinet et le `SETUP_TOKEN` lu dans le fichier privé du serveur.
 2. Ouvrez l’e-mail reçu et cliquez sur **Confirmer mon adresse e-mail**. Le lien expire après 24 heures ; la consultation du lien seule ne le consomme pas.
-3. Connectez-vous et suivez les premiers pas. Configurez les clés IA et Openlegi du cabinet ; aucune clé personnelle ne sert de repli pour ses membres.
+3. Reconnectez-vous dans le même navigateur sous dix minutes et enregistrez une clé d’accès WebAuthn. Tous les comptes du serveur doivent présenter un second facteur. Inscrivez un deuxième authentificateur indépendant et vérifiez-le avant de continuer. Suivez les [consignes de secours des comptes](security/comptes.md). Configurez ensuite les clés IA et Openlegi du cabinet.
 4. Dans **Paramètres → Compte & équipe**, saisissez l’adresse et le rôle du membre puis **Envoyer l’invitation par e-mail**. Un lien personnel valable 7 jours est confié au service SMTP ; aucun token n’est retourné à l’administrateur dans ce mode.
 5. Le destinataire crée son compte depuis ce lien ou l’accepte avec un compte existant de la même adresse. Une invitation ne peut être utilisée qu’une fois. **Révoquer l’invitation** bloque le lien. Pour renvoyer, créez une nouvelle invitation pour la même adresse : elle remplace la précédente.
 
@@ -79,7 +88,7 @@ Après le premier compte, l’inscription libre est fermée en mode serveur. Les
 
 **Mot de passe oublié ?** envoie un lien valable **30 minutes** à l’adresse du compte. La réponse à l’écran reste la même si l’adresse est inconnue. Les demandes sont limitées par adresse et par origine réseau ; ces compteurs sont persistants et expirent après 15 minutes.
 
-Le formulaire demande deux fois le nouveau mot de passe. La validation consomme le lien, annule les autres liens du compte et ferme toutes ses sessions, y compris les capacités d’accès à un éditeur déjà ouvert. Reconnectez-vous ensuite. Un changement du mot de passe depuis les paramètres annule également les liens précédents.
+Le formulaire demande deux fois le nouveau mot de passe de 15 caractères minimum. Cette procédure ne désactive aucune clé d’accès. La validation consomme le lien, annule les autres liens du compte et ferme toutes ses sessions, y compris les capacités d’accès à un éditeur déjà ouvert. Reconnectez-vous ensuite. Un changement du mot de passe depuis les paramètres annule également les liens précédents.
 
 Les jetons sont aléatoires. Seules leurs empreintes sont conservées dans la base SQLCipher. Les liens envoyés utilisent un fragment d’URL retiré de la barre d’adresse après lecture. Aucun mot de passe n’est envoyé par e-mail. Gardez ces jetons et ces liens privés.
 
@@ -149,9 +158,9 @@ Comparez la date et l’empreinte annoncées au registre indépendant. Une archi
 ./scripts/peritumia-server.sh verify
 ```
 
-Avec `--manual`, fournissez une nouvelle phrase de démarrage. Choisissez explicitement `--automatic` à sa place pour autoriser le démarrage automatique. Pour une archive issue du mode manuel, ce choix est obligatoire. Une base existante ne sera pas remplacée. La destination conserve sa configuration, y compris son secret Euro-Office. Retirez le kit du serveur après utilisation.
+Avec `--manual`, fournissez une nouvelle phrase de démarrage. Pour autoriser le démarrage automatique, fournissez la clé externe et choisissez `--automatic`. Le profil serveur impose ce choix explicite quelle que soit l’origine de l’archive. Une base existante ne sera pas remplacée. La destination conserve sa configuration, y compris son secret Euro-Office. Retirez le kit du serveur après utilisation.
 
-Vérifiez l’installation sur des domaines et ports disponibles, en évitant les conflits avec le serveur en service. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, les rôles, les dossiers, les pièces, l’éditeur et les exports. Ne basculez le trafic des utilisateurs qu’après validation. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
+Les clés d’accès sont liées au nom DNS de l’application. Conservez `APP_DOMAIN` pour une reprise de service. Pour tester une restauration complète, utilisez une infrastructure isolée, un DNS de test privé, des certificats adaptés et un relais SMTP fictif. Ne modifiez pas le DNS de production pendant cet exercice. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, les rôles, les dossiers, les pièces, l’éditeur et les exports. Ne basculez le trafic des utilisateurs qu’après validation. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
 
 ## Récupérer ou renouveler les clés
 
@@ -162,13 +171,13 @@ Un administrateur de l’espace peut lire l’empreinte du kit actuel dans **Par
 ./scripts/peritumia-server.sh recovery-check /support/kit.recovery.key
 ```
 
-Pour un simple contrôle, retirez le kit puis relancez `./scripts/peritumia-server.sh up`. En cas de perte de l’accès de démarrage, consultez la [procédure de secours](security/chiffrement.md) avant `recover`. La rotation de la clé de base avec `rotate-key` conserve le kit. Pour changer le destinataire de secours, utilisez `rotate-recovery`. Après toute rotation, testez la récupération et créez une nouvelle sauvegarde. Les archives antérieures requièrent leur kit d’origine.
+Pour un simple contrôle, retirez le kit puis relancez `./scripts/peritumia-server.sh up`. En cas de perte de l’accès de démarrage, consultez la [procédure de secours](security/chiffrement.md) avant `recover`. La rotation de la clé de base avec `rotate-key` conserve le kit. Pour changer le destinataire de secours, indiquez un nouveau chemin `PERITUMIA_RECOVERY_FILE` sur le support privé puis utilisez `rotate-recovery`. Après toute rotation, testez la récupération et créez une nouvelle sauvegarde. Les archives antérieures requièrent leur kit d’origine.
 
 ## Limites à intégrer à votre exploitation
 
-Le chiffrement au repos ne protège pas contre un accès complet au serveur actif. En mode automatique, une copie réunissant les volumes des données et du déverrouillage peut permettre d’ouvrir la base. Protégez les disques, les instantanés, les exports et les comptes d’administration. L’index public LEGI reste en clair. Le MFA, le SSO et un audit externe restent à organiser selon les besoins du cabinet.
+Le chiffrement au repos ne protège pas contre un accès complet au serveur actif. En mode automatique, une copie réunissant les volumes des données et du déverrouillage peut permettre d’ouvrir la base. Protégez les disques, les instantanés, les exports et les comptes d’administration. L’index public LEGI reste en clair. Le serveur impose une clé d’accès WebAuthn. Le SSO et un audit externe restent à organiser selon les besoins du cabinet. Vérifiez le chiffrement des volumes sur Linux avec `./scripts/peritumia-server.sh check-storage`. Le [guide d’exploitation](security/exploitation.md) décrit les limites de cette vérification, la collecte TLS, les copies immuables facultatives et les exercices de reprise.
 
-Exploitez une seule instance de l’application. Les sessions restent en mémoire et expirent après 4 h sans interaction, après 12 h depuis la connexion ou au redémarrage. Supervisez l’espace disque, les certificats, la disponibilité des services et les retours du relais SMTP. Les e-mails sont expédiés directement, sans file de reprise. Après une panne ou un redémarrage, une nouvelle demande de lien peut être nécessaire.
+Exploitez une seule instance de l’application. Les sessions restent en mémoire et expirent après 30 minutes sans interaction, après 12 h depuis la connexion ou au redémarrage. Supervisez l’espace disque, les certificats, la disponibilité des services et les retours du relais SMTP. Les e-mails sont expédiés directement, sans file de reprise. Après une panne ou un redémarrage, une nouvelle demande de lien peut être nécessaire.
 
 Caddy n’active pas de journal d’accès dans ce profil. Euro-Office et l’infrastructure peuvent avoir leurs propres journaux/caches, contenant des URL à capacités : protégez-les et définissez leurs durées. Les volumes Docker conservent leurs données au-delà d’un arrêt ; `down -v` les détruit. Consultez [les flux de données et limites de conservation](privacy.md). Aucune Analytics Vercel n’est chargée dans l’application auto-hébergée.
 
@@ -185,6 +194,6 @@ npm run test:server
 
 Le test du [cycle de sauvegarde et de restauration](installation.md#reproduire-la-validation-dinstallation) se lance séparément avec `npm run test:docker`.
 
-`test:server` crée un projet et des volumes propres, un SMTP TLS fictif et un Caddy à certificats locaux, sur les ports de boucle locale 18444/18445. Il n’utilise aucun domaine public, aucune autorité ACME distante et n’envoie aucun vrai e-mail. Il vérifie le premier compte, la vérification d’adresse, l’invitation, le cookie Secure, la récupération sur mobile et Euro-Office derrière HTTPS. Il détruit exclusivement les conteneurs et volumes de son projet ; les diagnostics privés éventuels sont conservés sous `.data/server-validation-*`. Les certificats de test ne sont acceptés que par le navigateur de test ; aucune confiance TLS globale n’est modifiée. Le test s’exécute aussi dans le job Docker hebdomadaire/manuellement déclenché de la CI.
+`test:server` crée un projet et des volumes propres, un SMTP TLS fictif et un Caddy à certificats locaux, sur les ports de boucle locale 18444/18445. Il n’utilise aucun domaine public, aucune autorité ACME distante et n’envoie aucun vrai e-mail. Il vérifie le premier compte, la vérification d’adresse, l’invitation, le cookie Secure, la récupération sur mobile et Euro-Office derrière HTTPS. Il détruit exclusivement les conteneurs et volumes de son projet ; les diagnostics privés éventuels sont conservés sous `.data/server-validation-*`. Les certificats de test ne sont acceptés que par le navigateur de test ; aucune confiance TLS globale n’est modifiée. Le job Docker de la CI exécute aussi ce test pour les demandes de fusion, les publications sur main, les tags de version et les contrôles périodiques.
 
 Sources : [HTTPS automatique Caddy](https://caddyserver.com/docs/automatic-https), [Express derrière un proxy](https://expressjs.com/en/guide/behind-proxies.html), [configuration SMTP Nodemailer](https://nodemailer.com/smtp), [récupération de mot de passe OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html).

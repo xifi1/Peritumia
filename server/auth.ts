@@ -1,15 +1,15 @@
+import { PublicError } from "./public-error";
 import express from "express";
 import {
   randomBytes,
   randomUUID,
   createHash,
-  scrypt,
   timingSafeEqual,
 } from "node:crypto";
 import { z } from "zod";
 import { renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { db, dataDir } from "./store";
+import { db, dataDir, list } from "./store";
 import { checkAdminTransfer } from "./matter-policy";
 import { serverMode } from "./runtime";
 import { mailEnabled, sendAccountMail } from "./mail";
@@ -20,21 +20,33 @@ import {
   type Access,
   type Role,
 } from "./access";
-const derive = (value: string, salt: string, length: number) =>
-  new Promise<Buffer>((resolve, reject) =>
-    scrypt(
-      value,
-      salt,
-      length,
-      { N: 32768, r: 8, p: 1, maxmem: 64 * 1024 * 1024 },
-      (error, key) => (error ? reject(error) : resolve(key)),
-    ),
-  );
+import {
+  legacyPassword,
+  newPassword,
+  passwordHash,
+  verifyPassword,
+} from "./account-password";
+import {
+  initPasskeys,
+  allowFirstKey,
+  beginPasskey,
+  cancelChallenges,
+  finishPasskey,
+  hasKey,
+  mayEnroll,
+  pruneChallenges,
+  removeKey,
+  userKeys,
+} from "./passkeys";
+export { securityCoverage } from "./passkeys";
+import { recordSecurity } from "./security-log";
+
 const error = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const hash = (value: string) =>
   createHash("sha256").update(value).digest("hex");
-const TTL = 4 * 3600000;
+const TTL = serverMode ? 30 * 60_000 : 4 * 3600000;
+const confirmationTTL = 5 * 60_000;
 const maximumLifetime = 12 * 3600000;
 db.exec(`CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT UNIQUE NOT NULL,name TEXT NOT NULL,password TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY,name TEXT NOT NULL,kind TEXT NOT NULL);
@@ -86,6 +98,14 @@ if (
   db.exec(
     "ALTER TABLE invitations ADD COLUMN delivery TEXT NOT NULL DEFAULT 'unknown'",
   );
+if (
+  !db
+    .prepare("PRAGMA table_info(invitations)")
+    .all()
+    .some((c) => c.name === "issued_by")
+)
+  db.exec("ALTER TABLE invitations ADD COLUMN issued_by TEXT");
+initPasskeys();
 const firstAccount = () => !db.prepare("SELECT 1 FROM users LIMIT 1").get();
 const legacyClaimRequired = () =>
   !serverMode &&
@@ -115,15 +135,25 @@ type LoginSession = {
   userId: string;
   workspaceId: string;
   seen: number;
+  device: string;
+  handle: string;
+  created: number;
+  confirmedAt: number;
+  keyProofAt?: number;
   expires: number;
 };
 const sessions = new Map<string, LoginSession>();
 const attempts = new Map<string, { count: number; until: number }>();
 const email = z.string().trim().toLowerCase().email().max(254);
+// Only show our own password policy messages. Never return raw validator details.
 const password = z
   .string()
-  .min(12, "Utilisez au moins 12 caractères.")
-  .max(128);
+  .max(128)
+  .transform((value) => {
+    const result = newPassword.safeParse(value);
+    if (!result.success) throw error(result.error.issues[0].message);
+    return result.data;
+  });
 const roleSchema = z.enum(["admin", "editor", "reader"]);
 function member(userId: string, workspaceId: string) {
   return db
@@ -141,7 +171,8 @@ export function accessFor(sessionId: string): Access | undefined {
   if (!m || !roleSchema.safeParse(m.role).success) return;
   const epoch = memberEpoch(s.workspaceId, s.userId);
   return {
-    ...s,
+    userId: s.userId,
+    workspaceId: s.workspaceId,
     role: String(m.role) as Role,
     sessionId,
     validate: () => {
@@ -171,12 +202,65 @@ function setCookie(res: express.Response, token: string, expires: number) {
     maxAge: Math.min(TTL, expires - Date.now()),
   });
 }
+function deviceName(req: express.Request) {
+  // Avoid storing raw browser fingerprints, IP addresses, or arbitrary UI labels.
+  const agent = req.get("user-agent") || "";
+  const browser = /Edg\//.test(agent)
+    ? "Edge"
+    : /Firefox\//.test(agent)
+      ? "Firefox"
+      : /Chrome\//.test(agent)
+        ? "Chrome"
+        : /Safari\//.test(agent)
+          ? "Safari"
+          : "Navigateur";
+  const platform = /iPhone|iPad/.test(agent)
+    ? "iOS"
+    : /Android/.test(agent)
+      ? "Android"
+      : /Windows/.test(agent)
+        ? "Windows"
+        : /Mac OS/.test(agent)
+          ? "macOS"
+          : /Linux/.test(agent)
+            ? "Linux"
+            : "";
+  return browser + (platform ? " · " + platform : "");
+}
 function login(res: express.Response, userId: string, workspaceId: string) {
   const token = randomBytes(32).toString("base64url");
-  const expires = Date.now() + maximumLifetime;
-  sessions.set(hash(token), { userId, workspaceId, seen: Date.now(), expires });
+  const now = Date.now(),
+    expires = now + maximumLifetime;
+  const session = {
+    userId,
+    workspaceId,
+    seen: now,
+    expires,
+    created: now,
+    confirmedAt: now,
+    device: deviceName(res.req),
+    handle: randomUUID(),
+  };
+  if (!member(userId, workspaceId)) throw error("Accès révoqué.", 403);
+  recordSecurity("login", session);
+  sessions.set(hash(token), session);
   setCookie(res, token, expires);
   return accessFor(hash(token))!;
+}
+function sessionTime(s: LoginSession) {
+  const now = Date.now();
+  return {
+    remaining: Math.max(0, Math.min(s.seen + TTL, s.expires) - now),
+    absolute: Math.max(0, s.expires - now),
+  };
+}
+function identifyUser(userId: string) {
+  const workspace = db
+    .prepare(
+      "SELECT w.id FROM workspaces w JOIN memberships m ON m.workspace_id=w.id WHERE m.user_id=? ORDER BY w.kind DESC LIMIT 1",
+    )
+    .get(userId);
+  if (workspace) return { userId, workspaceId: String(workspace.id) };
 }
 function identity(access: Access) {
   const user = db
@@ -189,6 +273,7 @@ function identity(access: Access) {
     .all(access.userId);
   return {
     user,
+    session: sessionTime(sessions.get(access.sessionId)!),
     accessEpoch: memberEpoch(access.workspaceId, access.userId),
     workspace: workspaces.find((w) => w.id === access.workspaceId),
     workspaces,
@@ -208,18 +293,6 @@ function rateLimit(req: express.Request, address: string) {
     until: Date.now() + 15 * 60000,
   });
   return id;
-}
-async function passwordHash(value: string) {
-  const salt = randomBytes(16).toString("hex");
-  const derived = (await derive(value, salt, 64)) as Buffer;
-  return `${salt}:${derived.toString("hex")}`;
-}
-async function verifyPassword(value: string, stored?: string) {
-  const [salt, expected] = (
-    stored || "00000000000000000000000000000000:" + "00".repeat(64)
-  ).split(":");
-  const derived = (await derive(value, salt, 64)) as Buffer;
-  return timingSafeEqual(derived, Buffer.from(expected, "hex")) && !!stored;
 }
 function invitation(token: string) {
   const invite = db
@@ -264,9 +337,10 @@ function limited(key: string, max: number, duration = 15 * 60000) {
   );
   return false;
 }
-function revokeSessions(userId: string) {
+function revokeSessions(userId: string, except?: string) {
+  cancelChallenges(userId);
   for (const [id, session] of sessions)
-    if (session.userId === userId) sessions.delete(id);
+    if (session.userId === userId && id !== except) sessions.delete(id);
 }
 function sendToken(user: any, purpose: "reset" | "verify") {
   const token = randomBytes(32).toString("base64url");
@@ -328,7 +402,12 @@ for (const purpose of ["reset", "verify"] as const) {
     const addressLimited = limited(`mail-address:${address}`, 3);
     if (!ipLimited && !addressLimited) {
       const user = db.prepare("SELECT * FROM users WHERE email=?").get(address);
-      if (user && (purpose === "reset" || !emailVerified(user)))
+      if (
+        user &&
+        (purpose === "reset" ||
+          !emailVerified(user) ||
+          (serverMode && !hasKey(String(user.id))))
+      )
         sendToken(user, purpose);
     }
     res.json({
@@ -359,6 +438,7 @@ authApi.post("/reset/confirm", async (req, res) => {
     throw e;
   }
   revokeSessions(userId);
+  recordSecurity("recovery", identifyUser(userId));
   res.clearCookie("pt_auth", {
     path: "/api",
     httpOnly: true,
@@ -385,6 +465,7 @@ authApi.post("/verify/confirm", (req, res) => {
     db.exec("ROLLBACK");
     throw e;
   }
+  allowFirstKey(res, String(row.user_id), String(row.password));
   res.json({ ok: true });
 });
 authApi.get("/me", (req, res) => {
@@ -518,6 +599,13 @@ authApi.post("/register", async (req, res) => {
     sendToken(db.prepare("SELECT * FROM users WHERE id=?").get(id), "verify");
     return void res.status(201).json({ verificationRequired: true });
   }
+  if (serverMode) {
+    // SMTP-delivered invitation proves control of the address in this browser.
+    allowFirstKey(res, id, digest);
+    return void res.status(201).json({
+      mfa: await beginPasskey(req, { userId: id, workspaceId }, "enroll"),
+    });
+  }
   res.status(201).json(identity(login(res, id, workspaceId)));
 });
 authApi.post("/login", async (req, res) => {
@@ -526,29 +614,89 @@ authApi.post("/login", async (req, res) => {
     .parse(req.body);
   const limit = rateLimit(req, b.email);
   const user = db.prepare("SELECT * FROM users WHERE email=?").get(b.email);
-  if (!(await verifyPassword(b.password, user?.password as string | undefined)))
-    throw error("Adresse e-mail ou mot de passe incorrect.", 401);
+  const invalid = () => error("Adresse e-mail ou mot de passe incorrect.", 401);
   if (
-    db.prepare("SELECT password FROM users WHERE id=?").get(user!.id)
-      ?.password !== user!.password
-  )
-    throw error("Adresse e-mail ou mot de passe incorrect.", 401);
-  if (serverMode && !emailVerified(user))
+    !(await verifyPassword(b.password, user?.password as string | undefined)) ||
+    !user
+  ) {
+    if (user) recordSecurity("login", identifyUser(String(user.id)), "failure");
+    throw invalid();
+  }
+  const userId = String(user.id);
+  const old = String(user.password);
+  const replacement = legacyPassword(old)
+    ? await passwordHash(b.password)
+    : undefined;
+  const current = db.prepare("SELECT * FROM users WHERE id=?").get(userId);
+  const who = identifyUser(userId);
+  if (!current || !who || current.password !== old) throw invalid();
+  if (serverMode && !emailVerified(current))
     return void res.status(403).json({
       error:
         "Vérifiez votre adresse e-mail avant de vous connecter. Vous pouvez demander un nouveau lien de vérification.",
       code: "EMAIL_UNVERIFIED",
     });
-  attempts.delete(limit);
-  const workspace = db
-    .prepare(
-      "SELECT w.id FROM workspaces w JOIN memberships m ON m.workspace_id=w.id WHERE m.user_id=? ORDER BY w.kind DESC LIMIT 1",
+  const enrolled = hasKey(userId);
+  if (serverMode && !enrolled && !mayEnroll(req, userId, old)) {
+    if (
+      !limited("mail-ip:" + req.ip, 10) &&
+      !limited("mail-address:" + b.email, 3)
     )
-    .get(user!.id)!;
+      sendToken(current, "verify");
+    return void res.status(403).json({
+      error:
+        "Pour inscrire votre première clé d’accès, ouvrez le lien de vérification envoyé par e-mail puis reconnectez-vous dans ce navigateur sous dix minutes. Si nécessaire, demandez un nouveau lien.",
+      code: "VERIFY_FOR_MFA",
+    });
+  }
+  if (replacement) {
+    db.exec("BEGIN IMMEDIATE");
+    try {
+      db.prepare("UPDATE users SET password=? WHERE id=? AND password=?").run(
+        replacement,
+        userId,
+        old,
+      );
+      db.prepare(
+        "UPDATE account_tokens SET password_version=? WHERE user_id=? AND password_version=?",
+      ).run(hash(replacement), userId, hash(old));
+      db.exec("COMMIT");
+    } catch (e) {
+      db.exec("ROLLBACK");
+      throw e;
+    }
+    if (!enrolled) allowFirstKey(res, userId, replacement);
+  }
+  attempts.delete(limit);
   sessions.delete(sessionId(req));
-  res.json(identity(login(res, String(user!.id), String(workspace.id))));
+  if (serverMode || enrolled)
+    return void res.json({
+      mfa: await beginPasskey(req, who, enrolled ? "signin" : "enroll"),
+    });
+  res.json(identity(login(res, userId, who.workspaceId)));
+});
+authApi.post("/complete", async (req, res) => {
+  const who = await finishPasskey(req, "login", undefined, (actor) =>
+    recordSecurity("login", actor, "failure"),
+  );
+  if (who.purpose === "enroll") {
+    revokeSessions(who.userId);
+    recordSecurity("enroll", who);
+    // Registration alone is not proof of possession. Require an assertion before issuing a session.
+    return void res.json({ mfa: await beginPasskey(req, who, "signin") });
+  }
+  sessions.delete(sessionId(req));
+  res.json(identity(login(res, who.userId, who.workspaceId)));
 });
 authApi.post("/logout", (req, res) => {
+  const actor = accessFor(sessionId(req));
+  if (actor) recordSecurity("logout", actor);
+  res.clearCookie("pt_enroll", {
+    path: "/api/auth",
+    httpOnly: true,
+    sameSite: "strict",
+    secure: true,
+  });
   sessions.delete(sessionId(req));
   res.clearCookie("pt_auth", {
     path: "/api",
@@ -568,6 +716,26 @@ authApi.get("/invitation/:token", (req, res) => {
   const i = invitation(z.string().max(100).parse(req.params.token));
   res.json({ workspaceName: i.name, email: i.email, role: i.role });
 });
+// Keep the gate before all workspace routers. Match Express' case-insensitive,
+// optional trailing slash behavior, including alternative workspace entry points.
+function sensitive(req: express.Request) {
+  if (req.method === "GET" || req.method === "HEAD") return false;
+  const path = req.path.toLowerCase().replace(/\/$/, "");
+  return (
+    /^\/account\/(?:members|invitations|password|teams|sessions|keys)(?:\/|$)/.test(
+      path,
+    ) ||
+    /^\/security(?:\/|$)/.test(path) ||
+    [
+      "/keys",
+      "/openlegi/config",
+      "/inpi/settings",
+      "/judilibre/settings",
+    ].includes(path) ||
+    /^\/matters\/[^/]+\/policy$/.test(path) ||
+    (req.method === "DELETE" && /^\/matters\/[^/]+$/.test(path))
+  );
+}
 export const requireAuth: express.RequestHandler = (req, res, next) => {
   const id = sessionId(req),
     access = accessFor(id);
@@ -575,6 +743,16 @@ export const requireAuth: express.RequestHandler = (req, res, next) => {
     return void res
       .status(401)
       .json({ error: "Connectez-vous pour ouvrir votre espace." });
+  const session = sessions.get(id)!;
+  if (sensitive(req)) {
+    const changingKey = /^\/account\/keys(?:\/|$)/i.test(req.path);
+    const proof = changingKey ? session.keyProofAt : session.confirmedAt;
+    if (!proof || Date.now() - proof >= confirmationTTL)
+      return void res.status(428).json({
+        code: "REAUTH_REQUIRED",
+        error: "Confirmez votre identité avant cette opération.",
+      });
+  }
   runWithAccess(access, next);
 };
 export const accountApi = express.Router();
@@ -583,6 +761,100 @@ accountApi.post("/activity", (req, res) => {
   session.seen = Date.now();
   const token = req.headers.cookie!.match(/(?:^|; )pt_auth=([\w-]+)/)![1];
   setCookie(res, token, session.expires);
+  res.json({ ok: true, session: sessionTime(session) });
+});
+accountApi.get("/security", (_req, res) => {
+  const a = currentAccess();
+  const devices = [];
+  for (const [id, s] of sessions) {
+    if (s.userId !== a.userId || !accessFor(id)) continue;
+    devices.push({
+      id: s.handle,
+      device: s.device,
+      created: s.created,
+      seen: s.seen,
+      current: id === a.sessionId,
+    });
+  }
+  res.json({ mandatory: serverMode, keys: userKeys(a.userId), devices });
+});
+accountApi.post("/sessions/revoke", (req, res) => {
+  const a = currentAccess();
+  const target = z.uuid().parse(req.body.id);
+  for (const [id, s] of sessions)
+    if (s.userId === a.userId && s.handle === target && id !== a.sessionId) {
+      sessions.delete(id);
+      recordSecurity("revoke", a);
+      return void res.json({ ok: true });
+    }
+  throw error("Cette autre session n’existe plus.", 404);
+});
+function confirmed(a: Access) {
+  currentAccess();
+  const s = sessions.get(a.sessionId)!;
+  recordSecurity("reauth", a);
+  s.confirmedAt = s.keyProofAt = Date.now();
+}
+accountApi.post("/confirm", async (req, res) => {
+  const a = currentAccess();
+  if (limited("confirm:" + a.userId, 20))
+    throw error("Trop de tentatives. Réessayez plus tard.", 429);
+  if (hasKey(a.userId)) {
+    return void res.json({
+      mfa: await beginPasskey(req, a, "confirm", a.sessionId),
+    });
+  }
+  if (serverMode) throw error("Une clé d’accès est requise.", 403);
+  const supplied = z.string().min(1).max(128).parse(req.body.password);
+  const user = db
+    .prepare("SELECT password FROM users WHERE id=?")
+    .get(a.userId)!;
+  if (
+    !(await verifyPassword(supplied, String(user.password))) ||
+    hasKey(a.userId)
+  ) {
+    recordSecurity("reauth", a, "failure");
+    throw error("Mot de passe incorrect.", 403);
+  }
+  confirmed(a);
+  res.json({ ok: true });
+});
+accountApi.post("/confirm/complete", async (req, res) => {
+  const a = currentAccess();
+  await finishPasskey(req, "confirm", a, (actor) =>
+    recordSecurity("reauth", actor, "failure"),
+  );
+  confirmed(a);
+  res.json({ ok: true });
+});
+accountApi.post("/keys/options", async (req, res) => {
+  const a = currentAccess();
+  if (limited("enroll:" + a.userId, 15))
+    throw error("Trop de tentatives. Réessayez plus tard.", 429);
+  res.json({ mfa: await beginPasskey(req, a, "add", a.sessionId) });
+});
+accountApi.post("/keys/complete", async (req, res) => {
+  const a = currentAccess();
+  await finishPasskey(req, "add", a, (actor) =>
+    recordSecurity("enroll", actor, "failure"),
+  );
+  revokeSessions(a.userId, a.sessionId);
+  sessions.get(a.sessionId)!.keyProofAt = undefined;
+  recordSecurity("enroll", a);
+  res.json({ ok: true });
+});
+accountApi.delete("/keys/:id", (req, res) => {
+  const a = currentAccess();
+  removeKey(
+    a.userId,
+    z
+      .string()
+      .regex(/^[\w-]{1,2048}$/)
+      .parse(req.params.id),
+  );
+  revokeSessions(a.userId, a.sessionId);
+  sessions.get(a.sessionId)!.keyProofAt = undefined;
+  recordSecurity("removeKey", a);
   res.json({ ok: true });
 });
 accountApi.get("/onboarding", (_req, res) => {
@@ -665,6 +937,7 @@ accountApi.post("/invitations/accept", (req, res) => {
     workspaceId,
     seen: Date.now(),
   });
+  recordSecurity("membership", { userId: access.userId, workspaceId });
   res.json(identity(accessFor(access.sessionId)!));
 });
 accountApi.get("/members", (_req, res) => {
@@ -714,7 +987,7 @@ accountApi.post("/invitations", async (req, res) => {
     b.email,
   );
   db.prepare(
-    "INSERT INTO invitations(id,workspace_id,email,role,token_hash,expires,delivery) VALUES(?,?,?,?,?,?,?)",
+    "INSERT INTO invitations(id,workspace_id,email,role,token_hash,expires,delivery,issued_by) VALUES(?,?,?,?,?,?,?,?)",
   ).run(
     id,
     a.workspaceId,
@@ -723,6 +996,7 @@ accountApi.post("/invitations", async (req, res) => {
     hash(token),
     expires,
     mailEnabled ? "smtp" : "manual",
+    a.userId,
   );
   if (mailEnabled) {
     try {
@@ -740,8 +1014,10 @@ accountApi.post("/invitations", async (req, res) => {
       db.prepare("DELETE FROM invitations WHERE id=?").run(id);
       throw e;
     }
+    recordSecurity("membership", a);
     return void res.status(201).json({ id, expires, sent: true });
   }
+  recordSecurity("membership", a);
   res.status(201).json({ id, token, expires, sent: false });
 });
 accountApi.delete("/invitations/:id", (req, res) => {
@@ -750,7 +1026,49 @@ accountApi.delete("/invitations/:id", (req, res) => {
     a.workspaceId,
     String(req.params.id),
   );
+  recordSecurity("membership", a);
   res.json({ ok: true });
+});
+const issuedLinks = `issued_by=? AND revoked=0 AND matter_id IN
+  (SELECT id FROM records WHERE kind='matters' AND workspace_id=?)`;
+const issuedInvitations = `workspace_id=? AND (issued_by=? OR email=(SELECT email FROM users WHERE id=?))`;
+accountApi.get("/members/:id/departure", (req, res) => {
+  const { workspaceId: ws } = requireAdmin();
+  const id = z.string().uuid().parse(req.params.id);
+  if (!member(id, ws)) throw error("Membre introuvable.", 404);
+  // Only count documents attached to shared matters visible to this admin.
+  // Never send titles, recipients or owner-only work in the departure summary.
+  const matters = new Set(
+    list<{ id: string; visibility: string }>("matters")
+      .filter((m) => m.visibility === "team")
+      .map((m) => m.id),
+  );
+  const documents = db
+    .prepare(
+      `SELECT json_extract(data,'$.matterId') matter, count(*) n
+    FROM records WHERE workspace_id=? AND owner_id=? AND kind IN ('pieces','drafts')
+    GROUP BY matter`,
+    )
+    .all(ws, id)
+    .reduce((n, r) => n + (matters.has(String(r.matter)) ? Number(r.n) : 0), 0);
+  res.json({
+    documents,
+    links: db
+      .prepare(
+        `SELECT count(*) n FROM client_deposit_links WHERE ${issuedLinks} AND expires_at>?`,
+      )
+      .get(id, ws, new Date().toISOString())!.n,
+    calendars: db
+      .prepare(
+        "SELECT count(*) n FROM calendar_links WHERE workspace_id=? AND user_id=? AND expires>?",
+      )
+      .get(ws, id, Date.now())!.n,
+    invitations: db
+      .prepare(
+        `SELECT count(*) n FROM invitations WHERE ${issuedInvitations} AND expires>?`,
+      )
+      .get(ws, id, id, Date.now())!.n,
+  });
 });
 function changeMember(userId: string, role?: Role) {
   const a = requireAdmin();
@@ -781,10 +1099,30 @@ function changeMember(userId: string, role?: Role) {
     db.prepare(
       "UPDATE memberships SET role=? WHERE workspace_id=? AND user_id=?",
     ).run(role, a.workspaceId, userId);
-  else
-    db.prepare(
-      "DELETE FROM memberships WHERE workspace_id=? AND user_id=?",
-    ).run(a.workspaceId, userId);
+  else {
+    db.exec("BEGIN IMMEDIATE");
+    try {
+      // Re-evaluate the scope at commit time, even if the UI skipped the preview.
+      db.prepare(`DELETE FROM invitations WHERE ${issuedInvitations}`).run(
+        a.workspaceId,
+        userId,
+        userId,
+      );
+      db.prepare(
+        `UPDATE client_deposit_links SET revoked=1 WHERE ${issuedLinks}`,
+      ).run(userId, a.workspaceId);
+      db.prepare(
+        "DELETE FROM memberships WHERE workspace_id=? AND user_id=?",
+      ).run(a.workspaceId, userId);
+      db.exec("COMMIT");
+    } catch (e) {
+      db.exec("ROLLBACK");
+      throw e;
+    }
+  }
+  recordSecurity(role ? "role" : "membership", a, "success", {
+    reference: userId,
+  });
   // Replace session contexts so an old editor/in-flight request cannot revive
   // if the member is later granted the same role again.
   for (const [id, session] of sessions) {
@@ -814,8 +1152,10 @@ accountApi.post("/password", async (req, res) => {
   const user = db
     .prepare("SELECT password FROM users WHERE id=?")
     .get(a.userId)!;
-  if (!(await verifyPassword(b.currentPassword, String(user.password))))
+  if (!(await verifyPassword(b.currentPassword, String(user.password)))) {
+    recordSecurity("password", a, "failure");
     throw error("Mot de passe actuel incorrect.");
+  }
   const next = await passwordHash(b.password);
   currentAccess();
   const updated = db
@@ -824,11 +1164,12 @@ accountApi.post("/password", async (req, res) => {
   if (!updated.changes)
     throw error("Le mot de passe a changé. Reconnectez-vous.", 409);
   db.prepare("DELETE FROM account_tokens WHERE user_id=?").run(a.userId);
-  for (const [id, s] of sessions)
-    if (s.userId === a.userId) sessions.delete(id);
+  revokeSessions(a.userId);
+  recordSecurity("password", a);
   res.json(identity(login(res, a.userId, a.workspaceId)));
 });
 setInterval(() => {
+  pruneChallenges();
   db.prepare("DELETE FROM account_tokens WHERE expires<=?").run(Date.now());
   db.prepare("DELETE FROM auth_limits WHERE until<=?").run(Date.now());
   for (const [id, s] of sessions)

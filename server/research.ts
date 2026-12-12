@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { randomUUID } from "node:crypto";
@@ -24,8 +25,7 @@ export { startResearchTimer } from "./research-watch";
 db.exec(`CREATE TABLE IF NOT EXISTS research_sheets(
   matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
   revision INTEGER NOT NULL, data TEXT NOT NULL)`);
-const fail = (msg: string, status = 409) =>
-  Object.assign(new Error(msg), { status });
+const fail = (msg: string, status = 409) => new PublicError(msg, status);
 const trim = (max: number) => z.string().trim().min(1).max(max);
 const expected = { revision: z.number().int().min(0) };
 const source = { id: judilibreIdSchema, token: z.uuid() };

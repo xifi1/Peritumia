@@ -1,8 +1,14 @@
+import { PublicError } from "./public-error";
 import { DatabaseSync } from "node:sqlite";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { z } from "zod";
-import { legiExportDate, type LegiArticle, type LegiStatus, type LegiSummary } from "../shared/legi";
+import {
+  legiExportDate,
+  type LegiArticle,
+  type LegiStatus,
+  type LegiSummary,
+} from "../shared/legi";
 export const legiDbPath = () =>
   resolve(
     process.env.LEGI_INDEX_PATH ||
@@ -134,11 +140,14 @@ export class LegiIndex {
       .prepare("SELECT detail FROM articles WHERE id=?")
       .get(id);
     if (!row)
-      throw Object.assign(
-        new Error("Cette version n’est pas disponible dans le corpus indexé."),
-        { status: 404 },
+      throw new PublicError(
+        "Cette version n’est pas disponible dans le corpus indexé.",
+        404,
       );
-    return { ...JSON.parse(String(row.detail)), exportDate: this.status().exportDate };
+    return {
+      ...JSON.parse(String(row.detail)),
+      exportDate: this.status().exportDate,
+    };
   }
   texts(query = "", offset = 0) {
     const pattern = `%${query.replace(/[!%_]/g, "!$&")}%`;
@@ -167,16 +176,17 @@ export function localLegi(): LegiIndex | undefined {
 export function requireLegi() {
   const index = localLegi();
   if (!index?.status().ready)
-    throw Object.assign(
-      new Error(
-        "Le corpus LEGI n’est pas encore indexé. Lancez npm run legi:import sur le serveur.",
-      ),
-      { status: 503 },
+    throw new PublicError(
+      "Le corpus LEGI n’est pas encore indexé. Lancez npm run legi:import sur le serveur.",
+      503,
     );
   return index;
 }
 export function legiStatus(): LegiStatus {
-  const status = localLegi()?.status() || { ready: false, exportDate: legiExportDate };
+  const status = localLegi()?.status() || {
+    ready: false,
+    exportDate: legiExportDate,
+  };
   try {
     status.progress = JSON.parse(
       readFileSync(`${legiDbPath()}.progress.json`, "utf8"),

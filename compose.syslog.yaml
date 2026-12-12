@@ -1,0 +1,14 @@
+# Optional. Requires Compose >= 2.24.4. Paths are read by the Docker daemon.
+services:
+  app:
+    logging: !override
+      driver: syslog
+      options:
+        syslog-address: "tcp+tls://${PERITUMIA_SYSLOG_HOST:?Adresse du collecteur requise}"
+        syslog-tls-ca-cert: "${PERITUMIA_SYSLOG_CA:?Certificat du collecteur requis}"
+        syslog-tls-cert: "${PERITUMIA_SYSLOG_CERT:?Certificat client requis}"
+        syslog-tls-key: "${PERITUMIA_SYSLOG_KEY:?Clé client requise}"
+        syslog-tls-skip-verify: "false"
+        syslog-format: rfc5424micro
+        tag: peritumia-api
+        cache-disabled: "true"

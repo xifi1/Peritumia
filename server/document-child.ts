@@ -6,11 +6,19 @@ import {
   previewPdfPage,
 } from "./document-processing";
 import type { RedactionArea } from "../shared/pdf-redaction";
+import { PublicError } from "./public-error";
 export type DocumentJob =
   | { kind: "extract"; name: string; ocrPages: number[] }
   | { kind: "preview-page"; page: number; ocr: boolean }
   | { kind: "preview-text"; name: string }
   | { kind: "inspect-eml"; name: string }
+  | { kind: "inspect-zip"; name: string }
+  | {
+      kind: "render-template";
+      values: [string, string][];
+      content: string | null;
+    }
+  | { kind: "render-letterhead"; values: [string, string][]; content: string }
   | { kind: "word"; html: boolean }
   | { kind: "pdf-page-count" }
   | { kind: "hearing-pdfs" }
@@ -48,6 +56,29 @@ process.once(
           value = await (
             await import("./pdf-redaction")
           ).buildRedaction(buffer, job.areas);
+          break;
+        case "render-template":
+          value = await (
+            await import("./word-template-file")
+          ).renderWordTemplate(
+            buffer,
+            new Map(job.values),
+            job.content ? Buffer.from(job.content, "base64") : null,
+          );
+          break;
+        case "render-letterhead":
+          value = await (
+            await import("./word-template-file")
+          ).renderClientLetterhead(
+            buffer,
+            new Map(job.values),
+            Buffer.from(job.content, "base64"),
+          );
+          break;
+        case "inspect-zip":
+          value = await (
+            await import("./document-archive")
+          ).inspectBarreauZip(buffer, job.name);
           break;
         case "inspect-eml":
           value = await (await import("./eml")).inspectEml(buffer, job.name);
@@ -88,8 +119,10 @@ process.once(
       reply = {
         ok: false,
         message:
-          e instanceof Error ? e.message : "Traitement du document impossible.",
-        status: (e as { status?: number })?.status,
+          e instanceof PublicError
+            ? e.message.slice(0, 512)
+            : "Traitement du document impossible.",
+        status: e instanceof PublicError ? e.status : undefined,
       };
     }
     process.send!(reply, () => process.exit());

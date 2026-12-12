@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import nodemailer from "nodemailer";
 import { z } from "zod";
 import { publicAppUrl, serverMode } from "./runtime";
@@ -76,7 +77,7 @@ export async function sendAccountMail(
       throw new Error("Rejected");
   } catch {
     // Never expose SMTP responses, credentials or recipient addresses in errors/logs.
-    throw new Error(
+    throw new PublicError(
       "L’envoi d’e-mail a échoué. Vérifiez la configuration SMTP du serveur.",
     );
   }

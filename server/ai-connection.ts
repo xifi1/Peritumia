@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { credentialRevision, getProviderConnection } from "./credentials";
 import { currentAccess } from "./access";
 import { getOpenaiOAuthToken, openaiOAuthAccountId } from "./openai-oauth";
@@ -23,7 +24,9 @@ export function selectConnection(
 ): SelectedConnection | undefined {
   if (mode === "oauth") {
     if (provider !== "openai")
-      throw new Error("La connexion au compte ChatGPT est réservée à OpenAI.");
+      throw new PublicError(
+        "La connexion au compte ChatGPT est réservée à OpenAI.",
+      );
     currentAccess(true);
     const accountId = openaiOAuthAccountId();
     if (expectedAccountId && accountId !== expectedAccountId)
@@ -52,17 +55,15 @@ export async function resolveConnection(
 }
 
 const accountChanged = () =>
-  Object.assign(new Error("Le compte ChatGPT a changé. Relancez la demande."), {
-    status: 409,
-  });
+  new PublicError("Le compte ChatGPT a changé. Relancez la demande.", 409);
 export function checkConnectionAfterRequest(selected: SelectedConnection) {
   if (
     selected.authMode === "apiKey" &&
     credentialRevision(selected.provider) !== selected.revision
   )
-    throw Object.assign(
-      new Error("La connexion IA a changé. Rouvrez l’aperçu avant l’envoi."),
-      { status: 409 },
+    throw new PublicError(
+      "La connexion IA a changé. Rouvrez l’aperçu avant l’envoi.",
+      409,
     );
   if (
     selected.authMode === "oauth" &&

@@ -24,6 +24,7 @@ export type ChatReview = {
   edits: Record<string, string>;
   aliases: Alias[];
   research: boolean;
+  sensitiveConfirmed?: boolean;
 };
 export const noResearchInstruction =
   "Les recherches complémentaires sont désactivées. Travaille uniquement avec les éléments fournis. Signale les références restant à vérifier.";

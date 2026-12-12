@@ -1,6 +1,7 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { DomUtils, parseDocument } from "htmlparser2";
-import { convertWordDocument } from "./documents";
+import { convertWordDocument, renderWordTemplate } from "./documents";
 import { z } from "zod";
 import {
   invalidWordCharacter,
@@ -13,11 +14,9 @@ import { htmlToWord } from "./office";
 import { get, saveDraft, policyFor } from "./store";
 import { mayExport, requireMatterExport } from "./matter-policy";
 import { getTeamTemplate, getTemplateWordFile } from "./team-templates";
-import { renderWordTemplate } from "./word-template-file";
 import { workflowSchema } from "./workflows";
 
-const notFound = () =>
-  Object.assign(new Error("Modèle Word introuvable."), { status: 404 });
+const notFound = () => new PublicError("Modèle Word introuvable.", 404);
 const requestSchema = z.object({
   answers: workflowSchema.shape.answers,
   matterId: z.union([z.uuid(), z.literal("")]),
@@ -137,7 +136,7 @@ export async function createTemplateWordDraft(
   function checkMatter() {
     currentAccess(true);
     if (matterId && !get("matters", matterId))
-      throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+      throw new PublicError("Dossier introuvable.", 404);
   }
   checkMatter();
   const template = getTeamTemplate(templateId);

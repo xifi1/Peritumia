@@ -12,7 +12,7 @@ import {
 } from "node:fs";
 import { join, resolve } from "node:path";
 import { randomBytes } from "node:crypto";
-import { chromium, expect } from "@playwright/test";
+import { chromium, expect, type Page } from "@playwright/test";
 import { smtpFixture } from "../tests/helpers/smtp";
 const exec = promisify(execFile);
 mkdirSync(".data", { recursive: true, mode: 0o700 });
@@ -67,6 +67,8 @@ const rendered = JSON.parse(
   (
     await exec(binary, [
       ...prefix,
+      "--profile",
+      "maintenance",
       "--env-file",
       envFile,
       "-f",
@@ -78,6 +80,30 @@ const rendered = JSON.parse(
   ).stdout,
 );
 rendered.services.app.image = "peritumia-server-check:local";
+rendered.services.documents.image = rendered.services.app.image;
+rendered.services.maintenance.image = rendered.services.app.image;
+// Emulate an external secret store with a separate, disposable volume.
+// Only the test fixture has write access. No key passes through logs or argv.
+rendered.volumes["fixture-master"] = {};
+rendered.services["fixture-key"] = {
+  image: rendered.services.app.image,
+  network_mode: "none",
+  read_only: true,
+  cap_drop: ["ALL"],
+  profiles: ["maintenance"],
+  volumes: ["fixture-master:/data"],
+  command: [
+    "node",
+    "-e",
+    "require('node:fs').writeFileSync('/data/peritumia-master', require('node:crypto').randomBytes(32), {flag: 'wx',mode: 0o400})",
+  ],
+};
+for (const service of [rendered.services.maintenance, rendered.services.app]) {
+  service.environment.PERITUMIA_MASTER_FILE = "/run/secrets/peritumia-master";
+  service.volumes.push("fixture-master:/run/secrets:ro");
+}
+rendered.services.maintenance.environment.PERITUMIA_RECOVERY_FILE =
+  "/tmp/fictif.recovery.key";
 rendered.services.app.environment.NODE_EXTRA_CA_CERTS = "/smtp-ca.pem";
 rendered.services.app.volumes.push({
   type: "bind",
@@ -128,23 +154,56 @@ async function mailLink(index: number, kind: string) {
   expect(Boolean(token)).toBe(true);
   return `${base}/app#${kind}=${token}`;
 }
+// Use a disposable authenticator in Chromium, never bypass the server's WebAuthn checks.
+async function virtualKey(page: Page) {
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send("WebAuthn.enable");
+  const { authenticatorId } = await cdp.send(
+    "WebAuthn.addVirtualAuthenticator",
+    {
+      options: {
+        protocol: "ctap2",
+        transport: "usb",
+        hasResidentKey: true,
+        hasUserVerification: true,
+        isUserVerified: true,
+        automaticPresenceSimulation: true,
+      },
+    },
+  );
+  return { cdp, authenticatorId };
+}
+async function enroll(page: Page) {
+  await page.getByRole("button", { name: "Inscrire ma clé" }).click();
+  await page.getByRole("button", { name: "Utiliser ma clé" }).click();
+}
 let success = false;
 let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
 try {
   console.log("Construction et démarrage du projet HTTPS isolé…");
   await dc("build", "app");
+  await dc("run", "--rm", "--no-deps", "-T", "fixture-key");
   await dc(
     "run",
     "--rm",
     "--no-deps",
     "-T",
-    "app",
-    "node",
-    "scripts/data-maintenance.mjs",
+    "maintenance",
     "init",
+    "--automatic",
   );
   await dc("up", "-d", "smtp");
+  await dc("up", "-d", "--wait", "--wait-timeout", "600", "scanner");
   await dc("up", "-d", "--wait", "--wait-timeout", "600", "app", "editor");
+  await dc(
+    "exec",
+    "-T",
+    "app",
+    "node",
+    "--import",
+    "tsx",
+    "server/check-documents.ts",
+  );
   await dc(
     "run",
     "--rm",
@@ -170,6 +229,7 @@ try {
     viewport: { width: 1440, height: 1000 },
   });
   const page = await context.newPage();
+  const adminKey = await virtualKey(page);
   for (let n = 0; n < 60; n++) {
     try {
       await page.goto(base + "/app");
@@ -199,6 +259,7 @@ try {
   await page.getByLabel("Adresse e-mail").fill("admin@example.test");
   await page.getByLabel("Mot de passe", { exact: true }).fill(password);
   await page.getByRole("button", { name: "Se connecter", exact: true }).click();
+  await enroll(page);
   await page.getByRole("button", { name: "Reprendre plus tard" }).click();
   await expect(
     page.getByRole("heading", { name: "Votre espace de travail" }),
@@ -220,6 +281,7 @@ try {
     baseURL: base,
   });
   const member = await guest.newPage();
+  await virtualKey(member);
   await member.goto(await mailLink(1, "invitation"));
   await member
     .getByRole("button", { name: "Créer un compte", exact: true })
@@ -227,6 +289,7 @@ try {
   await member.getByLabel("Nom complet").fill("Membre fictif");
   await member.getByLabel("Mot de passe", { exact: true }).fill(password);
   await member.getByRole("button", { name: "Créer mon compte" }).click();
+  await enroll(member);
   await member.getByRole("button", { name: "Reprendre plus tard" }).click();
   console.log(
     "Comptes vérifiés et invitation SMTP acceptée ; ouverture d’Euro-Office HTTPS…",
@@ -272,6 +335,15 @@ try {
     viewport: { width: 320, height: 740 },
   });
   const recovery = await recoveryContext.newPage();
+  const recoveryKey = await virtualKey(recovery);
+  const { credentials } = await adminKey.cdp.send("WebAuthn.getCredentials", {
+    authenticatorId: adminKey.authenticatorId,
+  });
+  for (const credential of credentials)
+    await recoveryKey.cdp.send("WebAuthn.addCredential", {
+      authenticatorId: recoveryKey.authenticatorId,
+      credential,
+    });
   await recovery.goto(base + "/app");
   await recovery.getByRole("button", { name: "Mot de passe oublié ?" }).click();
   await recovery.getByLabel("Adresse e-mail").fill("admin@example.test");
@@ -313,12 +385,13 @@ try {
   await recovery
     .getByRole("button", { name: "Se connecter", exact: true })
     .click();
+  await recovery.getByRole("button", { name: "Utiliser ma clé" }).click();
   await expect(
     recovery.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
   success = true;
   console.log(
-    "HTTPS, cookie Secure, SMTP TLS, vérification, invitation, Euro-Office réel et récupération mobile : validés.",
+    "HTTPS, WebAuthn, cookie Secure, SMTP TLS, vérification, invitation, Euro-Office réel et récupération mobile : validés.",
   );
 } catch (e) {
   for (const [i, context] of (browser?.contexts() || []).entries()) {

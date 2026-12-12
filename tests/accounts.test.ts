@@ -12,7 +12,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { randomUUID } from "node:crypto";
+import { randomUUID, randomBytes, scryptSync } from "node:crypto";
 import { createServer } from "node:http";
 import { Document, Packer, Paragraph } from "docx";
 import { testDatabase } from "./store-db";
@@ -205,6 +205,18 @@ test(
         email: "premier@example.test",
         password: pass,
       };
+      for (const weak of [
+        "x".repeat(14),
+        "MotDePasse123456",
+        "1234567890123456789",
+      ]) {
+        const blocked = await request({}, "/auth/register", {
+          ...registration,
+          password: weak,
+          setupToken: readFileSync(claimPath, "utf8").trim(),
+        });
+        assert.equal(blocked.status, 400);
+      }
       for (const setupToken of ["", "incorrect"]) {
         assert.equal(
           (await request({}, "/auth/register", { ...registration, setupToken }))
@@ -1273,7 +1285,107 @@ test(
       ).data;
       assert.equal(downgraded.config.editorConfig.mode, "view");
       assert.notEqual(downgraded.sessionId, editorSession.sessionId);
-      await request(a, `/account/members/${bob.user.id}`, undefined, "DELETE");
+      // Only attributable grants in this workspace are retired. Older simple
+      // links are explicitly left for review, never assigned to a guessed owner.
+      {
+        const departure = testDatabase(join(dir, "peritumia.sqlite"));
+        const linkRecord = departure.prepare(
+          "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at,issued_by) VALUES(?,?,?,?,?,?)",
+        );
+        const future = Date.now() + 86400000;
+        linkRecord.run(
+          "by-bob",
+          shared.id,
+          randomUUID(),
+          "Fictif",
+          new Date(future).toISOString(),
+          bob.user.id,
+        );
+        linkRecord.run(
+          "by-admin",
+          shared.id,
+          randomUUID(),
+          "Fictif",
+          new Date(future).toISOString(),
+          admin.user.id,
+        );
+        linkRecord.run(
+          "legacy",
+          shared.id,
+          randomUUID(),
+          "Fictif",
+          new Date(future).toISOString(),
+          null,
+        );
+        departure
+          .prepare("INSERT INTO calendar_links VALUES(?,?,?,?)")
+          .run(team, bob.user.id, randomUUID(), future);
+        departure
+          .prepare(
+            "INSERT INTO invitations(id,workspace_id,email,role,token_hash,expires,issued_by) VALUES(?,?,?,?,?,?,?)",
+          )
+          .run(
+            "by-bob",
+            team,
+            "future@example.test",
+            "editor",
+            randomUUID(),
+            future,
+            bob.user.id,
+          );
+        const review = `/account/members/${bob.user.id}/departure`;
+        assert.equal((await request(b, review)).status, 403);
+        assert.equal((await request(outside, review)).status, 404);
+        const preview = (await request(a, review)).data;
+        assert.deepEqual(preview, {
+          links: 1,
+          calendars: 1,
+          invitations: 1,
+          documents: 2,
+        });
+        assert.equal(
+          (
+            await request(
+              a,
+              `/account/members/${bob.user.id}`,
+              undefined,
+              "DELETE",
+            )
+          ).status,
+          200,
+        );
+        assert.equal((await request(a, review)).status, 404);
+        assert.equal(
+          departure
+            .prepare(
+              "SELECT count(*) n FROM calendar_links WHERE workspace_id=? AND user_id=?",
+            )
+            .get(team, bob.user.id)!.n,
+          0,
+        );
+        assert.equal(
+          departure
+            .prepare("SELECT count(*) n FROM invitations WHERE id='by-bob'")
+            .get()!.n,
+          0,
+        );
+        assert.deepEqual(
+          departure
+            .prepare(
+              "SELECT id FROM client_deposit_links WHERE revoked=1 AND matter_id=?",
+            )
+            .all(shared.id)
+            .map((r) => r.id),
+          ["by-bob"],
+        );
+        assert.equal(
+          departure
+            .prepare("SELECT count(*) n FROM records WHERE id IN (?,?,?)")
+            .get(piece.id, draft.id, loose.id)!.n,
+          3,
+        );
+        departure.close();
+      }
       assert.equal((await request(b, "/state")).status, 401);
       assert.equal((await fetch(downgraded.config.document.url)).status, 410);
       assert.equal(
@@ -1365,6 +1477,23 @@ test(
         token: "cabinet-test-token",
       });
       await stop();
+      // Simulate a pre-upgrade account. Successful login must migrate it without
+      // asking for a reset, and without altering passwords on failed attempts.
+      const migrationSeed = testDatabase(join(dir, "peritumia.sqlite"));
+      const salt = randomBytes(16).toString("hex");
+      const legacy =
+        salt +
+        ":" +
+        scryptSync(pass + "-new", salt, 64, {
+          N: 32768,
+          r: 8,
+          p: 1,
+          maxmem: 64 * 1024 * 1024,
+        }).toString("hex");
+      migrationSeed
+        .prepare("UPDATE users SET password=? WHERE email=?")
+        .run(legacy, "admin@example.test");
+      migrationSeed.close();
       await start();
       assert.equal(
         (await request(a, "/state")).status,
@@ -1380,6 +1509,17 @@ test(
         ).status,
         200,
       );
+      const migrated = testDatabase(join(dir, "peritumia.sqlite"), {
+        readOnly: true,
+      });
+      const encoded = String(
+        migrated
+          .prepare("SELECT password FROM users WHERE email=?")
+          .get("admin@example.test")?.password,
+      );
+      migrated.close();
+      assert.match(encoded, /^scrypt-v2:32768:8:3:[a-f0-9]{32}:[a-f0-9]{128}$/);
+      assert.notEqual(encoded, legacy);
       assert.equal((await request(a, "/status")).data.keys.openai.team, true);
       assert.equal((await request(a, "/status")).data.keys.ollama.team, true);
       assert.equal(

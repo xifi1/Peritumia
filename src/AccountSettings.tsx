@@ -147,16 +147,35 @@ export default function AccountSettings({
                       className="danger-text"
                       disabled={busy}
                       onClick={() => {
-                        if (confirm(`Retirer ${m.name} du cabinet ?`))
-                          void act(async () => {
-                            await api(
-                              `/account/members/${m.id}`,
-                              undefined,
-                              "DELETE",
-                            );
-                            await refresh();
-                            onIdentityChange(await api("/auth/me"));
-                          });
+                        void act(async () => {
+                          const path = `/account/members/${m.id}`;
+                          const summary = await api<{
+                            links: number;
+                            invitations: number;
+                            calendars: number;
+                            documents: number;
+                          }>(path + "/departure");
+                          if (
+                            !confirm(
+                              [
+                                `Retirer ${m.name} du cabinet ?`,
+                                "",
+                                "L’accès au cabinet sera coupé. Les accès suivants seront révoqués.",
+                                `Liens clients émis par ce membre · ${summary.links}`,
+                                `Invitations en cours · ${summary.invitations}`,
+                                `Abonnements à l’agenda · ${summary.calendars}`,
+                                "",
+                                `Pièces et brouillons conservés dans les dossiers partagés auxquels vous avez accès · ${summary.documents}`,
+                                "Vérifiez aussi les anciens liens sans auteur identifié et les délégations externes.",
+                              ].join("\n"),
+                            )
+                          )
+                            return;
+                          await api(path, undefined, "DELETE");
+                          if (m.id === identity.user.id) return onLogout();
+                          await refresh();
+                          onIdentityChange(await api("/auth/me"));
+                        });
                       }}
                     >
                       Retirer
@@ -337,10 +356,14 @@ export default function AccountSettings({
               name="password"
               autoComplete="new-password"
               required
-              minLength={12}
+              minLength={15}
               maxLength={128}
+              aria-describedby="updated-password-help"
             />
           </label>
+          <span id="updated-password-help" className="field-help">
+            Au moins 15 caractères. Choisissez une phrase unique.
+          </span>
           <button className="secondary" disabled={busy}>
             Modifier le mot de passe
           </button>

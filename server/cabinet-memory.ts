@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { randomUUID } from "node:crypto";
@@ -34,7 +35,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS cabinet_memory (
 );
 CREATE INDEX IF NOT EXISTS memory_by_workspace ON cabinet_memory(workspace_id,created_at)`);
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const fields = z.object({
   draftId: z.uuid(),
   versionId: z.uuid(),

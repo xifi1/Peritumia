@@ -1,10 +1,10 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 6](beta6.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 7](beta7.md)
 
 ## Pour commencer
 
-La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les guides de cette branche décrivent la **bêta 6**. Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs), utilisez sa documentation. Les guides de cette branche décrivent les sources de la **bêta 7**. Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
 1. [Installez Peritumia avec Docker](installation.md) sur votre ordinateur ou suivez le [guide du serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
@@ -28,6 +28,9 @@ La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) util
 
 ## Administrer une installation
 
+- [Passage à la bêta 7](beta7.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
+- [Contrôles du cabinet](security/cabinet.md) · [Vérification des pièces](security/pieces.md) · [Sauvegardes et isolation](security/exploitation.md)
+
 - [Installation locale](installation.md) · [Serveur HTTPS et invitations](serveur-cabinet.md) · [Migration d’un cabinet](serveur-cabinet.md#migrer-un-cabinet-depuis-la-bêta-5)
 - [Chiffrement, clés et récupération](security/chiffrement.md) · [Vérifier le kit de secours](installation.md#vérifier-le-kit-et-récupérer-un-accès)
 - [Créer une sauvegarde chiffrée](installation.md#stockage-et-sauvegarde) · [Restaurer sur un poste](installation.md#restaurer-dans-une-installation-neuve) ou [sur un serveur](serveur-cabinet.md#restaurer-une-sauvegarde-chiffrée)
@@ -43,4 +46,4 @@ La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) util
 
 ## Versions
 
-[Bêta 6](beta6.md) · [Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)
+[Bêta 7](beta7.md) · [Bêta 6](beta6.md) · [Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)

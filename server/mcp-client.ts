@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { z } from "zod";
 import {
   approvedOpenlegiTools,
@@ -40,8 +41,7 @@ const toolResult = z.object({
 });
 
 type Connection = { client: Client; tools: Tool[]; expired: boolean };
-const unavailable = (message: string) =>
-  Object.assign(new Error(message), { status: 503 });
+const unavailable = (message: string) => new PublicError(message, 503);
 function expiredSession(error: unknown) {
   if (error instanceof StreamableHTTPError && error.code === 404) return true;
   // Some servers return HTTP 400 / JSON-RPC -32600 for a vanished session.
@@ -103,7 +103,9 @@ export function createMcpConnection(
     if (connection) return connection;
     if (pending) return pending;
     if (!url)
-      throw new Error("Ajoutez votre connexion Openlegi dans les paramètres.");
+      throw new PublicError(
+        "Ajoutez votre connexion Openlegi dans les paramètres.",
+      );
     pending = (async () => {
       for (const mode of ["http", "sse"]) {
         assertActive();
@@ -189,7 +191,7 @@ export function createMcpConnection(
       const current = await connect();
       // Recheck the newly advertised tools after every reconnection.
       if (!current.tools.some((t) => t.name === name))
-        throw new Error("Outil non autorisé.");
+        throw new PublicError("Outil non autorisé.");
       const validated = checkedOpenlegiArguments(name, args);
       beforeSend?.();
       let result;
@@ -224,7 +226,7 @@ export function createMcpConnection(
       }
       assertActive();
       if (result.isError)
-        throw new Error(
+        throw new PublicError(
           "La recherche Openlegi a échoué. Essayez d’autres termes ou vérifiez les filtres.",
         );
       let text = "";

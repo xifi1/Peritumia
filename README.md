@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.6"><img src="https://img.shields.io/badge/v0.1.0--beta.6-645544" alt="Version 0.1.0 bêta 6"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.7"><img src="https://img.shields.io/badge/v0.1.0--beta.7-645544" alt="Version 0.1.0 bêta 7"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
 </p>
@@ -56,13 +56,13 @@ Dans la [démo guidée](https://peritumia.fr/demo), comparez deux versions d’u
 ## Lancer
 
 > [!IMPORTANT]
-> La [bêta 6](docs/beta6.md) est destinée aux essais sur données fictives. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+> La [bêta 7](docs/beta7.md) est destinée aux essais sur données fictives. Depuis la bêta 6, [préparez les clés d’accès et vérifiez la restauration](docs/beta7.md#avant-de-changer-de-version) avant la mise à jour. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
 Installez **Docker avec Docker Compose v2 ou supérieur** sur macOS, Linux ou Windows avec WSL2. Prévoyez 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-**[Télécharger la bêta 6](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.6/peritumia-0.1.0-beta.6-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.6/peritumia-0.1.0-beta.6-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.6)
+**[Télécharger la bêta 7](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.7/peritumia-0.1.0-beta.7-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.7/peritumia-0.1.0-beta.7-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.7)
 
-Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.6-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
+Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.7-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
 
 <details>
 <summary>Obtenir la dernière révision de <code>main</code> avec Git</summary>
@@ -90,11 +90,17 @@ Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votr
 
 [Installation et dépannage](docs/installation.md) · [Serveur de cabinet avec HTTPS](docs/serveur-cabinet.md) · [Développement avec Node.js](docs/developpement.md)
 
+## Sécurité du cabinet
+
+La **bêta 7** ajoute les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
+
+Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/beta7.md) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
+
 ## Données et intelligence artificielle
 
 Vous hébergez Peritumia sur votre propre machine, sans abonnement au logiciel. L’infrastructure et les services externes peuvent entraîner des frais. Protégez le disque et conservez les originaux de vos pièces. [Données et confidentialité](docs/privacy.md)
 
-La **bêta 6** chiffre la base avec SQLCipher. Une protection hybride post-quantique sécurise la récupération des clés et les sauvegardes. Suivez le [guide de migration et de récupération](docs/security/chiffrement.md) et protégez aussi le [stockage d’Euro-Office](docs/security/office-storage.md).
+Depuis la **bêta 6**, Peritumia chiffre la base avec SQLCipher. Une protection hybride post-quantique sécurise la récupération des clés et les sauvegardes. Suivez le [guide de migration et de récupération](docs/security/chiffrement.md) et protégez aussi le [stockage d’Euro-Office](docs/security/office-storage.md).
 
 L’[assistant IA](docs/connexions-ia.md) est facultatif. Après confirmation, il transmet votre demande, l’historique et les extraits relus au fournisseur choisi. Vérifiez les citations et les textes proposés avant de les utiliser.
 

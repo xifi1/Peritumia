@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import {
   createHash,
   randomBytes,
@@ -145,14 +146,15 @@ export function configureProvider(
   const workspace = requireAdmin().workspaceId;
   if (input.remove) return write(workspace, provider, undefined);
   if (!customProvider(provider)) {
-    if (input.key === undefined) throw new Error("Renseignez la clé API.");
+    if (input.key === undefined)
+      throw new PublicError("Renseignez la clé API.");
     return setProviderKey(provider, input.key);
   }
   const baseUrl = validateProviderUrl(provider, input.baseUrl || "");
   const previous = getProviderConnection(provider);
   // Never forward an existing secret to a newly entered destination.
   if (previous?.key && previous.baseUrl !== baseUrl && input.key === undefined)
-    throw new Error(
+    throw new PublicError(
       "L’adresse a changé. Saisissez à nouveau la clé pour cette destination, ou retirez la connexion pour repartir sans clé.",
     );
   const key = input.key ?? (previous?.baseUrl === baseUrl ? previous.key : "");
@@ -160,7 +162,7 @@ export function configureProvider(
     (provider === "openwebui" || new URL(baseUrl).hostname === "ollama.com") &&
     !key
   )
-    throw new Error("Une clé API est nécessaire pour cette connexion.");
+    throw new PublicError("Une clé API est nécessaire pour cette connexion.");
   write(workspace, provider, { key, baseUrl });
 }
 const connections = new Map<
@@ -207,9 +209,9 @@ export async function workspaceOpenlegi() {
   }
   currentAccess();
   if (connections.get(access.workspaceId) !== value)
-    throw Object.assign(
-      new Error("La connexion a changé. Relancez votre demande."),
-      { status: 409 },
+    throw new PublicError(
+      "La connexion a changé. Relancez votre demande.",
+      409,
     );
   return value.controller.require();
 }
@@ -224,9 +226,9 @@ export async function configureOpenlegi(input: unknown) {
   try {
     requireAdmin();
     if (revisions.get(access.workspaceId) !== revision)
-      throw Object.assign(
-        new Error("La configuration a changé. Relancez votre demande."),
-        { status: 409 },
+      throw new PublicError(
+        "La configuration a changé. Relancez votre demande.",
+        409,
       );
   } catch (error) {
     await next.dispose();

@@ -1,10 +1,13 @@
+import { PublicError } from "./public-error";
 import type { PDFPageProxy } from "pdfjs-dist/types/src/display/api";
 import mammoth from "mammoth";
 import { createWorker } from "tesseract.js";
 import { createCanvas } from "@napi-rs/canvas";
 import { resolve } from "node:path";
 import { checkWordInflation, documentError } from "./document-zip";
-const dataDir = resolve(process.env.DATA_DIR || ".data");
+import { validateDepositedWord } from "./word-template-file";
+const models = process.env.PERITUMIA_OCR_DIR;
+const cacheDir = resolve(process.env.PERITUMIA_LOCAL_OCR_CACHE || ".data");
 const maxText = 2_000_000;
 export function textBudget(text: string, remaining = maxText) {
   if (text.length > remaining)
@@ -14,7 +17,7 @@ export function textBudget(text: string, remaining = maxText) {
 export async function convertWord(buffer: Buffer, html: boolean) {
   await checkWordInflation(buffer);
   const { value } = html
-    ? await mammoth.convertToHtml({ buffer })
+    ? await mammoth.convertToHtml({ buffer }, { externalFileAccess: false })
     : await mammoth.extractRawText({ buffer });
   return textBudget(value, html ? 1_000_000 : maxText);
 }
@@ -28,7 +31,7 @@ async function openPdf(buffer: Buffer) {
   const pdf = await loading.promise;
   if (pdf.numPages > 150) {
     await loading.destroy();
-    throw new Error(
+    throw new PublicError(
       "Limite du pilote : 150 pages par fichier. Divisez ce document.",
     );
   }
@@ -127,7 +130,16 @@ async function renderPage(page: PDFPageProxy, budget: { pixels: number }) {
   return canvas.toBuffer("image/png");
 }
 
-const startOcr = () => createWorker("fra+eng", 1, { cachePath: dataDir });
+// The isolated worker has no network and no mount of the database volume.
+// Explicit model paths prevent any CDN fallback or cache writes.
+const startOcr = () =>
+  createWorker(
+    "fra+eng",
+    1,
+    models
+      ? { langPath: resolve(models), gzip: false, cacheMethod: "none" }
+      : { cachePath: cacheDir },
+  );
 
 export async function previewPdfPage(
   buffer: Buffer,
@@ -137,7 +149,7 @@ export async function previewPdfPage(
   const { pdf, loading } = await openPdf(buffer);
   let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
   try {
-    if (number > pdf.numPages) throw new Error("Page introuvable.");
+    if (number > pdf.numPages) throw new PublicError("Page introuvable.");
     const page = await pdf.getPage(number);
     const image = await renderPage(page, { pixels: maxDocumentPixels });
     if (image.length > 12 * 1024 * 1024)
@@ -169,18 +181,40 @@ export async function extractDocument(
   ocrPages: number[] = [],
 ) {
   const extension = name.toLowerCase().split(".").pop();
-  if (extension === "txt" || extension === "md")
+  if (extension === "txt" || extension === "md") {
+    if (
+      buffer.includes(0) ||
+      !Buffer.from(buffer.toString("utf8")).equals(buffer)
+    )
+      throw documentError("Enregistrez le fichier texte en UTF-8.", 422);
     return [{ number: 1, text: textBudget(buffer.toString("utf8")) }];
-  if (extension === "docx")
-    return [{ number: 1, text: await convertWord(buffer, false) }];
+  }
+  if (extension === "docx") {
+    // Apply the same active-content and inflation checks to direct imports,
+    // extracted attachments and public deposits before a second parser runs.
+    try {
+      await validateDepositedWord(buffer);
+    } catch {
+      throw documentError(
+        "Choisissez une copie DOCX lisible, sans macro, objet incorporé ni ressource externe à charger.",
+        422,
+      );
+    }
+    return [
+      {
+        number: 1,
+        text: textBudget((await mammoth.extractRawText({ buffer })).value),
+      },
+    ];
+  }
   if (extension !== "pdf")
-    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
+    throw new PublicError("Formats acceptés : PDF, DOCX, TXT et MD.");
   const { pdf, loading } = await openPdf(buffer);
   const pages: { number: number; text: string; ocr?: boolean }[] = [];
   let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
   try {
     if (ocrPages.some((number) => number > pdf.numPages))
-      throw new Error("Page OCR introuvable.");
+      throw new PublicError("Page OCR introuvable.");
     const budget = { pixels: maxDocumentPixels };
     let remaining = maxText;
     for (let i = 1; i <= pdf.numPages; i++) {

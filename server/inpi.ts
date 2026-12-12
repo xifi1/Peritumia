@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { createHash, randomUUID } from "node:crypto";
 import { Router, type Request, type Response } from "express";
 import { z } from "zod";
@@ -16,6 +17,7 @@ import {
   uploadAdmission,
 } from "./document-upload";
 import { extractDocument, pdfPageCount } from "./documents";
+import { screenDocument } from "./document-security";
 import { inpiPieces, recordInpiSource } from "./inpi-pieces";
 import {
   configureInpi,
@@ -32,7 +34,7 @@ import { auditMatter, mayExport, requireMatterExport } from "./matter-policy";
 import { db, get, saveImportedPiece } from "./store";
 
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const hash = (bytes: Buffer) =>
   createHash("sha256").update(bytes).digest("hex");
 const listing = z.strictObject({
@@ -85,6 +87,7 @@ async function inspectPdf<T>(work: () => Promise<T>) {
     return await work();
   } catch (error) {
     const status = (error as { status?: number }).status;
+    if (status === 503 || status === 422) throw error;
     if (status === 408 || status === 429)
       throw fail(
         "Le traitement local du PDF est interrompu ou saturé. Réessayez.",
@@ -161,12 +164,16 @@ documents.get("/pieces", (req, res) => {
   const { matterId, siren } = linked(req);
   res.json(inpiPieces(matterId, siren));
 });
-documents.get("/pieces/:pieceId", (req, res) => {
-  const { matterId, siren } = linked(req);
+documents.get("/pieces/:pieceId", async (req, res) => {
+  const { matterId, siren, authorize } = linked(req);
   const pieceId = z.uuid().parse(req.params.pieceId);
   if (!inpiPieces(matterId, siren).some((source) => source.pieceId === pieceId))
     throw fail("Cette pièce INPI est introuvable.", 404);
-  requireMatterExport(matterId);
+  if (!mayExport(matterId))
+    throw fail(
+      "Seul le responsable des exports peut consulter le PDF dans ce dossier.",
+      403,
+    );
   const piece = get<Piece>("pieces", pieceId);
   const stored = db
     .prepare("SELECT bytes FROM piece_originals WHERE piece_id=?")
@@ -176,6 +183,11 @@ documents.get("/pieces/:pieceId", (req, res) => {
   const bytes = Buffer.from(stored.bytes as Uint8Array);
   if (piece.contentHash !== hash(bytes))
     throw fail("L’empreinte de l’original a changé.", 409);
+  await screenDocument(bytes);
+  authorize();
+  if (!get<Piece>("pieces", pieceId))
+    throw fail("Original INPI indisponible.", 404);
+  requireMatterExport(matterId);
   pdfResponse(res, bytes);
 });
 documents.post(

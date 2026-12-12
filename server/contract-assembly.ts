@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import {
@@ -28,7 +29,7 @@ import { publishedClause } from "./clauses";
 import { htmlToWord } from "./office";
 import { get, saveDraft } from "./store";
 import { getTemplateWordFile, teamTemplates } from "./team-templates";
-import { renderWordTemplate } from "./word-template-file";
+import { renderWordTemplate } from "./documents";
 import { wordPreviewHtml } from "./team-template-render";
 
 const requestSchema = z.strictObject({
@@ -55,7 +56,7 @@ const requestSchema = z.strictObject({
   ),
 });
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const sectionForSlot: Record<AssemblySlotId, string> = {
   recette: "Exécution et réception",
   facturation: "Prix, durée et paiement",

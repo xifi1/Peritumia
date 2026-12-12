@@ -1,0 +1,34 @@
+Peritumia · 0.1.0-beta.7
+Essais sur données fictives uniquement
+
+Mise à jour d’une installation existante
+----------------------------------------
+Lisez docs/beta7.md avant le premier démarrage. Gardez une copie restaurable
+de la version précédente, sa configuration privée et le kit correspondant.
+Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
+Pour restaurer une archive sur une installation neuve, lancez la restauration
+avant le premier démarrage. Ne remplacez jamais une base existante.
+
+Nouvelle installation locale avec Docker Compose v2
+--------------------------------------------------
+Ouvrez un terminal à la racine du dossier extrait, puis exécutez les commandes
+une par une. Git et Node.js ne sont pas nécessaires sur l’hôte.
+
+    ./scripts/peritumia.sh init
+    ./scripts/peritumia.sh up
+
+Conservez le kit de secours hors ligne, séparément des archives. Son chemin
+est indiqué lors de l’initialisation. Pour un déverrouillage manuel, utilisez
+« ./scripts/peritumia.sh up --manual » dès le premier démarrage.
+
+Ouvrez http://127.0.0.1:8090/app et créez votre compte.
+Pour arrêter les services sans supprimer les données, exécutez
+« ./scripts/peritumia.sh stop ».
+
+Serveur de cabinet et documentation
+-----------------------------------
+Suivez docs/serveur-cabinet.md pour le profil HTTPS avec authentification
+WebAuthn et antivirus. Le profil local est réservé aux essais.
+Consultez docs/README.md et SECURITY.md pour les guides et limites.
+Le corpus LEGI facultatif est distribué séparément. Voir legi/README.md.
+Licence du code original AGPL-3.0-only. Voir LICENSE et THIRD_PARTY_NOTICES.md.

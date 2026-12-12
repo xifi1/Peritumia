@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { approvalCount, requireMatterExport } from "./matter-policy";
 import { policyFor } from "./store";
 import { Router } from "express";
@@ -10,6 +11,7 @@ import { currentAccess } from "./access";
 import "./version-approvals";
 import { deliverySources, sourceBytes } from "./matter-delivery";
 import { combineHearingPdfs } from "./documents";
+import { screenDocument } from "./document-security";
 import { saveHearingReport } from "./hearing-report";
 import { htmlToWord } from "./office";
 import { safeFilePart } from "../shared/matter-delivery";
@@ -23,7 +25,7 @@ import { DocumentQueue } from "./document-queue";
 
 const maxBytes = 96 * 1024 * 1024;
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const selectionSchema = z.object({
   rg: z.string().trim().min(1).max(100),
   toque: z.string().trim().max(100),
@@ -188,6 +190,7 @@ export async function hearingArchive(
     const exact = version.base64
       ? Buffer.from(version.base64, "base64")
       : await htmlToWord(version.draft.html);
+    await screenDocument(exact, active);
     archive.file(
       "02 - Écritures/" +
         (safeFilePart(version.title).slice(0, 120) || "Écritures") +
@@ -206,7 +209,7 @@ export async function hearingArchive(
     let bytes = exact.length;
     for (const p of pieces) {
       if (active.aborted) throw fail("Préparation interrompue.", 408);
-      const data = await sourceBytes(id, p);
+      const data = await sourceBytes(id, p, active);
       bytes += data.length;
       if (bytes > maxBytes) throw fail("Le dossier à imprimer dépasse 96 Mo.");
       const index = String(p.number).padStart(7, "0");
@@ -232,7 +235,7 @@ export async function hearingArchive(
       } catch (error) {
         throw fail(
           "Le cahier PDF n’a pas pu être assemblé. " +
-            (error instanceof Error ? error.message : "") +
+            (error instanceof PublicError ? error.message : "") +
             " Vous pouvez exporter les fichiers séparés.",
         );
       }

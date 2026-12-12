@@ -1,5 +1,12 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import App from "./App";
+import {
+  IdentityConfirmation,
+  proof,
+  SessionWarning,
+  type Challenge,
+  type SessionTime,
+} from "./AccountSecurity";
 import AccountLayout from "./AccountLayout";
 import AccountRecovery, { type RecoveryAction } from "./AccountRecovery";
 import { api } from "./api";
@@ -20,6 +27,7 @@ export default function Auth() {
   const [recovery, setRecovery] = useState<RecoveryAction | "">(() =>
     linkData.reset ? "reset" : linkData.verify ? "verify" : "",
   );
+  const [mfa, setMfa] = useState<Challenge>();
   const [notice, setNotice] = useState("");
   const [serverMode, setServerMode] = useState(false);
   const [mailEnabled, setMailEnabled] = useState(false);
@@ -27,7 +35,9 @@ export default function Auth() {
     if (linkData.invitation || linkData.reset || linkData.verify)
       history.replaceState(null, "", "/app");
   }, [linkData]);
-  const [identity, updateIdentity] = useState<Identity>();
+  const [identity, updateIdentity] = useState<
+    Identity & { session?: SessionTime }
+  >();
   const revision = useRef(0);
   function setIdentity(value: Identity | undefined) {
     revision.current++;
@@ -50,6 +60,7 @@ export default function Auth() {
     const followLink = () => {
       const next = readAccountLink();
       if (!next.invitation && !next.reset && !next.verify) return;
+      setMfa(undefined);
       setLinkData(next);
       setToken(next.invitation);
       setInvite(undefined);
@@ -103,9 +114,17 @@ export default function Auth() {
     const activity = () => {
       if (Date.now() - last < 30_000) return;
       last = Date.now();
-      void api("/account/activity", {}).catch(() => {
-        last = 0;
-      });
+      void api<{ session: SessionTime }>("/account/activity", {})
+        .then((r) =>
+          window.dispatchEvent(
+            new CustomEvent("peritumia-session-activity", {
+              detail: r.session,
+            }),
+          ),
+        )
+        .catch(() => {
+          last = 0;
+        });
     };
     const trustedActivity = (event: Event) => {
       if (event.isTrusted) activity();
@@ -149,11 +168,18 @@ export default function Auth() {
     setError("");
     const form = Object.fromEntries(new FormData(event.currentTarget));
     try {
-      const next = await api<Identity & { verificationRequired?: boolean }>(
-        register ? "/auth/register" : "/auth/login",
-        { ...form, kind, ...(register && token ? { invitation: token } : {}) },
-      );
-      if (next.verificationRequired) {
+      const next = await api<
+        Identity & { verificationRequired?: boolean; mfa?: Challenge }
+      >(register ? "/auth/register" : "/auth/login", {
+        ...form,
+        kind,
+        ...(register && token ? { invitation: token } : {}),
+      });
+      if (next.mfa) {
+        setMfa(next.mfa);
+        setFirstAccount(false);
+        setNotice("");
+      } else if (next.verificationRequired) {
         setFirstAccount(false);
         setNotice(
           "Compte créé. Consultez votre messagerie pour vérifier votre adresse avant de vous connecter. Vous pouvez demander un nouveau lien ci-dessous.",
@@ -196,14 +222,87 @@ export default function Auth() {
         }}
       />
     );
+  if (mfa && !identity)
+    return (
+      <AccountLayout
+        title={
+          mfa.mode === "create"
+            ? "Inscrire votre clé d’accès"
+            : "Confirmer la connexion"
+        }
+        description={
+          mfa.mode === "create"
+            ? "Utilisez le déverrouillage d’un appareil ou une clé de sécurité physique pour protéger votre compte."
+            : "Validez votre présence avec une clé d’accès enregistrée sur ce compte."
+        }
+      >
+        {error && (
+          <p role="alert" className="account-error">
+            {error}
+          </p>
+        )}
+        <p>
+          {mfa.mode === "create"
+            ? "Vous pourrez ajouter une clé de secours dans les paramètres. Un e-mail ne permet pas de remplacer une clé perdue."
+            : "Votre mot de passe seul ne suffit pas pour ouvrir les dossiers."}
+        </p>
+        <button
+          className="primary"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            setError("");
+            revision.current++;
+            try {
+              const answer = await proof(mfa);
+              const next = await api<Identity & { mfa?: Challenge }>(
+                "/auth/complete",
+                answer,
+              );
+              setMfa(next.mfa);
+              if (!next.mfa) setIdentity(next);
+            } catch (e: any) {
+              if (e.status) {
+                setMfa(undefined);
+                setError(
+                  "La vérification n’a pas abouti. Reconnectez-vous pour réessayer.",
+                );
+              } else setError(e.message);
+            } finally {
+              setBusy(false);
+            }
+          }}
+        >
+          {busy
+            ? "Vérification…"
+            : mfa.mode === "create"
+              ? "Inscrire ma clé"
+              : "Utiliser ma clé"}
+        </button>
+        <button
+          className="text-button"
+          disabled={busy}
+          onClick={() => {
+            setMfa(undefined);
+            setError("");
+          }}
+        >
+          Retour à la connexion
+        </button>
+      </AccountLayout>
+    );
   if (identity && !token)
     return (
-      <App
-        key={`${identity.user.id}:${identity.workspace.id}:${identity.workspace.role}:${identity.accessEpoch ?? 0}`}
-        identity={identity}
-        onIdentityChange={setIdentity}
-        onLogout={logout}
-      />
+      <>
+        <IdentityConfirmation key={identity.user.id + identity.workspace.id} />
+        <SessionWarning session={identity.session} />
+        <App
+          key={`${identity.user.id}:${identity.workspace.id}:${identity.workspace.role}:${identity.accessEpoch ?? 0}`}
+          identity={identity}
+          onIdentityChange={setIdentity}
+          onLogout={logout}
+        />
+      </>
     );
   return (
     <AccountLayout
@@ -242,6 +341,9 @@ export default function Auth() {
       )}
       {identity ? (
         <>
+          <IdentityConfirmation
+            key={identity.user.id + identity.workspace.id}
+          />
           <p>Vous êtes connecté avec {identity.user.email}.</p>
           <button
             className="primary"
@@ -301,7 +403,7 @@ export default function Auth() {
                 name="password"
                 type="password"
                 required
-                minLength={register ? 12 : 1}
+                minLength={register ? 15 : 1}
                 maxLength={128}
                 aria-describedby={register ? "auth-password-help" : undefined}
                 autoComplete={register ? "new-password" : "current-password"}
@@ -309,7 +411,7 @@ export default function Auth() {
             </label>
             {register && (
               <p className="field-help" id="auth-password-help">
-                Au moins 12 caractères.
+                Au moins 15 caractères. Choisissez une phrase unique.
               </p>
             )}
             {register && !token && (

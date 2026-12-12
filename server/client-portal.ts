@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { DomUtils, parseDocument } from "htmlparser2";
@@ -19,6 +20,7 @@ import {
 import "./version-approvals";
 import "./auth"; // Initialize memberships before installing revocation triggers on first launch.
 import { htmlToWord } from "./office";
+import { screenDocument } from "./document-security";
 import { feeStatement } from "./matter-fees";
 import { requestedPieces } from "./client-followup";
 import {
@@ -73,7 +75,7 @@ for (const operation of ["INSERT", "UPDATE"]) {
 }
 
 const fail = (message: string, status = 400) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const unavailable = () =>
   fail(
     "Accès indisponible. Vérifiez le lien et le code auprès du cabinet.",
@@ -439,6 +441,7 @@ export async function portalFile(token: string, id: string) {
   const content = base64
     ? Buffer.from(base64, "base64")
     : await htmlToWord(html);
+  await screenDocument(content, undefined, link.workspaceId);
   fileGrant(token, id);
   event(link.id, "download", "", id);
   return content;

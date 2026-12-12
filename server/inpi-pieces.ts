@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import type { Piece } from "../src/types";
 import type {
   InpiDocument,
@@ -20,7 +21,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS inpi_piece_sources(
 
 function requireMatter(matterId: string) {
   if (!get("matters", matterId))
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+    throw new PublicError("Dossier introuvable.", 404);
 }
 export function inpiPieces(
   matterId: string,
@@ -58,7 +59,7 @@ export function recordInpiSource(
     !piece.contentHash ||
     get<Piece>("pieces", piece.id)?.matterId !== piece.matterId
   )
-    throw Object.assign(new Error("Pièce INPI introuvable."), { status: 404 });
+    throw new PublicError("Pièce INPI introuvable.", 404);
   db.prepare(
     `INSERT INTO inpi_piece_sources
     (matter_id,piece_id,siren,environment,kind,document_id,sha256,metadata,imported_at)

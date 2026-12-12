@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -13,7 +14,7 @@ import {
 } from "../shared/company-search";
 
 const fail = (status: number, message: string) =>
-  Object.assign(new Error(message), { status });
+  new PublicError(message, status);
 const invalid = () =>
   fail(
     502,

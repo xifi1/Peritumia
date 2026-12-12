@@ -1,3 +1,4 @@
+import { PublicError } from "./public-error";
 import type { MatterPolicy } from "../shared/matter-policy";
 import { providerIds } from "../shared/providers";
 import { currentAccess } from "./access";
@@ -81,9 +82,7 @@ const recordKinds = new Set([
 ]);
 function requireKind(kind: string) {
   if (!recordKinds.has(kind))
-    throw Object.assign(new Error("Type de ressource non autorisé."), {
-      status: 400,
-    });
+    throw new PublicError("Type de ressource non autorisé.", 400);
 }
 function row(kind: string, id: string) {
   const access = currentAccess();
@@ -209,8 +208,7 @@ export function put(kind: string, data: { id: string }) {
 function audience(matterId: string, owner: string) {
   if (!matterId) return owner;
   const matter = get<Matter & { ownerId: string }>("matters", matterId);
-  if (!matter)
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  if (!matter) throw new PublicError("Dossier introuvable.", 404);
   return matter.visibility === "team" ? "team" : matter.ownerId;
 }
 export function assertMatterTransfer(source: string, destination: string) {
@@ -224,9 +222,9 @@ export function assertMatterTransfer(source: string, destination: string) {
       policy.maskClient ||
       policy.providers.length !== providerIds.length
     )
-      throw Object.assign(
-        new Error("Le document doit rester dans son dossier protégé."),
-        { status: 403 },
+      throw new PublicError(
+        "Le document doit rester dans son dossier protégé.",
+        403,
       );
   }
 }
@@ -247,7 +245,7 @@ function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
     )
     .get(data.id);
   if (old && (old.kind !== kind || !visible(kind, old)))
-    throw Object.assign(new Error("Élément introuvable."), { status: 404 });
+    throw new PublicError("Élément introuvable.", 404);
   const target = (data as any).matterId;
   if (
     kind === "drafts" &&
@@ -255,14 +253,12 @@ function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
     !shareHistory &&
     widensAudience(JSON.parse(String(old.data)), target, String(old.owner_id))
   )
-    throw Object.assign(
-      new Error(
-        "Utilisez « Partager le document » pour choisir les versions à rendre accessibles.",
-      ),
-      { status: 409 },
+    throw new PublicError(
+      "Utilisez « Partager le document » pour choisir les versions à rendre accessibles.",
+      409,
     );
   if (target && !get("matters", target))
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+    throw new PublicError("Dossier introuvable.", 404);
   if (kind === "draftVersions" || kind === "office") {
     const parentId =
       kind === "office"
@@ -270,19 +266,18 @@ function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
         : (data as any).draftId;
     const parent =
       typeof parentId === "string" ? get<Draft>("drafts", parentId) : undefined;
-    if (!parent)
-      throw Object.assign(new Error("Document introuvable."), { status: 404 });
+    if (!parent) throw new PublicError("Document introuvable.", 404);
     if (
       kind === "office" &&
       (data.id !== `office:${parent.id}` || target !== parent.matterId)
     )
-      throw Object.assign(new Error("Document incohérent."), { status: 400 });
+      throw new PublicError("Document incohérent.", 400);
     if (
       kind === "draftVersions" &&
       ((data as any).draft?.id !== parent.id ||
         (old && JSON.parse(String(old.data)).draftId !== parent.id))
     )
-      throw Object.assign(new Error("Version incohérente."), { status: 400 });
+      throw new PublicError("Version incohérente.", 400);
   }
   const owner = old?.owner_id || access.userId;
   db.prepare(
@@ -305,7 +300,7 @@ export function saveImportedPiece(piece: Piece): Piece {
   db.exec("SAVEPOINT import_piece");
   try {
     if (!get("matters", piece.matterId))
-      throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+      throw new PublicError("Dossier introuvable.", 404);
     const sequence = db
       .prepare(
         `
@@ -326,8 +321,7 @@ export function saveImportedPiece(piece: Piece): Piece {
 }
 export function remove(kind: string, id: string) {
   const access = currentAccess(true);
-  if (!get(kind, id))
-    throw Object.assign(new Error("Élément introuvable."), { status: 404 });
+  if (!get(kind, id)) throw new PublicError("Élément introuvable.", 404);
   if (kind === "drafts") {
     db.prepare(
       "DELETE FROM records WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId')=?",
@@ -498,8 +492,7 @@ type ShareDraft = {
 export function draftSharingOptions(id: string, destination: string) {
   const access = currentAccess(true);
   const source = get<Draft & { ownerId: string }>("drafts", id);
-  if (!source)
-    throw Object.assign(new Error("Document introuvable."), { status: 404 });
+  if (!source) throw new PublicError("Document introuvable.", 404);
   const required = widensAudience(source, destination, source.ownerId);
   return {
     required,
@@ -515,8 +508,7 @@ export function shareDraft(
   db.exec("BEGIN IMMEDIATE");
   try {
     const source = get<Draft & { ownerId: string }>("drafts", id);
-    if (!source)
-      throw Object.assign(new Error("Document introuvable."), { status: 404 });
+    if (!source) throw new PublicError("Document introuvable.", 404);
     const signature = JSON.stringify([
       id,
       input.action,
@@ -534,9 +526,7 @@ export function shareDraft(
         prior.signature === signature &&
         get<Draft>("drafts", String(prior.result_id));
       if (!saved)
-        throw Object.assign(new Error("Demande de partage indisponible."), {
-          status: 409,
-        });
+        throw new PublicError("Demande de partage indisponible.", 409);
       db.exec("COMMIT");
       return { draft: saved, moved: false };
     }
@@ -545,20 +535,18 @@ export function shareDraft(
       !options.required ||
       (input.action === "history" && !options.fullHistoryAllowed)
     )
-      throw Object.assign(
-        new Error("La portée du dossier a changé. Rechargez le document."),
-        { status: 409 },
+      throw new PublicError(
+        "La portée du dossier a changé. Rechargez le document.",
+        409,
       );
     const versions = options.versions;
     if (
       input.expectedHead !== (versions[0]?.id || "") ||
       input.expectedCount !== versions.length
     )
-      throw Object.assign(
-        new Error(
-          "L’historique a changé. Rechargez les versions avant de partager.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "L’historique a changé. Rechargez les versions avant de partager.",
+        409,
       );
     const selected = input.versionId
       ? getDraftVersion(id, input.versionId)
@@ -568,9 +556,7 @@ export function shareDraft(
       (!input.versionId && versions.length) ||
       (input.action === "history" && input.versionId !== input.expectedHead)
     )
-      throw Object.assign(new Error("Version indisponible pour ce partage."), {
-        status: 409,
-      });
+      throw new PublicError("Version indisponible pour ce partage.", 409);
     const selectedDraft = selected?.draft ?? source;
     const result = {
       id: input.action === "copy" ? randomUUID() : id,
@@ -615,15 +601,11 @@ export function restoreDraftVersion(
     const current = get<Draft>("drafts", draftId);
     const version = getDraftVersion(draftId, versionId);
     if (!current || !version)
-      throw Object.assign(new Error("Document ou version introuvable."), {
-        status: 404,
-      });
+      throw new PublicError("Document ou version introuvable.", 404);
     if (draftVersions(draftId)[0]?.id !== expectedHead)
-      throw Object.assign(
-        new Error(
-          "Le document a été enregistré depuis l’ouverture de l’historique. Rechargez les versions avant de restaurer.",
-        ),
-        { status: 409 },
+      throw new PublicError(
+        "Le document a été enregistré depuis l’ouverture de l’historique. Rechargez les versions avant de restaurer.",
+        409,
       );
     // Restoring content never moves the document back to an old/deleted matter.
     const restored = {
@@ -641,8 +623,7 @@ export function restoreDraftVersion(
 }
 export function deleteMatter(id: string) {
   const access = currentAccess(true);
-  if (!get("matters", id))
-    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  if (!get("matters", id)) throw new PublicError("Dossier introuvable.", 404);
   db.exec("BEGIN");
   try {
     db.prepare(

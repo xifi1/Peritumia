@@ -5,14 +5,15 @@ import {
   createReadStream,
   createWriteStream,
   existsSync,
+  lstatSync,
   mkdirSync,
+  realpathSync,
   renameSync,
   unlinkSync,
   writeFileSync,
-  chmodSync,
 } from "node:fs";
 import { randomUUID } from "node:crypto";
-import { join, resolve, dirname } from "node:path";
+import { join, resolve, dirname, isAbsolute, relative, sep } from "node:path";
 import { homedir } from "node:os";
 import { Readable } from "node:stream";
 import { generateRecovery, validateRecovery } from "../server/hybrid.mjs";
@@ -34,8 +35,152 @@ const data = resolve(process.env.DATA_DIR || ".data");
 const [action, ...args] = process.argv.slice(2);
 const piped = args.includes("--pipe");
 const params = args.filter((a) => !a.startsWith("--"));
+const operations = new Set([
+  "init",
+  "migrate",
+  "verify",
+  "backup",
+  "restore",
+  "check-backup",
+  "rotate-key",
+  "rotate-recovery",
+  "recover",
+  "recovery-check",
+  "change-mode",
+]);
+const statusPath = join(data, "maintenance-status.json");
+const startedAt = Date.now();
+let archiveAt;
+
+// No account, domain, key id, input, path or native error may enter these events.
+// The status file is a local indicator only. Retain the authoritative events
+// separately on the operator's collector, independently of the data volume.
+function statusFields() {
+  const result = {};
+  if (!existsSync(statusPath)) return result;
+  const old = JSON.parse(privateRead(statusPath).toString("utf8"));
+  for (const field of [
+    "lastBackupAt",
+    "lastVerifiedAt",
+    "lastRestoreAt",
+    "lastFailureAt",
+    "lastArchiveAt",
+  ]) {
+    if (
+      typeof old[field] === "string" &&
+      Number.isFinite(Date.parse(old[field]))
+    )
+      result[field] = new Date(old[field]).toISOString();
+  }
+  if (operations.has(old.lastFailure)) result.lastFailure = old.lastFailure;
+  return result;
+}
+
+function record(success) {
+  if (!operations.has(action)) return;
+  const at = new Date().toISOString();
+  console.error(
+    JSON.stringify({
+      at,
+      operation: action,
+      service: "storage",
+      outcome: success ? "success" : "failure",
+      durationMs: Date.now() - startedAt,
+    }),
+  );
+  // An empty restore destination must remain empty after a preflight or failure.
+  if (
+    !existsSync(join(data, dbName)) ||
+    (!success && ["migrate", "restore", "init"].includes(action))
+  )
+    return;
+  try {
+    const status = statusFields();
+    if (!success) {
+      status.lastFailureAt = at;
+      status.lastFailure = action;
+    } else {
+      if (action === "backup") status.lastBackupAt = at;
+      if (action === "restore") status.lastRestoreAt = at;
+      if (
+        ["verify", "check-backup", "restore", "recovery-check"].includes(action)
+      )
+        status.lastVerifiedAt = at;
+      if (archiveAt) status.lastArchiveAt = archiveAt;
+    }
+    const temporary = statusPath + "." + randomUUID();
+    privateWrite(temporary, JSON.stringify(status) + "\n");
+    renameSync(temporary, statusPath);
+    syncFile(data);
+  } catch {
+    // A committed restoration or rotation is never retried for a telemetry error.
+    console.error(
+      "Indicateur local de maintenance indisponible. Vérifiez la collecte.",
+    );
+  }
+}
 function requireInput(value, message) {
   if (!value) throw new Error(message);
+}
+function outsideProject(path, name, creating = false) {
+  requireInput(
+    path && isAbsolute(path),
+    `Indiquez un chemin absolu ${name} hors du projet.`,
+  );
+  // Resolve the physical directory, including aliases through symlinks. In
+  // Docker this is the container path. The launcher checks the host path too.
+  const project = realpathSync.native(join(import.meta.dirname, ".."));
+  // createKit resolves the destination before writing the new file.
+  const parent = realpathSync.native(dirname(creating ? resolve(path) : path));
+  const location = relative(project, parent);
+  requireInput(
+    location === ".." ||
+      location.startsWith(".." + sep) ||
+      isAbsolute(location),
+    `${name} doit rester hors du projet.`,
+  );
+}
+function serverKeys(mode) {
+  if (action === "init" && mode !== "new") return;
+  const choose = [
+    "init",
+    "migrate",
+    "restore",
+    "recover",
+    "change-mode",
+  ].includes(action);
+  // Existing automatic installations can still start, rotate and back up
+  // using their original key without selecting a new unlock mode.
+  if (choose)
+    requireInput(
+      args.includes("--automatic") || args.includes("--manual"),
+      "Choisissez explicitement --manual ou --automatic.",
+    );
+  const master = process.env.PERITUMIA_MASTER_FILE;
+  const readingMaster =
+    master &&
+    mode === "automatic" &&
+    !["state", "recover", "recovery-check", "check-backup"].includes(action);
+  if ((choose && args.includes("--automatic")) || readingMaster) {
+    outsideProject(master, "PERITUMIA_MASTER_FILE");
+    outsideData(data, master);
+    const file = lstatSync(master);
+    requireInput(
+      file.isFile() &&
+        file.nlink === 1 &&
+        file.size === 32 &&
+        [0o400, 0o600].includes(file.mode & 0o777),
+      "PERITUMIA_MASTER_FILE doit être un fichier privé de 32 octets (0400 ou 0600).",
+    );
+  }
+  // A piped operation receives the already generated kit from the host.
+  if (!piped && ["init", "migrate", "rotate-recovery"].includes(action)) {
+    outsideProject(
+      process.env.PERITUMIA_RECOVERY_FILE,
+      "PERITUMIA_RECOVERY_FILE",
+      true,
+    );
+  }
 }
 async function frames() {
   const it = process.stdin[Symbol.asyncIterator]();
@@ -134,21 +279,7 @@ async function main() {
     renameSync(tmp, file);
     return;
   }
-  const supported = [
-    "init",
-    "migrate",
-    "verify",
-    "state",
-    "unlock-check",
-    "backup",
-    "restore",
-    "check-backup",
-    "rotate-key",
-    "rotate-recovery",
-    "recover",
-    "recovery-check",
-    "change-mode",
-  ];
+  const supported = [...operations, "state", "unlock-check"];
   requireInput(
     supported.includes(action),
     "Commande attendue : " + supported.join(", "),
@@ -166,6 +297,7 @@ async function main() {
   }
   mkdirSync(data, { mode: 0o700, recursive: true });
   const mode = state(data);
+  if (process.env.DEPLOYMENT_MODE === "server") serverKeys(mode);
   if (action === "state") {
     console.log(mode);
     return;
@@ -290,6 +422,16 @@ async function main() {
           checkOnly: action === "check-backup",
         },
       );
+      archiveAt = result.createdAt;
+      const age = Date.now() - Date.parse(archiveAt);
+      const hours = Number(process.env.PERITUMIA_BACKUP_MAX_HOURS || 24);
+      if (
+        age < -300000 ||
+        age > (Number.isFinite(hours) && hours > 0 ? hours : 24) * 3600000
+      )
+        console.error(
+          "Alerte de fraîcheur. Vérifiez la date de cette archive et les générations plus récentes.",
+        );
       console.log(
         (action === "restore"
           ? "Restauration terminée. "
@@ -331,12 +473,16 @@ async function main() {
     lock.close();
   }
 }
-main().catch((error) => {
-  // Do not log serialized keys, native driver errors with SQL text or input bytes.
-  console.error(
-    error instanceof SyntaxError
-      ? "Format de données invalide."
-      : error.message,
-  );
-  process.exitCode = 1;
-});
+main().then(
+  () => record(true),
+  (error) => {
+    record(false);
+    // Do not log serialized keys, native driver errors with SQL text or input bytes.
+    console.error(
+      error instanceof SyntaxError
+        ? "Format de données invalide."
+        : error.message,
+    );
+    process.exitCode = 1;
+  },
+);
