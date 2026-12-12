@@ -28,6 +28,11 @@ export const featureCatalog = [
         description:
           "Datez les faits et reliez-les aux passages qui les étayent. Transmettez une question, un justificatif manquant ou une réserve sur une version Word et suivez son traitement.",
       },
+      {
+        title: "Clôture et réouverture",
+        description:
+          "Vérifiez les accusés de remise et attribuez les échéances et justificatifs en attente. Retrouvez un dossier clos par client, titre, matière ou référence et consultez son historique avant de le rouvrir.",
+      },
     ],
   },
   {
@@ -53,6 +58,11 @@ export const featureCatalog = [
         title: "Dossier de plaidoirie",
         description:
           "Choisissez la version des écritures, renseignez le numéro de RG et sélectionnez les pièces communiquées. Téléchargez la page de garde, les écritures et les pièces dans l’ordre du bordereau.",
+      },
+      {
+        title: "Retour d’audience",
+        description:
+          "Saisissez les échanges et le résultat de l’audience pour préparer le compte rendu Word destiné au client. En cas de renvoi, confirmez la date pour l’ajouter à l’échéancier avec son responsable.",
       },
       {
         title: "Contrôle des pièces citées",
@@ -163,6 +173,11 @@ export const featureCatalog = [
     id: "suivi",
     title: "Suivi du cabinet",
     features: [
+      {
+        title: "Actions à traiter",
+        description:
+          "Depuis l’accueil, ouvrez la version Word à viser, vérifiez un justificatif déposé par le client ou traitez une échéance qui vous est attribuée.",
+      },
       {
         title: "Justificatifs et suivi client",
         description:

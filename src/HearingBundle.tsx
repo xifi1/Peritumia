@@ -7,16 +7,19 @@ import {
   type HearingOptions,
 } from "../shared/hearing-bundle";
 import { approvalLabels } from "../shared/version-approvals";
+import HearingReport, { type HearingReportProps } from "./HearingReport";
 import type { Matter } from "./types";
 
 export default function HearingBundle({
   matter,
   readOnly,
-}: {
-  matter: Matter;
+  onSaved,
+  onDraft,
+}: HearingReportProps & {
   readOnly: boolean;
 }) {
   const [options, setOptions] = useState<HearingOptions>();
+  const [report, setReport] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const base = "/matters/" + matter.id + "/hearing";
@@ -39,15 +42,34 @@ export default function HearingBundle({
     >
       <div className="section-heading piece-heading">
         <h2>Dossier de plaidoirie</h2>
-        <button
-          className="secondary"
-          disabled={loading}
-          onClick={() => void load()}
-        >
-          Préparer l’audience
-        </button>
+        <div className="delivery-actions">
+          <button
+            className="secondary"
+            disabled={loading}
+            onClick={() => void load()}
+          >
+            Préparer l’audience
+          </button>
+          {!readOnly && (
+            <button
+              className="secondary"
+              disabled={loading}
+              onClick={() => setReport(true)}
+            >
+              Retour d’audience
+            </button>
+          )}
+        </div>
       </div>
       {error && <p role="alert">{error}</p>}
+      {report && !readOnly && (
+        <HearingReport
+          matter={matter}
+          onSaved={onSaved}
+          onDraft={onDraft}
+          onClose={() => setReport(false)}
+        />
+      )}
       {options && (
         <Preparation
           matter={matter}

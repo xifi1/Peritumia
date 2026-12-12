@@ -72,7 +72,8 @@ function requireMatter(id: string, write = false) {
   if (!matter) throw fail("Dossier introuvable.", 404);
   return matter;
 }
-function requests(id: string): RequestedPiece[] {
+export function requestedPieces(id: string): RequestedPiece[] {
+  requireMatter(id);
   return db
     .prepare(
       "SELECT id, revision, label, provider, received, piece_id FROM client_piece_requests WHERE matter_id=? ORDER BY rowid",
@@ -88,7 +89,6 @@ function requests(id: string): RequestedPiece[] {
     }));
 }
 export function clientFollowup(matterId: string): FollowupData {
-  requireMatter(matterId);
   const facts = matterNotes(matterId)
     .flatMap((n) =>
       n.kind === "fact"
@@ -104,7 +104,7 @@ export function clientFollowup(matterId: string): FollowupData {
         : [],
     )
     .sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
-  return { facts, requests: requests(matterId) };
+  return { facts, requests: requestedPieces(matterId) };
 }
 function transaction<T>(fn: () => T) {
   db.exec("BEGIN IMMEDIATE");
@@ -121,7 +121,7 @@ export function saveRequest(matterId: string, input: unknown) {
   const record = change.parse(input);
   return transaction(() => {
     requireMatter(matterId, true);
-    const all = requests(matterId);
+    const all = requestedPieces(matterId);
     const existing = all.find((r) => r.id === record.id);
     if (
       existing &&
@@ -179,7 +179,7 @@ export function applyRequestTemplate(matterId: string, templateId: string) {
     );
     for (const name of template.expectedPieces)
       insert.run(matterId, randomUUID(), key(name), name);
-    return requests(matterId);
+    return requestedPieces(matterId);
   });
 }
 export function prepareClientLetter(matterId: string, input: unknown) {

@@ -45,7 +45,7 @@ export async function wordPreviewHtml(buffer: Buffer) {
     : html;
 }
 
-function sectionsHtml(
+export function sectionsHtml(
   template: WorkflowTemplate,
   answers: Record<string, string>,
 ) {

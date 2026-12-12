@@ -16,7 +16,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     headers,
     data: { step: 0, status: "deferred" },
   });
-  const title = "Passation fictive";
+  const title = "FICTIF — Assignation en paiement";
   const matter = await (
     await request.post("/api/matters", {
       headers,
@@ -68,6 +68,10 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     .getByLabel("PDF à vérifier")
     .setInputFiles("tests/fixtures/qualification/04-acte/facture-et-suivi.pdf");
   const modal = page.getByRole("dialog");
+  await expect(modal.locator("pre")).toContainText(
+    /Total facturé TTC\s*9\s?600,00 EUR/,
+    { timeout: 20000 },
+  );
   await modal.getByLabel("Page du PDF").selectOption("2");
   await modal
     .getByRole("button", { name: "Relancer l’OCR sur cette page" })
@@ -75,6 +79,8 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
   await expect(modal.locator("pre")).toContainText(/6\s?000 EUR TTC/, {
     timeout: 90000,
   });
+  await expect(modal.locator("pre")).toContainText(/3\s?600 EUR/);
+  await expect(modal.getByAltText("Page 2 du PDF original")).toBeVisible();
   await modal.getByRole("button", { name: "Importer le PDF" }).click();
   await expect(modal).toHaveCount(0, { timeout: 20000 });
   await page.getByLabel("Rechercher dans les pièces").fill("Solde");
@@ -82,7 +88,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     .getByRole("button", { name: /facture-et-suivi.pdf · Page 2/ })
     .click();
   const text = modal.getByLabel("Texte du passage");
-  await text.evaluate((el) => {
+  const quote = await text.evaluate((el) => {
     const t = el.firstChild!,
       match = t.textContent!.match(/Solde[^\n]*?6\s?000 EUR TTC/i)!;
     const r = document.createRange();
@@ -91,6 +97,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     const sel = getSelection()!;
     sel.removeAllRanges();
     sel.addRange(r);
+    return r.toString();
   });
   await modal.getByRole("button", { name: "Ajouter à la chronologie" }).click();
   const form = page.getByRole("dialog", { name: "Fait de la chronologie" });
@@ -101,7 +108,8 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
   await form.getByRole("button", { name: "Enregistrer" }).click();
   const book = page.getByRole("region", { name: "Suivi du dossier" });
   await book.getByRole("button", { name: /Pièce n° 2/ }).click();
-  await expect(modal.locator("mark")).toHaveText(/Solde.*6\s?000 EUR TTC/i);
+  await expect(modal.getByLabel("Page ou bloc de la pièce")).toHaveValue("2");
+  await expect(modal.locator("mark")).toHaveText(quote);
   await modal.getByRole("button", { name: "Fermer" }).click();
   await book.getByRole("button", { name: "À vérifier", exact: true }).click();
   await book.getByRole("button", { name: "Ajouter un point" }).click();
@@ -173,10 +181,14 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     const next = await colleague.newPage();
     await dossier(next);
     const handoff = next.getByRole("region", { name: "Suivi du dossier" });
+    await expect(handoff.getByText("20 juin 2026 · Allégué")).toBeVisible();
+    await expect(handoff.getByRole("blockquote")).toHaveText(quote);
     await handoff.getByRole("button", { name: /Pièce n° 2/ }).click();
-    await expect(next.getByRole("dialog").locator("mark")).toHaveText(
-      /Solde.*6\s?000 EUR TTC/i,
+    const source = next.getByRole("dialog", { name: "facture-et-suivi.pdf" });
+    await expect(source.getByLabel("Page ou bloc de la pièce")).toHaveValue(
+      "2",
     );
+    await expect(source.locator("mark")).toHaveText(quote);
     await next.getByRole("button", { name: "Fermer", exact: true }).click();
     await handoff
       .getByRole("button", { name: "À vérifier", exact: true })
@@ -184,6 +196,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     await expect(
       handoff.getByText("Demander le justificatif bancaire"),
     ).toBeVisible();
+    await expect(handoff.getByText("Justificatif manquant")).toBeVisible();
     await expect(
       handoff.getByRole("button", { name: "Marquer comme traité" }),
     ).toHaveCount(0);

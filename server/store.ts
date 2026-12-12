@@ -328,6 +328,27 @@ export function canReadDraftVersion(draftId: string, id: string) {
     )
   );
 }
+// A historical grant applies only while the current document itself is shared.
+export function draftVersionSharedWithTeam(draftId: string, versionId: string) {
+  const draft = get<Draft>("drafts", draftId);
+  if (
+    !draft?.matterId ||
+    get<Matter>("matters", draft.matterId)?.visibility !== "team"
+  )
+    return false;
+  const version = db
+    .prepare(
+      `SELECT json_extract(v.data, '$.draft.matterId') AS origin, s.version_id AS shared
+     FROM records v LEFT JOIN shared_draft_versions s ON s.version_id=v.id
+     WHERE v.kind='draftVersions' AND v.id=? AND v.workspace_id=? AND json_extract(v.data,'$.draftId')=?`,
+    )
+    .get(versionId, currentAccess().workspaceId, draftId);
+  if (!version) return false;
+  return (
+    !!version.shared ||
+    get<Matter>("matters", String(version.origin))?.visibility === "team"
+  );
+}
 function snapshot(draft: Draft, base64?: string, restoredFrom?: string) {
   const fingerprint = createHash("sha256")
     .update(JSON.stringify([draft.title, draft.matterId, draft.html, base64]))
@@ -356,7 +377,7 @@ function snapshot(draft: Draft, base64?: string, restoredFrom?: string) {
     ...(restoredFrom ? { restoredFrom } : {}),
   } as StoredVersion);
 }
-function writeDraft(
+export function writeDraft(
   draft: Draft,
   base64?: string,
   restoredFrom?: string,

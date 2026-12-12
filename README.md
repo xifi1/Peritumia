@@ -119,6 +119,12 @@ La prévisualisation Vite permet de vérifier le HTML public et le sitemap. Apr�
 - Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 - Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
 
+### Traiter les actions du jour
+
+Sur **Vue d’ensemble → À traiter**, les rédacteurs et administrateurs trouvent leurs échéances et visas, ainsi que les pièces déposées dans les dossiers qu’ils peuvent modifier. Les échéances en retard ou du jour apparaissent en premier. La liste montre les cinq premières actions et permet de les afficher toutes.
+
+Cliquez sur une ligne pour ouvrir la version Word soumise au visa, examiner le fichier reçu ou consulter l’échéance et sa source. La ligne disparaît après la décision, y compris si vous demandez une correction ou une nouvelle copie. Les dépôts antérieurs à l’enregistrement des dates de réception apparaissent sans date.
+
 ### Préparer les pièces d’un dossier
 
 Dans **Mes dossiers**, ouvrez le dossier puis **Importer des pièces**. Chaque pièce conservée dans ce dossier reçoit un numéro stable. Les anciennes pièces sont numérotées dans leur ordre d’import. Le bouton **Modifier la pièce** permet de saisir son libellé et sa date. Le nom de fichier et les liens des citations historiques sont conservés.
@@ -168,6 +174,14 @@ Dans le dossier, **Aide juridictionnelle → Ajouter une mission** conserve la r
 Dans **Mes dossiers → Dossier de plaidoirie → Préparer l’audience**, indiquez la juridiction, le numéro de RG et la toque si nécessaire. Choisissez une version des écritures et relisez son Word avant de la confirmer. Un visa en attente ou des corrections demandées bloquent cette version. Un membre en lecture seule peut exporter une version visée.
 
 Cochez les pièces communiquées. Rattachez les originaux manquants ou retirez les pièces que vous ne communiquez pas. L’archive réunit la page de garde PDF, le Word de la version retenue et le bordereau avec les pièces classées par numéro. Pour des PDF ordinaires et dans la limite de 24 Mo, vous pouvez réunir le bordereau et les pièces dans un PDF imprimable. Les formulaires PDF et les signatures se conservent dans l’option en fichiers séparés.
+
+Dans **Dossier de plaidoirie → Retour d’audience**, saisissez les échanges, le résultat et les démarches à effectuer. En cas de renvoi, choisissez le responsable et le rappel, puis confirmez la date. **Créer le compte rendu Word** enregistre le projet dans les travaux du dossier et inscrit le renvoi confirmé dans l’échéancier. L’échéance rouvre la version Word d’origine. Relisez le document et complétez les rubriques signalées avant transmission au client.
+
+### Clôturer ou rouvrir un dossier
+
+Ouvrez **Clôturer le dossier** pour vérifier les échéances, les justificatifs demandés au client ou signalés lors de la passation et les accusés de remise. Désignez un responsable pour chaque point en attente, puis confirmez. La clôture conserve les travaux, les actions à traiter et les rappels. Le bilan garde la trace des affectations et les échéances passent aux responsables choisis.
+
+Dans **Mes dossiers → Clos**, recherchez le dossier par référence, titre, client ou matière. **Rouvrir le dossier** donne accès au bilan et à son historique avant confirmation. Le dossier rejoint alors les dossiers actifs. Un lecteur peut consulter le bilan sur un dossier partagé.
 
 ### Suivre les contrats signés
 

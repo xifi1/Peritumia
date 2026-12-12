@@ -1,0 +1,60 @@
+.matter-closure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: var(--ink);
+}
+.closure-form {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.closure-form > p {
+  margin: 8px 0 16px;
+  color: var(--muted);
+}
+.closure-form small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.closure-point,
+.closure-receipts,
+.closure-history {
+  border-top: 1px solid var(--line);
+  padding-block: 14px;
+}
+.closure-point {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, 35%);
+  align-items: center;
+  gap: 12px;
+}
+.closure-point label {
+  min-width: 0;
+  gap: 4px;
+}
+.closure-history summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+.closure-history > div {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.closure-history p {
+  margin-top: 4px;
+  color: var(--muted);
+}
+.closure-form .modal-footer {
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .closure-point {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

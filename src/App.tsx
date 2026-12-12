@@ -20,10 +20,13 @@ import ClientFollowup from "./ClientFollowup";
 import MatterFees from "./MatterFees";
 import { LegalAid } from "./LegalAid";
 import ResolutionSheetPanel from "./ResolutionSheet";
-import HearingBundle from "./HearingBundle";
 import SignedContracts from "./SignedContracts";
-import MatterDelivery from "./MatterDelivery";
-import { DeadlinePanel, DeadlineReminders } from "./Deadlines";
+import PendingActions from "./PendingActions";
+import {
+  deadlinesChanged,
+  DeadlinePanel,
+  DeadlineReminders,
+} from "./Deadlines";
 import MatterNoteForm, { type NoteEditor } from "./MatterNoteForm";
 import {
   newMatterNote,
@@ -117,6 +120,9 @@ import {
 } from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
 const LegiBrowser = lazy(() => import("./LegiBrowser"));
+const HearingBundle = lazy(() => import("./HearingBundle"));
+const MatterDelivery = lazy(() => import("./MatterDelivery"));
+const MatterClosure = lazy(() => import("./MatterClosure"));
 const Editor = lazy(() => import("./Editor"));
 const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
@@ -289,6 +295,7 @@ export default function App({
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
   const [filter, setFilter] = useState("");
+  const [showClosed, setShowClosed] = useState(false);
   const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
   const [openingContact, setOpeningContact] = useState<IntakeSummary>();
   const [pieceView, setPieceView] = useState<Piece>();
@@ -385,6 +392,18 @@ export default function App({
   async function refresh() {
     const data = await api<State>("/state");
     setState(data);
+  }
+  async function openVersion(draftId: string, versionId: string) {
+    try {
+      const doc =
+        state.drafts.find((d) => d.id === draftId) ||
+        (await api<State>("/state")).drafts.find((d) => d.id === draftId);
+      if (!doc) throw new Error("Ce document est indisponible.");
+      setHistoryVersion(versionId);
+      setHistoryDraft(doc);
+    } catch (e) {
+      setError((e as Error).message);
+    }
   }
   async function refreshStatus() {
     setStatus(await api<Status>("/status"));
@@ -937,6 +956,8 @@ export default function App({
     setModal(null);
     setOpeningContact(undefined);
     await refresh();
+    setShowClosed(false);
+    setFilter("");
     setSelectedMatter(m.id);
     navigate("matters");
     setNotice("Dossier créé.");
@@ -1008,6 +1029,15 @@ export default function App({
     (m) => m.id === matterId && m.visibility === "team",
   );
   const currentMatter = state.matters.find((m) => m.id === selectedMatter);
+  const activeMatters = state.matters.filter((m) => !m.closedAt);
+  const matterList = showClosed
+    ? state.matters.filter((m) => m.closedAt)
+    : activeMatters;
+  const matchingMatters = matterList.filter((m) =>
+    `${m.reference} ${m.title} ${m.client} ${m.area}`
+      .toLowerCase()
+      .includes(filter.trim().toLowerCase()),
+  );
   const attached = [
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
     ...tempPieces,
@@ -1564,8 +1594,8 @@ export default function App({
             >
               <n.icon size={19} weight="regular" />
               <span className="nav-text">{n.label}</span>
-              {n.id === "matters" && state.matters.length > 0 && (
-                <span className="nav-count">{state.matters.length}</span>
+              {n.id === "matters" && activeMatters.length > 0 && (
+                <span className="nav-count">{activeMatters.length}</span>
               )}
             </button>
           ))}
@@ -1765,6 +1795,20 @@ export default function App({
             </div>
             {!readOnly && (
               <>
+                <PendingActions
+                  pieces={state.pieces}
+                  revision={approvalRevision}
+                  onAccepted={() =>
+                    void refresh().catch((e) =>
+                      setError(
+                        "Pièce acceptée. Actualisation du dossier impossible. " +
+                          e.message,
+                      ),
+                    )
+                  }
+                  onPiece={openPiece}
+                  onVersion={openVersion}
+                />
                 {composer(true)}
                 <div className="composer-caption">
                   <span>
@@ -1819,6 +1863,7 @@ export default function App({
                     className="text-button"
                     onClick={() => {
                       setSelectedMatter("");
+                      setShowClosed(false);
                       navigate("matters");
                     }}
                   >
@@ -1826,8 +1871,8 @@ export default function App({
                     <ArrowRight size={14} />
                   </button>
                 </div>
-                {state.matters.length ? (
-                  state.matters.slice(0, 3).map((m) => (
+                {activeMatters.length ? (
+                  activeMatters.slice(0, 3).map((m) => (
                     <button
                       className="recent-row"
                       key={m.id}
@@ -1848,6 +1893,22 @@ export default function App({
                       <ArrowUpRight size={16} />
                     </button>
                   ))
+                ) : state.matters.length ? (
+                  <div className="first-matter">
+                    <FolderOpen size={27} weight="light" />
+                    <strong>Aucun dossier actif</strong>
+                    <button
+                      className="secondary"
+                      onClick={() => {
+                        setSelectedMatter("");
+                        setFilter("");
+                        setShowClosed(true);
+                        navigate("matters");
+                      }}
+                    >
+                      Voir les dossiers clos
+                    </button>
+                  </div>
                 ) : (
                   <div className="first-matter">
                     <FolderOpen size={27} weight="light" />
@@ -2311,7 +2372,10 @@ export default function App({
             {currentMatter && (
               <button
                 className="text-button matter-back"
-                onClick={() => setSelectedMatter("")}
+                onClick={() => {
+                  setShowClosed(!!currentMatter.closedAt);
+                  setSelectedMatter("");
+                }}
               >
                 ← Tous les dossiers
               </button>
@@ -2361,6 +2425,26 @@ export default function App({
             {!currentMatter ? (
               <>
                 <div className="list-controls">
+                  <div
+                    className="segmented"
+                    role="group"
+                    aria-label="État des dossiers"
+                  >
+                    <button
+                      className={!showClosed ? "selected" : ""}
+                      aria-pressed={!showClosed}
+                      onClick={() => setShowClosed(false)}
+                    >
+                      Actifs
+                    </button>
+                    <button
+                      className={showClosed ? "selected" : ""}
+                      aria-pressed={showClosed}
+                      onClick={() => setShowClosed(true)}
+                    >
+                      Clos
+                    </button>
+                  </div>
                   <label className="search-input">
                     <MagnifyingGlass size={18} />
                     <input
@@ -2372,8 +2456,8 @@ export default function App({
                     />
                   </label>
                   <span>
-                    {state.matters.length} dossier
-                    {state.matters.length > 1 ? "s" : ""}
+                    {matchingMatters.length} dossier
+                    {matchingMatters.length > 1 ? "s" : ""}
                   </span>
                   {!!state.matters.length && (
                     <a className="text-button" href="#dossier-echeances">
@@ -2381,7 +2465,19 @@ export default function App({
                     </a>
                   )}
                 </div>
-                {!state.matters.length ? (
+                {!matterList.length &&
+                (showClosed || state.matters.length > 0) ? (
+                  <Empty
+                    title={
+                      showClosed ? "Aucun dossier clos" : "Aucun dossier actif"
+                    }
+                    description={
+                      showClosed
+                        ? "Les dossiers clôturés apparaîtront ici."
+                        : "Retrouvez les dossiers clôturés dans « Clos »."
+                    }
+                  />
+                ) : !matterList.length ? (
                   <Empty
                     title={
                       readOnly
@@ -2396,51 +2492,43 @@ export default function App({
                   />
                 ) : (
                   <div className="matter-list">
-                    {state.matters
-                      .filter((m) =>
-                        `${m.reference} ${m.title} ${m.client} ${m.area}`
-                          .toLowerCase()
-                          .includes(filter.toLowerCase()),
-                      )
-                      .map((m) => (
-                        <button
-                          key={m.id}
-                          className="matter-row"
-                          onClick={() => setSelectedMatter(m.id)}
-                        >
-                          <span className="folder-tile">
-                            <FolderOpen size={25} weight="duotone" />
-                          </span>
-                          <div>
-                            <small>{m.reference}</small>
-                            <h3>{m.title}</h3>
-                            <p>{m.client}</p>
-                          </div>
-                          <span className="area-badge">{m.area}</span>
-                          <span className="row-meta">
-                            {
-                              state.pieces.filter((p) => p.matterId === m.id)
-                                .length
-                            }{" "}
-                            pièces
-                          </span>
-                          <span className="row-meta">
-                            {formatDate(m.updatedAt)}
-                          </span>
-                          <ArrowUpRight size={18} />
-                        </button>
-                      ))}
-                    {state.matters.length > 0 &&
-                      !state.matters.some((m) =>
-                        `${m.reference} ${m.title} ${m.client} ${m.area}`
-                          .toLowerCase()
-                          .includes(filter.toLowerCase()),
-                      ) && (
-                        <Empty
-                          title="Aucun dossier trouvé"
-                          description="Essayez un autre nom ou une autre matière."
-                        />
-                      )}
+                    {matchingMatters.map((m) => (
+                      <button
+                        key={m.id}
+                        className="matter-row"
+                        onClick={() => setSelectedMatter(m.id)}
+                      >
+                        <span className="folder-tile">
+                          <FolderOpen size={25} weight="duotone" />
+                        </span>
+                        <div>
+                          <small>{m.reference}</small>
+                          <h3>{m.title}</h3>
+                          <p>{m.client}</p>
+                        </div>
+                        <span className="area-badge">{m.area}</span>
+                        <span className="row-meta">
+                          {
+                            state.pieces.filter((p) => p.matterId === m.id)
+                              .length
+                          }{" "}
+                          pièces
+                        </span>
+                        <span className="row-meta">
+                          {m.closedAt
+                            ? "Clos le " +
+                              new Date(m.closedAt).toLocaleDateString("fr-FR")
+                            : formatDate(m.updatedAt)}
+                        </span>
+                        <ArrowUpRight size={18} />
+                      </button>
+                    ))}
+                    {!matchingMatters.length && (
+                      <Empty
+                        title="Aucun dossier trouvé"
+                        description="Essayez un autre nom ou une autre matière."
+                      />
+                    )}
                   </div>
                 )}
                 <SignedContracts
@@ -2452,6 +2540,7 @@ export default function App({
                   pieces={state.pieces}
                   readOnly={readOnly}
                   onPiece={openPiece}
+                  onVersion={openVersion}
                   onMatter={setSelectedMatter}
                 />
                 <LegalAid
@@ -2484,6 +2573,22 @@ export default function App({
                     Supprimer le dossier
                   </button>
                 </div>
+                <Suspense fallback={<Busy text="Ouverture du bilan…" />}>
+                  <MatterClosure
+                    key={"closure-" + currentMatter.id}
+                    matter={currentMatter}
+                    readOnly={readOnly}
+                    onChanged={(updated) => {
+                      setState((old) => ({
+                        ...old,
+                        matters: old.matters.map((m) =>
+                          m.id === updated.id ? updated : m,
+                        ),
+                      }));
+                      window.dispatchEvent(new Event(deadlinesChanged));
+                    }}
+                  />
+                </Suspense>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
                   <a href="#dossier-pieces">Pièces</a>
                   <a href="#dossier-audience">Dossier de plaidoirie</a>
@@ -2526,19 +2631,25 @@ export default function App({
                     }))
                   }
                 />
-                <HearingBundle
-                  key={"hearing-" + currentMatter.id}
-                  matter={currentMatter}
-                  readOnly={readOnly}
-                />
-                <MatterDelivery
-                  key={"delivery-" + currentMatter.id}
-                  matterId={currentMatter.id}
-                  pieces={state.pieces.filter(
-                    (p) => p.matterId === currentMatter.id,
-                  )}
-                  readOnly={readOnly}
-                />
+                <Suspense
+                  fallback={<Busy text="Ouverture du dossier de plaidoirie…" />}
+                >
+                  <HearingBundle
+                    key={"hearing-" + currentMatter.id}
+                    matter={currentMatter}
+                    readOnly={readOnly}
+                    onSaved={refresh}
+                    onDraft={openDraft}
+                  />
+                  <MatterDelivery
+                    key={"delivery-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    pieces={state.pieces.filter(
+                      (p) => p.matterId === currentMatter.id,
+                    )}
+                    readOnly={readOnly}
+                  />
+                </Suspense>
                 <MatterNotebook
                   key={"notes-" + currentMatter.id}
                   matterId={currentMatter.id}
@@ -2593,6 +2704,7 @@ export default function App({
                   pieces={state.pieces}
                   readOnly={readOnly}
                   onPiece={openPiece}
+                  onVersion={openVersion}
                 />
                 <MatterFees
                   key={"fees-" + currentMatter.id}
@@ -2652,20 +2764,9 @@ export default function App({
             {scope === "team" && !readOnly && (
               <AssignedApprovals
                 revision={approvalRevision}
-                onOpen={async (request) => {
-                  try {
-                    const doc =
-                      state.drafts.find((d) => d.id === request.draftId) ||
-                      (await api<State>("/state")).drafts.find(
-                        (d) => d.id === request.draftId,
-                      );
-                    if (!doc) throw new Error("Ce document est indisponible.");
-                    setHistoryVersion(request.versionId);
-                    setHistoryDraft(doc);
-                  } catch (e) {
-                    setError((e as Error).message);
-                  }
-                }}
+                onOpen={(request) =>
+                  openVersion(request.draftId, request.versionId)
+                }
               />
             )}
             {state.drafts.length ? (

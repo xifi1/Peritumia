@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS client_deposit_items (
   id TEXT PRIMARY KEY, link_id TEXT NOT NULL, matter_id TEXT NOT NULL, request_id TEXT NOT NULL,
   request_revision INTEGER NOT NULL, label TEXT NOT NULL, state TEXT NOT NULL DEFAULT 'waiting',
   receipt TEXT NOT NULL DEFAULT '', name TEXT NOT NULL DEFAULT '', size INTEGER NOT NULL DEFAULT 0,
-  message TEXT NOT NULL DEFAULT '', bytes BLOB,
+  message TEXT NOT NULL DEFAULT '', bytes BLOB, received_at TEXT,
   FOREIGN KEY(link_id, matter_id) REFERENCES client_deposit_links(id,matter_id) ON DELETE CASCADE,
   FOREIGN KEY(matter_id,request_id) REFERENCES client_piece_requests(matter_id,id) ON DELETE CASCADE,
   UNIQUE(link_id, request_id)
@@ -45,6 +45,13 @@ WHEN NEW.revision <> OLD.revision BEGIN
   UPDATE client_deposit_items SET state='closed',bytes=NULL,name='',size=0,message='',receipt=''
   WHERE matter_id=OLD.matter_id AND request_id=OLD.id AND request_revision=OLD.revision AND state IN ('waiting','redo','pending');
 END;`);
+if (
+  !db
+    .prepare("PRAGMA table_info(client_deposit_items)")
+    .all()
+    .some((column) => column.name === "received_at")
+)
+  db.exec("ALTER TABLE client_deposit_items ADD COLUMN received_at TEXT");
 
 const fail = (message: string, status = 400) =>
   Object.assign(new Error(message), { status });
@@ -240,6 +247,25 @@ export function cabinetDeposits(matterId: string): CabinetDeposit[] {
       })),
   }));
 }
+export function pendingDeposits(visibleMatterIds: string[]) {
+  return db
+    .prepare(
+      `SELECT i.id, i.matter_id AS matterId, i.label, i.name, i.receipt, i.received_at AS receivedAt
+     FROM client_deposit_items i
+     JOIN client_piece_requests r ON r.matter_id=i.matter_id AND r.id=i.request_id
+     WHERE i.state='pending' AND r.received=0 AND r.revision=i.request_revision
+       AND i.matter_id IN (SELECT value FROM json_each(?))
+     ORDER BY i.received_at, i.rowid`,
+    )
+    .all(JSON.stringify(visibleMatterIds)) as {
+    id: string;
+    matterId: string;
+    label: string;
+    name: string;
+    receipt: string;
+    receivedAt: string | null;
+  }[];
+}
 export function revokeDepositLink(matterId: string, id: string) {
   matter(matterId, true);
   if (
@@ -329,8 +355,8 @@ export async function receiveDeposit(
     )
       throw conflict();
     db.prepare(
-      "UPDATE client_deposit_items SET state='pending',receipt=?,name=?,size=?,bytes=?,message='' WHERE id=?",
-    ).run(attempt, name, bytes.length, bytes, id);
+      "UPDATE client_deposit_items SET state='pending',receipt=?,name=?,size=?,bytes=?,message='',received_at=? WHERE id=?",
+    ).run(attempt, name, bytes.length, bytes, new Date().toISOString(), id);
   });
 }
 function reviewItem(

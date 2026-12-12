@@ -1,0 +1,15 @@
+export type PendingAction = {
+  matterId: string;
+  matterTitle: string;
+  title: string;
+} & (
+  | { kind: "deadline"; id: string; dueDate: string }
+  | { kind: "deposit"; id: string; receipt: string; receivedAt: string | null }
+  | {
+      kind: "approval";
+      draftId: string;
+      versionId: string;
+      versionNumber: number;
+      requestedAt: string;
+    }
+);

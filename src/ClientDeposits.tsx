@@ -20,19 +20,21 @@ export async function makeDepositLink(
 }
 export function DepositMailbox({
   matterId,
+  target,
   readOnly,
   onAccepted,
   onPiecesChanged,
   refreshKey,
 }: {
   matterId: string;
+  target?: { id: string; receipt: string; onDone: () => void };
   readOnly: boolean;
   onAccepted: (data: FollowupData) => void;
   onPiecesChanged?: () => void | Promise<void>;
   refreshKey: number;
 }) {
   const path = `/matters/${matterId}/client`;
-  const [rows, setRows] = useState<CabinetDeposit[]>([]);
+  const [rows, setRows] = useState<CabinetDeposit[]>();
   const [refresh, setRefresh] = useState(0);
   const [error, setError] = useState("");
   const [refreshError, setRefreshError] = useState("");
@@ -76,6 +78,19 @@ export function DepositMailbox({
       setRefreshError((e as Error).message);
     }
   }
+  const visible = target
+    ? rows
+        ?.map((link) => ({
+          ...link,
+          items: link.items.filter(
+            (item) =>
+              item.id === target.id &&
+              item.receipt === target.receipt &&
+              item.state === "pending",
+          ),
+        }))
+        .filter((link) => link.items.length)
+    : rows;
   return (
     <section className="deposit-mailbox" aria-label="Dépôts clients">
       <div className="client-collection-heading">
@@ -101,13 +116,15 @@ export function DepositMailbox({
           {error}
         </p>
       )}
-      {!rows.length && (
+      {!rows && !error && <p role="status">Chargement des dépôts…</p>}
+      {visible?.length === 0 && (
         <p>
-          Aucun lien de dépôt créé. Vous pouvez en joindre un à une relance des
-          pièces attendues.
+          {target
+            ? "Ce dépôt ne figure plus dans les pièces à examiner."
+            : "Aucun lien de dépôt créé. Vous pouvez en joindre un à une relance des pièces attendues."}
         </p>
       )}
-      {rows.map((l) => (
+      {visible?.map((l) => (
         <div className="deposit-link" key={l.id}>
           <div className="client-collection-heading">
             <strong>{l.provider}</strong>
@@ -164,6 +181,7 @@ export function DepositMailbox({
                                   followup: FollowupData;
                                 }>(base + "/accept", {});
                                 onAccepted(followup);
+                                target?.onDone();
                                 await refreshPieces();
                               })
                             }
@@ -191,6 +209,7 @@ export function DepositMailbox({
                         event.preventDefault();
                         void perform(async () => {
                           await api(base + "/redo", { message });
+                          target?.onDone();
                         });
                       }}
                     >
@@ -224,7 +243,8 @@ export function DepositMailbox({
               );
             })}
           </ul>
-          {!readOnly &&
+          {!target &&
+            !readOnly &&
             !l.revoked &&
             new Date(l.expiresAt).getTime() > Date.now() && (
               <button

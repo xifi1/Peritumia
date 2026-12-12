@@ -2,7 +2,7 @@ export type DeadlineInput = {
   title: string;
   dueDate: string;
   assigneeId: string;
-  pieceId: string;
+  pieceId: string | null;
   page: number | null;
   reminderDays: number | null;
   completed: boolean;
@@ -15,6 +15,8 @@ export type Deadline = DeadlineInput & {
   matterTitle: string;
   assigneeName: string;
   sourceLabel: string;
+  hearingDate?: string;
+  hearingSource?: { draftId: string; versionId: string };
   remindOn: string | null;
 };
 

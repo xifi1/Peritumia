@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Revue du 11 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
+Revue du 12 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -171,3 +171,10 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Comparer deux imports LEGI et consigner la version retenue d’un article cité dans un document.
 - [x] Suivre les clauses de préavis des contrats signés, les reconductions, les responsables et les justificatifs de notification.
 - [x] Préparer et relire une copie PDF expurgée pour un destinataire avant la remise.
+
+### Douzième lot — actions du jour, retour d’audience et clôture
+
+- [x] Depuis l’accueil, viser la version Word demandée, examiner une pièce déposée et traiter une échéance sur trois dossiers distincts.
+- [x] Créer le compte rendu Word depuis le dossier de plaidoirie et rattacher le renvoi confirmé à la version source dans l’échéancier.
+- [x] Vérifier les accusés de remise et attribuer les points en attente avant de clôturer un dossier. Retrouver les dossiers clos, consulter leur historique et les rouvrir.
+- [x] Rejouer la [passation fictive](docs/essai-passation.md) avec deux comptes de test et vérifier l’extrait source et le bordereau Word. La séance avec un professionnel reste suivie au quatrième lot.

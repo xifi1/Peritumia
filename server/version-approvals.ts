@@ -73,25 +73,30 @@ approvalApi.get("/drafts/:id/approvals", (req, res) => {
   };
   res.json(result);
 });
-approvalApi.get("/assigned-approvals", (_req, res) => {
+export function assignedApprovals() {
   const access = currentAccess();
+  if (access.role === "reader") return [];
   const rows = db
     .prepare(
-      `SELECT a.draftId,a.versionId,a.requesterName,
+      `SELECT a.draftId,a.versionId,a.requesterName,a.requestedAt,
+      json_extract(d.data,'$.matterId') AS matterId,
       json_extract(v.data,'$.number') AS versionNumber,json_extract(v.data,'$.title') AS title
     FROM version_approvals a JOIN records v ON v.id=a.versionId
+    JOIN records d ON d.id=a.draftId
     WHERE v.workspace_id=? AND a.reviewerId=? AND a.state='pending' ORDER BY a.requestedAt`,
     )
-    .all(access.workspaceId, access.userId) as AssignedApproval[];
-  res.json(
-    access.role === "reader"
-      ? []
-      : rows.filter(
-          (row) =>
-            canReadDraftVersion(row.draftId, row.versionId) &&
-            sharedDraft(row.draftId),
-        ),
+    .all(access.workspaceId, access.userId) as (AssignedApproval & {
+    requestedAt: string;
+    matterId: string;
+  })[];
+  return rows.filter(
+    (row) =>
+      canReadDraftVersion(row.draftId, row.versionId) &&
+      sharedDraft(row.draftId),
   );
+}
+approvalApi.get("/assigned-approvals", (_req, res) => {
+  res.json(assignedApprovals());
 });
 approvalApi.post("/drafts/:id/versions/:version/approvals", (req, res) => {
   const draftId = z.uuid().parse(req.params.id),

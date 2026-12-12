@@ -1,4 +1,5 @@
 import { approvalApi } from "./version-approvals";
+import { pendingActions } from "./pending-actions";
 import { documentSharingApi } from "./document-sharing";
 import { litigationApi } from "./litigation";
 import { negotiationApi } from "./negotiations";
@@ -8,6 +9,7 @@ import {
   publicClientDepositApi,
 } from "./client-deposits";
 import { matterNotesApi } from "./matter-notes";
+import { matterClosureApi } from "./matter-closure";
 import { saveOpening } from "./intake";
 import { hearingApi } from "./hearing-bundle";
 import { signedContractsApi } from "./signed-contracts";
@@ -135,6 +137,7 @@ app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api", requireAuth);
+app.get("/api/pending-actions", (_req, res) => res.json(pendingActions()));
 app.use("/api/account/deposit-notice", depositNoticeApi);
 app.use("/api/office", documentSharingApi);
 app.use("/api/office", approvalApi);
@@ -145,6 +148,7 @@ app.use("/api/openai/oauth", openaiOAuthApi);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);
 app.use("/api/matters", matterNotesApi);
+app.use("/api/matters", matterClosureApi);
 app.use("/api/matters", feeApi);
 app.use("/api/matters", hearingApi);
 app.use("/api", signedContractsApi);

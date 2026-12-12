@@ -1,0 +1,27 @@
+.hearing-report {
+  grid-template-columns: minmax(0, 1fr);
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.hearing-report > p,
+.hearing-report > small {
+  color: var(--muted);
+}
+.hearing-report > p[role="alert"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.hearing-columns {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+}
+.hearing-report label {
+  min-width: 0;
+}
+.hearing-report select {
+  max-width: 100%;
+}

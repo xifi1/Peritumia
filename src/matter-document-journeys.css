@@ -23,6 +23,17 @@
 }
 .matter-journey .list-controls {
   margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.matter-journey .list-controls .segmented button {
+  min-height: 34px;
+  font-size: 13px;
+  color: var(--ink);
+}
+.matter-journey .list-controls .search-input {
+  flex: 1 1 16rem;
+  max-width: 100%;
 }
 .matter-journey .search-input {
   background: var(--paper);

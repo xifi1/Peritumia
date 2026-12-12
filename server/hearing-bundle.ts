@@ -8,6 +8,7 @@ import { currentAccess } from "./access";
 import "./version-approvals";
 import { deliverySources, sourceBytes } from "./matter-delivery";
 import { combineHearingPdfs } from "./documents";
+import { saveHearingReport } from "./hearing-report";
 import { htmlToWord } from "./office";
 import { safeFilePart } from "../shared/matter-delivery";
 import {
@@ -233,6 +234,9 @@ export async function hearingArchive(
   }, signal);
 }
 export const hearingApi = Router();
+hearingApi.post("/:id/hearing/report", async (req, res) => {
+  res.json(await saveHearingReport(req.params.id, req.body));
+});
 hearingApi.get("/:id/hearing", (req, res) =>
   res.json(hearingOptions(req.params.id)),
 );

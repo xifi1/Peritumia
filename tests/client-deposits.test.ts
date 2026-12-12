@@ -15,6 +15,7 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   process.env.DATA_DIR = dir;
   await import("../server/auth");
   const { db, put, list } = await import("../server/store");
+  const { pendingActions } = await import("../server/pending-actions");
   const { saveRequest, clientFollowup } =
     await import("../server/client-followup");
   const {
@@ -95,7 +96,7 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   await t.test(
     "Notice publiée par le cabinet et disponible sur les liens déjà émis",
     () => {
-      const asAdmin = <T,>(workspaceId: string, fn: () => T) =>
+      const asAdmin = <T>(workspaceId: string, fn: () => T) =>
         runWithAccess({ ...access, workspaceId, role: "admin" }, fn);
       const notice = {
         controllerName: "Cabinet de la Prairie",
@@ -221,6 +222,29 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   );
   await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
   await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
+  await t.test(
+    "L’accueil respecte l’accès au dossier et reconnaît les dépôts sans date",
+    () => {
+      const actions = run(pendingActions);
+      assert.equal(actions.length, 2);
+      assert.ok(
+        actions.every((row) => row.kind === "deposit" && row.receivedAt),
+      );
+      for (const scope of [
+        { ...access, role: "reader" as const },
+        { ...access, userId: "colleague" },
+        { ...access, workspaceId: other },
+      ])
+        assert.deepEqual(runWithAccess(scope, pendingActions), []);
+      db.prepare(
+        "UPDATE client_deposit_items SET received_at=NULL WHERE id=?",
+      ).run(slot1.id);
+      const legacy = run(pendingActions).find(
+        (row) => row.kind === "deposit" && row.id === slot1.id,
+      );
+      assert.ok(legacy?.kind === "deposit" && legacy.receivedAt === null);
+    },
+  );
   assert.equal(run(() => list("pieces")).length, 0);
   assert.deepEqual(run(() => reviewFile(matter, slot2.id, r2)).bytes, bytes);
   assert.throws(
@@ -238,6 +262,7 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
     "Merci de joindre la page 2.",
   );
   assert.equal(depositPortal(link.token).items[1].state, "pending");
+  assert.equal(run(pendingActions).length, 1);
   await receiveDeposit(
     link.token,
     slot1.id,
@@ -285,6 +310,7 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   run(() => revokeDepositLink(matter, link.id));
   assert.throws(() => depositPortal(link.token), /indisponible/);
   await run(() => acceptDeposit(matter, slot1.id, r3));
+  assert.deepEqual(run(pendingActions), []);
   assert.equal(run(() => list("pieces")).length, 2);
   const link2 = run(() =>
     createDepositLink(matter, { days: 1, requests: [c] }),

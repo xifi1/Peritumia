@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
-import { db, get, list } from "./store";
+import { canReadDraftVersion, db, get, list } from "./store";
 import type { Matter, Piece } from "../src/types";
 import {
   reminderDate,
@@ -23,7 +23,7 @@ const bodySchema = z.object({
     title: z.string().trim().min(1).max(240),
     dueDate: z.iso.date().refine((value) => value >= "1000-01-01"),
     assigneeId: z.uuid(),
-    pieceId: z.uuid(),
+    pieceId: z.uuid().nullable(),
     page: z.number().int().positive().nullable(),
     reminderDays: z.number().int().min(0).max(365).nullable(),
     completed: z.boolean(),
@@ -71,6 +71,13 @@ function unpack(row: Record<string, unknown>, matterTitle: string): Deadline {
   };
 }
 
+function visibleDeadline(deadline: Deadline) {
+  const report = deadline.hearingSource;
+  if (report && !canReadDraftVersion(report.draftId, report.versionId))
+    delete deadline.hearingSource;
+  return deadline;
+}
+
 export function listDeadlines(
   matterId?: string,
   mineDueBy?: string,
@@ -96,13 +103,23 @@ export function listDeadlines(
       userId,
       mineDueBy ?? null,
     );
-  return rows.map((row) => unpack(row, titles.get(String(row.matter_id))!));
+  return rows.map((row) =>
+    visibleDeadline(unpack(row, titles.get(String(row.matter_id))!)),
+  );
 }
 
-export function saveDeadline(matterId: string, body: unknown): Deadline {
+export function saveDeadline(
+  matterId: string,
+  body: unknown,
+  report?: {
+    draftId: string;
+    versionId: string;
+    title: string;
+    hearingDate: string;
+  },
+): Deadline {
   const { id, expected, content } = bodySchema.parse(body);
-  const encoded = JSON.stringify(content);
-  db.exec("BEGIN IMMEDIATE");
+  db.exec("SAVEPOINT save_deadline");
   try {
     const matter = requireMatter(matterId, true);
     const row = db
@@ -110,13 +127,30 @@ export function saveDeadline(matterId: string, body: unknown): Deadline {
       .get(matterId, id);
     const old = row && unpack(row, matter.title);
     const revision = old?.revision ?? 0;
+    // Only the hearing route can attach a new report. Preserve the original
+    // Word version on edits, even when the working document changes.
+    const hearingDate = report?.hearingDate ?? old?.hearingDate;
+    const hearingSource = report
+      ? { draftId: report.draftId, versionId: report.versionId }
+      : old?.hearingSource;
+    if (hearingSource) {
+      if (hearingDate && content.dueDate <= hearingDate)
+        throw fail(
+          "La date de renvoi doit être postérieure à l’audience.",
+          400,
+        );
+      if (content.pieceId !== null || content.page !== null)
+        throw fail("Conservez le compte rendu comme source du renvoi.", 400);
+    } else if (content.pieceId === null)
+      throw fail("Choisissez une pièce source.", 400);
+    const encoded = JSON.stringify({ ...content, hearingDate, hearingSource });
     if (
       row &&
       old &&
       row.content === encoded &&
       (expected === revision || expected + 1 === revision)
     ) {
-      db.exec("COMMIT");
+      db.exec("RELEASE save_deadline");
       return old;
     }
     if (expected !== revision)
@@ -125,8 +159,11 @@ export function saveDeadline(matterId: string, body: unknown): Deadline {
         409,
       );
 
-    let sourceLabel = old?.sourceLabel;
-    if (!old || old.pieceId !== content.pieceId || old.page !== content.page) {
+    let sourceLabel = report?.title ?? old?.sourceLabel;
+    if (
+      content.pieceId &&
+      (!old || old.pieceId !== content.pieceId || old.page !== content.page)
+    ) {
       const piece = get<Piece>("pieces", content.pieceId);
       if (!piece || piece.matterId !== matterId)
         throw fail("Pièce introuvable dans ce dossier.", 404);
@@ -168,9 +205,10 @@ export function saveDeadline(matterId: string, body: unknown): Deadline {
       assigneeName!,
       remindOn,
     );
-    db.exec("COMMIT");
+    db.exec("RELEASE save_deadline");
     return {
       ...content,
+      ...(hearingSource && { hearingDate, hearingSource }),
       id,
       revision: revision + 1,
       matterId,
@@ -180,7 +218,7 @@ export function saveDeadline(matterId: string, body: unknown): Deadline {
       remindOn,
     };
   } catch (e) {
-    db.exec("ROLLBACK");
+    db.exec("ROLLBACK TO save_deadline; RELEASE save_deadline");
     throw e;
   }
 }
@@ -191,12 +229,29 @@ deadlineApi.get("/deadlines/reminders", (req, res) => {
   const today = z.iso.date().parse(req.query.today);
   res.json(listDeadlines(undefined, today));
 });
-deadlineApi.get("/matters/:id/deadlines", (req, res) =>
-  res.json(listDeadlines(req.params.id)),
-);
+deadlineApi.get("/matters/:id/deadlines", (req, res) => {
+  const rows = listDeadlines(req.params.id);
+  if (req.query.assigned === undefined) return void res.json(rows);
+  const id = z.uuid().parse(req.query.assigned);
+  const { userId, role } = currentAccess();
+  const selected = rows.find(
+    (row) => row.id === id && !row.completed && row.assigneeId === userId,
+  );
+  if (!selected || role === "reader") return void res.json([]);
+  // The source may have been added or removed by a colleague since sign-in.
+  const piece = selected.pieceId
+    ? get<Piece>("pieces", selected.pieceId)
+    : undefined;
+  res.json([
+    {
+      ...selected,
+      sourcePiece: piece?.matterId === selected.matterId ? piece : undefined,
+    },
+  ]);
+});
 deadlineApi.get("/matters/:id/deadlines/members", (req, res) =>
   res.json(deadlineMembers(req.params.id)),
 );
 deadlineApi.post("/matters/:id/deadlines", (req, res) =>
-  res.json(saveDeadline(req.params.id, req.body)),
+  res.json(visibleDeadline(saveDeadline(req.params.id, req.body))),
 );

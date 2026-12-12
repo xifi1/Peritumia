@@ -9,6 +9,7 @@ export type Matter = {
   area: string;
   reference: string;
   visibility: "private" | "team";
+  closedAt?: string | null;
   createdAt: string;
   updatedAt: string;
 };

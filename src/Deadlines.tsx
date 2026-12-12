@@ -9,8 +9,8 @@ import type {
 } from "../shared/deadlines";
 import "./deadlines.css";
 
-const changed = "peritumia-deadlines-changed";
-function today() {
+export const deadlinesChanged = "peritumia-deadlines-changed";
+export function today() {
   const d = new Date();
   return [
     String(d.getFullYear()),
@@ -24,8 +24,10 @@ const formatDate = (date: string) =>
     timeZone: "UTC",
   }).format(new Date(date + "T00:00:00Z"));
 
+type DeadlineRow = Deadline & { sourcePiece?: Piece };
+
 function useDeadlines(path: string, reminders = false) {
-  const [rows, setRows] = useState<Deadline[]>([]);
+  const [rows, setRows] = useState<DeadlineRow[]>([]);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
   const [refresh, setRefresh] = useState(0);
@@ -35,7 +37,7 @@ function useDeadlines(path: string, reminders = false) {
     async function reload() {
       const current = ++latest;
       try {
-        const data = await api<Deadline[]>(
+        const data = await api<DeadlineRow[]>(
           path + (reminders ? "?today=" + today() : ""),
         );
         if (active && current === latest) {
@@ -56,13 +58,13 @@ function useDeadlines(path: string, reminders = false) {
     }
     void reload();
     const timer = reminders ? window.setInterval(onReturn, 60_000) : undefined;
-    window.addEventListener(changed, reload);
+    window.addEventListener(deadlinesChanged, reload);
     document.addEventListener("visibilitychange", onReturn);
     return () => {
       active = false;
       window.clearInterval(timer);
       document.removeEventListener("visibilitychange", onReturn);
-      window.removeEventListener(changed, reload);
+      window.removeEventListener(deadlinesChanged, reload);
     };
   }, [path, reminders, refresh]);
   return { rows, loading, error, reload: () => setRefresh((n) => n + 1) };
@@ -75,39 +77,16 @@ async function save(
   content: DeadlineInput,
 ) {
   await api("/matters/" + matterId + "/deadlines", { id, expected, content });
-  window.dispatchEvent(new Event(changed));
+  window.dispatchEvent(new Event(deadlinesChanged));
 }
 
-export function DeadlineForm({
-  matterId,
-  pieces,
-  initialPage,
-  original,
-  onClose,
-}: {
-  matterId: string;
-  pieces: Piece[];
-  initialPage?: number;
-  original?: Deadline;
-  onClose: () => void;
-}) {
-  const [id] = useState(() => original?.id || crypto.randomUUID());
-  const [title, setTitle] = useState(original?.title ?? "");
-  const [date, setDate] = useState(original?.dueDate ?? "");
-  const [pieceId, setPieceId] = useState(
-    original?.pieceId ?? (pieces.length === 1 ? pieces[0].id : ""),
-  );
-  const [page, setPage] = useState<number | null>(
-    original ? original.page : (initialPage ?? null),
-  );
+export function useDeadlineAssignment(matterId: string, original?: Deadline) {
+  const [error, setError] = useState("");
   const [members, setMembers] = useState<DeadlineMembers["members"]>([]);
   const [responsible, setResponsible] = useState(original?.assigneeId ?? "");
   const [days, setDays] = useState(
     original ? String(original.reminderDays ?? "") : "1",
   );
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
-  const piece = pieces.find((p) => p.id === pieceId);
   useEffect(() => {
     let active = true;
     api<DeadlineMembers>("/matters/" + matterId + "/deadlines/members")
@@ -123,96 +102,13 @@ export function DeadlineForm({
       active = false;
     };
   }, [matterId]);
-  async function submit(e: FormEvent) {
-    e.preventDefault();
-    if (busy) return;
-    setError("");
-    setBusy(true);
-    try {
-      await save(matterId, id, original?.revision ?? 0, {
-        title,
-        dueDate: date,
-        assigneeId: responsible,
-        pieceId,
-        page,
-        reminderDays: days === "" ? null : Number(days),
-        completed: original?.completed ?? false,
-      });
-      onClose();
-    } catch (cause) {
-      setError((cause as Error).message);
-    } finally {
-      setBusy(false);
-    }
-  }
-  return (
-    <Modal
-      title={original ? "Modifier l’échéance" : "Nouvelle échéance"}
-      onClose={onClose}
-    >
-      <form className="note-form deadline-form" onSubmit={submit}>
-        <label>
-          Intitulé de l’échéance
-          <input
-            autoFocus
-            required
-            maxLength={240}
-            value={title}
-            onChange={(e) => setTitle(e.target.value)}
-          />
-        </label>
-        <label>
-          Pièce source
-          <select
-            required
-            value={pieceId}
-            onChange={(e) => {
-              setPieceId(e.target.value);
-              setPage(null);
-            }}
-          >
-            <option value="">Choisir une pièce du dossier</option>
-            {!piece && original && pieceId === original.pieceId && (
-              <option value={original.pieceId}>
-                {original.sourceLabel} · indisponible
-              </option>
-            )}
-            {pieces.map((p) => (
-              <option key={p.id} value={p.id}>
-                N° {p.number} · {p.label || p.name}
-              </option>
-            ))}
-          </select>
-        </label>
-        {piece && (
-          <label>
-            Page ou bloc source
-            <select
-              value={page ?? ""}
-              onChange={(e) =>
-                setPage(e.target.value ? Number(e.target.value) : null)
-              }
-            >
-              <option value="">Pièce entière</option>
-              {piece.pages.map((p) => (
-                <option key={p.number} value={p.number}>
-                  {p.number}
-                </option>
-              ))}
-            </select>
-          </label>
-        )}
-        <label>
-          Date vérifiée sur la pièce
-          <input
-            required
-            type="date"
-            min="1000-01-01"
-            max="9999-12-31"
-            value={date}
-            onChange={(e) => setDate(e.target.value)}
-          />
-        </label>
+  return {
+    error,
+    ready: members.some((m) => m.id === responsible),
+    assigneeId: responsible,
+    reminderDays: days === "" ? null : Number(days),
+    fields: (
+      <>
         <label>
           Responsable
           <select
@@ -253,6 +149,144 @@ export function DeadlineForm({
             ))}
           </select>
         </label>
+      </>
+    ),
+  };
+}
+
+export function DeadlineForm({
+  matterId,
+  pieces,
+  initialPage,
+  original,
+  onClose,
+}: {
+  matterId: string;
+  pieces: Piece[];
+  initialPage?: number;
+  original?: Deadline;
+  onClose: () => void;
+}) {
+  const [id] = useState(() => original?.id || crypto.randomUUID());
+  const [title, setTitle] = useState(original?.title ?? "");
+  const [date, setDate] = useState(original?.dueDate ?? "");
+  const invalidDate = Boolean(
+    original?.hearingDate && date && date <= original.hearingDate,
+  );
+  const [pieceId, setPieceId] = useState(
+    original ? original.pieceId : pieces.length === 1 ? pieces[0].id : "",
+  );
+  const [page, setPage] = useState<number | null>(
+    original ? original.page : (initialPage ?? null),
+  );
+  const assignment = useDeadlineAssignment(matterId, original);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const piece = pieces.find((p) => p.id === pieceId);
+  async function submit(e: FormEvent) {
+    e.preventDefault();
+    if (busy || invalidDate) return;
+    setError("");
+    setBusy(true);
+    try {
+      await save(matterId, id, original?.revision ?? 0, {
+        title,
+        dueDate: date,
+        assigneeId: assignment.assigneeId,
+        pieceId,
+        page,
+        reminderDays: assignment.reminderDays,
+        completed: original?.completed ?? false,
+      });
+      onClose();
+    } catch (cause) {
+      setError((cause as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <Modal
+      title={original ? "Modifier l’échéance" : "Nouvelle échéance"}
+      onClose={onClose}
+    >
+      <form className="note-form deadline-form" onSubmit={submit}>
+        <label>
+          Intitulé de l’échéance
+          <input
+            autoFocus
+            required
+            maxLength={240}
+            value={title}
+            onChange={(e) => setTitle(e.target.value)}
+          />
+        </label>
+        {original?.pieceId === null ? (
+          <p>{original.sourceLabel}</p>
+        ) : (
+          <label>
+            Pièce source
+            <select
+              required
+              value={pieceId ?? ""}
+              onChange={(e) => {
+                setPieceId(e.target.value);
+                setPage(null);
+              }}
+            >
+              <option value="">Choisir une pièce du dossier</option>
+              {!piece && original && pieceId === original.pieceId && (
+                <option value={pieceId ?? ""}>
+                  {original.sourceLabel} · indisponible
+                </option>
+              )}
+              {pieces.map((p) => (
+                <option key={p.id} value={p.id}>
+                  N° {p.number} · {p.label || p.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+        {piece && (
+          <label>
+            Page ou bloc source
+            <select
+              value={page ?? ""}
+              onChange={(e) =>
+                setPage(e.target.value ? Number(e.target.value) : null)
+              }
+            >
+              <option value="">Pièce entière</option>
+              {piece.pages.map((p) => (
+                <option key={p.number} value={p.number}>
+                  {p.number}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+        <label>
+          {original?.pieceId === null
+            ? "Date de renvoi vérifiée"
+            : "Date vérifiée sur la pièce"}
+          <input
+            required
+            type="date"
+            min={original?.hearingDate ?? "1000-01-01"}
+            max="9999-12-31"
+            aria-invalid={invalidDate}
+            value={date}
+            onChange={(e) => setDate(e.target.value)}
+          />
+        </label>
+        {invalidDate && (
+          <p role="alert">
+            La date de renvoi doit être postérieure à l’audience.
+          </p>
+        )}
+        {assignment.fields}
+        {assignment.error && <p role="alert">{assignment.error}</p>}
         {error && <p role="alert">{error}</p>}
         <div className="modal-footer">
           <button type="button" className="secondary" onClick={onClose}>
@@ -261,7 +295,7 @@ export function DeadlineForm({
           <button
             type="submit"
             className="primary"
-            disabled={busy || !members.some((m) => m.id === responsible)}
+            disabled={busy || invalidDate || !assignment.ready}
           >
             Confirmer l’échéance
           </button>
@@ -272,32 +306,41 @@ export function DeadlineForm({
 }
 
 type PanelProps = {
-  matter?: Matter;
+  matter?: Pick<Matter, "id">;
+  target?: { id: string; onDone: () => void };
   pieces: Piece[];
   readOnly: boolean;
   onPiece: (p: Piece, page?: number) => void;
+  onVersion: (draftId: string, versionId: string) => void;
   onMatter?: (id: string) => void;
 };
 export function DeadlinePanel({
   matter,
+  target,
   pieces,
   readOnly,
   onPiece,
+  onVersion,
   onMatter,
 }: PanelProps) {
+  const path = matter ? "/matters/" + matter.id + "/deadlines" : "/deadlines";
   const { rows, loading, error, reload } = useDeadlines(
-    matter ? "/matters/" + matter.id + "/deadlines" : "/deadlines",
+    target ? path + "?assigned=" + target.id : path,
   );
   const [edit, setEdit] = useState<Deadline | "new">();
   const [done, setDone] = useState(false);
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState("");
   const date = today();
+  const selected = target && rows[0];
   const inMatter = matter
-    ? pieces.filter((p) => p.matterId === matter.id)
+    ? pieces.filter(
+        (p) => p.matterId === matter.id && p.id !== selected?.pieceId,
+      )
     : pieces;
+  if (selected?.sourcePiece) inMatter.push(selected.sourcePiece);
   const visible = rows.filter((r) => r.completed === done);
-  async function toggle(row: Deadline) {
+  async function toggle({ sourcePiece, ...row }: DeadlineRow) {
     setBusy(true);
     setFailure("");
     try {
@@ -305,6 +348,7 @@ export function DeadlinePanel({
         ...row,
         completed: !row.completed,
       });
+      target?.onDone();
     } catch (e) {
       setFailure((e as Error).message);
       reload();
@@ -318,15 +362,17 @@ export function DeadlinePanel({
       className="matter-notebook"
       aria-label={matter ? "Échéances du dossier" : "Échéancier de l’espace"}
     >
-      <div className="section-heading piece-heading">
-        <h2>{matter ? "Échéances du dossier" : "Échéancier de l’espace"}</h2>
-        {matter && !readOnly && inMatter.length > 0 && (
-          <button className="secondary" onClick={() => setEdit("new")}>
-            Ajouter une échéance
-          </button>
-        )}
-      </div>
-      {matter && (done || rows.some((r) => r.completed)) && (
+      {!target && (
+        <div className="section-heading piece-heading">
+          <h2>{matter ? "Échéances du dossier" : "Échéancier de l’espace"}</h2>
+          {matter && !readOnly && inMatter.length > 0 && (
+            <button className="secondary" onClick={() => setEdit("new")}>
+              Ajouter une échéance
+            </button>
+          )}
+        </div>
+      )}
+      {!target && matter && (done || rows.some((r) => r.completed)) && (
         <label className="note-filter">
           Afficher les échéances
           <select
@@ -358,15 +404,18 @@ export function DeadlinePanel({
         !error &&
         !visible.length && (
           <p>
-            {done
-              ? "Aucune échéance traitée."
-              : matter && !inMatter.length && !readOnly
-                ? "Ajoutez une pièce au dossier pour y rattacher une échéance."
-                : "Aucune échéance à traiter."}
+            {target
+              ? "Cette échéance ne figure plus dans vos actions à traiter."
+              : done
+                ? "Aucune échéance traitée."
+                : matter && !inMatter.length && !readOnly
+                  ? "Ajoutez une pièce au dossier pour y rattacher une échéance."
+                  : "Aucune échéance à traiter."}
           </p>
         )
       )}
       {visible.map((r) => {
+        const report = r.hearingSource;
         const source = inMatter.find(
           (p) => p.id === r.pieceId && p.matterId === r.matterId,
         );
@@ -392,7 +441,14 @@ export function DeadlinePanel({
                 {r.matterTitle}
               </button>
             )}
-            {source ? (
+            {report ? (
+              <button
+                className="text-button"
+                onClick={() => onVersion(report.draftId, report.versionId)}
+              >
+                Ouvrir la source · {r.sourceLabel}
+              </button>
+            ) : source ? (
               <button
                 className="text-button"
                 onClick={() => onPiece(source, r.page ?? undefined)}
@@ -401,7 +457,12 @@ export function DeadlinePanel({
                 {r.page !== null && " · page / bloc " + r.page}
               </button>
             ) : (
-              <small>{r.sourceLabel} · pièce source indisponible</small>
+              <small>
+                {r.sourceLabel} ·{" "}
+                {r.pieceId === null
+                  ? "version Word indisponible"
+                  : "pièce source indisponible"}
+              </small>
             )}
             {r.remindOn && (
               <small>
