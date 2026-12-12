@@ -156,6 +156,15 @@ async function mailLink(index: number, kind: string) {
 }
 // Use a disposable authenticator in Chromium, never bypass the server's WebAuthn checks.
 async function virtualKey(page: Page) {
+  page.on("requestfailed", (request) => {
+    const path = new URL(request.url()).pathname;
+    if (
+      /^\/api\/(auth\/(register|login|complete)|account\/onboarding)$/.test(
+        path,
+      )
+    )
+      console.error(`${path} — ${request.failure()?.errorText}`);
+  });
   const cdp = await page.context().newCDPSession(page);
   await cdp.send("WebAuthn.enable");
   const { authenticatorId } = await cdp.send(
@@ -173,9 +182,42 @@ async function virtualKey(page: Page) {
   );
   return { cdp, authenticatorId };
 }
+// Check each transition before clicking the next button. Never print the
+// response body, which contains the challenge or the signed-in identity.
+async function authStep(
+  page: Page,
+  button: string,
+  action: "register" | "login" | "complete",
+  next: "create" | "get" | "session",
+) {
+  const [response] = await Promise.all([
+    page.waitForResponse(
+      (r) =>
+        r.url() === `${base}/api/auth/${action}` &&
+        r.request().method() === "POST",
+    ),
+    page.getByRole("button", { name: button, exact: true }).click(),
+  ]);
+  if (!response.ok())
+    throw new Error(
+      `${button} — HTTP ${response.status()} sur /auth/${action}`,
+    );
+  const result = await response.json();
+  const valid =
+    next === "session"
+      ? !result.mfa && !!result.user?.id && !!result.workspace?.id
+      : result.mfa?.mode === next && !!result.mfa.ticket;
+  expect(valid, `${button} — étape attendue : ${next}`).toBe(true);
+}
 async function enroll(page: Page) {
-  await page.getByRole("button", { name: "Inscrire ma clé" }).click();
-  await page.getByRole("button", { name: "Utiliser ma clé" }).click();
+  await authStep(page, "Inscrire ma clé", "complete", "get");
+  const [onboarding] = await Promise.all([
+    page.waitForResponse(`${base}/api/account/onboarding`),
+    authStep(page, "Utiliser ma clé", "complete", "session"),
+  ]);
+  expect(onboarding.status()).toBe(200);
+  expect((await onboarding.json()).status).toBe("active");
+  await page.getByRole("button", { name: "Reprendre plus tard" }).click();
 }
 let success = false;
 let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
@@ -258,9 +300,8 @@ try {
   await expect(page.getByRole("status")).toContainText("vérifiée");
   await page.getByLabel("Adresse e-mail").fill("admin@example.test");
   await page.getByLabel("Mot de passe", { exact: true }).fill(password);
-  await page.getByRole("button", { name: "Se connecter", exact: true }).click();
+  await authStep(page, "Se connecter", "login", "create");
   await enroll(page);
-  await page.getByRole("button", { name: "Reprendre plus tard" }).click();
   await expect(
     page.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
@@ -288,9 +329,8 @@ try {
     .click();
   await member.getByLabel("Nom complet").fill("Membre fictif");
   await member.getByLabel("Mot de passe", { exact: true }).fill(password);
-  await member.getByRole("button", { name: "Créer mon compte" }).click();
+  await authStep(member, "Créer mon compte", "register", "create");
   await enroll(member);
-  await member.getByRole("button", { name: "Reprendre plus tard" }).click();
   console.log(
     "Comptes vérifiés et invitation SMTP acceptée ; ouverture d’Euro-Office HTTPS…",
   );
@@ -382,10 +422,8 @@ try {
   await recovery
     .getByLabel("Mot de passe", { exact: true })
     .fill(password + "-new");
-  await recovery
-    .getByRole("button", { name: "Se connecter", exact: true })
-    .click();
-  await recovery.getByRole("button", { name: "Utiliser ma clé" }).click();
+  await authStep(recovery, "Se connecter", "login", "get");
+  await authStep(recovery, "Utiliser ma clé", "complete", "session");
   await expect(
     recovery.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
