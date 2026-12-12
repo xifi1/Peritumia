@@ -128,13 +128,13 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 ### Cinquième lot — assemblage du contrat de prestation
 
 - [x] Choisir les variantes publiées de recette, facturation et réversibilité depuis le modèle de prestation de services ou une adaptation du cabinet.
-- [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](README.md#assembler-un-contrat-de-prestation-avec-le-clausier)
+- [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](docs/modeles-word.md#assembler-un-contrat-de-prestation-avec-le-clausier)
 
 ### Sixième lot — créateur de modèles de rédaction
 
 - [x] Créer un modèle vierge dans le cabinet, définir ses champs et ses rubriques, et insérer les réponses dans le texte du document.
-- [x] Essayer le modèle avec des valeurs fictives, publier une version, puis l’utiliser sur un dossier pour générer une trame Word sans IA. [Guide du créateur](README.md#créer-un-modèle-de-rédaction)
-- [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](README.md#importer-votre-papier-à-en-tête)
+- [x] Essayer le modèle avec des valeurs fictives, publier une version, puis l’utiliser sur un dossier pour générer une trame Word sans IA. [Guide du créateur](docs/modeles-word.md#créer-un-modèle-de-rédaction)
+- [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](docs/modeles-word.md#importer-votre-papier-à-en-tête)
 
 ### Septième lot — suivi du cabinet et relecture avant communication
 
@@ -167,7 +167,7 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 
 - [x] Ajouter six trames Word préremplies par la fiche, adaptables en cabinet et en espace individuel.
 - [x] Compléter le catalogue avec la demande de renvoi d’audience, la transmission d’une décision au client, le procès-verbal de recette, le protocole d’accord transactionnel, le mandat spécial de représentation et la lettre de fin de mission.
-- [x] Porter le catalogue à 45 modèles avec 24 trames supplémentaires pour les procédures, les contrats commerciaux et le conseil aux particuliers et aux entreprises. [Catalogue des documents](README.md#utiliser-les-modèles-de-documents)
+- [x] Porter le catalogue à 45 modèles avec 24 trames supplémentaires pour les procédures, les contrats commerciaux et le conseil aux particuliers et aux entreprises. [Catalogue des documents](docs/modeles-word.md#utiliser-les-modèles-de-documents)
 
 ### Onzième lot — préparation d’audience, veille et suivi contractuel
 

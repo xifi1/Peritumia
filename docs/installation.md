@@ -14,7 +14,14 @@ Pour un domaine de cabinet avec HTTPS, invitations par e-mail et récupération 
 
 ## Première installation
 
-Suivez les [commandes de clonage du README](../README.md#lancer) pour récupérer l’application et Euro-Office sans télécharger le corpus LEGI. Depuis le répertoire du projet, lancez les commandes suivantes.
+Le [guide de démarrage](../README.md#lancer) propose une archive légère de la bêta et un clonage de la branche `main` avec Git. Les deux méthodes évitent de télécharger le corpus LEGI.
+
+Si vous utilisez l’archive, téléchargez aussi le fichier `.sha256` dans le même répertoire. Pour la bêta 5, vérifiez l’empreinte avec la commande de votre système.
+
+- **macOS** — `shasum -a 256 -c peritumia-0.1.0-beta.5-source.tar.gz.sha256`
+- **Linux ou WSL2** — `sha256sum -c peritumia-0.1.0-beta.5-source.tar.gz.sha256`
+
+Extrayez l’archive uniquement si la commande indique `OK`. Depuis le répertoire extrait ou cloné, lancez les commandes suivantes.
 
 ```sh
 ./scripts/peritumia.sh init
