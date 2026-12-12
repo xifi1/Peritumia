@@ -372,10 +372,10 @@ export default function Landing() {
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
               <h3>Vos dossiers en un coup d’œil</h3>
               <p>
-                Depuis l’accueil, ouvrez un dossier fictif. Retrouvez les
-                échéances, les pièces attendues et les travaux récents, puis
-                choisissez les pièces à joindre à une question. Le code
-                original de Peritumia est sous licence AGPL-3.0-only.
+                Retrouvez les échéances et les travaux récents d’un dossier
+                fictif, puis choisissez les pièces à joindre à une question. Le
+                dépôt public contient les sources de Peritumia. Le code original
+                est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
