@@ -296,6 +296,67 @@
   object-fit: cover;
   object-position: center 55%;
 }
+.lp-workspace-preview {
+  position: relative;
+  width: min(100%, 790px);
+  min-width: 0;
+  background: var(--lp-bg);
+  border-radius: 6px;
+  box-shadow: 0 8px 45px #1b201e38;
+  overflow: hidden;
+  --preview-gutter: clamp(18px, 3.2vw, 42px);
+}
+.lp-preview-bar,
+.lp-preview-bar span,
+.lp-preview-matter dt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.lp-preview-bar {
+  padding: 16px var(--preview-gutter);
+  justify-content: space-between;
+  color: #faf9f6;
+  background: var(--sidebar);
+  border-bottom: 1px solid #ffffff24;
+  font-size: 13px;
+}
+.lp-workspace-preview:is(:hover, :focus-visible)
+  .lp-preview-bar
+  span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lp-preview-matter {
+  padding: var(--preview-gutter) var(--preview-gutter) 18px;
+}
+.lp-preview-matter .lp-eyebrow {
+  color: var(--lp-muted);
+  margin-bottom: 10px;
+}
+.lp .lp-preview-matter h2 {
+  font-size: clamp(29px, 3.45vw, 46px);
+  text-wrap: balance;
+}
+.lp-preview-matter dl {
+  margin: clamp(20px, 2.4vw, 32px) 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.lp-preview-matter dl > div {
+  display: grid;
+  grid-template-columns: minmax(155px, 30%) 1fr;
+  gap: 12px;
+  border-top: 1px solid var(--lp-line);
+  padding: 14px 0;
+}
+.lp-preview-matter dt {
+  font-weight: 500;
+}
+.lp-preview-matter dd {
+  margin: 0;
+  color: var(--lp-muted);
+}
 .lp-audience {
   max-width: 1256px;
   margin: 0 auto;
@@ -401,6 +462,9 @@
 }
 .lp-tour-copy li svg {
   margin-top: 2px;
+}
+.lp-tour-copy .lp-text-link {
+  margin-top: 24px;
 }
 .lp-tour-image {
   margin: 0;
@@ -639,7 +703,7 @@
     gap: 45px;
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 900px) {
   .lp-header {
     min-height: 72px;
     padding: 0 6%;
@@ -678,6 +742,8 @@
     padding: 15px;
     align-self: flex-start;
   }
+}
+@media (max-width: 767px) {
   .lp-hero {
     padding: 0 5%;
   }
@@ -705,6 +771,26 @@
   }
   .lp-showcase {
     padding: 20px 4%;
+  }
+  .lp-preview-bar {
+    font-size: 12px;
+    flex-wrap: wrap;
+    padding-block: 12px;
+  }
+  .lp-preview-matter .lp-eyebrow {
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .lp-preview-matter dl {
+    font-size: 13px;
+  }
+  .lp-preview-matter dl > div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 10px 0;
+  }
+  .lp-preview-matter dd {
+    margin-left: 27px;
   }
   .lp-section,
   .lp-audience {
@@ -793,6 +879,11 @@
     display: grid;
     grid-template-columns: 1fr;
     gap: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .lp-preview-bar span:first-child svg {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {

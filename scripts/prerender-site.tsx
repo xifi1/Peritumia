@@ -46,16 +46,22 @@ export const prerenderSite: Plugin = {
       const { publicPages } = (await renderer.ssrLoadModule(
         "/src/PublicPages.tsx",
       )) as typeof import("../src/PublicPages");
-      for (const { path, title, description, element } of publicPages) {
+      for (const { path, title, description, render } of publicPages) {
         const canonical = new URL(path, publicSiteOrigin).href;
         const metadata = renderToStaticMarkup(
           <>
             <title>{title}</title>
             <meta name="description" content={description} />
             <link rel="canonical" href={canonical} />
+            {path === "/demo" && (
+              <meta
+                httpEquiv="Content-Security-Policy"
+                content="connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'"
+              />
+            )}
           </>,
         );
-        const body = renderToString(element);
+        const body = renderToString(await render());
         const html = template
           .replace(head, () => metadata)
           .replace(root, () => `<div id="root">${body}</div>`);

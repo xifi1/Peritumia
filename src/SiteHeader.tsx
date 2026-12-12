@@ -51,6 +51,7 @@ export default function SiteHeader({
         >
           Fonctionnalités
         </a>
+        <a href="/demo">Démo</a>
         <a href={home + "#installation"}>Installation</a>
         <a href={home + "#questions"}>Questions fréquentes</a>
         <a

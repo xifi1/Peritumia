@@ -12,7 +12,7 @@ import "./base.css";
 const path = window.location.pathname.replace(/\/$/, "") || "/";
 const publicPage =
   publicPages.find((page) => page.path === path) ?? publicPages[0];
-// The public build contains no account or workspace bundle and calls no API.
+// The public cabinet has its own static data. Never load the private app there.
 const App =
   import.meta.env.MODE === "public-site" ? null : lazy(() => import("./Auth"));
 const DepositPortal =
@@ -45,9 +45,11 @@ const content = (
         <App />
       </Suspense>
     ) : (
-      publicPage.element
+      await publicPage.render()
     )}
-    {import.meta.env.MODE === "public-site" && <AnalyticsConsent />}
+    {import.meta.env.MODE === "public-site" && path !== "/demo" && (
+      <AnalyticsConsent />
+    )}
   </React.StrictMode>
 );
 const root = document.getElementById("root")!;

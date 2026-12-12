@@ -125,6 +125,9 @@
   color: var(--lp-muted);
   margin-top: 8px;
 }
+.features-list .lp-text-link {
+  margin-top: 12px;
+}
 @media (max-width: 900px) {
   .features-directory {
     display: block;

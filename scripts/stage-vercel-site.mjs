@@ -12,11 +12,19 @@ assert.equal(readdirSync(destination).length, 0, 'Staging directory must be empt
 // Each upload starts from this allowlist, including the generated public notice.
 const files = [
   'index.html', 'vite.config.ts', 'tsconfig.json', 'vercel.json', 'package-lock.json', 'LICENSE', 'NOTICE',
-  'src/main.tsx', 'src/AnalyticsConsent.tsx', 'src/ContractDemo.tsx', 'src/Features.tsx',
+  'src/main.tsx', 'src/AnalyticsConsent.tsx', 'src/Features.tsx',
   'src/Landing.tsx', 'src/LegalPages.tsx', 'src/SiteFooter.tsx', 'src/SiteHeader.tsx',
   'src/featureCatalog.ts', 'src/useInitialAnchor.ts', 'src/PublicPages.tsx',
   'scripts/prerender-site.tsx', 'scripts/public-site-discovery.ts',
-  'src/analytics-consent.css', 'src/base.css', 'src/contract-demo.css',
+  'src/analytics-consent.css', 'src/base.css',
+  'src/demo/Workspace.tsx', 'src/demo/Matter.tsx', 'src/demo/Library.tsx',
+  'src/demo/Reader.tsx', 'src/demo/data.ts', 'src/demo/workspace.css',
+  'src/MatterList.tsx', 'src/MatterBrief.tsx', 'src/desk.css',
+  'src/matter-directory.css', 'src/matter-workspace.css',
+  'shared/workflows.ts', 'shared/clauses.ts', 'shared/document-template-parts.ts',
+  'shared/contract-document-templates.ts', 'shared/litigation-document-templates.ts',
+  'shared/advisory-document-templates.ts', 'shared/procedure-document-templates.ts',
+  'shared/commercial-document-templates.ts', 'shared/practice-document-templates.ts',
   'src/features.css', 'src/landing.css', 'src/legal.css',
   'public/favicon.svg', 'public/robots.txt', 'public/third-party-notices.txt',
 ];

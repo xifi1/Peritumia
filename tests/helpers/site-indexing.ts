@@ -16,8 +16,8 @@ export const publicPages = [
   },
   {
     path: "/demo",
-    heading: "Comparer deux contrats.",
-    content: "Le prix annuel augmente de 20 %.",
+    heading: "Votre espace de travail",
+    content: "Atelier des Brumes c. Mobilier Solance",
   },
   {
     path: "/mentions-legales",

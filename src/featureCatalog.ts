@@ -20,6 +20,10 @@ export const featureCatalog = [
       },
       {
         title: "Contre-arguments et avocat adverse",
+        example: {
+          title: "Répondre au vendeur qui conteste les réserves",
+          href: "/demo#brumes/assistant/1",
+        },
         description:
           "Confrontez chaque moyen aux pièces et aux décisions retenues. Préparez les objections et les questions d’audience avant de reprendre les réponses validées dans Word.",
       },
@@ -147,6 +151,10 @@ export const featureCatalog = [
       },
       {
         title: "Vérification des références",
+        example: {
+          title: "Vérifier deux arrêts sur les charges locatives",
+          href: "/demo#verriere/assistant/1",
+        },
         description:
           "Repérez les articles et décisions cités, contrôlez les correspondances et consignez votre conclusion. Vous décidez quand interroger Openlegi ou vérifier un pourvoi ou un ECLI sur Judilibre.",
       },
@@ -167,11 +175,19 @@ export const featureCatalog = [
       },
       {
         title: "Analyse et comparaison de contrats",
+        example: {
+          title: "Négocier la restitution des données au regard du RGPD",
+          href: "/demo#rivage/assistant/2",
+        },
         description:
           "Soumettez un contrat à l’assistant pour préparer une matrice de risques. Pour comparer deux projets, désignez la version de référence et examinez les écarts relevés dans le texte.",
       },
       {
         title: "Synthèse de dossier et citations",
+        example: {
+          title: "Déterminer la date de réception des travaux",
+          href: "/demo#saules/assistant/1",
+        },
         description:
           "Sélectionnez les pièces utiles pour préparer une synthèse avec l’IA. Depuis une citation reconnue, rouvrez la page ou le passage extrait pour vérifier le fait évoqué.",
       },

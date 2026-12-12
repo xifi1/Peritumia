@@ -5,14 +5,15 @@ import {
   Plus,
   Check,
   BookOpen,
+  Buildings,
   Files,
+  Scales,
   PenNib,
 } from "@phosphor-icons/react";
 import "./landing.css";
 import SiteHeader from "./SiteHeader";
 import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
-import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const releaseTag = "v0.1.0-beta.8";
@@ -24,7 +25,9 @@ const uses = [
     icon: BookOpen,
     title: "Remontez à la source.",
     description:
-      "Explorez les textes et la jurisprudence avec Openlegi. Retrouvez les références pour étayer votre raisonnement.",
+      "Le bailleur doit-il envoyer les factures au locataire ou peut-il se contenter de les tenir à disposition ? Retrouvez les textes et les arrêts pertinents avec Openlegi.",
+    example: "Lire l’analyse du bail commercial",
+    href: "/demo#verriere/assistant/1",
     points: [
       "Recherche en droit français",
       "Liens vers les sources juridiques",
@@ -38,7 +41,9 @@ const uses = [
     icon: Files,
     title: "Faites parler vos pièces.",
     description:
-      "Examinez un contrat, comparez deux versions ou reconstituez les faits. Gardez les éléments du dossier à portée de main.",
+      "Une clause promet une intervention sous 48 heures ouvrées. Garantit-elle la remise en service du logiciel ? Comparez les versions du contrat et anticipez les arguments du prestataire.",
+    example: "Examiner la clause de responsabilité",
+    href: "/demo#rivage/assistant/1",
     points: [
       "Analyse des risques contractuels",
       "Comparaison de versions A et B",
@@ -52,7 +57,9 @@ const uses = [
     icon: PenNib,
     title: "Du premier plan à l’acte.",
     description:
-      "Partez d’un modèle, validez votre plan et affinez vos arguments. Poursuivez la rédaction dans Euro-Office, l’éditeur Word intégré.",
+      "Précisez la pièce à obtenir, son détenteur et ce qu’elle permettrait d’établir. Préparez une demande de production, puis reprenez le projet dans Euro-Office, l’éditeur Word intégré.",
+    example: "De la question de preuve au projet de demande",
+    href: "/demo#brumes/assistant/1",
     points: [
       "Contrats, assignations et conclusions",
       "Édition et historique des versions",
@@ -82,7 +89,7 @@ const questions = [
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
     (publicSite
-      ? "Ce site présente le projet et les étapes d’installation ; il ne propose pas de compte en ligne. "
+      ? "Vous pouvez explorer les dossiers fictifs de la démo en lecture seule. Les réponses de l’assistant sont préparées à l’avance. Le site public ne permet pas de déposer vos documents et il ne propose pas de compte en ligne. "
       : "Cette installation donne accès à l’application en mode test. ") +
       "Vous pouvez installer Peritumia avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
   ],
@@ -103,6 +110,59 @@ const questions = [
     "Les réponses sont des supports de travail à relire. Vérifiez les faits, les sources et les règles applicables avant toute utilisation. Vous conservez la maîtrise du raisonnement et de la version finale.",
   ],
 ];
+
+function WorkspacePreview() {
+  return (
+    <a
+      className="lp-workspace-preview"
+      href="/demo#brumes/assistant/1"
+      aria-label="Lire l’analyse de l’article 145 dans la démo du Cabinet des Alizés"
+    >
+      <div className="lp-preview-bar">
+        <span>
+          <Buildings size={18} aria-hidden="true" />
+          Cabinet des Alizés
+        </span>
+        <span>
+          Lire l’analyse <ArrowUpRight size={17} aria-hidden="true" />
+        </span>
+      </div>
+      <div className="lp-preview-matter">
+        <p className="lp-eyebrow">Atelier des Brumes c. Mobilier Solance</p>
+        <h2>Comment obtenir une pièce détenue par un tiers ?</h2>
+        <dl>
+          <div>
+            <dt>
+              <Files size={18} aria-hidden="true" />
+              Enjeu de preuve
+            </dt>
+            <dd>
+              Le vendeur conteste les réserves. Le chauffeur a annoté le verso
+              du bon de livraison.
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <Scales size={18} aria-hidden="true" />
+              Procédure civile
+            </dt>
+            <dd>
+              Le tribunal est déjà saisi. Peut-on encore invoquer l’article 145
+              ?
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <PenNib size={18} aria-hidden="true" />
+              Acte à préparer
+            </dt>
+            <dd>Demande de production du bon devant le tribunal de commerce</dd>
+          </div>
+        </dl>
+      </div>
+    </a>
+  );
+}
 
 function ProductTour() {
   const [active, setActive] = useState(0);
@@ -181,6 +241,9 @@ function ProductTour() {
               </li>
             ))}
           </ul>
+          <a className="lp-text-link" href={use.href}>
+            {use.example} <ArrowRight size={16} aria-hidden="true" />
+          </a>
         </div>
         <figure className="lp-tour-image">
           <img
@@ -228,15 +291,14 @@ export default function Landing() {
               </p>
               <div className="lp-hero-actions">
                 <a href="/demo" className="lp-button">
-                  Explorer le dossier démo{" "}
-                  <ArrowRight size={18} aria-hidden="true" />
+                  Explorer Peritumia <ArrowRight size={18} aria-hidden="true" />
                 </a>
                 <a href="#installation" className="lp-text-link">
                   Installer Peritumia
                 </a>
               </div>
               <span className="lp-hero-note">
-                Dossier fictif en accès libre, sans compte.
+                Dossiers fictifs · Lecture seule · Sans compte
               </span>
             </div>
           </div>
@@ -251,7 +313,7 @@ export default function Landing() {
               height="1024"
               fetchPriority="high"
             />
-            <ComparisonPreview />
+            <WorkspacePreview />
           </div>
         </section>
 
@@ -373,10 +435,10 @@ export default function Landing() {
               <h3>Une installation Docker renforcée</h3>
               <p>
                 La bêta 8 renforce la sécurité des quatre images Docker
-                utilisées par Peritumia, Euro-Office, ClamAV et Caddy.
-                Avant la mise à jour, vérifiez votre sauvegarde et suivez le
-                guide de migration. Le dépôt public contient les sources de
-                Peritumia. Le code original est sous licence AGPL-3.0-only.
+                utilisées par Peritumia, Euro-Office, ClamAV et Caddy. Avant la
+                mise à jour, vérifiez votre sauvegarde et suivez le guide de
+                migration. Le dépôt public contient les sources de Peritumia. Le
+                code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a

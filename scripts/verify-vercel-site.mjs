@@ -28,7 +28,7 @@ function request(path) {
   };
 }
 
-async function checkAnalytics(cachedResponses) {
+async function checkInteractivePages(cachedResponses) {
   const browser = await chromium.launch({ executablePath: process.env.PLAYWRIGHT_CHROME });
   try {
     let loadedSdk;
@@ -60,6 +60,20 @@ async function checkAnalytics(cachedResponses) {
       });
       return page;
     }
+    const demo = await openPage();
+    const unexpected = [];
+    demo.on('request', req => {
+      if (req.method() !== 'GET' || ['fetch', 'xhr', 'websocket', 'ping'].includes(req.resourceType())) {
+        unexpected.push(req.resourceType());
+      }
+    });
+    await demo.goto(deployment.origin + '/demo');
+    await demo.getByRole('link', {name:'Lire l’analyse', exact:true}).click();
+    await demo.getByRole('button', {name:'Pièce n° 7', exact:true}).click();
+    await expect(demo.getByRole('dialog').locator('mark')).toContainText('assignation au fond');
+    assert.deepEqual(unexpected, [], 'Unexpected network activity in public cabinet');
+    await demo.close();
+    console.log('OK read-only cabinet opened the cited exhibit without API requests');
     const discovery = await openPage();
     const endpoints = await discoverAnalytics(discovery, deployment.origin);
     await expect.poll(() => loadedSdk).toBe(endpoints.scriptSrc);
@@ -127,7 +141,7 @@ try {
     cachedResponses.set(path, response);
     console.log(`OK ${path}`);
   }
-  await checkAnalytics(cachedResponses);
+  await checkInteractivePages(cachedResponses);
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }

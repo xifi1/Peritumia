@@ -98,8 +98,11 @@ export const legalPages: Record<string, LegalPage> = {
           </p>
           <p>
             Vous pouvez parcourir le site et essayer la démo sans créer de
-            compte. La démo utilise un contrat fictif. Le site public ne demande
-            ni pièce de dossier ni clé d’accès.
+            compte. La démo contient des dossiers fictifs en lecture seule et
+            des analyses préparées à l’avance. La recherche reste dans votre
+            navigateur. La démo ne transmet aucune requête à un service d’IA.
+            Les liens vers Légifrance et EUR-Lex ouvrent les sites officiels si
+            vous choisissez de consulter une source.
           </p>
         </section>
         <section>

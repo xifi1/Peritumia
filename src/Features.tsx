@@ -87,7 +87,7 @@ export default function Features() {
               cabinet.
             </p>
             <a href="/demo" className="lp-text-link">
-              Explorer le dossier démo sans compte{" "}
+              Explorer Peritumia sans compte{" "}
               <ArrowRight size={17} aria-hidden="true" />
             </a>
           </div>
@@ -128,6 +128,12 @@ export default function Features() {
                     <li key={feature.title}>
                       <h3>{feature.title}</h3>
                       <p>{feature.description}</p>
+                      {feature.example && (
+                        <a className="lp-text-link" href={feature.example.href}>
+                          {feature.example.title}
+                          <ArrowRight size={16} aria-hidden="true" />
+                        </a>
+                      )}
                     </li>
                   ))}
                 </ul>

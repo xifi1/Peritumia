@@ -7,15 +7,10 @@ import {
 } from "react";
 import {
   ArrowLeft,
-  ArrowRight,
-  CaretRight,
   Check,
-  ClockCounterClockwise,
   Paperclip,
   FolderOpen,
   ArrowUpRight,
-  FileText,
-  Files,
   GearSix,
   ListBullets,
   LockSimple,
@@ -24,6 +19,7 @@ import {
   Users,
 } from "@phosphor-icons/react";
 import { Modal } from "./components";
+import { MatterBrief } from "./MatterBrief";
 import { api } from "./api";
 import type { Draft, Matter, Piece, Conversation } from "./types";
 import type { FollowupData } from "../shared/client-followup";
@@ -213,12 +209,6 @@ type SummaryProps = {
   uploading: boolean;
   onSelect: (section: MatterSection, rowId?: string) => void;
 };
-const format = (date: string) =>
-  new Date(date).toLocaleDateString("fr-FR", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-  });
 function Overview({
   matter,
   pieces,
@@ -235,9 +225,7 @@ function Overview({
 }: SummaryProps) {
   const path = "/matters/" + matter.id;
   const { rows, loading, error, reload } = useDeadlines(path + "/deadlines");
-  const dates = rows
-    .filter((d) => !d.completed)
-    .sort((a, b) => a.dueDate.localeCompare(b.dueDate));
+  const dates = rows.filter((d) => !d.completed);
   const [follow, setFollow] = useState<FollowupData>();
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -261,26 +249,18 @@ function Overview({
           kind: "Échange",
           open: () => onConversation(c),
         }))),
-  ].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
-  const recent = [...pieces].sort((a, b) =>
-    b.createdAt.localeCompare(a.createdAt),
-  );
-  function heading(section: MatterSection, title: string, count?: number) {
-    return (
-      <h2>
-        <button onClick={() => onSelect(section)}>
-          {title}
-          {count !== undefined && <span>{count}</span>}
-          <ArrowRight size={18} />
-        </button>
-      </h2>
-    );
-  }
+  ];
   return (
-    <div className="matter-brief">
-      <section className="brief-calendar" aria-label="Échéances à venir">
-        {heading("echeances", "Échéances à traiter", dates.length || undefined)}
-        {loading ? (
+    <MatterBrief
+      today={today()}
+      dates={dates}
+      pending={pending}
+      pieces={pieces}
+      works={works}
+      onSelect={onSelect}
+      onPiece={onPiece}
+      dateStatus={
+        loading ? (
           <p>Chargement des échéances…</p>
         ) : error ? (
           <p role="alert">
@@ -289,46 +269,10 @@ function Overview({
               Réessayer
             </button>
           </p>
-        ) : !dates.length ? (
-          <p>Aucune échéance en cours.</p>
-        ) : (
-          dates.slice(0, 3).map((d) => {
-            const date = new Date(d.dueDate + "T12:00:00"),
-              late = d.dueDate < today();
-            return (
-              <button
-                className="brief-row brief-date"
-                key={d.id}
-                onClick={() => onSelect("echeances", d.id)}
-              >
-                <time dateTime={d.dueDate} className={late ? "overdue" : ""}>
-                  <strong>{date.getDate()}</strong>
-                  {date.toLocaleDateString("fr-FR", { month: "short" })}
-                </time>
-                <span>
-                  {d.title}
-                  <small>
-                    {late && <b>En retard · </b>}
-                    {d.dueDate === today()
-                      ? "Aujourd’hui"
-                      : date.toLocaleDateString("fr-FR", {
-                          weekday: "long",
-                          day: "numeric",
-                          month: "long",
-                          year: "numeric",
-                        })}{" "}
-                    · {d.assigneeName}
-                  </small>
-                </span>
-                <CaretRight size={15} />
-              </button>
-            );
-          })
-        )}
-      </section>
-      <section className="brief-followup" aria-label="Suivi du client">
-        {heading("client", "Pièces attendues", pending.length || undefined)}
-        {failed ? (
+        ) : undefined
+      }
+      followupStatus={
+        failed ? (
           <p role="alert">
             Suivi client indisponible.{" "}
             <button className="text-button" onClick={() => onSelect("client")}>
@@ -337,42 +281,10 @@ function Overview({
           </p>
         ) : !follow ? (
           <p>Chargement du suivi…</p>
-        ) : pending.length ? (
-          pending.slice(0, 3).map((r) => (
-            <button
-              className="brief-row brief-request"
-              key={r.id}
-              onClick={() => onSelect("client", r.id)}
-            >
-              <ClockCounterClockwise size={18} />
-              <span>
-                {r.label}
-                <small>{r.provider}</small>
-              </span>
-              <CaretRight size={15} />
-            </button>
-          ))
-        ) : (
-          <p>Aucun justificatif en attente.</p>
-        )}
-      </section>
-      <section className="brief-files" aria-label="Pièces récentes">
-        {heading("pieces", "Pièces récentes", pieces.length)}
-        {!recent.length && <p>Les pièces importées apparaîtront ici.</p>}
-        {recent.slice(0, 3).map((p) => (
-          <button className="brief-row" key={p.id} onClick={() => onPiece(p)}>
-            <Files size={20} />
-            <span>
-              {p.label || p.name}
-              <small>
-                {p.number ? "Pièce n° " + p.number + " · " : ""}
-                {format(p.createdAt)}
-              </small>
-            </span>
-            <CaretRight size={15} />
-          </button>
-        ))}
-        {!readOnly && (
+        ) : undefined
+      }
+      pieceAction={
+        !readOnly && (
           <button
             className="text-button brief-add"
             disabled={uploading}
@@ -381,31 +293,17 @@ function Overview({
             <Plus size={16} />
             {uploading ? "Import en cours…" : "Importer des pièces"}
           </button>
-        )}
-      </section>
-      <section className="brief-works" aria-label="Travaux récents">
-        {heading("travaux", "Travaux récents", works.length)}
-        {works.slice(0, 3).map((w) => (
-          <button className="brief-row" key={w.id} onClick={w.open}>
-            <FileText size={20} />
-            <span>
-              {w.title}
-              <small>
-                {w.kind} · {format(w.updatedAt)}
-              </small>
-            </span>
-            <CaretRight size={15} />
-          </button>
-        ))}
-        {!works.length && <p>Aucun travail enregistré dans ce dossier.</p>}
-        {!readOnly && (
+        )
+      }
+      workAction={
+        !readOnly && (
           <button className="text-button brief-add" onClick={onCreate}>
             <Plus size={16} />
             Nouveau document
           </button>
-        )}
-      </section>
-    </div>
+        )
+      }
+    />
   );
 }
 
