@@ -75,7 +75,9 @@ services:
       - ./deploy/clamd.conf:/etc/clamav/clamd.conf:ro
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=768m,mode=1777
-    depends_on: [scanner-updates]
+    depends_on:
+      scanner-updates:
+        condition: service_healthy
     healthcheck:
       test: ["CMD", "clamdscan", "--config-file=/etc/clamav/clamd.conf", "--ping=1:1"]
       interval: 30s
@@ -100,7 +102,18 @@ services:
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777
     healthcheck:
-      disable: true
+      # FreshClam can keep the downloaded .cvd or a locally updated .cld.
+      # Clamd separately checks the age of the signatures it actually loads.
+      test:
+        - CMD-SHELL
+        - >-
+          cd /var/lib/clamav && test -w . &&
+          (test -s main.cvd || test -s main.cld) &&
+          (test -s daily.cvd || test -s daily.cld)
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 120s
     logging:
       options: { max-size: "10m", max-file: "3" }
   editor:

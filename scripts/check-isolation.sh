@@ -30,6 +30,8 @@ for profile in compose.yaml compose.server.yaml; do
          ($s.editor.networks | keys == ["office","word"]) and
          ($s.scanner.networks | keys == ["inspection"]) and
          ($s["scanner-updates"].networks | keys == ["updates"]) and
+         ($s.scanner.depends_on["scanner-updates"].condition == "service_healthy") and
+         all([$s.scanner,$s["scanner-updates"]][]; (.healthcheck.test | length > 0) and (.healthcheck.disable != true)) and
          ($s.scanner.volumes | any(.source == "scanner-data" and .read_only)) and
          ([$s|to_entries[] | select(.value.ports) | .key] == ["proxy"]) and
          all([$s.editor.image,$s.proxy.image,$s.scanner.image][];test("@sha256:[a-f0-9]{64}$"))
