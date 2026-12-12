@@ -271,15 +271,25 @@ try {
     viewport: { width: 1440, height: 1000 },
   });
   const page = await context.newPage();
+  // Docker can still be bringing up the proxy's interfaces when the first
+  // request succeeds. Probe HTTPS in Chromium until the network settles.
+  // Only retry the read-only health check, never the account operations.
+  let healthy = 0;
+  let probe = 0;
+  await expect
+    .poll(
+      async () => {
+        const response = await page
+          .goto(`${base}/healthz?probe=${++probe}`, { timeout: 3000 })
+          .catch(() => null);
+        healthy = response?.status() === 200 ? healthy + 1 : 0;
+        return healthy;
+      },
+      { intervals: [1000], timeout: 30000, message: "Accès HTTPS stable" },
+    )
+    .toBe(5);
   const adminKey = await virtualKey(page);
-  for (let n = 0; n < 60; n++) {
-    try {
-      await page.goto(base + "/app");
-      break;
-    } catch {
-      await new Promise((r) => setTimeout(r, 500));
-    }
-  }
+  await page.goto(base + "/app");
   const headers = { "x-peritumia-client": "local" };
   const password = "server-browser-test-password-123";
   await page
