@@ -28,7 +28,7 @@ Dissocier une entreprise ne supprime pas les pièces du dossier. Les imports en 
 
 ## Données, sécurité et limites
 
-L’identifiant et le mot de passe sont stockés avec les autres secrets de l’espace, sous chiffrement AES-256-GCM. Protégez ensemble la base SQLite et la clé locale `credentials.key`. Le serveur obtient un jeton auprès de l’INPI et le réutilise en mémoire pendant cinq minutes au maximum. Le navigateur ne reçoit ni les identifiants enregistrés ni le jeton du registre.
+L’identifiant et le mot de passe sont stockés avec les autres secrets de l’espace, sous chiffrement AES-256-GCM. Dans la bêta 6, la clé de ces accès est conservée dans la base SQLCipher. Gardez le [kit de secours](security/chiffrement.md) à l’écart des sauvegardes. Le serveur obtient un jeton auprès de l’INPI et le réutilise en mémoire pendant cinq minutes au maximum. Le navigateur ne reçoit ni les identifiants enregistrés ni le jeton du registre.
 
 Les appels utilisent exclusivement HTTPS, sans redirection ni bascule vers l’autre environnement. L’identifiant du dossier, les notes et les documents du cabinet ne sont pas transmis au registre. L’INPI reçoit les identifiants de connexion lors de l’authentification, puis le jeton d’accès et les références nécessaires à la consultation.
 

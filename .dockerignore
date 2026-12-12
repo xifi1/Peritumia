@@ -20,6 +20,8 @@
 !scripts/
 scripts/*
 !scripts/data-maintenance.mjs
+!scripts/build-sqlcipher.mjs
+!scripts/start-encrypted.mjs
 !scripts/license-audit.mjs
 !scripts/prerender-site.tsx
 !scripts/public-site-discovery.ts

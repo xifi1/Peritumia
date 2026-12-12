@@ -21,7 +21,7 @@ if (process.env.PERITUMIA_TEST_LEGI === '1') {
     });
   }
 }
-const env={...process.env,DATA_DIR:dir,PORT:'3411',WEB_PORT:'5175',PERITUMIA_API_URL:'http://127.0.0.1:3411'};
+const env={...process.env,PERITUMIA_TEST_STORAGE:"1",DATA_DIR:dir,PORT:'3411',WEB_PORT:'5175',PERITUMIA_API_URL:'http://127.0.0.1:3411'};
 const api=spawn(process.execPath,['--import','tsx','--import','./tests/helpers/mock-judilibre.ts','--import','./tests/helpers/mock-companies.ts','server/index.ts'],{env,stdio:'inherit'});
 const web=spawn(process.execPath,['node_modules/vite/bin/vite.js','--mode','test','--host','127.0.0.1','--port','5175'],{env,stdio:'inherit'});
 let stopping=false;

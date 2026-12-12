@@ -27,7 +27,8 @@ const privateFiles: Plugin = {
             path,
           ) && !watchRoute.test(path)) ||
         /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
-        /\.(?:sqlite(?:-[^/]*)?|db(?:-[^/]*)?|key|pem|crt|p12|pfx|cer|der|log)$/i.test(
+        /(?:^|\/)keyring-[^/]+\.json(?:\.recovery)?$/i.test(path) ||
+        /\.(?:ptbackup(?:\.partial)?|sqlite(?:-[^/]*)?|db(?:-[^/]*)?|key|pem|crt|p12|pfx|cer|der|log)$/i.test(
           path,
         )
       ) {
@@ -66,7 +67,10 @@ export default defineConfig({
         "**/.codex/**",
         "**/.data/**",
         "**/backups/**",
-        "**/*.{sqlite,sqlite-*,db,db-*,key,pem,crt,p12,pfx,cer,der}",
+        "**/keyring-*.json",
+        "**/keyring-*.json.recovery",
+        "**/*.ptbackup.partial",
+        "**/*.{ptbackup,sqlite,sqlite-*,db,db-*,key,pem,crt,p12,pfx,cer,der}",
         "**/.npmrc",
         "**/.yarnrc.yml",
         "**/server/**",

@@ -77,6 +77,8 @@ import {
   removeOpenlegi,
 } from "./credentials";
 import { db } from "./store";
+import { storageStatus } from "./storage.mjs";
+import type { StorageStatus } from "../shared/security";
 import { generateTurn, appendResults, listProviderModels } from "./providers";
 import {
   selectConnection,
@@ -216,6 +218,25 @@ function requireMatter(id: string) {
   if (id && !get("matters", id)) throw fail("Dossier introuvable.", 404);
 }
 
+app.get("/api/security/storage", (_req, res) => {
+  requireAdmin();
+  try {
+    // Keep an explicit allowlist even if the storage module later gains fields.
+    const report = storageStatus();
+    res.json({
+      encrypted: report.encrypted,
+      engine: report.engine,
+      profile: report.profile,
+      recoveryId: report.recoveryId,
+      initializedAt: report.initializedAt,
+      rotatedAt: report.rotatedAt,
+      mode: report.mode,
+    } satisfies StorageStatus);
+  } catch {
+    // Local file errors may contain private installation paths.
+    res.status(503).json({ error: "État du chiffrement indisponible." });
+  }
+});
 app.get("/api/status", (_req, res) => {
   const access = currentAccess();
   const workspace = db

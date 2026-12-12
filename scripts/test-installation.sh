@@ -1,11 +1,13 @@
 #!/bin/sh
 set -eu
-ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 cd "$ROOT"
 umask 077
+unset PERITUMIA_MASTER_FILE PERITUMIA_PASSPHRASE_FILE
 TEST_DIR=$(mktemp -d "${TMPDIR:-/tmp}/peritumia-install-test.XXXXXX")
 export DOCKER_TEST_ENV="$TEST_DIR/original.env"
 export DOCKER_RESTORE_ENV="$TEST_DIR/restored.env"
+export PERITUMIA_RECOVERY_FILE="$TEST_DIR/rescue.recovery.key"
 export DOCKER_TEST_BACKUP="$TEST_DIR/backup"
 export DOCKER_TEST_URL=http://127.0.0.1:18090
 export DOCKER_RESTORE_URL=http://127.0.0.1:18092
@@ -15,7 +17,7 @@ PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" PERITUMIA_PROJECT="$PROJECT" PERITUMIA_APP
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" PERITUMIA_PROJECT="$PROJECT-restored" PERITUMIA_APP_PORT=18092 PERITUMIA_OFFICE_PORT=18093 ./scripts/peritumia.sh init
 printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
-npx playwright test --config playwright.docker.config.ts
+npx playwright test --config playwright.docker.config.ts --output="$TEST_DIR/results"
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" ./scripts/peritumia.sh stop
 printf 'Test réussi. Volumes conservés pour inspection ; nettoyage :\n'
 printf 'docker compose --env-file "%s" down -v\n' "$DOCKER_TEST_ENV" "$DOCKER_RESTORE_ENV"

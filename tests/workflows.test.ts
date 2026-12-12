@@ -1,14 +1,20 @@
-import { test } from "node:test";
+import { after, test } from "node:test";
+import { mkdtempSync, rmSync } from "node:fs";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import mammoth from "mammoth";
-import {
-  prepareWorkflow,
-  workflowSchema,
-  selectWorkflowContext,
-} from "../server/workflows";
-import { htmlToWord } from "../server/office";
+
 import { workflowOutline, type WorkflowRun } from "../shared/workflows";
+
+// Neither the document renderer nor its imports should ever touch a developer's database.
+const dir = mkdtempSync(join(tmpdir(), "peritumia-workflows-"));
+process.env.DATA_DIR = dir;
+after(() => rmSync(dir, { recursive: true, force: true }));
+const { prepareWorkflow, workflowSchema, selectWorkflowContext } =
+  await import("../server/workflows");
+const { htmlToWord } = await import("../server/office");
 
 const a = {
   id: randomUUID(),

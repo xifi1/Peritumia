@@ -6,6 +6,7 @@ services:
     init: true
     restart: unless-stopped
     environment:
+      PERITUMIA_KEY_DIR: /unlock
       DEPLOYMENT_MODE: server
       OPENLEGI_ALLOWED_ENDPOINTS: "${OPENLEGI_ALLOWED_ENDPOINTS:-}"
       AI_ALLOWED_ORIGINS: "${AI_ALLOWED_ORIGINS:-}"
@@ -23,6 +24,9 @@ services:
       EURO_OFFICE_JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run ./scripts/peritumia.sh init first}"
     volumes:
       - app-data:/data
+      - unlock:/unlock
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777
     healthcheck:
       test:
         [
@@ -48,6 +52,8 @@ services:
       JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run ./scripts/peritumia.sh init first}"
       ALLOW_PRIVATE_IP_ADDRESS: "true"
       EXAMPLE_ENABLED: "false"
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=1024m,mode=1777
     volumes:
       - office-data:/var/lib/euro-office/documentserver
       - office-private:/var/www/euro-office/Data
@@ -86,6 +92,7 @@ volumes:
   proxy-data:
   proxy-config:
   app-data:
+  unlock:
   office-data:
   office-private:
   office-logs:

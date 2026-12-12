@@ -1,10 +1,12 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 5](beta5.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 6](beta6.md)
 
 ## Pour commencer
 
-1. [Installez Peritumia avec Docker](../README.md#lancer) sur votre ordinateur ou suivez le [guide du serveur de cabinet](serveur-cabinet.md).
+La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les guides de cette branche décrivent la **bêta 6**. Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+
+1. [Installez Peritumia avec Docker](installation.md) sur votre ordinateur ou suivez le [guide du serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
 3. [Explorez les rubriques d’un dossier](beta5.md) avec des pièces fictives, puis [vérifiez les dates et les montants](analyse-dossier.md) dans les passages d’origine.
 
@@ -26,17 +28,19 @@
 
 ## Administrer une installation
 
-- [Installation, sauvegarde et restauration](installation.md) · [Accès par HTTPS et invitations](serveur-cabinet.md)
+- [Installation locale](installation.md) · [Serveur HTTPS et invitations](serveur-cabinet.md) · [Migration d’un cabinet](serveur-cabinet.md#migrer-un-cabinet-depuis-la-bêta-5)
+- [Chiffrement, clés et récupération](security/chiffrement.md) · [Vérifier le kit de secours](installation.md#vérifier-le-kit-et-récupérer-un-accès)
+- [Créer une sauvegarde chiffrée](installation.md#stockage-et-sauvegarde) · [Restaurer sur un poste](installation.md#restaurer-dans-une-installation-neuve) ou [sur un serveur](serveur-cabinet.md#restaurer-une-sauvegarde-chiffrée)
 - [Comptes, rôles et Euro-Office](configuration.md) · [Connexions aux fournisseurs IA](connexions-ia.md)
 - [Données et confidentialité](privacy.md) · [Contrôles d’accès](security/access-control.md) · [Signaler une vulnérabilité](../SECURITY.md)
 
 ## Développer et vérifier
 
 - [Guide de contribution](../CONTRIBUTING.md) · [Environnement Node.js, tests et site public](developpement.md) · [Feuille de route](../ROADMAP.md)
-- [Scénarios de qualification métier](qualification-metier.md) · [Résultats des essais](qualification-validation.md) · [Validation de l’installation](installation-validation.md)
+- [Scénarios de qualification métier](qualification-metier.md) · [Résultats des essais](qualification-validation.md) · [Validation de l’installation antérieure](installation-validation.md) · [Tester le stockage chiffré](installation.md#reproduire-la-validation-dinstallation)
 - [Conception du site](design/landing.md) · [Audit de la navigation dans les dossiers](audit-ux-dossiers.md)
 - [Licence et diffusion](legal/licensing.md) · [Pages légales](legal/publication.md) · [Revue avant publication](legal/open-source-review.md)
 
 ## Versions
 
-[Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)
+[Bêta 6](beta6.md) · [Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)

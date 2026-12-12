@@ -133,6 +133,16 @@ let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
 try {
   console.log("Construction et démarrage du projet HTTPS isolé…");
   await dc("build", "app");
+  await dc(
+    "run",
+    "--rm",
+    "--no-deps",
+    "-T",
+    "app",
+    "node",
+    "scripts/data-maintenance.mjs",
+    "init",
+  );
   await dc("up", "-d", "smtp");
   await dc("up", "-d", "--wait", "--wait-timeout", "600", "app", "editor");
   await dc(

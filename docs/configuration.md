@@ -2,23 +2,35 @@
 
 # Configurer l’espace et ses connexions
 
-[Comptes](#comptes-et-cabinets) · [Euro-Office](#euro-office) · [Entreprises](#entreprises-bodacc-et-inpi) · [Judilibre](#jurisprudence-avec-judilibre) · [Openlegi](#openlegi) · [IA](#fournisseurs-ia) · [Données](#données-et-limites-du-pilote)
+[Comptes](#comptes-et-cabinets) · [Sécurité](#sécurité-et-récupération) · [Euro-Office](#euro-office) · [Entreprises](#entreprises-bodacc-et-inpi) · [Judilibre](#jurisprudence-avec-judilibre) · [Openlegi](#openlegi) · [IA](#fournisseurs-ia) · [Données](#données-et-limites-du-pilote)
 
 Pour installer l’application, choisissez le guide adapté à votre environnement. L’[installation locale](installation.md) réserve l’accès à votre machine. Le [serveur de cabinet](serveur-cabinet.md) permet un accès partagé par HTTPS.
 
 ## Comptes et cabinets
 
 - Comptes individuels et cabinets, invitations par lien, rôles administrateur/éditeur/lecteur. Les clés IA, les jetons ChatGPT et les identifiants Openlegi sont chiffrés côté serveur. Le navigateur conserve les préférences de fournisseur, de mode et de modèle.
-- À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Pour reprendre une ancienne base locale sans comptes, son propriétaire saisit le code de reprise à usage unique du répertoire de données. Le premier compte reçoit alors les dossiers dans son espace personnel. Peritumia crée une sauvegarde SQLite avant la migration. [Reprendre les données du pilote](installation.md#reprendre-les-données-du-pilote-local)
+- À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Pour reprendre une ancienne base locale sans comptes, son propriétaire saisit le code de reprise à usage unique du répertoire de données. Le premier compte reçoit alors les dossiers dans son espace personnel. Le code de reprise sert à rattacher ces dossiers au premier compte. La migration du stockage et le kit de secours sont traités séparément. [Reprendre les données du pilote](installation.md#reprendre-les-données-du-pilote-local)
 - **Paramètres → Compte & équipe** : changer d’espace, créer un cabinet, modifier son mot de passe ou se déconnecter. Enregistrer le document avant de changer d’espace.
 - L’administrateur crée une invitation pour une adresse e-mail et un rôle, puis envoie l’invitation par e-mail en mode serveur (copie du lien en mode local sans SMTP). Le destinataire l’ouvre dans un autre profil de navigateur, crée son compte ou se connecte et accepte. Le lien expire après 7 jours et ne s’utilise qu’une fois ; il peut être révoqué.
 - L’administrateur gère les membres et les connexions. L’éditeur crée et modifie les travaux accessibles. Le lecteur consulte et exporte sans modifier. Le dernier administrateur ne peut pas être retiré ou rétrogradé.
 - Un dossier privé reste visible par son créateur ; un dossier partagé est accessible aux membres du cabinet. Les pièces, documents et conversations héritent du dossier. Lorsqu’un document privé est partagé, le sélecteur propose de copier une version enregistrée. Déplacer l’original avec ses versions et ses relectures demande un choix explicite. Sans dossier, un travail reste privé à son créateur. Les administrateurs n’accèdent pas automatiquement aux dossiers privés des autres membres.
 - Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite (Secure en mode serveur) et expirent après 4 h sans interaction, 12 h depuis la connexion ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
 - En mode clé API, le serveur utilise la clé de l’espace actif. En mode ChatGPT, il utilise le compte que le membre a relié à cet espace. Les autres membres ne peuvent pas consommer son quota. Openlegi utilise la connexion de l’espace.
-- Sauvegarder **ensemble** la base SQLite et `.data/credentials.key` (permissions 0600). La clé locale de chiffrement doit rester privée et être conservée pour restaurer les connexions. Ne jamais versionner `.data/`. Perdre cette clé rend les accès enregistrés illisibles. Ce chiffrement ne protège pas contre un accès complet à la machine hôte.
+- Ne versionnez jamais `.data/`, les fichiers d’environnement, les clés ou les sauvegardes.
 
 Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les accès par identifiant direct, les exports, la révocation d’Euro-Office, le changement de mot de passe et la persistance chiffrée après redémarrage. Les fournisseurs IA et MCP y sont simulés.
+
+## Sécurité et récupération
+
+La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) conserve la base et ses sauvegardes en clair. Pour migrer, conservez ensemble la base historique et son fichier `credentials.key` dans un emplacement chiffré. Suivez le [guide de migration et de récupération](security/chiffrement.md) avant de démarrer la **bêta 6**.
+
+Dans la nouvelle version, ouvrez **Paramètres → Sécurité** avec un compte administrateur de l’espace. Vérifiez le moteur de chiffrement, le mode de déverrouillage, la date d’activation et la dernière rotation. Dépliez **Empreinte publique** pour comparer l’identifiant complet du destinataire de secours avec celui du kit.
+
+- **Démarrage automatique.** Une clé protège l’accès à la base SQLCipher. Elle reste hors du répertoire des données, dans le volume `unlock` sous Docker. Protégez ce volume autant que la base.
+- **Démarrage manuel.** Une phrase secrète permet de dériver la clé de déverrouillage avec scrypt. Utilisez une phrase longue et unique, indépendante du mot de passe de connexion à Peritumia.
+- **Secours.** Conservez le kit privé hors du serveur, à l’écart des archives. **Préparer une récupération** explique comment vérifier le kit, contrôler la provenance et la date d’une sauvegarde et restaurer sur une installation neuve. Exécutez les commandes sur l’hôte. Ne transmettez aucun secret au navigateur.
+
+Les archives chiffrées contiennent la base et son enveloppe de récupération. Sauvegardez séparément la configuration de l’installation et les secrets SMTP dans un emplacement protégé. Testez la restauration avant de retirer une ancienne copie.
 
 ## Euro-Office
 
@@ -68,7 +80,7 @@ Un compte individuel fournit **sa propre connexion** ; dans un cabinet, **un adm
 3. Cliquer sur **Tester et enregistrer**. La connexion n’est adoptée qu’après une initialisation réussie et la découverte d’outils compatibles. Une configuration invalide conserve la connexion précédente.
 4. Utiliser **Vérifier la connexion** ou **Supprimer ma connexion** pour gérer cet accès.
 
-L’URL et les en-têtes sont chiffrés dans SQLite avec AES-256-GCM, comme les clés IA. Ils ne sont jamais renvoyés par l’API de statut ni ajoutés aux requêtes IA. Les champs sont vidés après validation. La connexion appartient à l’espace actif et reste configurée après déconnexion ou redémarrage. Les membres d’un cabinet utilisent sa connexion ; leurs accès personnels ne servent jamais de repli. Seuls les administrateurs peuvent remplacer ou supprimer les accès du cabinet.
+L’URL et les en-têtes sont chiffrés en AES-256-GCM, comme les clés IA. Dans la bêta 6, la clé qui les protège est stockée dans la base SQLCipher. Ils ne sont jamais renvoyés par l’API de statut ni ajoutés aux requêtes IA. Les champs sont vidés après validation. La connexion appartient à l’espace actif et reste configurée après déconnexion ou redémarrage. Les membres d’un cabinet utilisent sa connexion ; leurs accès personnels ne servent jamais de repli. Seuls les administrateurs peuvent remplacer ou supprimer les accès du cabinet.
 
 HTTPS est requis, sauf pour un serveur sur la boucle locale. Les redirections HTTP sont refusées et les adresses d’échange SSE doivent rester sur l’origine configurée. Aucun accès Openlegi n’est fourni automatiquement. Les anciennes variables `OPENLEGI_URL` / `OPENLEGI_TOKEN` et le fichier privé `.data/openlegi.json` **ne sont plus lus** ; les éventuels fichiers locaux existants sont laissés intacts. L’ancien script de copie automatique de la configuration Codex est supprimé.
 
@@ -83,9 +95,9 @@ Le [guide des connexions IA](connexions-ia.md) détaille les accès, le choix du
 
 ## Données et limites du pilote
 
-Pour tester l’isolation des espaces, ouvrez plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
+Pour tester l’isolation des espaces, ouvrez plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Même avec SQLCipher, protégez le disque de l’hôte, les volumes d’Euro-Office et les exports. Les [limites du chiffrement au repos](privacy.md#chiffrement-et-récupération) s’appliquent aussi aux sauvegardes du système.
 
-Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément ou rattachez-les depuis **Remises et dépôts**. Le rattachement et les remises archivées conservent les fichiers correspondants dans SQLite. Pour un échange classé depuis un courriel .eml ou un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
+Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément ou rattachez-les depuis **Remises et dépôts**. Le rattachement et les remises archivées conservent les fichiers correspondants dans la base de l’installation. Pour un échange classé depuis un courriel .eml ou un ZIP e-Barreau, Peritumia conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans la base avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs. L’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
 
 L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-delà, une sélection lexicale de pages est effectuée et **l’analyse partielle est signalée**. Il ne s’agit pas encore d’une recherche sémantique exhaustive sur de grands dossiers. Les originaux et les renvois doivent être vérifiés. Les réponses IA sont des projets, pas des documents juridiquement validés.
 

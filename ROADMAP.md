@@ -218,3 +218,15 @@ La [bêta 5](docs/beta5.md) raccourcit les parcours depuis l’accueil et la lis
 - [x] Ouvrir une vue d’ensemble, puis une rubrique à la fois, avec un sommaire filtrable sur ordinateur et téléphone.
 - [x] Conserver la question et les pièces choisies en ouvrant l’assistant depuis le dossier.
 - [ ] Compléter les [mesures de navigation](docs/audit-ux-dossiers.md) par des essais sur appareils physiques et avec un lecteur d’écran.
+
+## 8. Chiffrement au repos et récupération — bêta 6
+
+La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. Les travaux suivants concernent le [nouveau format de stockage](docs/security/chiffrement.md). Une migration explicite est nécessaire pour reprendre une base existante.
+
+- [x] Chiffrer la base avec SQLCipher et conserver dans cette base la clé de protection des accès aux services externes.
+- [x] Séparer la clé de démarrage des données et proposer un déverrouillage manuel par phrase secrète.
+- [x] Prévoir un kit de secours hors serveur avec une enveloppe hybride ML-KEM-1024 et P-384, ainsi que des commandes pour renouveler la clé de la base ou le kit.
+- [x] Sauvegarder la base et son enveloppe dans une archive chiffrée et authentifiée. Permettre de vérifier cette archive et de la restaurer sur une installation neuve.
+- [x] Permettre aux administrateurs de consulter l’état du chiffrement et de préparer une récupération sans transmettre de secret au navigateur.
+- [ ] Refaire un exercice de restauration sur l’hébergement retenu, avec des données fictives et des sauvegardes de plusieurs générations.
+- [ ] Faire examiner la conception et la mise en œuvre du chiffrement par un spécialiste indépendant.

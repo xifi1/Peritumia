@@ -4,9 +4,8 @@ import {
   createCipheriv,
   createDecipheriv,
 } from "node:crypto";
-import { readFileSync, writeFileSync, chmodSync, existsSync } from "node:fs";
-import { resolve } from "node:path";
-import { db, dataDir } from "./store";
+import { db } from "./store";
+import { credentialKey } from "./storage.mjs";
 import { currentAccess, requireAdmin } from "./access";
 import { createPersonalOpenlegi } from "./mcp";
 import { parseOpenlegiConfig, type OpenlegiConfig } from "../shared/openlegi";
@@ -19,23 +18,7 @@ import type { InpiSettings } from "../shared/inpi";
 db.exec(
   "CREATE TABLE IF NOT EXISTS credentials (workspace_id TEXT NOT NULL, kind TEXT NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(workspace_id,kind))",
 );
-const keyPath = resolve(dataDir, "credentials.key");
-if (
-  !existsSync(keyPath) &&
-  db.prepare("SELECT 1 FROM credentials LIMIT 1").get()
-)
-  throw new Error(
-    "La clé de chiffrement est absente. Restaurez credentials.key depuis la sauvegarde de cette installation.",
-  );
-try {
-  writeFileSync(keyPath, randomBytes(32), { flag: "wx", mode: 0o600 });
-} catch (error: any) {
-  if (error.code !== "EEXIST") throw error;
-}
-chmodSync(keyPath, 0o600);
-const key = readFileSync(keyPath);
-if (key.length !== 32)
-  throw new Error("La clé de chiffrement locale est invalide.");
+const key = credentialKey(db);
 function unseal<T>(workspace: string, kind: string, sealed: string): T {
   const [iv, tag, content] = sealed
     .split(".")

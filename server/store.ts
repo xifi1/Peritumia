@@ -3,14 +3,21 @@ import { providerIds } from "../shared/providers";
 import { currentAccess } from "./access";
 import { randomUUID, createHash } from "node:crypto";
 import type { Draft, DraftVersion, Matter, Piece } from "../src/types";
-import { DatabaseSync } from "node:sqlite";
-import { mkdirSync, chmodSync } from "node:fs";
+import { openStore } from "./storage.mjs";
+import {
+  mkdirSync,
+  chmodSync,
+  constants,
+  copyFileSync,
+  statSync,
+} from "node:fs";
 import { resolve } from "node:path";
 export const dataDir = resolve(process.env.DATA_DIR || ".data");
 mkdirSync(dataDir, { recursive: true, mode: 0o700 });
 chmodSync(dataDir, 0o700);
-export const db = new DatabaseSync(resolve(dataDir, "peritumia.sqlite"));
-chmodSync(resolve(dataDir, "peritumia.sqlite"), 0o600);
+export const db = openStore(dataDir);
+const databaseFile = resolve(dataDir, "peritumia.sqlite");
+chmodSync(databaseFile, 0o600);
 db.exec(
   "PRAGMA foreign_keys=ON; CREATE TABLE IF NOT EXISTS records (kind TEXT NOT NULL, id TEXT PRIMARY KEY, data TEXT NOT NULL)",
 );
@@ -26,8 +33,16 @@ if (
 ) {
   if (Number(db.prepare("SELECT count(*) AS n FROM records").get()!.n)) {
     const backup = resolve(dataDir, `before-accounts-${Date.now()}.sqlite`);
-    db.exec(`VACUUM INTO '${backup.replaceAll("'", "''")}'`);
-    chmodSync(backup, 0o600);
+    // Keep an exact copy of the encrypted pages under the installation key.
+    // Do not export plaintext with VACUUM INTO. Block writers during the copy.
+    db.exec("PRAGMA wal_checkpoint(TRUNCATE); BEGIN IMMEDIATE");
+    try {
+      if (statSync(databaseFile + "-wal", { throwIfNoEntry: false })?.size)
+        throw new Error("Journal actif pendant la migration des comptes.");
+      copyFileSync(databaseFile, backup, constants.COPYFILE_EXCL);
+    } finally {
+      db.exec("ROLLBACK");
+    }
   }
   db.exec(
     "ALTER TABLE records ADD COLUMN workspace_id TEXT; ALTER TABLE records ADD COLUMN owner_id TEXT; CREATE INDEX IF NOT EXISTS records_workspace ON records(workspace_id,kind)",

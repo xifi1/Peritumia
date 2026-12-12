@@ -67,6 +67,24 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
       })
     ).ok(),
   ).toBeTruthy();
+  const security = async (url: string) => {
+    const response = await api.get(url + "/api/security/storage", { headers });
+    expect(response.status()).toBe(200);
+    expect(response.headers()["cache-control"]).toContain("no-store");
+    const info = await response.json();
+    expect(info).toEqual({
+      encrypted: true,
+      engine: expect.stringContaining("SQLCipher"),
+      mode: "automatic",
+      initializedAt: expect.any(String),
+      rotatedAt: expect.any(String),
+      recoveryId: expect.stringMatching(/^[0-9a-f]{96}$/),
+      profile: expect.stringContaining("ML-KEM-1024"),
+    });
+    return info;
+  };
+  const initialProtection = await security(baseURL!);
+  expect(initialProtection.rotatedAt).toBe("");
   const draft = await (
     await api.post("/api/drafts", {
       headers,
@@ -141,9 +159,16 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     ),
   ).toBeTruthy();
   await maintenance(originalEnv!, "stop");
-  await maintenance(restoreEnv!, "restore", backup!);
+  const kit = process.env.PERITUMIA_RECOVERY_FILE!;
+  await maintenance(originalEnv!, "recovery-check", kit);
+  await maintenance(originalEnv!, "rotate-key");
+  await maintenance(originalEnv!, "recovery-check", kit);
+  await maintenance(restoreEnv!, "check-backup", backup!, kit);
+  await maintenance(restoreEnv!, "restore", backup!, kit);
   // A second restore must refuse to overwrite the now-populated destination.
-  await expect(maintenance(restoreEnv!, "restore", backup!)).rejects.toThrow();
+  await expect(
+    maintenance(restoreEnv!, "restore", backup!, kit),
+  ).rejects.toThrow();
   await maintenance(restoreEnv!, "up");
   expect(
     (
@@ -157,6 +182,12 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     (await (await api.get(`${restoredURL}/api/status`, { headers })).json())
       .keys.openai.personal,
   ).toBe(true);
+  const restored = await security(restoredURL);
+  expect(restored.recoveryId).toBe(initialProtection.recoveryId);
+  expect(restored.initializedAt).toBe(initialProtection.initializedAt);
+  expect(Date.parse(restored.rotatedAt)).toBeGreaterThan(
+    Date.parse(restored.initializedAt),
+  );
   await openDocument(restoredURL);
   expect(await exportedWord()).toContain("Texte saisi dans Docker.");
   await page.screenshot({ path: "test-results/docker-restored-editor.png" });

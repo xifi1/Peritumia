@@ -10,6 +10,8 @@ services:
       JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run npm run office:setup first}"
       ALLOW_PRIVATE_IP_ADDRESS: "true"
       EXAMPLE_ENABLED: "false"
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=1024m,mode=1777
     volumes:
       - office-data:/var/lib/euro-office/documentserver
       - office-private:/var/www/euro-office/Data
@@ -20,6 +22,8 @@ services:
       timeout: 10s
       retries: 20
       start_period: 120s
+    logging:
+      options: { max-size: "10m", max-file: "3" }
 volumes:
   office-data:
   office-private:

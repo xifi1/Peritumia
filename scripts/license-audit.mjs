@@ -21,6 +21,8 @@ const corrections = {
   "streamsearch@1.1.0": "MIT",
   "png-js@2.0.0": "MIT",
   "duck@0.1.12": "BSD-2-Clause",
+  "expand-template@2.0.3": "MIT",
+  "rc@1.2.8": "MIT",
 };
 const allowed = new Set([
   "MIT",
@@ -93,6 +95,8 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
     read("LICENSE") +
     "\n\n" +
     read("THIRD_PARTY_NOTICES.md") +
+    "\n\nSQLCipher Community Edition 4.21.0\n" +
+    read("third-party/licenses/SQLCipher.txt") +
     "\n\n";
   notices +=
     "BOOTSTRAP OFFICE — mentions conservées dans la source\n" +

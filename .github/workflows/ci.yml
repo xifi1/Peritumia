@@ -29,7 +29,8 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y tcl libssl-dev
+      - run: npm ci --ignore-scripts
       - run: npm run licenses:check
       - run: npm audit --audit-level=high
       - run: npm run build
@@ -64,7 +65,8 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y tcl libssl-dev
+      - run: npm ci --ignore-scripts
       - run: npx playwright install --with-deps chromium
       - name: Run Playwright with Euro-Office and the LEGI test corpus
         shell: bash
@@ -136,7 +138,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npx playwright install --with-deps chromium
       - run: npm run test:docker
       - run: npm run test:server

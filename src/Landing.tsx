@@ -15,7 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.5";
+const releaseTag = "v0.1.0-beta.6";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -370,12 +370,13 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Vos dossiers en un coup d’œil</h3>
+              <h3>Des dossiers chiffrés au repos</h3>
               <p>
-                Retrouvez les échéances et les travaux récents d’un dossier
-                fictif, puis choisissez les pièces à joindre à une question. Le
-                dépôt public contient les sources de Peritumia. Le code original
-                est sous licence AGPL-3.0-only.
+                La bêta 6 chiffre la base et les sauvegardes. Conservez le kit
+                de secours hors ligne. Si vous utilisez la bêta 5, suivez le
+                guide de migration avant de démarrer cette version. Le dépôt
+                public contient les sources de Peritumia. Le code original est
+                sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
@@ -383,6 +384,13 @@ export default function Landing() {
                   href={`${repositoryUrl}/releases/tag/${releaseTag}`}
                 >
                   Archive et empreinte SHA-256
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a
+                  className="lp-text-link"
+                  href={`${repositoryUrl}/blob/${releaseTag}/docs/security/chiffrement.md`}
+                >
+                  Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a className="lp-text-link" href={repositoryUrl}>

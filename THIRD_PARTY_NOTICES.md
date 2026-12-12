@@ -16,6 +16,10 @@ L’[inventaire des licences npm](third-party/npm-inventory.json) couvre le verr
 
 Certaines archives npm n’ont pas de fichier autonome : variantes natives d’esbuild/canvas/rolldown, brotli, dfa, fontkit, hash.js, isarray et tr46. Le générateur conserve leurs métadonnées d’attribution et la section de licence du README lorsqu’elle existe ; il ne fabrique pas de notice manquante. Voir les réserves de redistribution dans [la revue de publication](docs/legal/open-source-review.md). Les licences embarquées dans les binaires natifs et les dépendances système ne sont pas déduites de la seule métadonnée npm.
 
+## Chiffrement du stockage
+
+Le serveur compile [SQLCipher Community Edition 4.21.0](https://github.com/sqlcipher/sqlcipher/tree/v4.21.0) sous [licence BSD à trois clauses](third-party/licenses/SQLCipher.txt) avec OpenSSL 3. Le script de compilation contrôle l’empreinte des sources. Le module natif utilise le pilote `better-sqlite3`. La bibliothèque `hpke` assure la protection hybride des clés. Les dépendances `expand-template@2.0.3` et `rc@1.2.8` sont utilisées sous leur option MIT.
+
 ## Données juridiques LEGI
 
 La DILA diffuse le corpus LEGI sous Licence Ouverte. L’export inclus dans le dépôt est daté du 13 juillet 2025. [Provenance du corpus et lien vers le producteur](legi/README.md#source-et-réutilisation)

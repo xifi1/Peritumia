@@ -1,0 +1,138 @@
+.security-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 410px), 1fr));
+  column-gap: 22px;
+  align-items: start;
+}
+.security-grid > :only-child {
+  grid-column: 1 / -1;
+}
+.security-panel {
+  display: grid;
+  gap: 18px;
+  overflow-wrap: anywhere;
+}
+.security-panel > *,
+.security-heading > * {
+  min-width: 0;
+}
+.security-panel h2 {
+  margin-bottom: 0;
+}
+.security-heading,
+.security-state {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.security-heading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.security-state {
+  font-size: 15px;
+  font-weight: 500;
+}
+.security-facts {
+  margin: 0;
+}
+.security-facts > div {
+  padding: 12px 0;
+  display: grid;
+  grid-template-columns: minmax(138px, 34%) 1fr;
+  gap: 2px 20px;
+  line-height: 1.55;
+  border-top: 1px solid var(--line);
+}
+.security-facts > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.security-facts dt,
+.security-panel details p,
+.recovery-guide .recovery-note,
+.recovery-print p {
+  color: var(--muted);
+}
+.security-facts dd {
+  margin: 0;
+}
+.security-panel > button {
+  justify-self: start;
+}
+.security-panel button,
+.recovery-guide button {
+  white-space: normal;
+  font-size: 14px;
+}
+.security-panel summary,
+.recovery-guide summary {
+  cursor: pointer;
+  font-weight: 500;
+  line-height: 1.6;
+  padding: 8px 0;
+}
+.security-panel summary:focus-visible,
+.recovery-guide summary:focus-visible {
+  outline: 2px solid #8b7854;
+  outline-offset: 3px;
+}
+.recovery-print summary code {
+  display: inline-block;
+  max-width: 100%;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 13px;
+}
+.rotation-guide {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.rotation-guide p,
+.recovery-print p {
+  margin: 8px 0;
+}
+.recovery-print > code,
+.rotation-guide > code,
+.recovery-guide > code {
+  display: block;
+  background: var(--soft);
+  padding: 12px 15px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.recovery-guide {
+  padding: clamp(16px, 4vw, 29px);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.recovery-guide > * + * {
+  margin-top: 14px;
+}
+.recovery-guide h3 {
+  font-size: 18px;
+  line-height: 1.4;
+}
+.recovery-guide h3 span {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 7px;
+  color: var(--muted);
+}
+.recovery-guide .recovery-note {
+  font-size: 13px;
+}
+.recovery-guide .modal-footer {
+  flex-wrap: wrap;
+}
+@media (max-width: 780px) {
+  .security-facts > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .security-panel button,
+  .recovery-guide button {
+    min-height: 44px;
+  }
+}

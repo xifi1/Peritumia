@@ -1,111 +1,342 @@
-// Runs inside the application image, while the application is stopped.
-import { DatabaseSync } from "node:sqlite";
-import { createDecipheriv } from "node:crypto";
+// Offline operations only. Docker sends secrets over a pipe, never in argv,
+// Compose configuration or logs. Ordinary CLI invocations never print key data.
+import "dotenv/config";
 import {
+  createReadStream,
   createWriteStream,
-  readFileSync,
-  readdirSync,
-  mkdtempSync,
-  rmSync,
-  copyFileSync,
+  existsSync,
+  mkdirSync,
+  renameSync,
+  unlinkSync,
+  writeFileSync,
   chmodSync,
 } from "node:fs";
-import { join } from "node:path";
-import { tmpdir } from "node:os";
-import { execFileSync } from "node:child_process";
-import { pipeline } from "node:stream/promises";
+import { randomUUID } from "node:crypto";
+import { join, resolve, dirname } from "node:path";
+import { homedir } from "node:os";
+import { Readable } from "node:stream";
+import { generateRecovery, validateRecovery } from "../server/hybrid.mjs";
+import { provision, maintain, restore, state } from "../server/maintenance.mjs";
+import {
+  acquireLock,
+  privateRead,
+  privateWrite,
+  outsideData,
+  syncFile,
+  dbName,
+  header,
+  readRing,
+  unsealLocal,
+} from "../server/storage.mjs";
 
-const data = process.env.DATA_DIR || "/data";
-const files = ["peritumia.sqlite", "credentials.key"];
-function verify(dir) {
-  const key = readFileSync(join(dir, "credentials.key"));
-  if (key.length !== 32) throw new Error("Clé de chiffrement invalide.");
-  const db = new DatabaseSync(join(dir, "peritumia.sqlite"), {
-    readOnly: true,
-  });
-  try {
-    if (
-      JSON.stringify(db.prepare("PRAGMA integrity_check").all()) !==
-      '[{"integrity_check":"ok"}]'
-    )
-      throw new Error("La base SQLite est endommagée.");
-    for (const row of db
-      .prepare("SELECT workspace_id,kind,sealed FROM credentials")
-      .all()) {
-      const [iv, tag, content] = row.sealed
-        .split(".")
-        .map((v) => Buffer.from(v, "base64"));
-      const cipher = createDecipheriv("aes-256-gcm", key, iv);
-      cipher.setAAD(Buffer.from(`${row.workspace_id}:${row.kind}`));
-      cipher.setAuthTag(tag);
-      JSON.parse(
-        Buffer.concat([cipher.update(content), cipher.final()]).toString(),
-      );
+process.umask(0o077);
+const data = resolve(process.env.DATA_DIR || ".data");
+const [action, ...args] = process.argv.slice(2);
+const piped = args.includes("--pipe");
+const params = args.filter((a) => !a.startsWith("--"));
+function requireInput(value, message) {
+  if (!value) throw new Error(message);
+}
+async function frames() {
+  const it = process.stdin[Symbol.asyncIterator]();
+  let buffer = Buffer.alloc(0);
+  async function line() {
+    while (!buffer.includes(10)) {
+      const { value, done } = await it.next();
+      requireInput(!done && buffer.length < 32768, "Entrée incomplète.");
+      buffer = Buffer.concat([buffer, value]);
     }
-  } finally {
-    db.close();
+    const n = buffer.indexOf(10);
+    requireInput(n <= 32768, "Entrée trop longue.");
+    const s = buffer.subarray(0, n).toString("ascii");
+    buffer = buffer.subarray(n + 1);
+    const decoded = Buffer.from(s, "base64");
+    requireInput(decoded.toString("base64") === s, "Entrée invalide.");
+    return decoded;
+  }
+  const pass = await line(),
+    kit = await line();
+  async function* rest() {
+    if (buffer.length) yield buffer;
+    for (;;) {
+      const { done, value } = await it.next();
+      if (done) return;
+      yield value;
+    }
+  }
+  return {
+    pass: pass.length ? pass : undefined,
+    kit: kit.length ? kit : undefined,
+    input: Readable.from(rest()),
+  };
+}
+function parseKit(buf) {
+  requireInput(buf, "Fichier de secours requis.");
+  try {
+    return JSON.parse(buf.toString("utf8"));
+  } catch {
+    throw new Error("Format du kit de secours invalide.");
   }
 }
-
-const action = process.argv[2];
-if (action === "backup") {
-  verify(data);
-  // Exactly these two files, never OCR models, logs or an active editor cache.
-  execFileSync("tar", ["-czf", "-", "-C", data, ...files], {
-    stdio: ["ignore", "inherit", "inherit"],
-  });
-} else if (action === "restore") {
-  if (readdirSync(data).length)
-    throw new Error(
-      "Restauration refusée : le volume de données doit être vide.",
+function manualPass() {
+  const path = process.env.PERITUMIA_PASSPHRASE_FILE;
+  if (!path) return;
+  outsideData(data, path);
+  const bytes = privateRead(path);
+  const pass = bytes.at(-1) === 10 ? bytes.subarray(0, -1) : bytes;
+  requireInput(pass.length, "Phrase secrète vide.");
+  return pass;
+}
+async function createKit() {
+  const { recovery } = await generateRecovery();
+  await validateRecovery(recovery);
+  const dir = join(homedir(), ".config", "peritumia", "recovery");
+  const path = resolve(
+    process.env.PERITUMIA_RECOVERY_FILE ||
+      join(dir, randomUUID() + ".recovery.key"),
+  );
+  outsideData(data, path);
+  mkdirSync(dirname(path), { mode: 0o700, recursive: true });
+  outsideData(data, path);
+  privateWrite(path, JSON.stringify(recovery) + "\n");
+  console.error(
+    "Kit de secours créé. Conservez-le hors ligne, séparément des sauvegardes.\n" +
+      path,
+  );
+  return { recovery, path };
+}
+function readKit(path) {
+  requireInput(path, "Précisez le fichier de secours.");
+  outsideData(data, path);
+  return parseKit(privateRead(path));
+}
+async function main() {
+  if (action === "keygen") {
+    requireInput(
+      !process.stdout.isTTY && args.includes("--output-pipe"),
+      "La sortie de clé est réservée au lanceur sécurisé.",
     );
-  const dir = mkdtempSync(join(tmpdir(), "peritumia-restore-"));
+    const { recovery } = await generateRecovery();
+    await validateRecovery(recovery);
+    process.stdout.write(JSON.stringify(recovery) + "\n");
+    return;
+  }
+  if (action === "unlock") {
+    const { pass } = await frames();
+    requireInput(
+      pass && pass.length >= 20 && pass.length <= 1024,
+      "Phrase de 20 à 1024 octets requise.",
+    );
+    const file = "/dev/shm/peritumia-unlock";
+    const tmp = file + "-" + randomUUID();
+    writeFileSync(tmp, pass, { mode: 0o600, flag: "wx" });
+    pass.fill(0);
+    renameSync(tmp, file);
+    return;
+  }
+  const supported = [
+    "init",
+    "migrate",
+    "verify",
+    "state",
+    "unlock-check",
+    "backup",
+    "restore",
+    "check-backup",
+    "rotate-key",
+    "rotate-recovery",
+    "recover",
+    "recovery-check",
+    "change-mode",
+  ];
+  requireInput(
+    supported.includes(action),
+    "Commande attendue : " + supported.join(", "),
+  );
+  requireInput(
+    !(args.includes("--manual") && args.includes("--automatic")),
+    "Les deux modes de démarrage sont incompatibles.",
+  );
+  for (const arg of args) {
+    if (arg.startsWith("--"))
+      requireInput(
+        ["--pipe", "--manual", "--automatic"].includes(arg),
+        "Option de maintenance inconnue.",
+      );
+  }
+  mkdirSync(data, { mode: 0o700, recursive: true });
+  const mode = state(data);
+  if (action === "state") {
+    console.log(mode);
+    return;
+  }
+  if (action === "init" && mode !== "new") {
+    requireInput(
+      mode !== "legacy",
+      "Base en clair. Arrêtez les services et exécutez migrate.",
+    );
+    console.log("Base existante conservée.");
+    return;
+  }
+  if (action === "unlock-check") {
+    const file = join(data, dbName);
+    const pass = (await frames()).pass;
+    try {
+      unsealLocal(file, readRing(file), pass).fill(0);
+    } finally {
+      pass?.fill(0);
+    }
+    return;
+  }
+  const lock = acquireLock(data);
+  let password;
   try {
-    const archive = join(dir, "backup.tar.gz");
-    await pipeline(process.stdin, createWriteStream(archive, { mode: 0o600 }));
-    const names = execFileSync("tar", ["-tzf", archive], {
-      encoding: "utf8",
-      maxBuffer: 4096,
-    })
-      .trim()
-      .split("\n");
-    const entries = execFileSync("tar", ["-tvzf", archive], {
-      encoding: "utf8",
-      maxBuffer: 4096,
-    })
-      .trim()
-      .split("\n");
+    const values = piped ? await frames() : {};
+    password = piped ? values.pass : manualPass();
     if (
-      names.length !== 2 ||
-      new Set(names).size !== 2 ||
-      names.some((n) => !files.includes(n)) ||
-      entries.some((e) => !e.startsWith("-"))
+      args.includes("--manual") ||
+      (mode === "manual" &&
+        [
+          "verify",
+          "rotate-key",
+          "rotate-recovery",
+          "backup",
+          "change-mode",
+        ].includes(action))
+    ) {
+      requireInput(
+        password?.length >= 20,
+        "Phrase secrète obligatoire, au moins 20 octets.",
+      );
+    }
+    const fromKit = (index) =>
+      piped ? parseKit(values.kit) : readKit(params[index]);
+    if (["init", "migrate", "rotate-recovery"].includes(action)) {
+      requireInput(
+        action !== "migrate" || mode === "legacy",
+        "Aucune base en clair à migrer.",
+      );
+      const file = join(data, dbName);
+      const identity = () => (existsSync(file) ? header(file) : undefined);
+      const before = identity();
+      const generated = piped ? null : await createKit();
+      const kit = piped ? fromKit(0) : generated.recovery;
+      try {
+        const info =
+          action === "rotate-recovery"
+            ? await maintain(data, action, { password, recovery: kit })
+            : await provision(
+                data,
+                kit,
+                args.includes("--automatic") ? undefined : password,
+                {
+                  migrate: action === "migrate",
+                },
+              );
+        console.log(
+          "Base chiffrée et vérifiée. Empreinte du kit " + info.recipient.id,
+        );
+      } catch (error) {
+        if (
+          generated &&
+          before === identity() &&
+          privateRead(generated.path).toString() === JSON.stringify(kit) + "\n"
+        )
+          unlinkSync(generated.path);
+        throw error;
+      }
+      return;
+    }
+    if (action === "backup") {
+      if (piped) {
+        requireInput(!process.stdout.isTTY, "Sortie vers un fichier requise.");
+        await maintain(data, action, { password, output: process.stdout });
+        return;
+      }
+      requireInput(params[0], "Indiquez un dossier de sauvegarde neuf.");
+      const destination = resolve(params[0]);
+      outsideData(data, destination);
+      mkdirSync(destination, { mode: 0o700 });
+      const name = join(destination, "data.ptbackup"),
+        partial = name + ".partial";
+      try {
+        await maintain(data, action, {
+          password,
+          output: () =>
+            createWriteStream(partial, { flags: "wx", mode: 0o600 }),
+        });
+        syncFile(partial);
+        renameSync(partial, name);
+        syncFile(destination);
+      } finally {
+        if (existsSync(partial)) unlinkSync(partial);
+      }
+      console.log("Sauvegarde chiffrée terminée.");
+      return;
+    }
+    if (action === "restore" || action === "check-backup") {
+      requireInput(piped || params[0], "Indiquez le dossier de sauvegarde.");
+      const kit = fromKit(1);
+      const input = piped
+        ? values.input
+        : () => createReadStream(join(params[0], "data.ptbackup"));
+      const result = await restore(
+        data,
+        kit,
+        args.includes("--automatic") ? undefined : password,
+        input,
+        {
+          allowAutomatic: args.includes("--automatic"),
+          checkOnly: action === "check-backup",
+        },
+      );
+      console.log(
+        (action === "restore"
+          ? "Restauration terminée. "
+          : "Archive vérifiée. ") +
+          "Sauvegarde du " +
+          result.createdAt +
+          " · " +
+          result.recipientId,
+      );
+      return;
+    }
+    if (
+      action === "recover" &&
+      mode === "manual" &&
+      !password &&
+      !args.includes("--automatic")
     )
       throw new Error(
-        "Archive invalide : seuls la base et son fichier de clé sont acceptés.",
+        "Indiquez une nouvelle phrase secrète ou choisissez explicitement --automatic.",
       );
-    execFileSync("tar", [
-      "-xzf",
-      archive,
-      "-C",
-      dir,
-      "--no-same-owner",
-      "--no-same-permissions",
-    ]);
-    verify(dir);
-    for (const file of files) {
-      copyFileSync(join(dir, file), join(data, file));
-      chmodSync(join(data, file), 0o600);
-    }
+    const recovery = ["recover", "recovery-check"].includes(action)
+      ? fromKit(0)
+      : undefined;
+    if (action === "change-mode")
+      requireInput(
+        args.includes("--manual") !== args.includes("--automatic"),
+        "Choisissez --manual ou --automatic.",
+      );
+    const info = await maintain(data, action, {
+      password,
+      recovery,
+      newPassword: args.includes("--automatic") ? undefined : password,
+    });
     console.log(
-      "Base restaurée ; intégrité SQLite et déchiffrement des accès vérifiés.",
+      "Contrôle réussi. Mode " + info.mode + " · " + info.recipient.id,
     );
   } finally {
-    rmSync(dir, { recursive: true, force: true });
+    password?.fill(0);
+    lock.close();
   }
-} else if (action === "verify") {
-  verify(data);
-  console.log("Intégrité SQLite et clé vérifiées.");
-} else {
-  throw new Error("Action attendue : backup, restore ou verify.");
 }
+main().catch((error) => {
+  // Do not log serialized keys, native driver errors with SQL text or input bytes.
+  console.error(
+    error instanceof SyntaxError
+      ? "Format de données invalide."
+      : error.message,
+  );
+  process.exitCode = 1;
+});

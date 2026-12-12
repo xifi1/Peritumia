@@ -19,21 +19,121 @@ server_mode() { [ -f "$ENV_FILE" ] && [ "$(value DEPLOYMENT_MODE)" = server ]; }
 dc() {
   config="$ROOT/compose.yaml"
   if server_mode; then config="$ROOT/compose.server.yaml"; fi
-  compose --env-file "$ENV_FILE" -f "$config" "$@"
+  if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then
+    case "$PERITUMIA_MASTER_FILE" in /*) ;; *) die "Utilisez un chemin absolu pour la clé externe." ;; esac
+    compose --env-file "$ENV_FILE" -f "$config" -f "$ROOT/compose.secret.yaml" "$@"
+  else
+    compose --env-file "$ENV_FILE" -f "$config" "$@"
+  fi
 }
 value() { sed -n "s/^$1=//p" "$ENV_FILE"; }
+# The operator's recovery key lives outside Compose and outside the app volume.
+# A privileged maintenance command receives two base64 lines (passphrase, kit)
+# followed by the encrypted archive, if any. None of these appear in arguments.
+unset PASS repeat
+MODE=""
+PASS=""
+SAVED_STTY=""
+KIT=""
+maintenance() { dc run --rm --no-deps -T app node scripts/data-maintenance.mjs "$@"; }
+require_stopped() {
+  [ -z "$(dc ps --status running --services)" ] || die "Arrêtez les services de cette installation avec stop."
+}
+private_file() {
+  [ -f "$1" ] && [ -r "$1" ] && [ ! -L "$1" ] && [ -s "$1" ] ||
+    die "Le fichier secret doit être un fichier normal, non vide et lisible."
+  # GNU and BSD stat expose the numeric mode and hard-link count.
+  permissions=$(stat -c '%a:%h' "$1" 2>/dev/null || stat -f '%Lp:%l' "$1") ||
+    die "Permissions du fichier secret inaccessibles."
+  case "$permissions" in
+    400:1|600:1) ;;
+    *) die "Le fichier secret doit être privé (permissions 0600 ou 0400)." ;;
+  esac
+}
+ask_pass() {
+  if [ -n "${PERITUMIA_PASSPHRASE_FILE:-}" ]; then
+    private_file "$PERITUMIA_PASSPHRASE_FILE"
+    [ "$(wc -c < "$PERITUMIA_PASSPHRASE_FILE")" -le 1025 ] || die "Phrase secrète trop longue."
+    PASS=$(cat < "$PERITUMIA_PASSPHRASE_FILE")
+    [ "$(printf '%s' "$PASS" | wc -l)" -eq 0 ] || die "Indiquez une seule ligne de texte."
+  else
+    printf '%s' "Phrase secrète de démarrage (20 octets minimum) : " >/dev/tty
+    SAVED_STTY=$(stty -g </dev/tty)
+    stty -echo </dev/tty
+    IFS= read -r PASS </dev/tty
+    if [ "${1:-}" = confirm ]; then
+      printf '\n%s' "Confirmez la phrase : " >/dev/tty
+      IFS= read -r repeat </dev/tty
+      [ "$PASS" = "$repeat" ] || die "Les deux saisies diffèrent."
+      unset repeat
+    fi
+    stty "$SAVED_STTY" </dev/tty
+    SAVED_STTY=""
+    printf '\n' >/dev/tty
+  fi
+  size=$(printf '%s' "$PASS" | wc -c)
+  [ "$size" -ge 20 ] && [ "$size" -le 1024 ] || die "Phrase secrète de 20 à 1024 octets requise."
+}
+choose_mode() {
+  case "$1" in
+    --manual) MODE=manual; ask_pass confirm ;;
+    ''|--automatic) MODE=automatic ;;
+    *) die "Précisez --manual ou --automatic." ;;
+  esac
+}
+fresh_kit() {
+  project=$(value COMPOSE_PROJECT_NAME)
+  project=${project:-peritumia}
+  case "$project" in ''|*[!a-z0-9_-]*) die "Nom de projet invalide." ;; esac
+  KIT=${PERITUMIA_RECOVERY_FILE:-"${XDG_CONFIG_HOME:-$HOME/.config}/peritumia/recovery/$project-$(date +%Y%m%d-%H%M%S).recovery.key"}
+  mkdir -p "$(dirname "$KIT")"
+  # Run without network, mounts, or a Docker log file. Never show the key.
+  (set -C; docker run --rm --network none --log-driver none --read-only "${project}-app:local" node scripts/data-maintenance.mjs keygen --output-pipe > "$KIT") ||
+    die "Création du kit impossible. Choisissez un nouveau chemin PERITUMIA_RECOVERY_FILE."
+  [ -s "$KIT" ] || die "Kit de secours vide."
+  printf '%s\n' "Kit créé dans $KIT" "Placez-le dans un coffre hors ligne distinct des sauvegardes." >&2
+}
+send_input() {
+  printf '%s' "$PASS" | base64 | tr -d '\n'
+  printf '\n'
+  if [ -n "$1" ]; then base64 < "$1" | tr -d '\n'; fi
+  printf '\n'
+  if [ -n "$2" ]; then cat "$2"; fi
+}
+transfer() {
+  if [ -n "$2" ]; then private_file "$2"; fi
+  if [ -n "$3" ]; then [ -s "$3" ] && [ -f "$3" ] || die "Archive chiffrée absente."; fi
+  if [ -n "$4" ]; then
+    send_input "$2" "$3" | maintenance "$1" --pipe "--$4"
+  else
+    send_input "$2" "$3" | maintenance "$1" --pipe
+  fi
+}
+unlock(){
+  send_input "" "" | dc exec -T app node scripts/data-maintenance.mjs unlock
+}
 ready() {
+  if [ "$MODE" = manual ]; then
+    dc up -d app
+    unlock
+  fi
   dc up -d --wait --wait-timeout 600 app editor
   if server_mode; then dc up -d proxy; fi
 }
 usage() {
-  printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up|stop|status|logs|backup [dossier]|restore dossier" \
-    "init : crée la configuration privée sans démarrer les services" \
-    "up : construit l’application et attend les deux services" \
-    "backup : ferme les services, sauvegarde puis rétablit leur état" \
-    "restore : restaure dans un volume neuf, sans écraser de données"
+  printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up [--manual]|stop|status|logs" \
+    "migrate [--manual] : conversion hors ligne d’une base en clair" \
+    "backup [dossier] : sauvegarde chiffrée et authentifiée" \
+    "restore dossier kit [--manual|--automatic] : restauration sur volume vide" \
+    "check-backup dossier kit : contrôle sans publication" \
+    "verify | recovery-check kit | recover kit [--manual|--automatic]" \
+    "rotate-key | rotate-recovery | change-mode --manual|--automatic"
 }
 ACTION=${1:-help}
+case "$ACTION" in
+  up|backup|verify|migrate|recover|rotate-*|restore|change-mode)
+    if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then private_file "$PERITUMIA_MASTER_FILE"; fi ;;
+esac
 case "$ACTION" in help|--help|-h) usage; exit 0 ;; esac
 # Inspection must remain available while another command waits for startup.
 case "$ACTION" in
@@ -50,11 +150,14 @@ finish() {
   code=$?
   trap - EXIT HUP INT TERM
   if [ -n "$RESTART" ]; then
-    # Only restart services that were running before the backup.
-    # Service names from Compose are intentionally split.
+    if [ "$MODE" = manual ]; then
+      dc start app >&2 && unlock || code=1
+    fi
+    # The names below are the service names returned by Compose.
     # shellcheck disable=SC2086
     dc start $RESTART >&2 || code=1
   fi
+  if [ -n "$SAVED_STTY" ]; then stty "$SAVED_STTY" </dev/tty; fi
   rmdir "$LOCK"
   exit "$code"
 }
@@ -108,6 +211,24 @@ case "$ACTION" in
     fi
     dc build app
     if server_mode; then dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts; fi
+    MODE=$(maintenance state)
+    case "$MODE" in
+      legacy) die "Base en clair. Arrêtez les services, sauvegardez les données, puis lancez migrate." ;;
+      new)
+        choose_mode "${2:-}"
+        fresh_kit
+        transfer init "$KIT" "" "$MODE"
+        ;;
+      manual)
+        ask_pass
+        require_stopped
+        transfer verify "" "" "$MODE"
+        ;;
+      automatic)
+        [ "${2:-}" != --manual ] || die "Base existante. Utilisez change-mode --manual après arrêt."
+        ;;
+      *) die "État de chiffrement inconnu." ;;
+    esac
     ready
     if server_mode; then
       printf '\nPeritumia : https://%s/app (vérifiez la délivrance des certificats).\n' "$(value APP_DOMAIN)"
@@ -119,32 +240,54 @@ case "$ACTION" in
   backup)
     target=${2:-"$ROOT/backups/$(date +%Y%m%d-%H%M%S)"}
     [ ! -e "$target" ] || die "Le dossier de sauvegarde existe déjà."
+    MODE=$(maintenance state)
+    case "$MODE" in
+      manual) ask_pass; transfer unlock-check "" "" manual ;;
+      automatic) ;;
+      *) die "Migrez ou initialisez la base avant une sauvegarde chiffrée." ;;
+    esac
     RESTART=$(dc ps --status running --services)
     if server_mode; then dc stop -t 15 proxy; fi
     dc stop -t 60 editor
     dc stop -t 30 app
-    mkdir -p "$target"
-    dc run --rm --no-deps -T app node scripts/data-maintenance.mjs backup > "$target/data.tar.gz.partial"
-    mv "$target/data.tar.gz.partial" "$target/data.tar.gz"
-    cp "$ENV_FILE" "$target/compose.env"
-    dc run --rm --no-deps -T app sha256sum < "$target/data.tar.gz" > "$target/data.sha256"
-    git rev-parse HEAD > "$target/revision.txt" 2>/dev/null || printf 'unknown\n' > "$target/revision.txt"
-    printf '%s\n' "Sauvegarde terminée : $target" "Ce dossier contient la base et des secrets. Conservez-le dans un stockage chiffré."
+    mkdir -p "$(dirname "$target")"
+    mkdir "$target"
+    transfer backup "" "" "$MODE" > "$target/data.ptbackup.partial"
+    [ -s "$target/data.ptbackup.partial" ] || die "Échec de la sauvegarde."
+    mv "$target/data.ptbackup.partial" "$target/data.ptbackup"
+    printf '%s\n' "Sauvegarde chiffrée terminée dans $target. Le kit de secours reste indispensable."
     ;;
-  restore)
-    source=${2:-}
-    [ -n "$source" ] && [ -f "$source/data.tar.gz" ] && [ -f "$source/compose.env" ] && [ -f "$source/data.sha256" ] || die "Dossier de sauvegarde incomplet."
-    [ -z "$(dc ps --status running --services)" ] || die "Arrêtez cette installation avant de restaurer."
+  restore|check-backup)
+    [ -n "${2:-}" ] && [ -n "${3:-}" ] || die "Indiquez le dossier de sauvegarde et le fichier de secours."
+    require_stopped
     dc build app
-    checksum=$(dc run --rm --no-deps -T app sha256sum < "$source/data.tar.gz")
-    [ "$checksum" = "$(cat "$source/data.sha256")" ] || die "L’empreinte de la sauvegarde ne correspond pas."
-    secret=$(sed -n 's/^EURO_OFFICE_JWT_SECRET=//p' "$source/compose.env")
-    case "$secret" in ''|*[!a-f0-9]*) die "Secret de sauvegarde invalide." ;; esac
-    [ "${#secret}" -eq 64 ] || die "Secret de sauvegarde invalide."
-    dc run --rm --no-deps -T app node scripts/data-maintenance.mjs restore < "$source/data.tar.gz"
-    sed "s/^EURO_OFFICE_JWT_SECRET=.*/EURO_OFFICE_JWT_SECRET=$secret/" "$ENV_FILE" > "$ENV_FILE.tmp"
-    mv "$ENV_FILE.tmp" "$ENV_FILE"
-    printf '%s\n' "Configuration restaurée, ports et nom de projet conservés. Lancez ./scripts/peritumia.sh up."
+    if [ -n "${4:-}" ]; then choose_mode "$4"; fi
+    transfer "$ACTION" "$3" "$2/data.ptbackup" "$MODE"
+    ;;
+  migrate|rotate-key|rotate-recovery|change-mode|recover|recovery-check|verify)
+    require_stopped
+    dc build app
+    MODE=$(maintenance state)
+    case "$ACTION" in
+      migrate)
+        [ "$MODE" = legacy ] || die "Aucune base en clair à migrer."
+        choose_mode "${2:-}"
+        fresh_kit ;;
+      recover|recovery-check)
+        KIT=${2:?Indiquez le kit de secours}
+        if [ "$ACTION" = recover ] && [ "$MODE" = manual ] && [ -z "${3:-}" ]; then ask_pass confirm
+        else choose_mode "${3:-}"; fi ;;
+      change-mode)
+        case "${2:-}" in
+          --manual) [ "$MODE" = automatic ] || die "Le mode automatique est requis."; choose_mode --manual ;;
+          --automatic) [ "$MODE" = manual ] || die "Le mode manuel est requis."; ask_pass; MODE=automatic ;;
+          *) die "Indiquez --manual ou --automatic." ;;
+        esac ;;
+      *)
+        if [ "$MODE" = manual ]; then ask_pass; fi
+        if [ "$ACTION" = rotate-recovery ]; then fresh_kit; fi ;;
+    esac
+    transfer "$ACTION" "$KIT" "" "$MODE"
     ;;
   *) usage; exit 1 ;;
 esac

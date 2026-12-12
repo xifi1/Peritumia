@@ -68,7 +68,7 @@ jobs:
         if: steps.current.outputs.deploy == 'true'
         run: |
           test ! -e legi
-          npm ci
+          npm ci --ignore-scripts
           npm run licenses:check
           npm install --global "vercel@$VERCEL_CLI_VERSION"
           npx playwright install --with-deps chromium

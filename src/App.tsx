@@ -140,6 +140,7 @@ import {
 import { markdownHtml } from "./markdown";
 const MatterCompanies = lazy(() => import("./MatterCompanies"));
 const InpiSettings = lazy(() => import("./InpiSettings"));
+const SecuritySettings = lazy(() => import("./SecuritySettings"));
 const LitigationTools = lazy(() => import("./LitigationTools"));
 const JudilibreSearch = lazy(() => import("./JudilibreSearch"));
 const JudilibreSettings = lazy(() => import("./JudilibreSettings"));
@@ -3471,6 +3472,9 @@ export default function App({
                 { id: "judilibre", name: "Judilibre", icon: Scales },
                 { id: "inpi", name: "INPI", icon: Buildings },
                 { id: "team", name: "Compte & équipe", icon: Users },
+                ...(canManage
+                  ? [{ id: "security", name: "Sécurité", icon: LockSimple }]
+                  : []),
               ].map((t) => (
                 <button
                   key={t.id}
@@ -3484,6 +3488,11 @@ export default function App({
               ))}
             </div>
             {settingsTab === "ai" && aiSettings}
+            {settingsTab === "security" && canManage && (
+              <Suspense fallback={<Busy text="Ouverture de la sécurité…" />}>
+                <SecuritySettings server={status?.localOnly === false} />
+              </Suspense>
+            )}
             {settingsTab === "inpi" && (
               <Suspense fallback={<Busy text="Ouverture des réglages INPI…" />}>
                 <InpiSettings canManage={canManage} />

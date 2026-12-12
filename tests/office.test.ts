@@ -1,4 +1,4 @@
-import { DatabaseSync } from "node:sqlite";
+import { testDatabase } from "./store-db";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
@@ -355,7 +355,7 @@ test(
         "Restoration preserves current matter association",
       );
       await request(`/drafts/${draft.id}`, undefined, "DELETE");
-      const audit = new DatabaseSync(join(dir, "peritumia.sqlite"), {
+      const audit = testDatabase(join(dir, "peritumia.sqlite"), {
         readOnly: true,
       });
       assert.equal(

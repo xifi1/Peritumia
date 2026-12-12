@@ -6,7 +6,8 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { DatabaseSync } from "node:sqlite";
+import type { DatabaseSync } from "node:sqlite";
+import { testDatabase } from "./store-db";
 import { smtpFixture } from "./helpers/smtp";
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 test(
@@ -148,7 +149,7 @@ test(
       assert(created.data.verificationRequired);
       assert(!created.cookie);
       const verify = await mail(1, "verify");
-      database = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      database = testDatabase(join(dir, "peritumia.sqlite"));
       assert(
         !readFileSync(join(dir, "peritumia.sqlite")).includes(
           Buffer.from(verify),
@@ -355,7 +356,7 @@ test(
 test("La migration retire les preuves de provenance inconnue et préserve ensuite celles de la messagerie", () => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-email-proof-"));
   const file = join(dir, "peritumia.sqlite");
-  let database = new DatabaseSync(file);
+  let database = testDatabase(file);
   const migrate = () =>
     execFileSync(
       process.execPath,
@@ -383,7 +384,7 @@ test("La migration retire les preuves de provenance inconnue et préserve ensuit
       INSERT INTO invitations VALUES('ancienne','cabinet','ancienne@example.test','editor','empreinte',0);`);
     database.close();
     migrate();
-    database = new DatabaseSync(file);
+    database = testDatabase(file);
     assert.equal(
       database.prepare("SELECT email_verified_at FROM users").get()
         ?.email_verified_at,
@@ -400,7 +401,7 @@ test("La migration retire les preuves de provenance inconnue et préserve ensuit
       .run();
     database.close();
     migrate();
-    database = new DatabaseSync(file);
+    database = testDatabase(file);
     assert.equal(
       database.prepare("SELECT email_verified_at FROM users").get()
         ?.email_verified_at,

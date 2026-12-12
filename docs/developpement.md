@@ -8,17 +8,31 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Installez Node.js 24 ou supérieur pour disposer de SQLite natif, ainsi que Docker et Docker Compose.
+Ces instructions s’appliquent à la **bêta 6**. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+
+Utilisez une version à jour de Node.js 24 (24.19 ou plus récente) ou 26 (26.7 ou plus récente). Les essais initiaux ont porté sur Node 24.19.0 et 26.7.0. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
+
+- Sur Debian ou Ubuntu, installez `build-essential`, `libssl-dev`, `tcl`, `curl` et `ca-certificates`.
+- Sur macOS, installez les outils de développement Xcode, Tcl et OpenSSL 3. Le script reconnaît les emplacements habituels de Homebrew pour `openssl@3`.
+- Si nécessaire, indiquez le dossier contenant `node.h` dans `NODE_HEADERS` et le préfixe d’OpenSSL 3 dans `OPENSSL_PREFIX`.
+
+Pour une installation neuve avec des données fictives, lancez les commandes suivantes.
 
 ```sh
-npm ci
+npm ci --ignore-scripts
+npm run db:build
+npm run db -- init
 npm run office:setup
 npm run dev
 ```
 
-Ouvrir **http://127.0.0.1:5173/app**. L’API de développement écoute sur `127.0.0.1:3001`. Ce mode utilise `.data/` et l’ancien Compose Euro-Office séparé ; ses données ne sont pas importées automatiquement dans la nouvelle installation Docker.
+Ouvrez **http://127.0.0.1:5173/app**. L’API de développement écoute sur `127.0.0.1:3001`. Les données de `.data/` restent séparées des volumes de l’installation Docker complète. Mettez le kit privé de secours à l’abri hors de la machine, séparément des sauvegardes.
 
-Pour exécuter la version compilée hors Docker : `npm run build`, puis `npm start` et ouvrir `http://127.0.0.1:3001`.
+L’option `--ignore-scripts` évite notamment de télécharger le pilote précompilé pour SQLite ordinaire. `npm run db:build` vérifie l’empreinte des sources de SQLCipher Community, compile le module natif pour la version active de Node et contrôle le moteur obtenu. Pour fournir l’archive source depuis un cache, utilisez `PERITUMIA_SQLCIPHER_ARCHIVE`. Le contrôle d’empreinte reste actif.
+
+Les commandes `npm run db`, `npm run dev`, `npm start` et `npm test` préparent le module si nécessaire. Au premier lancement, `npm run dev` demande aussi l’initialisation. Une ancienne base en clair nécessite une migration explicite.
+
+Pour exécuter la version compilée hors Docker sur une base déjà initialisée, lancez `npm run build`, puis `npm start` et ouvrez `http://127.0.0.1:3001`.
 
 ## Structure
 
@@ -27,7 +41,8 @@ Pour exécuter la version compilée hors Docker : `npm run build`, puis `npm sta
 - `ROADMAP.md` : avancement et prochaines étapes.
 - `compose.yaml`, `Dockerfile`, `scripts/peritumia.sh` : installation complète et maintenance.
 - `docs/installation.md` : installation, mise à jour, sauvegarde et restauration.
-- `server/` : Express, SQLite, extraction/OCR, MCP, adaptateurs IA.
+- `server/` contient Express, l’extraction et l’OCR, MCP et les adaptateurs IA. `server/database.mjs` ouvre la base SQLCipher. `server/storage.mjs` gère les clés et `server/hybrid.mjs` leur protection hybride ainsi que le chiffrement des archives. L’index public LEGI continue d’utiliser `node:sqlite`.
+- `scripts/data-maintenance.mjs` assure la maintenance hors ligne. Les licences du moteur et du pilote sont recensées dans les [notices tierces](../THIRD_PARTY_NOTICES.md).
 - `tests/` : vérifications fonctionnelles et tests navigateur.
 - `.data/` : données privées locales, jamais à versionner.
 
@@ -56,7 +71,9 @@ Les tests des parcours métier couvrent les fiches invalides, le choix et l’or
 
 Les tests unitaires incluent un vrai PDF numérique et un vrai PDF scanné traité par OCR, la sélection partielle de contexte et les formats d’appels d’outils des cinq connexions IA (réponses simulées, sans consommation API).
 
-Un test d’intégration démarre une API isolée et vérifie le cycle complet de conversation, la conservation normale, l’absence de conservation temporaire et l’absence de clé en clair sur disque. Le fournisseur y est explicitement simulé. Les tests navigateur vérifient les dossiers, imports, la saisie dans le véritable serveur Euro-Office, l’assistance sur le document et une sélection, l’insertion d’une réponse simulée, les téléchargements DOCX/PDF, la persistance après rechargement, la reprise après navigation, le mobile et les protections d’origine. Euro-Office doit être démarré pour ces tests. Ils utilisent une base temporaire et leurs propres comptes, sans modifier les données de votre installation.
+Un test d’intégration démarre une API isolée et vérifie le cycle complet de conversation, la conservation normale, l’absence de conservation temporaire et l’absence de la clé API du fournisseur simulé en clair sur disque. Le fournisseur y est explicitement simulé. Les tests navigateur vérifient les dossiers, imports, la saisie dans le véritable serveur Euro-Office, l’assistance sur le document et une sélection, l’insertion d’une réponse simulée, les téléchargements DOCX/PDF, la persistance après rechargement, la reprise après navigation, le mobile et les protections d’origine. Euro-Office doit être démarré pour ces tests. Ils utilisent une base temporaire et leurs propres comptes, sans modifier les données de votre installation.
+
+Pour le tableau de sécurité, lancez `npx playwright test tests/e2e/security.spec.ts` après compilation du module natif. Le serveur de test utilise une base SQLCipher temporaire et une clé jetable dans ce même répertoire. L’onglet affiche le mode test sans kit de secours. Les tests vérifient aussi les refus d’accès et le guide de récupération, à partir de métadonnées fictives. Ce mode est réservé à des données synthétiques.
 
 Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé : isolation de deux comptes, import, remplacement, recherche et appels IA, suppression, annulation, erreurs et absence de reprise de la configuration globale. Aucun token réel n’est utilisé par ces tests. La génération IA réelle reste à tester avec les clés de l’utilisateur. Playwright utilise Chrome sur macOS ; définir `PLAYWRIGHT_CHROME` ou installer Chromium et adapter la configuration sur un autre système.
 

@@ -9,10 +9,16 @@ dist-site/
 !.env.docker.example
 !.env.server.example
 backups/
+*.ptbackup
+*.ptbackup.partial
+*.key
+keyring-*.json.recovery
+keyring-*.json
+*.sqlite
+*.sqlite-*
 .env.docker.lock/
 .env.server.lock/
 .data/
-legacy-claim*.key
 .codex/config.toml
 test-results/
 playwright-report/

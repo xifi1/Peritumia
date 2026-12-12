@@ -2,7 +2,7 @@
 
 Contact privé : **admin@peritumia.fr**, objet « Peritumia — sécurité ».
 
-N’ouvrez pas d’issue publique pour une faille, un contournement d’accès ou un secret exposé. N’envoyez pas le secret lui-même, de base de données, de sauvegarde ou de pièce client. Indiquez plutôt :
+N’ouvrez pas d’issue publique pour une faille, un contournement d’accès ou un secret exposé. Ne transmettez jamais de clé, de kit de secours, de phrase secrète, de base de données, de sauvegarde ou de pièce client. Votre message peut inclure les éléments suivants.
 
 - le commit ou la version concernée et le mode d’installation ;
 - les étapes de reproduction avec des données fictives ;
@@ -25,10 +25,21 @@ Les essais doivent viser votre propre installation isolée et des données ficti
 3. Coordonnez en privé le nettoyage de l’historique, des branches, artefacts et éventuels caches/forks. Une réécriture ne rend pas un credential à nouveau sûr.
 4. Relancez les contrôles de secrets et documentez uniquement les références non sensibles de l’incident.
 
+Si un kit de secours a été exposé, traitez toutes les sauvegardes associées comme potentiellement compromises. Dans la bêta 6, la rotation de la clé de la base (`rotate-key`) conserve le même destinataire de secours. Suivez le [guide de chiffrement](docs/security/chiffrement.md) pour remplacer le kit (`rotate-recovery`) depuis un hôte de confiance, puis créez et vérifiez une nouvelle sauvegarde. Les anciennes archives restent accessibles avec l’ancien kit. Renouvelez aussi les identifiants des services externes qui ont pu être exposés.
+
 ## Limites de l’installation actuelle
 
 Le Compose local reste lié à la boucle locale. Le [profil serveur de cabinet](docs/serveur-cabinet.md) ajoute un proxy HTTPS, des cookies Secure, des inscriptions sur invitation, une vérification d’adresse et une récupération par e-mail. Il suppose que seul Caddy expose le service et remplace les en-têtes proxy ; ne publiez pas directement le port Express. Le MFA, le SSO, la supervision et un audit externe restent à organiser selon l’exploitation. SQLite n’a pas de RLS native ici ; les [contrôles d’accès](docs/security/access-control.md) sont appliqués par le serveur.
 
-Les clés IA/Openlegi sont chiffrées, mais la clé de chiffrement est sur l’hôte. Les documents et les sauvegardes ne sont pas chiffrés par l’application. Euro-Office possède ses propres caches et journaux. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
+La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes avec une clé présente sur l’hôte. Le contenu des dossiers et les sauvegardes restent en clair. Avant toute migration, protégez ces copies et conservez la clé historique avec la base.
+
+Dans la **bêta 6**, ces protections concernent les installations initialisées ou migrées au nouveau format.
+
+- SQLCipher chiffre la base au repos. Les identifiants des services externes restent chiffrés en AES-256-GCM avec une clé stockée dans la base.
+- Le déverrouillage automatique utilise une clé distincte hors du répertoire des données. Docker utilise par défaut le volume `unlock` et accepte aussi un [fichier privé externe](docs/installation.md#clé-de-démarrage-externe). Une copie des deux volumes peut suffire à ouvrir la base. En mode manuel, le serveur dérive la clé de déverrouillage d’une phrase secrète avec scrypt.
+- Une enveloppe hybride ML-KEM-1024 et P-384 permet de récupérer la clé de la base. Conservez le kit privé hors du serveur, à l’écart des archives.
+- Les sauvegardes chiffrées et authentifiées contiennent la base et son enveloppe de récupération. Protégez séparément les paramètres de l’installation et les secrets SMTP. Vérifiez la provenance et la date avant restauration. Une ancienne archive valide peut être présentée comme récente.
+
+La compromission d’un hôte actif peut exposer les données et les clés. Chiffrez aussi les disques hébergeant les caches et journaux d’Euro-Office. Protégez les exports et les instantanés. L’index public LEGI reste en clair. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
 
 Les scans de dépendances et de secrets complètent les tests ; leur réussite ne certifie pas l’absence de vulnérabilité. Les logs et rapports de scan susceptibles de révéler des identifiants doivent rester privés et expurgés.

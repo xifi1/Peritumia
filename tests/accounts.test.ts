@@ -15,7 +15,7 @@ import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 import { createServer } from "node:http";
 import { Document, Packer, Paragraph } from "docx";
-import { DatabaseSync } from "node:sqlite";
+import { testDatabase } from "./store-db";
 import { mockCustomAI } from "./helpers/mock-custom-ai";
 import { mockOpenlegi } from "./helpers/mock-openlegi";
 const delay = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -58,7 +58,7 @@ test(
     );
     // Existing pilot data must migrate to the first user's personal space, not their cabinet.
     const legacyId = randomUUID();
-    const seed = new DatabaseSync(join(dir, "peritumia.sqlite"));
+    const seed = testDatabase(join(dir, "peritumia.sqlite"));
     seed.exec(
       "CREATE TABLE records(kind TEXT NOT NULL,id TEXT PRIMARY KEY,data TEXT NOT NULL)",
     );
@@ -212,7 +212,7 @@ test(
           403,
         );
       }
-      const audit = new DatabaseSync(join(dir, "peritumia.sqlite"), {
+      const audit = testDatabase(join(dir, "peritumia.sqlite"), {
         readOnly: true,
       });
       assert.equal(
@@ -283,7 +283,14 @@ test(
         400,
       );
       assert.equal((await state(a)).drafts.length, 0);
-      assert.ok(readdirSync(dir).some((n) => n.startsWith("before-accounts-")));
+      const pilotCopy = readdirSync(dir).find((n) =>
+        n.startsWith("before-accounts-"),
+      );
+      assert.ok(pilotCopy);
+      const encryptedCopy = readFileSync(join(dir, pilotCopy));
+      assert.ok(encryptedCopy.length > 0);
+      assert.equal(encryptedCopy.includes("SQLite format 3"), false);
+      assert.equal(encryptedCopy.includes("Legacy confidential"), false);
       await switchTo(a, personal);
       assert.deepEqual((await request(a, "/account/onboarding")).data, {
         step: 0,
@@ -402,7 +409,7 @@ test(
         email: "expired@example.test",
         role: "editor",
       });
-      const direct = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      const direct = testDatabase(join(dir, "peritumia.sqlite"));
       direct
         .prepare("UPDATE invitations SET expires=0 WHERE id=?")
         .run(inv.data.id);
@@ -790,7 +797,7 @@ test(
       };
       const negotiationPath = `/drafts/${historical.id}/negotiations`;
       assert.equal((await request(a, negotiationPath, point)).status, 200);
-      const legacyDatabase = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      const legacyDatabase = testDatabase(join(dir, "peritumia.sqlite"));
       legacyDatabase
         .prepare(
           "UPDATE records SET data=json_set(data,'$.matterId',?) WHERE id=?",
@@ -1448,7 +1455,7 @@ test(
         401,
       );
       writeFileSync(clockPath, "0");
-      const sql = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      const sql = testDatabase(join(dir, "peritumia.sqlite"));
       const user = sql.prepare("SELECT password FROM users LIMIT 1").get();
       assert.ok(user && !String(user.password).includes(pass));
       sql.close();

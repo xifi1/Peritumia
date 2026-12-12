@@ -1,12 +1,15 @@
 # Installer Peritumia sur le serveur d’un cabinet
 
-Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode local de `compose.yaml` reste disponible ; le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`.
+Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
+
+Ce guide concerne la **bêta 6**. Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 
-- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2, au moins 6 Go de RAM et 15 Go libres (davantage selon les dossiers).
+- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2, au moins 6 Go de RAM et 15 Go libres. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
+- Des volumes sur disque chiffré, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
 - Deux noms DNS distincts, par exemple `juridique.votre-cabinet.fr` et `office.votre-cabinet.fr`, avec des enregistrements A et, si utilisé, AAAA pointant vers le serveur. Ne publiez pas d’AAAA vers une machine inaccessible.
-- Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie ; les ports d’Express, SQLite et Euro-Office ne sont pas publiés sur l’hôte.
+- Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie. Express et Euro-Office restent sur le réseau interne.
 - Un service SMTP autorisant l’expéditeur choisi. Configurez les enregistrements SPF/DKIM/DMARC selon sa documentation. L’accès sortant à SMTP, aux autorités de certificats et aux services IA/MCP configurés doit être possible.
 - Ce profil prévoit **un seul proxy Caddy directement exposé**, sans CDN ou proxy intermédiaire. Ne publiez pas le port 3001 : l’application fait confiance à un seul saut proxy, dont Caddy remplace les en-têtes transmis par le client.
 
@@ -18,7 +21,7 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 ./scripts/peritumia-server.sh init
 ```
 
-Cette commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Si ce fichier existe, il est conservé. Ouvrez-le dans un éditeur sur votre serveur et remplacez les domaines et paramètres d’exemple :
+Cette commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Si ce fichier existe, il est conservé. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 
 | Paramètre | Valeur à fournir |
 | --- | --- |
@@ -41,13 +44,24 @@ Sur un poste local, le comportement habituel autorise HTTPS et HTTP en boucle lo
 
 Pour une valeur contenant `$`, espaces ou caractères spéciaux, utilisez les règles des fichiers `.env` de Docker Compose, notamment les guillemets simples pour une valeur littérale. Ne publiez ni `.env.server`, ni `docker compose config`, ni `docker inspect` : ces sorties peuvent contenir des secrets. Le mot de passe SMTP n’est jamais envoyé au navigateur.
 
+Vérifiez la configuration avant de démarrer.
+
 ```sh
 ./scripts/peritumia-server.sh check
-./scripts/peritumia-server.sh up
-./scripts/peritumia-server.sh status
 ```
 
-`check` compile l’application, valide les origines HTTPS, teste la connexion et l’authentification SMTP/TLS **sans envoyer d’e-mail**, puis valide le Caddyfile. `up` refait la vérification SMTP avant le démarrage ; il attend l’application et Euro-Office, puis démarre Caddy. Les certificats sont obtenus et renouvelés automatiquement lorsque le DNS et les ports permettent la validation. Un SMTP joignable ne garantit pas la délivrabilité : vérifiez ensuite les messages réellement reçus et les indésirables.
+`check` construit l’image, valide les origines HTTPS, teste la connexion et l’authentification SMTP/TLS **sans envoyer d’e-mail**, puis valide le Caddyfile. Pour une restauration, passez maintenant à la [procédure sur un volume vide](#restaurer-une-sauvegarde-chiffrée).
+
+## Démarrer une installation neuve
+
+Choisissez le mode de déverrouillage **avant le premier démarrage**.
+
+- Pour exiger l’intervention d’un exploitant au démarrage, utilisez `./scripts/peritumia-server.sh up --manual`. Choisissez dans le terminal une phrase secrète de 20 à 1 024 octets, indépendante des mots de passe des comptes.
+- Pour permettre un redémarrage sans intervention, utilisez `./scripts/peritumia-server.sh up`. Par défaut, la clé de démarrage est conservée dans un volume `unlock` distinct de `app-data`. Pour utiliser une [clé de démarrage externe](installation.md#clé-de-démarrage-externe), exportez `PERITUMIA_MASTER_FILE` avec le chemin absolu du fichier privé de 32 octets fourni par votre gestionnaire de secrets avant le premier lancement.
+
+Le lanceur crée la base SQLCipher et indique le chemin du fichier de secours dans le terminal. Vous pouvez choisir à l’avance un chemin de fichier neuf avec `PERITUMIA_RECOVERY_FILE`. Vérifiez le kit à l’arrêt, placez-le dans le coffre hors ligne et retirez sa copie du serveur. Le [guide de chiffrement](security/chiffrement.md) explique comment conserver et tester les moyens de récupération sans transmettre de secret au navigateur.
+
+`up` vérifie le SMTP, attend l’application et Euro-Office, puis démarre Caddy. Les certificats sont obtenus et renouvelés automatiquement lorsque le DNS et les ports permettent la validation. Contrôlez `./scripts/peritumia-server.sh status` et les messages effectivement reçus, y compris les indésirables. En mode manuel, après un redémarrage de l’hôte, arrêtez les conteneurs avec `./scripts/peritumia-server.sh stop` puis lancez `./scripts/peritumia-server.sh up` pour saisir la phrase.
 
 Ouvrez **`https://votre-APP_DOMAIN/app`**. Contrôlez la validité du certificat sur les deux domaines. Caddy conserve les certificats dans des volumes dédiés. `status` ne garantit pas à lui seul leur délivrance ; les erreurs ACME apparaissent dans `logs`.
 
@@ -67,45 +81,109 @@ Après le premier compte, l’inscription libre est fermée en mode serveur. Les
 
 Le formulaire demande deux fois le nouveau mot de passe. La validation consomme le lien, annule les autres liens du compte et ferme toutes ses sessions, y compris les capacités d’accès à un éditeur déjà ouvert. Reconnectez-vous ensuite. Un changement du mot de passe depuis les paramètres annule également les liens précédents.
 
-Les tokens sont aléatoires ; seules leurs empreintes sont conservées dans SQLite. Les liens envoyés utilisent un fragment d’URL retiré de la barre d’adresse après lecture. Aucun mot de passe n’est envoyé par e-mail. Les jetons et les liens ne doivent pas être partagés.
+Les jetons sont aléatoires. Seules leurs empreintes sont conservées dans la base SQLCipher. Les liens envoyés utilisent un fragment d’URL retiré de la barre d’adresse après lecture. Aucun mot de passe n’est envoyé par e-mail. Gardez ces jetons et ces liens privés.
+
+La récupération d’un **compte** par e-mail est indépendante de la récupération de la **base**. Le code d’installation, un mot de passe de compte et les liens SMTP ne déverrouillent aucune sauvegarde.
 
 Si l’adresse de messagerie n’est plus accessible ou si SMTP est en panne, cette procédure ne contourne pas l’accès à la boîte. L’exploitant doit rétablir sa messagerie et sa configuration ou suivre sa procédure de restauration ; aucun compte de secours ou mot de passe universel n’existe.
 
-## Exploitation, mises à jour et sauvegardes
+## Migrer un cabinet depuis la bêta 5
+
+Le lanceur refuse de démarrer une base en clair. Organisez une fenêtre de maintenance, faites enregistrer les documents et suspendez les saisies. Avec le **lanceur de la bêta 5** dans son répertoire d’origine, créez une sauvegarde dans un dossier neuf sur un stockage chiffré, puis arrêtez la source pour la bascule.
 
 ```sh
-./scripts/peritumia-server.sh logs
-./scripts/peritumia-server.sh backup /chemin/prive/sauvegarde
-# Après lecture des notes de version :
-git pull --ff-only
-./scripts/peritumia-server.sh up
+./scripts/peritumia-server.sh backup /chemin/prive/archive-beta5
 ./scripts/peritumia-server.sh stop
 ```
 
-Les mêmes protections de sauvegarde/restauration que dans [le guide local](installation.md#stockage-et-sauvegarde) s’appliquent. Le script arrête aussi le proxy pendant la sauvegarde puis redémarre les services précédemment actifs. La sauvegarde contient la base, la clé de chiffrement et le fichier d’environnement **avec les identifiants SMTP et le code d’installation**. Chiffrez-la, limitez les accès et conservez une copie hors du serveur.
+Si vous possédez déjà l’archive, vérifiez sa date et sa provenance. Conservez le dossier complet, notamment `data.tar.gz`, `compose.env` et `data.sha256`. Il peut contenir les identifiants SMTP et le code d’installation.
 
-Pour restaurer : créez une installation neuve avec `init`, configurez les nouveaux domaines et SMTP, puis utilisez `restore /chemin/sauvegarde` **avant** `up`. Le script refuse une base de destination non vide. Il reprend le secret Euro-Office de la sauvegarde et conserve le domaine, SMTP, le nom de projet et le code d’installation de la configuration de destination. Ne changez le DNS qu’après validation de la restauration. Les volumes Caddy ne sont pas inclus dans l’archive : les certificats sont renouvelables par ACME ; des réinstallations répétées peuvent atteindre les limites de l’autorité.
+1. Sur un hôte de confiance isolé, suivez la [procédure de migration sur une copie](installation.md#migrer-depuis-la-bêta-5). Restaurez le dossier avec la **bêta 5** sur un volume neuf, sans démarrer le service. Conservez le même projet de reprise pour la conversion avec `migrate` dans les nouvelles sources.
+2. Sur cette copie, après `verify` et `recovery-check`, vous pouvez lancer directement `./scripts/peritumia.sh backup /chemin/prive/cabinet-migre` depuis les nouvelles sources, avant tout `up`. La base du cabinet n’a pas à être ouverte dans le profil local. Conservez le kit généré lors de la migration, séparément de cette nouvelle archive.
+3. Sur la destination, suivez la procédure ci-dessous avec le **profil serveur**, un fichier d’environnement propre et un nom de projet inédit. Ne réutilisez jamais les volumes de l’installation d’origine pour cet essai.
 
-Pour migrer une installation locale existante, sauvegardez-la, restaurez-la dans le nouveau projet serveur et faites vérifier l’adresse de chaque ancien compte. Vérifiez auparavant que les adresses renseignées sont correctes et que leurs boîtes sont contrôlées par les bonnes personnes. En cas d’adresse historique incorrecte, ne publiez pas cette copie sans résolution par l’exploitant. Les migrations de base sont additives ; un retour à une version antérieure nécessite sa sauvegarde, pas uniquement une ancienne image.
+Vérifiez les adresses et les droits des comptes avant la mise en service, en particulier lors du transfert d’une installation locale vers un serveur. Les comptes sans preuve de contrôle de leur boîte doivent confirmer leur adresse. Ne publiez pas une installation comportant une adresse historique erronée.
 
-L’application fonctionne avec une seule instance Express/SQLite. Les sessions sont en mémoire et expirent après 4 h sans interaction, après 12 h depuis la connexion ou au redémarrage. Ne répliquez pas horizontalement le conteneur. Supervisez l’espace disque, les certificats, la santé des services et les retours/bounces de votre SMTP. Testez périodiquement la restauration et l’envoi d’une invitation fictive vers une boîte de test que vous contrôlez.
+## Exploitation, mises à jour et sauvegardes
+
+Avec une base déjà chiffrée, programmez une interruption brève. Faites enregistrer les documents et fermer les éditeurs. Choisissez un dossier neuf.
+
+```sh
+./scripts/peritumia-server.sh backup /chemin/prive/sauvegarde
+./scripts/peritumia-server.sh status
+```
+
+Le script arrête le proxy, Euro-Office et l’application, vérifie la base puis tente de relancer les services précédemment actifs. Le mode manuel nécessite la phrase de démarrage. Contrôlez la disponibilité du service après chaque opération.
+
+- Copiez **`data.ptbackup`** hors du serveur. L’archive chiffrée et authentifiée contient la base SQLCipher et son enveloppe de récupération. Notez la date, la provenance, la révision des sources et l’empreinte publique du kit dans un registre indépendant.
+- Conservez séparément et sous protection **`.env.server`**, les réglages DNS, le secret Euro-Office et les identifiants SMTP. Ces éléments, les volumes Caddy et Euro-Office, la clé de démarrage et le kit privé sont exclus de la sauvegarde. Consultez le [périmètre détaillé](installation.md#stockage-et-sauvegarde).
+- Vérifiez régulièrement la restauration sur une destination isolée. Testez aussi la délivrance d’une invitation fictive vers une boîte que vous contrôlez. Évitez les envois réels et les tâches de veille externes sur une copie de travail.
+
+Pour mettre à jour un déploiement Git, commencez par une sauvegarde vérifiée. Après lecture des notes de version, exécutez les commandes suivantes.
+
+```sh
+./scripts/peritumia-server.sh stop
+git pull --ff-only
+./scripts/peritumia-server.sh check
+./scripts/peritumia-server.sh up
+./scripts/peritumia-server.sh status
+```
+
+Testez la connexion, la consultation d’un dossier et l’export d’un document. Consultez `./scripts/peritumia-server.sh logs` en cas d’erreur. Un retour à une version antérieure nécessite ses sources et sa propre sauvegarde dans un autre projet.
+
+## Restaurer une sauvegarde chiffrée
+
+Sur la destination, utilisez une version compatible des sources. Depuis un terminal dédié, créez une configuration privée neuve avec `./scripts/peritumia-server.sh init`. [Renseignez le nouveau projet](#configurer-linstallation), les domaines, les listes de destinations autorisées et le SMTP. Contrôlez que le fichier d’environnement sélectionne des volumes vides et que le serveur d’origine ne peut pas être modifié par ces commandes.
+
+**Ne lancez pas `up` avant la restauration.** Présentez le kit correspondant à l’archive sur cet hôte de confiance. Faites d’abord les contrôles suivants.
+
+```sh
+./scripts/peritumia-server.sh check
+./scripts/peritumia-server.sh check-backup /chemin/prive/sauvegarde /support/kit.recovery.key
+```
+
+Comparez la date et l’empreinte annoncées au registre indépendant. Une archive ancienne peut rester valide. Si les contrôles réussissent, lancez la restauration sur le volume vide.
+
+```sh
+./scripts/peritumia-server.sh restore /chemin/prive/sauvegarde /support/kit.recovery.key --manual
+./scripts/peritumia-server.sh verify
+```
+
+Avec `--manual`, fournissez une nouvelle phrase de démarrage. Choisissez explicitement `--automatic` à sa place pour autoriser le démarrage automatique. Pour une archive issue du mode manuel, ce choix est obligatoire. Une base existante ne sera pas remplacée. La destination conserve sa configuration, y compris son secret Euro-Office. Retirez le kit du serveur après utilisation.
+
+Vérifiez l’installation sur des domaines et ports disponibles, en évitant les conflits avec le serveur en service. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, les rôles, les dossiers, les pièces, l’éditeur et les exports. Ne basculez le trafic des utilisateurs qu’après validation. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
+
+## Récupérer ou renouveler les clés
+
+Un administrateur de l’espace peut lire l’empreinte du kit actuel dans **Paramètres → Sécurité**. Planifiez l’interruption, fermez les documents et vérifiez le kit sur le serveur de confiance.
+
+```sh
+./scripts/peritumia-server.sh stop
+./scripts/peritumia-server.sh recovery-check /support/kit.recovery.key
+```
+
+Pour un simple contrôle, retirez le kit puis relancez `./scripts/peritumia-server.sh up`. En cas de perte de l’accès de démarrage, consultez la [procédure de secours](security/chiffrement.md) avant `recover`. La rotation de la clé de base avec `rotate-key` conserve le kit. Pour changer le destinataire de secours, utilisez `rotate-recovery`. Après toute rotation, testez la récupération et créez une nouvelle sauvegarde. Les archives antérieures requièrent leur kit d’origine.
 
 ## Limites à intégrer à votre exploitation
 
-Les données et sauvegardes ne sont pas chiffrées au repos par Peritumia ; la clé de chiffrement des accès IA/MCP réside sur l’hôte. La protection du disque, des sauvegardes et des comptes d’administration relève de l’exploitant. Le MFA, le SSO et un audit externe de sécurité ne sont pas inclus dans ce lot. Les e-mails sont expédiés directement : ils ne sont pas conservés dans une file de reprise automatique. En cas d’échec ou de redémarrage pendant l’envoi, redemandez un lien ; un succès SMTP signifie « accepté par le relais », pas « livré dans la boîte ».
+Le chiffrement au repos ne protège pas contre un accès complet au serveur actif. En mode automatique, une copie réunissant les volumes des données et du déverrouillage peut permettre d’ouvrir la base. Protégez les disques, les instantanés, les exports et les comptes d’administration. L’index public LEGI reste en clair. Le MFA, le SSO et un audit externe restent à organiser selon les besoins du cabinet.
+
+Exploitez une seule instance de l’application. Les sessions restent en mémoire et expirent après 4 h sans interaction, après 12 h depuis la connexion ou au redémarrage. Supervisez l’espace disque, les certificats, la disponibilité des services et les retours du relais SMTP. Les e-mails sont expédiés directement, sans file de reprise. Après une panne ou un redémarrage, une nouvelle demande de lien peut être nécessaire.
 
 Caddy n’active pas de journal d’accès dans ce profil. Euro-Office et l’infrastructure peuvent avoir leurs propres journaux/caches, contenant des URL à capacités : protégez-les et définissez leurs durées. Les volumes Docker conservent leurs données au-delà d’un arrêt ; `down -v` les détruit. Consultez [les flux de données et limites de conservation](privacy.md). Aucune Analytics Vercel n’est chargée dans l’application auto-hébergée.
 
 ## Tests reproductibles
 
-Avec Node.js 24+, Docker, OpenSSL et les dépendances de développement :
+Installez les [prérequis du développement](developpement.md), Docker et OpenSSL. Utilisez Node.js 24.19+ ou 26.7+.
 
 ```sh
-npm ci
+npm ci --ignore-scripts
 npx playwright install chromium
 npm test
 npm run test:server
 ```
+
+Le test du [cycle de sauvegarde et de restauration](installation.md#reproduire-la-validation-dinstallation) se lance séparément avec `npm run test:docker`.
 
 `test:server` crée un projet et des volumes propres, un SMTP TLS fictif et un Caddy à certificats locaux, sur les ports de boucle locale 18444/18445. Il n’utilise aucun domaine public, aucune autorité ACME distante et n’envoie aucun vrai e-mail. Il vérifie le premier compte, la vérification d’adresse, l’invitation, le cookie Secure, la récupération sur mobile et Euro-Office derrière HTTPS. Il détruit exclusivement les conteneurs et volumes de son projet ; les diagnostics privés éventuels sont conservés sous `.data/server-validation-*`. Les certificats de test ne sont acceptés que par le navigateur de test ; aucune confiance TLS globale n’est modifiée. Le test s’exécute aussi dans le job Docker hebdomadaire/manuellement déclenché de la CI.
 
