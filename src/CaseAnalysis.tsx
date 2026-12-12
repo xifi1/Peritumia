@@ -27,7 +27,9 @@ import {
 } from "../shared/case-analysis";
 import "./case-analysis.css";
 
+import type { MatterSection } from "./MatterWorkspace";
 type Props = {
+  onSection: (section: MatterSection) => void;
   matter: Matter;
   pieces: Piece[];
   readOnly: boolean;
@@ -80,7 +82,7 @@ function Source({ ctx, source }: { ctx: Tool; source: PiecePassage }) {
 export default function CaseAnalysis(props: Props) {
   const [info, setInfo] = useState<FileAnalysis>();
   const [tab, setTab] = useState<Tab>("Synthèse");
-  const [busy, setBusy] = useState(false),
+  const [busy, setBusy] = useState(true),
     [error, setError] = useState(""),
     [status, setStatus] = useState("");
   const [chosen, setChosen] = useState<string[]>();
@@ -102,6 +104,20 @@ export default function CaseAnalysis(props: Props) {
     return true;
   }
   const path = "/matters/" + props.matter.id + "/case-analysis";
+  useEffect(() => {
+    const request = new AbortController();
+    api<FileAnalysis>(path, undefined, "GET", request.signal)
+      .then((data) => {
+        if (!request.signal.aborted) setInfo(data);
+      })
+      .catch((e) => {
+        if (!request.signal.aborted) setError(e.message);
+      })
+      .finally(() => {
+        if (!request.signal.aborted) setBusy(false);
+      });
+    return () => request.abort();
+  }, [path]);
   useEffect(() => {
     function changed(e: Event) {
       if ((e as CustomEvent).detail === props.matter.id) setOutdated(true);
@@ -184,20 +200,6 @@ export default function CaseAnalysis(props: Props) {
       <div className="section-heading piece-heading">
         <h2>Analyse du dossier</h2>
         <div className="ca-row">
-          {info && (
-            <button
-              disabled={busy}
-              className="text-button"
-              onClick={() => {
-                if (!canLeave()) return;
-                setInfo(undefined);
-                setError("");
-                setStatus("");
-              }}
-            >
-              Replier
-            </button>
-          )}
           <button
             disabled={busy}
             className="secondary"
@@ -206,11 +208,7 @@ export default function CaseAnalysis(props: Props) {
                 save(undefined, info ? "Analyse actualisée." : "");
             }}
           >
-            {busy
-              ? "Chargement…"
-              : info
-                ? "Actualiser l’analyse"
-                : "Explorer le dossier"}
+            {busy ? "Chargement…" : info ? "Actualiser l’analyse" : "Réessayer"}
           </button>
         </div>
       </div>
@@ -412,7 +410,13 @@ function Overview({ ctx, go }: { ctx: Tool; go: (tab: Tab) => void }) {
           {!facts.length && (
             <p>
               Aucun fait inscrit dans la{" "}
-              <a href="#dossier-suivi">chronologie</a>.
+              <button
+                className="text-button"
+                onClick={() => ctx.onSection("suivi")}
+              >
+                chronologie
+              </button>
+              .
             </p>
           )}
           {facts.slice(-6).map((f) => (
@@ -431,15 +435,23 @@ function Overview({ ctx, go }: { ctx: Tool; go: (tab: Tab) => void }) {
             </details>
           ))}
           {facts.length > 6 && (
-            <a href="#dossier-suivi">Voir les {facts.length} faits</a>
+            <button
+              className="text-button"
+              onClick={() => ctx.onSection("suivi")}
+            >
+              Voir les {facts.length} faits
+            </button>
           )}
         </section>
         <section>
           <h3>Demandes et réponses</h3>
           {!points.length && (
-            <a href="#dossier-conclusions">
+            <button
+              className="text-button"
+              onClick={() => ctx.onSection("conclusions")}
+            >
               Renseigner les conclusions adverses
-            </a>
+            </button>
           )}
           {points.map((p) => {
             const plan = info.plans[p.id];
@@ -467,14 +479,24 @@ function Overview({ ctx, go }: { ctx: Tool; go: (tab: Tab) => void }) {
           <h3>Échéances et pièces à obtenir</h3>
           {info.dates.map((d) => (
             <p key={d.id}>
-              <a href="#dossier-echeances">{date(d.dueDate)}</a> · {d.title} ·{" "}
-              {d.assigneeName}
+              <button
+                className="text-button"
+                onClick={() => ctx.onSection("echeances")}
+              >
+                {date(d.dueDate)}
+              </button>{" "}
+              · {d.title} · {d.assigneeName}
             </p>
           ))}
           {due.map((c) => (
             <p key={c.id}>
-              <a href="#dossier-contrats-signes">{date(c.noticeBy)}</a> ·
-              Préavis · {c.title}
+              <button
+                className="text-button"
+                onClick={() => ctx.onSection("contrats-signes")}
+              >
+                {date(c.noticeBy)}
+              </button>{" "}
+              · Préavis · {c.title}
             </p>
           ))}
           {issues.map((s, i) => (
@@ -488,8 +510,13 @@ function Overview({ ctx, go }: { ctx: Tool; go: (tab: Tab) => void }) {
           <h3>Enjeux financiers</h3>
           {info.obligations.map((o) => (
             <p key={o.id}>
-              <a href="#dossier-execution">{o.title}</a> · {o.debtor} envers{" "}
-              {o.beneficiary} ·{" "}
+              <button
+                className="text-button"
+                onClick={() => ctx.onSection("execution")}
+              >
+                {o.title}
+              </button>{" "}
+              · {o.debtor} envers {o.beneficiary} ·{" "}
               {o.cents === null
                 ? "Obligation de faire"
                 : cash(remainingCents(o)!) + " restant sur " + cash(o.cents)}
@@ -763,8 +790,13 @@ function Strategy({
         <p>
           Pour relier une réponse à plusieurs preuves et décisions, créez un jeu
           et un point dans{" "}
-          <a href="#dossier-conclusions">Réponse aux conclusions adverses</a>,
-          puis actualisez cette analyse.
+          <button
+            className="text-button"
+            onClick={() => ctx.onSection("conclusions")}
+          >
+            Réponse aux conclusions adverses
+          </button>
+          , puis actualisez cette analyse.
         </p>
         {opposing && (
           <>
@@ -913,7 +945,13 @@ function Argument({
     return (
       <p>
         Rattachez d’abord le nouveau passage dans{" "}
-        <a href="#dossier-conclusions">Réponse aux conclusions adverses</a>.
+        <button
+          className="text-button"
+          onClick={() => ctx.onSection("conclusions")}
+        >
+          Réponse aux conclusions adverses
+        </button>
+        .
       </p>
     );
   const questions = suggestQuestions(point, plan);
@@ -1132,7 +1170,12 @@ function Argument({
             <section>
               <h3>Faits de la chronologie</h3>
               {!info.facts.length && (
-                <a href="#dossier-suivi">Renseigner une chronologie</a>
+                <button
+                  className="text-button"
+                  onClick={() => ctx.onSection("suivi")}
+                >
+                  Renseigner une chronologie
+                </button>
               )}
               {info.facts.map((f) => (
                 <label className="ca-choice" key={f.id}>
@@ -1176,8 +1219,13 @@ function Argument({
                 <p>
                   Ajoutez des décisions de production au tableau de
                   jurisprudence dans les{" "}
-                  <a href="#dossier-citations">références juridiques</a>, puis
-                  actualisez.
+                  <button
+                    className="text-button"
+                    onClick={() => ctx.onSection("citations")}
+                  >
+                    références juridiques
+                  </button>
+                  , puis actualisez.
                 </p>
               )}
               {info.decisions.map((d) => {

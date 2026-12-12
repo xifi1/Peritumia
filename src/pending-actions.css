@@ -19,9 +19,9 @@
 }
 .pending-row {
   display: grid;
-  grid-template-columns: 20px 11rem minmax(0, 1fr) auto 17px;
+  grid-template-columns: 20px minmax(0, 1fr) auto 17px;
   align-items: center;
-  gap: 14px;
+  gap: 4px 12px;
   text-align: left;
   width: 100%;
   padding: 14px 6px;
@@ -31,8 +31,7 @@
   background: var(--soft);
 }
 .pending-heading span,
-.pending-row span:not(.pending-subject),
-.pending-subject small,
+.pending-row span,
 .pending-row svg {
   color: var(--muted);
   font-size: 13px;
@@ -40,9 +39,11 @@
 .pending-row strong {
   font-weight: 500;
 }
-.pending-subject small {
-  display: block;
-  margin-top: 2px;
+.pending-subject {
+  grid-area: 2 / 2 / 3 / -1;
+}
+.pending-row svg:last-child {
+  grid-area: 1 / 4;
 }
 .pending-actions .pending-row .late {
   color: #983b2d;
@@ -60,13 +61,13 @@
 .pending-detail .deposit-mailbox {
   margin-bottom: 0;
 }
-@media (max-width: 860px) {
+@media (max-width: 600px) {
   .pending-row {
     grid-template-columns: 20px minmax(0, 1fr) 17px;
     gap: 5px 12px;
   }
-  .pending-row span {
-    grid-column: 2;
+  .pending-subject + span {
+    grid-area: 3 / 2;
   }
   .pending-row svg:last-child {
     grid-area: 1 / 3;

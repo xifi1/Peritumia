@@ -6,7 +6,7 @@ Cette préversion regroupe douze évolutions et quatre connecteurs juridiques et
 
 | Fonction | Premier essai | Repère de vérification |
 | --- | --- | --- |
-| 1. Graphe des faits | Ouvrez **Explorer le dossier → Graphe des faits** et passez d’une partie à une pièce. | Distinguez les relations déclarées des rapprochements proposés. |
+| 1. Graphe des faits | Ouvrez **Analyse → Graphe des faits** et passez d’une partie à une pièce. | Distinguez les relations déclarées des rapprochements proposés. |
 | 2. Contradictions | Comparez deux dates de livraison ou deux préavis. | Relisez les deux extraits et consignez votre conclusion. |
 | 3. Synthèse | Mémorisez une lecture, ajoutez un fait et actualisez l’analyse. | Retrouvez la rubrique qui a changé et les échéances ouvertes. |
 | 4. Contre-arguments | Rattachez plusieurs preuves et décisions à un moyen des conclusions adverses. | Relisez et validez les réponses avant de préparer le projet Word. |

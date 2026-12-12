@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 const headers = { "x-peritumia-client": "local" };
 test("Espace client sur mobile · version partagée, commentaire, instruction, justificatif et révocation", async ({
   page,
@@ -40,6 +41,7 @@ test("Espace client sur mobile · version partagée, commentaire, instruction, j
   await page
     .getByRole("button", { name: /Espace confidentiel fictif/ })
     .click();
+  await openMatterSection(page, "client");
   await page
     .getByRole("button", { name: "Espace client", exact: true })
     .click();

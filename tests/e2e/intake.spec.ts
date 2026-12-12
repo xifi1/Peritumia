@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 test("Un premier contact et un homonyme restent traçables à l’ouverture du dossier", async ({
   page,
   context,
@@ -59,6 +60,7 @@ test("Un premier contact et un homonyme restent traçables à l’ouverture du d
       exact: true,
     }),
   ).toBeVisible();
+  await openMatterSection(page, "gestion");
   await page.getByRole("button", { name: "Contrôle des parties" }).click();
   await expect(
     dialog.getByText(/Homonyme écarté.*Personnes distinctes/),

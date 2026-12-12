@@ -1,0 +1,395 @@
+/* Home and matters share one desk. Editors retain the compact navigation rail. */
+.desk {
+  --desk-gutter: clamp(24px, 3.2vw, 52px);
+  --desk-gap: 18px;
+}
+.desk .main {
+  background: var(--surface);
+}
+.desk .main > .topbar {
+  height: 54px;
+  padding-inline: var(--desk-gutter);
+  border-bottom-color: var(--line);
+}
+.desk .breadcrumb {
+  font-size: 13px;
+  color: var(--muted);
+}
+.desk .workspace-menu-trigger {
+  margin-left: -8px;
+}
+.desk .top-search {
+  font-size: 13px;
+  color: var(--muted);
+}
+.desk.desk-pinned {
+  --sidebar-width: 238px;
+}
+.desk-pinned .sidebar.pinned {
+  width: var(--sidebar-width);
+  box-shadow: none;
+  padding: 18px 12px 0;
+  transition: none;
+}
+.desk-pinned .workspace-wordmark,
+.desk-pinned .top-divider {
+  display: none;
+}
+.desk .sidebar.pinned .brand {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+}
+.desk .brand .test-badge {
+  font:
+    500 11px/1.35 "DM Sans",
+    sans-serif;
+  letter-spacing: 0;
+}
+.desk .sidebar.pinned .workspace-label {
+  margin: 22px 0 16px;
+  padding: 10px 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  border: none;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.desk .sidebar.pinned .workspace-label > div,
+.desk .sidebar.pinned .profile > div:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.desk .sidebar.pinned .workspace-label small,
+.desk .sidebar.pinned .profile small {
+  font-size: 11px;
+}
+.desk .sidebar.pinned .new-work {
+  background: transparent;
+  border-color: transparent;
+  color: var(--paper);
+  margin: 0 0 22px;
+  font-size: 14px;
+}
+.desk .sidebar.pinned .new-work:hover {
+  background: color-mix(in srgb, var(--paper) 10%, transparent);
+}
+.desk .sidebar.pinned .nav-label {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+}
+.desk .sidebar.pinned :is(nav > button, .settings-link) {
+  font-size: 14px;
+  min-height: 40px;
+  padding-block: 9px;
+}
+.desk .sidebar.pinned .profile {
+  width: 100%;
+  padding: 17px 6px;
+  font-size: 13px;
+}
+.desk .sidebar.pinned .sidebar-history > button {
+  font-size: 13px;
+}
+
+/* The same reminder list is available without a second full-width toolbar. */
+.desk-reminders .desk-bell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 13px;
+  min-height: 38px;
+  min-width: 40px;
+  padding: 0 7px;
+  border-radius: var(--radius);
+}
+.desk-bell:hover {
+  background: var(--soft);
+}
+#desk-alerts {
+  width: min(390px, calc(100vw - 28px));
+  inset: 52px var(--desk-gutter) auto auto;
+  margin: 0;
+  padding: 16px 20px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--ink) 12%, transparent);
+  max-height: 70dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+#desk-alerts h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+#desk-alerts button {
+  width: 100%;
+  text-align: left;
+  min-height: 44px;
+  padding: 10px 0;
+  line-height: 1.5;
+  border-top: 1px solid var(--line);
+}
+.desk .main > :is(.home-content, .matter-journey) {
+  width: 100%;
+  max-width: 1360px;
+  padding: 28px var(--desk-gutter) 42px;
+}
+.desk .main > .matter-space {
+  padding-top: 14px;
+}
+.desk .home-intro {
+  margin-bottom: 20px;
+  align-items: center;
+}
+.desk .home-intro h1 {
+  font-size: 38px;
+  letter-spacing: -0.025em;
+}
+.desk .home-intro .primary,
+.desk .matter-title .primary,
+.desk .matter-request .primary {
+  min-height: 36px;
+  font-size: 13px;
+  border-radius: 5px;
+  padding: 8px 14px;
+}
+.desk .home-introduction {
+  font-size: 14px;
+  margin-top: 6px;
+}
+.desk :is(.home-composer, .matter-request) {
+  border-radius: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+}
+.desk :is(.home-composer, .matter-request):focus-within {
+  border-color: var(--muted);
+}
+.desk :is(.home-composer, .matter-request) textarea {
+  min-height: 64px;
+  padding: 16px 18px 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.desk :is(.home-composer, .matter-request) .composer-bottom {
+  padding: 8px 12px 12px;
+}
+.desk .home-composer :is(select, .temporary-button) {
+  font-size: 13px;
+  color: var(--muted);
+}
+.desk .home-question {
+  margin-bottom: 14px;
+}
+.desk .composer-caption {
+  margin: 4px 0 0;
+  align-items: center;
+}
+.desk .home-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--desk-gap);
+  align-items: stretch;
+  margin: 0;
+}
+.desk .home-bottom > section,
+.desk .matter-brief section {
+  margin: 0;
+  padding: 6px 18px 10px;
+  background: var(--paper);
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.desk .recent-section:only-child {
+  grid-column: 1 / -1;
+}
+.desk .home-bottom :is(.section-heading, .pending-heading) {
+  display: flex;
+  align-items: center;
+  gap: 5px 12px;
+  flex-wrap: wrap;
+  margin: 0;
+  min-height: 48px;
+}
+.desk .home-bottom .section-heading .text-button {
+  margin-left: auto;
+}
+.desk .home-bottom :is(.section-heading, .pending-heading) .text-button {
+  font-size: 13px;
+  min-height: 36px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.desk .home-bottom .text-button:hover {
+  text-decoration: underline;
+}
+.desk .home-content :is(.section-heading, .pending-heading) h2 {
+  font:
+    600 16px/1.35 "DM Sans",
+    sans-serif;
+  letter-spacing: -0.015em;
+}
+.desk .home-content > .section-heading {
+  margin: 24px 0 14px;
+}
+.desk .recent-section .recent-row,
+.desk .pending-row {
+  border-bottom: none;
+  border-top: 1px solid var(--line);
+  padding: 12px 2px;
+  min-height: 64px;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.desk .recent-section .recent-row {
+  color: var(--muted);
+  min-height: 72px;
+}
+.desk .recent-section .recent-row strong {
+  font:
+    500 14px/1.45 "DM Sans",
+    sans-serif;
+  color: var(--ink);
+}
+.desk .recent-section .recent-row small {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.desk .recent-section .folder-tile {
+  background: var(--soft);
+  color: var(--ink);
+  width: 34px;
+  height: 34px;
+  border: 0;
+}
+.desk .recent-section .recent-row:hover {
+  background: var(--soft);
+}
+.desk .tool-grid {
+  gap: 12px;
+}
+.desk .tool-card {
+  background: var(--paper);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.desk .tool-card:hover {
+  background: var(--soft);
+}
+.desk .openlegi-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 16px;
+  padding: 20px 0;
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  background: transparent;
+}
+.desk .openlegi-card p {
+  font-size: 13px;
+  line-height: 1.65;
+}
+.desk .openlegi-card small {
+  font-size: 12px;
+}
+.desk .openlegi-heading {
+  font-weight: 500;
+}
+.desk .openlegi-heading .connection-dot {
+  margin-left: 0;
+}
+.desk .openlegi-card :is(p, small, .openlegi-heading svg) {
+  margin: 0;
+  color: var(--muted);
+  grid-column: 1;
+}
+.desk .openlegi-card > button {
+  grid-area: 1 / 2 / span 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  text-align: left;
+  font-size: 14px;
+}
+.desk .openlegi-card > button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 975px) {
+  .desk .home-bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .desk {
+    --desk-gutter: 16px;
+    --desk-gap: 14px;
+  }
+  .desk .main > :is(.home-content, .matter-journey) {
+    padding-top: 16px;
+  }
+  .desk .main > .matter-space {
+    padding-top: 8px;
+  }
+  .desk .home-intro {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .desk .home-intro h1 {
+    font-size: 32px;
+  }
+  .desk .main > .topbar {
+    gap: 8px;
+  }
+  .desk .topbar-actions {
+    gap: 4px;
+  }
+  .desk .workspace-wordmark small {
+    display: none;
+  }
+  .desk .home-bottom > section,
+  .desk .matter-brief section {
+    padding-inline: 12px;
+  }
+  .desk :is(.home-composer, .matter-request) textarea {
+    font-size: 16px;
+    padding: 12px 12px 0;
+  }
+  .desk .composer-caption {
+    align-items: flex-start;
+    gap: 0;
+  }
+  .desk .home-composer :is(select, .temporary-button) {
+    font-size: 12px;
+  }
+  .desk .openlegi-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (max-width: 370px) {
+  .desk .home-composer .composer-bottom {
+    flex-wrap: wrap;
+  }
+  .desk .home-composer .composer-controls {
+    gap: 3px;
+  }
+  .desk .home-composer .temporary-button {
+    padding-inline: 2px;
+  }
+  .desk .workspace-wordmark {
+    display: none;
+  }
+}

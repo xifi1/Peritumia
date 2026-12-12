@@ -69,16 +69,22 @@ export default function MatterWorkList({
             {conversations.length} échange{conversations.length > 1 ? "s" : ""}
           </p>
         </div>
-        <div className="matter-work-actions">
-          <button className="text-button" onClick={onModel}>
-            Choisir un modèle
-            <ArrowUpRight size={16} />
-          </button>
-          <button className="secondary" onClick={onCreate} disabled={readOnly}>
-            <Plus size={16} />
-            Nouveau document
-          </button>
-        </div>
+        {!readOnly && (
+          <div className="matter-work-actions">
+            <button className="text-button" onClick={onModel}>
+              Choisir un modèle
+              <ArrowUpRight size={16} />
+            </button>
+            <button
+              className="secondary"
+              onClick={onCreate}
+              disabled={readOnly}
+            >
+              <Plus size={16} />
+              Nouveau document
+            </button>
+          </div>
+        )}
       </div>
       <div className="work-filters">
         <div

@@ -15,7 +15,7 @@ import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.4";
+const releaseTag = "v0.1.0-beta.5";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -370,12 +370,12 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>De la revue des pièces au double visa</h3>
+              <h3>Vos dossiers en un coup d’œil</h3>
               <p>
-                Essayez les tableaux de revue, la réponse aux conclusions et les
-                procédures du cabinet sur un dossier fictif. Le dépôt public
-                contient les sources de Peritumia. Le code original est sous
-                licence AGPL-3.0-only.
+                Depuis l’accueil, ouvrez un dossier fictif. Retrouvez les
+                échéances, les pièces attendues et les travaux récents, puis
+                choisissez les pièces à joindre à une question. Le code
+                original de Peritumia est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a

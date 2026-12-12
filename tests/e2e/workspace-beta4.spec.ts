@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { cabinetTest as test, expect } from "./fixtures";
 import { readFile } from "node:fs/promises";
 test("Ouvrir sur pièce, retrouver un passage, classer un message, valider une échéance et exporter les dates", async ({
@@ -46,6 +47,7 @@ test("Ouvrir sur pièce, retrouver un passage, classer un message, valider une �
     page.getByRole("heading", { name: title, exact: true }),
   ).toBeVisible();
   await expect(page.getByText(/RG 26\/18294/)).toBeVisible();
+  await openMatterSection(page, "echeances");
   await expect(
     page.getByRole("region", { name: "Échéances du dossier" }),
   ).toContainText("15 avril 2027");
@@ -63,6 +65,29 @@ test("Ouvrir sur pièce, retrouver un passage, classer un message, valider une �
   await page.keyboard.press("Escape");
   await page.setViewportSize({ width: 1440, height: 940 });
   await button("Mes dossiers").click();
+  await page.setViewportSize({ width: 360, height: 800 });
+  const directory = page.getByRole("navigation", { name: "Vues des dossiers" });
+  const search = page.getByRole("textbox", { name: "Rechercher un dossier" });
+  const row = page.getByRole("button", { name: /Cimes Alizé.*Démo Rivage/ });
+  await search.fill("alize paris RG 26/18294");
+  await expect(row).toBeVisible();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await directory.getByRole("button", { name: "Échéancier" }).click();
+  await expect(search).toHaveCount(0);
+  await directory
+    .getByRole("button", { name: "Dossiers", exact: true })
+    .click();
+  await expect(search).toHaveValue("alize paris RG 26/18294");
+  await search.fill("RG 26/99999");
+  await expect(row).toHaveCount(0);
+  await button("Effacer la recherche").click();
+  await expect(search).toBeFocused();
+  await expect(row).toBeVisible();
+  await page.setViewportSize({ width: 1440, height: 940 });
   await button("Classer un message").click();
   const email = [
     "From: client@example.test",
@@ -93,6 +118,7 @@ test("Ouvrir sur pièce, retrouver un passage, classer un message, valider une �
     .fill("Vérifier la facture");
   await button("Confirmer l’échéance").click();
   await button("Ouvrir le dossier").click();
+  await openMatterSection(page, "echeances");
   await expect(
     page.getByRole("region", { name: "Échéances du dossier" }),
   ).toContainText("Vérifier la facture");
@@ -102,6 +128,7 @@ test("Ouvrir sur pièce, retrouver un passage, classer un message, valider une �
   );
   expect(await dates.json()).toHaveLength(2);
   await button("Mes dossiers").click();
+  await button("Échéancier").click();
   await page.getByText("Agenda Outlook ou Google Calendar").click();
   const download = page.waitForEvent("download");
   await button("Télécharger l’agenda (.ics)").click();

@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 const headers = { "x-peritumia-client": "local" };
 test("Entreprise · ouverture, veille BODACC, conservation INPI, synthèse sourcée et modèle", async ({
   page,
@@ -57,6 +58,7 @@ test("Entreprise · ouverture, veille BODACC, conservation INPI, synthèse sourc
   );
   await button("Créer le dossier").click();
   const { id } = await (await created).json();
+  await openMatterSection(page, "entreprises");
   const section = page.getByRole("region", { name: "Entreprises du dossier" });
   await expect(section).toContainText("552100554");
   await expect(section).toContainText("Louise Exemple");

@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { cabinetTest as test, expect } from "./fixtures";
 import { randomUUID } from "node:crypto";
 test("Comparatif Judilibre, veille consentie et contrôle d’une version avant visa", async ({
@@ -40,6 +41,7 @@ test("Comparatif Judilibre, veille consentie et contrôle d’une version avant 
     page.getByRole("button", { name, exact: true });
   await button("Mes dossiers").click();
   await page.getByRole("button", { name: /Épreuve jurisprudentielle/ }).click();
+  await openMatterSection(page, "citations");
   await page
     .getByText("Comparer les décisions Judilibre", { exact: true })
     .click();

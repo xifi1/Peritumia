@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect } from "./fixtures";
 import PDFDocument from "pdfkit";
 import mammoth from "mammoth";
@@ -103,6 +104,7 @@ test("Dossier : recherche des travaux, versions Word, restauration et citations 
       await page
         .getByRole("button", { name: new RegExp(matter.title) })
         .click();
+      await openMatterSection(page, "travaux");
       await expect(
         page.getByRole("heading", { name: "Travaux du dossier" }),
       ).toBeVisible();

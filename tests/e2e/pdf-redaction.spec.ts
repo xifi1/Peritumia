@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { cabinetTest as test, expect } from "./fixtures";
 import { readFile } from "node:fs/promises";
 import PDFKit from "pdfkit";
@@ -54,6 +55,7 @@ test("Masquer des mentions, relire la copie et la remettre au destinataire chois
   await page
     .getByRole("button", { name: /Remise de copies expurgées/ })
     .click();
+  await openMatterSection(page, "remises");
   const region = page.getByRole("region", { name: "Remises et dépôts" });
   await region.getByRole("button", { name: "Préparer la remise" }).click();
   const modal = page.getByRole("dialog");

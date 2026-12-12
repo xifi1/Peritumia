@@ -2,9 +2,9 @@
 
 Peritumia est un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu. Les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
 
-**[Télécharger la bêta 4 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.4)** pour essayer l’analyse du dossier, le contrôle des sources et le partage avec le client sur des dossiers fictifs. Choisissez `peritumia-0.1.0-beta.4-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez une version antérieure, sauvegardez votre installation avant la mise à niveau.
+**[Télécharger la bêta 5 et son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5)** pour essayer le nouvel accueil et les dossiers organisés par rubriques sur des données fictives. Choisissez `peritumia-0.1.0-beta.5-source.tar.gz` et suivez le fichier `LISEZ-MOI.txt` de l’archive. Si vous utilisez une version antérieure, sauvegardez votre installation avant la mise à niveau.
 
-[Guide des douze nouveautés de la bêta 4](docs/beta4.md) · [Analyse du dossier](docs/analyse-dossier.md) · [Jurisprudence, visas et veilles](docs/veille-beta4.md) · [Espace client](docs/espace-client.md) · [Bêta 3](docs/beta3.md) · [Revue et négociation](docs/revue-beta3.md) · [Contentieux et pièces](docs/contentieux-beta3.md) · [Rédaction et suivi du temps](docs/atelier-beta3.md)
+[Prendre en main la bêta 5](docs/beta5.md) · [Audit et mesures de navigation](docs/audit-ux-dossiers.md) · [Bêta 4](docs/beta4.md) · [Analyse du dossier](docs/analyse-dossier.md) · [Jurisprudence, visas et veilles](docs/veille-beta4.md) · [Espace client](docs/espace-client.md) · [Bêta 3](docs/beta3.md) · [Revue et négociation](docs/revue-beta3.md) · [Contentieux et pièces](docs/contentieux-beta3.md) · [Rédaction et suivi du temps](docs/atelier-beta3.md)
 
 ## Lancer
 
@@ -108,7 +108,7 @@ La prévisualisation Vite permet de vérifier le HTML public et le sitemap. Apr�
 
 Depuis **Tout l’espace** ou Ctrl K / ⌘ K, recherchez les pièces, contacts de dossiers, messages, décisions et travaux accessibles. Dans **Mes dossiers**, choisissez **Nouveau dossier → Préremplir depuis un document** ou **Classer un message**. L’échéancier propose un export iCalendar et, sur serveur HTTPS, un abonnement en lecture seule aux dates attribuées.
 
-Dans un dossier, **Explorer le dossier** rassemble synthèse, graphe des faits, contradictions, contre-arguments et préparation des objections adverses. Les nouveaux [tableaux Judilibre, contrôles par version et veilles](docs/veille-beta4.md) complètent ces parcours. Dans le suivi client, [partagez des versions précises et recueillez les instructions](docs/espace-client.md) à l’aide d’un lien expirant et d’un code séparé.
+Dans un dossier, **Analyse** rassemble synthèse, graphe des faits, contradictions, contre-arguments et préparation des objections adverses. Les nouveaux [tableaux Judilibre, contrôles par version et veilles](docs/veille-beta4.md) complètent ces parcours. Dans le suivi client, [partagez des versions précises et recueillez les instructions](docs/espace-client.md) à l’aide d’un lien expirant et d’un code séparé.
 
 - Six parcours : recherche, analyse/comparaison contractuelle, rédaction de contrats, actes de procédure, réponse aux conclusions, synthèse de dossier.
 - 45 modèles en contentieux, contrats et conseil. Les conversations conservées reprennent la fiche, les pièces sélectionnées et l’étape du plan. La préparation temporaire reste en mémoire.
@@ -126,6 +126,18 @@ Dans un dossier, **Explorer le dossier** rassemble synthèse, graphe des faits, 
 - Dans **Publications**, rechercher une formulation, filtrer par famille, contrat ou partie représentée et compléter les champs avant l’insertion. **Dans ce document** permet de comparer une clause insérée avec sa dernière publication et de choisir son remplacement. Enregistrer le document pour conserver le texte et sa référence dans le DOCX.
 - Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 - Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
+
+### Retrouver un dossier et reprendre le travail
+
+Depuis l’accueil, ouvrez un dossier récent ou choisissez **Mes dossiers**. La recherche combine plusieurs mots du titre, du client, de la référence, de la matière, du tribunal ou du numéro de RG. Pour retrouver un dossier archivé, choisissez **Clos**.
+
+À l’ouverture, la **Vue d’ensemble** réunit les échéances, les justificatifs attendus, les pièces et les travaux récents. Sélectionnez une ligne pour l’ouvrir ou un titre pour consulter la rubrique complète. Sur téléphone, **Aperçu** ramène à cette vue.
+
+Pour préparer une demande, saisissez votre question dans le dossier. Toutes les pièces sont présélectionnées. Cliquez sur le trombone pour modifier la sélection, puis sur **Ouvrir l’assistant**. Vous pourrez encore relire votre question et vérifier les pièces avant l’envoi.
+
+Sur grand écran, le bouton à gauche du fil d’Ariane réduit ou déploie le menu. Lorsqu’une échéance approche, cliquez sur la cloche puis sur le rappel pour ouvrir l’échéance dans son dossier.
+
+**Rubriques** donne accès à tous les outils. Saisissez par exemple « veille » pour retrouver les références juridiques. Lorsqu’il reste un seul résultat, appuyez sur Entrée. La roue dentée ouvre **Gestion du dossier** pour les coordonnées, la confidentialité, les procédures et la clôture. Les saisies locales dans les rubriques restent disponibles pendant la navigation dans le même dossier. Enregistrez avant de le quitter ou de recharger la page.
 
 ### Traiter les actions du jour
 
@@ -153,7 +165,7 @@ Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **
 
 ### Répondre aux conclusions et suivre l’exécution d’une décision
 
-Dans **Mes dossiers → Conclusions adverses**, ouvrez un jeu de conclusions à partir de la pièce importée. Ajoutez un point par prétention ou moyen, sélectionnez son passage, puis renseignez la réponse, sa pièce d’appui et son état. Lors d’un nouveau jeu, les réponses précédentes sont reprises pour vérification. Rattachez chaque point conservé à son passage dans les nouvelles écritures. Les filtres **Arguments nouveaux** et **Points sans réponse** isolent les ajouts et les lignes encore vides. Vous pouvez aussi revenir au jeu précédent.
+Dans le dossier, sous **Rubriques → Conclusions adverses**, ouvrez un jeu de conclusions à partir de la pièce importée. Ajoutez un point par prétention ou moyen, sélectionnez son passage, puis renseignez la réponse, sa pièce d’appui et son état. Lors d’un nouveau jeu, les réponses précédentes sont reprises pour vérification. Rattachez chaque point conservé à son passage dans les nouvelles écritures. Les filtres **Arguments nouveaux** et **Points sans réponse** isolent les ajouts et les lignes encore vides. Vous pouvez aussi revenir au jeu précédent.
 
 Dans **Exécution des décisions**, sélectionnez le passage du dispositif et confirmez le débiteur, le bénéficiaire et la nature de chaque obligation. Pour une somme d’argent, enregistrez les versements pour actualiser le solde. Pour une obligation de faire, consignez les démarches puis son exécution. Chaque opération peut être reliée à sa pièce justificative.
 
@@ -179,7 +191,7 @@ Dans le dossier, **Aide juridictionnelle → Ajouter une mission** conserve la r
 
 ### Préparer un dossier de plaidoirie
 
-Dans **Mes dossiers → Dossier de plaidoirie → Préparer l’audience**, indiquez la juridiction, le numéro de RG et la toque si nécessaire. Choisissez une version des écritures et relisez son Word avant de la confirmer. Un visa en attente ou des corrections demandées bloquent cette version. Un membre en lecture seule peut exporter une version visée.
+Dans le dossier, sous **Rubriques → Dossier de plaidoirie → Préparer l’audience**, indiquez la juridiction, le numéro de RG et la toque si nécessaire. Choisissez une version des écritures et relisez son Word avant de la confirmer. Un visa en attente ou des corrections demandées bloquent cette version. Un membre en lecture seule peut exporter une version visée.
 
 Cochez les pièces communiquées. Rattachez les originaux manquants ou retirez les pièces que vous ne communiquez pas. L’archive réunit la page de garde PDF, le Word de la version retenue et le bordereau avec les pièces classées par numéro. Pour des PDF ordinaires et dans la limite de 24 Mo, vous pouvez réunir le bordereau et les pièces dans un PDF imprimable. Les formulaires PDF et les signatures se conservent dans l’option en fichiers séparés.
 
@@ -187,13 +199,13 @@ Dans **Dossier de plaidoirie → Retour d’audience**, saisissez les échanges,
 
 ### Clôturer ou rouvrir un dossier
 
-Ouvrez **Clôturer le dossier** pour vérifier les échéances, les justificatifs demandés au client ou signalés lors de la passation et les accusés de remise. Désignez un responsable pour chaque point en attente, puis confirmez. La clôture conserve les travaux, les actions à traiter et les rappels. Le bilan garde la trace des affectations et les échéances passent aux responsables choisis.
+Ouvrez **Gestion du dossier → Clôturer le dossier** pour vérifier les échéances, les justificatifs demandés au client ou signalés lors de la passation et les accusés de remise. Désignez un responsable pour chaque point en attente, puis confirmez. La clôture conserve les travaux, les actions à traiter et les rappels. Le bilan garde la trace des affectations et les échéances passent aux responsables choisis.
 
-Dans **Mes dossiers → Clos**, recherchez le dossier par référence, titre, client ou matière. **Rouvrir le dossier** donne accès au bilan et à son historique avant confirmation. Le dossier rejoint alors les dossiers actifs. Un lecteur peut consulter le bilan sur un dossier partagé.
+Dans **Mes dossiers → Clos**, recherchez le dossier par référence, titre, client ou matière. **Gestion du dossier → Rouvrir le dossier** donne accès au bilan et à son historique avant confirmation. Le dossier rejoint alors les dossiers actifs. Un lecteur peut consulter le bilan sur un dossier partagé.
 
 ### Suivre les contrats signés
 
-Dans **Mes dossiers → Contrats signés**, joignez le PDF signé, indiquez la page et le texte de la clause, la date limite de préavis, la date de reconduction et le responsable. Depuis la liste des dossiers, **Contrats signés** rassemble les décisions et les notifications à traiter. Une fois la notification envoyée, renseignez sa date et joignez le justificatif PDF. Le dossier conserve la clause, les dates et les octets du justificatif associés à cette notification.
+Dans le dossier, sous **Rubriques → Contrats signés**, joignez le PDF signé, indiquez la page et le texte de la clause, la date limite de préavis, la date de reconduction et le responsable. Depuis la liste des dossiers, **Contrats signés** rassemble les décisions et les notifications à traiter. Une fois la notification envoyée, renseignez sa date et joignez le justificatif PDF. Le dossier conserve la clause, les dates et les octets du justificatif associés à cette notification.
 
 ### Remettre une copie expurgée d’une pièce PDF
 
@@ -201,7 +213,7 @@ Dans **Préparer la remise**, renseignez le destinataire, puis choisissez **Pré
 
 ### Suivre les pièces attendues et informer le client
 
-Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans **Mes dossiers → Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
+Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans le dossier, sous **Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
 
 **Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié dans l’espace actif peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
 
@@ -219,7 +231,7 @@ Dans **Modifier la pièce**, indiquez son numéro adverse si elle appartient à 
 
 ### Suivre une échéance ou préparer un relevé d’honoraires
 
-Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confirmez la date, désignez le responsable et programmez son rappel. **Mes dossiers → Voir l’échéancier** rassemble les dates des dossiers accessibles. Le responsable voit son rappel dans l’application à partir du jour choisi et jusqu’au traitement de l’échéance.
+Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confirmez la date, désignez le responsable et programmez son rappel. **Mes dossiers → Échéancier** rassemble les dates des dossiers accessibles. Le responsable voit son rappel dans l’application à partir du jour choisi et jusqu’au traitement de l’échéance.
 
 Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences, les provisions reçues et les travaux supplémentaires proposés. Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit une annexe à remettre au client avec sa facture.
 

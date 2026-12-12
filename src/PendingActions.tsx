@@ -136,6 +136,16 @@ export default function PendingActions({
           <button
             key={row.kind + row.matterId + id}
             className="pending-row"
+            title={labels[row.kind]}
+            aria-label={[
+              labels[row.kind],
+              row.title,
+              row.matterTitle,
+              row.kind === "approval" ? "Version " + row.versionNumber : "",
+              date,
+            ]
+              .filter(Boolean)
+              .join(" · ")}
             onClick={() =>
               row.kind === "approval"
                 ? onVersion(row.draftId, row.versionId)
@@ -145,13 +155,13 @@ export default function PendingActions({
             }
           >
             <Icon size={20} />
-            <strong>{labels[row.kind]}</strong>
+            <strong>
+              {row.kind !== "deadline" && labels[row.kind] + " · "}
+              {row.title}
+            </strong>
             <span className="pending-subject">
               {row.matterTitle}
-              <small>
-                {row.title}
-                {row.kind === "approval" && " · Version " + row.versionNumber}
-              </small>
+              {row.kind === "approval" && " · Version " + row.versionNumber}
             </span>
             <span
               className={

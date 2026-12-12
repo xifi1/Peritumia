@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import type { WatchView, WatchRun } from "../../shared/judilibre-watch";
 const headers = { "x-peritumia-client": "local" };
 test("Dossier · vérifier sur Judilibre, créer une veille et lire les nouveautés manuellement", async ({
@@ -148,6 +149,7 @@ test("Dossier · vérifier sur Judilibre, créer une veille et lire les nouveaut
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "citations");
   const audit = page.getByRole("region", { name: "Références juridiques" });
   await audit
     .getByLabel("Écrit à contrôler")

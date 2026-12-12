@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import type { Locator, Page } from "@playwright/test";
 
 const headers = { "x-peritumia-client": "local" };
@@ -69,6 +70,7 @@ test("Comparer les points adverses entre deux jeux et retrouver la réponse ant�
   page,
 }) => {
   await prepare(page, "Réplique fictive");
+  await openMatterSection(page, "conclusions");
   const board = page.getByRole("region", {
     name: "Réponse aux conclusions adverses",
   });
@@ -145,6 +147,7 @@ test("Suivre séparément le solde d’une condamnation et la remise de clés", 
   page,
 }) => {
   await prepare(page, "Exécution fictive");
+  await openMatterSection(page, "execution");
   const board = page.getByRole("region", { name: "Exécution des décisions" });
   async function obligation(title: string, quote: string, amount?: string) {
     await board

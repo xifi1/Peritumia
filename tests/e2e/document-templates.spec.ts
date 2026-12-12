@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import mammoth from "mammoth";
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import { litigationDocumentTemplates } from "../../shared/litigation-document-templates";
 
 test("Le catalogue permet de retrouver les nouvelles trames par métier", async ({
@@ -273,6 +274,7 @@ test("Le cabinet prépare un dire, télécharge sa première version Word et rep
   await history.getByRole("button", { name: "Fermer", exact: true }).click();
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "client");
   const followup = page.getByRole("region", { name: "Suivi client" });
   const [first, second] = model.expectedPieces!;
   await expect(followup.getByText(first, { exact: true })).toBeVisible();

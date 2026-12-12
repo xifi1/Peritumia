@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 
 test("Le retour d’audience alimente le compte rendu client et le renvoi confirmé", async ({
   page,
@@ -13,6 +14,7 @@ test("Le retour d’audience alimente le compte rendu client et le renvoi confir
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "audience");
   await page.getByRole("button", { name: "Retour d’audience" }).click();
   const report = page.getByRole("dialog", { name: "Retour d’audience" });
   await expect(report).toBeVisible();
@@ -50,6 +52,7 @@ test("Le retour d’audience alimente le compte rendu client et le renvoi confir
     "figure dans l’échéancier",
   );
   await report.getByRole("button", { name: "Retour au dossier" }).click();
+  await openMatterSection(page, "echeances");
   const deadlines = page.getByRole("region", { name: "Échéances du dossier" });
   await expect(deadlines).toContainText("20 mars 2026");
   await deadlines

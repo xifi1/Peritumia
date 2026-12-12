@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import { readFile } from "node:fs/promises";
 import { PDFDocument } from "pdf-lib";
 import JSZip from "jszip";
@@ -112,6 +113,7 @@ test("Deux courriels et une seule pièce imprimée avec les écritures retenues"
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "audience");
   await page.getByRole("button", { name: "Préparer l’audience" }).click();
   const dialog = page.getByRole("dialog", {
     name: "Préparer le dossier de plaidoirie",
@@ -170,6 +172,7 @@ test("Contrat signé, préavis cabinet et preuve de notification conservée", as
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "contrats-signes");
   await page.getByRole("button", { name: "Suivre un contrat signé" }).click();
   let dialog = page.getByRole("dialog");
   await dialog.getByLabel("Intitulé du contrat").fill("Bail de la rue Haute");
@@ -191,6 +194,9 @@ test("Contrat signé, préavis cabinet et preuve de notification conservée", as
   await expect(dialog).not.toBeVisible();
   await page
     .getByRole("button", { name: "Tous les dossiers", exact: false })
+    .click();
+  await page
+    .getByRole("button", { name: "Contrats signés", exact: true })
     .click();
   const portfolio = page.getByRole("region", { name: "Contrats signés" });
   await expect(portfolio).toContainText("Bail de la rue Haute");
@@ -219,6 +225,9 @@ test("Contrat signé, préavis cabinet et preuve de notification conservée", as
   expect(await readFile((await (await downloaded).path())!)).toEqual(evidence);
   await page
     .getByRole("button", { name: "Tous les dossiers", exact: false })
+    .click();
+  await page
+    .getByRole("button", { name: "Contrats signés", exact: true })
     .click();
   await expect(portfolio).toContainText("Aucune décision");
   await portfolio.getByLabel("Afficher les contrats").selectOption("all");

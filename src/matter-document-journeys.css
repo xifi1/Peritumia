@@ -68,27 +68,11 @@
 .matter-journey .matter-info .danger-text {
   font-size: 12px;
 }
-.matter-jumps,
 .clause-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
   align-items: center;
-}
-.matter-jumps {
-  margin: 20px 0 32px;
-  border-block: 1px solid var(--line);
-}
-.matter-jumps a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--ink);
-  text-decoration: none;
-}
-.matter-jumps a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 .matter-journey section[id] {
   scroll-margin-block-start: 24px;
@@ -391,10 +375,6 @@
     align-items: flex-start;
     gap: 13px;
     margin-bottom: 20px;
-  }
-  .matter-jumps {
-    gap: 8px 18px;
-    margin-block: 16px 24px;
   }
   .matter-journey .section-heading {
     align-items: flex-start;

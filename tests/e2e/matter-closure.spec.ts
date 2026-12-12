@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { randomUUID } from "node:crypto";
 import { cabinetTest as test, expect } from "./fixtures";
 
@@ -36,6 +37,7 @@ test("Clôturer, retrouver un dossier clos par client et le rouvrir", async ({
   await button("Mes dossiers").click();
   await row.click();
   await page.setViewportSize({ width: 390, height: 844 });
+  await openMatterSection(page, "gestion");
   await button("Clôturer le dossier").click();
   await expect(
     dialog.getByRole("combobox", { name: /Relevé de compte/ }),
@@ -59,6 +61,7 @@ test("Clôturer, retrouver un dossier clos par client et le rouvrir", async ({
   await expect(row).toHaveCount(0);
   await search.fill("Durand");
   await row.click();
+  await openMatterSection(page, "gestion");
   await button("Rouvrir le dossier").click();
   await dialog.getByText("Historique des clôtures et réouvertures").click();
   await expect(dialog.locator("details")).toContainText(

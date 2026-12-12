@@ -6,6 +6,17 @@ import remarkGfm from "remark-gfm";
 import { splitPieceCitations } from "../shared/citations";
 import type { PieceReference } from "./types";
 import type { Source } from "./types";
+// A destination can arrive after the section heading or an asynchronous list.
+export function focusRow(row: HTMLElement | null) {
+  if (!row) return;
+  const frame = requestAnimationFrame(() => {
+    if (!row.getClientRects().length) return;
+    row.focus({ preventScroll: true });
+    row.scrollIntoView({ block: "nearest" });
+  });
+  return () => cancelAnimationFrame(frame);
+}
+
 export function Modal({
   title,
   children,

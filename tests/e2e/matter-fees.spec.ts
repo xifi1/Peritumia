@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import mammoth from "mammoth";
 import { test, expect } from "./fixtures";
 test("Le cabinet prépare le relevé client avec un supplément accepté et une provision", async ({
@@ -16,6 +17,7 @@ test("Le cabinet prépare le relevé client avec un supplément accepté et une 
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Honoraires du pilote/ }).click();
+  await openMatterSection(page, "honoraires");
   const panel = page.getByRole("region", { name: "Honoraires du dossier" });
   await panel.getByRole("button", { name: "Renseigner la mission" }).click();
   const dialog = page.getByRole("dialog");

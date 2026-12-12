@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect, type APIRequestContext } from "@playwright/test";
 import { register } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
@@ -75,6 +76,7 @@ test("Dossier restreint, double visa et procédure attribuée à un collègue", 
       .getByRole("button", { name: "Mes dossiers", exact: true })
       .click();
     await page.getByRole("button", { name: /Recouvrement Glycines/ }).click();
+    await openMatterSection(page, "gestion");
     await page
       .getByRole("button", { name: "Confidentialité du dossier" })
       .click();

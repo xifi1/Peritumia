@@ -1,6 +1,6 @@
 # Préparer une réponse à partir des preuves du dossier
 
-Dans **Mes dossiers**, ouvrez le dossier puis **Analyse du dossier → Explorer le dossier**. L’ouverture et les contrôles décrits ci-dessous s’appuient sur les informations déjà enregistrées. Ils fonctionnent sans connexion à un modèle d’IA.
+Dans **Mes dossiers**, ouvrez le dossier puis **Analyse**. L’ouverture et les contrôles décrits ci-dessous s’appuient sur les informations déjà enregistrées. Ils fonctionnent sans connexion à un modèle d’IA.
 
 ## Reprendre un dossier
 

@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { cabinetTest as test, expect } from "./fixtures";
 import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
@@ -180,6 +181,7 @@ test("Chronométrer, reprendre et valider avant de décompter le budget", async 
       .getByRole("button", { name: "Mes dossiers", exact: true })
       .click();
     await page.getByRole("button", { name: /Dossier chronométré/ }).click();
+    await openMatterSection(page, "honoraires");
   };
   await open();
   const panel = page.getByRole("region", { name: "Honoraires du dossier" });

@@ -24,12 +24,14 @@ import {
 import "./litigation.css";
 
 export default function LitigationTools({
+  section,
   onAttach,
   matterId,
   drafts,
   pieces,
   readOnly,
 }: {
+  section?: "citations" | "conclusions" | "execution";
   matterId: string;
   drafts: Draft[];
   pieces: Piece[];
@@ -144,14 +146,17 @@ export default function LitigationTools({
     ));
   return (
     <>
-      <CitationAudit
-        onAttach={onAttach}
-        matterId={matterId}
-        drafts={drafts}
-        pieces={pieces}
-        sourceLink={sourceLink}
-      />
+      <div hidden={section !== "citations"}>
+        <CitationAudit
+          onAttach={onAttach}
+          matterId={matterId}
+          drafts={drafts}
+          pieces={pieces}
+          sourceLink={sourceLink}
+        />
+      </div>
       <section
+        hidden={section !== "conclusions"}
         id="dossier-conclusions"
         className="matter-notebook litigation"
         aria-label="Réponse aux conclusions adverses"
@@ -322,6 +327,7 @@ export default function LitigationTools({
         )}
       </section>
       <section
+        hidden={section !== "execution"}
         id="dossier-execution"
         className="matter-notebook litigation"
         aria-label="Exécution des décisions"

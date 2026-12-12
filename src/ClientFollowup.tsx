@@ -8,7 +8,7 @@ import {
 import { api } from "./api";
 import { DepositMailbox, makeDepositLink } from "./ClientDeposits";
 import { ClientPortal } from "./ClientPortal";
-import { Modal } from "./components";
+import { focusRow, Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import type {
   FollowupData,
@@ -25,6 +25,7 @@ type Props = {
   templates: TeamTemplate[];
   readOnly: boolean;
   refreshKey?: number;
+  focusId?: string;
   onPiecesChanged?: () => void | Promise<void>;
 };
 
@@ -51,6 +52,7 @@ export default function ClientFollowup({
   templates,
   readOnly,
   refreshKey,
+  focusId,
   onPiecesChanged,
 }: Props) {
   const path = "/matters/" + matter.id + "/client";
@@ -208,7 +210,11 @@ export default function ClientFollowup({
             )}
             <ul className="client-request-list">
               {data.requests.map((r) => (
-                <li key={r.id}>
+                <li
+                  key={r.id}
+                  tabIndex={focusId === r.id ? -1 : undefined}
+                  ref={focusId === r.id ? focusRow : undefined}
+                >
                   <div>
                     <strong>{r.label}</strong>
                     <small>

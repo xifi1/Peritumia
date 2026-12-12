@@ -2,7 +2,7 @@
 
 ## Rattacher la bonne personne morale
 
-Depuis **Mes dossiers**, ouvrez **Nouveau dossier** ou un premier contact. Pour un dossier existant, ouvrez **Entreprises** dans la navigation du dossier et choisissez **Rattacher une entreprise** ou **Gérer les entreprises**.
+Depuis **Mes dossiers**, ouvrez **Nouveau dossier** ou un premier contact. Pour un dossier existant, ouvrez **Rubriques → Entreprises** et choisissez **Rattacher une entreprise** ou **Gérer les entreprises**.
 
 1. Pour le client ou une partie, [recherchez une entreprise](recherche-entreprises.md) par son nom, son SIREN ou le SIRET d’un établissement. La saisie dans le formulaire reste locale jusqu’à l’action de recherche.
 2. Sélectionnez la fiche après contrôle du numéro, de la dénomination et de l’adresse. Pour un client déjà enregistré au dossier, la dénomination officielle complète son nom sans le remplacer. Vérifiez le rôle de chaque partie.

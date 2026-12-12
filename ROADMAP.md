@@ -208,3 +208,13 @@ Les [douze évolutions de la bêta 4](docs/beta4.md) étendent les parcours du c
 - [x] Classer un message, transformer une date en échéance et exporter ou suivre les dates dans un agenda.
 - [x] Publier une sélection pour un client et recueillir des instructions avec un accès révocable.
 - [ ] Faire relire un dossier complet par des professionnels et mesurer les omissions, faux rapprochements et corrections nécessaires avant diffusion.
+
+### Quinzième lot — accueil et navigation dans les dossiers
+
+La [bêta 5](docs/beta5.md) raccourcit les parcours depuis l’accueil et la liste des dossiers.
+
+- [x] Accéder depuis l’accueil aux dossiers récents, aux actions et aux rappels d’échéance.
+- [x] Retrouver un dossier actif ou clos par plusieurs critères et revenir aux résultats filtrés.
+- [x] Ouvrir une vue d’ensemble, puis une rubrique à la fois, avec un sommaire filtrable sur ordinateur et téléphone.
+- [x] Conserver la question et les pièces choisies en ouvrant l’assistant depuis le dossier.
+- [ ] Compléter les [mesures de navigation](docs/audit-ux-dossiers.md) par des essais sur appareils physiques et avec un lecteur d’écran.

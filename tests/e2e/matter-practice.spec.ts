@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect } from "./fixtures";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { readFile } from "node:fs/promises";
@@ -20,6 +21,7 @@ test("Suivre une mission AJ et remettre au client sa fiche d’options", async (
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Affaire des Amandiers/ }).click();
+  await openMatterSection(page, "aide");
   const aid = page.getByRole("region", { name: "Aide juridictionnelle" });
   const modal = page.getByRole("dialog");
   await aid.getByRole("button", { name: "Ajouter une mission" }).click();
@@ -34,6 +36,7 @@ test("Suivre une mission AJ et remettre au client sa fiche d’options", async (
   await modal.getByLabel("Prochaine relance").fill("2020-05-04");
   await modal.getByRole("button", { name: "Enregistrer la mission" }).click();
   await expect(aid).toContainText("Attestation à corriger");
+  await openMatterSection(page, "options");
   const panel = page.getByRole("region", { name: "Premier rendez-vous" });
   await panel.getByRole("button", { name: "Comparer les options" }).click();
   await modal
@@ -82,6 +85,9 @@ test("Suivre une mission AJ et remettre au client sa fiche d’options", async (
     await task.destroy();
   }
   await page.getByRole("button", { name: /Tous les dossiers/ }).click();
+  await page
+    .getByRole("button", { name: "Aide juridictionnelle", exact: true })
+    .click();
   await expect(aid).toContainText("Greffe civil");
   await aid.getByRole("button", { name: "Modifier la mission" }).click();
   await modal
@@ -149,15 +155,21 @@ test("Le cabinet dispose des mêmes parcours sur mobile et conserve son propre s
   await page
     .getByRole("button", { name: /Dossier partagé.*Client fictif/ })
     .click();
-  for (const name of [
-    "Préparer la remise",
-    "Préparer un dépôt Télérecours",
-    "Ajouter une mission",
-    "Comparer les options",
-  ]) {
+  await openMatterSection(page, "remises");
+  for (const name of ["Préparer la remise", "Préparer un dépôt Télérecours"]) {
     await expect(page.getByRole("button", { name, exact: true })).toBeVisible();
   }
-  await page.getByRole("button", { name: "Comparer les options" }).click();
+  await openMatterSection(page, "aide");
+  await expect(
+    page.getByRole("button", { name: "Ajouter une mission", exact: true }),
+  ).toBeVisible();
+  await openMatterSection(page, "options");
+  const compare = page.getByRole("button", {
+    name: "Comparer les options",
+    exact: true,
+  });
+  await expect(compare).toBeVisible();
+  await compare.click();
   const dialog = page.getByRole("dialog");
   await dialog.getByLabel("Objectif du client").fill("Éviter une rupture");
   await dialog.getByRole("checkbox", { name: "Négociation" }).check();

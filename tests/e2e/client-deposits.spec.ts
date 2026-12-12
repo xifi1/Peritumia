@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 
 const headers = { "x-peritumia-client": "local" };
 test("Du courrier de relance au dépôt mobile, puis à la vérification des originaux", async ({
@@ -44,6 +45,7 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
   await page
     .getByRole("button", { name: /Collecte des justificatifs/ })
     .click();
+  await openMatterSection(page, "client");
   const followup = page.getByRole("region", { name: "Suivi client" });
   await followup.getByRole("button", { name: "Préparer une relance" }).click();
   const dialog = page.getByRole("dialog");

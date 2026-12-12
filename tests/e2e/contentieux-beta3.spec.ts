@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect, type Page } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import { PDFDocument } from "pdf-lib";
 import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
@@ -75,6 +76,7 @@ test("Contrôler les citations, préparer la réplique et confronter deux preuve
     ["Reçu.md", receipt],
     ["Décision.md", "Cass. 22-12.345\nRéponse de la Cour\n" + quotation],
   ]);
+  await openMatterSection(page, "citations");
   const audit = page.getByRole("region", { name: "Références juridiques" });
   await audit
     .getByLabel("Écrit à contrôler")
@@ -106,6 +108,7 @@ test("Contrôler les citations, préparer la réplique et confronter deux preuve
     consent: true,
   });
 
+  await openMatterSection(page, "conclusions");
   const board = page.getByRole("region", {
     name: "Réponse aux conclusions adverses",
   });
@@ -135,6 +138,7 @@ test("Contrôler les citations, préparer la réplique et confronter deux preuve
   expect(word.value).toContain(receipt);
   expect(word.value).toContain(claim);
 
+  await openMatterSection(page, "suivi");
   const book = page.getByRole("region", { name: "Suivi du dossier" });
   await book.getByRole("button", { name: "Repérer les événements" }).click();
   await book
@@ -197,6 +201,7 @@ test("Tamponner une copie PDF depuis le bordereau et vérifier son aperçu", asy
     ["Preuve.pdf", buffer],
     ["Exclure.pdf", excluded],
   ]);
+  await openMatterSection(page, "pieces");
   await page.getByRole("button", { name: "Tamponner les pièces PDF" }).click();
   const modal = page.getByRole("dialog", { name: "Tamponner les pièces PDF" });
   await modal

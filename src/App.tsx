@@ -5,6 +5,7 @@ import type { WorkspaceHit } from "../shared/workspace-search";
 import ResearchInbox from "./ResearchInbox";
 import "./workflow-journeys.css";
 import "./legi.css";
+import "./desk.css";
 import type { JudilibreDecision } from "../shared/judilibre";
 import {
   judilibreSelectionLimit,
@@ -50,6 +51,11 @@ import { AssignedApprovals } from "./VersionApprovalPanel";
 import DocumentHistory from "./DocumentHistory";
 import { documentText } from "./DocumentText";
 import MatterPieces from "./MatterPieces";
+import MatterWorkspace, {
+  isLitigationSection,
+  type MatterSection,
+} from "./MatterWorkspace";
+import MatterDirectory, { type DirectoryView } from "./MatterDirectory";
 import MatterWorkList from "./MatterWorkList";
 import type { ContractAssemblyRequest } from "../shared/contract-assembly";
 import {
@@ -62,6 +68,7 @@ import {
 } from "../shared/workflows";
 import {
   useEffect,
+  useMemo,
   useCallback,
   useRef,
   useState,
@@ -91,6 +98,7 @@ import {
   ShieldCheck,
   ClockCounterClockwise,
   LockSimple,
+  Folders,
   Users,
   Key,
   CheckCircle,
@@ -304,7 +312,23 @@ export default function App({
   const [messages, setMessages] = useState<Message[]>([]);
   const [conversationId, setConversationId] = useState<string>();
   const [matterId, setMatterId] = useState("");
-  const [selectedMatter, setSelectedMatter] = useState("");
+  const [selectedMatter, selectMatter] = useState("");
+  const [matterSection, changeSection] = useState<MatterSection>("overview");
+  const [focusRowId, setFocusRowId] = useState<string>();
+  function setMatterSection(section: MatterSection, rowId?: string) {
+    changeSection(section);
+    setFocusRowId(rowId);
+  }
+  const [directoryView, setDirectoryView] = useState<DirectoryView>("list");
+  function setSelectedMatter(
+    id: string,
+    section: MatterSection = "overview",
+    rowId?: string,
+  ) {
+    selectMatter(id);
+    setMatterSection(section, rowId);
+    if (!id) setDirectoryView("list");
+  }
   const [pieceIds, setPieceIds] = useState<string[]>([]);
   const [tempPieces, setTempPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
@@ -431,6 +455,18 @@ export default function App({
   }>();
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const desk = page === "home" || page === "matters";
+  const [railOnly, setRailOnly] = useState(false);
+  const [wideDesk, setWideDesk] = useState(
+    () => matchMedia("(min-width: 1152px)").matches,
+  );
+  useEffect(() => {
+    const screen = matchMedia("(min-width: 1152px)");
+    const update = () => setWideDesk(screen.matches);
+    screen.addEventListener("change", update);
+    return () => screen.removeEventListener("change", update);
+  }, []);
+  const pinned = desk && wideDesk && !railOnly && !menuOpen;
   const menuButton = useRef<HTMLButtonElement>(null);
   const closeMenuButton = useRef<HTMLButtonElement>(null);
   const mainContent = useRef<HTMLElement>(null);
@@ -585,7 +621,11 @@ export default function App({
       );
     setError("");
   }
-  function newSession(t = tasks[0], mid = "") {
+  function newSession(
+    t = tasks[0],
+    mid = "",
+    preparation?: { text: string; pieces: string[] },
+  ) {
     if (readOnly) {
       setNotice(
         "Votre rôle permet la consultation des dossiers et documents partagés.",
@@ -603,10 +643,17 @@ export default function App({
     legiLoad.current++;
     setLegiArticles([]);
     setDecisions([]);
-    setPrompt("");
+    setPrompt(preparation?.text ?? "");
     setMatterId(mid);
     setPieceIds(
-      state.pieces.filter((p) => p.matterId === mid && mid).map((p) => p.id),
+      state.pieces
+        .filter(
+          (p) =>
+            mid &&
+            p.matterId === mid &&
+            (!preparation || preparation.pieces.includes(p.id)),
+        )
+        .map((p) => p.id),
     );
     setTempPieces([]);
     setError("");
@@ -1066,9 +1113,14 @@ export default function App({
     navigate("editor");
     return true;
   }
-  function visitMatter(id: string) {
+  function visitMatter(
+    id: string,
+    section: MatterSection = "overview",
+    rowId?: string,
+  ) {
     setFilter("");
-    setSelectedMatter(id);
+    setDirectoryView("list");
+    setSelectedMatter(id, section, rowId);
     setShowClosed(!!state.matters.find((m) => m.id === id)?.closedAt);
     navigate("matters");
   }
@@ -1104,15 +1156,21 @@ export default function App({
           return;
         }
       } else if (hit.mid && fresh.matters.some((m) => m.id === hit.mid)) {
-        visitMatter(hit.mid);
-        if (hit.kind === "email" || hit.kind === "decision") {
-          const anchor =
-            hit.kind === "email" ? "message-" + hit.id : "dossier-citations";
+        visitMatter(
+          hit.mid,
+          hit.kind === "email"
+            ? "pieces"
+            : hit.kind === "decision"
+              ? "citations"
+              : "overview",
+        );
+        if (hit.kind === "email") {
+          const anchor = "message-" + hit.id;
           const root = mainContent.current;
           if (root) {
             const show = () => {
               const el = document.getElementById(anchor);
-              if (!el) return false;
+              if (!el || el.closest("[hidden]")) return false;
               if (el instanceof HTMLDetailsElement) el.open = true;
               el.scrollIntoView({ block: "start" });
               return true;
@@ -1147,6 +1205,7 @@ export default function App({
     );
     setShowClosed(false);
     setFilter("");
+    setDirectoryView("list");
     setSelectedMatter(m.id);
     navigate("matters");
     setNotice(
@@ -1224,13 +1283,15 @@ export default function App({
   );
   const currentMatter = state.matters.find((m) => m.id === selectedMatter);
   const activeMatters = state.matters.filter((m) => !m.closedAt);
-  const matterList = showClosed
-    ? state.matters.filter((m) => m.closedAt)
-    : activeMatters;
-  const matchingMatters = matterList.filter((m) =>
-    `${m.reference} ${m.title} ${m.client} ${m.area}`
-      .toLowerCase()
-      .includes(filter.trim().toLowerCase()),
+  const matterPieces = useMemo(
+    () => state.pieces.filter((p) => p.matterId === selectedMatter),
+    [state.pieces, selectedMatter],
+  );
+  const matterDrafts = state.drafts.filter(
+    (d) => d.matterId === selectedMatter,
+  );
+  const matterConversations = state.conversations.filter(
+    (c) => c.matterId === selectedMatter,
   );
   const attached = [
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
@@ -1662,8 +1723,17 @@ export default function App({
       </div>
     );
   }
+  const reminders = (
+    <DeadlineReminders
+      key={identity.workspace.id}
+      compact={desk}
+      onMatter={(id, row) => visitMatter(id, "echeances", row)}
+    />
+  );
   return (
-    <div className="app-shell">
+    <div
+      className={`app-shell${desk ? " desk" : ""}${pinned ? " desk-pinned" : ""}`}
+    >
       {showPlanWelcome && (
         <Modal
           title="Votre forfait ChatGPT est connecté"
@@ -1717,10 +1787,17 @@ export default function App({
       )}
       <aside
         id="workspace-menu"
+        onClick={(event) => {
+          if (event.detail > 0 && (event.target as Element).closest("button"))
+            event.currentTarget.dataset.dismissed = "true";
+        }}
+        onPointerLeave={(event) => {
+          delete event.currentTarget.dataset.dismissed;
+        }}
         role={menuOpen ? "dialog" : undefined}
         aria-modal={menuOpen || undefined}
         aria-label="Navigation de l’espace de travail"
-        className={`sidebar ${menuOpen ? "open" : ""}`}
+        className={`sidebar ${menuOpen ? "open" : pinned ? "pinned" : ""}`}
         onKeyDown={(event) => {
           if (!menuOpen) return;
           if (event.key === "Escape") {
@@ -1761,6 +1838,7 @@ export default function App({
             P
           </span>
           <span className="brand-name">Peritumia</span>
+          {pinned && <span className="test-badge">Pilote</span>}
         </button>
         <div className="workspace-label">
           <span className="workspace-avatar" aria-hidden="true">
@@ -1885,12 +1963,16 @@ export default function App({
             <button
               ref={menuButton}
               className="workspace-menu-trigger"
-              aria-label="Ouvrir le menu"
+              aria-label={pinned ? "Réduire le menu" : "Ouvrir le menu"}
+              title={pinned ? "Réduire le menu" : "Ouvrir le menu"}
               aria-controls="workspace-menu"
-              aria-expanded={menuOpen}
-              onClick={() => setMenuOpen(true)}
+              aria-expanded={menuOpen || pinned}
+              onClick={() => {
+                if (desk && wideDesk) setRailOnly(!railOnly);
+                else setMenuOpen(true);
+              }}
             >
-              <SidebarSimple size={19} /> Menu
+              <SidebarSimple size={19} /> {!pinned && "Menu"}
             </button>
             <span className="workspace-divider" aria-hidden="true" />
             <strong>{pageTitles[page]}</strong>
@@ -1908,15 +1990,19 @@ export default function App({
             </button>
             <button
               className="top-search"
+              aria-label="Rechercher un dossier"
+              title="Rechercher un dossier"
               onClick={() => {
                 setSelectedMatter("");
+                setFilter("");
                 navigate("matters");
                 requestAnimationFrame(() => matterSearchRef.current?.focus());
               }}
             >
-              <MagnifyingGlass size={17} />
+              <Folders size={18} />
               <span>Rechercher un dossier</span>
             </button>
+            {desk && reminders}
             <span className="top-divider" />
             <button
               className="workspace-wordmark"
@@ -1927,16 +2013,7 @@ export default function App({
             </button>
           </div>
         </header>
-        <DeadlineReminders
-          key={identity.workspace.id}
-          onMatter={(id) => {
-            setSelectedMatter(id);
-            navigate("matters");
-            requestAnimationFrame(() =>
-              document.getElementById("dossier-echeances")?.scrollIntoView(),
-            );
-          }}
-        />
+        {!desk && reminders}
         {readOnly && (
           <div className="read-only-notice">
             Lecture seule · Vous pouvez consulter et exporter les documents
@@ -2014,7 +2091,7 @@ export default function App({
                 <p className="home-introduction">
                   {readOnly
                     ? "Retrouvez les dossiers et les documents partagés par le cabinet."
-                    : "Posez une question à l’assistant ou partez d’un modèle pour préparer un document."}
+                    : "Retrouvez vos dossiers, traitez les demandes en attente ou commencez un document."}
                 </p>
               </div>
               <button
@@ -2026,30 +2103,10 @@ export default function App({
               </button>
             </div>
             {!readOnly && (
-              <>
-                <ResearchInbox onOpen={visitMatter} />
-                <PendingActions
-                  pieces={state.pieces}
-                  revision={approvalRevision}
-                  onAccepted={() =>
-                    void refresh().catch((e) =>
-                      setError(
-                        "Pièce acceptée. Actualisation du dossier impossible. " +
-                          e.message,
-                      ),
-                    )
-                  }
-                  onPiece={openPiece}
-                  onProcedure={(id) => {
-                    setSelectedMatter(id);
-                    setFilter("");
-                    setShowClosed(
-                      !!state.matters.find((m) => m.id === id)?.closedAt,
-                    );
-                    navigate("matters");
-                  }}
-                  onVersion={openVersion}
-                />
+              <ResearchInbox onOpen={(id) => visitMatter(id, "citations")} />
+            )}
+            {!readOnly && (
+              <div className="home-question">
                 {composer(true)}
                 <div className="composer-caption">
                   <span>
@@ -2073,30 +2130,26 @@ export default function App({
                     </button>
                   )}
                 </div>
-                <div className="section-heading">
-                  <h2>Choisir un parcours</h2>
-                </div>
-                <div className="tool-grid">
-                  {tasks.map((t) => (
-                    <button
-                      className="tool-card"
-                      key={t.id}
-                      onClick={() => newSession(t)}
-                    >
-                      <span className="tool-icon">
-                        <t.icon size={23} weight="regular" />
-                      </span>
-                      <div className="tool-copy">
-                        <h3>{t.title}</h3>
-                        <p>{t.description}</p>
-                      </div>
-                      <ArrowUpRight className="tool-arrow" size={18} />
-                    </button>
-                  ))}
-                </div>
-              </>
+              </div>
             )}
             <div className="home-bottom">
+              {!readOnly && (
+                <PendingActions
+                  pieces={state.pieces}
+                  revision={approvalRevision}
+                  onAccepted={() =>
+                    void refresh().catch((e) =>
+                      setError(
+                        "Pièce acceptée. Actualisation du dossier impossible. " +
+                          e.message,
+                      ),
+                    )
+                  }
+                  onPiece={openPiece}
+                  onProcedure={(id) => visitMatter(id, "gestion")}
+                  onVersion={openVersion}
+                />
+              )}
               <section className="recent-section">
                 <div className="section-heading compact">
                   <h2>Vos dossiers récents</h2>
@@ -2104,6 +2157,7 @@ export default function App({
                     className="text-button"
                     onClick={() => {
                       setSelectedMatter("");
+                      setFilter("");
                       setShowClosed(false);
                       navigate("matters");
                     }}
@@ -2118,8 +2172,7 @@ export default function App({
                       className="recent-row"
                       key={m.id}
                       onClick={() => {
-                        setSelectedMatter(m.id);
-                        navigate("matters");
+                        visitMatter(m.id);
                       }}
                     >
                       <span className="folder-tile">
@@ -2176,31 +2229,56 @@ export default function App({
                   </div>
                 )}
               </section>
-              <section className="openlegi-card">
-                <div className="openlegi-heading">
-                  <BookOpen size={21} />
-                  <span>Sources juridiques</span>
-                  <span
-                    className={`connection-dot ${status?.openlegi.connected ? "ready" : ""}`}
-                  />
-                </div>
-                <p>
-                  Consultez la bibliothèque LEGI locale ou recherchez une
-                  référence en ligne avec Openlegi.
-                </p>
-                <button onClick={() => navigate("sources")}>
-                  Explorer les sources
-                  <ArrowUpRight size={16} />
-                </button>
-                <small>
-                  {status?.openlegi.connected
-                    ? `${status.openlegi.tools} outils Openlegi disponibles`
-                    : status?.openlegi.configured
-                      ? "Connexion Openlegi à vérifier"
-                      : "Ajoutez votre connexion Openlegi"}
-                </small>
-              </section>
             </div>
+            {!readOnly && (
+              <>
+                <div className="section-heading">
+                  <h2>Choisir un parcours</h2>
+                </div>
+                <div className="tool-grid">
+                  {tasks.map((t) => (
+                    <button
+                      className="tool-card"
+                      key={t.id}
+                      onClick={() => newSession(t)}
+                    >
+                      <span className="tool-icon">
+                        <t.icon size={23} weight="regular" />
+                      </span>
+                      <div className="tool-copy">
+                        <h3>{t.title}</h3>
+                        <p>{t.description}</p>
+                      </div>
+                      <ArrowUpRight className="tool-arrow" size={18} />
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+            <section className="openlegi-card">
+              <div className="openlegi-heading">
+                <BookOpen size={21} />
+                <span>Sources juridiques</span>
+                <span
+                  className={`connection-dot ${status?.openlegi.connected ? "ready" : ""}`}
+                />
+              </div>
+              <p>
+                Consultez la bibliothèque LEGI locale ou recherchez une
+                référence en ligne avec Openlegi.
+              </p>
+              <button onClick={() => navigate("sources")}>
+                Explorer les sources
+                <ArrowUpRight size={16} />
+              </button>
+              <small>
+                {status?.openlegi.connected
+                  ? `${status.openlegi.tools} outils Openlegi disponibles`
+                  : status?.openlegi.configured
+                    ? "Connexion Openlegi à vérifier"
+                    : "Ajoutez votre connexion Openlegi"}
+              </small>
+            </section>
             {onboarding && onboarding.status !== "completed" && (
               <div className="setup-invitation home-setup">
                 <div>
@@ -2608,467 +2686,372 @@ export default function App({
             </div>
           </div>
         )}
-        {page === "matters" && (
-          <div className="standard-content matter-journey">
-            {currentMatter && (
-              <button
-                className="text-button matter-back"
-                onClick={() => {
-                  setShowClosed(!!currentMatter.closedAt);
-                  setSelectedMatter("");
-                }}
-              >
-                ← Tous les dossiers
-              </button>
-            )}
-            <div className="page-heading">
-              <div>
-                <h1>{currentMatter ? currentMatter.title : "Mes dossiers"}</h1>
-                {currentMatter && (
-                  <p>
-                    {[
-                      currentMatter.reference,
-                      currentMatter.client,
-                      currentMatter.area,
-                      currentMatter.court,
-                      currentMatter.docket && "RG " + currentMatter.docket,
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                )}
-              </div>
-              {!readOnly && (
-                <button
-                  className="primary"
-                  onClick={() =>
-                    currentMatter
-                      ? newSession(tasks[0], currentMatter.id)
-                      : setModal("matter")
-                  }
-                >
-                  <Plus size={17} />
-                  {currentMatter
-                    ? "Travailler sur ce dossier"
-                    : "Nouveau dossier"}
-                </button>
-              )}
-            </div>
-            {!readOnly && !currentMatter && (
-              <div className="workspace-tools">
-                <button className="secondary" onClick={() => showTriage(true)}>
-                  Classer un message
-                </button>
-              </div>
-            )}
-            {!readOnly && (
-              <IntakePanel
-                onChange={() => setCompanyRevision((n) => n + 1)}
-                key={currentMatter?.id ?? "registry"}
-                matter={currentMatter}
+        {page === "matters" &&
+          (currentMatter ? (
+            <MatterWorkspace
+              key={currentMatter.id}
+              matter={currentMatter}
+              pieces={matterPieces}
+              drafts={matterDrafts}
+              conversations={matterConversations}
+              readOnly={readOnly}
+              uploading={uploading}
+              section={matterSection}
+              onSelect={setMatterSection}
+              onBack={() => {
+                setShowClosed(!!currentMatter.closedAt);
+                selectMatter("");
+                requestAnimationFrame(() => {
+                  const row = document.querySelector<HTMLElement>(
+                    '.matter-directory [data-matter-id="' +
+                      currentMatter.id +
+                      '"]',
+                  );
+                  if (row) {
+                    row.focus({ preventScroll: true });
+                    row.scrollIntoView({ block: "nearest" });
+                  } else mainContent.current?.focus({ preventScroll: true });
+                });
+              }}
+              onStart={(preparation) =>
+                newSession(tasks[0], currentMatter.id, preparation)
+              }
+              preparingDisabled={!!busy || uploading}
+              onCreate={() =>
+                void createDraft("", "Nouveau document", currentMatter.id)
+              }
+              onImport={() => importFiles(currentMatter.id, false, false)}
+              onDraft={openDraft}
+              onPiece={openPiece}
+              onConversation={loadConversation}
+              panels={{
+                gestion: (
+                  <section className="matter-management">
+                    <h2>Gestion du dossier</h2>
+                    <div>
+                      <h3>Parties et coordonnées</h3>
+                      {currentMatter.contacts && (
+                        <details className="matter-contact">
+                          <summary>Coordonnées du dossier</summary>
+                          {currentMatter.contacts}
+                        </details>
+                      )}
+
+                      {readOnly && !currentMatter.contacts && (
+                        <p>Coordonnées non renseignées.</p>
+                      )}
+                      {!readOnly && (
+                        <IntakePanel
+                          onChange={() => setCompanyRevision((n) => n + 1)}
+                          key={currentMatter?.id ?? "registry"}
+                          matter={currentMatter}
+                          team={scope === "team"}
+                          onCreate={(file) => {
+                            setOpeningContact(file);
+                            setModal("matter");
+                          }}
+                        />
+                      )}
+                    </div>
+                    <div>
+                      <h3>Accès et organisation</h3>
+                      <MatterControls
+                        key={"controls-" + currentMatter.id}
+                        matter={currentMatter}
+                        user={identity.user.id}
+                        drafts={matterDrafts}
+                        readOnly={readOnly}
+                        refresh={async () => {
+                          setNotebookRevision((n) => n + 1);
+                          await refresh();
+                        }}
+                        onDraft={openDraft}
+                        onVersion={openVersion}
+                      />
+                    </div>
+                    <div>
+                      <h3>Clôture et conservation</h3>
+                      <Suspense
+                        fallback={<Busy text="Ouverture de la rubrique…" />}
+                      >
+                        <MatterClosure
+                          key={"closure-" + currentMatter.id}
+                          matter={currentMatter}
+                          readOnly={readOnly}
+                          onChanged={(updated) => {
+                            setState((old) => ({
+                              ...old,
+                              matters: old.matters.map((m) =>
+                                m.id === updated.id ? updated : m,
+                              ),
+                            }));
+                            window.dispatchEvent(new Event(deadlinesChanged));
+                          }}
+                        />
+                      </Suspense>
+                    </div>
+                    {!readOnly && (
+                      <div className="matter-delete">
+                        <button
+                          className="danger-text"
+                          disabled={readOnly}
+                          onClick={() =>
+                            setDeleting({
+                              kind: "matters",
+                              id: currentMatter.id,
+                              label: "ce dossier et tous ses travaux",
+                            })
+                          }
+                        >
+                          <Trash size={15} />
+                          Supprimer le dossier
+                        </button>
+                      </div>
+                    )}
+                  </section>
+                ),
+                analyse: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <CaseAnalysis
+                      onSection={setMatterSection}
+                      key={currentMatter.id}
+                      matter={currentMatter}
+                      pieces={matterPieces}
+                      readOnly={readOnly}
+                      onOpen={openPiece}
+                      onDraft={(text, title) =>
+                        createDraft(text, title, currentMatter.id, false)
+                      }
+                      onAsk={
+                        busy || uploading || readOnly
+                          ? undefined
+                          : (prompt, ids) => {
+                              newSession(tasks[0], currentMatter.id);
+                              setPrompt(prompt);
+                              setPieceIds(ids);
+                            }
+                      }
+                    />
+                  </Suspense>
+                ),
+                entreprises: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <MatterCompanies
+                      key={currentMatter.id}
+                      matter={currentMatter}
+                      revision={companyRevision}
+                      readOnly={readOnly}
+                      team={scope === "team"}
+                      onImport={updatePiece}
+                      onSettings={() => {
+                        setSettingsTab("inpi");
+                        navigate("settings");
+                      }}
+                      onDraft={(text, title) =>
+                        createDraft(text, title, currentMatter.id, false)
+                      }
+                    />
+                  </Suspense>
+                ),
+                pieces: (
+                  <MatterPieces
+                    key={`pieces-${currentMatter.id}`}
+                    matter={currentMatter}
+                    pieces={matterPieces}
+                    readOnly={readOnly}
+                    uploading={uploading}
+                    onImport={() => importFiles(currentMatter.id, false, false)}
+                    onOpen={openPiece}
+                    onDelete={(p) =>
+                      setDeleting({
+                        kind: "pieces",
+                        id: p.id,
+                        label: p.label || p.name,
+                      })
+                    }
+                    onChange={updatePiece}
+                  />
+                ),
+                revue: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <DocumentReviews
+                      key={"reviews-" + currentMatter.id}
+                      matterId={currentMatter.id}
+                      pieces={matterPieces}
+                      readOnly={readOnly}
+                      onPiece={openPiece}
+                    />
+                  </Suspense>
+                ),
+                audience: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <HearingBundle
+                      key={"hearing-" + currentMatter.id}
+                      matter={currentMatter}
+                      readOnly={readOnly}
+                      onSaved={refresh}
+                      onDraft={openDraft}
+                    />
+                  </Suspense>
+                ),
+                remises: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <MatterDelivery
+                      key={"delivery-" + currentMatter.id}
+                      matterId={currentMatter.id}
+                      pieces={matterPieces}
+                      readOnly={readOnly}
+                    />
+                  </Suspense>
+                ),
+                suivi: (
+                  <MatterNotebook
+                    key={"notes-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    pieces={matterPieces}
+                    drafts={matterDrafts}
+                    refreshKey={notebookRevision}
+                    readOnly={readOnly}
+                    onEdit={setNoteEditor}
+                    onPiece={openPiece}
+                    onVersion={(d, id) => {
+                      setHistoryVersion(id);
+                      setHistoryDraft(d);
+                    }}
+                  />
+                ),
+                litige: (
+                  <Suspense
+                    fallback={<Busy text="Ouverture de la rubrique…" />}
+                  >
+                    <LitigationTools
+                      section={
+                        isLitigationSection(matterSection)
+                          ? matterSection
+                          : undefined
+                      }
+                      onAttach={
+                        readOnly || busy || uploading
+                          ? undefined
+                          : (d) => attachDecision(d, currentMatter.id)
+                      }
+                      drafts={matterDrafts}
+                      key={"litigation-" + currentMatter.id}
+                      matterId={currentMatter.id}
+                      pieces={matterPieces}
+                      readOnly={readOnly}
+                    />
+                  </Suspense>
+                ),
+                client: (
+                  <ClientFollowup
+                    onPiecesChanged={refresh}
+                    key={"client-" + currentMatter.id}
+                    focusId={
+                      matterSection === "client" ? focusRowId : undefined
+                    }
+                    matter={currentMatter}
+                    pieces={matterPieces}
+                    templates={state.teamTemplates ?? []}
+                    readOnly={readOnly}
+                    refreshKey={notebookRevision}
+                  />
+                ),
+                "contrats-signes": (
+                  <SignedContracts
+                    key={"contracts-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    matters={state.matters}
+                    readOnly={readOnly}
+                  />
+                ),
+                options: (
+                  <ResolutionSheetPanel
+                    key={"options-" + currentMatter.id}
+                    matterId={currentMatter.id}
+                    readOnly={readOnly}
+                  />
+                ),
+                echeances: (
+                  <DeadlinePanel
+                    key={"dates-" + currentMatter.id}
+                    focusId={
+                      matterSection === "echeances" ? focusRowId : undefined
+                    }
+                    matter={currentMatter}
+                    pieces={state.pieces}
+                    readOnly={readOnly}
+                    onPiece={openPiece}
+                    onVersion={openVersion}
+                  />
+                ),
+                honoraires: (
+                  <MatterFees
+                    key={"fees-" + currentMatter.id}
+                    matter={currentMatter}
+                    readOnly={readOnly}
+                  />
+                ),
+                aide: (
+                  <LegalAid
+                    key={"aid-" + currentMatter.id}
+                    matters={state.matters}
+                    matterId={currentMatter.id}
+                    readOnly={readOnly}
+                  />
+                ),
+                travaux: (
+                  <MatterWorkList
+                    custom={state.teamTemplates}
+                    readOnly={readOnly}
+                    key={currentMatter.id}
+                    drafts={matterDrafts}
+                    conversations={matterConversations}
+                    onDraft={openDraft}
+                    onConversation={loadConversation}
+                    onCreate={() =>
+                      void createDraft("", "Nouveau document", currentMatter.id)
+                    }
+                    onModel={() => navigate("templates")}
+                  />
+                ),
+              }}
+            />
+          ) : (
+            <div className="standard-content matter-journey">
+              <MatterDirectory
+                state={state}
+                readOnly={readOnly}
                 team={scope === "team"}
-                onCreate={(file) => {
+                showClosed={showClosed}
+                setShowClosed={setShowClosed}
+                filter={filter}
+                setFilter={setFilter}
+                searchRef={matterSearchRef}
+                onNew={() => setModal("matter")}
+                onTriage={() => showTriage(true)}
+                onContact={(file) => {
                   setOpeningContact(file);
                   setModal("matter");
                 }}
+                onPiece={openPiece}
+                onVersion={openVersion}
+                onMatter={setSelectedMatter}
+                view={directoryView}
+                onView={setDirectoryView}
               />
-            )}
-            {!currentMatter ? (
-              <>
-                <div className="list-controls">
-                  <div
-                    className="segmented"
-                    role="group"
-                    aria-label="État des dossiers"
-                  >
-                    <button
-                      className={!showClosed ? "selected" : ""}
-                      aria-pressed={!showClosed}
-                      onClick={() => setShowClosed(false)}
-                    >
-                      Actifs
-                    </button>
-                    <button
-                      className={showClosed ? "selected" : ""}
-                      aria-pressed={showClosed}
-                      onClick={() => setShowClosed(true)}
-                    >
-                      Clos
-                    </button>
-                  </div>
-                  <label className="search-input">
-                    <MagnifyingGlass size={18} />
-                    <input
-                      ref={matterSearchRef}
-                      aria-label="Rechercher un dossier"
-                      placeholder="Référence, client, titre ou matière…"
-                      value={filter}
-                      onChange={(e) => setFilter(e.target.value)}
-                    />
-                  </label>
-                  <span>
-                    {matchingMatters.length} dossier
-                    {matchingMatters.length > 1 ? "s" : ""}
-                  </span>
-                  {!!state.matters.length && (
-                    <a className="text-button" href="#dossier-echeances">
-                      Voir l’échéancier
-                    </a>
-                  )}
-                </div>
-                {!matterList.length &&
-                (showClosed || state.matters.length > 0) ? (
-                  <Empty
-                    title={
-                      showClosed ? "Aucun dossier clos" : "Aucun dossier actif"
-                    }
-                    description={
-                      showClosed
-                        ? "Les dossiers clôturés apparaîtront ici."
-                        : "Retrouvez les dossiers clôturés dans « Clos »."
-                    }
-                  />
-                ) : !matterList.length ? (
-                  <Empty
-                    title={
-                      readOnly
-                        ? "Aucun dossier partagé"
-                        : "Aucun dossier pour le moment"
-                    }
-                    description={
-                      readOnly
-                        ? "Les dossiers partagés par le cabinet apparaîtront ici."
-                        : "Un dossier réunit les pièces, la chronologie et les travaux relatifs à une affaire."
-                    }
-                  />
-                ) : (
-                  <div className="matter-list">
-                    {matchingMatters.map((m) => (
-                      <button
-                        key={m.id}
-                        className="matter-row"
-                        onClick={() => setSelectedMatter(m.id)}
-                      >
-                        <span className="folder-tile">
-                          <FolderOpen size={25} weight="duotone" />
-                        </span>
-                        <div>
-                          <small>{m.reference}</small>
-                          <h3>{m.title}</h3>
-                          <p>{m.client}</p>
-                        </div>
-                        <span className="area-badge">{m.area}</span>
-                        <span className="row-meta">
-                          {
-                            state.pieces.filter((p) => p.matterId === m.id)
-                              .length
-                          }{" "}
-                          pièces
-                        </span>
-                        <span className="row-meta">
-                          {m.closedAt
-                            ? "Clos le " +
-                              new Date(m.closedAt).toLocaleDateString("fr-FR")
-                            : formatDate(m.updatedAt)}
-                        </span>
-                        <ArrowUpRight size={18} />
-                      </button>
-                    ))}
-                    {!matchingMatters.length && (
-                      <Empty
-                        title="Aucun dossier trouvé"
-                        description="Essayez un autre nom ou une autre matière."
-                      />
-                    )}
-                  </div>
-                )}
-                <SignedContracts
-                  matters={state.matters}
-                  readOnly={readOnly}
-                  onMatter={setSelectedMatter}
-                />
-                <DeadlinePanel
-                  pieces={state.pieces}
-                  readOnly={readOnly}
-                  onPiece={openPiece}
-                  onVersion={openVersion}
-                  onMatter={setSelectedMatter}
-                />
-                <LegalAid
-                  matters={state.matters}
-                  readOnly={readOnly}
-                  onMatter={setSelectedMatter}
-                />
-              </>
-            ) : (
-              <>
-                <div className="matter-info">
-                  <span>
-                    <LockSimple size={16} />
-                    {currentMatter.visibility === "private"
-                      ? "Privé"
-                      : currentMatter.restricted
-                        ? "Accès restreint"
-                        : "Partagé avec le cabinet"}
-                  </span>
-                  <button
-                    className="danger-text"
-                    disabled={readOnly}
-                    onClick={() =>
-                      setDeleting({
-                        kind: "matters",
-                        id: currentMatter.id,
-                        label: "ce dossier et tous ses travaux",
-                      })
-                    }
-                  >
-                    <Trash size={15} />
-                    Supprimer le dossier
-                  </button>
-                </div>
-                {currentMatter.contacts && (
-                  <details className="matter-contact">
-                    <summary>Coordonnées du dossier</summary>
-                    {currentMatter.contacts}
-                  </details>
-                )}
-                <MatterControls
-                  key={"controls-" + currentMatter.id}
-                  matter={currentMatter}
-                  user={identity.user.id}
-                  drafts={state.drafts.filter(
-                    (d) => d.matterId === currentMatter.id,
-                  )}
-                  readOnly={readOnly}
-                  refresh={async () => {
-                    setNotebookRevision((n) => n + 1);
-                    await refresh();
-                  }}
-                  onDraft={openDraft}
-                  onVersion={openVersion}
-                />
-                <Suspense fallback={<Busy text="Ouverture du bilan…" />}>
-                  <MatterClosure
-                    key={"closure-" + currentMatter.id}
-                    matter={currentMatter}
-                    readOnly={readOnly}
-                    onChanged={(updated) => {
-                      setState((old) => ({
-                        ...old,
-                        matters: old.matters.map((m) =>
-                          m.id === updated.id ? updated : m,
-                        ),
-                      }));
-                      window.dispatchEvent(new Event(deadlinesChanged));
-                    }}
-                  />
-                </Suspense>
-                <nav aria-label="Dans ce dossier" className="matter-jumps">
-                  <a href="#dossier-analyse">Analyse et stratégie</a>
-                  <a href="#dossier-pieces">Pièces</a>
-                  <a href="#dossier-entreprises">Entreprises</a>
-                  <a href="#dossier-audience">Dossier de plaidoirie</a>
-                  <a href="#dossier-contrats-signes">Contrats signés</a>
-                  <a href="#dossier-remises">Remise et Télérecours</a>
-                  <a href="#dossier-suivi">Chronologie et passation</a>
-                  <a href="#dossier-revue">Revue documentaire</a>
-                  <a href="#dossier-citations">Références juridiques</a>
-                  <a href="#dossier-conclusions">Conclusions adverses</a>
-                  <a href="#dossier-execution">Exécution des décisions</a>
-                  <a href="#dossier-client">Suivi client</a>
-                  <a href="#dossier-options">Premier rendez-vous</a>
-                  <a href="#dossier-echeances">Échéances</a>
-                  <a href="#dossier-honoraires">Honoraires</a>
-                  <a href="#dossier-aide">Aide juridictionnelle</a>
-                  <a href="#dossier-travaux">Travaux</a>
-                </nav>
-                <Suspense fallback={<Busy text="Ouverture de l’analyse…" />}>
-                  <CaseAnalysis
-                    key={currentMatter.id}
-                    matter={currentMatter}
-                    pieces={state.pieces.filter(
-                      (p) => p.matterId === currentMatter.id,
-                    )}
-                    readOnly={readOnly}
-                    onOpen={openPiece}
-                    onDraft={(text, title) =>
-                      createDraft(text, title, currentMatter.id, false)
-                    }
-                    onAsk={
-                      busy || uploading || readOnly
-                        ? undefined
-                        : (prompt, ids) => {
-                            newSession(tasks[0], currentMatter.id);
-                            setPrompt(prompt);
-                            setPieceIds(ids);
-                          }
-                    }
-                  />
-                </Suspense>
-                <Suspense fallback={<Busy text="Ouverture des entreprises…" />}>
-                  <MatterCompanies
-                    key={currentMatter.id}
-                    matter={currentMatter}
-                    revision={companyRevision}
-                    readOnly={readOnly}
-                    team={scope === "team"}
-                    onImport={updatePiece}
-                    onSettings={() => {
-                      setSettingsTab("inpi");
-                      navigate("settings");
-                    }}
-                    onDraft={(text, title) =>
-                      createDraft(text, title, currentMatter.id, false)
-                    }
-                  />
-                </Suspense>
-                <MatterPieces
-                  key={`pieces-${currentMatter.id}`}
-                  matter={currentMatter}
-                  pieces={state.pieces.filter(
-                    (p) => p.matterId === currentMatter.id,
-                  )}
-                  readOnly={readOnly}
-                  uploading={uploading}
-                  onImport={() => importFiles(currentMatter.id, false, false)}
-                  onOpen={openPiece}
-                  onDelete={(p) =>
-                    setDeleting({
-                      kind: "pieces",
-                      id: p.id,
-                      label: p.label || p.name,
-                    })
-                  }
-                  onChange={updatePiece}
-                />
-                <Suspense
-                  fallback={<Busy text="Ouverture du dossier de plaidoirie…" />}
-                >
-                  <DocumentReviews
-                    key={"reviews-" + currentMatter.id}
-                    matterId={currentMatter.id}
-                    pieces={state.pieces.filter(
-                      (p) => p.matterId === currentMatter.id,
-                    )}
-                    readOnly={readOnly}
-                    onPiece={openPiece}
-                  />
-                  <HearingBundle
-                    key={"hearing-" + currentMatter.id}
-                    matter={currentMatter}
-                    readOnly={readOnly}
-                    onSaved={refresh}
-                    onDraft={openDraft}
-                  />
-                  <MatterDelivery
-                    key={"delivery-" + currentMatter.id}
-                    matterId={currentMatter.id}
-                    pieces={state.pieces.filter(
-                      (p) => p.matterId === currentMatter.id,
-                    )}
-                    readOnly={readOnly}
-                  />
-                </Suspense>
-                <MatterNotebook
-                  key={"notes-" + currentMatter.id}
-                  matterId={currentMatter.id}
-                  pieces={state.pieces.filter(
-                    (p) => p.matterId === currentMatter.id,
-                  )}
-                  drafts={state.drafts.filter(
-                    (d) => d.matterId === currentMatter.id,
-                  )}
-                  refreshKey={notebookRevision}
-                  readOnly={readOnly}
-                  onEdit={setNoteEditor}
-                  onPiece={openPiece}
-                  onVersion={(d, id) => {
-                    setHistoryVersion(id);
-                    setHistoryDraft(d);
-                  }}
-                />
-                <Suspense
-                  fallback={<Busy text="Ouverture des outils du dossier…" />}
-                >
-                  <LitigationTools
-                    onAttach={
-                      readOnly || busy || uploading
-                        ? undefined
-                        : (d) => attachDecision(d, currentMatter.id)
-                    }
-                    drafts={state.drafts.filter(
-                      (d) => d.matterId === currentMatter.id,
-                    )}
-                    key={"litigation-" + currentMatter.id}
-                    matterId={currentMatter.id}
-                    pieces={state.pieces.filter(
-                      (p) => p.matterId === currentMatter.id,
-                    )}
-                    readOnly={readOnly}
-                  />
-                </Suspense>
-                <ClientFollowup
-                  onPiecesChanged={refresh}
-                  key={"client-" + currentMatter.id}
-                  matter={currentMatter}
-                  pieces={state.pieces.filter(
-                    (p) => p.matterId === currentMatter.id,
-                  )}
-                  templates={state.teamTemplates ?? []}
-                  readOnly={readOnly}
-                  refreshKey={notebookRevision}
-                />
-                <SignedContracts
-                  key={"contracts-" + currentMatter.id}
-                  matterId={currentMatter.id}
-                  matters={state.matters}
-                  readOnly={readOnly}
-                />
-                <ResolutionSheetPanel
-                  key={"options-" + currentMatter.id}
-                  matterId={currentMatter.id}
-                  readOnly={readOnly}
-                />
-                <DeadlinePanel
-                  key={"dates-" + currentMatter.id}
-                  matter={currentMatter}
-                  pieces={state.pieces}
-                  readOnly={readOnly}
-                  onPiece={openPiece}
-                  onVersion={openVersion}
-                />
-                <MatterFees
-                  key={"fees-" + currentMatter.id}
-                  matter={currentMatter}
-                  readOnly={readOnly}
-                />
-                <LegalAid
-                  key={"aid-" + currentMatter.id}
-                  matters={state.matters}
-                  matterId={currentMatter.id}
-                  readOnly={readOnly}
-                />
-                <MatterWorkList
-                  custom={state.teamTemplates}
-                  readOnly={readOnly}
-                  key={currentMatter.id}
-                  drafts={state.drafts.filter(
-                    (d) => d.matterId === currentMatter.id,
-                  )}
-                  conversations={state.conversations.filter(
-                    (c) => c.matterId === currentMatter.id,
-                  )}
-                  onDraft={openDraft}
-                  onConversation={loadConversation}
-                  onCreate={() =>
-                    void createDraft("", "Nouveau document", currentMatter.id)
-                  }
-                  onModel={() => navigate("templates")}
-                />
-              </>
-            )}
-          </div>
-        )}
+            </div>
+          ))}
         {page === "documents" && (
           <div className="standard-content document-journey">
             <div className="page-heading">
@@ -3182,6 +3165,16 @@ export default function App({
               >
                 ← Mes documents
               </button>
+              {draft.matterId &&
+                state.matters.some((m) => m.id === draft.matterId) && (
+                  <button
+                    className="text-button draft-matter"
+                    onClick={() => visitMatter(draft.matterId, "travaux")}
+                  >
+                    <FolderOpen size={16} />
+                    Retour au dossier
+                  </button>
+                )}
               <span role="status">
                 {dirty
                   ? "Modifications non enregistrées"

@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect } from "./fixtures";
 import { createCanvas } from "@napi-rs/canvas";
 import PDFDocument from "pdfkit";
@@ -62,6 +63,7 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Assignation en paiement/ }).click();
+  await openMatterSection(page, "pieces");
   await page.getByLabel("PDF à vérifier").setInputFiles(pdf);
   const review = page.getByRole("dialog", {
     name: "Vérifier le PDF avant import",
@@ -145,7 +147,11 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   await page.reload();
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Assignation en paiement/ }).click();
-  await page.getByRole("button", { name: /Relecture de la facture/ }).click();
+  await openMatterSection(page, "travaux");
+  await page
+    .getByRole("group", { name: "Travaux", exact: true })
+    .getByRole("button", { name: /Relecture de la facture/ })
+    .click();
   await page
     .getByRole("button", { name: "[facture.pdf, p. 2]", exact: true })
     .click();

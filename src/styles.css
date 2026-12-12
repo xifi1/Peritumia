@@ -512,9 +512,9 @@ label select {
 
 /* Overview */
 .home-content {
-  max-width: 1210px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 57px 64px 0;
+  padding: clamp(24px, 3vw, 46px) 55px 0;
 }
 .composer {
   border: 1px solid #cdc9bd;
@@ -641,7 +641,7 @@ label select {
   margin-bottom: clamp(24px, 3vw, 40px);
 }
 .home-intro h1 {
-  font: 400 clamp(44px, 4.7vw, 72px)/1.04 var(--serif);
+  font: 400 clamp(37px, 4.2vw, 56px)/1.04 var(--serif);
   letter-spacing: -0.035em;
 }
 .home-introduction {
@@ -715,34 +715,15 @@ label select {
   transform: translate(2px, -2px);
   color: #343025;
 }
-.home-bottom {
-  display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  gap: 30px;
-  margin-top: 34px;
-}
-.home-bottom .section-heading {
-  margin: 0 0 17px;
-}
-.home-bottom h2 {
-  font-size: 16px;
-}
-.home-bottom .text-button {
-  font-size: 11px;
-}
-.openlegi-card {
-  display: flex;
-  flex-direction: column;
-  background: #272721;
-  color: #f1eee2;
-  padding: 22px 24px;
-  border-radius: 4px;
+@media (max-width: 600px) {
+  .home-intro { margin-bottom: 20px; gap: 12px; }
+  .home-introduction { display: none; }
 }
 .openlegi-heading {
   display: flex;
   align-items: center;
   gap: 9px;
-  font-size: 13px;
+  font-size: 15px;
 }
 .openlegi-heading > svg {
   color: #c7bca4;
@@ -750,30 +731,6 @@ label select {
 }
 .openlegi-heading > .connection-dot {
   margin-left: auto;
-}
-.openlegi-card p {
-  color: #b1ab9c;
-  font-size: 11px;
-  margin: 11px 0 15px;
-  line-height: 1.85;
-}
-.openlegi-card > button {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 11px;
-  padding: 0;
-  text-align: left;
-  color: #f0ead9;
-}
-.openlegi-card > button:hover {
-  color: #fff;
-  text-decoration: underline;
-}
-.openlegi-card small {
-  color: #c2bbaa;
-  font-size: 9px;
-  margin-top: 13px;
 }
 .page-footer {
   display: flex;
@@ -2284,9 +2241,6 @@ label select {
   .top-search > span {
     display: none;
   }
-  .home-bottom {
-    gap: 22px;
-  }
   .editor-layout {
     grid-template-columns: minmax(0, 1fr) 260px;
   }
@@ -2337,32 +2291,6 @@ label select {
   }
   .tool-icon > svg {
     width: 20px;
-  }
-  .home-bottom {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-  .openlegi-card {
-    padding: 22px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 0 20px;
-  }
-  .openlegi-card p {
-    grid-column: 1;
-    margin: 9px 0;
-  }
-  .openlegi-card > button {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-  }
-  .openlegi-card small {
-    grid-column: 1 / -1;
-    margin-top: 4px;
-  }
-  .openlegi-heading > .connection-dot {
-    margin-left: 0;
   }
   .composer-caption {
     font-size: 9px;
@@ -2599,27 +2527,6 @@ label select {
   }
   .section-heading .subtle-label {
     display: none;
-  }
-  .home-bottom {
-    margin-top: 31px;
-    gap: 27px;
-  }
-  .home-bottom .section-heading {
-    margin-top: 0;
-  }
-  .openlegi-card {
-    display: flex;
-    align-items: stretch;
-    padding: 23px;
-  }
-  .openlegi-card p {
-    margin: 12px 0 17px;
-  }
-  .openlegi-card small {
-    margin-top: 13px;
-  }
-  .openlegi-heading > .connection-dot {
-    margin-left: auto;
   }
   .page-footer {
     margin-top: 30px;
@@ -3749,7 +3656,7 @@ label select {
       width 160ms ease,
       box-shadow 160ms ease;
   }
-  .sidebar:is(.open, :hover, :has(:focus-visible)) {
+  .sidebar:is(.open, :hover:not([data-dismissed]), :has(:focus-visible)) {
     width: 238px;
     box-shadow: 12px 0 28px #19191826;
   }
@@ -3795,13 +3702,13 @@ label select {
     flex-shrink: 0;
     white-space: nowrap;
   }
-  .sidebar:not(.open):not(:hover):not(:has(:focus-visible)) .brand-name {
+  .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible)) .brand-name {
     display: none;
   }
-  .sidebar:not(.open):not(:hover):not(:has(:focus-visible)) .brand-mark {
+  .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible)) .brand-mark {
     display: inline;
   }
-  .sidebar:not(.open):not(:hover):not(:has(:focus-visible))
+  .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible))
     :is(
       .nav-text,
       .nav-count,
@@ -3815,15 +3722,15 @@ label select {
     ) {
     visibility: hidden;
   }
-  .sidebar:not(.open):not(:hover):not(:has(:focus-visible)) .workspace-label {
+  .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible)) .workspace-label {
     border-color: transparent;
   }
 }
 @media (min-width: 701px) and (hover: none) {
-  .sidebar:focus-within {
+  .sidebar:focus-within:not([data-dismissed]) {
     width: 238px;
   }
-  .sidebar:focus-within
+  .sidebar:focus-within:not([data-dismissed])
     :is(
       .nav-text,
       .nav-count,

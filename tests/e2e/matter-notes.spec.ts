@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { readFile } from "node:fs/promises";
 import { test, expect, register, type Page } from "./fixtures";
 import mammoth from "mammoth";
@@ -65,6 +66,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     await target.getByRole("button", { name: new RegExp(title) }).click();
   }
   await dossier();
+  await openMatterSection(page, "pieces");
   await page
     .getByLabel("PDF à vérifier")
     .setInputFiles("tests/fixtures/qualification/04-acte/facture-et-suivi.pdf");
@@ -107,6 +109,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     .fill("Solde déclaré par le créancier");
   await form.getByLabel("Date du fait").fill("2026-06-20");
   await form.getByRole("button", { name: "Enregistrer" }).click();
+  await openMatterSection(page, "suivi");
   const book = page.getByRole("region", { name: "Suivi du dossier" });
   await book.getByRole("button", { name: /Pièce n° 2/ }).click();
   await expect(modal.getByLabel("Page ou bloc de la pièce")).toHaveValue("2");
@@ -140,6 +143,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     .fill("Réexaminer le solde sur la première version");
   await check.getByRole("button", { name: "Enregistrer" }).click();
   await dossier();
+  await openMatterSection(page, "suivi");
   await book.getByRole("button", { name: "À vérifier", exact: true }).click();
   await expect(
     book.getByText("Demander le justificatif bancaire"),
@@ -157,6 +161,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
+  await openMatterSection(page, "pieces");
   const download = page.waitForEvent("download");
   await page
     .getByRole("button", { name: "Exporter le bordereau Word" })
@@ -179,6 +184,7 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
     await register(colleague.request, { email, invitation: invitation.token });
     const next = await colleague.newPage();
     await dossier(next);
+    await openMatterSection(next, "suivi");
     const handoff = next.getByRole("region", { name: "Suivi du dossier" });
     await expect(handoff.getByText("20 juin 2026 · Allégué")).toBeVisible();
     await expect(handoff.getByRole("blockquote")).toHaveText(quote);
@@ -239,6 +245,7 @@ test("Rattacher un fait sans justificatif et conserver son signalement si la pi�
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Suivi de la relance/ }).click();
+  await openMatterSection(page, "suivi");
   const book = page.getByRole("region", { name: "Suivi du dossier" }),
     dialog = page.getByRole("dialog");
   await book.getByRole("button", { name: "Ajouter un fait" }).click();
@@ -277,8 +284,10 @@ test("Rattacher un fait sans justificatif et conserver son signalement si la pi�
       .evaluate((el) => el.previousSibling?.textContent),
   ).toBe("Relance du 10 mai. ");
   await dialog.getByRole("button", { name: "Fermer" }).click();
+  await openMatterSection(page, "pieces");
   await page.getByRole("button", { name: "Supprimer relance.txt" }).click();
   await dialog.getByRole("button", { name: "Supprimer", exact: true }).click();
+  await openMatterSection(page, "suivi");
   await book.getByRole("button", { name: "À vérifier", exact: true }).click();
   await expect(book.getByText("Passage source indisponible")).toBeVisible();
 });

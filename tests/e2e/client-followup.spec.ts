@@ -4,6 +4,7 @@ import { Document, Footer, Header, Packer, Paragraph } from "docx";
 import mammoth from "mammoth";
 import JSZip from "jszip";
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 const headers = { "x-peritumia-client": "local" };
 
 test("Un avocat indépendant utilise sa liste de justificatifs et conserve son modèle dans son espace personnel", async ({
@@ -54,6 +55,7 @@ test("Un avocat indépendant utilise sa liste de justificatifs et conserve son m
 
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Dossier de succession/ }).click();
+  await openMatterSection(page, "client");
   const followup = page.getByRole("region", { name: "Suivi client" });
   await followup
     .getByRole("button", { name: "Reprendre la liste d’un modèle" })
@@ -197,6 +199,7 @@ test("Un point d’étape sur papier à en-tête réclame seulement les deux jus
   }
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Dossier de collecte/ }).click();
+  await openMatterSection(page, "client");
   const section = page.getByRole("region", { name: "Suivi client" });
   await section
     .getByRole("button", { name: "Reprendre la liste d’un modèle" })

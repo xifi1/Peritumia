@@ -1,4 +1,5 @@
 import { cabinetTest as test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
 import mammoth from "mammoth";
@@ -45,6 +46,7 @@ test("Analyser deux pièces, relire une réponse, déroger à une règle et expo
   await page.goto("/app");
   await button("Mes dossiers").click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "revue");
   await button("Règles du cabinet").click();
   await button("Ajouter une règle").click();
   await button("Publier les règles du cabinet").click();

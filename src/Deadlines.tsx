@@ -1,7 +1,8 @@
+import { Bell } from "@phosphor-icons/react";
 import { useEffect, useState, type FormEvent } from "react";
 import { CalendarSubscription, exportDates } from "./CalendarSubscription";
 import { api } from "./api";
-import { Modal } from "./components";
+import { focusRow, Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import type {
   Deadline,
@@ -27,7 +28,7 @@ const formatDate = (date: string) =>
 
 type DeadlineRow = Deadline & { sourcePiece?: Piece };
 
-function useDeadlines(path: string, reminders = false) {
+export function useDeadlines(path: string, reminders = false) {
   const [rows, setRows] = useState<DeadlineRow[]>([]);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -321,15 +322,17 @@ export function DeadlineForm({
 type PanelProps = {
   matter?: Pick<Matter, "id">;
   target?: { id: string; onDone: () => void };
+  focusId?: string;
   pieces: Piece[];
   readOnly: boolean;
   onPiece: (p: Piece, page?: number) => void;
   onVersion: (draftId: string, versionId: string) => void;
-  onMatter?: (id: string) => void;
+  onMatter?: (id: string, rowId: string) => void;
 };
 export function DeadlinePanel({
   matter,
   target,
+  focusId,
   pieces,
   readOnly,
   onPiece,
@@ -342,6 +345,9 @@ export function DeadlinePanel({
   );
   const [edit, setEdit] = useState<Deadline | "new">();
   const [done, setDone] = useState(false);
+  useEffect(() => {
+    if (focusId) setDone(false);
+  }, [focusId]);
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState("");
   const date = today();
@@ -434,7 +440,12 @@ export function DeadlinePanel({
           (p) => p.id === r.pieceId && p.matterId === r.matterId,
         );
         return (
-          <article className="matter-note" key={r.matterId + r.id}>
+          <article
+            className="matter-note"
+            key={r.matterId + r.id}
+            tabIndex={focusId === r.id ? -1 : undefined}
+            ref={focusId === r.id ? focusRow : undefined}
+          >
             <small>
               {r.completed
                 ? "Traitée"
@@ -453,7 +464,7 @@ export function DeadlinePanel({
             {!matter && onMatter && (
               <button
                 className="text-button"
-                onClick={() => onMatter(r.matterId)}
+                onClick={() => onMatter(r.matterId, r.id)}
               >
                 {r.matterTitle}
               </button>
@@ -535,34 +546,67 @@ export function DeadlinePanel({
 
 export function DeadlineReminders({
   onMatter,
+  compact = false,
 }: {
-  onMatter: (id: string) => void;
+  onMatter: (id: string, rowId: string) => void;
+  compact?: boolean;
 }) {
   const { rows, error, reload } = useDeadlines("/deadlines/reminders", true);
-  if (error)
-    return (
-      <div className="deadline-reminders">
-        Rappels indisponibles.{" "}
-        <button className="text-button" onClick={reload}>
-          Réessayer
-        </button>
-      </div>
-    );
-  if (!rows.length) return null;
+  if (!rows.length && !error) return null;
+  const title = error
+    ? "Rappels indisponibles"
+    : "Mes rappels d’échéances (" + rows.length + ")";
+  const items = error ? (
+    <button className="text-button" onClick={reload}>
+      Réessayer
+    </button>
+  ) : (
+    rows.map((r) => (
+      <button
+        className="text-button"
+        key={r.matterId + r.id}
+        onClick={(event) => {
+          const panel = event.currentTarget.closest("details");
+          if (panel) panel.open = false;
+          event.currentTarget.closest<HTMLElement>("[popover]")?.hidePopover();
+          onMatter(r.matterId, r.id);
+        }}
+      >
+        {r.title} · {formatDate(r.dueDate)} · {r.matterTitle}
+      </button>
+    ))
+  );
   return (
-    <aside className="deadline-reminders" aria-label="Rappels d’échéances">
-      <details>
-        <summary>Mes rappels d’échéances ({rows.length})</summary>
-        {rows.map((r) => (
+    <aside
+      className={compact ? "desk-reminders" : "deadline-reminders"}
+      aria-label="Rappels d’échéances"
+    >
+      {compact ? (
+        <>
           <button
-            className="text-button"
-            key={r.matterId + r.id}
-            onClick={() => onMatter(r.matterId)}
+            popoverTarget="desk-alerts"
+            className="desk-bell"
+            aria-label={title}
+            title={title}
           >
-            {r.title} · {formatDate(r.dueDate)} · {r.matterTitle}
+            <Bell size={18} />
+            {error ? "!" : rows.length}
           </button>
-        ))}
-      </details>
+          <div popover="auto" id="desk-alerts">
+            <h2>{title}</h2>
+            {items}
+          </div>
+        </>
+      ) : error ? (
+        <>
+          {title}. {items}
+        </>
+      ) : (
+        <details>
+          <summary>{title}</summary>
+          {items}
+        </details>
+      )}
     </aside>
   );
 }

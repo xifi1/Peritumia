@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect } from "./fixtures";
 import { readFile } from "node:fs/promises";
 import { Document, Packer, Paragraph } from "docx";
@@ -46,6 +47,7 @@ test("Rattacher un original, remettre en main propre et préparer les copies Té
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Recours de l’association/ }).click();
+  await openMatterSection(page, "remises");
   const region = page.getByRole("region", { name: "Remises et dépôts" });
   await region.getByRole("button", { name: "Préparer la remise" }).click();
   const modal = page.getByRole("dialog");

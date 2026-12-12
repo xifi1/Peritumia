@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 
 test("Fixer une échéance depuis une décision, retrouver le rappel et le traiter", async ({
   page,
@@ -38,6 +39,7 @@ test("Fixer une échéance depuis une décision, retrouver le rappel et le trait
   });
   await dossiers.click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "pieces");
   await page
     .getByRole("region", { name: "Pièces du dossier" })
     .getByRole("button", { name: /^decision-fictive.md/ })
@@ -60,7 +62,19 @@ test("Fixer une échéance depuis une décision, retrouver le rappel et le trait
   await expect(reminders).toContainText("Mes rappels d’échéances (1)");
   await page.reload();
   await expect(reminders).toContainText("Mes rappels d’échéances (1)");
+  await reminders.getByRole("button", { name: /Mes rappels/ }).click();
+  const reminder = reminders.getByRole("button", {
+    name: /Confirmer le recours/,
+  });
+  await reminder.click();
+  await expect(reminder).toBeHidden();
+  await expect(
+    page
+      .getByRole("region", { name: "Échéances du dossier" })
+      .getByRole("article"),
+  ).toBeFocused();
   await dossiers.click();
+  await page.getByRole("button", { name: "Échéancier", exact: true }).click();
   const calendar = page.getByRole("region", { name: "Échéancier de l’espace" });
   await expect(calendar).toContainText("Confirmer le recours");
   await calendar.getByRole("button", { name: /^Ouvrir la source/ }).click();
@@ -70,6 +84,10 @@ test("Fixer une échéance depuis une décision, retrouver le rappel et le trait
   await page.getByRole("button", { name: "Fermer", exact: true }).click();
   await calendar.getByRole("button", { name: title }).click();
   const agenda = page.getByRole("region", { name: "Échéances du dossier" });
+  await expect(agenda.getByRole("article")).toBeFocused();
+  await openMatterSection(page, "overview");
+  await page.getByRole("button", { name: /Confirmer le recours/ }).click();
+  await expect(agenda.getByRole("article")).toBeFocused();
   await agenda
     .getByRole("button", { name: "Marquer l’échéance comme traitée" })
     .click();

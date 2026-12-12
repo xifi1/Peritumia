@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import { randomUUID } from "node:crypto";
 
 test("Analyse du dossier · source, écart, contre-argument relu et projet Word sans notes internes", async ({
@@ -68,10 +69,10 @@ test("Analyse du dossier · source, écart, contre-argument relu et projet Word 
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "analyse");
   const pane = page.getByRole("region", { name: "Analyse du dossier" });
   const click = (name: string) =>
     pane.getByRole("button", { name, exact: true }).click();
-  await click("Explorer le dossier");
   await click("Mémoriser cette lecture");
   await expect(pane).toContainText("Point de lecture enregistré");
   await page.setViewportSize({ width: 390, height: 844 });

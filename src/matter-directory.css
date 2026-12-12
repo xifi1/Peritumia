@@ -1,0 +1,311 @@
+.matter-directory {
+  container: directory / inline-size;
+  min-width: 0;
+}
+.directory-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.directory-heading h1 {
+  margin-right: auto;
+  font: 400 36px/1.1 var(--serif);
+  letter-spacing: -0.025em;
+}
+.directory-heading .intake-actions {
+  margin: 0;
+  min-width: 0;
+}
+.directory-heading > button,
+.directory-heading .intake-actions > button {
+  min-height: 36px;
+  padding: 7px 12px;
+  font-size: 13px;
+  white-space: normal;
+}
+.directory-heading .intake-actions > button {
+  border-color: transparent;
+  color: var(--muted);
+}
+.directory-views {
+  display: flex;
+  gap: 26px;
+  border-bottom: 1px solid var(--line);
+}
+.directory-views button {
+  padding: 10px 0;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  min-height: 42px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+.directory-views button:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+.directory-views button[aria-current] {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.matter-directory > .matter-notebook {
+  margin-top: 0;
+  padding-block: 24px;
+  border-top: 0;
+}
+.directory-tools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-block: 18px 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.directory-tools .segmented button {
+  font-size: inherit;
+  color: var(--ink);
+  min-height: 28px;
+  padding: 4px 14px;
+}
+.directory-tools .search-input {
+  width: auto;
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--muted);
+  padding-right: 0;
+}
+.directory-tools .search-input input {
+  min-height: 34px;
+  min-width: 0;
+  padding-block: 6px;
+  font-size: 13px;
+}
+.directory-tools .search-input button {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+}
+.directory-tools .search-input button:hover {
+  color: var(--ink);
+  background: var(--soft);
+}
+.directory-list {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.directory-list th {
+  padding: 9px 10px;
+  background: var(--surface);
+  text-align: inherit;
+  font-weight: 500;
+  font-size: 12px;
+}
+.directory-list th:nth-child(2),
+.directory-list th:nth-child(3) {
+  width: 18%;
+}
+.directory-list th:nth-child(4),
+.directory-count {
+  width: 74px;
+  text-align: center;
+}
+.directory-list th:last-child,
+.directory-date {
+  width: 122px;
+  text-align: right;
+}
+.directory-row {
+  position: relative;
+}
+.directory-row td {
+  padding: 12px 10px;
+  border-top: 1px solid var(--line);
+}
+.directory-list :is(td, th):first-child {
+  padding-left: 16px;
+}
+.directory-list :is(td, th):last-child {
+  padding-right: 16px;
+}
+.directory-row:is(:hover, :focus-within) {
+  background: var(--surface);
+}
+.directory-name {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  font-size: 12px;
+}
+.directory-name > svg {
+  margin-top: 1px;
+}
+.directory-name strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.directory-reference span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+}
+/* The row has a single action. Extend its hit area and focus ring to all cells. */
+.directory-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.directory-name:focus-visible {
+  outline: none;
+}
+.directory-name:focus-visible::after {
+  outline: 2px solid #8b7854;
+  outline-offset: -2px;
+}
+@container directory (width > 760px) {
+  .directory-count span,
+  .directory-date span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@container directory (max-width: 880px) {
+  .directory-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .directory-heading > .primary {
+    grid-area: 1 / 2;
+  }
+  .directory-heading .intake-actions > button {
+    padding-inline: 0;
+  }
+}
+@container directory (max-width: 760px) {
+  .directory-list,
+  .directory-list tbody {
+    display: block;
+  }
+  .directory-list thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .directory-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px 12px;
+    padding: 14px 16px;
+    font-size: 12px;
+  }
+  .directory-row + .directory-row {
+    border-top: 1px solid var(--line);
+  }
+  .directory-list .directory-row td {
+    border: 0;
+    padding: 0;
+    width: auto;
+  }
+  .directory-row td:first-child {
+    grid-column: 1 / -1;
+    margin-bottom: 3px;
+  }
+  .directory-reference {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 12px;
+  }
+  .directory-reference span {
+    margin-top: 0;
+  }
+  .directory-date {
+    grid-area: 2 / 2;
+  }
+  .directory-count {
+    text-align: right;
+  }
+}
+@container directory (max-width: 620px) {
+  .directory-heading {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 12px;
+  }
+  .directory-heading h1 {
+    font-size: clamp(26px, 8.6cqi, 36px);
+  }
+  .directory-heading > button,
+  .directory-heading .intake-actions > button {
+    min-height: 42px;
+    padding: 7px 5px;
+    gap: 5px;
+  }
+  .directory-heading .intake-actions > button {
+    width: 100%;
+    border-color: var(--line-strong);
+    color: var(--ink);
+  }
+  .directory-views {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 8px;
+  }
+  .directory-views button {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .directory-views button[aria-current] {
+    background: var(--soft);
+  }
+  .directory-tools {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-block: 16px;
+  }
+  .directory-tools .segmented button {
+    min-height: 34px;
+  }
+  .directory-tools .search-input {
+    flex-basis: 100%;
+    order: 1;
+  }
+  .directory-tools .search-input input {
+    font-size: 16px;
+    min-height: 42px;
+  }
+  .directory-tools .search-input button {
+    width: 42px;
+    height: 42px;
+  }
+  .directory-row {
+    padding: 12px;
+    gap: 4px 8px;
+  }
+}

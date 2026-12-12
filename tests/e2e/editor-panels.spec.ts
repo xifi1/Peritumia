@@ -7,6 +7,11 @@ test("Navigation réduite : survol, clavier et menu mobile", async ({
   await page.goto("/app");
   const sidebar = page.locator("#workspace-menu");
   await page.mouse.move(600, 300);
+  await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(238);
+  await expect(
+    page.getByText("Espace personnel", { exact: false }).first(),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Réduire le menu" }).click();
   await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(64);
   const mainLeft = (await page.locator("main").boundingBox())!.x;
   await sidebar.hover();

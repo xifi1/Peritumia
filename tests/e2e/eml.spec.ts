@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import { readFile } from "node:fs/promises";
 
 test("classer deux courriels partageant une pièce et relire le message original", async ({
@@ -14,6 +15,7 @@ test("classer deux courriels partageant une pièce et relire le message original
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "pieces");
   const input = page.getByLabel("Fichier courriel .eml");
   const dialog = page.getByRole("dialog", { name: "Classer un courriel" });
   let first: Buffer | undefined;
@@ -58,6 +60,7 @@ test("classer deux courriels partageant une pièce et relire le message original
   await page.reload();
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "pieces");
   await page
     .getByRole("button", { name: "Message d’origine", exact: true })
     .click();

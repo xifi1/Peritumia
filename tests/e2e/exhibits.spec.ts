@@ -1,4 +1,5 @@
 import { test, expect } from "./fixtures";
+import { openMatterSection } from "./matter-navigation";
 import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
 import mammoth from "mammoth";
@@ -42,6 +43,7 @@ test("Classer un ZIP e-Barreau, retrouver ses originaux et contrôler un export 
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Conclusions pour Durand/ }).click();
+  await openMatterSection(page, "pieces");
   const file = page.getByLabel("Archive ZIP e-Barreau");
   await file.setInputFiles(upload);
   const classification = page.getByRole("dialog", {

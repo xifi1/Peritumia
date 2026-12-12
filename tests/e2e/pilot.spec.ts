@@ -1,3 +1,4 @@
+import { openMatterSection } from "./matter-navigation";
 import { test, expect } from "./fixtures";
 import mammoth from "mammoth";
 import { readFile } from "node:fs/promises";
@@ -60,6 +61,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
     ).toBeVisible();
     const state = await (await request.get("/api/state", { headers })).json();
     matterId = state.matters.find((m: any) => m.title === title).id;
+    await openMatterSection(page, "pieces");
     const chooser = page.waitForEvent("filechooser");
     await page.getByRole("button", { name: "Importer des pièces" }).click();
     await (
@@ -77,6 +79,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
     await page.getByRole("button", { name: /^piece-test\.txt\s/ }).click();
     await expect(page.getByText(/Réunion de travail le 15 juin/)).toBeVisible();
     await page.getByRole("button", { name: "Fermer", exact: true }).click();
+    await openMatterSection(page, "travaux");
     await page
       .getByRole("button", { name: "Nouveau document", exact: true })
       .click();
@@ -134,6 +137,15 @@ test("Dossier, import, éditeur, export et persistance", async ({
     expect(
       (await readFile((await pdf.path())!)).subarray(0, 4).toString(),
     ).toBe("%PDF");
+    await page
+      .getByRole("button", { name: "Retour au dossier", exact: true })
+      .click();
+    await expect(
+      page.getByRole("heading", { name: "Travaux du dossier" }),
+    ).toBeVisible();
+    await expect(page.locator("#dossier-travaux")).toContainText(
+      "Note de démonstration",
+    );
     await page.reload();
     await page
       .getByRole("button", { name: "Mes documents", exact: true })
