@@ -214,6 +214,7 @@ export default function Editor({
   const holder = useRef<HTMLDivElement>(null);
   const editor = useRef<DocEditor | null>(null);
   const office = useRef<Office | null>(null);
+  const synchronizing = useRef<Office | null>(null);
   const plugin = useRef<Window | null>(null);
   const pending = useRef(
     new Map<
@@ -242,6 +243,7 @@ export default function Editor({
   useEffect(() => {
     let cancelled = false;
     setError("");
+    setWorking("");
     setLoading(true);
     setReady(false);
     changes.current = { pending: false, generation: 0, saved: 0 };
@@ -310,6 +312,7 @@ export default function Editor({
           onDownloadAs: async (event: {
             data: { url: string; fileType: string };
           }) => {
+            if (cancelled || office.current !== data) return;
             const job = download.current;
             if (!job) return;
             clearTimeout(job.timer);
@@ -387,6 +390,7 @@ export default function Editor({
       editor.current?.destroyEditor();
       editor.current = null;
       office.current = null;
+      synchronizing.current = null;
       plugin.current = null;
       for (const p of pending.current.values()) {
         clearTimeout(p.timer);
@@ -442,10 +446,31 @@ export default function Editor({
       );
     });
   }
-  async function saveProtected(session: Office, automatic: boolean) {
+  const restricted =
+    office.current?.config.document?.permissions?.download === false;
+  async function requestDownload(
+    action: "save" | "docx" | "pdf",
+    automatic = false,
+  ) {
+    const session = office.current;
+    if (
+      !session ||
+      !editor.current ||
+      download.current ||
+      synchronizing.current
+    )
+      return;
+    synchronizing.current = session;
+    setError("");
+    setWorking(
+      action === "save"
+        ? "Enregistrement du document…"
+        : "Préparation du téléchargement…",
+    );
     const edits = changes.current;
     try {
-      // Wait for the editing service to acknowledge the last local change.
+      // PasteHtml can resolve before the editor reports a pending change.
+      // Both downloadAs and force-save must wait for synchronization.
       await new Promise((resolve) => setTimeout(resolve, 500));
       const limit = Date.now() + 15000;
       while (edits.pending && Date.now() < limit && office.current === session)
@@ -457,6 +482,24 @@ export default function Editor({
         );
       const generation = edits.generation;
       const snapshot = live.current.draft;
+      if (action !== "save" || !restricted) {
+        const timer = setTimeout(() => {
+          download.current = null;
+          setWorking("");
+          setError(
+            "Le document n’a pas été enregistré : Euro-Office n’a pas répondu. Réessayez.",
+          );
+        }, 90000);
+        download.current = {
+          action,
+          draft: snapshot,
+          generation,
+          automatic,
+          timer,
+        };
+        editor.current.downloadAs(action === "pdf" ? "pdf" : "docx");
+        return;
+      }
       const saved = await api<Draft>(
         "/office/sessions/" + session.sessionId + "/save",
         { draft: snapshot, changed: generation !== edits.saved },
@@ -467,40 +510,17 @@ export default function Editor({
         live.current.savedVersion(saved, automatic);
       if (saved.matterId !== session.openingMatter) setRetry((n) => n + 1);
     } catch (error) {
-      if (office.current === session) setError((error as Error).message);
+      if (office.current === session) {
+        if (download.current) clearTimeout(download.current.timer);
+        download.current = null;
+        setError((error as Error).message);
+      }
     } finally {
-      if (office.current === session) setWorking("");
+      if (synchronizing.current === session) {
+        synchronizing.current = null;
+        if (!download.current) setWorking("");
+      }
     }
-  }
-  const restricted =
-    office.current?.config.document?.permissions?.download === false;
-  function requestDownload(action: "save" | "docx" | "pdf", automatic = false) {
-    if (!editor.current || download.current) return;
-    setError("");
-    setWorking(
-      action === "save"
-        ? "Enregistrement du document…"
-        : "Préparation du téléchargement…",
-    );
-    if (action === "save" && restricted && office.current) {
-      void saveProtected(office.current, automatic);
-      return;
-    }
-    const timer = setTimeout(() => {
-      download.current = null;
-      setWorking("");
-      setError(
-        "Le document n’a pas été enregistré : Euro-Office n’a pas répondu. Réessayez.",
-      );
-    }, 90000);
-    download.current = {
-      action,
-      draft: live.current.draft,
-      generation: changes.current.generation,
-      automatic,
-      timer,
-    };
-    editor.current.downloadAs(action === "pdf" ? "pdf" : "docx");
   }
   // Only checkpoint an existing document, in its current matter, after the
   // editor has acknowledged the edits. Transfers and temporary files stay explicit.

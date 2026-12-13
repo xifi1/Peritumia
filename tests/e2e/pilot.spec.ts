@@ -128,9 +128,20 @@ test("Dossier, import, éditeur, export et persistance", async ({
     await page
       .getByRole("button", { name: "Ajouter à la fin du document" })
       .click();
+    const insertedVersion = page.waitForResponse(
+      (response) =>
+        response.request().method() === "POST" &&
+        /\/api\/office\/sessions\/[^/]+\/save$/.test(response.url()),
+      { timeout: 60000 },
+    );
     await page
       .getByRole("button", { name: "Enregistrer", exact: true })
       .click();
+    const saved = await insertedVersion;
+    expect(saved.ok()).toBe(true);
+    expect((await saved.json()).html).toContain(
+      "Proposition simulée pour vérifier l’insertion.",
+    );
     await expect(
       page.getByText("Document enregistré", { exact: true }),
     ).toBeVisible({ timeout: 60000 });
