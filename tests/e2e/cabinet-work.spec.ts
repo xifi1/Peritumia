@@ -151,6 +151,49 @@ async function checkLetterhead(
   await modal
     .getByLabel("Texte de la rubrique")
     .fill("Nous accompagnons {{Destinataire}}.");
+  if (scope === "personal") {
+    await modal.getByRole("button", { name: "Aperçu du modèle" }).click();
+    await modal
+      .getByLabel("Destinataire", { exact: true })
+      .fill("Essai conservé");
+    await expect(
+      modal.getByText("Brouillon enregistré", { exact: false }),
+    ).toBeVisible();
+    await page.reload();
+    await library.click();
+    await page
+      .getByRole("button", { name: "Créer un modèle", exact: true })
+      .click();
+    await expect(modal.getByLabel("Destinataire", { exact: true })).toHaveValue(
+      "Essai conservé",
+    );
+    const publish = modal.getByRole("button", { name: "Publier la version 1" });
+    await expect(publish).toBeDisabled();
+    await modal.getByRole("button", { name: "Modifier le modèle" }).click();
+    const file = modal.getByLabel("Remplacer le fichier Word");
+    await file.setInputFiles({
+      name: "Lettre du cabinet.docx",
+      mimeType:
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      buffer: await Packer.toBuffer(
+        new Document({
+          sections: [{ children: [new Paragraph("Autre fichier")] }],
+        }),
+      ),
+    });
+    await expect(modal.getByRole("alert")).toContainText("fichier original");
+    await expect(publish).toBeDisabled();
+    await file.setInputFiles({
+      name: "Lettre du cabinet.docx",
+      mimeType:
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      buffer: source,
+    });
+    await expect(publish).toBeEnabled();
+    await expect(modal.getByLabel("Texte de la rubrique")).toHaveValue(
+      "Nous accompagnons {{Destinataire}}.",
+    );
+  }
   await modal.getByRole("button", { name: "Publier la version 1" }).click();
   const published = page.getByRole("button", {
     name:

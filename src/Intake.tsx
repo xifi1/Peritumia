@@ -6,6 +6,7 @@ import {
 import { api, uploadForm, uploadPiece } from "./api";
 import { identifyDocument } from "../shared/office-intake";
 import { Modal } from "./components";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import type { Matter } from "./types";
 import {
   decisionLabels,
@@ -27,6 +28,7 @@ type PartyInput = {
   name: string;
   role: PartyRole;
   aliases: string;
+  companyQuery?: string;
   company?: CompanySnapshot & { sourceToken?: string };
 };
 const areas = [
@@ -74,13 +76,71 @@ export function IntakeEditor({
     hash: string;
     hints: ReturnType<typeof identifyDocument>;
   }>();
+  const [documentFields, setDocumentFields] = useState<Record<string, string>>(
+    {},
+  );
+  const [visibility, setVisibility] = useState("private");
+  const [expectedHash, setExpectedHash] = useState("");
+  const [requestId, setRequestId] = useState(() => crypto.randomUUID());
+  const draft = useInputDraft(
+    ["intake", mode, file?.id, file?.revision].join(":"),
+    matter?.id ?? file?.matterId ?? "",
+    {
+      requestId,
+      title,
+      area,
+      visibility,
+      documentFields,
+      expectedHash,
+      parties: values.map(({ company, ...party }) => ({
+        ...party,
+        company: company && { ...company, sourceToken: undefined },
+      })),
+    },
+    (saved) => {
+      setTitle(saved.title);
+      setArea(saved.area);
+      setVisibility(saved.visibility);
+      setDocumentFields(saved.documentFields);
+      setExpectedHash(saved.expectedHash);
+      setRequestId(saved.requestId);
+      setSource(undefined);
+      change(saved.parties);
+    },
+  );
+  const missingCompany = values.some(
+    ({ company }) =>
+      company &&
+      !company.sourceToken &&
+      !file?.parties.some((party) => party.company?.siren === company.siren),
+  );
+  function documentField(name: string, initial: string) {
+    return {
+      name,
+      value: documentFields[name] ?? initial,
+      onChange: (
+        event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+      ) => setDocumentFields({ ...documentFields, [name]: event.target.value }),
+    };
+  }
+  function detach() {
+    setSource(undefined);
+    setExpectedHash("");
+    setDocumentFields({});
+  }
   async function prepare(file: File) {
     setError("");
     setBusy(true);
     try {
       const piece = await uploadPiece(file, "", true);
+      if (expectedHash && piece.contentHash !== expectedHash)
+        throw new Error(
+          "Ce fichier diffère de la pièce initiale. Sélectionnez l’original ou retirez le document du brouillon.",
+        );
       const hints = identifyDocument(piece);
       setSource({ file, hash: piece.contentHash!, hints });
+      if (expectedHash) return;
+      setExpectedHash(piece.contentHash!);
       setTitle((old) => old || hints.title);
       setArea(hints.area);
       const next = [...values];
@@ -95,7 +155,6 @@ export function IntakeEditor({
       setBusy(false);
     }
   }
-  const [requestId] = useState(() => crypto.randomUUID());
   function change(parties: PartyInput[]) {
     setValues(parties);
     setMatches(undefined);
@@ -148,6 +207,7 @@ export function IntakeEditor({
   }
   async function save(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (missingCompany || (expectedHash && !source) || !draft.ready) return;
     const fields = new FormData(e.currentTarget);
     setBusy(true);
     setError("");
@@ -204,6 +264,7 @@ export function IntakeEditor({
               },
             )
           : await api<Matter>("/matters", input);
+        void draft.clear();
         await onMatter?.(created);
       } else if (mode === "contact") {
         onSaved?.(
@@ -212,6 +273,7 @@ export function IntakeEditor({
             parties: payload,
           }),
         );
+        void draft.clear();
       } else {
         const path = file
           ? "/intake/files/" + file.id + "/parties"
@@ -228,6 +290,7 @@ export function IntakeEditor({
             ),
           }),
         );
+        void draft.clear();
       }
     } catch (e) {
       if ((e as { status?: number }).status === 409) setMatches(undefined);
@@ -250,10 +313,17 @@ export function IntakeEditor({
       }}
     >
       <form className="modal-form intake-form" onSubmit={save}>
+        {draft.status}
+        {missingCompany && (
+          <p>
+            Pour valider le rattachement, recherchez de nouveau chaque
+            entreprise ajoutée au brouillon ou dissociez-la.
+          </p>
+        )}
         {opening && !file && (
           <details
             className="intake-from-file"
-            open={source ? true : undefined}
+            open={source || expectedHash ? true : undefined}
           >
             <summary>Préremplir depuis un document</summary>
             {!source ? (
@@ -305,26 +375,26 @@ export function IntakeEditor({
                 <label>
                   Juridiction
                   <input
-                    name="court"
+                    {...documentField("court", source.hints.court)}
                     maxLength={200}
-                    defaultValue={source.hints.court}
                   />
                 </label>
                 <label>
                   Numéro de RG
                   <input
-                    name="docket"
+                    {...documentField("docket", source.hints.docket)}
                     maxLength={45}
-                    defaultValue={source.hints.docket}
                   />
                 </label>
                 <label>
                   Coordonnées à conserver
                   <textarea
-                    name="contacts"
+                    {...documentField(
+                      "contacts",
+                      source.hints.contacts.join("\n"),
+                    )}
                     rows={2}
                     maxLength={1000}
-                    defaultValue={source.hints.contacts.join("\n")}
                   />
                 </label>
                 {source.hints.dates.length > 0 && (
@@ -344,9 +414,8 @@ export function IntakeEditor({
                         <small>{c.excerpt}</small>
                         <input
                           aria-label={"Intitulé de la date " + (i + 1)}
-                          name={"dateTitle" + i}
+                          {...documentField("dateTitle" + i, c.label)}
                           maxLength={240}
-                          defaultValue={c.label}
                         />
                       </div>
                     ))}
@@ -367,11 +436,20 @@ export function IntakeEditor({
                   type="button"
                   className="text-button"
                   disabled={busy}
-                  onClick={() => setSource(undefined)}
+                  onClick={detach}
                 >
                   Retirer le document et garder l’intitulé et les parties
                 </button>
               </>
+            )}
+            {expectedHash && !source && (
+              <p>
+                Sélectionnez de nouveau le document d’origine pour retrouver ses
+                champs.{" "}
+                <button type="button" className="text-button" onClick={detach}>
+                  Continuer sans le document
+                </button>
+              </p>
             )}
             {!source && (
               <small>
@@ -444,7 +522,14 @@ export function IntakeEditor({
               <Suspense fallback={<span>Ouverture du répertoire…</span>}>
                 <CompanySearch
                   key={source?.hash || "manual"}
-                  initialQuery={source?.hints.identifiers[i]}
+                  query={p.companyQuery ?? source?.hints.identifiers[i] ?? ""}
+                  setQuery={(companyQuery) =>
+                    setValues((old) =>
+                      old.map((party, index) =>
+                        index === i ? { ...party, companyQuery } : party,
+                      ),
+                    )
+                  }
                   onSelect={(company) => {
                     if (
                       p.company &&
@@ -473,6 +558,7 @@ export function IntakeEditor({
                         : company.name;
                     update(i, {
                       company,
+                      companyQuery: "",
                       name: locked ? p.name : displayName.slice(0, 200),
                     });
                   }}
@@ -546,7 +632,11 @@ export function IntakeEditor({
             </label>
             <label>
               Organisation prévue
-              <select name="visibility">
+              <select
+                name="visibility"
+                value={visibility}
+                onChange={(e) => setVisibility(e.target.value)}
+              >
                 <option value="private">Privé</option>
                 {team && <option value="team">Partagé avec le cabinet</option>}
               </select>
@@ -556,7 +646,9 @@ export function IntakeEditor({
         <button
           className="text-button"
           type="button"
-          disabled={busy || values.some((p) => !p.name.trim())}
+          disabled={
+            busy || missingCompany || values.some((p) => !p.name.trim())
+          }
           onClick={verify}
         >
           Vérifier les noms
@@ -582,7 +674,15 @@ export function IntakeEditor({
           >
             Annuler
           </button>
-          <button className="primary" disabled={busy}>
+          <button
+            className="primary"
+            disabled={
+              busy ||
+              !draft.ready ||
+              missingCompany ||
+              (!!expectedHash && !source)
+            }
+          >
             {opening
               ? "Créer le dossier"
               : mode === "contact"
@@ -639,6 +739,16 @@ export function Review({
   const [note, setNote] = useState("");
   const [saved, setSaved] = useState(false);
   const [decisionId, setDecisionId] = useState(() => crypto.randomUUID());
+  const draft = useInputDraft(
+    file ? "intake-decision:" + file.id + ":" + file.revision : null,
+    file?.matterId ?? "",
+    { source, outcome, note },
+    (saved) => {
+      setNote(saved.note);
+      setOutcome(saved.outcome);
+      setSource(saved.source);
+    },
+  );
   useEffect(() => {
     let live = true;
     api<IntakeDetails>("/intake/files/" + fileId).then(
@@ -669,6 +779,7 @@ export function Review({
           source,
         }),
       );
+      void draft.clear();
       setDecisionId(crypto.randomUUID());
       setNote("");
       setSaved(true);
@@ -717,6 +828,7 @@ export function Review({
             ))}
             <form className="modal-form" onSubmit={decide}>
               <h3>Consigner ma décision</h3>
+              {draft.status}
               <label>
                 Décision
                 <select
@@ -817,6 +929,28 @@ export function IntakePanel({
   onCreate?: (file: IntakeSummary) => void;
 }) {
   const [view, setView] = useState<View>();
+  useResumeInput(matter?.id ?? "", (key) => {
+    const [type, mode, fileId] = key.split(":");
+    if (type === "intake-decision" && mode)
+      setView({ kind: "review", id: mode });
+    else if (type === "intake" && mode === "contact" && !fileId)
+      setView({ kind: "contact" });
+    else if (type === "intake" && (mode === "parties" || mode === "contact")) {
+      if (!fileId) setView({ kind: "edit" });
+      else
+        void api<IntakeDetails>(
+          "/intake/files/" + encodeURIComponent(fileId),
+        ).then(
+          (file) => {
+            if (String(file.revision) === key.split(":")[3])
+              setView({ kind: "edit", file });
+            else setError("Les parties ont été modifiées depuis cette saisie.");
+          },
+          (e: Error) => setError(e.message),
+        );
+    } else return;
+    return true;
+  });
   const [registry, setRegistry] = useState<IntakeRegistry>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);

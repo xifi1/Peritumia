@@ -78,9 +78,40 @@ test("Espace client sur mobile · version partagée, commentaire, instruction, j
     await p.getByRole("button", { name: "Télécharger le Word" }).click();
     expect((await downloaded).suggestedFilename()).toMatch(/\.docx$/);
     await p.getByRole("button", { name: "Commenter" }).click();
+    await p.getByRole("checkbox", { name: /Je confirme/ }).check();
     await p.getByLabel("Votre message").fill("D’accord pour la lettre");
+    await expect(
+      p.getByText(/Brouillon chiffré dans cet onglet/),
+    ).toBeVisible();
+    const stored = () =>
+      p.evaluate(() =>
+        Object.entries(sessionStorage).filter(([key]) =>
+          key.startsWith("pt.portal."),
+        ),
+      );
+    const first = await stored();
+    expect(first).toHaveLength(1);
+    expect(JSON.stringify(first)).not.toContain("D’accord pour la lettre");
+    expect(JSON.stringify(first)).not.toContain(code);
+    await p.reload();
+    await expect(p.getByLabel("Votre message")).toHaveCount(0);
+    await p.getByLabel("Code d’accès").fill(code);
+    await p.getByRole("button", { name: "Ouvrir mon espace" }).click();
+    await expect(p.getByLabel("Votre message")).toHaveValue(
+      "D’accord pour la lettre",
+    );
+    await expect(p.getByLabel("Objet").locator("option:checked")).toContainText(
+      "Lettre publique",
+    );
+    await expect(
+      p.getByRole("checkbox", { name: /Je confirme/ }),
+    ).not.toBeChecked();
+    await dlg.getByRole("button", { name: /J’ai conservé/ }).click();
+    await dlg.getByRole("button", { name: "Actualiser les échanges" }).click();
+    await expect(dlg.getByText("D’accord pour la lettre")).toHaveCount(0);
     await p.getByRole("button", { name: "Envoyer au cabinet" }).click();
     await expect(p.getByText("Message transmis au cabinet.")).toBeVisible();
+    expect(await stored()).toHaveLength(0);
     await p.getByRole("checkbox", { name: /Je confirme/ }).check();
     await p
       .getByRole("button", { name: "Transmettre ma confirmation" })
@@ -88,29 +119,31 @@ test("Espace client sur mobile · version partagée, commentaire, instruction, j
     await expect(
       p.getByText("Instruction confirmée.", { exact: true }).first(),
     ).toBeVisible();
-    await p
-      .getByLabel(/Fichier pour Reçu de livraison/)
-      .setInputFiles({
-        name: "recu.txt",
-        mimeType: "text/plain",
-        buffer: Buffer.from("Reçu fictif"),
-      });
+    await p.getByLabel(/Fichier pour Reçu de livraison/).setInputFiles({
+      name: "recu.txt",
+      mimeType: "text/plain",
+      buffer: Buffer.from("Reçu fictif"),
+    });
     await p.getByRole("button", { name: "Transmettre le fichier" }).click();
     await expect(p.getByText(/Transmis · en attente/)).toBeVisible();
     expect(
       await p.evaluate(() => document.documentElement.scrollWidth),
     ).toBeLessThanOrEqual(375);
-    await dlg.getByRole("button", { name: /J’ai conservé/ }).click();
     await dlg.getByRole("button", { name: "Actualiser les échanges" }).click();
     await expect(dlg.getByText("D’accord pour la lettre")).toBeVisible();
     await expect(dlg.getByText("Instruction confirmée")).toBeVisible();
     await expect(dlg.getByText("Justificatif transmis")).toBeVisible();
+    await p.getByLabel("Votre message").fill("Autre note privée");
+    await expect(
+      p.getByText(/Brouillon chiffré dans cet onglet/),
+    ).toBeVisible();
     page.once("dialog", (d) => d.accept());
     await dlg.getByRole("button", { name: "Révoquer l’accès" }).click();
     await expect(dlg.getByText("Accès révoqué.")).toBeVisible();
     await p.getByRole("button", { name: "Actualiser mon espace" }).click();
     await expect(p.getByRole("alert")).toContainText("Accès indisponible");
     await expect(p.getByText("Audience en avril")).toHaveCount(0);
+    expect(await stored()).toHaveLength(0);
   } finally {
     await client.close();
   }

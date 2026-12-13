@@ -1,17 +1,17 @@
 import { useState, useEffect } from "react";
 import type { SourceReview, VersionPreview } from "../shared/source-reviews";
 import { api } from "./api";
-import {
-  legiReference,
-  type LegiArticle,
-} from "../shared/legi";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { legiReference, type LegiArticle } from "../shared/legi";
 
 export default function SourceReviewPanel({
+  matterId,
   preview,
   base,
   readOnly,
   onReserve,
 }: {
+  matterId: string;
   preview: VersionPreview;
   base: string;
   readOnly: boolean;
@@ -29,6 +29,25 @@ export default function SourceReviewPanel({
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const [article, setArticle] = useState<LegiArticle>();
+  useResumeInput(matterId, (key) => {
+    if (!readOnly && key === "source-review:" + preview.id) {
+      setEditing(true);
+      return true;
+    }
+  });
+  const draft = useInputDraft(
+    editing ? "source-review:" + preview.id : null,
+    matterId,
+    { source, reference, url, applicableDate, officialCheckDate, conclusion },
+    (saved) => {
+      setSource(saved.source);
+      setReference(saved.reference);
+      setUrl(saved.url);
+      setApplicableDate(saved.applicableDate);
+      setOfficialCheckDate(saved.officialCheckDate);
+      setConclusion(saved.conclusion);
+    },
+  );
   useEffect(() => {
     let active = true;
     setError("");
@@ -101,6 +120,7 @@ export default function SourceReviewPanel({
           className="piece-form"
           onSubmit={async (e) => {
             e.preventDefault();
+            if (!draft.ready || busy) return;
             setBusy(true);
             setError("");
             try {
@@ -117,6 +137,7 @@ export default function SourceReviewPanel({
                   conclusion,
                 },
               );
+              await draft.clear();
               setReviews((prev) => [
                 review,
                 ...prev.filter((r) => r.id !== review.id),
@@ -131,6 +152,7 @@ export default function SourceReviewPanel({
             }
           }}
         >
+          {draft.status}
           <label>
             Référence relue
             <select value={source} onChange={(e) => setSource(e.target.value)}>
@@ -212,7 +234,11 @@ export default function SourceReviewPanel({
             </button>
             <button
               className="primary"
-              disabled={busy || (source !== "other" && article?.id !== source)}
+              disabled={
+                !draft.ready ||
+                busy ||
+                (source !== "other" && article?.id !== source)
+              }
             >
               Enregistrer la relecture
             </button>

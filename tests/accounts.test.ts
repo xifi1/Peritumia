@@ -1568,6 +1568,40 @@ test(
           .status,
         404,
       );
+      const origin = (await request(outside, "/auth/me")).data;
+      const teamDraft = {
+        userId: origin.user.id,
+        workspaceId: origin.workspace.id,
+        matterId: "",
+        key: "account-new-team",
+      };
+      const proposed = await request(outside, "/input-drafts", {
+        ...teamDraft,
+        revision: 0,
+        values: { teamName: "Cabinet fictif" },
+      });
+      assert.equal(proposed.status, 200);
+      const createTeam = (revision: number) =>
+        request(outside, "/account/teams", {
+          name: "Cabinet fictif",
+          inputDraft: { ...teamDraft, revision },
+        });
+      assert.equal((await createTeam(0)).status, 409);
+      const newCabinet = await createTeam(proposed.data.revision);
+      assert.equal(newCabinet.status, 200, newCabinet.text);
+      assert.equal(
+        newCabinet.data.workspaces.length,
+        origin.workspaces.length + 1,
+      );
+      await switchTo(outside, origin.workspace.id);
+      const consumed = await request(
+        outside,
+        "/input-drafts?" + new URLSearchParams(teamDraft),
+      );
+      assert.deepEqual(consumed.data, {
+        revision: proposed.data.revision + 1,
+        values: null,
+      });
       writeFileSync(clockPath, String(3 * 3600000));
       assert.equal((await request(a, "/auth/me")).status, 200);
       assert.equal((await request(a, "/state")).status, 200);

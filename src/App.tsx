@@ -74,11 +74,11 @@ import {
   useState,
   lazy,
   Suspense,
-  type FormEvent,
 } from "react";
 import {
   Scales,
   House,
+  ChartBar,
   FolderOpen,
   Plus,
   MagnifyingGlass,
@@ -131,6 +131,14 @@ import type {
 import { Busy, Empty, Markdown, Modal, Sources } from "./components";
 import ChatReviewDialog from "./ChatReviewDialog";
 import {
+  useInputDraft,
+  useDraftNavigation,
+  type ResumeRequest,
+} from "./inputDrafts";
+import ResumeWork, { DraftPreview } from "./ResumeWork";
+import { destination } from "./draftDestinations";
+const PracticeDashboard = lazy(() => import("./PracticeDashboard"));
+import {
   nameSubstitution,
   type Alias,
   type ChatPreview,
@@ -157,6 +165,7 @@ const Editor = lazy(() => import("./Editor"));
 const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
 type Page =
+  | "pilotage"
   | "setup"
   | "templates"
   | "home"
@@ -250,6 +259,22 @@ export default function App({
   const readOnly = identity.workspace.role === "reader";
   const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
+  const { request: resumeRequest, select: requestResume } =
+    useDraftNavigation();
+  const [unavailable, showUnavailable] = useState<ResumeRequest>();
+  const [contractTarget, setContractTarget] = useState<{
+    matterId: string;
+    contractId: string;
+    obligationId?: string;
+  }>();
+  useEffect(() => {
+    if (!resumeRequest) return;
+    const timer = window.setTimeout(() => {
+      showUnavailable(resumeRequest);
+      requestResume();
+    }, 4000);
+    return () => window.clearTimeout(timer);
+  }, [resumeRequest, requestResume]);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [page]);
@@ -335,6 +360,16 @@ export default function App({
   const [tempPieces, setTempPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(false);
+  const [requestOrigin, setRequestOrigin] = useState("new");
+  const requestDraft = useInputDraft(
+    readOnly || temporary
+      ? null
+      : "assistant:" +
+          (conversationId ?? workflow?.templateId ?? requestOrigin),
+    matterId,
+    { prompt },
+    (saved) => setPrompt(saved.prompt),
+  );
   const [provider, setProvider] = useState<Provider>(
     providerIds.includes(getPreference("pt.provider", "openai") as Provider)
       ? (getPreference("pt.provider", "openai") as Provider)
@@ -391,7 +426,9 @@ export default function App({
   const [error, setError] = useState("");
   const [filter, setFilter] = useState("");
   const [showClosed, setShowClosed] = useState(false);
-  const [triage, showTriage] = useState(false);
+  const [triage, showTriage] = useState<
+    boolean | { matterId: string; fileId: string }
+  >(false);
   const [finder, showFinder] = useState(false);
   useEffect(() => {
     function shortcut(e: KeyboardEvent) {
@@ -448,16 +485,17 @@ export default function App({
   const [editorAliases, setEditorAliases] = useState<Alias[]>([]);
   const [editorEdits, setEditorEdits] = useState<PassageEdit[]>([]);
   const [chatReview, setChatReview] = useState<{
+    draftMatterId: string | null;
     preview: ChatPreview;
     aliases: Alias[];
     passages: PassageEdit[];
     destination: string;
     client?: string;
-    finish: (value?: ChatReview) => void;
+    finish: (value?: ChatReview, clear?: () => Promise<void>) => void;
   }>();
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const desk = page === "home" || page === "matters";
+  const desk = page === "home" || page === "matters" || page === "pilotage";
   const [railOnly, setRailOnly] = useState(false);
   const [wideDesk, setWideDesk] = useState(
     () => matchMedia("(min-width: 1152px)").matches,
@@ -501,11 +539,9 @@ export default function App({
   }, [provider, savedBaseUrl]);
   const [models, setModels] = useState<{ id: string; name: string }[]>([]);
   const [settingsBusy, setSettingsBusy] = useState(false);
-  const [sourceQuery, setSourceQuery] = useState("");
-  const [sourceKind, setSourceKind] = useState("code");
-  const [sourceCode, setSourceCode] = useState("Code civil");
   const [sourceResult, setSourceResult] = useState<any>();
   const [searching, setSearching] = useState(false);
+  useEffect(() => setSourceResult(undefined), [matterId, temporary]);
   const fileInput = useRef<HTMLInputElement>(null);
   const bottom = useRef<HTMLDivElement>(null);
   const abort = useRef<AbortController | undefined>(undefined);
@@ -609,6 +645,8 @@ export default function App({
     }
   }
   function navigate(p: Page) {
+    requestResume();
+    setContractTarget(undefined);
     if (readOnly && (p === "assistant" || p === "templates")) {
       setNotice(
         "Votre rôle permet la consultation des dossiers et documents partagés.",
@@ -627,6 +665,7 @@ export default function App({
     t = tasks[0],
     mid = "",
     preparation?: { text: string; pieces: string[] },
+    origin = preparation ? "matter" : "new",
   ) {
     if (readOnly) {
       setNotice(
@@ -645,7 +684,15 @@ export default function App({
     legiLoad.current++;
     setLegiArticles([]);
     setDecisions([]);
-    setPrompt(preparation?.text ?? "");
+    setRequestOrigin(origin);
+    if (
+      preparation ||
+      conversationId ||
+      workflow ||
+      matterId !== mid ||
+      requestOrigin !== origin
+    )
+      setPrompt(preparation?.text ?? "");
     setMatterId(mid);
     setPieceIds(
       state.pieces
@@ -663,6 +710,7 @@ export default function App({
   }
   function switchTemporary() {
     if (busy || uploading) return;
+    setRequestOrigin("new");
     setWorkflow(undefined);
     setTemporary(!temporary);
     setMessages([]);
@@ -756,6 +804,7 @@ export default function App({
     editorText?: string,
     fresh = false,
     override?: WorkflowRun,
+    onSuccess?: () => void,
   ) {
     if (readOnly || !text.trim() || busy || abort.current) return;
     if (!connectionConfigured || !model) {
@@ -837,12 +886,14 @@ export default function App({
       const previous = fresh
         ? undefined
         : [...messages].reverse().find((m) => m.role === "assistant");
+      let clearReview: (() => Promise<void>) | undefined;
       const review = await new Promise<ChatReview | undefined>((resolve) => {
         function cancel() {
           resolve(undefined);
         }
         controller.signal.addEventListener("abort", cancel, { once: true });
         setChatReview({
+          draftMatterId: request.temporary ? null : request.matterId,
           preview,
           aliases:
             editorText !== undefined
@@ -861,7 +912,8 @@ export default function App({
             ...(preview.providerOrigin ? [preview.providerOrigin] : []),
           ].join(" · "),
           client: state.matters.find((m) => m.id === request.matterId)?.client,
-          finish: (value) => {
+          finish: (value, clear) => {
+            clearReview = clear;
             controller.signal.removeEventListener("abort", cancel);
             resolve(value);
           },
@@ -875,7 +927,6 @@ export default function App({
       } else if (editorText === undefined) setWorkflow(submittedWorkflow);
       if (editorText === undefined) {
         setMessages(history);
-        setPrompt("");
         setPage("assistant");
       }
       await chat(
@@ -883,6 +934,8 @@ export default function App({
         (event) => {
           if (event.type === "status") setBusy(event.text);
           if (event.type === "done") {
+            void clearReview?.();
+            onSuccess?.();
             if (editorText !== undefined) {
               setEditorAnswer(event.message.content);
               setEditorAliases(review.aliases);
@@ -897,6 +950,10 @@ export default function App({
                     ),
                 ),
               );
+              if (!override) {
+                void requestDraft.clear();
+                setPrompt("");
+              }
               setConversationId(event.conversationId);
               if (!temporary) void refresh();
             }
@@ -1002,11 +1059,12 @@ export default function App({
       return false;
     }
   }
-  async function officeDraftSaved(d: Draft) {
+  async function officeDraftSaved(d: Draft, automatic = false) {
     temporaryWord.current = null;
     setDraft(d);
     setDirty(false);
-    setNotice("Document Euro-Office enregistré sur cette machine.");
+    if (!automatic)
+      setNotice("Document Euro-Office enregistré sur cette machine.");
     try {
       await refresh();
     } catch (e) {
@@ -1125,6 +1183,139 @@ export default function App({
     setSelectedMatter(id, section, rowId);
     setShowClosed(!!state.matters.find((m) => m.id === id)?.closedAt);
     navigate("matters");
+  }
+  function visitContract(
+    mid: string,
+    contractId: string,
+    obligationId?: string,
+  ) {
+    visitMatter(mid, "contrats-signes");
+    setContractTarget({ matterId: mid, contractId, obligationId });
+  }
+  async function resumeForm(row: ResumeRequest) {
+    const { key, matterId: mid, draftId } = row;
+    const section = destination(key).section;
+    const [, id] = key.split(":");
+    if (mid && !state.matters.some((m) => m.id === mid))
+      throw new Error(
+        "Ce dossier n’est plus disponible. Actualisez votre espace.",
+      );
+    if (/^(workflow|assembly|template-editor|clause-guide):/.test(key)) {
+      setSelectedMatter(mid);
+      navigate("templates");
+    } else if (key.startsWith("intake:matter:")) {
+      const fileId = key.split(":")[2];
+      const contact = fileId
+        ? await api<IntakeSummary>(
+            "/intake/files/" + encodeURIComponent(fileId),
+          )
+        : undefined;
+      if (contact && String(contact.revision) !== key.split(":")[3])
+        return showUnavailable(row);
+      setOpeningContact(contact);
+      setModal("matter");
+    } else if (
+      key.startsWith("intake:") ||
+      key.startsWith("intake-decision:")
+    ) {
+      visitMatter(mid);
+    } else if (key.startsWith("review-rules:") && canManage) {
+      const active = state.matters.find((m) => !m.closedAt);
+      if (!active) return showUnavailable(row);
+      visitMatter(active.id, "revue");
+    } else if (key.startsWith("legi-alert-")) {
+      setSourceMode("local");
+      navigate("sources");
+    } else if (section && mid) {
+      visitMatter(mid, section);
+    } else if (
+      /^(editor-title|editor-request|clausier|passages):/.test(key) ||
+      key.startsWith("search:legi:editor")
+    ) {
+      const available = state.drafts.filter((d) => d.matterId === mid);
+      const doc =
+        key === "search:legi:editor"
+          ? (available.find((d) => d.id === draft?.id) ??
+            (available.length === 1 ? available[0] : undefined))
+          : available.find(
+              (d) =>
+                d.id ===
+                (key.startsWith("search:legi:editor:")
+                  ? key.split(":")[3]
+                  : id),
+            );
+      if (
+        !doc ||
+        doc.matterId !== mid ||
+        (key.startsWith("editor-title:") &&
+          key !== "editor-title:" + doc.id + ":" + doc.updatedAt)
+      )
+        return showUnavailable(row);
+      if (!(await openDraft(doc))) return;
+    } else if (draftId) {
+      await openVersion(draftId, id);
+    } else if (
+      key.startsWith("assistant:") ||
+      key.startsWith("search:") ||
+      key === "openlegi-search"
+    ) {
+      if (busy || uploading)
+        throw new Error("Terminez d’abord la demande ou l’import en cours.");
+      const assistant = key.startsWith("assistant:");
+      if (
+        temporary &&
+        !window.confirm(
+          "Quitter le mode temporaire et perdre cette conversation pour reprendre ce brouillon enregistré ?",
+        )
+      )
+        return;
+      const conversation =
+        assistant &&
+        state.conversations.find((c) => c.id === id && c.matterId === mid);
+      const current =
+        "assistant:" +
+        (conversationId ?? workflow?.templateId ?? requestOrigin);
+      if (temporary) switchTemporary();
+      if (assistant && !temporary && current === key && mid === matterId) {
+        navigate("assistant");
+      } else if (conversation) {
+        loadConversation(conversation);
+        setPieceIds([]);
+        setNotice(
+          "Demande reprise. Vérifiez les sources et sélectionnez les pièces à joindre avant l’envoi.",
+        );
+      } else if (assistant || mid !== matterId || temporary) {
+        newSession(
+          tasks[0],
+          mid,
+          { text: "", pieces: [] },
+          assistant ? key.slice(10) : "new",
+        );
+        if (assistant)
+          setNotice(
+            "Texte repris seul. Vérifiez les sources, la fiche de préparation et les pièces à joindre avant l’envoi.",
+          );
+      }
+      if (!assistant) {
+        setSourceMode(
+          key === "openlegi-search"
+            ? "openlegi"
+            : key.startsWith("search:judilibre:")
+              ? "judilibre"
+              : "local",
+        );
+        navigate("sources");
+      }
+    } else if (/^(account-|security-control-|deposit-notice-)/.test(key)) {
+      setSettingsTab(key.startsWith("security-") ? "security" : "team");
+      navigate("settings");
+    } else if (key.startsWith("mail-reply:")) {
+      showTriage({ matterId: mid, fileId: id });
+      return;
+    } else if (key.startsWith("onboarding-") && onboarding) {
+      navigate("setup");
+    } else return showUnavailable(row);
+    requestResume(row);
   }
   async function openHit(hit: WorkspaceHit) {
     showFinder(false);
@@ -1259,8 +1450,11 @@ export default function App({
       setSettingsBusy(false);
     }
   }
-  async function searchSources(e: FormEvent) {
-    e.preventDefault();
+  async function searchSources(
+    sourceQuery: string,
+    sourceKind: string,
+    sourceCode: string,
+  ) {
     if (!sourceQuery.trim() || !status?.openlegi.configured) return;
     setSearching(true);
     setError("");
@@ -1302,6 +1496,7 @@ export default function App({
   const workflowTemplate =
     workflow && findWorkflow(workflow.templateId, state.teamTemplates);
   const pageTitles: Record<Page, string> = {
+    pilotage: "Pilotage",
     setup: "Premiers pas",
     home: "Vue d’ensemble",
     templates: "Modèles juridiques",
@@ -1609,7 +1804,7 @@ export default function App({
           <textarea
             id={home ? undefined : "assistant-request"}
             aria-label="Votre demande juridique"
-            disabled={readOnly}
+            disabled={readOnly || !!busy || !requestDraft.ready}
             placeholder={
               home
                 ? "Posez votre question juridique ou décrivez votre besoin…"
@@ -1628,6 +1823,7 @@ export default function App({
               }
             }}
           />
+          {requestDraft.status}
           {attached.length > 0 && (
             <div className="attachment-chips">
               {attached.map((p) => (
@@ -1762,6 +1958,7 @@ export default function App({
       )}
       {chatReview && (
         <ChatReviewDialog
+          draftMatterId={chatReview.draftMatterId}
           preview={chatReview.preview}
           destination={chatReview.destination}
           initialAliases={chatReview.aliases}
@@ -1873,6 +2070,9 @@ export default function App({
           {(
             [
               { id: "home", label: "Vue d’ensemble", icon: House },
+              ...(canManage
+                ? [{ id: "pilotage", label: "Pilotage", icon: ChartBar }]
+                : []),
               { id: "assistant", label: "Assistant juridique", icon: Sparkle },
               { id: "templates", label: "Modèles juridiques", icon: Files },
               { id: "matters", label: "Mes dossiers", icon: FolderOpen },
@@ -2085,6 +2285,15 @@ export default function App({
             }}
           />
         )}
+        {page === "pilotage" && canManage && (
+          <Suspense fallback={<Busy text="Ouverture du pilotage…" />}>
+            <PracticeDashboard
+              onMatter={visitMatter}
+              onContract={visitContract}
+              onVersion={openVersion}
+            />
+          </Suspense>
+        )}
         {page === "home" && (
           <div className="home-content">
             <div className="home-intro">
@@ -2096,13 +2305,40 @@ export default function App({
                     : "Retrouvez vos dossiers, traitez les demandes en attente ou commencez un document."}
                 </p>
               </div>
-              <button
-                className="primary"
-                onClick={() => navigate(readOnly ? "documents" : "templates")}
-              >
-                {readOnly ? <FileText size={17} /> : <Files size={17} />}
-                {readOnly ? "Consulter les documents" : "Parcourir les modèles"}
-              </button>
+              <div className="home-links">
+                {canManage && (
+                  <button
+                    className="secondary"
+                    aria-label="Pilotage du cabinet"
+                    onClick={() => navigate("pilotage")}
+                  >
+                    <ChartBar size={17} aria-hidden />
+                    <span>
+                      Pilotage
+                      <span className="home-link-detail"> du cabinet</span>
+                    </span>
+                  </button>
+                )}
+                <button
+                  className="primary"
+                  aria-label={
+                    readOnly
+                      ? "Consulter les documents"
+                      : "Parcourir les modèles"
+                  }
+                  onClick={() => navigate(readOnly ? "documents" : "templates")}
+                >
+                  {readOnly ? <FileText size={17} /> : <Files size={17} />}
+                  {readOnly ? (
+                    "Consulter les documents"
+                  ) : (
+                    <span>
+                      <span className="home-link-detail">Parcourir les </span>
+                      modèles
+                    </span>
+                  )}
+                </button>
+              </div>
             </div>
             {!readOnly && (
               <ResearchInbox onOpen={(id) => visitMatter(id, "citations")} />
@@ -2134,9 +2370,11 @@ export default function App({
                 </div>
               </div>
             )}
+            {!readOnly && <ResumeWork state={state} onResume={resumeForm} />}
             <div className="home-bottom">
               {!readOnly && (
                 <PendingActions
+                  onContract={visitContract}
                   pieces={state.pieces}
                   revision={approvalRevision}
                   onAccepted={() =>
@@ -2319,7 +2557,9 @@ export default function App({
               }}
               matters={state.matters}
               pieces={state.pieces}
-              defaultMatterId={selectedMatter || matterId}
+              defaultMatterId={
+                resumeRequest?.matterId ?? (selectedMatter || matterId)
+              }
               disabled={!!busy || uploading}
               onPrepare={prepareWork}
               onAssemble={assembleContract}
@@ -2407,6 +2647,7 @@ export default function App({
                     value={matterId}
                     onChange={(e) => {
                       setMatterId(e.target.value);
+                      setPrompt("");
                       setPieceIds(
                         state.pieces
                           .filter(
@@ -2691,6 +2932,7 @@ export default function App({
         {page === "matters" &&
           (currentMatter ? (
             <MatterWorkspace
+              temporary={temporary}
               key={currentMatter.id}
               matter={currentMatter}
               pieces={matterPieces}
@@ -2830,7 +3072,12 @@ export default function App({
                         busy || uploading || readOnly
                           ? undefined
                           : (prompt, ids) => {
-                              newSession(tasks[0], currentMatter.id);
+                              newSession(
+                                tasks[0],
+                                currentMatter.id,
+                                undefined,
+                                "analysis",
+                              );
                               setPrompt(prompt);
                               setPieceIds(ids);
                             }
@@ -2909,6 +3156,9 @@ export default function App({
                     fallback={<Busy text="Ouverture de la rubrique…" />}
                   >
                     <MatterDelivery
+                      onDraft={openDraft}
+                      onPiece={openPiece}
+                      drafts={matterDrafts}
                       key={"delivery-" + currentMatter.id}
                       matterId={currentMatter.id}
                       pieces={matterPieces}
@@ -2971,6 +3221,14 @@ export default function App({
                 ),
                 "contrats-signes": (
                   <SignedContracts
+                    target={
+                      contractTarget?.matterId === currentMatter.id
+                        ? {
+                            ...contractTarget,
+                            onDone: () => setContractTarget(undefined),
+                          }
+                        : undefined
+                    }
                     key={"contracts-" + currentMatter.id}
                     matterId={currentMatter.id}
                     matters={state.matters}
@@ -3182,7 +3440,7 @@ export default function App({
                   ? "Modifications non enregistrées"
                   : "Document enregistré"}
               </span>
-              {dirty && temporary && (
+              {dirty && !state.drafts.some((item) => item.id === draft.id) && (
                 <span>Enregistrer conservera ce document localement.</span>
               )}
             </div>
@@ -3207,10 +3465,10 @@ export default function App({
                   setDraft(d);
                   setDirty(true);
                 }}
-                onSaved={(d) => void officeDraftSaved(d)}
-                onAsk={(q, t) => {
+                onSaved={(d, automatic) => void officeDraftSaved(d, automatic)}
+                onAsk={(q, t, onSuccess) => {
                   setEditorAnswer("");
-                  void send(q, t);
+                  void send(q, t, false, undefined, onSuccess);
                 }}
                 busy={busy}
                 answer={editorAnswer}
@@ -3289,6 +3547,9 @@ export default function App({
                 fallback={<Busy text="Ouverture de la bibliothèque LEGI…" />}
               >
                 <LegiBrowser
+                  key={matterId + ":" + temporary}
+                  temporary={temporary}
+                  matterId={matterId}
                   onOpenVersion={(id, version) => {
                     const doc = state.drafts.find((d) => d.id === id);
                     if (doc) {
@@ -3319,6 +3580,9 @@ export default function App({
             ) : sourceMode === "judilibre" ? (
               <Suspense fallback={<Busy text="Ouverture de Judilibre…" />}>
                 <JudilibreSearch
+                  key={matterId + ":" + temporary}
+                  temporary={temporary}
+                  matterId={matterId}
                   onAttach={readOnly || busy ? undefined : attachDecision}
                   onSettings={() => {
                     setSettingsTab("judilibre");
@@ -3357,72 +3621,14 @@ export default function App({
                     </button>
                   </div>
                 )}
-                <form className="source-search" onSubmit={searchSources}>
-                  <div className="source-filters">
-                    <label>
-                      Fonds documentaire
-                      <select
-                        value={sourceKind}
-                        onChange={(e) => setSourceKind(e.target.value)}
-                      >
-                        <option value="code">Codes juridiques</option>
-                        <option value="judicial">
-                          Jurisprudence judiciaire
-                        </option>
-                        <option value="administrative">
-                          Jurisprudence administrative
-                        </option>
-                        <option value="collective">
-                          Conventions collectives
-                        </option>
-                        <option value="jorf">Journal officiel</option>
-                      </select>
-                    </label>
-                    {sourceKind === "code" && (
-                      <label>
-                        Code
-                        <input
-                          aria-label="Nom du code"
-                          value={sourceCode}
-                          onChange={(e) => setSourceCode(e.target.value)}
-                          list="codes"
-                        />
-                        <datalist id="codes">
-                          {[
-                            "Code civil",
-                            "Code du travail",
-                            "Code de procédure civile",
-                            "Code pénal",
-                            "Code de commerce",
-                            "Code de justice administrative",
-                          ].map((c) => (
-                            <option key={c}>{c}</option>
-                          ))}
-                        </datalist>
-                      </label>
-                    )}
-                  </div>
-                  <div className="source-query">
-                    <MagnifyingGlass size={21} />
-                    <input
-                      aria-label="Recherche Openlegi"
-                      placeholder="Une notion juridique, une expression, des mots-clés…"
-                      value={sourceQuery}
-                      onChange={(e) => setSourceQuery(e.target.value)}
-                    />
-                    <button
-                      className="primary"
-                      disabled={
-                        searching ||
-                        !sourceQuery.trim() ||
-                        !status?.openlegi.configured
-                      }
-                    >
-                      Rechercher
-                      <ArrowRight size={16} />
-                    </button>
-                  </div>
-                </form>
+                <OpenlegiSearch
+                  key={matterId + ":" + temporary}
+                  temporary={temporary}
+                  matterId={matterId}
+                  searching={searching}
+                  configured={!!status?.openlegi.configured}
+                  onSearch={searchSources}
+                />
                 {searching ? (
                   <Busy text="Consultation des sources officielles via Openlegi…" />
                 ) : sourceResult ? (
@@ -3592,6 +3798,7 @@ export default function App({
       {triage && !readOnly && (
         <Suspense fallback={null}>
           <MailTriage
+            resume={typeof triage === "object" ? triage : undefined}
             matters={state.matters}
             onPiece={updatePiece}
             visit={(id) => {
@@ -3604,13 +3811,20 @@ export default function App({
                 ? undefined
                 : (mid, ids, task) => {
                     showTriage(false);
-                    newSession(tasks[0], mid);
+                    newSession(tasks[0], mid, undefined, "mail");
                     setPrompt(task);
                     setPieceIds(ids);
                   }
             }
           />
         </Suspense>
+      )}
+      {unavailable && (
+        <DraftPreview
+          draft={unavailable}
+          unavailable
+          onClose={() => showUnavailable(undefined)}
+        />
       )}
       {finder && (
         <Suspense fallback={null}>
@@ -3825,5 +4039,100 @@ export default function App({
         </Modal>
       )}
     </div>
+  );
+}
+
+function OpenlegiSearch({
+  matterId,
+  temporary,
+  searching,
+  configured,
+  onSearch,
+}: {
+  matterId: string;
+  temporary: boolean;
+  searching: boolean;
+  configured: boolean;
+  onSearch: (query: string, kind: string, code: string) => Promise<void>;
+}) {
+  const [sourceQuery, setSourceQuery] = useState("");
+  const [sourceKind, setSourceKind] = useState("code");
+  const [sourceCode, setSourceCode] = useState("Code civil");
+  const draft = useInputDraft(
+    temporary ? null : "openlegi-search",
+    matterId,
+    { sourceQuery, sourceKind, sourceCode },
+    (saved) => {
+      setSourceQuery(saved.sourceQuery);
+      setSourceKind(saved.sourceKind);
+      setSourceCode(saved.sourceCode);
+    },
+  );
+  return (
+    <form
+      className="source-search"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (draft.ready) void onSearch(sourceQuery, sourceKind, sourceCode);
+      }}
+    >
+      <div className="source-filters">
+        <label>
+          Fonds documentaire
+          <select
+            value={sourceKind}
+            onChange={(e) => setSourceKind(e.target.value)}
+          >
+            <option value="code">Codes juridiques</option>
+            <option value="judicial">Jurisprudence judiciaire</option>
+            <option value="administrative">Jurisprudence administrative</option>
+            <option value="collective">Conventions collectives</option>
+            <option value="jorf">Journal officiel</option>
+          </select>
+        </label>
+        {sourceKind === "code" && (
+          <label>
+            Code
+            <input
+              aria-label="Nom du code"
+              value={sourceCode}
+              onChange={(e) => setSourceCode(e.target.value)}
+              list="codes"
+            />
+            <datalist id="codes">
+              {[
+                "Code civil",
+                "Code du travail",
+                "Code de procédure civile",
+                "Code pénal",
+                "Code de commerce",
+                "Code de justice administrative",
+              ].map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </datalist>
+          </label>
+        )}
+      </div>
+      <div className="source-query">
+        <MagnifyingGlass size={21} />
+        <input
+          aria-label="Recherche Openlegi"
+          placeholder="Une notion juridique, une expression, des mots-clés…"
+          value={sourceQuery}
+          onChange={(e) => setSourceQuery(e.target.value)}
+        />
+        <button
+          className="primary"
+          disabled={
+            searching || !sourceQuery.trim() || !configured || !draft.ready
+          }
+        >
+          Rechercher
+          <ArrowRight size={16} />
+        </button>
+      </div>
+      {draft.status}
+    </form>
   );
 }

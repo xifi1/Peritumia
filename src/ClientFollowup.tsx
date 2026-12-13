@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import {
   useCallback,
   useEffect,
@@ -64,6 +65,21 @@ export default function ClientFollowup({
   const [letter, setLetter] = useState<ClientLetter["kind"]>();
   const [showList, setShowList] = useState(false);
   const [model, setModel] = useState("");
+  const requestDraft = useInputDraft(
+    edit
+      ? "client-request-" +
+          (edit.revision ? edit.id + "-" + edit.revision : "new")
+      : null,
+    matter.id,
+    { edit },
+    (saved) => setEdit(saved.edit),
+  );
+  const listDraft = useInputDraft(
+    showList ? "client-request-list" : null,
+    matter.id,
+    { model },
+    (saved) => setModel(saved.model),
+  );
   const activeRead = useRef<AbortController | null>(null);
   const latest = latestTemplates(templates);
   const lists = [...latest, ...workflowTemplates].filter(
@@ -100,6 +116,8 @@ export default function ClientFollowup({
     setError("");
     try {
       await fn();
+      if (edit) await requestDraft.clear();
+      if (showList) await listDraft.clear();
       setEdit(undefined);
       setShowList(false);
       await readFollowup();
@@ -131,6 +149,22 @@ export default function ClientFollowup({
     </p>
   );
   const pending = data?.requests.filter((r) => !r.received).length ?? 0;
+  useResumeInput(matter.id, (key) => {
+    if (!data || readOnly || busy || edit || letter || showList) return;
+    if (key === "client-request-list" && lists.length) {
+      setModel(lists[0].id);
+      setShowList(true);
+    } else if (key === "client-letter-update") setLetter("update");
+    else if (key === "client-letter-reminder" && pending > 0)
+      setLetter("reminder");
+    else if (key === "client-request-new") setEdit(emptyRequest());
+    else if (key.startsWith("client-request-")) {
+      const row = data.requests.find(
+        (r) => key === `client-request-${r.id}-${r.revision}`,
+      );
+      if (row) setEdit(row);
+    }
+  });
   return (
     <section
       id="dossier-client"
@@ -298,6 +332,7 @@ export default function ClientFollowup({
               void save(edit);
             }}
           >
+            {requestDraft.status}
             <label>
               Justificatif demandé
               <input
@@ -402,6 +437,7 @@ export default function ClientFollowup({
               );
             }}
           >
+            {listDraft.status}
             <label>
               Modèle de collecte
               <select value={model} onChange={(e) => setModel(e.target.value)}>
@@ -511,6 +547,47 @@ function LetterComposer({
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const [stale, setStale] = useState(false);
+  // Never send the generated bearer token back in a privately saved letter,
+  // even when its surrounding URL has been edited in the textarea.
+  const generatedTokens = useRef(new Set<string>());
+  let reviewedText = (review?.text ?? "").replace(
+    /(?:https?:\/\/[^\s/]+)?\/depot[^\s#]*#[^\s]+/gi,
+    "[Lien de dépôt à joindre]",
+  );
+  for (const token of generatedTokens.current)
+    reviewedText = reviewedText.replaceAll(token, "[Lien de dépôt à joindre]");
+  const safeReview = review && { ...review, text: reviewedText };
+  const autosave = useInputDraft(
+    "client-letter-" + kind,
+    matter.id,
+    {
+      group,
+      recipient,
+      factIds,
+      requestIds,
+      actions,
+      next,
+      expectedAction,
+      review: safeReview,
+      paper,
+      answers,
+      expiry,
+    },
+    (saved) => {
+      setGroup(saved.group);
+      setRecipient(saved.recipient);
+      setFacts(saved.factIds);
+      setRequests(saved.requestIds);
+      setActions(saved.actions);
+      setNext(saved.next);
+      setExpectedAction(saved.expectedAction);
+      setReview(saved.review);
+      setIncludedLink(false);
+      setPaper(saved.paper);
+      setAnswers(saved.answers);
+      setExpiry(saved.expiry);
+    },
+  );
   const toggle = (values: string[], id: string) =>
     values.includes(id) ? values.filter((k) => k !== id) : [...values, id];
   const model = templates.find((t) => t.id === paper);
@@ -574,6 +651,7 @@ function LetterComposer({
       matter.reference +
       ".docx";
     a.click();
+    await autosave.clear();
     setTimeout(() => URL.revokeObjectURL(url), 30_000);
   }
   const messages = (
@@ -603,6 +681,7 @@ function LetterComposer({
         if (!busy) onClose();
       }}
     >
+      {autosave.status}
       {!review ? (
         <form className="piece-form" onSubmit={preview}>
           {groups.length > 0 && (
@@ -777,6 +856,9 @@ function LetterComposer({
                       review.selection.requests,
                       expiry,
                     );
+                    generatedTokens.current.add(
+                      new URL(link.url).hash.slice(1),
+                    );
                     setReview({
                       ...review,
                       text:
@@ -839,6 +921,7 @@ function LetterComposer({
                 void execute(async () => {
                   await api(path + "/letter", review.selection);
                   await navigator.clipboard.writeText(review.text);
+                  await autosave.clear();
                   setCopied(true);
                 })
               }

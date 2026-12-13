@@ -4,14 +4,17 @@ import { negotiationExcerpt } from "../shared/negotiations";
 import type { VersionPreview } from "../shared/source-reviews";
 import type { DraftVersion } from "./types";
 import { api } from "./api";
+import { useResumeInput } from "./inputDrafts";
 import NegotiationBoard, { type NegotiationOrigin } from "./NegotiationBoard";
 
 export default function VersionComparison({
+  matterId,
   base,
   selected,
   versions,
   readOnly,
 }: {
+  matterId: string;
   base: string;
   selected: VersionPreview;
   versions: DraftVersion[];
@@ -21,6 +24,7 @@ export default function VersionComparison({
   const [before, setBefore] = useState<VersionPreview>();
   const [error, setError] = useState("");
   const [origin, setOrigin] = useState<NegotiationOrigin>();
+  const [changeIndex, setChangeIndex] = useState(0);
   useEffect(() => {
     let active = true;
     setError("");
@@ -45,6 +49,22 @@ export default function VersionComparison({
     [before, reference, selected.text],
   );
   const target = versions.find((v) => v.id === selected.id)!;
+  useResumeInput(matterId, (key, values) => {
+    if (
+      readOnly ||
+      origin ||
+      !key.startsWith("negotiation:" + selected.id + ":")
+    )
+      return;
+    const [, , ref, index] = key.split(":");
+    if (ref && !versions.some((v) => v.id === ref)) return;
+    const excerpt =
+      (values as { content?: { excerpt?: string } } | null)?.content?.excerpt ??
+      "";
+    setChangeIndex(Number(index));
+    setReference(ref);
+    setOrigin({ versionId: selected.id, referenceId: ref, excerpt });
+  });
   return (
     <section className="version-tools">
       <button
@@ -57,6 +77,8 @@ export default function VersionComparison({
       </button>
       {origin && (
         <NegotiationBoard
+          matterId={matterId}
+          changeIndex={origin.referenceId ? changeIndex : 0}
           draftId={target.draftId}
           versions={versions}
           origin={origin}
@@ -135,6 +157,7 @@ export default function VersionComparison({
                     <button
                       className="text-button"
                       onClick={() => {
+                        setChangeIndex(i);
                         setOrigin({
                           versionId: selected.id,
                           referenceId: reference,

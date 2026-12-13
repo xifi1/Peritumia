@@ -200,6 +200,8 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "LISEZ-MOI.txt",
     "docs/beta7.md",
     "docs/beta8.md",
+    "docs/beta9.md",
+    "docs/legal/revue-exemples.md",
     "docs/security/images.md",
     "scripts/install-image-tools.sh",
     "scripts/peritumia.sh",

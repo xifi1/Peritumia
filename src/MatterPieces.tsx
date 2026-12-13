@@ -2,6 +2,7 @@ import "./matter-document-journeys.css";
 import { useRef, useState } from "react";
 import { Files, Paperclip, PencilSimple, Trash } from "@phosphor-icons/react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import BarreauMessages from "./BarreauMessages";
@@ -34,6 +35,17 @@ function PieceForm({
   );
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const draft = useInputDraft(
+    "piece:" + piece.id,
+    piece.matterId,
+    { label, date, opponent, opponentNumber },
+    (saved) => {
+      setLabel(saved.label);
+      setDate(saved.date);
+      setOpponent(saved.opponent);
+      setOpponentNumber(saved.opponentNumber);
+    },
+  );
   return (
     <Modal
       title={`Modifier la pièce n° ${piece.number}`}
@@ -63,6 +75,7 @@ function PieceForm({
                 "PATCH",
               ),
             );
+            void draft.clear();
           } catch (e) {
             setError((e as Error).message);
           } finally {
@@ -71,6 +84,7 @@ function PieceForm({
         }}
       >
         <p>Fichier source · {piece.name}</p>
+        {draft.status}
         <label>
           Libellé de la pièce
           <input
@@ -156,6 +170,16 @@ export default function MatterPieces({
   const [file, setFile] = useState<File>();
   const [exporting, setExporting] = useState(false);
   const [stamping, setStamping] = useState(false);
+  useResumeInput(matter.id, (key) => {
+    if (readOnly) return;
+    if (key === "exhibit-stamp") setStamping(true);
+    else {
+      const piece = pieces.find((p) => key === "piece:" + p.id);
+      if (!piece) return;
+      setEditing(piece);
+    }
+    return true;
+  });
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const needle = normalize(query);

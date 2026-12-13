@@ -5,7 +5,13 @@ import {
   type FormEvent,
   type ReactNode,
 } from "react";
-import { FileText } from "@phosphor-icons/react";
+import {
+  ArrowClockwise,
+  ArrowUp,
+  BookOpen,
+  FileText,
+  SlidersHorizontal,
+} from "@phosphor-icons/react";
 import {
   clauseFields,
   fillClause,
@@ -17,15 +23,24 @@ import {
   assemblyFieldLimit,
   assemblyFieldValues,
   assemblySlots,
-  type AssemblySlotId,
   type ContractAssemblyRequest,
 } from "../shared/contract-assembly";
 import { missingFields, type WorkflowTemplate } from "../shared/workflows";
 import { api } from "./api";
 import { Busy, Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
+import ClauseGuideEditor from "./ClauseGuideEditor";
+import ClauseSuggestions, { initialChoices } from "./ClauseSuggestions";
+import "./clause-guide.css";
+import {
+  selectionConflicts,
+  publicationKey,
+  type GuideAccess,
+} from "../shared/clause-guide";
 
 type Props = {
   template: WorkflowTemplate;
+  initialGuide?: boolean;
   answers: Record<string, string>;
   matterId: string;
   renderFields: (clauseFields: Set<string>) => ReactNode;
@@ -38,6 +53,7 @@ type Props = {
 
 export default function ContractAssemblyForm({
   template,
+  initialGuide = false,
   answers,
   matterId,
   renderFields,
@@ -51,25 +67,55 @@ export default function ContractAssemblyForm({
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [attempt, setAttempt] = useState(0);
-  const [selectedIds, setSelectedIds] = useState<
-    Partial<Record<AssemblySlotId, string>>
-  >({});
+  const [selectedIds, setSelectedIds] = useState<Record<string, string>>({});
   const [inputs, setInputs] = useState(new Map<string, string>());
+  const [choices, setChoices] = useState(initialChoices);
+  const [settings, setSettings] = useState<GuideAccess>();
+  const [managing, setManaging] = useState(initialGuide);
   const [error, setError] = useState("");
   const submitting = useRef(false);
+  const previewHeading = useRef<HTMLHeadingElement>(null);
+  const previewLink = useRef<HTMLButtonElement>(null);
+  const manageButton = useRef<HTMLButtonElement>(null);
+  const returningToAssembly = useRef(false);
+  function closeGuide() {
+    returningToAssembly.current = true;
+    setManaging(false);
+  }
+  useEffect(() => {
+    if (!managing && returningToAssembly.current) {
+      returningToAssembly.current = false;
+      manageButton.current?.focus();
+    }
+  }, [managing]);
+  const draft = useInputDraft(
+    "assembly:" + template.id,
+    matterId,
+    { selectedIds, inputs: [...inputs], choices },
+    (saved) => {
+      setSelectedIds(saved.selectedIds);
+      setInputs(new Map(saved.inputs));
+      setChoices(saved.choices ?? initialChoices);
+    },
+  );
 
   useEffect(() => {
     let active = true;
     setLoading(true);
     setLoadError("");
-    api<Clause[]>("/clauses")
-      .then((rows) => {
-        if (active)
+    Promise.all([
+      api<Clause[]>("/clauses"),
+      api<GuideAccess>("/clause-guides/" + encodeURIComponent(template.id)),
+    ])
+      .then(([rows, config]) => {
+        if (active) {
+          setSettings(config);
           setCatalogue(
-            [...latestPublishedClauses(rows).values()].sort((a, b) =>
-              a.title.localeCompare(b.title, "fr"),
-            ),
+            rows
+              .filter((c) => c.status === "published")
+              .sort((a, b) => a.title.localeCompare(b.title, "fr")),
           );
+        }
       })
       .catch((e) => {
         if (active) setLoadError(e.message);
@@ -80,12 +126,28 @@ export default function ContractAssemblyForm({
     return () => {
       active = false;
     };
-  }, [attempt]);
+  }, [attempt, template.id]);
 
-  const selected = assemblySlots.flatMap((slot) => {
-    const clause = catalogue.find((c) => c.id === selectedIds[slot.id]);
+  const slots = assemblySlots(template);
+  const latest = latestPublishedClauses(catalogue);
+  const selected = slots.flatMap((slot) => {
+    const clause = catalogue.find(
+      (c) => publicationKey(c) === selectedIds[slot.id],
+    );
     return clause ? [{ slot, clause }] : [];
   });
+  const selections = selected.map(({ slot, clause }) => ({
+    slot: slot.id,
+    id: clause.id,
+    revision: clause.revision,
+  }));
+  const guideIssues = settings
+    ? selectionConflicts(settings.guide, selections, latest, slots)
+    : [];
+  const unavailable =
+    !loading &&
+    !loadError &&
+    selected.length < Object.values(selectedIds).filter(Boolean).length;
   const names = new Set(
     selected.flatMap(({ clause }) => clauseFields(clause.body)),
   );
@@ -119,8 +181,13 @@ export default function ContractAssemblyForm({
       submitting.current ||
       !selected.length ||
       exceedsLimit ||
+      unavailable ||
+      !draft.ready ||
       loading ||
-      disabled
+      disabled ||
+      !settings ||
+      loadError ||
+      guideIssues.length
     )
       return;
     const missing = new Set([
@@ -136,37 +203,162 @@ export default function ContractAssemblyForm({
     try {
       await onSubmit({
         templateId: template.id,
+        guideRevision: settings.guide.revision,
         matterId,
         answers,
-        selections: selected.map(({ slot, clause }) => ({
-          slot: slot.id,
-          id: clause.id,
-          revision: clause.revision,
-        })),
+        selections,
         fields: extraFields,
       });
+      await draft.clear();
     } catch (e) {
       setError((e as Error).message);
+      if ((e as { status?: number }).status === 409) setAttempt((n) => n + 1);
     } finally {
       submitting.current = false;
     }
   }
+  if (managing && settings?.canManage)
+    return (
+      <ClauseGuideEditor
+        template={template}
+        slots={slots}
+        catalogue={catalogue}
+        guide={settings.guide}
+        selection={selections}
+        onSaved={(result) => {
+          setSettings(result);
+          closeGuide();
+          setError("");
+        }}
+        onClose={closeGuide}
+      />
+    );
   return (
     <Modal
+      workspace
       title="Assembler le contrat Word"
       onClose={() => {
         if (!working) onClose();
       }}
       wide
     >
-      <form className="workflow-preparation workflow-sheet" onSubmit={submit}>
+      <form
+        className="workflow-preparation workflow-sheet contract-assembly"
+        onSubmit={submit}
+      >
         <div className="workflow-form-main">
-          <p className="workflow-assembly-source">Modèle · {template.title}</p>
-          <fieldset className="assembly-selection" disabled={!!working}>
+          <div className="assembly-context">
+            <p>
+              <FileText size={17} aria-hidden="true" />
+              {template.title}
+            </p>
+            <button
+              type="button"
+              className="text-button assembly-preview-link"
+              ref={previewLink}
+              onClick={() => previewHeading.current?.focus()}
+            >
+              <BookOpen size={16} aria-hidden="true" />
+              Aperçu des clauses
+              {selected.length ? " (" + selected.length + ")" : ""}
+            </button>
+          </div>
+          {draft.status}
+          {managing && settings && !settings.canManage && (
+            <p role="alert">
+              Vos droits actuels permettent de consulter les règles de ce
+              modèle. Leur modification est réservée aux administrateurs.
+            </p>
+          )}
+          {settings && !loadError && !loading && (
+            <fieldset
+              className="assembly-guide"
+              disabled={!!working || !draft.ready || disabled}
+            >
+              <legend>Guide du clausier</legend>
+              <ClauseSuggestions
+                template={template}
+                guide={settings.guide}
+                slots={slots}
+                catalogue={catalogue}
+                choices={choices}
+                onChange={setChoices}
+                selected={selections}
+                onApply={(items) => {
+                  setSelectedIds(
+                    Object.fromEntries(
+                      items.map((s) => [s.slot, publicationKey(s)]),
+                    ),
+                  );
+                  setError("");
+                }}
+              />
+              {(!!settings.guide.required.length ||
+                !!settings.guide.incompatible.length) && (
+                <details>
+                  <summary>
+                    Règles du cabinet · version {settings.guide.revision}
+                  </summary>
+                  <ul>
+                    {settings.guide.required.map((r) => (
+                      <li key={r.slot}>
+                        Obligatoire dans «{" "}
+                        {slots.find((s) => s.id === r.slot)?.label} » ·{" "}
+                        {latest.get(r.id)?.title}
+                      </li>
+                    ))}
+                    {settings.guide.incompatible.map((p) => (
+                      <li key={p.first + p.second}>
+                        Incompatibles · {latest.get(p.first)?.title} et{" "}
+                        {latest.get(p.second)?.title}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+              <div className="assembly-guide-tools">
+                {settings.canManage && (
+                  <button
+                    type="button"
+                    className="text-button"
+                    ref={manageButton}
+                    onClick={() => setManaging(true)}
+                  >
+                    <SlidersHorizontal size={16} aria-hidden="true" />
+                    Gérer le guide du clausier
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className="text-button"
+                  aria-label="Actualiser les règles et les publications"
+                  title="Actualiser les règles et les publications"
+                  onClick={() => setAttempt((n) => n + 1)}
+                >
+                  <ArrowClockwise size={16} aria-hidden="true" />
+                  Actualiser
+                </button>
+              </div>
+            </fieldset>
+          )}
+          {!!guideIssues.length && (
+            <div role="status" className="clause-guide-issues">
+              <strong>Règles à satisfaire avant la création du Word</strong>
+              <ul>
+                {guideIssues.map((issue) => (
+                  <li key={issue}>{issue}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <fieldset
+            className="assembly-selection"
+            disabled={!!working || !draft.ready}
+          >
             <legend>Clauses du contrat</legend>
             <p className="field-help">
-              Choisissez au moins une variante publiée. Les rubriques laissées
-              vides porteront la mention « À compléter » dans Word.
+              Choisissez les rubriques du contrat et une variante publiée pour
+              chacune. Le texte du modèle est conservé.
             </p>
             {loading ? (
               <Busy text="Chargement du clausier…" />
@@ -191,45 +383,76 @@ export default function ContractAssemblyForm({
               </p>
             ) : (
               <div className="workflow-fields">
-                {assemblySlots.map((slot) => {
-                  const groups: { label: string; clauses: Clause[] }[] = [
-                    { label: slot.family, clauses: [] },
-                    { label: "Autres familles", clauses: [] },
-                  ];
-                  for (const clause of catalogue) {
-                    const sameFamily =
-                      clause.family.localeCompare(slot.family, "fr", {
-                        sensitivity: "base",
-                      }) === 0;
-                    groups[sameFamily ? 0 : 1].clauses.push(clause);
-                  }
+                {slots.map((slot) => {
                   const current = selected.find(
                     (s) => s.slot.id === slot.id,
                   )?.clause;
+                  const groups = new Map<string, Clause[]>();
+                  if (slot.family) groups.set(slot.family, []);
+                  const options = [...latest.values()];
+                  if (
+                    current &&
+                    latest.get(current.id)?.revision !== current.revision
+                  )
+                    options.unshift(current);
+                  for (const clause of options) {
+                    const family =
+                      slot.family &&
+                      clause.family.localeCompare(slot.family, "fr", {
+                        sensitivity: "base",
+                      }) === 0
+                        ? slot.family
+                        : clause.family;
+                    if (!groups.has(family)) groups.set(family, []);
+                    groups.get(family)!.push(clause);
+                  }
+                  const optionValue = (c: Clause) =>
+                    latest.get(c.id)?.revision === c.revision
+                      ? c.id
+                      : publicationKey(c);
                   return (
                     <div key={slot.id}>
+                      {slot.sectionIndex >= 0 && (
+                        <span className="field-help">
+                          Rubrique {slot.sectionIndex + 1}
+                          {slot.subheading &&
+                            ` · ${template.sections[slot.sectionIndex].title}`}
+                        </span>
+                      )}
                       <label>
                         {slot.label}
                         <select
                           aria-label={slot.label}
-                          value={selectedIds[slot.id] || ""}
+                          value={
+                            current
+                              ? optionValue(current)
+                              : selectedIds[slot.id] || ""
+                          }
                           onChange={(e) => {
+                            const choice = options.find(
+                              (c) => optionValue(c) === e.target.value,
+                            );
                             setSelectedIds({
                               ...selectedIds,
-                              [slot.id]: e.target.value,
+                              [slot.id]: choice ? publicationKey(choice) : "",
                             });
                             setError("");
                           }}
                         >
                           <option value="">Aucune clause</option>
-                          {groups
-                            .filter((g) => g.clauses.length)
-                            .map((group) => (
-                              <optgroup key={group.label} label={group.label}>
-                                {group.clauses.map((clause) => (
+                          {!current && selectedIds[slot.id] && (
+                            <option value={selectedIds[slot.id]} disabled>
+                              Révision indisponible
+                            </option>
+                          )}
+                          {[...groups]
+                            .filter(([, clauses]) => clauses.length)
+                            .map(([family, clauses]) => (
+                              <optgroup key={family} label={family}>
+                                {clauses.map((clause) => (
                                   <option
-                                    key={clause.id}
-                                    value={clause.id}
+                                    key={publicationKey(clause)}
+                                    value={optionValue(clause)}
                                     disabled={selected.some(
                                       (s) =>
                                         s.clause.id === clause.id &&
@@ -257,7 +480,7 @@ export default function ContractAssemblyForm({
           </fieldset>
           {renderFields(names)}
           {!!extraFields.length && (
-            <fieldset disabled={!!working}>
+            <fieldset disabled={!!working || !draft.ready}>
               <legend>Champs obligatoires des clauses</legend>
               <div className="workflow-fields">
                 {extraFields.map(({ name, value }) => (
@@ -281,7 +504,9 @@ export default function ContractAssemblyForm({
           className="workflow-preview assembly-preview"
           aria-label="Aperçu des clauses"
         >
-          <h3>Aperçu des clauses</h3>
+          <h3 ref={previewHeading} tabIndex={-1}>
+            Aperçu des clauses
+          </h3>
           {!selected.length && (
             <p>
               Les clauses choisies apparaîtront ici avec les informations
@@ -290,7 +515,12 @@ export default function ContractAssemblyForm({
           )}
           {previews.map(({ slot, clause, text, error }) => (
             <section key={slot.id}>
-              <span className="eyebrow">{slot.label}</span>
+              <span className="eyebrow">
+                {slot.sectionIndex >= 0 && `${slot.sectionIndex + 1}. `}
+                {slot.subheading &&
+                  `${template.sections[slot.sectionIndex].title} · `}
+                {slot.label}
+              </span>
               <h4>
                 {clause.title} · v{clause.revision}
               </h4>
@@ -311,8 +541,22 @@ export default function ContractAssemblyForm({
               ))}
             </ol>
           </details>
+          <button
+            type="button"
+            className="text-button assembly-preview-link"
+            onClick={() => previewLink.current?.focus()}
+          >
+            <ArrowUp size={15} aria-hidden="true" />
+            Revenir à la sélection
+          </button>
         </aside>
         <div className="workflow-form-footer">
+          {unavailable && (
+            <p className="workflow-error" role="alert">
+              Une révision de clause est indisponible. Modifiez la sélection
+              avant de créer le document.
+            </p>
+          )}
           {error && (
             <p className="workflow-error" role="alert">
               {error}
@@ -332,6 +576,11 @@ export default function ContractAssemblyForm({
                 !!working ||
                 disabled ||
                 loading ||
+                !!loadError ||
+                !settings ||
+                !!guideIssues.length ||
+                !draft.ready ||
+                unavailable ||
                 !selected.length ||
                 exceedsLimit
               }

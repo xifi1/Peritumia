@@ -27,7 +27,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS research_citation_checks(
  ref TEXT NOT NULL, seq INTEGER NOT NULL, data TEXT NOT NULL, PRIMARY KEY(version_id,ref,seq)
 )`);
 const fail = (msg: string, status = 409) => new PublicError(msg, status);
-function entries(did: string, vid: string) {
+export function versionCitationEntries(did: string, vid: string) {
   const version = getDraftVersion(z.uuid().parse(did), z.uuid().parse(vid));
   if (!version) throw fail("Version introuvable.", 404);
   const text = DomUtils.innerText(
@@ -65,7 +65,7 @@ export function citationReport(did: string, vid: string): CitationReport {
   const index = versions.findIndex((v) => v.id === vid);
   if (index < 0) throw fail("Version introuvable.", 404);
   const previous = versions[index + 1];
-  const before = previous ? entries(did, previous.id) : [];
+  const before = previous ? versionCitationEntries(did, previous.id) : [];
   const { matterId } = parent;
   const saved = matterId
     ? db
@@ -75,7 +75,7 @@ export function citationReport(did: string, vid: string): CitationReport {
   const rows: ResearchSheet["rows"] = saved
     ? JSON.parse(String(saved.data)).rows
     : [];
-  const items = entries(did, vid).map((e) => {
+  const items = versionCitationEntries(did, vid).map((e) => {
     const ref = e.ref;
     const prior = before.filter(
       (o) =>

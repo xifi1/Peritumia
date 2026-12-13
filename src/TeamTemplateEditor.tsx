@@ -7,6 +7,7 @@ import {
   Plus,
 } from "@phosphor-icons/react";
 import { api, uploadForm } from "./api";
+import { useInputDraft } from "./inputDrafts";
 import { Markdown, Modal } from "./components";
 import TemplateWordFile from "./TemplateWordFile";
 import {
@@ -124,6 +125,8 @@ function SectionEditor({
   onMove,
   onRemove,
   disabled,
+  picked,
+  onPick,
 }: {
   section: Section;
   fields: WorkflowField[];
@@ -135,9 +138,10 @@ function SectionEditor({
   onMove: (direction: -1 | 1) => void;
   onRemove: () => void;
   disabled: boolean;
+  picked: string;
+  onPick: (id: string) => void;
 }) {
   const textarea = useRef<HTMLTextAreaElement>(null);
-  const [picked, setPicked] = useState("");
   const [insertionError, setInsertionError] = useState("");
   const bodyErrorId = useId();
   const bodyError =
@@ -205,10 +209,7 @@ function SectionEditor({
         <div className="template-insertion">
           <label>
             Champ à insérer
-            <select
-              value={field.id}
-              onChange={(e) => setPicked(e.target.value)}
-            >
+            <select value={field.id} onChange={(e) => onPick(e.target.value)}>
               {options.map((f) => (
                 <option key={f.id} value={f.id}>
                   {f.label}
@@ -395,9 +396,9 @@ export default function TeamTemplateEditor({
   >(initialMode === "manage" ? builtIns[0] : undefined);
   const [draft, setDraft] = useState(() => editableTemplate(team, source));
   const [newFile, setNewFile] = useState<File>();
+  const [fileDigest, setFileDigest] = useState("");
   const [inspecting, setInspecting] = useState(false);
   const [publishing, setPublishing] = useState(false);
-  const busy = publishing || inspecting;
   const [error, setError] = useState("");
   const [preview, setPreview] = useState(false);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -405,20 +406,42 @@ export default function TeamTemplateEditor({
   const form = useRef<HTMLFormElement>(null);
   const previewButton = useRef<HTMLButtonElement>(null);
   const [dirty, setDirty] = useState(false);
-  useEffect(() => {
-    if (!dirty) return;
-    const prevent = (event: BeforeUnloadEvent) => event.preventDefault();
-    window.addEventListener("beforeunload", prevent);
-    return () => window.removeEventListener("beforeunload", prevent);
-  }, [dirty]);
+  const [pickedFields, setPickedFields] = useState<Record<string, string>>({});
+  const autosave = useInputDraft(
+    "template-editor:" + initialMode,
+    "",
+    {
+      draft,
+      source,
+      answers,
+      preview,
+      pickedFields,
+      fileDigest,
+      dirty,
+      ready,
+    },
+    (saved) => {
+      setDraft(saved.draft);
+      setSource(saved.source);
+      setAnswers(saved.answers);
+      setPreview(saved.preview);
+      setPickedFields(saved.pickedFields);
+      setFileDigest(saved.fileDigest);
+      setNewFile(undefined);
+      setDirty(saved.dirty);
+      setReady(saved.ready);
+    },
+  );
+  const busy = publishing || inspecting || !autosave.ready;
+  const missingFile = Boolean(fileDigest && !newFile);
   function confirmDiscard() {
     return (
       !dirty ||
       window.confirm("Abandonner les modifications apportées à ce modèle ?")
     );
   }
-  function close() {
-    if (!busy && confirmDiscard()) onClose();
+  async function close() {
+    if (!busy && (await autosave.flush())) onClose();
   }
   const previous = source && "family" in source ? source : undefined;
   const revisions =
@@ -434,6 +457,8 @@ export default function TeamTemplateEditor({
     setSource(next);
     setDraft(editableTemplate(team, next, Boolean(next && "family" in next)));
     setNewFile(undefined);
+    setFileDigest("");
+    setPickedFields({});
     setError("");
     setAnswers({});
   }
@@ -449,11 +474,17 @@ export default function TeamTemplateEditor({
       throw new Error("Le fichier Word dépasse la limite de 10 Mo.");
     setInspecting(true);
     try {
-      const info = await uploadForm<WordFile>(
-        "/api/team-templates/inspect",
-        file,
-        {},
-      );
+      const { digest, ...info } = await uploadForm<
+        WordFile & { digest: string }
+      >("/api/team-templates/inspect", file, {});
+      if (missingFile) {
+        if (digest !== fileDigest)
+          throw new Error(
+            `Choisissez le fichier original « ${draft.wordFile?.name} » ou retirez-le pour utiliser un autre document.`,
+          );
+        setNewFile(new File([file], draft.wordFile!.name, { type: file.type }));
+        return;
+      }
       const fields = draft.fields.filter(
         (f) => f.label.trim() || f.placeholder.trim() || f.required,
       );
@@ -495,12 +526,14 @@ export default function TeamTemplateEditor({
         wordFile: info,
       });
       setNewFile(file);
+      setFileDigest(digest);
     } finally {
       setInspecting(false);
     }
   }
   function removeWordFile() {
     setNewFile(undefined);
+    setFileDigest("");
     update({
       wordFile: undefined,
       fields: draft.fields.length ? draft.fields : [emptyField()],
@@ -564,7 +597,7 @@ export default function TeamTemplateEditor({
     update({ sections });
   }
   async function publish() {
-    if (busy || (preview && !ready)) return;
+    if (busy || missingFile || (preview && !ready)) return;
     if (bindingError) return setError(bindingError);
     setPublishing(true);
     setError("");
@@ -590,6 +623,7 @@ export default function TeamTemplateEditor({
             template: JSON.stringify(template),
           })
         : await api<TeamTemplate>("/team-templates", template);
+      await autosave.clear();
       onPublished(saved);
     } catch (err) {
       setError((err as Error).message);
@@ -611,6 +645,14 @@ export default function TeamTemplateEditor({
           if (!preview) void publish();
         }}
       >
+        {autosave.status}
+        {missingFile && (
+          <p role="status">
+            Pour publier ce modèle, sélectionnez à nouveau le fichier «{" "}
+            {draft.wordFile?.name} » dans la fiche. Vos champs et rubriques ont
+            été conservés.
+          </p>
+        )}
         <nav
           className="template-editor-nav"
           aria-label="Accès rapide aux parties du modèle"
@@ -670,7 +712,7 @@ export default function TeamTemplateEditor({
               team={team}
               answers={answers}
               file={newFile}
-              revisionId={previous?.id}
+              revisionId={fileDigest ? undefined : previous?.id}
               setAnswer={(id, value) =>
                 setAnswers((old) => ({ ...old, [id]: value }))
               }
@@ -710,7 +752,7 @@ export default function TeamTemplateEditor({
               team={team}
               info={draft.wordFile}
               file={newFile}
-              revisionId={previous?.id}
+              revisionId={fileDigest ? undefined : previous?.id}
               busy={busy}
               onChoose={importWordFile}
               onRemove={removeWordFile}
@@ -894,6 +936,13 @@ export default function TeamTemplateEditor({
                 count={draft.sections.length}
                 allowEmpty={Boolean(draft.wordFile)}
                 disabled={busy}
+                picked={pickedFields[section.editorKey] ?? ""}
+                onPick={(id) =>
+                  setPickedFields((old) => ({
+                    ...old,
+                    [section.editorKey]: id,
+                  }))
+                }
                 onChange={(patch) =>
                   changeSections(
                     draft.sections.map((s, j) =>
@@ -948,13 +997,13 @@ export default function TeamTemplateEditor({
             disabled={busy}
             onClick={close}
           >
-            Annuler
+            Fermer le modèle
           </button>
           <button
             className="primary"
             type={preview ? "button" : "submit"}
             onClick={preview ? publish : undefined}
-            disabled={busy || (preview && !ready)}
+            disabled={busy || missingFile || (preview && !ready)}
           >
             Publier la version {(previous?.revision ?? 0) + 1}
           </button>

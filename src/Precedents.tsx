@@ -1,5 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { focusRow } from "./components";
 import { JudilibreReader } from "./JudilibreSearch";
 import type {
   JudilibreHit,
@@ -60,10 +62,12 @@ export function AddPrecedent({
 type Edit = { row: ResearchRow; column: ResearchColumn };
 type Update = (body: unknown) => Promise<boolean>;
 function Correction({
+  mid,
   edit,
   update,
   cancel,
 }: {
+  mid: string;
   edit: Edit;
   update: Update;
   cancel: () => void;
@@ -73,6 +77,15 @@ function Correction({
   const [value, setValue] = useState(cell.value),
     [quote, setQuote] = useState(cell.quote);
   const [source, setSource] = useState<JudilibreDecision>();
+  const draft = useInputDraft(
+    `precedent:${row.hit.environment}:${row.hit.id}:${column.id}:${cell.at || row.at}`,
+    mid,
+    { value, quote },
+    (saved) => {
+      setValue(saved.value);
+      setQuote(saved.quote);
+    },
+  );
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   async function open() {
@@ -97,8 +110,9 @@ function Correction({
     }
   }
   return (
-    <fieldset disabled={busy}>
+    <fieldset disabled={busy || !draft.ready}>
       <legend>Relire · {column.title}</legend>
+      {draft.status}
       <strong>{row.hit.title}</strong>
       <small>Expressions recherchées · {column.terms}</small>
       <button type="button" className="text-button" onClick={() => void open()}>
@@ -160,7 +174,10 @@ function Correction({
               token: source?.sourceToken,
             });
             setBusy(false);
-            if (ok) cancel();
+            if (ok) {
+              await draft.clear();
+              cancel();
+            }
           }}
         >
           Valider la case
@@ -188,6 +205,46 @@ export function Precedents({ mid }: { mid: string }) {
   const [edit, setEdit] = useState<Edit>();
   const [open, setOpen] = useState(false),
     [refresh, setRefresh] = useState(0);
+  const panel = useRef<HTMLDetailsElement>(null);
+  const criterion = useRef<HTMLDetailsElement>(null);
+  useResumeInput(mid, (key) => {
+    if (
+      (!key.startsWith("precedent:") && key !== "precedent-criterion") ||
+      !panel.current
+    )
+      return;
+    if (!open) {
+      panel.current.open = true;
+      focusRow(panel.current.querySelector("summary"));
+      return;
+    }
+    if (!data?.writable || edit) return;
+    if (key === "precedent-criterion" && criterion.current) {
+      criterion.current.open = true;
+      focusRow(criterion.current.querySelector("summary"));
+      return true;
+    }
+    for (const row of data.rows) {
+      const column = data.columns.find(
+        (col) =>
+          key ===
+          `precedent:${row.hit.environment}:${row.hit.id}:${col.id}:${row.cells[col.id].at || row.at}`,
+      );
+      if (column) {
+        setEdit({ row, column });
+        return true;
+      }
+    }
+  });
+  const draft = useInputDraft(
+    open && data?.writable ? "precedent-criterion" : null,
+    mid,
+    { title, terms },
+    (saved) => {
+      setTitle(saved.title);
+      setTerms(saved.terms);
+    },
+  );
   useEffect(() => {
     if (!open) return;
     const ctrl = new AbortController();
@@ -284,6 +341,7 @@ export function Precedents({ mid }: { mid: string }) {
   }
   return (
     <details
+      ref={panel}
       className="judilibre-watch research-view"
       onToggle={(e) => setOpen(e.currentTarget.open)}
     >
@@ -344,8 +402,9 @@ export function Precedents({ mid }: { mid: string }) {
                   </button>
                 ))}
               </fieldset>
-              <details>
+              <details ref={criterion}>
                 <summary>Personnaliser les critères</summary>
+                {draft.status}
                 <p>
                   Les nouveaux critères sont repérés lors de l’ajout d’une
                   décision. Pour les anciennes lignes, ouvrez la case et
@@ -386,9 +445,12 @@ export function Precedents({ mid }: { mid: string }) {
                   <button
                     type="button"
                     className="secondary"
-                    disabled={busy || !terms.trim() || !title.trim()}
+                    disabled={
+                      busy || !draft.ready || !terms.trim() || !title.trim()
+                    }
                     onClick={async () => {
                       if (await revise({ action: "column", title, terms })) {
+                        await draft.clear();
                         setTitle("");
                         setTerms("");
                       }
@@ -462,6 +524,7 @@ export function Precedents({ mid }: { mid: string }) {
               )}
               {edit && (
                 <Correction
+                  mid={mid}
                   edit={edit}
                   update={revise}
                   cancel={() => setEdit(undefined)}

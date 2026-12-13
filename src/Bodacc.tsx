@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useInputDraft } from "./inputDrafts";
 import {
   bodaccCriteria,
   bodaccDate,
@@ -168,6 +169,12 @@ function Board({ matterId, siren, readOnly, onChange }: Props) {
   const [busy, setBusy] = useState(true);
   const [error, setError] = useState("");
   const path = "/matters/" + matterId + "/companies/" + siren + "/bodacc";
+  const criteria = useInputDraft(
+    board && !readOnly ? "bodacc-search:" + siren : null,
+    matterId,
+    { filters },
+    (saved) => setFilters(saved.filters),
+  );
   useEffect(() => {
     const request = new AbortController();
     api<BodaccBoard>(path, undefined, "GET", request.signal)
@@ -251,7 +258,8 @@ function Board({ matterId, siren, readOnly, onChange }: Props) {
             au BODACC. Hors veille programmée, chaque page est consultée à votre
             demande.
           </p>
-          <fieldset disabled={busy} className="bodacc-query">
+          {criteria.status}
+          <fieldset disabled={busy || !criteria.ready} className="bodacc-query">
             <legend>Recherche dans les publications</legend>
             <Family
               label="Famille d’annonces"

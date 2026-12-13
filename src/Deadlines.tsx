@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Bell } from "@phosphor-icons/react";
 import { useEffect, useState, type FormEvent } from "react";
 import { CalendarSubscription, exportDates } from "./CalendarSubscription";
@@ -77,8 +78,19 @@ async function save(
   id: string,
   expected: number,
   content: DeadlineInput,
+  inputDraft?: {
+    userId: string;
+    workspaceId: string;
+    key: string;
+    revision: number;
+  },
 ) {
-  await api("/matters/" + matterId + "/deadlines", { id, expected, content });
+  await api("/matters/" + matterId + "/deadlines", {
+    id,
+    expected,
+    content,
+    inputDraft,
+  });
   window.dispatchEvent(new Event(deadlinesChanged));
 }
 
@@ -106,6 +118,11 @@ export function useDeadlineAssignment(matterId: string, original?: Deadline) {
   }, [matterId]);
   return {
     error,
+    loaded: members.length > 0 || Boolean(error),
+    restore: (id: string, reminder: number | null) => {
+      setResponsible(id);
+      setDays(String(reminder ?? ""));
+    },
     ready: members.some((m) => m.id === responsible),
     assigneeId: responsible,
     reminderDays: days === "" ? null : Number(days),
@@ -157,6 +174,7 @@ export function useDeadlineAssignment(matterId: string, original?: Deadline) {
 }
 
 export function DeadlineForm({
+  resumeKey,
   matterId,
   pieces,
   initialPage,
@@ -168,12 +186,17 @@ export function DeadlineForm({
   matterId: string;
   pieces: Piece[];
   initialPage?: number;
+  resumeKey?: string;
   suggestion?: { date: string; label: string; excerpt: string };
   onSaved?: () => void;
   original?: Deadline;
   onClose: () => void;
 }) {
-  const [id] = useState(() => original?.id || crypto.randomUUID());
+  const [id, setId] = useState(
+    () => original?.id || String(crypto.randomUUID()),
+  );
+  const [baseRevision, setBaseRevision] = useState(original?.revision ?? 0);
+  const stale = Boolean(original && baseRevision !== original.revision);
   const [title, setTitle] = useState(
     original?.title ?? suggestion?.label ?? "",
   );
@@ -190,22 +213,71 @@ export function DeadlineForm({
   const assignment = useDeadlineAssignment(matterId, original);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const target = original
+    ? original.id
+    : initialPage || suggestion
+      ? [
+          pieces[0]?.id ?? "date",
+          initialPage ?? "",
+          suggestion?.date ?? "",
+        ].join("-")
+      : "new";
+  const draftKey = resumeKey ?? "deadline-" + target;
+  const autosave = useInputDraft(
+    assignment.loaded ? draftKey : null,
+    matterId,
+    {
+      id,
+      baseRevision,
+      title,
+      date,
+      pieceId,
+      page,
+      assigneeId: assignment.assigneeId,
+      reminderDays: assignment.reminderDays,
+    },
+    (saved) => {
+      if (!original && saved.id) setId(saved.id);
+      setBaseRevision(saved.baseRevision ?? original?.revision ?? 0);
+      setTitle(saved.title);
+      setDate(saved.date);
+      setPieceId(saved.pieceId);
+      setPage(saved.page);
+      assignment.restore(saved.assigneeId, saved.reminderDays);
+    },
+  );
   const piece = pieces.find((p) => p.id === pieceId);
   async function submit(e: FormEvent) {
     e.preventDefault();
-    if (busy || invalidDate) return;
+    if (busy || stale || invalidDate || !autosave.ready) return;
     setError("");
     setBusy(true);
     try {
-      await save(matterId, id, original?.revision ?? 0, {
-        title,
-        dueDate: date,
-        assigneeId: assignment.assigneeId,
-        pieceId,
-        page,
-        reminderDays: assignment.reminderDays,
-        completed: original?.completed ?? false,
-      });
+      if (!(await autosave.flush()))
+        throw new Error(
+          "Enregistrez le brouillon avant de confirmer l’échéance.",
+        );
+      const revision = autosave.revision();
+      if (autosave.identity && revision === undefined)
+        throw new Error("La version du brouillon est indisponible. Réessayez.");
+      await save(
+        matterId,
+        id,
+        baseRevision,
+        {
+          title,
+          dueDate: date,
+          assigneeId: assignment.assigneeId,
+          pieceId,
+          page,
+          reminderDays: assignment.reminderDays,
+          completed: original?.completed ?? false,
+        },
+        autosave.identity && revision !== undefined
+          ? { ...autosave.identity, key: draftKey, revision }
+          : undefined,
+      );
+      autosave.consumed(revision);
       onSaved?.();
       onClose();
     } catch (cause) {
@@ -214,12 +286,40 @@ export function DeadlineForm({
       setBusy(false);
     }
   }
+  const heading = original ? "Modifier l’échéance" : "Nouvelle échéance";
+  if (!assignment.loaded || !autosave.ready)
+    return (
+      <Modal title={heading} onClose={onClose}>
+        <p className="note-form" role="status">
+          Ouverture de l’échéance…
+        </p>
+      </Modal>
+    );
   return (
-    <Modal
-      title={original ? "Modifier l’échéance" : "Nouvelle échéance"}
-      onClose={onClose}
-    >
-      <form className="note-form deadline-form" onSubmit={submit}>
+    <Modal title={heading} onClose={onClose}>
+      <form className="note-form deadline-form" onSubmit={submit} inert={busy}>
+        {autosave.status}
+        {stale && original && (
+          <div className="field-help">
+            <p>
+              L’échéance a changé depuis votre saisie. Valeurs actuelles du
+              dossier · {original.title}, {formatDate(original.dueDate)},{" "}
+              {original.assigneeName}, {original.sourceLabel}
+              {original.page ? " · page " + original.page : ""},{" "}
+              {original.reminderDays === null
+                ? "sans rappel"
+                : "rappel à " + original.reminderDays + " jour(s)"}
+              .
+            </p>
+            <button
+              type="button"
+              className="secondary"
+              onClick={() => setBaseRevision(original.revision)}
+            >
+              Reprendre ma saisie sur cette version
+            </button>
+          </div>
+        )}
         {suggestion && (
           <p>
             Vérifiez la date proposée dans cet extrait. « {suggestion.excerpt} »
@@ -309,7 +409,13 @@ export function DeadlineForm({
           <button
             type="submit"
             className="primary"
-            disabled={busy || invalidDate || !assignment.ready}
+            disabled={
+              busy ||
+              stale ||
+              invalidDate ||
+              !assignment.ready ||
+              !autosave.ready
+            }
           >
             Confirmer l’échéance
           </button>
@@ -344,6 +450,23 @@ export function DeadlinePanel({
     target ? path + "?assigned=" + target.id : path,
   );
   const [edit, setEdit] = useState<Deadline | "new">();
+  const [resumeKey, setResumeKey] = useState<string>();
+  useResumeInput(matter?.id ?? "", (key) => {
+    if (!matter || readOnly || loading || !key.startsWith("deadline-")) return;
+    const row = rows.find((d) => key === "deadline-" + d.id);
+    if (
+      !row &&
+      key !== "deadline-new" &&
+      !pieces.some(
+        (p) =>
+          p.matterId === matter.id && key.startsWith("deadline-" + p.id + "-"),
+      )
+    )
+      return;
+    setResumeKey(key);
+    setEdit(row ?? "new");
+    return true;
+  });
   const [done, setDone] = useState(false);
   useEffect(() => {
     if (focusId) setDone(false);
@@ -537,7 +660,11 @@ export function DeadlinePanel({
           matterId={matter.id}
           pieces={inMatter}
           original={edit === "new" ? undefined : edit}
-          onClose={() => setEdit(undefined)}
+          resumeKey={resumeKey}
+          onClose={() => {
+            setResumeKey(undefined);
+            setEdit(undefined);
+          }}
         />
       )}
     </section>

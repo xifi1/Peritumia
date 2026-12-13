@@ -297,6 +297,7 @@ export default function DocumentHistory({
                 <PublishExcerpt draft={draft} preview={preview} />
               )}
             <VersionComparison
+              matterId={draft.matterId}
               base={base}
               selected={preview}
               versions={versions}
@@ -322,6 +323,7 @@ export default function DocumentHistory({
             )}
             {approvals && (
               <VersionApprovalPanel
+                matterId={draft.matterId}
                 history={approvals}
                 onRefresh={refreshApprovals}
                 version={versions.find((v) => v.id === selected)!}
@@ -345,6 +347,7 @@ export default function DocumentHistory({
               />
             )}
             <SourceReviewPanel
+              matterId={draft.matterId}
               onReserve={
                 onReserve ? (text) => onReserve(preview.id, text) : undefined
               }

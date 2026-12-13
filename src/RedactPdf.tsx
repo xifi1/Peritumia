@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
 import { api } from "./api";
 import type { RedactionArea, ReviewedRedaction } from "../shared/pdf-redaction";
 import type { DeliverySource } from "../shared/matter-delivery";
@@ -16,6 +17,7 @@ const corners = (a: Point, b: Point, page: number): RedactionArea => ({
 });
 
 export default function RedactPdf({
+  matterId,
   base,
   file,
   recipient,
@@ -24,6 +26,7 @@ export default function RedactPdf({
   onClose,
   onAccept,
 }: {
+  matterId: string;
   base: string;
   file: DeliverySource;
   recipient: string;
@@ -35,13 +38,43 @@ export default function RedactPdf({
   const path = base + "/pieces/" + file.id + "/redaction";
   const [page, setPage] = useState(1);
   const [preview, setPreview] = useState<Preview>();
-  const [areas, setAreas] = useState<RedactionArea[]>(previous?.areas || []);
+  const [areas, setAreas] = useState<RedactionArea[]>(
+    previous?.recipient === recipient && previous.kind === kind
+      ? previous.areas
+      : [],
+  );
   const [drag, setDrag] = useState<{ start: Point; end: Point }>();
   const pointer = useRef<number | null>(null);
   const [manual, setManual] = useState(["", "", "", ""]);
   const [candidate, setCandidate] = useState<{ url: string; sha256: string }>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [recipientId, setRecipientId] = useState("");
+  useEffect(() => {
+    let active = true;
+    void crypto.subtle
+      .digest("SHA-256", new TextEncoder().encode(recipient))
+      .then((hash) => {
+        if (active)
+          setRecipientId(btoa(String.fromCharCode(...new Uint8Array(hash))));
+      });
+    return () => {
+      active = false;
+    };
+  }, [recipient]);
+  const draft = useInputDraft(
+    recipientId
+      ? ["redaction", file.id, file.revision, kind, recipientId].join(":")
+      : null,
+    matterId,
+    { areas, manual, page },
+    (saved) => {
+      setAreas(saved.areas);
+      setManual(saved.manual);
+      setPage(saved.page);
+      setCandidate(undefined);
+    },
+  );
   useEffect(() => {
     const controller = new AbortController();
     setError("");
@@ -127,6 +160,7 @@ export default function RedactPdf({
       }}
     >
       <div className="piece-form redaction-editor">
+        {draft.status}
         <p>
           Pièce n° {file.number} · {file.label} · Destinataire : {recipient}
         </p>
@@ -151,9 +185,15 @@ export default function RedactPdf({
               <button
                 type="button"
                 className="primary"
-                onClick={() =>
-                  onAccept({ recipient, kind, areas, sha256: candidate.sha256 })
-                }
+                onClick={() => {
+                  void draft.clear();
+                  onAccept({
+                    recipient,
+                    kind,
+                    areas,
+                    sha256: candidate.sha256,
+                  });
+                }}
               >
                 Utiliser cette copie relue
               </button>
@@ -168,7 +208,7 @@ export default function RedactPdf({
             </p>
             {!preview && !error && <p role="status">Chargement de la page…</p>}
             {preview?.page === page && (
-              <fieldset disabled={busy}>
+              <fieldset disabled={busy || !recipientId || !draft.ready}>
                 <div className="delivery-actions redaction-nav">
                   <button
                     type="button"
@@ -307,7 +347,13 @@ export default function RedactPdf({
               <button
                 type="button"
                 className="primary"
-                disabled={!areas.length || !preview || busy}
+                disabled={
+                  !areas.length ||
+                  !preview ||
+                  busy ||
+                  !recipientId ||
+                  !draft.ready
+                }
                 onClick={() => void generate()}
               >
                 {busy ? "Création en cours…" : "Générer le PDF à relire"}

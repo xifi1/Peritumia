@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
 import { api } from "./api";
 import {
   factStatuses,
@@ -9,6 +10,7 @@ import {
   type NoteContent,
 } from "../shared/matter-notes";
 export type NoteEditor = {
+  resumeKey?: string;
   matterId: string;
   content: NoteContent;
   original?: MatterNote;
@@ -45,6 +47,24 @@ export default function MatterNoteForm({
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const isFact = content.kind === "fact";
+  const source = editor.content.source;
+  const origin =
+    source?.kind === "piece"
+      ? [source.pieceId, source.page, source.offset]
+      : [source?.versionId];
+  const draft = useInputDraft(
+    editor.resumeKey ??
+      [
+        "note",
+        editor.content.kind,
+        editor.original?.id,
+        editor.original?.revision,
+        ...origin,
+      ].join(":"),
+    editor.matterId,
+    { content },
+    (saved) => set(saved.content),
+  );
   return (
     <Modal
       title={isFact ? "Fait de la chronologie" : "Point à vérifier"}
@@ -65,6 +85,7 @@ export default function MatterNoteForm({
               expected: editor.original?.revision ?? 0,
               content,
             });
+            void draft.clear();
             onSaved();
           } catch (err) {
             setError((err as Error).message);
@@ -73,6 +94,7 @@ export default function MatterNoteForm({
           }
         }}
       >
+        {draft.status}
         {content.source?.kind === "piece" && (
           <blockquote className="note-quote">
             {content.source.quote}

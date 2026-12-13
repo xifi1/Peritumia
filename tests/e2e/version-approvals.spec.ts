@@ -93,6 +93,22 @@ test("Visa sur une version Word partagée, correction et accès du relecteur dé
       await (await author.get(base + "/approvals", { headers })).json()
     ).requests[0];
     const decide = url + "/" + approval.id;
+    const workload = await author.get("/api/practice-dashboard", { headers });
+    expect(workload.ok()).toBe(true);
+    expect((await workload.json()).actions).toContainEqual(
+      expect.objectContaining({
+        kind: "approval",
+        draftId: doc.id,
+        id: first,
+        assigneeId: colleague.identity.user.id,
+        assigneeName: "Dominique",
+      }),
+    );
+    expect(
+      (
+        await reviewer.request.get("/api/practice-dashboard", { headers })
+      ).status(),
+    ).toBe(403);
     expect(
       (
         await author.post(decide, { headers, data: { state: "approved" } })
@@ -114,6 +130,8 @@ test("Visa sur une version Word partagée, correction et accès du relecteur dé
       .getByRole("button", { name: "Valider le bon à envoyer" })
       .click();
     await expect(visa).toContainText("Bon à envoyer");
+    const after = await author.get("/api/practice-dashboard", { headers });
+    expect((await after.json()).actions).toHaveLength(0);
     await history.getByRole("button", { name: "Actualiser le visa" }).click();
     await expect(
       history.getByRole("region", { name: "Visa de la version" }),

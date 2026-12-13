@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
+import { consumeInputDraft } from "./input-drafts";
 import { allowedMember, canReadDraftVersion, db, get, list } from "./store";
 import type { Matter, Piece } from "../src/types";
 import {
@@ -16,11 +17,28 @@ db.exec(`CREATE TABLE IF NOT EXISTS matter_deadlines (
   id TEXT NOT NULL, revision INTEGER NOT NULL, content TEXT NOT NULL,
   source_label TEXT NOT NULL, assignee_name TEXT NOT NULL,
   remind_on TEXT, PRIMARY KEY (matter_id, id)
+);
+CREATE TABLE IF NOT EXISTS deadline_input_submissions (
+  matter_id TEXT NOT NULL, user_id TEXT NOT NULL, form_key TEXT NOT NULL,
+  input_revision INTEGER NOT NULL, deadline_id TEXT NOT NULL, signature TEXT NOT NULL,
+  PRIMARY KEY (matter_id, user_id, form_key, input_revision),
+  FOREIGN KEY (matter_id, deadline_id) REFERENCES matter_deadlines(matter_id, id) ON DELETE CASCADE
 )`);
 
 const bodySchema = z.object({
   id: z.uuid(),
   expected: z.number().int().nonnegative(),
+  inputDraft: z
+    .object({
+      userId: z.uuid(),
+      workspaceId: z.uuid(),
+      key: z
+        .string()
+        .regex(/^deadline-/)
+        .max(512),
+      revision: z.int().nonnegative(),
+    })
+    .optional(),
   content: z.object({
     title: z.string().trim().min(1).max(240),
     dueDate: z.iso.date().refine((value) => value >= "1000-01-01"),
@@ -131,7 +149,7 @@ export function saveDeadline(
     hearingDate: string;
   },
 ): Deadline {
-  const { id, expected, content } = bodySchema.parse(body);
+  const { id, expected, content, inputDraft } = bodySchema.parse(body);
   db.exec("SAVEPOINT save_deadline");
   try {
     const matter = requireMatter(matterId, true);
@@ -140,6 +158,47 @@ export function saveDeadline(
       .get(matterId, id);
     const old = row && unpack(row, matter.title);
     const revision = old?.revision ?? 0;
+    const signature =
+      inputDraft &&
+      createHash("sha256")
+        .update(JSON.stringify({ id, expected, content }))
+        .digest("hex");
+    if (inputDraft) {
+      const { userId, workspaceId } = currentAccess(true);
+      if (
+        userId !== inputDraft.userId ||
+        workspaceId !== inputDraft.workspaceId
+      )
+        throw fail("Le compte ou l’espace actif a changé.", 403);
+      const submission = db
+        .prepare(
+          "SELECT signature FROM deadline_input_submissions WHERE matter_id=? AND user_id=? AND form_key=? AND input_revision=?",
+        )
+        .get(matterId, userId, inputDraft.key, inputDraft.revision);
+      if (submission) {
+        if (!old || submission.signature !== signature)
+          throw fail(
+            "Cette saisie a déjà été utilisée. Actualisez les échéances du dossier.",
+            409,
+          );
+        db.exec("RELEASE save_deadline");
+        return old;
+      }
+    }
+    function finishDraft() {
+      if (!inputDraft) return;
+      consumeInputDraft(inputDraft.key, matterId, inputDraft.revision);
+      db.prepare(
+        "INSERT INTO deadline_input_submissions (matter_id,user_id,form_key,input_revision,deadline_id,signature) VALUES (?,?,?,?,?,?)",
+      ).run(
+        matterId,
+        inputDraft.userId,
+        inputDraft.key,
+        inputDraft.revision,
+        id,
+        signature!,
+      );
+    }
     // Only the hearing route can attach a new report. Preserve the original
     // Word version on edits, even when the working document changes.
     const hearingDate = report?.hearingDate ?? old?.hearingDate;
@@ -163,6 +222,7 @@ export function saveDeadline(
       row.content === encoded &&
       (expected === revision || expected + 1 === revision)
     ) {
+      finishDraft();
       db.exec("RELEASE save_deadline");
       return old;
     }
@@ -218,6 +278,7 @@ export function saveDeadline(
       assigneeName!,
       remindOn,
     );
+    finishDraft();
     db.exec("RELEASE save_deadline");
     return {
       ...content,
@@ -226,6 +287,7 @@ export function saveDeadline(
       revision: revision + 1,
       matterId,
       matterTitle: matter.title,
+      calendarCode: calendarCode(matterId, id).slice(0, 6),
       sourceLabel: sourceLabel!,
       assigneeName: assigneeName!,
       remindOn,

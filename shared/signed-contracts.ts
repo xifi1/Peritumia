@@ -25,8 +25,9 @@ export type SignedContract = ContractTerms & {
 
 export function needsContractAction(contract: ContractTerms) {
   return (
-    contract.decision === "pending" ||
-    (contract.decision === "terminate" && !contract.notifiedOn)
+    Boolean(contract.noticeBy) &&
+    (contract.decision === "pending" ||
+      (contract.decision === "terminate" && !contract.notifiedOn))
   );
 }
 

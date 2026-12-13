@@ -33,9 +33,22 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   await page.getByRole("button", { name: "Clausier", exact: true }).click();
   const dialog = page.getByRole("dialog");
   await dialog.getByRole("button", { name: "Nouvelle clause" }).click();
+  const examples = dialog.getByLabel("Point de départ");
+  await expect(examples.locator("optgroup")).toHaveCount(13);
+  await expect(
+    examples.locator('optgroup[label="Accord de confidentialité"] option'),
+  ).toHaveCount(3);
   await dialog
     .getByLabel("Point de départ")
     .selectOption("Réversibilité · restitution simple");
+  await expect(
+    dialog.getByText("Brouillon enregistré", { exact: false }),
+  ).toBeVisible();
+  await openDraft(page);
+  await page.getByRole("button", { name: "Clausier", exact: true }).click();
+  await expect(dialog.getByLabel("Point de départ")).toHaveValue(
+    "Réversibilité · restitution simple",
+  );
   await dialog
     .getByRole("button", { name: "Enregistrer le brouillon" })
     .click();
@@ -108,6 +121,9 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
   const insert = dialog.getByRole("button", { name: "Insérer au curseur" });
   await expect(insert).toBeDisabled();
   await dialog.getByLabel("Format", { exact: true }).fill("CSV");
+  await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+  await open();
+  await expect(dialog.getByLabel("Format", { exact: true })).toHaveValue("CSV");
   await insert.click();
   await expect(dialog).toHaveCount(0);
   await page.getByRole("button", { name: "Enregistrer", exact: true }).click();

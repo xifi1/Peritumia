@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { featureCatalog, type Feature } from "../../src/featureCatalog";
+import { examples } from "../../src/demo/examples";
 
 test("Démos · recherche, vues au clavier, navigation et retour au catalogue", async ({
   page,
@@ -101,41 +102,60 @@ test("Démos · ouverture par lien, clause locale et pièce du cabinet sur mobil
   await expect(dialog).toContainText("Ordonner à Transports Lysandre");
 });
 
-test("Démos · les exemples de chaque rubrique restent lisibles à 320 pixels", async ({
-  page,
-}) => {
+test("Démos · le tampon change de position sur la copie", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto("/fonctionnalites#exemple/tampon");
   const dialog = page.getByRole("dialog");
   await expect(dialog.locator(".stamp-top")).toBeVisible();
   await dialog.getByRole("tab", { name: "En bas à gauche" }).click();
   await expect(dialog.locator(".stamp-bottom")).toBeVisible();
-  for (const id of [
-    "ouverture",
-    "jurisprudence",
-    "graphe",
-    "entete",
-    "editeur",
-    "budget",
-    "expurgation",
-    "confidentialite",
-  ]) {
-    await page.evaluate((id) => {
-      location.hash = "exemple/" + id;
-    }, id);
-    await expect(dialog.getByRole("heading", { level: 2 })).toHaveText(
-      featureCatalog
-        .flatMap<Feature>((g) => g.features)
-        .find((f) => f.id === id)!.title,
-    );
-    for (const tab of await dialog.getByRole("tab").all()) {
-      await tab.click();
-      expect(
-        await dialog
-          .locator(".sample-body")
-          .evaluate((el) => el.scrollWidth - el.clientWidth),
-        id,
-      ).toBeLessThanOrEqual(1);
-    }
-  }
 });
+
+for (const width of [320, 1440]) {
+  test(
+    "Démos · toutes les vues et leurs sources à " + width + " px",
+    async ({ page }) => {
+      test.setTimeout(90000);
+      await page.setViewportSize({ width, height: width === 320 ? 740 : 960 });
+      const errors: string[] = [];
+      page.on("pageerror", (err) => errors.push(err.message));
+      const list = featureCatalog.flatMap<Feature>((group) => group.features);
+      await page.goto("/fonctionnalites#exemple/" + list[0].id);
+      const dialog = page.getByRole("dialog");
+      const shown = dialog.getByRole("tabpanel");
+      for (const [index, { id, title }] of list.entries()) {
+        if (index)
+          await dialog
+            .getByRole("button", { name: "Démonstration suivante" })
+            .click();
+        await expect(dialog.getByRole("heading", { level: 2 })).toHaveText(
+          title,
+        );
+        const { panels } = examples[id];
+        await expect(dialog.getByRole("tab")).toHaveCount(panels.length);
+        for (const [i, panel] of panels.entries()) {
+          if (i)
+            await dialog
+              .getByRole("tab", { name: panel.label, exact: true })
+              .click();
+          await expect(shown.getByRole("heading", { level: 3 })).toHaveText(
+            panel.title,
+          );
+          const source = shown.locator(".sample-source");
+          if (panel.source) {
+            await expect(source).toHaveText(panel.source.label);
+            await expect(source).toHaveAttribute("href", panel.source.url);
+            await expect(source).toHaveAttribute("rel", /noreferrer/);
+          } else await expect(source).toHaveCount(0);
+          expect(
+            await dialog
+              .locator(".sample-body")
+              .evaluate((el) => el.scrollWidth - el.clientWidth),
+            id + " · " + panel.label,
+          ).toBeLessThanOrEqual(1);
+        }
+      }
+      expect(errors).toEqual([]);
+    },
+  );
+}

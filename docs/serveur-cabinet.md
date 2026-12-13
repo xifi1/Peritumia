@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Ce guide concerne la [bêta 8](beta8.md). Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Avant la mise à jour, sauvegardez et testez la restauration. Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
+Ce guide concerne la [bêta 9](beta9.md). Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Avant la mise à jour, sauvegardez et testez la restauration. Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 

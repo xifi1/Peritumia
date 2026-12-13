@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -66,6 +67,26 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
         (a.followUpOn || "9999").localeCompare(b.followUpOn || "9999") ||
         a.title.localeCompare(b.title, "fr"),
     );
+  function newMission(matterId: string, id: string = crypto.randomUUID()) {
+    setEditing({ ...blank(), id, revision: 0, matterId });
+  }
+  useResumeInput(matterId ?? "", (key, values) => {
+    if (!matterId || !loaded || readOnly || editing) return;
+    if (key === "legal-aid-new") {
+      const saved = (values as { form?: Partial<AidRow> } | null)?.form;
+      newMission(
+        matterId,
+        saved?.matterId === matterId && typeof saved.id === "string"
+          ? saved.id
+          : undefined,
+      );
+      return;
+    }
+    const match = rows.find(
+      (row) => key === `legal-aid-${row.id}-${row.revision}`,
+    );
+    if (match) setEditing(match);
+  });
   const names = new Map(matters.map((m) => [m.id, m.title]));
   return (
     <section
@@ -76,17 +97,7 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
       <div className="section-heading piece-heading">
         <h2>Aide juridictionnelle</h2>
         {matterId && !readOnly && (
-          <button
-            className="secondary"
-            onClick={() =>
-              setEditing({
-                ...blank(),
-                id: crypto.randomUUID(),
-                revision: 0,
-                matterId,
-              })
-            }
-          >
+          <button className="secondary" onClick={() => newMission(matterId)}>
             Ajouter une mission
           </button>
         )}
@@ -210,6 +221,15 @@ function AidEditor({
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [stale, setStale] = useState(false);
+  const autosave = useInputDraft(
+    `legal-aid-${row.revision ? row.id + "-" + row.revision : "new"}`,
+    row.matterId,
+    { form, amount },
+    (saved) => {
+      setForm(saved.form);
+      setAmount(saved.amount);
+    },
+  );
   const change = (patch: Partial<AidMission>) =>
     setForm((old) => ({ ...old, ...patch }));
   async function submit(event: FormEvent) {
@@ -225,13 +245,16 @@ function AidEditor({
       };
       if (content.paidOn && content.sentOn && content.paidOn < content.sentOn)
         throw new Error("Le paiement doit suivre la transmission.");
-      saved(
-        await api<AidRow>("/matters/" + row.matterId + "/legal-aid", {
+      const updated = await api<AidRow>(
+        "/matters/" + row.matterId + "/legal-aid",
+        {
           id: row.id,
           expected: row.revision,
           content,
-        }),
+        },
       );
+      await autosave.clear();
+      saved(updated);
     } catch (e) {
       setError((e as Error).message);
       setStale((e as { status?: number }).status === 409);
@@ -247,6 +270,7 @@ function AidEditor({
       }}
     >
       <form className="modal-form" onSubmit={submit}>
+        {autosave.status}
         <label>
           Intitulé de la mission
           <input
@@ -358,7 +382,10 @@ function AidEditor({
           >
             {stale ? "Recharger la fiche" : "Annuler"}
           </button>
-          <button className="primary" disabled={busy || stale}>
+          <button
+            className="primary"
+            disabled={busy || stale || !autosave.ready}
+          >
             Enregistrer la mission
           </button>
         </div>

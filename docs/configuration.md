@@ -22,7 +22,7 @@ Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les a
 
 ## Sécurité et récupération
 
-Dans les sources de la bêta 8, ouvrez le [centre de sécurité](security/centre.md) pour gérer les sessions, restreindre les fournisseurs IA, suivre les alertes et préparer une reprise. La page **Compte & équipe** reste accessible aux membres qui ne gèrent pas le cabinet.
+Ouvrez le [centre de sécurité](security/centre.md) pour gérer les sessions, restreindre les fournisseurs IA, suivre les alertes et préparer une reprise. La page **Compte & équipe** reste accessible aux membres qui ne gèrent pas le cabinet.
 
 La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) conserve la base et ses sauvegardes en clair. Pour migrer, conservez ensemble la base historique et son fichier `credentials.key` dans un emplacement chiffré. Suivez le [guide de migration et de récupération](security/chiffrement.md) avant de démarrer la **bêta 6**.
 

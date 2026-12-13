@@ -1,3 +1,8 @@
+import "./signed-contract-schema";
+import {
+  contractObligations,
+  contractObligationsApi,
+} from "./contract-obligations";
 import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
@@ -13,27 +18,30 @@ import { safeFilePart } from "../shared/matter-delivery";
 import { contractToday, type SignedContract } from "../shared/signed-contracts";
 import type { Matter } from "../src/types";
 
-db.exec(`CREATE TABLE IF NOT EXISTS signed_contracts (
-  matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
-  id TEXT NOT NULL, revision INTEGER NOT NULL, terms TEXT NOT NULL,
-  signed_name TEXT NOT NULL, signed_bytes BLOB NOT NULL, signed_pages INTEGER NOT NULL,
-  proof_name TEXT NOT NULL DEFAULT '', proof_bytes BLOB, last_request TEXT NOT NULL,
-  PRIMARY KEY(matter_id,id))`);
-
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
 const text = (limit: number) => z.string().trim().min(1).max(limit);
 const contractSchema = z
   .object({
     title: text(240),
-    clause: text(4000),
+    clause: z.string().trim().max(4000),
     page: z.number().int().min(1).max(99999),
-    renewalOn: z.iso.date(),
-    noticeBy: z.iso.date(),
+    renewalOn: z.union([z.literal(""), z.iso.date()]),
+    noticeBy: z.union([z.literal(""), z.iso.date()]),
     owner: text(160),
     decision: z.enum(["pending", "renew", "terminate"]),
     notifiedOn: z.union([z.literal(""), z.iso.date()]),
   })
+  .refine(
+    (v) =>
+      (v.noticeBy && v.renewalOn && v.clause) ||
+      (!v.noticeBy &&
+        !v.renewalOn &&
+        !v.clause &&
+        v.decision === "pending" &&
+        !v.notifiedOn),
+    "Renseignez la clause et les deux dates ou désactivez le suivi de reconduction.",
+  )
   .refine(
     (value) => value.noticeBy <= value.renewalOn,
     "Le préavis doit précéder ou coïncider avec la reconduction.",
@@ -45,8 +53,10 @@ const contractSchema = z
 
 function checkMatter(id: string, write = false) {
   currentAccess(write);
-  if (!get<Matter>("matters", z.uuid().parse(id)))
-    throw fail("Dossier introuvable.", 404);
+  const matter = get<Matter>("matters", z.uuid().parse(id));
+  if (!matter) throw fail("Dossier introuvable.", 404);
+  if (write && matter.closedAt)
+    throw fail("Rouvrez le dossier pour modifier le suivi.", 409);
 }
 
 const fields = "id,matter_id,revision,terms,signed_name,proof_name";
@@ -233,6 +243,26 @@ const receive = multer({
   { name: "proof", maxCount: 1 },
 ]);
 export const signedContractsApi = Router();
+signedContractsApi.use(
+  "/matters/:mid/signed-contracts/:id/tracking",
+  contractObligationsApi,
+);
+signedContractsApi.get("/contract-obligations/reminders", (req, res) => {
+  const today =
+    req.query.today === undefined
+      ? contractToday()
+      : z.iso.date().parse(req.query.today);
+  const { userId } = currentAccess();
+  res.json(
+    contractObligations().filter(
+      (o) =>
+        o.status === "active" &&
+        o.assigneeId === userId &&
+        o.remindOn &&
+        o.remindOn <= today,
+    ),
+  );
+});
 signedContractsApi.get("/signed-contracts", (_req, res) =>
   res.json(contractPortfolio()),
 );

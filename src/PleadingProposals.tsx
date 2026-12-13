@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import type { Piece } from "./types";
 import type { PiecePassage } from "../shared/matter-notes";
 import type { PleadingSet } from "../shared/litigation";
@@ -9,6 +10,7 @@ import {
 } from "../shared/litigation-analysis";
 
 type Props = {
+  matterId: string;
   current: PleadingSet;
   previous?: PleadingSet;
   pieces: Piece[];
@@ -21,11 +23,23 @@ export default function PleadingProposals(props: Props) {
   const { current, previous, pieces } = props;
   const [open, setOpen] = useState(false);
   const [skipped, skip] = useState<string[]>([]);
+  const [preferred, prefer] = useState("");
   const piece = pieces.find((p) => p.id === current.pieceId);
   const rows = useMemo(
     () => (open && piece ? pleadingProposals(piece, previous) : []),
     [open, piece, previous],
   );
+  useResumeInput(props.matterId, (key) => {
+    if (!piece || !key.startsWith(`pleading:${current.id}:${piece.id}:`))
+      return;
+    setOpen(true);
+    const row = rows.find(
+      ({ source }) =>
+        key ===
+        `pleading:${current.id}:${source.pieceId}:${source.page}:${source.offset}`,
+    );
+    if (row) prefer(keyOf(row.source));
+  });
   if (!piece) return null;
   const accepted = new Set(
     current.points.flatMap((p) => (p.source ? [keyOf(p.source)] : [])),
@@ -33,7 +47,8 @@ export default function PleadingProposals(props: Props) {
   const pending = rows.filter(
     (r) => !accepted.has(keyOf(r.source)) && !skipped.includes(keyOf(r.source)),
   );
-  const next = pending[0];
+  const next =
+    pending.find((row) => keyOf(row.source) === preferred) ?? pending[0];
   return (
     <div>
       <button
@@ -79,6 +94,7 @@ export default function PleadingProposals(props: Props) {
 }
 
 function Review({
+  matterId,
   current,
   previous,
   pieces,
@@ -124,6 +140,25 @@ function Review({
         ? options[Number(evidence)]
         : undefined;
   const evidenceId = evidence === "old" ? copy?.evidenceId : support?.pieceId;
+  const draft = useInputDraft(
+    `pleading:${current.id}:${source.pieceId}:${source.page}:${source.offset}`,
+    matterId,
+    { title, target, reply, evidenceId, previousEvidence: evidence === "old" },
+    (saved) => {
+      setTitle(saved.title);
+      setTarget(carried.some((p) => p.id === saved.target) ? saved.target : "");
+      setReply(saved.reply);
+      const index = options.findIndex((s) => s.pieceId === saved.evidenceId);
+      if (
+        saved.previousEvidence &&
+        carried.some(
+          (p) => p.id === saved.target && p.evidenceId === saved.evidenceId,
+        )
+      )
+        setEvidence("old");
+      else setEvidence(index < 0 ? "" : String(index));
+    },
+  );
   const diff = support ? differences(source.quote, support.quote) : [];
   const previousDiff = old?.source
     ? differences(source.quote, old.source.quote)
@@ -133,7 +168,7 @@ function Review({
     return p?.label || p?.name || "Pièce indisponible";
   };
   async function save() {
-    if (busy) return;
+    if (busy || !draft.ready) return;
     setBusy(true);
     setError("");
     try {
@@ -151,6 +186,7 @@ function Review({
           status: reply.trim() ? "En préparation" : "À traiter",
         },
       });
+      await draft.clear();
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -159,6 +195,7 @@ function Review({
   }
   return (
     <div className="case-proposal">
+      {draft.status}
       <strong>
         {row.category} ·{" "}
         {old
@@ -280,7 +317,7 @@ function Review({
       <div className="matter-work-actions">
         <button
           className="primary"
-          disabled={busy || !title.trim()}
+          disabled={busy || !draft.ready || !title.trim()}
           onClick={() => void save()}
         >
           Valider le point

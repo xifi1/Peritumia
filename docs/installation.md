@@ -7,7 +7,8 @@ Cette installation Docker exécute Peritumia et Euro-Office sur votre machine. L
 - **Bêta 5.** L’[archive de la bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les dossiers et sauvegardes y restent en clair.
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
 - **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).
-- **Bêta 8.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêta 8.** Retrouvez le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.8/docs/installation.md).
+- **Bêta 9.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
@@ -20,9 +21,9 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
-## Passage à la bêta 8
+## Passage à la bêta 9
 
-Lisez la [procédure de mise à jour](beta8.md) avant de démarrer ces sources sur une installation existante. Prévoyez le temps de reconstruire les images de Peritumia et d’Euro-Office. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
+Lisez la [procédure de mise à jour](beta9.md) avant de démarrer ces sources sur une installation existante. Prévoyez le temps de reconstruire les images de Peritumia et d’Euro-Office. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
 
 ## Première installation
 

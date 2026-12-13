@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
+import { useInputDraft } from "./inputDrafts";
 import type { DraftVersion } from "./types";
 import {
   approvalLabels,
@@ -65,6 +66,7 @@ export function AssignedApprovals({
 }
 
 export default function VersionApprovalPanel({
+  matterId,
   history,
   version,
   base,
@@ -74,6 +76,7 @@ export default function VersionApprovalPanel({
   onChange,
   onRefresh,
 }: {
+  matterId: string;
   onRefresh: () => void;
   history: ApprovalHistory;
   version: DraftVersion;
@@ -95,6 +98,24 @@ export default function VersionApprovalPanel({
   const eligible = history.candidates.filter(
     (c) => !approved.some((r) => r.reviewerId === c.id),
   );
+  const mayRequest =
+    !active ||
+    (needsSecond &&
+      active.state === "approved" &&
+      active.requesterId === userId);
+  const mayRespond =
+    active?.state === "pending" && active.reviewerId === userId;
+  const draft = useInputDraft(
+    history.shared && !readOnly && (mayRequest || mayRespond)
+      ? `approval:${version.id}:${active?.id ?? "new"}`
+      : null,
+    matterId,
+    { reviewerId, comment },
+    (saved) => {
+      setReviewer(saved.reviewerId);
+      setComment(saved.comment);
+    },
+  );
   if (!history.shared && !requests.length) return null;
   async function submit(state?: Exclude<ApprovalState, "pending">) {
     setBusy(true);
@@ -108,6 +129,7 @@ export default function VersionApprovalPanel({
               comment: state === "cancelled" ? "" : comment,
             })
           : await api<VersionApproval>(url, { id, reviewerId });
+      await draft.clear();
       onChange(result);
       setComment("");
       setId(crypto.randomUUID());
@@ -150,12 +172,10 @@ export default function VersionApprovalPanel({
         </article>
       ))}
       {!active && <p>Cette version reste à relire.</p>}
+      {draft.status}
       {!readOnly &&
         history.shared &&
-        (!active ||
-          (needsSecond &&
-            active.state === "approved" &&
-            active.requesterId === userId)) &&
+        mayRequest &&
         (eligible.length ? (
           <form
             className="piece-form"
@@ -181,7 +201,11 @@ export default function VersionApprovalPanel({
             </label>
             <button
               className="secondary"
-              disabled={busy || !eligible.some((c) => c.id === reviewerId)}
+              disabled={
+                busy ||
+                !draft.ready ||
+                !eligible.some((c) => c.id === reviewerId)
+              }
             >
               {needsSecond ? "Demander le second visa" : "Demander le visa"}
             </button>
@@ -194,7 +218,7 @@ export default function VersionApprovalPanel({
         ))}
       {!readOnly && history.shared && active?.state === "pending" && (
         <>
-          {active.reviewerId === userId && (
+          {mayRespond && (
             <div className="piece-form">
               <label>
                 Observation ou corrections à apporter
@@ -207,14 +231,14 @@ export default function VersionApprovalPanel({
               <div className="matter-work-actions">
                 <button
                   className="primary"
-                  disabled={busy}
+                  disabled={busy || !draft.ready}
                   onClick={() => void submit("approved")}
                 >
                   Valider le bon à envoyer
                 </button>
                 <button
                   className="secondary"
-                  disabled={busy || !comment.trim()}
+                  disabled={busy || !draft.ready || !comment.trim()}
                   onClick={() => void submit("corrections")}
                 >
                   Demander des corrections

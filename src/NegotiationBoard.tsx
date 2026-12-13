@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Modal, Busy } from "./components";
 import { downloadBlob } from "./download";
 import type { DraftVersion } from "./types";
@@ -43,6 +44,8 @@ function editOf(point: NegotiationPoint): Edit {
 }
 
 export default function NegotiationBoard({
+  matterId,
+  changeIndex,
   draftId,
   versions,
   origin,
@@ -50,6 +53,8 @@ export default function NegotiationBoard({
   readOnly,
   onClose,
 }: {
+  matterId: string;
+  changeIndex: number;
   draftId: string;
   versions: DraftVersion[];
   origin: NegotiationOrigin;
@@ -68,6 +73,34 @@ export default function NegotiationBoard({
   const [selection, setSelection] = useState<string[]>([]);
   const [busy, setBusy] = useState(true);
   const [error, setError] = useState("");
+  useResumeInput(matterId, (key) => {
+    if (
+      busy ||
+      readOnly ||
+      !key.startsWith(
+        `negotiation:${origin.versionId}:${origin.referenceId}:${changeIndex}:`,
+      )
+    )
+      return;
+    const [, , , , id, revision] = key.split(":");
+    const point = points.find(
+      (p) => p.id === id && String(p.revision) === revision,
+    );
+    if (point) setEdit(editOf(point));
+    else if (id === "new" && !edit) setEdit(newEdit(origin));
+    else return;
+    return true;
+  });
+  const draft = useInputDraft(
+    edit && !readOnly
+      ? `negotiation:${origin.versionId}:${origin.referenceId}:${changeIndex}:${edit.expected ? edit.id : "new"}:${edit.expected}`
+      : null,
+    matterId,
+    { content: edit?.content },
+    ({ content }) => {
+      if (edit && content) setEdit({ ...edit, content });
+    },
+  );
   useEffect(() => {
     const controller = new AbortController();
     api<NegotiationPoint[]>(path, undefined, undefined, controller.signal)
@@ -104,8 +137,9 @@ export default function NegotiationBoard({
     }
   }
   async function save() {
-    if (!edit) return;
+    if (!edit || !draft.ready) return;
     const updated = await api<NegotiationPoint>(path, edit);
+    await draft.clear();
     setPoints((old) => [updated, ...old.filter((p) => p.id !== updated.id)]);
     setEdit(undefined);
     setHistory([]);
@@ -142,6 +176,7 @@ export default function NegotiationBoard({
                 ? "Modifier le point"
                 : "Nouveau point de négociation"}
             </h3>
+            {draft.status}
             {fromDiff && !!points.length && (
               <label>
                 Rattacher ce passage à un point
@@ -237,7 +272,7 @@ export default function NegotiationBoard({
               <button
                 type="submit"
                 className="primary"
-                disabled={busy || !edit.content.clause.trim()}
+                disabled={busy || !draft.ready || !edit.content.clause.trim()}
               >
                 Enregistrer le point
               </button>

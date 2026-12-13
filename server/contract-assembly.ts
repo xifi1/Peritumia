@@ -8,7 +8,7 @@ import {
   assemblyFieldValues,
   assemblySlots,
   supportsAssembly,
-  type AssemblySlotId,
+  type AssemblySlot,
   type ContractAssemblyRequest,
 } from "../shared/contract-assembly";
 import {
@@ -27,13 +27,15 @@ import {
 import { currentAccess } from "./access";
 import { publishedClause } from "./clauses";
 import { htmlToWord } from "./office";
-import { get, saveDraft } from "./store";
+import { db, get, writeDraft } from "./store";
+import { checkAssemblyGuide } from "./clause-guide";
 import { getTemplateWordFile, teamTemplates } from "./team-templates";
 import { renderWordTemplate } from "./documents";
 import { wordPreviewHtml } from "./team-template-render";
 
 const requestSchema = z.strictObject({
   templateId: z.string().min(1).max(80),
+  guideRevision: z.int().nonnegative().optional(),
   matterId: z.union([z.uuid(), z.literal("")]),
   answers: z
     .record(z.string().max(80), z.string().max(assemblyAnswerLimit))
@@ -41,13 +43,13 @@ const requestSchema = z.strictObject({
   selections: z
     .array(
       z.strictObject({
-        slot: z.enum(assemblySlots.map((s) => s.id)),
+        slot: z.string().min(1).max(40),
         id: z.uuid(),
         revision: z.int().positive(),
       }),
     )
     .min(1)
-    .max(assemblySlots.length),
+    .max(34),
   fields: z.array(
     z.strictObject({
       name: z.string().trim().min(1).max(60),
@@ -57,12 +59,6 @@ const requestSchema = z.strictObject({
 });
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
-const sectionForSlot: Record<AssemblySlotId, string> = {
-  recette: "Exécution et réception",
-  facturation: "Prix, durée et paiement",
-  reversibilite: "Fin du contrat et différends",
-};
-
 function escapeHtml(text: string) {
   return text
     .replaceAll("&", "&amp;")
@@ -73,35 +69,28 @@ function escapeHtml(text: string) {
 function outline(
   template: WorkflowTemplate,
   request: ContractAssemblyRequest,
-  selected: Map<AssemblySlotId, Clause>,
+  slots: AssemblySlot[],
+  selected: Map<string, Clause>,
   values: Map<string, string>,
 ) {
   const title = escapeHtml(template.title);
-  const html = template.wordFile
-    ? []
-    : [
-        `<h1>${title}</h1>`,
-        "<p><em>Trame de travail à compléter et à relire.</em></p>",
-        "<h2>Fiche de préparation</h2>",
-      ];
-  for (const field of template.wordFile ? [] : template.fields) {
-    html.push(`<p><strong>${escapeHtml(field.label)}</strong></p>`);
-    const answer = request.answers[field.id]?.trim() || "[À COMPLÉTER]";
-    html.push(`<p>${escapeHtml(answer).replace(/\r\n?|\n/g, "<br>")}</p>`);
+  const html = template.wordFile ? [] : [`<h1>${title}</h1>`];
+  if (!template.wordFile && template.wordLayout !== "document") {
+    html.push(
+      "<p><em>Trame de travail à compléter et à relire.</em></p>",
+      "<h2>Fiche de préparation</h2>",
+    );
+    for (const field of template.fields) {
+      html.push(`<p><strong>${escapeHtml(field.label)}</strong></p>`);
+      const answer = request.answers[field.id]?.trim() || "[À COMPLÉTER]";
+      html.push(`<p>${escapeHtml(answer).replace(/\r\n?|\n/g, "<br>")}</p>`);
+    }
   }
 
-  const slotSections = new Map<AssemblySlotId, number>();
-  for (const slot of assemblySlots)
-    slotSections.set(
-      slot.id,
-      template.sections.findIndex(
-        (section) => section.title === sectionForSlot[slot.id],
-      ),
-    );
-
-  function appendSlot(slot: (typeof assemblySlots)[number]) {
+  function appendSlot(slot: AssemblySlot) {
     const clause = selected.get(slot.id);
-    html.push(`<h3>${slot.label}</h3>`);
+    if (!clause && !slot.placeholder) return;
+    if (slot.subheading) html.push(`<h3>${escapeHtml(slot.label)}</h3>`);
     if (!clause) {
       html.push("<p>[À COMPLÉTER] — Aucune clause sélectionnée.</p>");
       return;
@@ -117,12 +106,13 @@ function outline(
 
   for (const [index, section] of template.sections.entries()) {
     html.push(`<h2>${index + 1}. ${escapeHtml(section.title)}</h2>`);
-    if (section.instruction)
+    if (template.wordLayout !== "document" && section.instruction)
       html.push(`<p><em>${escapeHtml(section.instruction)}</em></p>`);
-    const slots = assemblySlots.filter(
-      (slot) => slotSections.get(slot.id) === index,
-    );
-    if (section.body || !slots.length) {
+    const destinations = slots.filter((slot) => slot.sectionIndex === index);
+    if (
+      section.body ||
+      !destinations.some((s) => selected.has(s.id) || s.placeholder)
+    ) {
       const text = workflowSectionText(
         section,
         template.fields,
@@ -131,14 +121,19 @@ function outline(
       for (const paragraph of text.split(/\r\n?|\n/))
         html.push(`<p>${escapeHtml(paragraph)}</p>`);
     }
-    for (const slot of slots) appendSlot(slot);
+    for (const slot of destinations) appendSlot(slot);
   }
   // Cabinet models may rename or remove the base sections.
-  const unplaced = assemblySlots.filter(
-    (slot) => slotSections.get(slot.id) === -1,
+  const unplaced = slots.filter(
+    (slot) =>
+      slot.sectionIndex === -1 && (slot.placeholder || selected.has(slot.id)),
   );
   if (unplaced.length) {
-    html.push("<h2>Clauses de prestation</h2>");
+    html.push(
+      unplaced.some((s) => s.placeholder)
+        ? "<h2>Clauses de prestation</h2>"
+        : "<h2>Clauses complémentaires</h2>",
+    );
     for (const slot of unplaced) appendSlot(slot);
   }
   return html.join("");
@@ -151,7 +146,7 @@ export async function assembleContract(input: unknown) {
     throw fail("Dossier introuvable.", 404);
   const template = findWorkflow(request.templateId, teamTemplates());
   if (!template || !supportsAssembly(template))
-    throw fail("Modèle de prestation introuvable.", 404);
+    throw fail("Modèle de rédaction de contrat introuvable.", 404);
   if (
     Object.keys(request.answers).some(
       (id) => !template.fields.some((f) => f.id === id),
@@ -161,9 +156,17 @@ export async function assembleContract(input: unknown) {
   const missing = missingFields(template, request.answers);
   if (missing.length) throw fail(`Complétez la fiche : ${missing.join(", ")}.`);
 
-  const selected = new Map<AssemblySlotId, Clause>();
+  const slots = assemblySlots(
+    template,
+    request.selections.map((s) => s.slot),
+  );
+  const selected = new Map<string, Clause>();
   const clauseIds = new Set<string>();
   for (const { slot, id, revision } of request.selections) {
+    if (!slots.some((s) => s.id === slot))
+      throw fail(
+        "Cette rubrique ne fait pas partie de cette version du modèle.",
+      );
     if (selected.has(slot) || clauseIds.has(id))
       throw fail(
         "Chaque rubrique et chaque clause ne peuvent être sélectionnées qu’une fois.",
@@ -172,6 +175,11 @@ export async function assembleContract(input: unknown) {
     clauseIds.add(id);
   }
 
+  const guideRevision = checkAssemblyGuide(
+    template,
+    request.selections,
+    request.guideRevision,
+  );
   const requiredNames = new Set(
     [...selected.values()].flatMap((c) => clauseFields(c.body)),
   );
@@ -193,7 +201,7 @@ export async function assembleContract(input: unknown) {
       throw fail(`Renseignez le champ de clause « ${name} ».`);
   }
 
-  const html = outline(template, request, selected, values);
+  const html = outline(template, request, slots, selected, values);
   if (html.length > 1_000_000)
     throw fail("La trame dépasse la taille maximale d’un document.");
   const titles = new Map(
@@ -212,7 +220,14 @@ export async function assembleContract(input: unknown) {
     const original = getTemplateWordFile(template.id);
     if (!original)
       throw fail("Le fichier Word de cette version est introuvable.", 404);
-    buffer = await renderWordTemplate(original, values, buffer);
+    // Imported Word fields use normalized Unicode labels, including in headers.
+    const wordValues = new Map(
+      template.fields.map((field) => [
+        field.label.normalize("NFC"),
+        values.get(field.label) ?? "",
+      ]),
+    );
+    buffer = await renderWordTemplate(original, wordValues, buffer);
     preview = await wordPreviewHtml(buffer);
   }
   currentAccess(true);
@@ -225,6 +240,14 @@ export async function assembleContract(input: unknown) {
     html: preview,
     updatedAt: new Date().toISOString(),
   };
-  saveDraft(draft, buffer);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    checkAssemblyGuide(template, request.selections, guideRevision);
+    writeDraft(draft, buffer.toString("base64"));
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
   return draft;
 }

@@ -1,4 +1,6 @@
-import { useEffect, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { useEffect, useRef, useState } from "react";
+import { focusRow } from "./components";
 import { api } from "./api";
 import {
   judilibreChambers,
@@ -212,19 +214,32 @@ export function JudilibreReference({
 }
 
 function WatchForm({
+  matterId,
   watch,
   busy,
   save,
   close,
 }: {
+  matterId: string;
   watch?: CaseWatch;
   busy: boolean;
-  save: (title: string, criteria: WatchCriteria) => void;
+  save: (title: string, criteria: WatchCriteria) => Promise<boolean>;
   close: () => void;
 }) {
   const [title, setTitle] = useState(watch?.title ?? "");
   const [criteria, setCriteria] = useState<WatchCriteria>(
     watch?.criteria ?? { query: "", jurisdiction: "cc" },
+  );
+  const autosave = useInputDraft(
+    watch
+      ? "judilibre-watch-" + watch.id + "-" + watch.revision
+      : "judilibre-watch-new",
+    matterId,
+    { title, criteria },
+    (saved) => {
+      setTitle(saved.title);
+      setCriteria(saved.criteria);
+    },
   );
   function update(field: keyof WatchCriteria, value: string) {
     setCriteria({ ...criteria, [field]: value || undefined });
@@ -237,12 +252,20 @@ function WatchForm({
   return (
     <form
       className="watch-form"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        if (!busy && !invalid)
-          save(title.trim(), { ...criteria, query: criteria.query.trim() });
+        if (
+          !busy &&
+          !invalid &&
+          (await save(title.trim(), {
+            ...criteria,
+            query: criteria.query.trim(),
+          }))
+        )
+          await autosave.clear();
       }}
     >
+      {autosave.status}
       <h3>{watch ? "Modifier les critères" : "Nouvelle veille"}</h3>
       <p>
         L’intitulé reste dans le dossier. Dans les mots-clés, évitez les noms
@@ -453,6 +476,33 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
   const selected = view?.selected;
   const watch = view?.watches.find((w) => w.id === selected?.id);
   const writable = !!view && !view.readOnly;
+  useResumeInput(matterId, (key) => {
+    if (
+      !view ||
+      !writable ||
+      busy ||
+      error ||
+      editor ||
+      !key.startsWith("judilibre-watch-")
+    )
+      return;
+    if (key === "judilibre-watch-new") {
+      setEditor("new");
+      return true;
+    }
+    const item = view.watches.find(
+      (row) =>
+        !row.archived &&
+        key === "judilibre-watch-" + row.id + "-" + row.revision,
+    );
+    if (!item) return;
+    if (watch?.id !== item.id) {
+      void load({ watchId: item.id });
+      return;
+    }
+    setEditor("edit");
+    return true;
+  });
   const latest = watch?.latest;
   const sameCriteria =
     JSON.stringify(latest?.criteria) === JSON.stringify(watch?.criteria);
@@ -465,7 +515,7 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
     historyPage: String(selected?.historyPage ?? 0),
   };
   async function load(params: Display = {}, change?: unknown) {
-    if (busy) return;
+    if (busy) return false;
     setError("");
     setBusy(true);
     try {
@@ -475,8 +525,10 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
       );
       setView(data);
       setEditor(undefined);
+      return true;
     } catch (e) {
       setError((e as Error).message);
+      return false;
     } finally {
       setBusy(false);
     }
@@ -513,10 +565,11 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
           )}
           {editor ? (
             <WatchForm
+              matterId={matterId}
               watch={editor === "edit" ? watch : undefined}
               busy={busy}
               save={(title, criteria) =>
-                void load(
+                load(
                   {},
                   {
                     action: "save",
@@ -823,8 +876,20 @@ function WatchPanel({ matterId, onAttach }: MatterProps) {
 
 export function JudilibreWatch({ matterId, onAttach }: MatterProps) {
   const [shown, setShown] = useState(false);
+  const panel = useRef<HTMLDetailsElement>(null);
+  useResumeInput(matterId, (key) => {
+    if (
+      !key.startsWith("judilibre-watch-") ||
+      !panel.current ||
+      panel.current.open
+    )
+      return;
+    panel.current.open = true;
+    focusRow(panel.current.querySelector("summary"));
+  });
   return (
     <details
+      ref={panel}
       className="judilibre-watch"
       onToggle={(e) => {
         if (e.currentTarget.open) setShown(true);

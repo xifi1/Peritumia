@@ -1,3 +1,10 @@
+export const negotiationPositions = ["client", "balanced", "provider"] as const;
+export type NegotiationPosition = (typeof negotiationPositions)[number];
+export const positionLabels: Record<NegotiationPosition, string> = {
+  client: "Favorable au client",
+  balanced: "Équilibrée",
+  provider: "Favorable au prestataire",
+};
 export type ClauseText = {
   title: string;
   family: string;
@@ -5,6 +12,7 @@ export type ClauseText = {
   party: string;
   guidance: string;
   body: string;
+  position?: NegotiationPosition;
 };
 
 export type Clause = ClauseText & {

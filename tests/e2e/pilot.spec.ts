@@ -99,6 +99,18 @@ test("Dossier, import, éditeur, export et persistance", async ({
     await expect(
       page.getByText("Euro-Office connecté", { exact: true }),
     ).toBeVisible();
+    await expect(
+      page.getByText("Document enregistré", { exact: true }),
+    ).toBeVisible({ timeout: 60000 });
+    const savedState = await (
+      await request.get("/api/state", { headers })
+    ).json();
+    expect(savedState.drafts).toContainEqual(
+      expect.objectContaining({
+        title: "Note de démonstration",
+        html: expect.stringContaining("Premier paragraphe de démonstration."),
+      }),
+    );
     await page
       .getByLabel("Instruction de rédaction")
       .fill("Clarifier le document");

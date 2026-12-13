@@ -10,9 +10,11 @@ import type { Matter, Piece } from "./types";
 import type { BarreauMessage } from "../shared/exhibits";
 import { uploadForm } from "./api";
 import { DeadlineForm } from "./Deadlines";
+import { useInputDraft } from "./inputDrafts";
 
 type Review = BarreauMessage & { pages: Piece["pages"] };
 export default function MailTriage({
+  resume,
   matters,
   onPiece,
   visit,
@@ -20,6 +22,7 @@ export default function MailTriage({
   onAsk,
 }: {
   matters: Matter[];
+  resume?: { matterId: string; fileId: string };
   onPiece: (p: Piece) => void;
   visit: (id: string) => void;
   onClose: () => void;
@@ -27,7 +30,7 @@ export default function MailTriage({
 }) {
   const [file, setFile] = useState<File>();
   const [data, setData] = useState<Review>();
-  const [mid, target] = useState("");
+  const [mid, target] = useState(resume?.matterId ?? "");
   const [selected, select] = useState<string[]>([]);
   const [busy, lock] = useState(false);
   const [error, fail] = useState("");
@@ -36,6 +39,34 @@ export default function MailTriage({
   const [registered, record] = useState<DateClue[]>([]);
   const [include, check] = useState(true);
   const [reply, setReply] = useState("");
+  const [initialReply, setInitialReply] = useState("");
+  const draft = useInputDraft(
+    data ? "mail-reply:" + data.id : null,
+    mid,
+    { reply, selected, include },
+    (values) => {
+      setReply(values.reply);
+      select(
+        values.selected.filter((path) =>
+          data?.files.some(
+            (file) => !file.body && !file.duplicatePath && file.path === path,
+          ),
+        ),
+      );
+      check(values.include);
+    },
+  );
+  function chooseMatter(id: string) {
+    if (!data || id === mid) return;
+    target(id);
+    setReply(initialReply);
+    select(
+      data.files
+        .filter((file) => !file.body && !file.duplicatePath)
+        .map((file) => file.path),
+    );
+    check(true);
+  }
   const source = saved?.find(
     (p) => p.contentHash === data?.files.find((f) => f.body)?.hash,
   );
@@ -69,6 +100,12 @@ export default function MailTriage({
         f,
         {},
       );
+      if (resume && review.id !== resume.fileId) {
+        fail(
+          "Le fichier diffère de l’original. Sélectionnez le même message pour reprendre la réponse.",
+        );
+        return;
+      }
       setFile(f);
       setData(review);
       select(
@@ -76,20 +113,20 @@ export default function MailTriage({
           .filter((v) => !v.body && !v.duplicatePath)
           .map((v) => v.path),
       );
-      setReply(
-        [
-          "Bonjour,",
-          "",
-          "J’accuse réception de votre message relatif à « " +
-            review.name +
-            " ».",
-          ...mailTasks(
-            review.email?.excerpt || review.pages.map((p) => p.text).join("\n"),
-          ).map((t) => "\nConcernant « " + t + " »\n[Réponse à compléter]"),
-          "",
-          "Bien cordialement,",
-        ].join("\n"),
-      );
+      const response = [
+        "Bonjour,",
+        "",
+        "J’accuse réception de votre message relatif à « " +
+          review.name +
+          " ».",
+        ...mailTasks(
+          review.email?.excerpt || review.pages.map((p) => p.text).join("\n"),
+        ).map((t) => "\nConcernant « " + t + " »\n[Réponse à compléter]"),
+        "",
+        "Bien cordialement,",
+      ].join("\n");
+      setInitialReply(response);
+      setReply(response);
     } catch (e) {
       fail((e as Error).message);
     } finally {
@@ -129,6 +166,12 @@ export default function MailTriage({
       <div className="modal-form triage-flow">
         {!data ? (
           <>
+            {resume && (
+              <p role="status">
+                Sélectionnez le message d’origine pour retrouver votre réponse
+                et le choix des pièces jointes.
+              </p>
+            )}
             <label>
               Courriel .eml ou ZIP e-Barreau
               <input
@@ -182,7 +225,7 @@ export default function MailTriage({
                           <button
                             className="text-button"
                             disabled={busy}
-                            onClick={() => target(c.id)}
+                            onClick={() => chooseMatter(c.id)}
                           >
                             {matters.find((m) => m.id === c.id)?.title} ·{" "}
                             {c.why}
@@ -196,7 +239,7 @@ export default function MailTriage({
                     <select
                       value={mid}
                       disabled={busy}
-                      onChange={(e) => target(e.target.value)}
+                      onChange={(e) => chooseMatter(e.target.value)}
                     >
                       <option value="">Choisir un dossier actif</option>
                       {matters
@@ -288,13 +331,15 @@ export default function MailTriage({
               Proposition de réponse à relire
               <textarea
                 rows={5}
+                disabled={!draft.ready}
                 value={reply}
                 onChange={(e) => setReply(e.target.value)}
               />
             </label>
+            {draft.status}
             <small>
-              Aucun envoi automatique. Le texte saisi ici disparaît à la
-              fermeture.
+              Pour reprendre la réponse, sélectionnez le même message et le même
+              dossier.
             </small>
             <div className="matter-work-actions">
               <button
@@ -334,7 +379,7 @@ export default function MailTriage({
               ) : (
                 <button
                   className="primary"
-                  disabled={!mid || busy}
+                  disabled={!mid || busy || !draft.ready}
                   onClick={fileMessage}
                 >
                   Confirmer le classement

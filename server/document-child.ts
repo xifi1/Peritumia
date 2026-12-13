@@ -28,6 +28,7 @@ export type DocumentJob =
       stamp: import("../shared/exhibit-stamp").Stamp;
     }
   | { kind: "check-deposit" }
+  | { kind: "preflight-word" }
   | { kind: "redaction-page"; page: number }
   | { kind: "redacted-copy"; areas: RedactionArea[] }
   | { kind: "inspect-template" };
@@ -99,6 +100,11 @@ process.once(
           value = await (
             await import("./hearing-pdf")
           ).combineHearingPdfs(buffer);
+          break;
+        case "preflight-word":
+          value = await (
+            await import("./word-template-file")
+          ).inspectTransmissionWord(buffer);
           break;
         case "check-deposit":
           await (

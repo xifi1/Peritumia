@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState } from "react";
 import {
   ArrowClockwise,
@@ -215,13 +216,117 @@ function Journal({
     </section>
   );
 }
+function ControlForm({
+  selected,
+  row,
+  busy,
+  save,
+}: {
+  selected: (typeof controls)[number];
+  row?: Assessment;
+  busy: boolean;
+  save: (item: Assessment) => Promise<boolean>;
+}) {
+  const [fields, setFields] = useState({
+    owner: row?.owner ?? "",
+    due: row?.due ?? "",
+    evidence: row?.evidence ?? "",
+  });
+  const autosave = useInputDraft(
+    "security-control-" + selected.id + "-" + (row?.updated ?? "new"),
+    "",
+    { fields },
+    (saved) => setFields(saved.fields),
+  );
+  return (
+    <form
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        if (
+          await save({
+            id: selected.id,
+            state: String(data.get("state")) as ControlStatus,
+            owner: String(data.get("owner")),
+            evidence: String(data.get("evidence")),
+            due: String(data.get("due")),
+            updated: row?.updated ?? "",
+          })
+        )
+          await autosave.clear();
+      }}
+    >
+      {autosave.status}
+      <small>
+        {selected.priority} · {selected.owner} · NIST {selected.nist}
+      </small>
+      <h3>{selected.title}</h3>
+      <p>{selected.action}</p>
+      <p>
+        <strong>Preuve attendue</strong>
+        <br />
+        {selected.proof}
+      </p>
+      <label>
+        État
+        <select name="state" defaultValue={row?.state || "pending"}>
+          {Object.entries(checks).map(([v, label]) => (
+            <option key={v} value={v}>
+              {label}
+            </option>
+          ))}
+        </select>
+      </label>
+      <div className="sc-filters">
+        <label>
+          Responsable
+          <input
+            name="owner"
+            value={fields.owner}
+            onChange={(e) => setFields({ ...fields, owner: e.target.value })}
+            maxLength={80}
+          />
+        </label>
+        <label>
+          Échéance
+          <input
+            type="date"
+            name="due"
+            value={fields.due}
+            onChange={(e) => setFields({ ...fields, due: e.target.value })}
+          />
+        </label>
+      </div>
+      <label>
+        Référence du justificatif
+        <input
+          name="evidence"
+          maxLength={120}
+          value={fields.evidence}
+          onChange={(e) => setFields({ ...fields, evidence: e.target.value })}
+          placeholder="Ex. PV-2026-04"
+        />
+      </label>
+      <small>
+        Indiquez le responsable et une référence sans secret pour valider un
+        contrôle. Une dérogation demande aussi une échéance.
+      </small>
+      <div>
+        <button className="primary" disabled={busy}>
+          Enregistrer le suivi
+        </button>
+      </div>
+      {row && <small>Mis à jour le {when(row.updated)}</small>}
+    </form>
+  );
+}
 function Controls({
   center: c,
   save,
   busy,
 }: {
   center: Center;
-  save: (item: Assessment) => Promise<void>;
+  save: (item: Assessment) => Promise<boolean>;
   busy: boolean;
 }) {
   const [query, search] = useState(""),
@@ -235,6 +340,19 @@ function Controls({
   );
   const selected = items.find((m) => m.id === focus) || items[0];
   const row = selected && c.checks.find((i) => i.id === selected.id);
+  useResumeInput("", (key) => {
+    const control = controls.find(
+      (item) =>
+        key ===
+        "security-control-" +
+          item.id +
+          "-" +
+          (c.checks.find((check) => check.id === item.id)?.updated ?? "new"),
+    );
+    if (!control) return;
+    select(control.id);
+    return true;
+  });
   const verified = c.checks.filter((t) => t.state === "verified").length;
   return (
     <section className="settings-panel security-panel">
@@ -281,71 +399,13 @@ function Controls({
               </button>
             ))}
           </div>
-          <form
-            key={selected.id + row?.updated}
-            onSubmit={(e) => {
-              e.preventDefault();
-              const data = new FormData(e.currentTarget);
-              void save({
-                id: selected.id,
-                state: String(data.get("state")) as ControlStatus,
-                owner: String(data.get("owner")),
-                evidence: String(data.get("evidence")),
-                due: String(data.get("due")),
-                updated: row?.updated ?? "",
-              });
-            }}
-          >
-            <small>
-              {selected.priority} · {selected.owner} · NIST {selected.nist}
-            </small>
-            <h3>{selected.title}</h3>
-            <p>{selected.action}</p>
-            <p>
-              <strong>Preuve attendue</strong>
-              <br />
-              {selected.proof}
-            </p>
-            <label>
-              État
-              <select name="state" defaultValue={row?.state || "pending"}>
-                {Object.entries(checks).map(([v, label]) => (
-                  <option key={v} value={v}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <div className="sc-filters">
-              <label>
-                Responsable
-                <input name="owner" defaultValue={row?.owner} maxLength={80} />
-              </label>
-              <label>
-                Échéance
-                <input type="date" name="due" defaultValue={row?.due} />
-              </label>
-            </div>
-            <label>
-              Référence du justificatif
-              <input
-                name="evidence"
-                maxLength={120}
-                defaultValue={row?.evidence}
-                placeholder="Ex. PV-2026-04"
-              />
-            </label>
-            <small>
-              Indiquez le responsable et une référence sans secret pour valider
-              un contrôle. Une dérogation demande aussi une échéance.
-            </small>
-            <div>
-              <button className="primary" disabled={busy}>
-                Enregistrer le suivi
-              </button>
-            </div>
-            {row && <small>Mis à jour le {when(row.updated)}</small>}
-          </form>
+          <ControlForm
+            key={selected.id + (row?.updated ?? "")}
+            selected={selected}
+            row={row}
+            busy={busy}
+            save={save}
+          />
         </div>
       )}
     </section>
@@ -357,6 +417,10 @@ export default function SecurityCenter({ server }: { server: boolean }) {
     [busy, wait] = useState(false),
     [error, fail] = useState(""),
     [notice, say] = useState("");
+  useResumeInput("", (key) => {
+    if (key.startsWith("security-control-") && tab !== "Contrôles")
+      go("Contrôles");
+  });
   const refresh = async (signal?: AbortSignal) => {
     const data = await api<Center>(
       "/security/center",
@@ -374,14 +438,16 @@ export default function SecurityCenter({ server }: { server: boolean }) {
     return () => abort.abort();
   }, []);
   async function act(work: () => Promise<void>) {
-    if (busy) return;
+    if (busy) return false;
     wait(true);
     fail("");
     say("");
     try {
       await work();
+      return true;
     } catch (e) {
       fail(e instanceof Error ? e.message : "Opération interrompue.");
+      return false;
     } finally {
       wait(false);
     }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { DecisionReview, checkArticle } from "./CitationAudit";
 import { JudilibreReference } from "./JudilibreWatch";
 import {
@@ -74,6 +75,14 @@ export default function VersionCitations({
       });
     return () => ctrl.abort();
   }, [path, count, revision]);
+  useResumeInput(report?.matterId ?? "", (key) => {
+    const item = report?.entries.find(
+      (e) => key === `citation:${versionId}:${e.id}:${e.history.length}`,
+    );
+    if (!item || readOnly) return;
+    setActive(item.id);
+    return true;
+  });
   if (!count) return null;
   const entries = report?.entries || [];
   const pending = entries.filter(
@@ -85,8 +94,10 @@ export default function VersionCitations({
     try {
       setReport(await api<CitationReport>(path, data));
       setActive("");
+      return true;
     } catch (e) {
       setError((e as Error).message);
+      return false;
     } finally {
       setBusy(false);
     }
@@ -104,7 +115,7 @@ export default function VersionCitations({
         Actualiser le rapport
       </button>
       {report && (
-        <details>
+        <details open={active ? true : undefined}>
           <summary>
             Version {report.version} · {pending.length} référence(s) à examiner
             sur {report.count}
@@ -184,6 +195,7 @@ export default function VersionCitations({
               </button>
               {active === entry.id && (
                 <Review
+                  versionId={versionId}
                   mid={report.matterId}
                   entry={entry}
                   readOnly={readOnly}
@@ -199,17 +211,19 @@ export default function VersionCitations({
   );
 }
 function Review({
+  versionId,
   mid,
   entry,
   readOnly,
   busy,
   save,
 }: {
+  versionId: string;
   mid: string;
   entry: CitationReport["entries"][number];
   readOnly: boolean;
   busy: boolean;
-  save: (data: unknown) => Promise<void>;
+  save: (data: unknown) => Promise<boolean>;
 }) {
   const ref = entry.ref;
   const [date, setDate] = useState(""),
@@ -219,6 +233,22 @@ function Review({
     [state, setState] = useState("À vérifier");
   const [decision, select] = useState<JudilibreDecision>();
   const [result, setResult] = useState("");
+  const draft = useInputDraft(
+    readOnly
+      ? null
+      : `citation:${versionId}:${entry.id}:${entry.history.length}`,
+    mid,
+    { date, url, context, note, state },
+    (saved) => {
+      setDate(saved.date);
+      setUrl(saved.url);
+      setContext(saved.context);
+      setNote(saved.note);
+      setState(saved.state);
+      select(undefined);
+      setResult("");
+    },
+  );
   const check = decision && compareJudilibreDecision(ref, decision);
   async function local() {
     setResult("");
@@ -242,6 +272,7 @@ function Review({
   return (
     <>
       {ref.quote && <blockquote>{ref.quote}</blockquote>}
+      {draft.status}
       <label>
         Date d’application à vérifier
         <input
@@ -364,9 +395,9 @@ function Review({
           <button
             type="button"
             className="primary"
-            disabled={!note.trim() || !date}
-            onClick={() =>
-              void save({
+            disabled={!draft.ready || !note.trim() || !date}
+            onClick={async () => {
+              const saved = await save({
                 id: entry.id,
                 expected: entry.history.length,
                 date,
@@ -377,8 +408,9 @@ function Review({
                 source: decision
                   ? { id: decision.id, token: decision.sourceToken }
                   : undefined,
-              })
-            }
+              });
+              if (saved) await draft.clear();
+            }}
           >
             Enregistrer le contrôle
           </button>

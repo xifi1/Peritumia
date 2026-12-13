@@ -7,7 +7,7 @@ import type {
   VersionApproval,
 } from "../shared/version-approvals";
 import type { Draft, Matter } from "../src/types";
-import { currentAccess } from "./access";
+import { currentAccess, requireAdmin } from "./access";
 import {
   policyFor,
   allowedMember,
@@ -92,19 +92,26 @@ approvalApi.get("/drafts/:id/approvals", (req, res) => {
   };
   res.json(result);
 });
-export function assignedApprovals() {
-  const access = currentAccess();
+export function assignedApprovals(all = false) {
+  const access = all ? requireAdmin() : currentAccess();
   if (access.role === "reader") return [];
   const rows = db
     .prepare(
       `SELECT a.draftId,a.versionId,a.requesterName,a.requestedAt,
+      ${all ? "a.reviewerId,a.reviewerName," : ""}
       json_extract(d.data,'$.matterId') AS matterId,
       json_extract(v.data,'$.number') AS versionNumber,json_extract(v.data,'$.title') AS title
     FROM version_approvals a JOIN records v ON v.id=a.versionId
     JOIN records d ON d.id=a.draftId
-    WHERE v.workspace_id=? AND a.reviewerId=? AND a.state='pending' ORDER BY a.requestedAt`,
+    WHERE v.workspace_id=? AND (? OR a.reviewerId=?) AND a.state='pending' ORDER BY a.requestedAt`,
     )
-    .all(access.workspaceId, access.userId) as (AssignedApproval & {
+    .all(
+      access.workspaceId,
+      Number(all),
+      access.userId,
+    ) as (AssignedApproval & {
+    reviewerId?: string;
+    reviewerName?: string;
     requestedAt: string;
     matterId: string;
   })[];

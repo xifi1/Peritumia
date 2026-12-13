@@ -1,0 +1,356 @@
+.modal.wide:has(.contract-assembly, .clause-guide-editor) {
+  width: 980px;
+}
+.modal:has(.contract-assembly, .clause-guide-editor) > header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: var(--surface);
+}
+:is(.contract-assembly, .clause-guide-editor)
+  :is(button, summary, select, input, textarea, [tabindex]) {
+  scroll-margin-block: 96px 16px;
+}
+:is(.contract-assembly, .clause-guide-editor)
+  :is(summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.assembly-context {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.assembly-context p,
+.assembly-guide-tools button,
+.guide-rule button,
+.guide-section > .secondary,
+.contract-assembly .assembly-preview-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.assembly-context p {
+  min-width: 0;
+  line-height: 1.45;
+}
+.assembly-context svg,
+.assembly-guide-tools svg,
+.clause-suggestions summary svg,
+.guide-section svg {
+  flex-shrink: 0;
+}
+.contract-assembly .assembly-context {
+  margin-bottom: 20px;
+}
+.contract-assembly .assembly-preview-link {
+  display: none;
+}
+.contract-assembly .input-draft {
+  margin-bottom: 14px;
+}
+.contract-assembly .workflow-form-main > fieldset > legend {
+  color: var(--ink);
+  font: 400 24px/1.2 var(--serif);
+  padding: 0 10px 0 0;
+}
+.contract-assembly .assembly-guide {
+  padding: 9px 0 16px;
+}
+.clause-suggestions > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  min-height: 44px;
+  border-radius: var(--radius);
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 500;
+  list-style: none;
+}
+.clause-suggestions > summary::-webkit-details-marker {
+  display: none;
+}
+.clause-suggestions > summary svg:last-child {
+  margin-left: auto;
+}
+.clause-suggestions[open] > summary svg:last-child {
+  transform: rotate(180deg);
+}
+.clause-suggestions > summary:hover {
+  background: var(--line);
+}
+.clause-suggestion-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-block: 14px;
+}
+.clause-suggestion-filters label:last-child {
+  grid-column: 1 / -1;
+}
+.clause-result-count,
+.clause-reasons,
+.clause-proposal small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.clause-result-count {
+  margin: 0 0 6px;
+}
+.clause-proposal {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  min-width: 0;
+  padding-block: 14px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.clause-proposal > header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.clause-proposal h4 {
+  margin: 0;
+  font: 400 22px/1.14 var(--serif);
+}
+.clause-proposal small {
+  white-space: nowrap;
+}
+.clause-proposal :is(.clause-position, .clause-reasons) {
+  line-height: 1.45;
+}
+.clause-proposal .clause-position {
+  font-size: 13px;
+}
+.clause-proposal > details {
+  max-width: 100%;
+}
+.clause-proposal > details > summary,
+.assembly-guide > details:not(.clause-suggestions) > summary,
+.assembly-preview details > summary {
+  min-height: 32px;
+  align-content: center;
+}
+.clause-proposal .secondary,
+.clause-saved-sets .secondary {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+}
+.contract-assembly .clause-saved-sets {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 6px;
+  padding: 8px 0;
+}
+.clause-saved-sets .secondary {
+  justify-self: start;
+}
+.assembly-guide-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  margin-top: 6px;
+}
+.assembly-guide-tools .text-button {
+  min-height: 36px;
+  font-size: 12px;
+  text-decoration: none;
+}
+.assembly-guide-tools .text-button:hover,
+.guide-navigation button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contract-assembly .assembly-preview {
+  position: sticky;
+  top: 96px;
+  max-height: min(64dvh, 550px);
+  overflow-y: auto;
+}
+.contract-assembly .assembly-preview section {
+  padding-inline-start: 0;
+}
+.contract-assembly .assembly-preview .eyebrow {
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.contract-assembly .assembly-preview h3 {
+  scroll-margin-top: 100px;
+}
+.clause-guide-issues {
+  border-inline-start: 2px solid currentColor;
+  margin: 0 0 20px;
+  padding: 4px 12px;
+  color: #843c33;
+  font-size: 13px;
+}
+:is(.clause-guide-issues, .clause-saved-sets, .assembly-guide) ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.clause-guide-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: var(--modal-inset);
+}
+.clause-guide-editor .assembly-context > span {
+  font-size: 12px;
+}
+.guide-navigation {
+  display: flex;
+  gap: 0 20px;
+  flex-wrap: wrap;
+  border-block: 1px solid var(--line);
+}
+.guide-navigation button {
+  min-height: 40px;
+  padding-inline: 0;
+  color: var(--ink);
+  font-size: 13px;
+}
+.clause-guide-editor label {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+.clause-guide-editor :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 42px;
+  font-weight: 400;
+}
+.guide-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 0 12px;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.guide-section > legend {
+  max-width: 100%;
+  padding: 0 10px 0 0;
+  font: 400 25px/1.18 var(--serif);
+}
+.guide-section > p {
+  max-width: 74ch;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.guide-section > .secondary {
+  justify-self: start;
+}
+.guide-rule {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  align-items: end;
+  gap: 8px 12px;
+  min-width: 0;
+}
+.guide-rule + .guide-rule {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.guide-rule > .text-button {
+  min-height: 42px;
+  justify-self: start;
+}
+.guide-set {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.guide-set legend {
+  max-width: 100%;
+  padding: 0 5px;
+  font-size: 14px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.guide-set-slots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+}
+.guide-set > .text-button {
+  justify-self: start;
+}
+.clause-guide-editor .modal-footer {
+  flex-wrap: wrap;
+  margin: 0;
+  padding-top: 16px;
+}
+@media (max-width: 650px) {
+  .modal.wide:has(.contract-assembly, .clause-guide-editor) {
+    max-width: calc(100vw - 16px);
+    max-height: calc(100dvh - 24px);
+  }
+  .contract-assembly .assembly-preview {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+  .contract-assembly .assembly-preview-link {
+    display: inline-flex;
+    min-height: 40px;
+    font-size: 13px;
+  }
+  .contract-assembly .assembly-context {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-bottom: 10px;
+  }
+  .contract-assembly .assembly-guide-tools .text-button {
+    min-height: 42px;
+  }
+  .clause-guide-editor .modal-footer > button {
+    flex: 1 1 175px;
+    min-height: 42px;
+    font-size: 13px;
+  }
+  .guide-rule,
+  .guide-set-slots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .guide-navigation {
+    gap: 0 14px;
+  }
+  .guide-rule > .text-button {
+    min-height: 36px;
+  }
+}
+@media (max-width: 430px) {
+  .clause-suggestion-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

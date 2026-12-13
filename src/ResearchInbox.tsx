@@ -1,4 +1,6 @@
-import { useEffect, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { useEffect, useRef, useState } from "react";
+import { focusRow } from "./components";
 import { api } from "./api";
 import type { ResearchAlerts } from "../shared/research";
 import { codes } from "../shared/citation-audit";
@@ -80,6 +82,33 @@ export function ScheduledResearch({ mid }: { mid: string }) {
     [consent, agree] = useState(false);
   const [code, setCode] = useState<string>(codes[0]),
     [number, setNumber] = useState("");
+  const panel = useRef<HTMLDetailsElement>(null);
+  const article = useRef<HTMLDetailsElement>(null);
+  useResumeInput(mid, (requested, values) => {
+    if (requested !== "scheduled-research" || !panel.current) return;
+    if (!panel.current.open) {
+      panel.current.open = true;
+      focusRow(panel.current.querySelector("summary"));
+    }
+    if (!data?.writable) return;
+    if (article.current && values && "number" in values && values.number) {
+      article.current.open = true;
+      focusRow(article.current.querySelector("summary"));
+    }
+    return true;
+  });
+  const autosave = useInputDraft(
+    data?.writable ? "scheduled-research" : null,
+    mid,
+    { key, days, code, number },
+    (saved) => {
+      setKey(saved.key);
+      setDays(saved.days);
+      setCode(saved.code);
+      setNumber(saved.number);
+      agree(false);
+    },
+  );
   const path = "/matters/" + mid + "/research/";
   async function load(body?: unknown, article = false) {
     if (busy) return;
@@ -91,12 +120,24 @@ export function ScheduledResearch({ mid }: { mid: string }) {
         path + (article ? "article" : "alerts"),
         body,
       );
+      if (
+        body &&
+        typeof body === "object" &&
+        "action" in body &&
+        body.action === "subscribe"
+      ) {
+        await autosave.clear();
+        setNumber("");
+        setCode(codes[0]);
+        setDays(1);
+      }
       setData(result);
-      setKey(
-        article
-          ? result.options.find((o) => o.key.startsWith("o:"))?.key || ""
-          : "",
-      );
+      if (body)
+        setKey(
+          article
+            ? result.options.find((o) => o.key.startsWith("o:"))?.key || ""
+            : "",
+        );
       if (article && !result.options.some((o) => o.key.startsWith("o:")))
         setError("Configurez Openlegi dans les paramètres de l’espace.");
       if (body && !article) window.dispatchEvent(new Event(event));
@@ -109,6 +150,7 @@ export function ScheduledResearch({ mid }: { mid: string }) {
   const selected = data?.options.find((o) => o.key === key);
   return (
     <details
+      ref={panel}
       className="judilibre-watch research-view"
       onToggle={(e) => {
         if (e.currentTarget.open) void load();
@@ -135,12 +177,13 @@ export function ScheduledResearch({ mid }: { mid: string }) {
           {data.writable && (
             <fieldset disabled={busy}>
               <legend>Nouvelle programmation</legend>
+              {autosave.status}
               <p>
                 Créez une veille Judilibre ou rattachez une entreprise au
                 dossier pour les retrouver ici. Les articles du corpus LEGI
                 restent suivis après chaque import local.
               </p>
-              <details>
+              <details ref={article}>
                 <summary>Préparer le suivi d’un article via Openlegi</summary>
                 <div className="research-line">
                   <label>

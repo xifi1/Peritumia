@@ -1,10 +1,6 @@
 import { useMemo, type RefObject } from "react";
-import {
-  FileText,
-  FolderSimple,
-  MagnifyingGlass,
-  X,
-} from "@phosphor-icons/react";
+import { FileText, FolderSimple } from "@phosphor-icons/react";
+import { DeskSearch, normalizeSearch as normalize } from "./DeskSearch";
 import type { Matter, Piece } from "./types";
 
 type Props = {
@@ -45,15 +41,6 @@ const date = new Intl.DateTimeFormat("fr-FR", {
   month: "short",
   year: "numeric",
 });
-function normalize(text: string) {
-  return text
-    .toLocaleLowerCase("fr")
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .replace(/œ/g, "oe")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
-}
 
 export function MatterList({
   matters,
@@ -96,10 +83,6 @@ export function MatterList({
       !!matter.closedAt === showClosed &&
       words.every((word) => index.includes(word)),
   );
-  const clear = () => {
-    setFilter("");
-    searchRef.current?.focus();
-  };
   return (
     <>
       <div className="directory-tools">
@@ -115,27 +98,14 @@ export function MatterList({
             </button>
           ))}
         </div>
-        <div className="search-input">
-          <MagnifyingGlass size={18} aria-hidden />
-          <input
-            ref={searchRef}
-            aria-label="Rechercher un dossier"
-            placeholder="Client, référence, RG, tribunal…"
-            value={filter}
-            onChange={(e) => setFilter(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Escape" && filter) {
-                e.stopPropagation();
-                clear();
-              }
-            }}
-          />
-          {filter && (
-            <button aria-label="Effacer la recherche" onClick={clear}>
-              <X size={16} aria-hidden />
-            </button>
-          )}
-        </div>
+        <DeskSearch
+          inputRef={searchRef}
+          type="text"
+          label="Rechercher un dossier"
+          placeholder="Client, référence, RG, tribunal…"
+          value={filter}
+          onChange={setFilter}
+        />
         <span aria-live="polite">
           {matches.length} dossier{matches.length > 1 ? "s" : ""}
         </span>

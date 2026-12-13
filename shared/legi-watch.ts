@@ -12,6 +12,7 @@ export type WatchAlert = {
   versionId: string;
   versionNumber: number;
   document: string;
+  matterId: string;
   matter: string;
   articleId: string;
   reference: string;

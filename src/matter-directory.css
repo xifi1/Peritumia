@@ -84,6 +84,9 @@
   padding-block: 6px;
   font-size: 13px;
 }
+.desk-search input::-webkit-search-cancel-button {
+  appearance: none;
+}
 .directory-tools .search-input button {
   flex: none;
   display: grid;

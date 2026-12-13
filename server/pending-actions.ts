@@ -6,12 +6,36 @@ import { listDeadlines } from "./deadlines";
 import { list } from "./store";
 import { pendingSteps } from "./procedures";
 import { assignedApprovals } from "./version-approvals";
+import { contractObligations } from "./contract-obligations";
+import { contractToday } from "../shared/signed-contracts";
 
 export function pendingActions(): PendingAction[] {
   const { role, userId } = currentAccess();
   if (role === "reader") return [];
   const titles = new Map(list<Matter>("matters").map((m) => [m.id, m.title]));
   const actions: PendingAction[] = [];
+  const today = contractToday();
+  for (const row of contractObligations()) {
+    const matterTitle = titles.get(row.matterId);
+    if (
+      !matterTitle ||
+      row.assigneeId !== userId ||
+      row.status !== "active" ||
+      !row.dueDate ||
+      !row.remindOn ||
+      row.remindOn > today
+    )
+      continue;
+    actions.push({
+      kind: "contract",
+      id: row.id,
+      contractId: row.contractId,
+      matterId: row.matterId,
+      matterTitle,
+      dueDate: row.dueDate,
+      title: row.contractTitle + " · " + row.title,
+    });
+  }
   for (const row of listDeadlines()) {
     if (row.assigneeId !== userId) continue;
     actions.push({

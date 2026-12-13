@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Books } from "@phosphor-icons/react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Modal } from "./components";
 import type { Draft } from "./types";
 import type { VersionPreview } from "../shared/source-reviews";
@@ -33,9 +34,28 @@ export function PublishExcerpt({
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const source = useRef<HTMLTextAreaElement>(null);
+  useResumeInput(draft.matterId, (key) => {
+    if (key === "memory-excerpt:" + preview.id) {
+      setOpen(true);
+      return true;
+    }
+  });
+  const autosave = useInputDraft(
+    open ? "memory-excerpt:" + preview.id : null,
+    draft.matterId,
+    { title, tags, hide, text },
+    (saved) => {
+      setTitle(saved.title);
+      setTags(saved.tags);
+      setHide(saved.hide);
+      setText(saved.text);
+      setReview(undefined);
+      setConfirmed(false);
+    },
+  );
 
   async function submit() {
-    if (busy) return;
+    if (busy || !autosave.ready) return;
     setBusy(true);
     setError("");
     setNotice("");
@@ -56,6 +76,7 @@ export function PublishExcerpt({
         return;
       }
       await api(endpoint + "publish", { ...data, preview: review, confirmed });
+      await autosave.clear();
       setNotice("Extrait validé et ajouté à la mémoire de l’espace.");
       setOpen(false);
     } catch (e) {
@@ -96,6 +117,7 @@ export function PublishExcerpt({
               void submit();
             }}
           >
+            {autosave.status}
             {!review ? (
               <>
                 <p>
@@ -205,6 +227,7 @@ export function PublishExcerpt({
                 className="primary"
                 disabled={
                   busy ||
+                  !autosave.ready ||
                   text.length < 8 ||
                   text.length > 4000 ||
                   !title.trim() ||

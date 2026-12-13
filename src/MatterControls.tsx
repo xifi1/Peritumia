@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { useEffect, useRef, useState } from "react";
 import { LockSimple, ListChecks } from "@phosphor-icons/react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -242,15 +243,22 @@ const blankStep = (): ProcedureStep => ({
   kind: "task",
 });
 function Builder({
+  draftKey,
+  matterId,
   initial,
   save,
   close,
 }: {
+  draftKey: string;
+  matterId: string;
   initial: Procedure;
-  save: (p: Procedure) => void;
+  save: (p: Procedure) => Promise<boolean>;
   close: () => void;
 }) {
   const [p, set] = useState(initial);
+  const autosave = useInputDraft(draftKey, matterId, { p }, (saved) =>
+    set(saved.p),
+  );
   const steps = p.steps;
   const patch = (i: number, fields: Partial<ProcedureStep>) =>
     set({
@@ -274,11 +282,12 @@ function Builder({
   }
   return (
     <form
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        save(p);
+        if (await save(p)) await autosave.clear();
       }}
     >
+      {autosave.status}
       <p>
         Le modèle est partagé dans l’espace de travail. Utilisez des champs
         génériques et vérifiez les renvois après chaque déplacement.
@@ -410,7 +419,7 @@ function Running({
 }: {
   run: Run;
   view: ProcedureView;
-  act: (cmd: object) => void;
+  act: (cmd: object) => Promise<boolean>;
   props: Props;
 }) {
   const [note, setNote] = useState("");
@@ -418,9 +427,27 @@ function Running({
   const s = r.plan.steps[r.point],
     assigned = r.assignments[r.point],
     mine = assigned === props.user;
+  const noteField = useRef<HTMLTextAreaElement>(null);
+  const noteKey = "procedure-note-" + r.id + "-" + r.revision;
+  useResumeInput(props.matter.id, (key) => {
+    if (key === noteKey && noteField.current) noteField.current.focus();
+  });
+  const autosave = useInputDraft(
+    s && mine && !props.readOnly && (s.kind !== "piece" || r.received)
+      ? noteKey
+      : null,
+    props.matter.id,
+    { note },
+    (saved) => setNote(saved.note),
+  );
   const draft = props.drafts.find((d) => d.id === r.draftId);
-  const call = (action: string, data: object = {}) =>
-    act({ action, id: r.id, revision: r.revision, ...data });
+  const call = async (action: string, data: object = {}) => {
+    if (
+      (await act({ action, id: r.id, revision: r.revision, ...data })) &&
+      ["validate", "stop"].includes(action)
+    )
+      await autosave.clear();
+  };
   const label = !s
     ? "Terminée"
     : s.kind === "draft"
@@ -494,9 +521,11 @@ function Running({
                   <p style={{ whiteSpace: "pre-wrap" }}>{s.text}</p>
                 </details>
               )}
+              {autosave.status}
               <label>
                 Note de suivi (facultative)
                 <textarea
+                  ref={noteField}
                   rows={2}
                   maxLength={1000}
                   value={note}
@@ -562,22 +591,75 @@ function Plans({
   submit: (cmd: object) => Promise<boolean>;
   props: Props;
 }) {
-  const [edit, setEdit] = useState<Procedure>();
+  const [edit, setEdit] = useState<{ draftKey: string; plan: Procedure }>();
+  const startPanel = useRef<HTMLDetailsElement>(null);
   const [selected, select] = useState(view.templates[0].id);
   const [owners, assign] = useState<Record<string, string>>({});
   const plan =
     view.templates.find((t) => t.id === selected) ?? view.templates[0];
+  function editTemplate(key: string) {
+    const current = view.templates.find(
+      (t) =>
+        key === "procedure-template-" + t.id + "-" + t.revision && t.editable,
+    );
+    if (current) setEdit({ draftKey: key, plan: current });
+    else if (key === "procedure-template-new")
+      setEdit({
+        draftKey: key,
+        plan: {
+          id: crypto.randomUUID(),
+          title: "",
+          revision: 0,
+          steps: [blankStep()],
+        },
+      });
+    else {
+      const original = view.templates.find(
+        (t) => key === "procedure-template-copy-" + t.id,
+      );
+      if (original)
+        setEdit({
+          draftKey: key,
+          plan: {
+            ...original,
+            id: crypto.randomUUID(),
+            title: original.title + " · copie",
+            revision: 0,
+          },
+        });
+    }
+  }
+  useResumeInput(props.matter.id, (key) => {
+    if (props.readOnly || edit) return;
+    if (key === "procedure-start" && startPanel.current) {
+      startPanel.current.open = true;
+      startPanel.current.querySelector("select")?.focus();
+    } else if (key.startsWith("procedure-template-")) editTemplate(key);
+  });
+  const autosave = useInputDraft(
+    props.readOnly || edit ? null : "procedure-start",
+    props.matter.id,
+    { selected, owners },
+    (saved) => {
+      select(saved.selected);
+      assign(saved.owners);
+    },
+  );
   if (edit)
     return (
       <Builder
-        initial={edit}
+        draftKey={edit.draftKey}
+        matterId={props.matter.id}
+        initial={edit.plan}
         close={() => setEdit(undefined)}
         save={async (plan) => {
           if (await submit({ action: "save", plan })) {
             select(plan.id);
             setEdit(undefined);
             assign({});
+            return true;
           }
+          return false;
         }}
       />
     );
@@ -593,8 +675,12 @@ function Plans({
         />
       ))}
       {!props.readOnly && (
-        <details open={!view.runs.some((r) => r.plan.steps[r.point])}>
+        <details
+          ref={startPanel}
+          open={!view.runs.some((r) => r.plan.steps[r.point])}
+        >
           <summary>Lancer une procédure</summary>
+          {autosave.status}
           <p>
             Les étapes sont confirmées une par une. Aucun courrier n’est envoyé
             automatiquement.
@@ -618,32 +704,25 @@ function Plans({
           <div className="control-actions">
             <button
               className="text-button"
-              onClick={() =>
-                setEdit({
-                  id: crypto.randomUUID(),
-                  title: "",
-                  revision: 0,
-                  steps: [blankStep()],
-                })
-              }
+              onClick={() => editTemplate("procedure-template-new")}
             >
               Nouveau modèle
             </button>
             <button
               className="text-button"
-              onClick={() =>
-                setEdit({
-                  ...plan,
-                  id: crypto.randomUUID(),
-                  title: plan.title + " · copie",
-                  revision: 0,
-                })
-              }
+              onClick={() => editTemplate("procedure-template-copy-" + plan.id)}
             >
               Dupliquer
             </button>
             {plan.editable && (
-              <button className="text-button" onClick={() => setEdit(plan)}>
+              <button
+                className="text-button"
+                onClick={() =>
+                  editTemplate(
+                    "procedure-template-" + plan.id + "-" + plan.revision,
+                  )
+                }
+              >
                 Modifier le modèle
               </button>
             )}
@@ -665,15 +744,20 @@ function Plans({
           ))}
           <button
             className="primary"
-            onClick={() =>
-              submit({
-                action: "start",
-                id: crypto.randomUUID(),
-                template: plan.id,
-                revision: plan.revision,
-                assignments: plan.steps.map((s) => owners[s.id] ?? props.user),
-              })
-            }
+            onClick={async () => {
+              if (
+                await submit({
+                  action: "start",
+                  id: crypto.randomUUID(),
+                  template: plan.id,
+                  revision: plan.revision,
+                  assignments: plan.steps.map(
+                    (s) => owners[s.id] ?? props.user,
+                  ),
+                })
+              )
+                await autosave.clear();
+            }}
           >
             Démarrer la procédure
           </button>
@@ -703,6 +787,15 @@ export default function MatterControls(props: Props) {
       .catch(() => {});
     return () => ctrl.abort();
   }, [base]);
+  useResumeInput(matter.id, (key) => {
+    if (
+      !props.readOnly &&
+      key.startsWith("procedure-") &&
+      open !== "procedures" &&
+      !busy
+    )
+      void load("procedures");
+  });
   async function load(kind: "policy" | "procedures", body?: object) {
     show(kind);
     work(true);

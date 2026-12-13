@@ -29,6 +29,10 @@ import { matterCompanyApi } from "./company-api";
 import { bodaccApi } from "./bodacc";
 import { inpiApi } from "./inpi";
 import { hearingApi } from "./hearing-bundle";
+import { inputDraftApi } from "./input-drafts";
+import { preflightApi } from "./preflight";
+import { clauseGuideApi } from "./clause-guide";
+import { initActivity, practiceDashboard } from "./practice-dashboard";
 import { signedContractsApi } from "./signed-contracts";
 import { feeApi } from "./matter-fees";
 import { practiceApi } from "./matter-practice";
@@ -216,6 +220,13 @@ app.use("/api", (req, res, next) => {
   next();
 });
 app.use("/api/security", securityApi);
+app.use("/api/input-drafts", inputDraftApi);
+app.use("/api/matters", preflightApi);
+app.use("/api/clause-guides", clauseGuideApi);
+initActivity();
+app.get("/api/practice-dashboard", (_req, res) =>
+  res.json(practiceDashboard()),
+);
 app.use("/api/calendar", calendarApi);
 app.use("/api", workspaceSearchApi);
 app.use(

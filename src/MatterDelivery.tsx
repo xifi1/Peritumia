@@ -1,9 +1,16 @@
-import { useEffect, useState } from "react";
+import {
+  useDraftNavigation,
+  useInputDraft,
+  useResumeInput,
+} from "./inputDrafts";
+import { useEffect, useRef, useState } from "react";
+import { ClipboardText } from "@phosphor-icons/react";
 import { api, uploadForm } from "./api";
 import { Modal } from "./components";
 import { downloadBlob } from "./download";
 import RedactPdf from "./RedactPdf";
-import type { Piece } from "./types";
+import type { Draft, Piece } from "./types";
+import TransmissionReview from "./TransmissionReview";
 import {
   teleIssues,
   teleName,
@@ -39,6 +46,7 @@ async function download(path: string, name: string, data?: unknown) {
 }
 
 function Preparation({
+  matterId,
   base,
   filing,
   sources,
@@ -46,6 +54,7 @@ function Preparation({
   onClose,
   reload,
 }: {
+  matterId: string;
   base: string;
   filing: boolean;
   sources: DeliverySource[];
@@ -56,12 +65,74 @@ function Preparation({
   const [id] = useState(() => crypto.randomUUID());
   const [items, setItems] = useState<DeliverySelection[]>([]);
   const [editingPdf, setEditingPdf] = useState<DeliverySource>();
+  const [review, setReview] = useState(false);
+  const reviewButton = useRef<HTMLButtonElement>(null);
   const [recipient, setRecipient] = useState("");
   const [kind, setKind] = useState<"client" | "successor">("client");
   const [date, setDate] = useState(localDate);
   const [paper, setPaper] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [redactionsToReview, setRedactionsToReview] = useState<string[]>([]);
+  const autosave = useInputDraft(
+    filing ? "delivery-filing" : "delivery-handover",
+    matterId,
+    { items, recipient, kind, date, paper },
+    (saved) => {
+      setItems(saved.items);
+      setRecipient(saved.recipient);
+      setKind(saved.kind);
+      setDate(saved.date);
+      setPaper(saved.paper);
+      setRedactionsToReview(
+        saved.items.filter((item) => item.redaction).map((item) => item.id),
+      );
+    },
+  );
+  const { request } = useDraftNavigation();
+  const [recipientKey, setRecipientKey] = useState<{
+    value: string;
+    hash: string;
+  }>();
+  useEffect(() => {
+    if (!request?.key.startsWith("redaction:") || !recipient.trim()) return;
+    let active = true;
+    void crypto.subtle
+      .digest("SHA-256", new TextEncoder().encode(recipient.trim()))
+      .then((hash) => {
+        if (active)
+          setRecipientKey({
+            value: recipient.trim(),
+            hash: btoa(String.fromCharCode(...new Uint8Array(hash))),
+          });
+      });
+    return () => {
+      active = false;
+    };
+  }, [request, recipient]);
+  useResumeInput(matterId, (key) => {
+    if (
+      !key.startsWith("redaction:") ||
+      !autosave.ready ||
+      filing ||
+      readOnly ||
+      recipientKey?.value !== recipient.trim()
+    )
+      return;
+    const file = sources.find(
+      (file) =>
+        file.kind === "piece" &&
+        /\.pdf$/i.test(file.name) &&
+        key ===
+          ["redaction", file.id, file.revision, kind, recipientKey.hash].join(
+            ":",
+          ),
+    );
+    if (file && recipient.trim()) {
+      setEditingPdf(file);
+      return true;
+    }
+  });
   const paperLines = paper
     .split("\n")
     .map((line) => line.trim())
@@ -70,7 +141,8 @@ function Preparation({
     ? teleIssues(items, sources)
     : items.flatMap((item) =>
         item.redaction &&
-        (item.redaction.recipient !== recipient.trim() ||
+        (redactionsToReview.includes(item.id) ||
+          item.redaction.recipient !== recipient.trim() ||
           item.redaction.kind !== kind)
           ? [
               "Pièce n° " +
@@ -120,7 +192,7 @@ function Preparation({
   }
   async function submit(event: React.FormEvent) {
     event.preventDefault();
-    if (busy) return;
+    if (busy || !autosave.ready || issues.length > 0) return;
     setBusy(true);
     setError("");
     try {
@@ -137,12 +209,14 @@ function Preparation({
           items,
           paper: paperLines,
         });
+        await autosave.clear();
         await reload();
         await download(
           base + "/handovers/" + handover.id + "/archive",
           "Remise-" + date + ".zip",
         );
       }
+      if (filing) await autosave.clear();
       onClose();
     } catch (e) {
       setError((e as Error).message);
@@ -151,9 +225,31 @@ function Preparation({
     }
   }
   const visible = sources.filter((f) => !filing || f.kind === "piece");
+  if (review)
+    return (
+      <TransmissionReview
+        matterId={matterId}
+        sources={sources}
+        selection={{
+          target: filing ? "court" : kind,
+          recipientSet: filing ? undefined : !!recipient.trim(),
+          items: items.map(({ id, revision, label, number, redaction }) => ({
+            id,
+            revision,
+            redacted: !!redaction,
+            filing: filing ? { number, label } : undefined,
+          })),
+        }}
+        onClose={() => {
+          setReview(false);
+          requestAnimationFrame(() => reviewButton.current?.focus());
+        }}
+      />
+    );
   if (editingPdf)
     return (
       <RedactPdf
+        matterId={matterId}
         base={base}
         file={editingPdf}
         recipient={recipient.trim()}
@@ -161,6 +257,9 @@ function Preparation({
         previous={items.find((item) => item.id === editingPdf.id)?.redaction}
         onClose={() => setEditingPdf(undefined)}
         onAccept={(redaction) => {
+          setRedactionsToReview((ids) =>
+            ids.filter((id) => id !== editingPdf.id),
+          );
           const file = editingPdf;
           const updated = {
             id: file.id,
@@ -180,6 +279,7 @@ function Preparation({
     );
   return (
     <Modal
+      workspace
       title={
         filing
           ? "Préparer un dépôt Télérecours"
@@ -194,8 +294,15 @@ function Preparation({
         className="piece-form delivery-form"
         onSubmit={(e) => void submit(e)}
       >
+        {autosave.status}
+        {request?.key.startsWith("redaction:") && (
+          <p>
+            Pour reprendre la copie expurgée, vérifiez la version du PDF, le nom
+            exact du destinataire et sa qualité.
+          </p>
+        )}
         {!filing && (
-          <>
+          <div className="delivery-recipient">
             <label>
               Qualité du destinataire
               <select
@@ -224,7 +331,7 @@ function Preparation({
                 required
               />
             </label>
-          </>
+          </div>
         )}
         {filing && (
           <p>
@@ -427,6 +534,16 @@ function Preparation({
           <button
             type="button"
             className="secondary"
+            disabled={busy || !autosave.ready}
+            ref={reviewButton}
+            onClick={() => setReview(true)}
+          >
+            <ClipboardText size={17} aria-hidden="true" />
+            Contrôler la sélection
+          </button>
+          <button
+            type="button"
+            className="secondary"
             disabled={busy}
             onClick={onClose}
           >
@@ -453,11 +570,13 @@ function Preparation({
 }
 
 function Receipt({
+  matterId,
   base,
   entry,
   onClose,
   onSaved,
 }: {
+  matterId: string;
   base: string;
   entry: Handover;
   onClose: () => void;
@@ -467,15 +586,24 @@ function Receipt({
   const [file, setFile] = useState<File>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const autosave = useInputDraft(
+    "delivery-receipt-" + entry.id,
+    matterId,
+    { date },
+    (saved) => {
+      setDate(saved.date);
+    },
+  );
   return (
     <Modal
+      workspace
       title="Rattacher un accusé de réception"
       onClose={() => {
         if (!busy) onClose();
       }}
     >
       <form
-        className="piece-form"
+        className="piece-form delivery-form"
         onSubmit={async (e) => {
           e.preventDefault();
           if (!file || busy) return;
@@ -487,6 +615,7 @@ function Receipt({
               file,
               { date },
             );
+            await autosave.clear();
             await onSaved();
             onClose();
           } catch (e) {
@@ -496,6 +625,7 @@ function Receipt({
           }
         }}
       >
+        {autosave.status}
         <p>
           Remise du {frenchDate(entry.date)} à {entry.recipient}
         </p>
@@ -532,17 +662,42 @@ export default function MatterDelivery({
   matterId,
   readOnly,
   pieces,
+  drafts,
+  onDraft,
+  onPiece,
 }: {
   matterId: string;
   readOnly: boolean;
   pieces: Piece[];
+  drafts?: Draft[];
+  onDraft?: (draft: Draft) => void;
+  onPiece?: (piece: Piece) => void;
 }) {
   const base = "/matters/" + matterId + "/delivery";
   const [data, setData] = useState<DeliveryOverview>();
-  const [mode, setMode] = useState<"handover" | "filing">();
+  const [mode, setMode] = useState<"handover" | "filing" | "preflight">();
+  const trigger = useRef<HTMLButtonElement | null>(null);
   const [receipt, setReceipt] = useState<Handover>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const navigation = useDraftNavigation();
+  useResumeInput(matterId, (key) => {
+    if (!data || mode || receipt) return;
+    if (key === "delivery-preflight") setMode("preflight");
+    else if (key === "delivery-filing") setMode("filing");
+    else if (!readOnly && key === "delivery-handover") setMode("handover");
+    else if (!readOnly && key.startsWith("delivery-receipt-")) {
+      const entry = data.history.find(
+        (h) => !h.receipt && key === "delivery-receipt-" + h.id,
+      );
+      if (!entry) return;
+      setReceipt(entry);
+    } else if (!readOnly && key.startsWith("redaction:")) {
+      setMode("handover");
+      return; // Preparation matches the recipient before opening the PDF.
+    } else return;
+    return true;
+  });
   // A new import or a renamed piece refreshes the available originals.
   const signature = JSON.stringify(
     pieces.map((p) => [p.id, p.label, p.number]),
@@ -574,11 +729,16 @@ export default function MatterDelivery({
       setBusy(false);
     }
   }
-  function prepare(value: typeof mode) {
+  function prepare(value: typeof mode, button: HTMLButtonElement) {
+    trigger.current = button;
     void act(async () => {
       await load();
       setMode(value);
     });
+  }
+  function closePreparation() {
+    setMode(undefined);
+    requestAnimationFrame(() => trigger.current?.focus());
   }
   return (
     <section
@@ -588,12 +748,20 @@ export default function MatterDelivery({
     >
       <div className="section-heading piece-heading">
         <h2>Remises et dépôts</h2>
-        <div className="delivery-actions">
+        <div className="delivery-actions delivery-start">
+          <button
+            className="primary"
+            disabled={busy}
+            onClick={(event) => prepare("preflight", event.currentTarget)}
+          >
+            <ClipboardText size={17} aria-hidden="true" />
+            Revue avant transmission
+          </button>
           {!readOnly && (
             <button
               className="secondary"
               disabled={busy}
-              onClick={() => prepare("handover")}
+              onClick={(event) => prepare("handover", event.currentTarget)}
             >
               Préparer la remise
             </button>
@@ -601,12 +769,19 @@ export default function MatterDelivery({
           <button
             className="secondary"
             disabled={busy}
-            onClick={() => prepare("filing")}
+            onClick={(event) => prepare("filing", event.currentTarget)}
           >
             Préparer un dépôt Télérecours
           </button>
         </div>
       </div>
+      {data && !data.history.length && (
+        <p className="delivery-intro">
+          Contrôlez les pièces et les versions Word avant une remise au client,
+          à un confrère ou un dépôt en juridiction. Les remises enregistrées et
+          leurs accusés de réception apparaîtront ici.
+        </p>
+      )}
       {error && <p role="alert">{error}</p>}
       {data?.history.map((entry) => (
         <details key={entry.id} className="delivery-history">
@@ -674,18 +849,46 @@ export default function MatterDelivery({
           </div>
         </details>
       ))}
-      {mode && data && (
+      {mode === "preflight" && data && (
+        <TransmissionReview
+          matterId={matterId}
+          sources={data.sources}
+          reload={load}
+          onClose={closePreparation}
+          openFile={(id) => {
+            const draft = drafts?.find((d) => d.id === id);
+            if (draft && onDraft)
+              return () => {
+                setMode(undefined);
+                onDraft(draft);
+              };
+            const piece = pieces.find((p) => p.id === id);
+            if (piece && onPiece)
+              return () => {
+                setMode(undefined);
+                onPiece(piece);
+              };
+          }}
+        />
+      )}
+      {mode && mode !== "preflight" && data && (
         <Preparation
+          matterId={matterId}
           base={base}
           sources={data.sources}
           filing={mode === "filing"}
           readOnly={readOnly}
-          onClose={() => setMode(undefined)}
+          onClose={() => {
+            if (navigation.request?.key.startsWith("redaction:"))
+              navigation.select();
+            closePreparation();
+          }}
           reload={load}
         />
       )}
       {receipt && (
         <Receipt
+          matterId={matterId}
           base={base}
           entry={receipt}
           onClose={() => setReceipt(undefined)}

@@ -1,3 +1,4 @@
+import { useInputDraft } from "./inputDrafts";
 import { useState, type FormEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import type { Piece } from "./types";
@@ -20,6 +21,7 @@ export type LitigationEditor =
   | { kind: "obligation"; obligation?: Obligation }
   | { kind: "performance"; obligation: Obligation; entry?: Performance };
 export type FormActions = {
+  matterId: string;
   onSave: (command: unknown) => Promise<void>;
   onClose: () => void;
   onReload: () => void;
@@ -30,11 +32,13 @@ function Form({
   submit,
   children,
   actions,
+  autosave,
   remove,
 }: {
   title: string;
   submit: () => unknown;
   children: ReactNode;
+  autosave: { status: ReactNode; clear: () => Promise<void>; ready: boolean };
   actions: FormActions;
   remove?: { label: string; command: () => unknown };
 }) {
@@ -42,11 +46,12 @@ function Form({
   const [error, setError] = useState("");
   const [conflict, setConflict] = useState(false);
   async function save(build: () => unknown) {
-    if (busy || conflict) return;
+    if (busy || conflict || !autosave.ready) return;
     setBusy(true);
     setError("");
     try {
       await actions.onSave(build());
+      await autosave.clear();
       actions.onClose();
     } catch (e) {
       setError((e as Error).message);
@@ -67,6 +72,7 @@ function Form({
       }}
     >
       <form className="modal-form litigation-form" onSubmit={onSubmit}>
+        {autosave.status}
         {children}
         {error && <p role="alert">{error}</p>}
         <div className="modal-footer">
@@ -208,8 +214,19 @@ export function SetForm({
   const [title, setTitle] = useState("");
   const [date, setDate] = useState(today);
   const [pieceId, setPiece] = useState("");
+  const autosave = useInputDraft(
+    `pleading-set-${previous?.id ?? "new"}-${previous?.revision ?? 0}`,
+    actions.matterId,
+    { title, date, pieceId },
+    (saved) => {
+      setTitle(saved.title);
+      setDate(saved.date);
+      setPiece(saved.pieceId);
+    },
+  );
   return (
     <Form
+      autosave={autosave}
       title="Nouveau jeu de conclusions"
       actions={actions}
       submit={() => ({
@@ -277,8 +294,21 @@ export function PointForm({
   const [status, setStatus] = useState<ReplyStatus>(
     point?.status ?? "À traiter",
   );
+  const autosave = useInputDraft(
+    `pleading-point-${set.id}-${set.revision}-${point?.id ?? "new"}`,
+    actions.matterId,
+    { title, source, reply, evidenceId, status },
+    (saved) => {
+      setTitle(saved.title);
+      setSource(saved.source);
+      setReply(saved.reply);
+      setEvidence(saved.evidenceId);
+      setStatus(saved.status);
+    },
+  );
   return (
     <Form
+      autosave={autosave}
       title={point ? "Modifier le point adverse" : "Ajouter un point adverse"}
       actions={actions}
       submit={() => {
@@ -381,8 +411,23 @@ export function ObligationForm({
   const [beneficiary, setBeneficiary] = useState(obligation?.beneficiary ?? "");
   const [money, setMoney] = useState(obligation?.cents !== null);
   const [amount, setAmount] = useState(amountInput(obligation?.cents));
+  const autosave = useInputDraft(
+    `obligation-${obligation?.id ?? "new"}-${obligation?.revision ?? 0}`,
+    actions.matterId,
+    { pieceId, source, title, debtor, beneficiary, money, amount },
+    (saved) => {
+      setPiece(saved.pieceId);
+      setSource(saved.source);
+      setTitle(saved.title);
+      setDebtor(saved.debtor);
+      setBeneficiary(saved.beneficiary);
+      setMoney(saved.money);
+      setAmount(saved.amount);
+    },
+  );
   return (
     <Form
+      autosave={autosave}
       title={obligation ? "Modifier l’obligation" : "Confirmer une obligation"}
       actions={actions}
       submit={() => {
@@ -489,8 +534,21 @@ export function PerformanceForm({
   const [completed, setCompleted] = useState(entry?.completed ?? false);
   const [amount, setAmount] = useState(amountInput(entry?.cents));
   const money = obligation.cents !== null;
+  const autosave = useInputDraft(
+    `performance-${obligation.id}-${obligation.revision}-${entry?.id ?? "new"}`,
+    actions.matterId,
+    { date, note, proofId, completed, amount },
+    (saved) => {
+      setDate(saved.date);
+      setNote(saved.note);
+      setProof(saved.proofId);
+      setCompleted(saved.completed);
+      setAmount(saved.amount);
+    },
+  );
   return (
     <Form
+      autosave={autosave}
       title={money ? "Versement" : "Démarche d’exécution"}
       actions={actions}
       submit={() => ({

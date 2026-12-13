@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { api, uploadForm } from "./api";
 import { Modal } from "./components";
 import type {
@@ -57,9 +58,30 @@ export default function BarreauMessages({
   const [removing, setRemoving] = useState<BarreauMessage>();
   const [file, setFile] = useState<File>();
   const [preview, setPreview] = useState<BarreauMessage>();
+  const [original, requireFile] = useState("");
+  const hint = useRef<HTMLParagraphElement>(null);
+  useResumeInput(matterId, (key) => {
+    if (!key.startsWith("barreau-files:") || readOnly) return;
+    requireFile(key.slice("barreau-files:".length));
+    requestAnimationFrame(() => hint.current?.focus());
+    return true;
+  });
   const [excerpt, setExcerpt] = useState<{ path: string; text: string }>();
   const [reading, setReading] = useState(false);
   const [selected, setSelected] = useState<string[]>([]);
+  const draft = useInputDraft(
+    preview && !readOnly ? "barreau-files:" + preview.id : null,
+    matterId,
+    { selected },
+    (saved) =>
+      setSelected(
+        saved.selected.filter((path) =>
+          preview?.files.some(
+            (file) => file.path === path && !file.pieceId && !file.body,
+          ),
+        ),
+      ),
+  );
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
@@ -111,6 +133,11 @@ export default function BarreauMessages({
         file,
         {},
       );
+      if (original && result.id !== original) {
+        setError("Ce fichier diffère du message associé au brouillon.");
+        return;
+      }
+      requireFile("");
       setExcerpt(undefined);
       setPreview(result);
       setFile(file);
@@ -157,6 +184,7 @@ export default function BarreauMessages({
         { selection: JSON.stringify(selected) },
       );
       pieces.forEach(onPiece);
+      void draft.clear();
       setPreview(undefined);
       setFile(undefined);
       setMessages(await api<BarreauMessage[]>(path));
@@ -217,6 +245,21 @@ export default function BarreauMessages({
         void inspect(files[0]);
       }}
     >
+      {original && (
+        <p role="status" ref={hint} tabIndex={-1}>
+          Sélectionnez le courriel ou le ZIP d’origine pour retrouver votre
+          sélection de pièces jointes.{" "}
+          <button
+            className="text-button"
+            onClick={() => {
+              requireFile("");
+              setError("");
+            }}
+          >
+            Annuler la reprise
+          </button>
+        </p>
+      )}
       <div className="section-heading">
         <h3>Courriels et messages e-Barreau</h3>
         {!readOnly && (
@@ -358,6 +401,7 @@ export default function BarreauMessages({
               <strong>{preview.name}</strong>
             </p>
             {preview.email && <EmailPreview email={preview.email} />}
+            {draft.status}
             <p>
               Le message et tous ses fichiers originaux seront conservés dans le
               dossier. Sélectionnez les pièces jointes à ajouter au bordereau.
@@ -372,7 +416,7 @@ export default function BarreauMessages({
                       <input
                         type="checkbox"
                         checked={selected.includes(f.path)}
-                        disabled={busy || !!f.pieceId}
+                        disabled={busy || !draft.ready || !!f.pieceId}
                         onChange={(e) =>
                           setSelected(
                             e.target.checked
@@ -424,7 +468,7 @@ export default function BarreauMessages({
             <div className="modal-footer">
               <button
                 className="primary"
-                disabled={busy || reading}
+                disabled={busy || reading || !draft.ready}
                 onClick={() => void save()}
               >
                 {busy ? "Import en cours…" : "Classer le message"}

@@ -30,7 +30,11 @@ export const cases = {
           ["Numéro de rôle", "*26/05847*"],
           ["Remise au greffe", "30 novembre 2026"],
         ],
-        note: "Après vérification, le cabinet classe l’avis parmi les pièces du dossier.",
+        note: "La remise au greffe saisit le tribunal de commerce. L’avis établit cette remise le 30 novembre. La date de signification à l’Atelier est à relever sur l’assignation.",
+        source: {
+          label: "Code de procédure civile, art. 857",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030360506",
+        },
       },
     ],
     link: { label: "Ouvrir la fiche du dossier", href: "/demo#brumes" },
@@ -59,10 +63,14 @@ export const cases = {
           ["Note de négociation", "« identifier les données à *restituer* »"],
           [
             "Analyse du cabinet",
-            "« *restitution* des données non personnelles »",
+            "« l’article 28 ne garantit ni la *restitution* des données non personnelles ni un export CSV gratuit sous dix jours »",
           ],
         ],
-        note: "La version B ne contient plus la clause 6. Vérifiez ce qui a disparu entre les deux projets.",
+        note: "Les deux projets sont restés en négociation. Seul le projet A décrit l’export CSV. L’article 28 du RGPD vise les données personnelles traitées pour le compte du client.",
+        source: {
+          label: "RGPD, art. 28, § 3, g)",
+          url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_28",
+        },
       },
     ],
     link: {
@@ -151,7 +159,11 @@ export const cases = {
           "La copie produite par l’Atelier ne comporte qu’une face. Lysandre confirme que son conducteur a porté des observations sur l’autre.",
           "Notre demande vise *le seul bon MS-417, recto verso*, afin que les deux parties puissent confronter leurs exemplaires.",
         ],
-        note: "La réponse précise l’utilité de la pièce sans présumer ce que le chauffeur a écrit.",
+        note: "Si Lysandre ne remet pas volontairement le bon, l’Atelier peut en demander la production au juge déjà saisi du litige avec Solance. Le juge apprécie l’utilité du recto verso et fixe les conditions de communication.",
+        source: {
+          label: "Code de procédure civile, art. 138 à 141",
+          url: "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006149651/",
+        },
       },
     ],
     link: {
@@ -187,7 +199,11 @@ export const cases = {
           ["Responsable", "Camille Laurent"],
           ["Décision", "*Mission déclinée*"],
         ],
-        note: "Le cabinet conserve le motif de sa décision dans la fiche de contrôle.",
+        note: "Le cabinet a déjà conseillé Les Voiles de Craie sur ce bail. Les informations recueillies risqueraient de favoriser la partie adverse. Camille consigne ce motif dans la fiche interne et décline la mission.",
+        source: {
+          label: "Code de déontologie des avocats, art. 7",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047776444",
+        },
       },
     ],
   },
@@ -205,21 +221,29 @@ export const cases = {
           ["Présidence", "Maëlle Dorive"],
           ["Siège déclaré", "*Quai des Écheveaux*, Angers"],
         ],
-        note: "Le contrat mentionne encore la rue de la Navette. Consultez l’historique des annonces pour expliquer l’écart.",
+        note: "Le contrat mentionne encore la rue de la Navette. En pratique, rapprochez le SIREN complet de celui du registre avant d’attribuer l’annonce à cette société.",
       },
       {
         label: "Annonces BODACC",
         title: "Historique simulé des publications",
         kind: "timeline",
         events: [
-          ["8 mars", "Création", "Siège rue de la Navette, à Angers."],
+          [
+            "8 mars",
+            "Annonce d’immatriculation",
+            "Siège rue de la Navette, à Angers.",
+          ],
           [
             "20 oct.",
             "Transfert de siège",
             "Nouvelle adresse quai des Écheveaux, dans la même ville.",
           ],
         ],
-        note: "La fiche et la dernière annonce concordent. La synthèse destinée au rédacteur conserve la date de publication.",
+        note: "L’annonce du 20 octobre publie la nouvelle adresse. Pour connaître la date d’effet retenue par la société, consultez la décision de transfert.",
+        source: {
+          label: "Code de commerce, art. R. 123-159",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020055512",
+        },
       },
     ],
   },
@@ -237,7 +261,12 @@ export const cases = {
           ["14 oct.", "Décision de transfert", "*Retenu*"],
           ["14 oct.", "Statuts mis à jour", "*Retenu*"],
         ],
-        note: "Le cabinet sélectionne les deux PDF qui permettent de dater et de vérifier le transfert.",
+        note: "Le cabinet sélectionne la décision et les statuts à jour. Sur DATA INPI, leur consultation dans « Documents associés » nécessite une connexion.",
+        source: {
+          label:
+            "INPI · Actes et statuts disponibles dans « Documents associés »",
+          url: "https://data.inpi.fr/faq",
+        },
       },
       {
         label: "Aperçu de l’acte",
@@ -290,7 +319,11 @@ export const cases = {
           ["À obtenir", "Factures et grilles successives"],
           ["Prochain point", "17 décembre avec le gestionnaire"],
         ],
-        note: "La fiche d’une page donne à la gérante un repère de coût et une date pour réexaminer son choix.",
+        note: "Le montant de 180 € HT couvre la préparation du courrier et l’examen de la réponse. Le cabinet précise les diligences, les honoraires et les frais éventuels dans la convention écrite avec la librairie.",
+        source: {
+          label: "Loi du 31 décembre 1971, art. 10",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054616333",
+        },
       },
     ],
     link: {
@@ -330,12 +363,19 @@ export const cases = {
         title: "Suivi de Noé Martin · 12 décembre",
         kind: "fields",
         rows: [
-          ["Document prêt", "Demande de ventilation des charges"],
+          ["Projet à viser", "Demande de ventilation des charges"],
           ["Pièce reçue", "Annexe signée du bail"],
-          ["En attente", "*Factures et grille de répartition*"],
-          ["Action", "Relancer le gestionnaire avant le rendez-vous"],
+          ["En attente", "*Factures, grilles et date d’effet*"],
+          [
+            "Action",
+            "Après visa, adresser la demande au bailleur et une copie au gestionnaire",
+          ],
         ],
-        note: "La relance peut se limiter aux deux justificatifs encore manquants.",
+        note: "Le projet destiné au bailleur demande les factures, les deux grilles, les surfaces, les coefficients et la date d’effet. Le gestionnaire en recevra copie. Vérifier la date de conclusion ou de renouvellement du bail avant d’invoquer l’article R. 145-36.",
+        source: {
+          label: "Code de commerce, art. R. 145-36",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029704640",
+        },
       },
     ],
     link: {
@@ -381,12 +421,12 @@ export const cases = {
     panels: [
       {
         label: "Passage adverse",
-        title: "Conclusions du 8 décembre · Pièce n° 5",
+        title: "Conclusions du 8 décembre · Document n° 5 du dossier",
         kind: "document",
         paragraphs: [
           "« Mobilier Solance soutient que la livraison a eu lieu le *16 novembre 2026, sans réserve*. »",
         ],
-        note: "La phrase contient deux affirmations à traiter séparément, la date de livraison et l’existence de réserves.",
+        note: "Dans sa réponse, l’Atelier renvoie aux conclusions de Solance du 8 décembre et traite séparément la date de livraison et les réserves.",
       },
       {
         label: "Pièces d’appui",
@@ -395,7 +435,7 @@ export const cases = {
         columns: ["Point", "Réponse de l’Atelier", "Pièce"],
         rows: [
           ["16 novembre", "Date prévue à la commande", "n° 1"],
-          ["Remise effective", "20 novembre à 09 h 15", "n° 3"],
+          ["Remise selon le bon", "20 novembre à 09 h 15", "n° 3"],
           ["Réserves", "Deux éclats mentionnés au recto", "n° 3"],
           ["Verso", "Conservé par le transporteur", "n° 8"],
         ],
@@ -433,7 +473,7 @@ export const cases = {
           [
             "1er juin",
             "Version A · Pièce n° 1",
-            "La clause 6 prévoit un export CSV gratuit sous dix jours.",
+            "En fin de contrat, la clause 6 du projet A prévoit un export CSV gratuit dans les dix jours suivant la demande du client.",
           ],
           [
             "15 juin",
@@ -457,7 +497,7 @@ export const cases = {
           ["Question", "L’export couvre-t-il aussi la migration ?"],
           [
             "Réponse",
-            "Le projet organise la remise des fichiers. Le coût de leur reprise reste à chiffrer.",
+            "La clause à proposer organise la remise des fichiers. L’assistance à leur migration reste à définir et à chiffrer.",
           ],
           ["En attente", "*Devis de migration de Zêta*"],
         ],
@@ -513,11 +553,18 @@ export const cases = {
         kind: "fields",
         rows: [
           ["Fiche d’intervention", "Reçue de l’électricien"],
-          ["Procès-verbal signé", "Transmis au conseil de la résidence"],
-          ["Échéances ouvertes", "Aucune"],
+          [
+            "Procès-verbal signé",
+            "Transmis à l’avocat successeur mandaté par la résidence",
+          ],
+          ["Échéances inscrites à l’agenda", "Aucune"],
           ["Suivi des reprises", "*Clos le 2 décembre*"],
         ],
-        note: "Le compte rendu conserve une question ouverte sur la date exacte de réception des travaux.",
+        note: "Le procès-verbal du 30 novembre constate la levée de la réserve B3/B4. Pour calculer l’année de parfait achèvement, il faut établir la date à laquelle le maître de l’ouvrage a accepté les travaux.",
+        source: {
+          label: "Code civil, art. 1792-6",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552",
+        },
       },
       {
         label: "Nouvelle demande",
@@ -533,7 +580,7 @@ export const cases = {
           [
             "À vérifier",
             "Nouvel incident",
-            "Demander un constat daté et comparer les symptômes avec ceux de novembre.",
+            "Dater le constat, notifier par écrit la nouvelle panne à l’entrepreneur et vérifier aussitôt le délai pour agir.",
           ],
         ],
         note: "La consultation de l’historique laisse le dossier clos. La nouvelle panne est une hypothèse de travail.",
@@ -589,7 +636,7 @@ export const cases = {
           "Pièce n° 1 · Version A · Page 1, clause 6",
           "« À la fin du contrat, le prestataire remet gratuitement un *export CSV* des données dans les dix jours suivant la demande du client. »",
         ],
-        note: "L’expression figure uniquement dans la première version du contrat.",
+        note: "Seul le projet A contient cette clause. La liste ci-dessous est l’inventaire de travail de la négociation.",
       },
       {
         label: "Bordereau Word",
@@ -597,7 +644,7 @@ export const cases = {
         kind: "table",
         columns: ["N°", "Date", "Libellé"],
         rows: [
-          ["1", "01/06/2026", "*Version A* · Référence du contrat"],
+          ["1", "01/06/2026", "*Version A* · Projet initial"],
           ["2", "15/06/2026", "Version B · Proposition du prestataire"],
           ["3", "10/12/2026", "Courriel de reprise des négociations"],
         ],
@@ -637,7 +684,11 @@ export const cases = {
           ["2", "Photographie de l’entrée", "Courriel"],
           ["3", "Photographie du passage", "Courriel"],
         ],
-        note: "Le cabinet conserve les deux messages d’origine. Un seul numéro permet de citer le plan.",
+        note: "Le plan et les photos ont chacun leur numéro. Le courriel du client et le message du confrère restent classés séparément. Avant toute production d’une correspondance, le cabinet vérifie sa confidentialité.",
+        source: {
+          label: "Loi du 31 décembre 1971, art. 66-5",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802",
+        },
       },
     ],
   },
@@ -674,7 +725,11 @@ export const cases = {
           "Audience du 11 décembre 2026",
           "Pour le Studio Garance · *Conclusions en défense du 9 décembre, version 3*",
         ],
-        note: "Le cabinet a retenu la version relue des conclusions pour l’audience.",
+        note: "Le cabinet vérifie que la version 3 correspond aux dernières conclusions notifiées à l’adversaire et remises au tribunal, et que la galerie a eu le temps d’y répondre.",
+        source: {
+          label: "Code de procédure civile, art. 15",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410108",
+        },
       },
       {
         label: "Ordre des pièces",
@@ -687,7 +742,11 @@ export const cases = {
           ["3", "Photographie du passage", "Incluse"],
           ["—", "Note de stratégie", "*Exclue*"],
         ],
-        note: "La note reste dans l’espace de travail du cabinet. Les trois pièces suivent l’ordre du bordereau.",
+        note: "Le cabinet vérifie que la galerie a reçu en temps utile les trois pièces invoquées, puis les classe dans l’ordre du bordereau. La note de stratégie reste interne.",
+        source: {
+          label: "Code de procédure civile, art. 132",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021450408",
+        },
       },
     ],
   },
@@ -730,7 +789,7 @@ export const cases = {
           [
             "22 janv.",
             "Audience de renvoi",
-            "Date confirmée dans les notes d’audience du 11 décembre.",
+            "Date annoncée à l’audience du 11 décembre, à vérifier sur l’avis de renvoi du greffe.",
           ],
         ],
         note: "Noé Martin suit les deux dates. Seul le 22 janvier correspond à une audience.",
@@ -755,7 +814,7 @@ export const cases = {
             "Bordereau adverse",
           ],
         ],
-        note: "Le cabinet possède huit pièces. La référence adverse n° 3 doit être contrôlée sur le bordereau de Solance.",
+        note: "Le dossier contient huit pièces numérotées par le cabinet. Pour la pièce adverse n° 3, contrôler le numéro sur le bordereau de Solance puis le contenu sur la copie communiquée.",
       },
       {
         label: "Passage corrigé",

@@ -37,14 +37,18 @@ export const research = {
           ["Première piste", "Article 145 · Mesure avant tout procès"],
           [
             "Fait décisif",
-            "Le greffe a déjà reçu *l’assignation au fond* le 30 novembre.",
+            "Le tribunal de commerce a reçu au greffe *la copie de l’assignation au fond* le 30 novembre.",
           ],
           [
             "Autre piste",
             "Article 138 · Production par un tiers en cours d’instance",
           ],
         ],
-        note: "Les deux textes concernent la preuve. C’est la date de saisine qui oriente la recherche dans ce dossier.",
+        source: {
+          label: "Code de procédure civile, art. 857",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030360506",
+        },
+        note: "L’Atelier est déjà partie à une instance au fond. Vérifier si la preuve est destinée à ce même litige.",
       },
       {
         label: "Article 145",
@@ -55,7 +59,7 @@ export const research = {
           "Ici, l’Atelier conteste déjà la livraison dans le procès en paiement. La demande viserait les mêmes faits.",
         ],
         source: before,
-        note: "Identifier le litige auquel la preuve doit servir avant de retenir ce fondement.",
+        note: "Un recours distinct contre le transporteur nécessiterait une analyse séparée.",
       },
       {
         label: "Article 138",
@@ -66,7 +70,7 @@ export const research = {
           "Le cabinet peut désigner précisément *le bon MS-417, recto verso*, et expliquer pourquoi les annotations du conducteur sont utiles à la défense.",
         ],
         source: production,
-        note: "Le juge appréciera l’utilité de la pièce et les modalités de communication.",
+        note: "Le juge apprécie la demande et les modalités de communication. Il faut tenir compte d’un éventuel empêchement légitime du tiers (articles 11 et 139).",
       },
     ],
     link: {
@@ -87,7 +91,7 @@ export const research = {
           ["Recherche", "Article 145 · Identité des parties · Même litige"],
           ["Décision retenue", "26 octobre 2023 · *21-18.619* · Rejet"],
         ],
-        note: "Le rejet du pourvoi ne dit pas, à lui seul, si la mesure serait admise dans l’affaire de l’Atelier.",
+        note: "Le pourvoi porte sur des litiges prud’homaux et de concurrence déloyale. Il faut distinguer les faits de l’arrêt de ceux du dossier de livraison.",
       },
       {
         label: "Décision",
@@ -95,7 +99,7 @@ export const research = {
         kind: "document",
         paragraphs: [
           scope.rule,
-          "Dans le dossier de l’Atelier, l’exemplaire du chauffeur servirait au *même procès en paiement*. La différence de parties ne suffit donc pas.",
+          "Dans le dossier de l’Atelier, l’exemplaire du chauffeur servirait au *même procès en paiement*. Le fait que Lysandre soit un tiers ne suffit donc pas à ouvrir la voie de l’article 145.",
         ],
         source: scope,
         note: "Conserver cette distinction avec le numéro de pourvoi dans la note de défense.",
@@ -127,7 +131,11 @@ export const research = {
             "Les charges dues sont-elles prouvées ?",
           ],
         ],
-        note: "Les deux décisions portent sur des obligations différentes du bailleur.",
+        source: {
+          label: "Décret n° 2014-1317 du 3 novembre 2014, art. 8",
+          url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000029704046",
+        },
+        note: "Vérifier que le bail commercial a été conclu ou renouvelé à compter du 5 novembre 2014. La date de l’annexe ne suffit pas à le prouver.",
       },
       {
         label: "24-14.982",
@@ -135,10 +143,10 @@ export const research = {
         kind: "document",
         paragraphs: [
           invoices.rule,
-          "La gérante a téléphoné au gestionnaire. Vérifier si elle peut prouver une demande de transmission adressée au bailleur.",
+          "La gérante rapporte un appel avec le gestionnaire. Rien ne prouve encore qu’elle a demandé au bailleur de lui adresser les justificatifs. Le projet de lettre doit encore être validé et envoyé.",
         ],
         source: invoices,
-        note: "À joindre à la demande de factures et de grilles de répartition.",
+        note: "Au § 9, la Cour distingue l’envoi des justificatifs demandés et la preuve des charges. L’arrêt ne valide aucune clé de répartition pour La Verrière.",
       },
       {
         label: "24-16.270",
@@ -149,7 +157,7 @@ export const research = {
           "Le relevé chiffre les dépenses mais ne retrace aucun versement de la librairie. *Retrouver les paiements* avant de demander une restitution.",
         ],
         source: provisions,
-        note: "Séparer la question des délais de celle du montant réellement dû.",
+        note: "Le relevé de juillet à novembre est partiel. Aucun retard dans la régularisation annuelle n’est établi ici.",
       },
     ],
     link: {
@@ -185,7 +193,8 @@ export const research = {
             "Revoir si un remboursement est demandé",
           ],
         ],
-        note: "Deux décisions antérieures ressortent lors de la première recherche. Une seule intéresse le courrier à préparer.",
+        source: invoices,
+        note: "Pour le courrier, retenir le § 9 du premier arrêt après vérification du régime du bail. Le second concerne la restitution des provisions.",
       },
     ],
     link: {
@@ -209,7 +218,11 @@ export const research = {
           "Version 2",
           "Vu les articles 11, 138 et *139* du code de procédure civile…",
         ],
-        note: "Une référence est apparue après la première relecture.",
+        source: {
+          label: "Code de procédure civile, art. 11",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410104",
+        },
+        note: "L’article 11 réserve le cas d’un empêchement légitime du tiers. L’article 139, ajouté après relecture, concerne les modalités de la production.",
       },
       {
         label: "Contrôle",
@@ -231,7 +244,7 @@ export const research = {
           ],
         ],
         source: authority("LEGIARTI000006410262"),
-        note: "La conclusion du contrôle vaut pour la version examinée. Le visa reste à donner.",
+        note: "Le juge peut retenir l’original, une copie ou un extrait. Les quinze jours proposés par l’Atelier ne constituent pas un délai légal. Le visa interne reste à donner.",
       },
     ],
     link: {
@@ -245,13 +258,15 @@ export const research = {
     panels: [
       {
         label: "Citation",
-        title: "Projet de réclamation · Passage à vérifier",
+        title: "Brouillon fictif · Affirmation erronée",
         kind: "document",
         paragraphs: [
           "« La transmission tardive du décompte justifie *à elle seule* la restitution des provisions. »",
-          "Référence proposée · " + provisions.label,
+          "Arrêt invoqué à tort à l’appui de cette phrase · " +
+            provisions.label,
         ],
-        note: "Le numéro de pourvoi correspond à un arrêt réel. Reste à vérifier le sens de la décision.",
+        source: provisions,
+        note: "La phrase est celle du brouillon. La Cour juge au § 7 que le retard seul ne suffit pas. Vérifier la preuve des charges exigibles.",
       },
       {
         label: "Portée",
@@ -263,7 +278,7 @@ export const research = {
         ],
         right: ["Lecture de l’arrêt", provisions.rule],
         source: provisions,
-        note: "Retirer cette affirmation et demander les justificatifs du montant des dépenses.",
+        note: "Remplacer la demande de remboursement automatique par une demande de justificatifs. Ici, le dossier ne démontre ni versement de provisions ni retard annuel.",
       },
     ],
     link: {
@@ -292,10 +307,10 @@ export const research = {
         kind: "document",
         paragraphs: [
           before.rule,
-          "La rédaction consultée précise aussi le tribunal territorialement compétent. Une règle particulière s’applique lorsque la mesure porte sur un immeuble.",
+          "Le demandeur peut choisir la juridiction susceptible de connaître du fond ou, s’il y a lieu, celle du lieu d’exécution de la mesure. Si la mesure porte sur un immeuble, *seule la juridiction du lieu de cet immeuble est compétente*.",
         ],
         source: before,
-        note: "Conserver la date de la version consultée avec la référence du code.",
+        note: "Ces règles territoriales concernent les instances introduites à compter du 1er septembre 2025. Elles ne permettent pas de demander une mesure avant procès pour un litige déjà engagé au fond.",
       },
     ],
     link: {
@@ -313,11 +328,11 @@ export const research = {
         kind: "compare",
         left: [
           "Au 31 août 2025",
-          "L’article présente la mesure d’instruction avant procès sans préciser ici le ressort du tribunal.",
+          "L’article 145 ne précise pas lui-même la compétence territoriale.",
         ],
         right: [
           "Depuis le 1er septembre 2025",
-          "Deux alinéas précisent le choix de la juridiction et le cas particulier des *mesures portant sur un immeuble*.",
+          "Le texte prévoit une option territoriale, sauf pour une *mesure portant sur un immeuble*. La juridiction du lieu de l’immeuble est alors seule compétente.",
         ],
         source: before,
         note: "Ces formulations résument les deux rédactions. La date d’introduction de l’instance doit être vérifiée.",
@@ -338,7 +353,11 @@ export const research = {
           ],
           ["Responsable", "Camille Laurent"],
         ],
-        note: "Le modèle reste inchangé pendant l’examen de la nouvelle rédaction.",
+        source: {
+          label: "Code de procédure civile, art. 145 · Ancienne rédaction",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410268",
+        },
+        note: "Relire aussi l’ancienne version. Le silence du texte sur le ressort ne signifiait pas que le demandeur pouvait saisir n’importe quelle juridiction.",
       },
     ],
   },
@@ -358,7 +377,7 @@ export const research = {
             "16 novembre · Sans réserve",
             "Affirmation du vendeur",
           ],
-          ["8 · Courriel", "Le chauffeur a annoté le verso", "Teneur inconnue"],
+          ["8 · Courriel", "Verso annoté selon Lysandre", "Teneur inconnue"],
         ],
         note: "La date prévue à la commande ne suffit pas pour établir le jour de la remise.",
       },
@@ -375,7 +394,7 @@ export const research = {
         title: "Pièce n° 8 · Courriel de Lysandre",
         kind: "document",
         paragraphs: [brumes.pieces[7].body.split("\n\n")[2]],
-        note: "Le transporteur confirme détenir le bon. La teneur des observations reste à établir.",
+        note: "Le conducteur a laissé des observations selon son employeur. Rien ne prouve encore qu’il a accepté les réserves lors de la remise.",
       },
     ],
     link: { label: "Lire le courriel complet", href: "/demo#brumes/pieces/8" },
@@ -407,7 +426,8 @@ export const research = {
         kind: "compare",
         left: ["Version A", liability.left.quote.replace("12 000", "*12 000*")],
         right: ["Version B", liability.right.quote.replace("1 440", "*1 440*")],
-        note: "Le plafond baisse de 90 %. Examiner le risque d’arrêt de service avant d’accepter cette limite.",
+        source: authority("LEGIARTI000032041115"),
+        note: "Le plafond baisse de *88 %*. Il représente 10 % du nouveau forfait annuel. Ce seul chiffre ne permet pas de conclure que la clause prive une obligation essentielle de sa substance.",
       },
       {
         label: "Réversibilité",
@@ -418,7 +438,8 @@ export const research = {
           "Version B",
           "La clause 6 a disparu. Le projet passe du préavis à la confidentialité.",
         ],
-        note: "Préparer une clause qui précise le format, le coût et le délai de restitution.",
+        source: authority("#art_28"),
+        note: "Négocier le format, le coût et le délai d’export. Si Zêta traite des données personnelles pour Epsilon, prévoir aussi le choix entre restitution et suppression prévu par le RGPD.",
       },
     ],
     link: {
@@ -428,7 +449,7 @@ export const research = {
   },
   synthese: {
     context:
-      "La résidence Les Saules a signé une levée de réserve. Le cabinet peut-il dater la réception des travaux ?",
+      "La représentante des Saules et le chef de chantier ont signé une levée de réserve. Peut-on en déduire la date de réception des travaux ?",
     panels: [
       {
         label: "Chronologie",
@@ -443,7 +464,7 @@ export const research = {
           [
             "23 nov.",
             "Premier contrôle",
-            "Le défaut de B4 ne se reproduit pas.",
+            "L’essai de B4 ne révèle pas de panne.",
           ],
           [
             "30 nov.",
@@ -451,7 +472,7 @@ export const research = {
             "B3 est remplacée. Sur B4, l’entreprise resserre une connexion.",
           ],
         ],
-        note: "Les pièces établissent la réparation. Reste à dater l’acceptation initiale des travaux.",
+        note: "Les interventions et le bon fonctionnement lors de la visite sont documentés. La date d’acceptation des travaux reste à établir.",
       },
       {
         label: "Synthèse sourcée",
@@ -471,7 +492,8 @@ export const research = {
             "Le procès-verbal complet du 18 novembre et les pouvoirs du signataire.",
           ],
         ],
-        note: "Garder la date de réception ouverte dans la note au client.",
+        source: authority("LEGIARTI000006443552"),
+        note: "La réception suppose l’acceptation de l’ouvrage par le maître de l’ouvrage, avec ou sans réserves, dans le respect du contradictoire. La levée du 30 novembre ne fixe pas à elle seule le départ de la garantie de parfait achèvement.",
       },
     ],
     link: {

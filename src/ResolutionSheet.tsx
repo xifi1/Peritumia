@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -39,11 +40,37 @@ export default function ResolutionSheetPanel({
       active = false;
     };
   }, [base, version]);
+  const autosave = useInputDraft(
+    form && !readOnly ? "resolution" : null,
+    matterId,
+    { form },
+    (saved) => setForm(saved.form),
+  );
+  const reviewOnly =
+    stale || Boolean(form && sheet && form.revision !== sheet.revision);
+  async function open() {
+    if (busy || readOnly) return;
+    setBusy(true);
+    setError("");
+    try {
+      const current = await api<SavedSheet>(base);
+      setSheet(current);
+      setForm(structuredClone(current));
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  useResumeInput(matterId, (key) => {
+    if (key === "resolution" && sheet && !form && !readOnly && !busy && !error)
+      void open();
+  });
   function close() {
     if (busy) return;
     setForm(undefined);
     setError("");
-    if (stale) {
+    if (reviewOnly) {
       setStale(false);
       setVersion((v) => v + 1);
     }
@@ -76,7 +103,7 @@ export default function ResolutionSheetPanel({
   }
   async function save(e: FormEvent) {
     e.preventDefault();
-    if (!form || busy || stale) return;
+    if (!form || busy || reviewOnly || !autosave.ready || readOnly) return;
     const { revision, ...content } = form;
     if (!content.options.length) {
       setError("Sélectionnez au moins une option à présenter au client.");
@@ -86,6 +113,7 @@ export default function ResolutionSheetPanel({
     setBusy(true);
     try {
       setSheet(await api<SavedSheet>(base, { expected: revision, content }));
+      await autosave.clear();
       setForm(undefined);
     } catch (e) {
       setError((e as Error).message);
@@ -128,10 +156,8 @@ export default function ResolutionSheetPanel({
           {sheet && !readOnly && (
             <button
               className="secondary"
-              onClick={() => {
-                setForm(structuredClone(sheet));
-                setError("");
-              }}
+              disabled={busy}
+              onClick={() => void open()}
             >
               {sheet.revision ? "Modifier la fiche" : "Comparer les options"}
             </button>
@@ -194,106 +220,129 @@ export default function ResolutionSheetPanel({
       {form && (
         <Modal wide title="Options à présenter au client" onClose={close}>
           <form className="modal-form" onSubmit={save}>
-            <label>
-              Objectif du client
-              <textarea
-                required
-                maxLength={320}
-                value={form.objective}
-                onChange={(e) =>
-                  setForm({ ...form, objective: e.target.value })
-                }
-              />
-            </label>
-            <fieldset className="practice-choices">
-              <legend>Options à comparer</legend>
-              {Object.entries(resolutionOptions).map(([id, label]) => {
-                const kind = id as ResolutionKind;
-                const active = form.options.some((o) => o.kind === kind);
-                return (
-                  <label key={id}>
-                    <input
-                      type="checkbox"
-                      checked={active}
-                      onChange={(e) => toggle(kind, e.target.checked)}
-                    />
-                    {label}
-                  </label>
-                );
-              })}
-            </fieldset>
-            {form.options.map((o) => (
-              <fieldset className="template-field" key={o.kind}>
-                <legend>{resolutionOptions[o.kind]}</legend>
-                <label>
-                  Déroulement proposé
-                  <textarea
-                    maxLength={180}
-                    value={o.description}
-                    onChange={(e) =>
-                      changeOption(o.kind, { description: e.target.value })
-                    }
-                  />
-                </label>
-                <label>
-                  Coût estimé
-                  <input
-                    maxLength={80}
-                    value={o.cost}
-                    onChange={(e) =>
-                      changeOption(o.kind, { cost: e.target.value })
-                    }
-                  />
-                </label>
-                <label>
-                  Délai estimé
-                  <input
-                    maxLength={80}
-                    value={o.duration}
-                    onChange={(e) =>
-                      changeOption(o.kind, { duration: e.target.value })
-                    }
-                  />
-                </label>
+            {autosave.status}
+            {reviewOnly && (
+              <p role="alert">
+                La fiche a changé depuis le début de la saisie. Votre brouillon
+                est affiché en lecture seule. Vous pouvez en copier les passages
+                à reprendre avant de l’effacer.
+              </p>
+            )}
+            <fieldset
+              disabled={busy || !autosave.ready || readOnly}
+              className="workflow-fields"
+            >
+              <label>
+                Objectif du client
+                <textarea
+                  readOnly={reviewOnly}
+                  required
+                  maxLength={320}
+                  value={form.objective}
+                  onChange={(e) =>
+                    setForm({ ...form, objective: e.target.value })
+                  }
+                />
+              </label>
+              <fieldset className="practice-choices">
+                <legend>Options à comparer</legend>
+                {Object.entries(resolutionOptions).map(([id, label]) => {
+                  const kind = id as ResolutionKind;
+                  const active = form.options.some((o) => o.kind === kind);
+                  return (
+                    <label key={id}>
+                      <input
+                        disabled={reviewOnly}
+                        type="checkbox"
+                        checked={active}
+                        onChange={(e) => toggle(kind, e.target.checked)}
+                      />
+                      {label}
+                    </label>
+                  );
+                })}
               </fieldset>
-            ))}
-            <label>
-              Choix du client
-              <select
-                value={form.choice}
-                onChange={(e) =>
-                  setForm({
-                    ...form,
-                    choice: e.target.value as SavedSheet["choice"],
-                  })
-                }
-              >
-                <option value="">En réflexion</option>
-                {form.options.map((o) => (
-                  <option key={o.kind} value={o.kind}>
-                    {resolutionOptions[o.kind]}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              Prochaine démarche
-              <input
-                maxLength={240}
-                value={form.nextAction}
-                onChange={(e) =>
-                  setForm({ ...form, nextAction: e.target.value })
-                }
-              />
-            </label>
-            <label>
-              Date prévue
-              <input
-                type="date"
-                value={form.reviewOn}
-                onChange={(e) => setForm({ ...form, reviewOn: e.target.value })}
-              />
-            </label>
+              {form.options.map((o) => (
+                <fieldset className="template-field" key={o.kind}>
+                  <legend>{resolutionOptions[o.kind]}</legend>
+                  <label>
+                    Déroulement proposé
+                    <textarea
+                      readOnly={reviewOnly}
+                      maxLength={180}
+                      value={o.description}
+                      onChange={(e) =>
+                        changeOption(o.kind, { description: e.target.value })
+                      }
+                    />
+                  </label>
+                  <label>
+                    Coût estimé
+                    <input
+                      readOnly={reviewOnly}
+                      maxLength={80}
+                      value={o.cost}
+                      onChange={(e) =>
+                        changeOption(o.kind, { cost: e.target.value })
+                      }
+                    />
+                  </label>
+                  <label>
+                    Délai estimé
+                    <input
+                      readOnly={reviewOnly}
+                      maxLength={80}
+                      value={o.duration}
+                      onChange={(e) =>
+                        changeOption(o.kind, { duration: e.target.value })
+                      }
+                    />
+                  </label>
+                </fieldset>
+              ))}
+              <label>
+                Choix du client
+                <select
+                  disabled={reviewOnly}
+                  value={form.choice}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      choice: e.target.value as SavedSheet["choice"],
+                    })
+                  }
+                >
+                  <option value="">En réflexion</option>
+                  {form.options.map((o) => (
+                    <option key={o.kind} value={o.kind}>
+                      {resolutionOptions[o.kind]}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Prochaine démarche
+                <input
+                  readOnly={reviewOnly}
+                  maxLength={240}
+                  value={form.nextAction}
+                  onChange={(e) =>
+                    setForm({ ...form, nextAction: e.target.value })
+                  }
+                />
+              </label>
+              <label>
+                Date prévue
+                <input
+                  readOnly={reviewOnly}
+                  type="date"
+                  value={form.reviewOn}
+                  onChange={(e) =>
+                    setForm({ ...form, reviewOn: e.target.value })
+                  }
+                />
+              </label>
+            </fieldset>
             {error && <p role="alert">{error}</p>}
             <div className="modal-footer">
               <button
@@ -302,9 +351,12 @@ export default function ResolutionSheetPanel({
                 disabled={busy}
                 onClick={close}
               >
-                {stale ? "Recharger la fiche" : "Annuler"}
+                {reviewOnly ? "Recharger la fiche" : "Annuler"}
               </button>
-              <button className="primary" disabled={busy || stale}>
+              <button
+                className="primary"
+                disabled={busy || reviewOnly || !autosave.ready || readOnly}
+              >
                 Enregistrer la fiche
               </button>
             </div>

@@ -16,7 +16,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.8";
+const releaseTag = "v0.1.0-beta.9";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -432,13 +432,13 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Une installation Docker renforcée</h3>
+              <h3>Reprenez vos brouillons et suivez vos contrats</h3>
               <p>
-                La bêta 8 renforce la sécurité des quatre images Docker
-                utilisées par Peritumia, Euro-Office, ClamAV et Caddy. Avant la
-                mise à jour, vérifiez votre sauvegarde et suivez le guide de
-                migration. Le dépôt public contient les sources de Peritumia. Le
-                code original est sous licence AGPL-3.0-only.
+                La bêta 9 enregistre vos brouillons pendant la saisie et vous
+                aide à choisir les clauses de vos contrats. Après signature,
+                suivez les obligations et leurs échéances. Avant la mise à jour,
+                vérifiez votre sauvegarde. Le code original est sous licence
+                AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
@@ -450,7 +450,7 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta8.md`}
+                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta9.md`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />

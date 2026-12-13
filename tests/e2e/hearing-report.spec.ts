@@ -47,6 +47,30 @@ test("Le retour d’audience alimente le compte rendu client et le renvoi confir
   });
   await expect(create).toBeDisabled();
   await confirm.check();
+  await report.getByLabel("Rappel dans l’application").selectOption("7");
+  await expect(report.getByText("Brouillon enregistré")).toBeVisible();
+  const matter = await created.json();
+  const pending = await context.request.get(
+    "/api/matters/" + matter.id + "/deadlines",
+    {
+      headers: { "x-peritumia-client": "local" },
+    },
+  );
+  expect(await pending.json()).toHaveLength(0);
+  await page.reload();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
+  await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "audience");
+  await page.getByRole("button", { name: "Retour d’audience" }).click();
+  await expect(report.getByLabel("Demandes et échanges")).toHaveValue(
+    "Le solde est contesté.",
+  );
+  await expect(date).toHaveValue("2026-03-20");
+  await expect(report.getByLabel("Rappel dans l’application")).toHaveValue("7");
+  await expect(confirm).not.toBeChecked();
+  await expect(create).toBeDisabled();
+  await confirm.check();
   await create.click();
   await expect(report.getByRole("status")).toContainText(
     "figure dans l’échéancier",

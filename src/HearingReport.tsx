@@ -1,3 +1,4 @@
+import { useInputDraft } from "./inputDrafts";
 import { useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -17,7 +18,7 @@ export default function HearingReport({
   onDraft,
   onClose,
 }: HearingReportProps & { onClose: () => void }) {
-  const [requestId] = useState(() => crypto.randomUUID());
+  const [requestId, setRequestId] = useState(() => crypto.randomUUID());
   const [adjourned, setAdjourned] = useState(false);
   const [day, setDay] = useState("");
   const [nextDate, setNextDate] = useState("");
@@ -26,21 +27,70 @@ export default function HearingReport({
   const [error, setError] = useState("");
   const [draft, setDraft] = useState<Draft>();
   const assignment = useDeadlineAssignment(matter.id);
+  const [notes, setNotes] = useState({
+    court: "",
+    subject: "",
+    attendees: "",
+    discussion: "",
+    outcome: "",
+    actions: "",
+    dates: "",
+  });
+  const autosave = useInputDraft(
+    assignment.loaded && !draft ? "hearing-report" : null,
+    matter.id,
+    {
+      requestId,
+      day,
+      adjourned,
+      nextDate,
+      notes,
+      assigneeId: assignment.assigneeId,
+      reminderDays: assignment.reminderDays,
+    },
+    (saved) => {
+      setRequestId(saved.requestId);
+      setDay(saved.day);
+      setAdjourned(saved.adjourned);
+      setNextDate(saved.nextDate);
+      setNotes(saved.notes);
+      assignment.restore(saved.assigneeId, saved.reminderDays);
+      setConfirmed(false);
+    },
+  );
+  const bind = (name: keyof typeof notes) => ({
+    name,
+    value: notes[name],
+    onChange: (
+      event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+    ) => setNotes({ ...notes, [name]: event.target.value }),
+  });
   const invalidDate = Boolean(nextDate && nextDate <= day);
   const ready =
     !adjourned || (assignment.ready && confirmed && nextDate && !invalidDate);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (busy || !ready || draft) return;
-    const fields = new FormData(event.currentTarget);
+    if (busy || !ready || !autosave.ready || draft) return;
+
     setBusy(true);
     setError("");
     try {
+      if (!(await autosave.flush()))
+        throw new Error(
+          "Enregistrez le brouillon avant de créer le compte rendu.",
+        );
+      const revision = autosave.revision();
+      if (autosave.identity && revision === undefined)
+        throw new Error("La version du brouillon est indisponible. Réessayez.");
       const report = await api<Draft>(
         "/matters/" + matter.id + "/hearing/report",
         {
-          ...Object.fromEntries(fields),
+          ...notes,
+          inputDraft:
+            revision === undefined
+              ? undefined
+              : { ...autosave.identity, revision },
           requestId,
           hearingDate: day,
           adjournment: adjourned
@@ -53,6 +103,7 @@ export default function HearingReport({
             : null,
         },
       );
+      autosave.consumed(revision);
       setDraft(report);
       if (adjourned) window.dispatchEvent(new Event(deadlinesChanged));
       await onSaved();
@@ -96,7 +147,11 @@ export default function HearingReport({
         </div>
       ) : (
         <form className="piece-form delivery-form" onSubmit={submit}>
-          <fieldset className="workflow-fields hearing-report" disabled={busy}>
+          {autosave.status}
+          <fieldset
+            className="workflow-fields hearing-report"
+            disabled={busy || !assignment.loaded || !autosave.ready}
+          >
             <p>
               {matter.title} · {matter.client}
             </p>
@@ -117,25 +172,30 @@ export default function HearingReport({
               </label>
               <label>
                 Juridiction et chambre
-                <input name="court" required maxLength={220} />
+                <input {...bind("court")} required maxLength={220} />
               </label>
               <label>
                 Objet de l’audience
-                <input name="subject" required maxLength={300} />
+                <input {...bind("subject")} required maxLength={300} />
               </label>
               <label>
                 Personnes présentes ou représentées (facultatif)
-                <input name="attendees" maxLength={2000} />
+                <input {...bind("attendees")} maxLength={2000} />
               </label>
             </div>
             <label>
               Demandes et échanges à l’audience
-              <textarea name="discussion" required rows={3} maxLength={10000} />
+              <textarea
+                {...bind("discussion")}
+                required
+                rows={3}
+                maxLength={10000}
+              />
             </label>
             <label>
               Issue de l’audience
               <textarea
-                name="outcome"
+                {...bind("outcome")}
                 required
                 rows={3}
                 maxLength={10000}
@@ -144,7 +204,7 @@ export default function HearingReport({
             </label>
             <label>
               Démarches à effectuer (facultatif)
-              <textarea name="actions" rows={2} maxLength={5000} />
+              <textarea {...bind("actions")} rows={2} maxLength={5000} />
             </label>
             <label className="delivery-check">
               <input
@@ -197,7 +257,7 @@ export default function HearingReport({
               {adjourned
                 ? "Source du renvoi et autres dates (facultatif)"
                 : "Dates annoncées et sources (facultatif)"}
-              <textarea name="dates" rows={2} maxLength={2000} />
+              <textarea {...bind("dates")} rows={2} maxLength={2000} />
             </label>
             <small>
               Les rubriques laissées vides porteront la mention [À COMPLÉTER]

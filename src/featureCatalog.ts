@@ -345,10 +345,10 @@ export const featureCatalog = [
       },
       {
         id: "memoire",
-        preview: "Réutiliser un extrait anonymisé",
+        preview: "Préparer un extrait pour le cabinet",
         title: "Mémoire du cabinet",
         description:
-          "Préparez un extrait anonymisé à partir d’une version enregistrée. Retrouvez la source et réutilisez les extraits accessibles.",
+          "Retirez les éléments identifiants d’un extrait avant de le réutiliser. La fiche conserve un lien vers la version source pour les personnes autorisées.",
       },
       {
         id: "clausier",
@@ -360,10 +360,10 @@ export const featureCatalog = [
       },
       {
         id: "assemblage",
-        preview: "Assembler un contrat de prestation",
-        title: "Assemblage d’un contrat de prestation",
+        preview: "Assembler un contrat avec le clausier",
+        title: "Assemblage des contrats",
         description:
-          "Choisissez les clauses publiées de recette, de facturation et de réversibilité. Saisissez une seule fois les valeurs communes et générez sans IA un contrat Word qui garde la révision de chaque clause.",
+          "Insérez les variantes publiées dans les rubriques d’un modèle de contrat du catalogue ou du cabinet. Saisissez une seule fois les valeurs communes et générez sans IA un contrat Word qui garde la révision de chaque clause.",
       },
     ],
   },
@@ -411,7 +411,7 @@ export const featureCatalog = [
         preview: "Suivre les obligations du jugement",
         title: "Exécution des décisions",
         description:
-          "Suivez chaque obligation du dispositif, les versements reçus, les documents à remettre et les justificatifs. Retrouvez le solde restant pour chaque obligation de payer.",
+          "Suivez chaque obligation du dispositif, les versements reçus, les documents à remettre et les justificatifs. Comparez les montants saisis et les versements reçus. Vérifiez séparément les intérêts et leur imputation.",
       },
       {
         id: "echeancier",
@@ -446,7 +446,7 @@ export const featureCatalog = [
         preview: "Consulter le suivi d’une demande",
         title: "Aide juridictionnelle",
         description:
-          "Suivez la décision, l’attestation de fin de mission, les corrections, la transmission à la CARPA et le paiement. Retrouvez les relances à faire sur l’ensemble de vos dossiers accessibles.",
+          "Suivez la décision, l’attestation de mission, les corrections, la transmission à la CARPA et le paiement. Retrouvez les relances à faire sur l’ensemble de vos dossiers accessibles.",
       },
     ],
   },
@@ -473,7 +473,7 @@ export const featureCatalog = [
         preview: "Contrôler un inventaire de dépôt",
         title: "Préparation d’un dépôt Télérecours",
         description:
-          "Numérotez les copies et vérifiez leurs noms, formats et tailles. Téléchargez l’archive avec son inventaire, puis déposez les fichiers depuis votre compte Télérecours.",
+          "Numérotez les copies et vérifiez leurs noms, formats et tailles. Décompressez l’archive et vérifiez l’inventaire avant de déposer les fichiers depuis votre compte Télérecours.",
       },
     ],
   },

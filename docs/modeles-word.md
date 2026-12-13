@@ -52,18 +52,30 @@ Après publication, ouvrez le modèle, renseignez la fiche et choisissez **Crée
 
 ## Clausier
 
-- Dans un document Word, ouvrir **Clausier**. Un rédacteur peut reprendre une sélection ou adapter l’un des dix exemples de prestation de services, saisir une note d’usage et remplacer les données du dossier par des champs comme `{{Délai}}`. Un administrateur publie la variante depuis **Brouillons**. Les publications et leurs révisions sont propres à chaque espace.
+- Dans un document Word, ouvrez **Clausier**. Un rédacteur peut reprendre une sélection ou adapter l’un des 38 exemples regroupés par type de contrat. Relisez la formulation, précisez ses conditions d’usage et remplacez les données du dossier par des champs comme `{{Délai}}`. Un administrateur publie la variante depuis **Brouillons**. Les publications et leurs révisions sont propres à chaque espace.
 - Dans **Publications**, rechercher une formulation, filtrer par famille, contrat ou partie représentée et compléter les champs avant l’insertion. **Dans ce document** permet de comparer une clause insérée avec sa dernière publication et de choisir son remplacement. Enregistrer le document pour conserver le texte et sa référence dans le DOCX.
 
-### Assembler un contrat de prestation avec le clausier
+### Assembler un contrat avec le clausier
 
-Dans **Modèles juridiques**, ouvrez **Contrat de prestation de services** ou une version dérivée de ce modèle dans votre espace. Choisissez **Assembler avec le clausier**, puis une variante publiée pour chaque rubrique souhaitée parmi **Recette**, **Facturation** et **Réversibilité**. Si le catalogue est vide, vous pouvez publier une première variante depuis le clausier d’un document Word dans votre espace individuel ou en tant qu’administrateur du cabinet.
+Consultez le [guide du clausier](clausier-guide.md) pour comparer les positions de négociation, définir les clauses obligatoires ou incompatibles et préparer les ensembles réutilisables du cabinet.
+
+Dans **Modèles juridiques**, ouvrez un modèle de rédaction de la catégorie **Contrats** et choisissez **Assembler avec le clausier**. Les 13 modèles intégrés et les modèles personnels ou du cabinet proposent les rubriques de la version ouverte. Un modèle Word sans plan reçoit ses clauses sous **Clauses complémentaires**.
+
+Choisissez le dossier puis au moins une variante publiée. Chaque liste regroupe les variantes par famille. L’aperçu indique le texte et la version qui seront ajoutés à la rubrique. Pour un accord de confidentialité, vous pouvez notamment choisir **Périmètre**, **Durée** et **Restitution**. Pour une prestation, les trois emplacements **Recette**, **Facturation** et **Réversibilité** portent la mention « À compléter » dans le Word si vous les laissez vides.
+
+Si le catalogue est vide, publiez une première variante depuis le clausier d’un document Word en espace individuel ou en tant qu’administrateur du cabinet.
 
 Renseignez la fiche et les champs des clauses. Si deux variantes utilisent `{{Contact de projet}}`, la même saisie alimente les deux passages. Un champ portant le libellé exact d’une question de la fiche en reprend directement la réponse.
 
+Pour reprendre une préparation, ouvrez le brouillon depuis **Vue d’ensemble → Reprendre mon travail** ou retrouvez le même modèle et le même dossier dans **Assembler avec le clausier**. Les réponses et les clauses sont enregistrées séparément. La révision choisie reste sélectionnée même si le cabinet publie une nouvelle variante entre-temps. Si une révision est indisponible, choisissez une autre variante ou retirez-la.
+
 **Créer le contrat Word** enregistre le projet dans **Mes documents** et le rattache au dossier choisi, le cas échéant. Chaque passage conserve la révision sélectionnée. Pour examiner une publication ultérieure, ouvrez **Clausier → Dans ce document** dans Euro-Office. Le Word initial reste téléchargeable depuis l’historique. L’assemblage fonctionne sans IA.
 
+Le créateur de modèles conserve également les champs, les rubriques et les réponses d’essai. Après une interruption, sélectionnez de nouveau le DOCX ou DOTX en cours d’import. Peritumia vérifie son empreinte avant publication.
+
 ## Édition et historique
+
+Quand vous modifiez un document déjà enregistré, Peritumia enregistre le titre et le contenu après cinq secondes de pause et la synchronisation avec Euro-Office. Vérifiez la mention **Document enregistré** avant de quitter la page. Pour un document partagé, les personnes autorisées voient la version enregistrée. Un changement de dossier ou le premier enregistrement d’un document temporaire nécessite votre intervention.
 
 Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 

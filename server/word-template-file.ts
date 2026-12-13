@@ -59,11 +59,18 @@ function parseXml(bytes: Buffer) {
 }
 
 // Iterate in document order without relying on the call stack for uploaded XML.
-function* elements(root: Element): Generator<Element> {
+function* elements(
+  root: Element,
+  skipContents?: (el: Element) => boolean,
+): Generator<Element> {
   let current: Node | null = root;
   while (current) {
     if (current.nodeType === 1) yield current as Element;
-    if (current.firstChild) current = current.firstChild;
+    if (
+      current.firstChild &&
+      !(current.nodeType === 1 && skipContents?.(current as Element))
+    )
+      current = current.firstChild;
     else {
       while (current !== root && !current.nextSibling)
         current = current.parentNode!;
@@ -164,7 +171,11 @@ function validatePart(doc: Document, filename: string) {
   for (const remainder of fieldStack) checkInstruction(remainder.join(""));
 }
 
-async function openPackage(buffer: Buffer, forDeposit = false) {
+async function openPackage(
+  buffer: Buffer,
+  forDeposit = false,
+  inspect?: (root: Element) => void,
+) {
   const maxInputMiB = forDeposit ? 20 : 10;
   if (!buffer.length || buffer.length > maxInputMiB * MiB)
     throw new PublicError(
@@ -207,6 +218,7 @@ async function openPackage(buffer: Buffer, forDeposit = false) {
     const doc = parseXml(bytes);
     validatePart(doc, entry.name);
     const root = doc.documentElement;
+    inspect?.(root);
     if (entry.name === "[Content_Types].xml") manifest = doc;
     if (entry.name === "_rels/.rels") {
       for (const item of Array.from(
@@ -252,6 +264,72 @@ async function openPackage(buffer: Buffer, forDeposit = false) {
 export async function validateDepositedWord(buffer: Buffer) {
   const { mainType } = await openPackage(buffer, true);
   if (mainType.getAttribute("ContentType") !== docType) throw unsupported();
+}
+
+// Inspect the saved package, including headers, footers, footnotes and
+// detached comments. Neither deleted text nor comment bodies leave the parser.
+export async function inspectTransmissionWord(buffer: Buffer) {
+  const found = {
+    comments: false,
+    changes: false,
+    hidden: false,
+    placeholders: false,
+    text: "",
+  };
+  const text: string[] = [];
+  let length = 0;
+  const { mainType } = await openPackage(buffer, true, (root) => {
+    const story = ["document", "hdr", "ftr", "footnotes", "endnotes"].some(
+      (kind) => isWord(root, kind),
+    );
+    for (const el of elements(
+      root,
+      (item) =>
+        isWord(item, "moveFrom") ||
+        isWord(item, "del") ||
+        isWord(item, "comment"),
+    )) {
+      if (el.namespaceURI !== word && el.namespaceURI !== strictWord) continue;
+      const name = el.localName;
+      if (
+        /^(comment|commentReference|commentRangeStart|commentRangeEnd)$/.test(
+          name,
+        )
+      )
+        found.comments = true;
+      if (!story) continue;
+      if (
+        /^(ins|del|delText|moveFrom|moveTo|move(?:From|To)Range(?:Start|End)|[a-z]+PrChange|tblGridChange|cellIns|cellDel|cellMerge|numberingChange)$/.test(
+          name,
+        )
+      )
+        found.changes = true;
+      const enabled = !/^(?:off|false|0)$/i.test(
+        el.getAttributeNS(el.namespaceURI, "val") ?? "",
+      );
+      if (enabled && (name === "vanish" || name === "webHidden"))
+        found.hidden = true;
+      if (enabled && name === "showingPlcHdr") found.placeholders = true;
+      if (name === "instrText" || name === "fldSimple") {
+        const code =
+          name === "instrText"
+            ? el.textContent
+            : el.getAttributeNS(el.namespaceURI, "instr");
+        if (/\b(?:MERGEFIELD|FILLIN|FORMTEXT)\b/i.test(code ?? ""))
+          found.placeholders = true;
+      }
+      if (name === "p" || name === "br" || name === "tab" || name === "t") {
+        const value =
+          name === "t" ? (el.textContent ?? "") : name === "tab" ? " " : "\n";
+        length += value.length;
+        if (length > 2_000_000) throw tooLarge();
+        text.push(value);
+      }
+    }
+  });
+  if (mainType.getAttribute("ContentType") !== docType) throw unsupported();
+  found.text = text.join("").trim();
+  return found;
 }
 
 type Package = Awaited<ReturnType<typeof openPackage>>;

@@ -1,12 +1,14 @@
-import { useState } from "react";
-import { clauseExamples } from "../shared/clause-examples";
+import { clauseExampleGroups, clauseExamples } from "../shared/clause-examples";
 import {
   validClauseFields,
+  negotiationPositions,
+  positionLabels,
+  type NegotiationPosition,
   type Clause,
   type ClauseText,
 } from "../shared/clauses";
 
-const empty: ClauseText = {
+export const emptyClause: ClauseText = {
   title: "",
   family: "",
   contract: "",
@@ -24,19 +26,22 @@ const labels = {
 export default function ClauseForm({
   source,
   selection,
+  form,
+  example,
+  onChange,
   onSave,
   onCancel,
 }: {
   source?: Clause;
   selection?: string;
+  form: ClauseText;
+  example: string;
+  onChange: (form: ClauseText, example: string) => void;
   onSave: (content: ClauseText) => void;
   onCancel: () => void;
 }) {
-  const [form, setForm] = useState<ClauseText>(
-    source ?? { ...empty, body: selection ?? "" },
-  );
-  const [example, setExample] = useState("");
   const valid = validClauseFields(form.body);
+  const setForm = (next: ClauseText) => onChange(next, example);
   return (
     <form
       className="piece-form"
@@ -52,18 +57,23 @@ export default function ClauseForm({
           <select
             value={example}
             onChange={(e) => {
-              setExample(e.target.value);
-              setForm(
-                clauseExamples.find((c) => c.title === e.target.value) ?? empty,
+              onChange(
+                clauseExamples.find((c) => c.title === e.target.value) ??
+                  emptyClause,
+                e.target.value,
               );
             }}
           >
             <option value="">Clause vierge</option>
-            <optgroup label="Exemples à adapter">
-              {clauseExamples.map((c) => (
-                <option key={c.title}>{c.title}</option>
-              ))}
-            </optgroup>
+            {clauseExampleGroups.map(({ contract, examples }) => (
+              <optgroup key={contract} label={contract}>
+                {examples.map((c) => (
+                  <option key={c.title} value={c.title}>
+                    {c.title}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
           </select>
         </label>
       )}
@@ -80,6 +90,26 @@ export default function ClauseForm({
           </label>
         ))}
       </div>
+      <label>
+        Position de négociation
+        <select
+          value={form.position ?? ""}
+          onChange={(e) =>
+            setForm({
+              ...form,
+              position: (e.target.value || undefined) as
+                NegotiationPosition | undefined,
+            })
+          }
+        >
+          <option value="">Non renseignée</option>
+          {negotiationPositions.map((p) => (
+            <option key={p} value={p}>
+              {positionLabels[p]}
+            </option>
+          ))}
+        </select>
+      </label>
       <label>
         Quand l’utiliser
         <textarea

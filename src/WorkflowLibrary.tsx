@@ -1,4 +1,9 @@
 import TeamTemplateEditor from "./TeamTemplateEditor";
+import {
+  useDraftNavigation,
+  useInputDraft,
+  useResumeInput,
+} from "./inputDrafts";
 import CompanyUse from "./CompanyUse";
 import { api } from "./api";
 import ContractAssemblyForm from "./ContractAssemblyForm";
@@ -49,6 +54,57 @@ export default function WorkflowLibrary(props: Props) {
   const [category, setCategory] = useState("Tous");
   const [selected, setSelected] = useState<WorkflowTemplate>();
   const [editing, setEditing] = useState<"create" | "manage" | null>(null);
+  const [resume, setResume] = useState<{
+    matterId: string;
+    panel: "workflow" | "assembly" | "clause-guide";
+    revision: number;
+  }>();
+  const [resumeError, setResumeError] = useState("");
+  const { request } = useDraftNavigation();
+  useResumeInput(request?.matterId ?? props.defaultMatterId, (key) => {
+    if (!request || props.disabled) return;
+    const [panel, id] = key.split(":");
+    if (panel === "template-editor" && (id === "create" || id === "manage")) {
+      setSelected(undefined);
+      setResume(undefined);
+      setResumeError(
+        props.manageTemplates
+          ? ""
+          : "Vos droits actuels ne permettent plus de modifier les modèles de cet espace.",
+      );
+      if (props.manageTemplates) setEditing(id);
+      return true;
+    }
+    if (
+      panel !== "workflow" &&
+      panel !== "assembly" &&
+      panel !== "clause-guide"
+    )
+      return;
+    const template = [...workflowTemplates, ...props.custom].find(
+      (t) => t.id === id,
+    );
+    setEditing(null);
+    if (
+      !template ||
+      (panel !== "workflow" && !supportsAssembly(template)) ||
+      (panel === "clause-guide" && !props.manageTemplates)
+    ) {
+      setSelected(undefined);
+      setResumeError(
+        "Cette version du modèle ou son guide n’est plus disponible avec vos droits actuels.",
+      );
+      return true;
+    }
+    setResumeError("");
+    setResume({
+      matterId: request.matterId,
+      panel,
+      revision: request.revision,
+    });
+    setSelected(template);
+    return true;
+  });
   const families = new Map<string, TeamTemplate>();
   for (const t of props.custom)
     if ((families.get(t.family)?.revision ?? 0) < t.revision)
@@ -72,6 +128,7 @@ export default function WorkflowLibrary(props: Props) {
   );
   return (
     <div className="standard-content workflow-library">
+      {resumeError && <p role="alert">{resumeError}</p>}
       <div className="page-heading">
         <div>
           <h1>Modèles juridiques</h1>
@@ -145,7 +202,11 @@ export default function WorkflowLibrary(props: Props) {
             className="workflow-item"
             key={t.id}
             disabled={props.disabled}
-            onClick={() => setSelected(t)}
+            onClick={() => {
+              setResume(undefined);
+              setResumeError("");
+              setSelected(t);
+            }}
           >
             <div className="workflow-copy">
               <span className="eyebrow">
@@ -187,8 +248,10 @@ export default function WorkflowLibrary(props: Props) {
       )}
       {selected && (
         <Preparation
-          key={selected.id}
+          key={JSON.stringify([selected.id, resume])}
           {...props}
+          defaultMatterId={resume?.matterId ?? props.defaultMatterId}
+          initialPanel={resume?.panel}
           template={selected}
           onClose={() => setSelected(undefined)}
         />
@@ -199,15 +262,22 @@ export default function WorkflowLibrary(props: Props) {
 function Preparation({
   template,
   onClose,
+  initialPanel,
   ...props
-}: Props & { template: WorkflowTemplate; onClose: () => void }) {
+}: Props & {
+  template: WorkflowTemplate;
+  onClose: () => void;
+  initialPanel?: "workflow" | "assembly" | "clause-guide";
+}) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [matterId, setMatterId] = useState(props.defaultMatterId);
   const [documentIds, setDocumentIds] = useState<string[]>([]);
   const [temporaryPieces, setTemporaryPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(true);
-  const [assembly, setAssembly] = useState(false);
+  const [assembly, setAssembly] = useState(
+    initialPanel === "assembly" || initialPanel === "clause-guide",
+  );
   const [working, setWorking] = useState("");
   const [error, setError] = useState("");
   const [collectedFor, setCollectedFor] = useState("");
@@ -215,6 +285,19 @@ function Preparation({
     (p) => !matterId || p.matterId === matterId,
   );
   const comparison = template.id === "comparaison-contrats";
+  const preparation = useInputDraft(
+    temporary ? null : "workflow:" + template.id,
+    matterId,
+    { answers, documentIds, guided },
+    (saved) => {
+      setAnswers(saved.answers);
+      setGuided(saved.guided);
+      const available = saved.documentIds.map((id) =>
+        candidates.some((p) => p.id === id) ? id : "",
+      );
+      setDocumentIds(comparison ? available : available.filter(Boolean));
+    },
+  );
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError("");
@@ -250,6 +333,7 @@ function Preparation({
       setWorking("Création de la trame…");
       try {
         await props.onOutline(value);
+        void preparation.clear();
         onClose();
       } catch (e) {
         setError((e as Error).message);
@@ -292,7 +376,10 @@ function Preparation({
             value={matterId}
             onChange={(e) => {
               setMatterId(e.target.value);
+              setAnswers({});
               setDocumentIds([]);
+              setGuided(true);
+              setCollectedFor("");
             }}
             disabled={!!working}
           >
@@ -304,6 +391,7 @@ function Preparation({
             ))}
           </select>
         </label>
+        {preparation.status}
         {matterId && template.fields.length > 0 && (
           <CompanyUse
             key={matterId}
@@ -368,7 +456,9 @@ function Preparation({
   if (assembly)
     return (
       <ContractAssemblyForm
+        key={JSON.stringify([template.id, matterId])}
         template={template}
+        initialGuide={initialPanel === "clause-guide"}
         answers={answers}
         matterId={matterId}
         renderFields={renderFields}
@@ -380,6 +470,7 @@ function Preparation({
           setWorking("Création du contrat Word…");
           try {
             await props.onAssemble(request);
+            void preparation.clear();
             onClose();
           } finally {
             setWorking("");
@@ -478,6 +569,7 @@ function Preparation({
                 aria-describedby="workflow-storage-help"
                 onChange={(e) => {
                   setTemporary(e.target.checked);
+                  if (temporary) setAnswers({});
                   setDocumentIds((old) =>
                     comparison
                       ? old.map((id) =>

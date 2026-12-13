@@ -1,3 +1,4 @@
+import { useInputDraft } from "./inputDrafts";
 import { useEffect, useState } from "react";
 import {
   isDepositPolicyUrl,
@@ -50,6 +51,12 @@ export default function DepositNoticeSettings({
     return () => request.abort();
   }, [path, workspaceName, reload]);
 
+  const autosave = useInputDraft(
+    settings && draft ? "deposit-notice-" + settings.revision : null,
+    "",
+    { draft },
+    (saved) => setDraft(saved.draft),
+  );
   function edit(field: keyof DepositPrivacyNotice, value: string) {
     if (!draft) return;
     setMessage("");
@@ -77,6 +84,7 @@ export default function DepositNoticeSettings({
         { expected: settings.revision, notice },
         "PUT",
       );
+      await autosave.clear();
       setSettings(saved);
       setDraft(saved.notice ?? emptyNotice(workspaceName));
       setMessage(
@@ -121,6 +129,7 @@ export default function DepositNoticeSettings({
             void save(draft);
           }}
         >
+          {autosave.status}
           <fieldset disabled={busy}>
             <label>
               Nom du cabinet

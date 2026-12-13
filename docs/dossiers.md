@@ -18,6 +18,8 @@ Dans un dossier, **Premier rendez-vous → Comparer les options** permet de sais
 
 ### Retrouver un dossier et reprendre le travail
 
+Depuis l’accueil, les administrateurs peuvent ouvrir le [pilotage du cabinet](pilotage.md) pour retrouver les actions attribuées, les dossiers sans activité et les dépassements de budget.
+
 Depuis l’accueil, ouvrez un dossier récent ou choisissez **Mes dossiers**. La recherche combine plusieurs mots du titre, du client, de la référence, de la matière, du tribunal ou du numéro de RG. Pour retrouver un dossier archivé, choisissez **Clos**.
 
 À l’ouverture, la **Vue d’ensemble** réunit les échéances, les justificatifs attendus, les pièces et les travaux récents. Sélectionnez une ligne pour l’ouvrir ou un titre pour consulter la rubrique complète. Sur téléphone, **Aperçu** ramène à cette vue.
@@ -26,7 +28,21 @@ Pour préparer une demande, saisissez votre question dans le dossier. Toutes les
 
 Sur grand écran, le bouton à gauche du fil d’Ariane réduit ou déploie le menu. Lorsqu’une échéance approche, cliquez sur la cloche puis sur le rappel pour ouvrir l’échéance dans son dossier.
 
-**Rubriques** donne accès à tous les outils. Saisissez par exemple « veille » pour retrouver les références juridiques. Lorsqu’il reste un seul résultat, appuyez sur Entrée. La roue dentée ouvre **Gestion du dossier** pour les coordonnées, la confidentialité, les procédures et la clôture. Les saisies locales dans les rubriques restent disponibles pendant la navigation dans le même dossier. Enregistrez avant de le quitter ou de recharger la page.
+**Rubriques** donne accès à tous les outils. Saisissez par exemple « veille » pour retrouver les références juridiques. Lorsqu’il reste un seul résultat, appuyez sur Entrée. La roue dentée ouvre **Gestion du dossier** pour les coordonnées, la confidentialité, les procédures et la clôture.
+
+### Reprendre une saisie
+
+Sur **Vue d’ensemble**, la rubrique **Reprendre mon travail** présente vos trois dernières saisies, en donnant la priorité aux conflits et aux échecs de sauvegarde. Sélectionnez **Tous les brouillons** pour rechercher par type ou par dossier. Le filtre des brouillons anciens retient ceux qui ont au moins 14 jours ainsi que les saisies historiques sans date connue.
+
+Cliquez sur une ligne pour retrouver le formulaire. **Aperçu** permet de consulter et copier le texte. Si le formulaire exige une source temporaire, une pièce retirée ou une ancienne version indisponible, récupérez le texte dans l’aperçu puis rouvrez la bonne source. Pour une nouvelle demande à l’assistant reprise hors de sa session, vérifiez le contexte et sélectionnez à nouveau les pièces utiles. Les saisies d’une session temporaire restent exclues.
+
+Peritumia enregistre vos saisies en brouillons privés, même quand les champs obligatoires restent incomplets. **Brouillon enregistré** confirme la sauvegarde sur votre installation. Rouvrez le même formulaire dans le même espace et le même dossier pour le retrouver. **Effacer le brouillon** rétablit les valeurs de départ après confirmation.
+
+Une échéance, une publication, une transmission ou une création de document demande toujours votre validation. Si vous reprenez un retour d’audience, vérifiez le responsable et le rappel, puis confirmez à nouveau la date de renvoi.
+
+Dans Word, Peritumia enregistre le titre et le contenu du document existant après cinq secondes de pause et la synchronisation avec Euro-Office. La version suit les droits d’accès du document. Attendez la mention **Document enregistré** avant de fermer l’onglet. Pour conserver un document temporaire ou changer son dossier, utilisez les commandes de l’éditeur.
+
+En cas d’erreur, gardez le formulaire ouvert et choisissez **Réessayer**. Si un autre onglet a enregistré une version différente, copiez les passages que vous souhaitez conserver avant de choisir **Recharger la version enregistrée**. Les fichiers locaux doivent être sélectionnés de nouveau après rechargement.
 
 ### Traiter les actions du jour
 
@@ -122,7 +138,9 @@ Dans le dossier, **Aide juridictionnelle → Ajouter une mission** conserve la r
 
 ### Suivre les contrats signés
 
-Dans le dossier, sous **Rubriques → Contrats signés**, joignez le PDF signé, indiquez la page et le texte de la clause, la date limite de préavis, la date de reconduction et le responsable. Depuis la liste des dossiers, **Contrats signés** rassemble les décisions et les notifications à traiter. Une fois la notification envoyée, renseignez sa date et joignez le justificatif PDF. Le dossier conserve la clause, les dates et les octets du justificatif associés à cette notification.
+Pour préparer le texte avant signature, utilisez le [guide du clausier](clausier-guide.md). Après signature, consultez le [suivi des obligations, avenants et justificatifs](suivi-contrats.md). Le suivi des obligations est possible même sans clause de reconduction.
+
+Dans le dossier, sous **Rubriques → Contrats signés**, joignez le PDF signé et indiquez le responsable. Pour suivre une reconduction, précisez la page et le texte de la clause, la date limite de préavis et la date de reconduction. Depuis la liste des dossiers, **Contrats signés** rassemble les décisions et les notifications à traiter. Une fois la notification envoyée, renseignez sa date et joignez le justificatif PDF.
 
 ## Remise et clôture
 

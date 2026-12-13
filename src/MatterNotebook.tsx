@@ -5,6 +5,7 @@ import {
   plain,
 } from "../shared/litigation-analysis";
 import { CaseExport } from "./CaseExport";
+import { useResumeInput } from "./inputDrafts";
 import { api } from "./api";
 import type { Piece, Draft } from "./types";
 import {
@@ -51,6 +52,22 @@ export default function MatterNotebook({
   const [scan, setScan] = useState(false);
   const [scope, setScope] = useState("");
   const [limit, setLimit] = useState(8);
+  useResumeInput(matterId, (key) => {
+    if (loading || readOnly || !key.startsWith("note:")) return;
+    const [, kind, id, revision] = key.split(":");
+    const original = notes.find(
+      (n) => n.id === id && String(n.revision) === revision,
+    );
+    if ((id && !original) || (kind !== "check" && kind !== "fact")) return;
+    setTab(kind === "check" ? "checks" : "timeline");
+    onEdit({
+      matterId,
+      original,
+      content: original ?? newMatterNote(kind),
+      resumeKey: key,
+    });
+    return true;
+  });
   const proposals = useMemo(
     () =>
       scan

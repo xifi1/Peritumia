@@ -1,0 +1,236 @@
+.practice {
+  font-variant-numeric: tabular-nums;
+}
+.practice p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+.practice p.practice-note {
+  margin-top: 12px;
+  font-size: 12px;
+}
+.practice [role="alert"],
+.practice .late {
+  color: #983b2d;
+}
+.practice-nav {
+  gap: 0 clamp(12px, 2cqi, 26px);
+}
+.practice-nav button span {
+  color: var(--muted);
+  margin-left: 2px;
+  font-size: 12px;
+}
+.practice-tools label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ink);
+  min-height: 36px;
+}
+.practice-tools input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.practice-tools label select {
+  width: auto;
+}
+.practice-tools select {
+  max-width: 100%;
+  font-size: 13px;
+  min-height: 36px;
+  padding-block: 6px;
+}
+.practice-person,
+.practice-label {
+  display: none;
+}
+.practice-split {
+  display: grid;
+  grid-template-columns: minmax(0, 24%) minmax(0, 1fr);
+  gap: var(--desk-gap);
+  align-items: start;
+}
+.practice aside,
+.practice .practice-empty {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.practice .practice-empty {
+  padding: 28px 16px;
+  text-align: center;
+}
+.practice aside h2 {
+  padding: 9px 16px;
+  font:
+    500 12px/1.4 "DM Sans",
+    sans-serif;
+  color: var(--muted);
+  background: var(--surface);
+}
+.practice aside button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px 12px;
+  font-size: 13px;
+  min-height: 44px;
+  width: 100%;
+  padding: 12px 16px;
+  text-align: left;
+  align-items: center;
+  overflow-wrap: anywhere;
+  border-top: 1px solid var(--line);
+}
+.practice aside b {
+  font-weight: 500;
+}
+.practice aside i {
+  grid-column: 1/-1;
+  background: var(--soft);
+  height: 3px;
+}
+.practice aside i span {
+  display: block;
+  height: 100%;
+  background: var(--muted);
+}
+.practice aside button:hover {
+  background: var(--surface);
+}
+.practice aside button:focus-visible {
+  outline-offset: -2px;
+}
+.practice aside button[aria-pressed="true"] {
+  background: var(--soft);
+  font-weight: 500;
+}
+.practice aside button[aria-pressed="true"] i {
+  background: var(--line);
+}
+.practice aside button[aria-pressed="true"] i span {
+  background: var(--ink);
+}
+.practice-table .directory-name svg {
+  flex-shrink: 0;
+}
+@container directory (width > 760px) {
+  .practice-table th:nth-child(2) {
+    width: 23%;
+  }
+  .practice-table th:last-child {
+    width: 190px;
+  }
+  .practice-table td:last-child {
+    text-align: right;
+  }
+  .practice-budget :is(th, td):not(:first-child) {
+    width: 14%;
+    text-align: right;
+  }
+  .practice-budget :is(th, td):last-child {
+    width: 22%;
+  }
+}
+@container directory (max-width: 900px) {
+  .practice-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .practice-nav button[aria-current] {
+    background: var(--soft);
+  }
+  .practice-tools .practice-person {
+    display: block;
+    max-width: 36%;
+  }
+  .practice-split {
+    display: block;
+  }
+  .practice aside {
+    display: none;
+  }
+}
+@container directory (max-width: 760px) {
+  .practice-line {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .practice-label {
+    display: inline;
+  }
+  .practice-table td:last-child {
+    text-align: right;
+  }
+  .practice-budget .practice-line td:not(:first-child) {
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .practice-budget .practice-line td:last-child:empty {
+    display: none;
+  }
+  .practice-budget .practice-line td:last-child {
+    font-weight: 500;
+    text-align: left;
+  }
+}
+@container directory (max-width: 620px) {
+  .practice-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 6px;
+  }
+  .practice-nav button {
+    padding-inline: 1px;
+  }
+  .practice .directory-heading {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .practice .directory-heading button {
+    min-width: 42px;
+  }
+  .practice .directory-heading button span {
+    display: none;
+  }
+  .practice .practice-tools .search-input {
+    order: 0;
+  }
+  .practice-tools label,
+  .practice-tools select {
+    min-height: 42px;
+  }
+  .practice-tools select {
+    font-size: 16px;
+    max-width: 100%;
+  }
+  .practice-tools label {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .practice-tools input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+}
+@container directory (max-width: 465px) {
+  .practice-tools .practice-person {
+    width: 100%;
+  }
+  .practice-line {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice-table td:last-child {
+    text-align: left;
+  }
+  .practice-table:not(.practice-budget) td:not(:first-child) {
+    padding-left: 28px;
+  }
+}

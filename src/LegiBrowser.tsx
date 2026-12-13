@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { api } from "./api";
 import { Busy, Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
 import {
   legiCitation,
   legiReference,
@@ -18,6 +19,9 @@ export default function LegiBrowser({
   onOpenVersion,
   onCreate,
   onInsert,
+  editorDocumentId,
+  matterId = "",
+  temporary = false,
   readOnly = false,
   selectedIds = [],
 }: {
@@ -25,6 +29,9 @@ export default function LegiBrowser({
   onOpenVersion?: (draftId: string, versionId: string) => void;
   onCreate?: (a: LegiArticle) => void;
   onInsert?: (a: LegiArticle) => Promise<void>;
+  editorDocumentId?: string;
+  matterId?: string;
+  temporary?: boolean;
   readOnly?: boolean;
   selectedIds?: string[];
 }) {
@@ -48,7 +55,34 @@ export default function LegiBrowser({
   const requestId = useRef(0),
     detailId = useRef(0),
     catalogId = useRef(0);
-  const lastSearch = useRef<Record<string, unknown>>({});
+  const lastSearch = useRef<Record<string, unknown> | undefined>({});
+  const draft = useInputDraft(
+    temporary
+      ? null
+      : onInsert
+        ? editorDocumentId
+          ? "search:legi:editor:" + editorDocumentId
+          : "search:legi:editor"
+        : "search:legi",
+    matterId,
+    { query, textQuery, selectedText, nature, state, at },
+    (saved) => {
+      setQuery(saved.query);
+      setTextQuery(saved.textQuery);
+      setSelectedText(saved.selectedText);
+      setNature(saved.nature);
+      setState(saved.state);
+      setAt(saved.at);
+      // Restoring criteria is not a request to run the article search.
+      lastSearch.current = undefined;
+      requestId.current++;
+      setBusy(false);
+      setResults(undefined);
+      if (status?.ready) setError("");
+      if (texts && textQuery !== saved.textQuery)
+        void catalog(saved.textQuery, 0);
+    },
+  );
   useEffect(() => {
     let active = true;
     const refresh = () =>
@@ -70,12 +104,12 @@ export default function LegiBrowser({
     };
   }, []);
   useEffect(() => {
-    if (status?.ready) {
+    if (status?.ready && draft.ready) {
       void catalog(textQuery, 0);
-      void search(0, lastSearch.current);
+      if (lastSearch.current) void search(0, lastSearch.current);
       if (article) void open(article.id);
     }
-  }, [status?.ready, status?.indexedAt]);
+  }, [status?.ready, status?.indexedAt, draft.ready]);
   async function catalog(q: string, offset: number) {
     const id = ++catalogId.current;
     try {
@@ -163,9 +197,18 @@ export default function LegiBrowser({
           </p>
         </div>
       )}
-      {status?.ready && (
+      {status?.ready && !draft.ready && (
+        <Busy text="Lecture des critères de recherche…" />
+      )}
+      {status?.ready && draft.ready && (
         <>
-          {onOpenVersion && <LegiWatch indexedAt={status.indexedAt} readOnly={readOnly} onOpen={onOpenVersion} />}
+          {onOpenVersion && (
+            <LegiWatch
+              indexedAt={status.indexedAt}
+              readOnly={readOnly}
+              onOpen={onOpenVersion}
+            />
+          )}
           <div className="legi-layout">
             <button
               type="button"
@@ -310,6 +353,7 @@ export default function LegiBrowser({
                 <button className="primary" disabled={busy}>
                   Rechercher dans LEGI
                 </button>
+                {draft.status}
               </form>
               {busy ? (
                 <Busy text="Recherche dans le corpus local…" />
@@ -401,7 +445,9 @@ export default function LegiBrowser({
                     <p className="legi-body">{article.nota}</p>
                   </>
                 )}
-                <p className="legi-warning">{legiWarning(article.exportDate)}</p>
+                <p className="legi-warning">
+                  {legiWarning(article.exportDate)}
+                </p>
                 <a href={article.url} target="_blank" rel="noopener noreferrer">
                   Consulter cette version sur Légifrance ↗
                 </a>

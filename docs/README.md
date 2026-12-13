@@ -1,10 +1,10 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 8](beta8.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 9](beta9.md)
 
 ## Pour commencer
 
-La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs), utilisez sa documentation. Les guides de cette branche décrivent la **bêta 8**. Pour une installation de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), consultez les guides de cette version. Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+Cette documentation décrit la **bêta 9**. Pour une installation antérieure, retrouvez les guides de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
 1. [Installez Peritumia avec Docker](installation.md) sur votre ordinateur ou suivez le [guide du serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
@@ -14,11 +14,12 @@ La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) util
 
 | Je souhaite… | Guides |
 | --- | --- |
+| Reprendre mon travail | [Brouillons privés](dossiers.md#reprendre-une-saisie) · [Pilotage du cabinet](pilotage.md) |
 | Organiser les pièces | [Dossiers et échéances](dossiers.md) · [Courriels et e-Barreau](dossiers.md#classer-un-courriel-ou-un-échange-e-barreau-et-contrôler-les-références-dun-acte) · [Passation](essai-passation.md) |
 | Préparer une réponse | [Analyse des pièces](analyse-dossier.md) · [Conclusions et preuves](contentieux-beta3.md) · [Plaidoirie](dossiers.md#préparer-un-dossier-de-plaidoirie) |
-| Rédiger dans Word | [Modèles et papier à en-tête](modeles-word.md) · [Clausier](modeles-word.md#clausier) · [Révision et suivi du temps](atelier-beta3.md) |
-| Négocier un contrat | [Revue et contrôle avant signature](revue-beta3.md) · [Suivi des contrats signés](dossiers.md#suivre-les-contrats-signés) |
-| Échanger avec le client | [Espace client](espace-client.md) · [Pièces manquantes et relances](dossiers.md#suivre-les-pièces-attendues-et-informer-le-client) · [Remise et clôture](dossiers.md#remise-et-clôture) |
+| Rédiger dans Word | [Modèles et papier à en-tête](modeles-word.md) · [Clausier et positions de négociation](clausier-guide.md) · [Révision et suivi du temps](atelier-beta3.md) |
+| Négocier un contrat | [Revue et contrôle avant signature](revue-beta3.md) · [Obligations, avenants et justificatifs](suivi-contrats.md) |
+| Échanger avec le client | [Espace client](espace-client.md) · [Pièces manquantes et relances](dossiers.md#suivre-les-pièces-attendues-et-informer-le-client) · [Revue avant transmission](revue-transmission.md) · [Remise et clôture](dossiers.md#remise-et-clôture) |
 
 ## Consulter les sources
 
@@ -28,7 +29,7 @@ La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) util
 
 ## Administrer une installation
 
-- [Passage à la bêta 8](beta8.md) · [Contrôle des images Docker](security/images.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
+- [Passage à la bêta 9](beta9.md) · [Contrôle des images Docker](security/images.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
 - [Contrôles du cabinet](security/cabinet.md) · [Vérification des pièces](security/pieces.md) · [Sauvegardes et isolation](security/exploitation.md)
 
 - [Installation locale](installation.md) · [Serveur HTTPS et invitations](serveur-cabinet.md) · [Migration d’un cabinet](serveur-cabinet.md#migrer-un-cabinet-depuis-la-bêta-5)
@@ -42,8 +43,8 @@ La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) util
 - [Guide de contribution](../CONTRIBUTING.md) · [Environnement Node.js, tests et site public](developpement.md) · [Feuille de route](../ROADMAP.md)
 - [Scénarios de qualification métier](qualification-metier.md) · [Résultats des essais](qualification-validation.md) · [Validation de l’installation antérieure](installation-validation.md) · [Tester le stockage chiffré](installation.md#reproduire-la-validation-dinstallation)
 - [Conception du site](design/landing.md) · [Audit de la navigation dans les dossiers](audit-ux-dossiers.md)
-- [Licence et diffusion](legal/licensing.md) · [Pages légales](legal/publication.md) · [Revue avant publication](legal/open-source-review.md)
+- [Licence et diffusion](legal/licensing.md) · [Pages légales](legal/publication.md) · [Revue avant publication](legal/open-source-review.md) · [Références des exemples interactifs](legal/revue-exemples.md)
 
 ## Versions
 
-[Bêta 8](beta8.md) · [Bêta 7](beta7.md) · [Bêta 6](beta6.md) · [Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)
+[Bêta 9](beta9.md) · [Bêta 8](beta8.md) · [Bêta 7](beta7.md) · [Bêta 6](beta6.md) · [Bêta 5](beta5.md) · [Bêta 4](beta4.md) · [Bêta 3](beta3.md) · [Pilote](notes-pilote.md) · [Toutes les versions sur GitHub](https://github.com/xifi1/Peritumia/releases)

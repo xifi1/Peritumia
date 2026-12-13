@@ -121,7 +121,7 @@ const brumes: DemoMatter = {
     {
       title: "Projet de demande de production du bon de livraison",
       date: "2026-12-12",
-      body: "Tribunal de commerce de Nantes · RG 26/05847\nPour l’Atelier des Brumes SARL, défenderesse\nContre Mobilier Solance SAS, demanderesse\n\nSur la production d’une pièce détenue par un tiers\n\nMobilier Solance allègue une livraison sans réserve le 16 novembre (pièce n° 5). Le recto remis par le restaurant porte la date du 20 novembre et décrit deux éclats sur les plateaux (pièce n° 3). Cette copie ne permet pas de savoir si le conducteur a eu connaissance des réserves lors de la remise.\n\nTransports Lysandre confirme détenir l’exemplaire du chauffeur, dont le verso comporte ses observations (pièce n° 8). Seul ce bon est sollicité. Sa communication permettra de confronter les mentions des deux exemplaires et de discuter la date et les conditions de la remise.\n\nPar ces motifs\n\nVu les articles 11, 138 et 139 du code de procédure civile, il est demandé au tribunal, avant dire droit, de\n\n• Ordonner à Transports Lysandre, sauf empêchement légitime, de communiquer aux conseils des deux parties une copie lisible et intégrale, recto verso, du bon MS-417 relatif à la livraison Angers – Nantes du 16 au 20 novembre 2026, avec ses annotations et signatures, dans les quinze jours de la notification de la décision.\n\n• Réserver aux parties la faculté de présenter leurs observations après cette communication et réserver les dépens.",
+      body: "Tribunal de commerce de Nantes · RG 26/05847\nPour l’Atelier des Brumes SARL, défenderesse\nContre Mobilier Solance SAS, demanderesse\n\nSur la production d’une pièce détenue par un tiers\n\nDans ses conclusions du 8 décembre 2026, Mobilier Solance allègue une livraison sans réserve le 16 novembre. Le recto remis par le restaurant porte la date du 20 novembre et décrit deux éclats sur les plateaux (pièce n° 3). Cette copie ne permet pas de savoir si le conducteur a eu connaissance des réserves lors de la remise.\n\nTransports Lysandre confirme détenir l’exemplaire du chauffeur, dont le verso comporte ses observations (pièce n° 8). Seul ce bon est sollicité. Sa communication permettra de confronter les mentions des deux exemplaires et de discuter la date et les conditions de la remise.\n\nPar ces motifs\n\nVu les articles 11, 138 et 139 du code de procédure civile, il est demandé au tribunal, avant dire droit, de\n\n• Ordonner à Transports Lysandre, sauf empêchement légitime, de communiquer aux conseils des deux parties une copie lisible et intégrale, recto verso, du bon MS-417 relatif à la livraison Angers – Nantes de novembre 2026, avec ses annotations et signatures, dans les quinze jours de la notification de la décision.\n\n• Réserver aux parties la faculté de présenter leurs observations après cette communication et réserver les dépens.",
       refs: [3, 5, 7, 8],
     },
   ],
@@ -200,17 +200,17 @@ const brumes: DemoMatter = {
       question:
         "Peut-on encore invoquer l’article 145 une fois le tribunal saisi ?",
       answer:
-        "Non, car la preuve servirait au procès en paiement déjà engagé. Le vendeur nie toute réserve. Pour vérifier ce que le chauffeur a constaté, l’Atelier peut demander au tribunal d’ordonner la production du bon recto verso sur le fondement des articles 138 et 139 du code de procédure civile.",
+        "Pour le procès en paiement de l’Atelier, l’article 145 est écarté car cette instance est déjà ouverte au fond. Le vendeur nie toute réserve. Pour vérifier ce que le chauffeur a constaté, l’Atelier peut demander au tribunal d’ordonner la production du bon recto verso sur le fondement des articles 11, 138 et 139 du code de procédure civile.",
       refs: [3, 5, 7, 8],
       work: 3,
       reasoning: [
         {
           title: "La date décisive est celle de la demande de preuve",
-          text: "L’article 145 permet de préserver une preuve avant tout procès. Or le greffe a reçu l’assignation en paiement le 30 novembre. Une requête déposée aujourd’hui viserait les conditions de livraison de la même commande MS-417, déjà discutées au fond.",
+          text: "Le tribunal de commerce a été saisi par la remise au greffe d’une copie de l’assignation le 30 novembre (art. 857 du code de procédure civile). Une requête déposée aujourd’hui viserait les conditions de livraison de la même commande MS-417, déjà discutées au fond.",
           source: {
             label: "Code de procédure civile, art. 145",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051869339",
-            rule: "Un motif légitime peut justifier une mesure d’instruction sur requête ou en référé en amont d’un procès portant sur les faits à établir.",
+            rule: "Avant tout procès sur le litige visé, un motif légitime de conserver ou d’établir une preuve utile peut justifier une mesure d’instruction légalement admissible. Elle se demande en référé ou, si le recours à une procédure non contradictoire est justifié, sur requête.",
           },
           evidence: {
             piece: 7,
@@ -224,7 +224,7 @@ const brumes: DemoMatter = {
           source: {
             label: "Cass. 2e civ., 26 oct. 2023, n° 21-18.619",
             url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000048283868",
-            rule: "Aux paragraphes 9 à 13, la Cour apprécie la situation au dépôt de la requête, sans exiger une identité complète des parties. Dans cette affaire, elle a admis la mesure car les litiges étaient alors distincts.",
+            rule: "Au dépôt de la requête, une instance au fond portant sur le même litige fait obstacle à la mesure si le requérant y est partie, même si les autres parties diffèrent. Dans l’affaire jugée, les litiges étaient alors distincts (§§ 9 à 13).",
           },
           evidence: {
             piece: 5,
@@ -238,7 +238,7 @@ const brumes: DemoMatter = {
           source: {
             label: "Code de procédure civile, art. 138",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410261",
-            rule: "Pendant le procès, une partie peut saisir le juge de l’affaire pour obtenir une pièce détenue par un tiers.",
+            rule: "En cours d’instance, une partie peut demander au juge saisi d’ordonner la production d’une pièce détenue par un tiers.",
           },
           evidence: {
             piece: 8,
@@ -248,11 +248,11 @@ const brumes: DemoMatter = {
         },
         {
           title: "Limiter la demande au bon MS-417",
-          text: "Solliciter une copie intégrale et lisible des deux faces, signatures comprises. La comparaison avec la mention manuscrite du restaurant justifie cette demande ciblée. Le registre complet des tournées serait inutile.",
+          text: "Solliciter, sauf empêchement légitime, une copie intégrale et lisible des deux faces, signatures comprises. Les quinze jours proposés au juge sont un délai demandé par l’Atelier. La comparaison avec la mention manuscrite du restaurant justifie cette demande ciblée. Le registre complet des tournées serait inutile.",
           source: {
             label: "Code de procédure civile, art. 139",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410262",
-            rule: "Le juge apprécie le bien-fondé de la demande et choisit la forme et les modalités de la production. Il peut, si nécessaire, prononcer une astreinte.",
+            rule: "La demande est sans forme. Si elle est fondée, le juge fixe les modalités de production, en original, en copie ou par extrait, avec une éventuelle astreinte.",
           },
           evidence: {
             piece: 3,
@@ -445,13 +445,13 @@ Incident bloquant · Le délai d’intervention passerait de huit à quarante-hu
 
 Clause 3 à proposer · « En cas d’incident bloquant, le prestataire commence le diagnostic dans les huit heures ouvrées suivant le signalement. Dans les vingt-quatre heures ouvrées suivant ce même signalement, il rétablit le service ou fournit une solution de contournement permettant la reprise de l’activité. »
 
-Responsabilité · Le plafond global tomberait de 12 000 € à 1 440 €. Demander un plafond par année contractuelle au moins égal au forfait annuel, à revoir selon le coût d’un arrêt. La seule baisse du plafond ne suffit pas à le faire écarter sur le fondement de l’article 1170 du Code civil.
+Responsabilité · Le plafond global tomberait de 12 000 € à 1 440 €, soit une baisse de 88 %. Le nouveau plafond représente 10 % du forfait annuel proposé. Demander un plafond par année contractuelle au moins égal au forfait annuel, à revoir selon le coût d’un arrêt. La seule baisse du plafond ne suffit pas à le faire écarter sur le fondement de l’article 1170 du Code civil.
 
 Sortie · Le préavis à l’échéance passerait de trente à quatre-vingt-dix jours. Réintroduire la clause 6 et identifier les données à restituer. Si Zêta traite des données personnelles pour le compte d’Epsilon, préciser leurs rôles et joindre les stipulations requises par l’article 28 du RGPD.
 
-Clause 6 à proposer · « À la fin du contrat, le prestataire remet au client, sans surcoût et par un canal sécurisé, un export CSV des données du client accompagné d’une description des champs, dans les dix jours suivant sa demande. Pour les données personnelles traitées pour le compte du client, celui-ci peut choisir leur suppression au lieu de leur restitution. Le prestataire détruit les copies, sauf obligation légale de conservation. »
+Clause 6 à proposer · « À la fin du contrat, le prestataire remet au client, sans surcoût et par un canal sécurisé, un export CSV des données du client accompagné d’une description des champs, dans les dix jours suivant sa demande. Pour les données personnelles traitées pour le compte du client, celui-ci peut choisir leur suppression au lieu de leur restitution. Le prestataire détruit les copies de ces données, sauf si le droit de l’Union ou d’un État membre en impose la conservation. »
 
-Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400 € supplémentaires. Le délai de paiement passerait de trente à soixante jours. Faire chiffrer séparément l’assistance à la migration.`,
+Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400 € supplémentaires. Le délai proposé passerait de trente à soixante jours après émission de la facture. Vérifier la nature des factures. Pour une facture périodique au sens fiscal, le plafond est de quarante-cinq jours après émission (article L. 441-10, I, du code de commerce). Faire chiffrer séparément l’assistance à la migration.`,
       refs: [1, 2, 3],
     },
   ],
@@ -497,7 +497,7 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
           "Le paiement intervient soixante jours après l’émission de la facture.",
       },
       comment:
-        "La date d’émission de la facture reste le point de départ du délai.",
+        "Les projets prennent tous deux comme point de départ l’émission de la facture. Vérifier si le délai de soixante jours est admissible, notamment si la facturation est périodique au sens fiscal.",
     },
     {
       title: "Assistance · Délai d’intervention",
@@ -515,7 +515,7 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
         "Pour un incident bloquant, le prestataire se donne six fois plus de temps pour intervenir.",
     },
     {
-      title: "Responsabilité · Plafond réduit de 90 %",
+      title: "Responsabilité · Plafond réduit de 88 %",
       left: {
         piece: 1,
         quote:
@@ -526,7 +526,8 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
         quote:
           "Le plafond global de responsabilité du prestataire est fixé à 1 440 euros.",
       },
-      comment: "Le plafond baisse de 10 560 € entre les deux projets.",
+      comment:
+        "La baisse de 10 560 € représente 88 % du plafond initial. Les 1 440 € proposés correspondent à 10 % du nouveau forfait annuel de 14 400 € HT.",
     },
     {
       title: "Fin du contrat · Préavis prolongé",
@@ -559,7 +560,7 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
       question:
         "En cas de panne prolongée, Epsilon pourrait-elle faire écarter le plafond de responsabilité ?",
       answer:
-        "La durée de la panne ne suffirait pas. Si Epsilon acceptait la version B, elle devrait montrer en quoi le plafond rend illusoire une obligation essentielle de Zêta. Or la clause d’assistance fixe un délai pour intervenir, sans garantir la date de remise en service.",
+        "La durée de la panne ne suffirait pas. Pour invoquer l’article 1170 si elle acceptait la version B, Epsilon devrait montrer en quoi le plafond prive de sa substance une obligation essentielle de Zêta. Or la clause d’assistance fixe un délai pour intervenir, sans garantir la date de remise en service.",
       refs: [1, 2],
       reasoning: [
         {
@@ -708,13 +709,13 @@ const verriere: DemoMatter = {
   ],
   requests: [
     {
-      label: "Grille de répartition et date de prise d’effet",
-      provider: "Gestionnaire",
+      label: "Grilles de répartition et date de prise d’effet",
+      provider: "Bailleur et gestionnaire",
       received: false,
     },
     {
       label: "Factures de chauffage collectif",
-      provider: "Gestionnaire",
+      provider: "Bailleur et gestionnaire",
       received: false,
     },
     { label: "Annexe signée du bail", provider: "Librairie", received: true },
@@ -739,7 +740,7 @@ const verriere: DemoMatter = {
       question:
         "Le bailleur peut-il se contenter de proposer une consultation des factures ?",
       answer:
-        "Si le bail relève de l’article R. 145-36, la librairie peut exiger l’envoi des justificatifs. Le dossier ne prouve pas encore qu’elle en a fait la demande au bailleur.",
+        "Sous le régime de l’article R. 145-36, le bailleur doit adresser les justificatifs demandés. Il faut vérifier la date de conclusion ou de renouvellement du bail et prouver la demande au bailleur. L’annexe de juillet et le projet de courrier ne suffisent pas.",
       refs: [2, 3],
       reasoning: [
         {
@@ -748,7 +749,7 @@ const verriere: DemoMatter = {
           source: {
             label: "Code de commerce, art. R. 145-36",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029704640",
-            rule: "Outre le récapitulatif annuel, le bailleur doit communiquer sur demande les documents justifiant les charges imputées au locataire.",
+            rule: "Pour un bail commercial conclu ou renouvelé depuis le 5 novembre 2014, le bailleur communique, sur demande du locataire, les justificatifs des sommes imputées. Cette obligation est distincte du récapitulatif annuel.",
           },
           evidence: {
             piece: 2,
@@ -787,7 +788,7 @@ const verriere: DemoMatter = {
       question:
         "Le bailleur peut-il imposer la nouvelle clé de chauffage dès juillet ?",
       answer:
-        "La librairie peut opposer les 12 % de l’annexe signée. Pour défendre les 15 %, le bailleur devra justifier à la fois la révision de la clé et sa date d’effet.",
+        "La librairie peut invoquer les 12 % de l’annexe signée. Vérifier au préalable la date du bail et de ses renouvellements pour identifier les textes applicables. Pour défendre les 15 %, le bailleur devra justifier à la fois la révision de la clé et sa date d’effet.",
       refs: [1, 2, 3],
       reasoning: [
         {
@@ -871,7 +872,7 @@ const saules: DemoMatter = {
     {
       title: "Compte rendu de clôture",
       date: "2026-12-02",
-      body: "Éclairage du hall B\n\nLa réserve du 18 novembre visait B3 et B4. La fiche du 23 novembre ne prévoyait qu’un remplacement. Le procès-verbal du 30 novembre précise que l’entreprise a aussi repris une connexion sur B4. Les deux éclairages fonctionnaient lors de la visite.\n\nLe procès-verbal signé, transmis au conseil de la résidence, permet de clore le suivi de ces reprises le 2 décembre 2026. Pour calculer le délai de parfait achèvement, il reste à établir à quelle date le maître de l’ouvrage a accepté les travaux. La levée de la réserve ne fait pas repartir ce délai.\n\nEn cas de nouvelle panne, conserver un constat daté, prévenir aussitôt l’entreprise par écrit et saisir le cabinet pour vérifier les délais d’action.",
+      body: "Éclairage du hall B\n\nLa réserve du 18 novembre visait B3 et B4. La fiche du 23 novembre ne prévoyait qu’un remplacement. Le procès-verbal du 30 novembre précise que l’entreprise a aussi repris une connexion sur B4. Les deux éclairages fonctionnaient lors de la visite.\n\nLe procès-verbal signé, transmis à l’avocat successeur mandaté par la résidence, permet de clore le suivi de ces reprises le 2 décembre 2026. Pour apprécier la garantie de parfait achèvement, vérifier la nature du marché et établir la date à laquelle le maître de l’ouvrage a accepté les travaux. La levée de la réserve ne fait pas repartir ce délai.\n\nEn cas de nouvelle panne, conserver un constat daté, prévenir aussitôt l’entreprise par écrit et saisir le cabinet pour vérifier les délais d’action.",
       refs: [1, 2, 3],
     },
   ],
@@ -936,11 +937,11 @@ const saules: DemoMatter = {
         },
         {
           title: "Une réception tacite reste-t-elle possible ?",
-          text: "Les pièces ne renseignent ni le paiement du prix ni la prise de possession des travaux. Si la résidence utilisait déjà le hall avant le chantier, la poursuite de cet usage serait à elle seule insuffisante. Rechercher un acte traduisant sans ambiguïté la volonté de recevoir les travaux.",
+          text: "Les pièces ne renseignent ni le paiement du prix ni la prise de possession des travaux. Il faut aussi vérifier le périmètre du marché et l’état d’avancement des travaux. Si la résidence utilisait déjà le hall avant le chantier, la poursuite de cet usage serait à elle seule insuffisante. Rechercher un acte traduisant sans ambiguïté la volonté de recevoir les travaux.",
           source: {
             label: "Cass. 3e civ., 23 mai 2024, n° 22-22.938",
             url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000049602729",
-            rule: "Pour des travaux sur un ouvrage existant, l’occupation antérieure des lieux ne suffit pas à caractériser la prise de possession qui, avec le paiement du prix, fait présumer une réception tacite.",
+            rule: "Dans cette affaire, le maître de l’ouvrage occupait déjà les lieux. Des finitions du marché indivisible restaient à exécuter et à payer. Ces circonstances ne permettaient pas de présumer une réception tacite (§§ 19 à 22).",
           },
         },
       ],
@@ -965,7 +966,7 @@ const saules: DemoMatter = {
         },
         {
           title: "Quel délai pour le parfait achèvement ?",
-          text: "Si la réception avec réserve est établie au 18 novembre, le délai d’un an court dès cette date. La levée du 30 novembre constate l’exécution des reprises et n’ouvre pas une nouvelle année de garantie. La clôture du dossier le 2 décembre ne déplace pas non plus ce point de départ.",
+          text: "Vérifier que les éclairages relèvent des travaux de construction couverts par la garantie. Si c’est le cas et si la réception avec réserve est établie au 18 novembre, le délai d’un an court dès cette date. La levée du 30 novembre constate l’exécution des reprises et n’ouvre pas une nouvelle année de garantie. La clôture du dossier le 2 décembre ne déplace pas non plus ce point de départ.",
           source: {
             label: "Code civil, art. 1792-6",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552",
@@ -982,7 +983,7 @@ const saules: DemoMatter = {
           source: {
             label: "Cass. 3e civ., 15 avr. 2021, n° 19-25.748",
             url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000043473473",
-            rule: "Pour un désordre révélé après la réception, même une assignation délivrée dans l’année ne remplace pas la notification préalable à l’entrepreneur.",
+            rule: "Pour demander réparation au titre du parfait achèvement d’un désordre révélé après réception, même une assignation délivrée dans l’année ne remplace pas la notification préalable à l’entrepreneur (§ 7).",
           },
         },
       ],

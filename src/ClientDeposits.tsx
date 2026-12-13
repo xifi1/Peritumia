@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState } from "react";
 import { depositLabels, type CabinetDeposit } from "../shared/client-deposits";
 import type { FollowupData } from "../shared/client-followup";
@@ -41,6 +42,14 @@ export function DepositMailbox({
   const [busy, setBusy] = useState(false);
   const [redo, setRedo] = useState("");
   const [message, setMessage] = useState("");
+  const autosave = useInputDraft(
+    redo && !readOnly ? "deposit-redo-" + redo : null,
+    matterId,
+    { message },
+    (saved) => {
+      setMessage(saved.message);
+    },
+  );
   useEffect(() => {
     let alive = true;
     api<CabinetDeposit[]>(path + "/deposits")
@@ -91,6 +100,18 @@ export function DepositMailbox({
         }))
         .filter((link) => link.items.length)
     : rows;
+  useResumeInput(matterId, (key) => {
+    if (readOnly || busy || redo || !key.startsWith("deposit-redo-")) return;
+    const id = key.slice("deposit-redo-".length);
+    if (
+      visible?.some((link) =>
+        link.items.some((item) => item.id === id && item.state === "pending"),
+      )
+    ) {
+      setMessage("");
+      setRedo(id);
+    }
+  });
   return (
     <section className="deposit-mailbox" aria-label="Dépôts clients">
       <div className="client-collection-heading">
@@ -212,12 +233,14 @@ export function DepositMailbox({
                         event.preventDefault();
                         void perform(async () => {
                           await api(base + "/redo", { message });
+                          await autosave.clear();
                           target?.onDone();
                         });
                       }}
                     >
+                      {autosave.status}
                       <label>
-                        Indication au client
+                        Indication au client Indication au client
                         <textarea
                           required
                           maxLength={500}

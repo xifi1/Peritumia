@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useRef, useState } from "react";
 import { Timer } from "@phosphor-icons/react";
 import { api } from "./api";
@@ -108,6 +109,18 @@ export function TimePanel({
     };
   }, [matter.id, refresh, statement.revision]);
 
+  const autosave = useInputDraft(
+    mode
+      ? "time-" + mode + (mode === "settings" ? "-" + data?.revision : "")
+      : null,
+    matter.id,
+    { budget, rates, label },
+    (saved) => {
+      setBudget(saved.budget);
+      setRates(saved.rates);
+      setLabel(saved.label);
+    },
+  );
   function open(mode: "settings" | "start") {
     if (!data) return;
     setBudget(display(data.budget));
@@ -118,8 +131,13 @@ export function TimePanel({
     setLabel(data.suggestions[0] || "");
     setMode(mode);
   }
+  useResumeInput(matter.id, (key) => {
+    if (!data || mode || busy) return;
+    if (key === "time-start") open("start");
+    else if (key === "time-settings-" + data.revision) open("settings");
+  });
   async function submit() {
-    if (!mode || !data || busy) return;
+    if (!mode || !data || busy || !autosave.ready) return;
     setError("");
     setBusy(true);
     try {
@@ -143,6 +161,7 @@ export function TimePanel({
           }),
         );
       }
+      await autosave.clear();
       setMode(undefined);
     } catch (e) {
       setError((e as Error).message);
@@ -189,6 +208,7 @@ export function TimePanel({
                   void submit();
                 }}
               >
+                {autosave.status}
                 <strong>{matter.title}</strong>
                 {mode === "start" ? (
                   <>
@@ -372,7 +392,7 @@ export function ActiveTimer() {
     };
   }, [timer]);
   async function act(action: string, detail = {}) {
-    if (!timer || mutating.current) return;
+    if (!timer || mutating.current) return false;
     mutating.current = true;
     setBusy(true);
     setError("");
@@ -390,14 +410,27 @@ export function ActiveTimer() {
           new CustomEvent("peritumia-reload-fees", { detail: timer.matterId }),
         );
       channel.current?.postMessage("refresh");
+      return true;
     } catch (e) {
       setError((e as Error).message);
       void reload();
+      return false;
     } finally {
       setBusy(false);
       mutating.current = false;
     }
   }
+  useResumeInput(timer?.matterId ?? "", (key) => {
+    if (
+      timer &&
+      !open &&
+      !busy &&
+      key.startsWith("timer-review-" + timer.id + "-") &&
+      !measured(timer, now).running
+    ) {
+      setOpen(true);
+    }
+  });
   if (!timer) return null;
   const state = measured(timer, now);
   return (
@@ -473,7 +506,7 @@ function TimerReview({
   timer: TrackedTime;
   elapsed: number;
   busy: boolean;
-  act: (action: string, detail?: object) => Promise<void>;
+  act: (action: string, detail?: object) => Promise<boolean>;
 }) {
   const [minutes, setMinutes] = useState(
     String(Math.max(1, Math.round(elapsed / 60000))),
@@ -508,6 +541,17 @@ function TimerReview({
       active = false;
     };
   }, [timer.matterId]);
+  const autosave = useInputDraft(
+    data ? `timer-review-${timer.id}-${data.revision}` : null,
+    timer.matterId,
+    { minutes, date, label, rate },
+    (saved) => {
+      setMinutes(saved.minutes);
+      setDate(saved.date);
+      setLabel(saved.label);
+      setRate(saved.rate);
+    },
+  );
   let hourly: number | null = null;
   try {
     hourly = feeInCents(rate);
@@ -523,6 +567,7 @@ function TimerReview({
   const cents = valid ? feeForMinutes(Number(minutes), hourly!) : 0;
   return (
     <>
+      {autosave.status}
       <div className="matter-work-actions">
         <button
           className="secondary"
@@ -536,7 +581,9 @@ function TimerReview({
             <button
               className="text-button danger-text"
               disabled={busy}
-              onClick={() => act("discard")}
+              onClick={async () => {
+                if (await act("discard")) await autosave.clear();
+              }}
             >
               Confirmer l’abandon
             </button>
@@ -610,16 +657,19 @@ function TimerReview({
           <button
             className="primary"
             disabled={busy || !valid || !label.trim() || !date}
-            onClick={() =>
-              act("validate", {
-                minutes: Number(minutes),
-                hourly,
-                date,
-                label,
-                expected: data.statement.revision,
-                settingsRevision: data.revision,
-              })
-            }
+            onClick={async () => {
+              if (
+                await act("validate", {
+                  minutes: Number(minutes),
+                  hourly,
+                  date,
+                  label,
+                  expected: data.statement.revision,
+                  settingsRevision: data.revision,
+                })
+              )
+                await autosave.clear();
+            }}
           >
             Valider et ajouter au relevé
           </button>

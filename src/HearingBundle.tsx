@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useState } from "react";
 import { Modal } from "./components";
 import { api, uploadForm } from "./api";
@@ -23,6 +24,12 @@ export default function HearingBundle({
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const base = "/matters/" + matter.id + "/hearing";
+  useResumeInput(matter.id, (key) => {
+    if (key === "hearing-report") setReport(true);
+    else if (key === "hearing-bundle") void load();
+    else return;
+    return true;
+  });
   async function load() {
     setError("");
     setLoading(true);
@@ -107,6 +114,20 @@ function Preparation({
   const [combined, setCombined] = useState(true),
     [busy, setBusy] = useState(false),
     [error, setError] = useState("");
+  const autosave = useInputDraft(
+    "hearing-bundle",
+    matter.id,
+    { rg, toque, court, version, selectedIds: [...selected], combined },
+    (saved) => {
+      setRg(saved.rg);
+      setToque(saved.toque);
+      setCourt(saved.court);
+      setVersion(saved.version);
+      setSelected(new Set(saved.selectedIds));
+      setCombined(saved.combined);
+      setConfirmed(false);
+    },
+  );
   const pieces = options.pieces.filter((p) => selected.has(p.id));
   const usable = options.versions.filter(
     (v) => v.approval === "approved" || (!readOnly && !v.approval),
@@ -186,6 +207,7 @@ function Preparation({
       });
       if (!result.ok) throw new Error((await result.json()).error);
       downloadBlob(await result.blob(), "Dossier-de-plaidoirie.zip");
+      await autosave.clear();
       close();
     } catch (e) {
       setError((e as Error).message);
@@ -202,7 +224,11 @@ function Preparation({
       }}
     >
       <form className="piece-form delivery-form" onSubmit={submit}>
-        <fieldset disabled={busy} className="workflow-fields">
+        {autosave.status}
+        <fieldset
+          disabled={busy || !autosave.ready}
+          className="workflow-fields"
+        >
           <label>
             Juridiction et chambre
             <input

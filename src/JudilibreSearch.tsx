@@ -14,6 +14,7 @@ import {
 } from "@phosphor-icons/react";
 import { api } from "./api";
 import { Busy, Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
 import { environments, useJudilibreStatus } from "./JudilibreSettings";
 import {
   judilibreChambers,
@@ -31,7 +32,12 @@ import {
 import "./judilibre.css";
 
 type Attach = (decision: JudilibreDecision) => void;
-type SearchProps = { onAttach?: Attach; onSettings: () => void };
+type SearchProps = {
+  onAttach?: Attach;
+  onSettings: () => void;
+  matterId?: string;
+  temporary?: boolean;
+};
 type ReaderProps = {
   id: string;
   onClose: () => void;
@@ -124,7 +130,12 @@ function Pagination({
   );
 }
 
-export default function JudilibreSearch({ onSettings, onAttach }: SearchProps) {
+export default function JudilibreSearch({
+  onSettings,
+  onAttach,
+  matterId = "",
+  temporary = false,
+}: SearchProps) {
   const { status, placeholder } = useJudilibreStatus();
   const [values, setValues] = useState(defaults);
   const [reading, setReading] = useState("");
@@ -139,6 +150,14 @@ export default function JudilibreSearch({ onSettings, onAttach }: SearchProps) {
     setError("");
     setResults(undefined);
   }
+  const draft = useInputDraft(
+    !temporary && status?.configured
+      ? "search:judilibre:" + status.environment
+      : null,
+    matterId,
+    values,
+    edit,
+  );
   const invalidDates =
     !!values.dateStart && !!values.dateEnd && values.dateStart > values.dateEnd;
   async function search(page = 0) {
@@ -229,7 +248,7 @@ export default function JudilibreSearch({ onSettings, onAttach }: SearchProps) {
             aria-label="Décisions Judilibre"
             onSubmit={submit}
           >
-            <fieldset disabled={busy}>
+            <fieldset disabled={busy || !draft.ready}>
               <legend className="judi-hidden">
                 Critères de recherche Judilibre
               </legend>
@@ -331,8 +350,9 @@ export default function JudilibreSearch({ onSettings, onAttach }: SearchProps) {
               </div>
               <div className="judi-line judi-hint">
                 <p>
-                  Vos termes et filtres sont transmis à Judilibre. Évitez les
-                  noms et renseignements confidentiels.
+                  Seul le lancement d’une recherche transmet vos termes et
+                  filtres à Judilibre. Évitez les noms et renseignements
+                  confidentiels.
                 </p>
                 <button
                   type="button"
@@ -342,6 +362,7 @@ export default function JudilibreSearch({ onSettings, onAttach }: SearchProps) {
                   Réinitialiser
                 </button>
               </div>
+              {draft.status}
             </fieldset>
           </form>
           {busy ? (

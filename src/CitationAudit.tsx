@@ -1,4 +1,6 @@
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { focusRow } from "./components";
 import { api } from "./api";
 import type { Piece, Draft, Source } from "./types";
 import { documentText } from "./DocumentText";
@@ -282,6 +284,27 @@ export default function CitationAudit({
   const piece = pieces.find((p) => p.id === id);
   const draft = drafts.find((d) => d.id === id);
   const current = draft?.updatedAt || piece?.contentHash || piece?.id || "";
+  const source = useRef<HTMLSelectElement>(null);
+  useResumeInput(matterId, (key) => {
+    if (key !== "citation-audit") return;
+    focusRow(source.current);
+    return true;
+  });
+  const criteria = useInputDraft(
+    "citation-audit",
+    matterId,
+    { id, date },
+    (saved) => {
+      select(
+        [...pieces, ...drafts].some((item) => item.id === saved.id)
+          ? saved.id
+          : "",
+      );
+      setDate(saved.date);
+      setRows(undefined);
+      setNotice("");
+    },
+  );
   async function scan() {
     const pages = piece?.pages ?? [
       { number: 1, text: documentText(draft?.html ?? "") },
@@ -364,6 +387,7 @@ export default function CitationAudit({
         <label>
           Écrit à contrôler
           <select
+            ref={source}
             disabled={busy}
             value={id}
             onChange={(e) => {
@@ -414,6 +438,7 @@ export default function CitationAudit({
           {busy ? "Vérification…" : "Contrôler localement"}
         </button>
       </div>
+      {criteria.status}
       {notice && <p>{notice}</p>}
       {rows && revision !== current && (
         <p>L’écrit a changé. Relancez le contrôle.</p>

@@ -1,3 +1,4 @@
+import { useFlushInputDrafts, useInputDraft } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import type { Identity, Role } from "./types";
@@ -29,10 +30,25 @@ export default function AccountSettings({
   const [link, setLink] = useState("");
   const admin = identity.workspace.role === "admin",
     team = identity.workspace.kind === "team";
+  const [invitationEmail, setInvitationEmail] = useState("");
+  const [teamName, setTeamName] = useState("");
+  const invitationDraft = useInputDraft(
+    admin && team ? "account-invitation" : null,
+    "",
+    { invitationEmail },
+    (saved) => setInvitationEmail(saved.invitationEmail),
+  );
+  const teamDraft = useInputDraft(
+    "account-new-team",
+    "",
+    { teamName },
+    (saved) => setTeamName(saved.teamName),
+  );
   const refresh = async () => setData(await api("/account/members"));
   useEffect(() => {
     void refresh().catch((e) => setError(e.message));
   }, [identity.workspace.id]);
+  const flushDrafts = useFlushInputDrafts();
   async function act(work: () => Promise<void>) {
     setBusy(true);
     setError("");
@@ -68,15 +84,15 @@ export default function AccountSettings({
             disabled={busy}
             aria-describedby="account-workspace-help"
             value={identity.workspace.id}
-            onChange={(e) =>
-              void act(async () =>
+            onChange={(e) => {
+              const workspaceId = e.target.value;
+              void act(async () => {
+                await flushDrafts();
                 onIdentityChange(
-                  await api("/account/workspace", {
-                    workspaceId: e.target.value,
-                  }),
-                ),
-              )
-            }
+                  await api("/account/workspace", { workspaceId }),
+                );
+              });
+            }}
           >
             {identity.workspaces.map((w) => (
               <option key={w.id} value={w.id}>
@@ -97,7 +113,12 @@ export default function AccountSettings({
         <button
           className="secondary"
           disabled={busy}
-          onClick={() => void act(onLogout)}
+          onClick={() =>
+            void act(async () => {
+              await flushDrafts();
+              await onLogout();
+            })
+          }
         >
           Se déconnecter
         </button>
@@ -199,6 +220,8 @@ export default function AccountSettings({
                   const b = form(e);
                   void act(async () => {
                     const i = await api("/account/invitations", b);
+                    await invitationDraft.clear();
+                    setInvitationEmail("");
                     setLink(
                       i.sent
                         ? ""
@@ -213,10 +236,17 @@ export default function AccountSettings({
                 }}
               >
                 <fieldset disabled={busy}>
+                  {invitationDraft.status}
                   <div className="form-grid">
                     <label>
                       E-mail du membre
-                      <input type="email" name="email" required />
+                      <input
+                        type="email"
+                        name="email"
+                        value={invitationEmail}
+                        onChange={(e) => setInvitationEmail(e.target.value)}
+                        required
+                      />
                     </label>
                     <label>
                       Rôle
@@ -311,14 +341,34 @@ export default function AccountSettings({
         <form
           onSubmit={(e) => {
             const b = form(e);
-            void act(async () =>
-              onIdentityChange(await api("/account/teams", b)),
-            );
+            void act(async () => {
+              await flushDrafts();
+              onIdentityChange(
+                await api("/account/teams", {
+                  ...b,
+                  inputDraft:
+                    teamDraft.revision() === undefined
+                      ? undefined
+                      : {
+                          key: "account-new-team",
+                          ...teamDraft.identity,
+                          revision: teamDraft.revision(),
+                        },
+                }),
+              );
+            });
           }}
         >
+          {teamDraft.status}
           <label>
             Nom du nouveau cabinet
-            <input name="name" required maxLength={120} />
+            <input
+              name="name"
+              required
+              maxLength={120}
+              value={teamName}
+              onChange={(e) => setTeamName(e.target.value)}
+            />
           </label>
           <button className="secondary" disabled={busy}>
             Créer le cabinet

@@ -153,6 +153,12 @@ export const stampExhibit = (
 
 export const checkDepositWord = (buffer: Buffer, signal?: AbortSignal) =>
   processDocument<void>({ kind: "check-deposit" }, buffer, signal);
+export const preflightWord = (buffer: Buffer, signal?: AbortSignal) =>
+  processDocument<
+    Awaited<
+      ReturnType<typeof import("./word-template-file").inspectTransmissionWord>
+    >
+  >({ kind: "preflight-word" }, buffer, signal);
 export const redactionPage = (buffer: Buffer, page: number) =>
   processDocument<{ page: number; total: number; image: string }>(
     { kind: "redaction-page", page },

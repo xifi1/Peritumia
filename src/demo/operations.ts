@@ -15,17 +15,21 @@ export const operations = {
           ["Atelier des Brumes", "Préparer", "Rendez-vous du 15 déc."],
           ["Rivage", "Négocier", "Réunion du 16 déc."],
         ],
-        note: "Noé attend une relecture du courrier avant son échange avec le gestionnaire.",
+        note: "À la demande de la gérante de La Verrière, Noé a précisé les justificatifs attendus. Il attend le visa de Camille avant d’adresser le courrier au bailleur.",
       },
       {
         kind: "document",
         label: "Version à viser",
         title: "La Verrière · Demande de ventilation des charges",
         paragraphs: [
-          "La gérante situe le changement à l’automne. Merci de préciser ce qui justifierait son application dès juillet.",
+          "Quelle clause ou quel accord fonde cette révision ? La gérante situe le changement à l’automne. Merci de préciser ce qui justifierait son application dès juillet.",
           "En vue de l’échange du 17 décembre, nous vous prions de nous adresser *les factures de chauffage, les deux grilles successives, le détail des surfaces et coefficients retenus* ainsi que la date d’effet du changement.",
         ],
-        note: "Camille peut vérifier que le projet demande les deux grilles, indispensables pour comparer les périodes.",
+        note: "Camille vérifie les justificatifs demandés. Pour savoir si l’article R. 145-36 s’applique, elle doit retrouver la date de conclusion ou de renouvellement du bail.",
+        source: {
+          label: "Code de commerce, art. R. 145-36",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029704640",
+        },
       },
     ],
     link: {
@@ -35,30 +39,40 @@ export const operations = {
   },
   "espace-client": {
     context:
-      "Le cabinet attend l’accord de la gérante de La Verrière avant de solliciter les justificatifs du bailleur.",
+      "Le cabinet soumet un premier projet à la gérante de La Verrière avant de solliciter les justificatifs du bailleur.",
     panels: [
       {
         kind: "fields",
         label: "Côté cabinet",
-        title: "Accès réservé à la gérante",
+        title: "Publication destinée à la gérante",
         rows: [
-          ["Accès", "Lien et code distincts · 7 jours"],
-          ["Projet partagé", "Demande de ventilation du 10 décembre"],
-          ["Instruction", "Autoriser la demande de justificatifs au bailleur"],
-          ["Hors partage", "Note interne sur la stratégie contentieuse"],
+          ["Accès", "Lien et code sur deux canaux distincts · 7 jours"],
+          [
+            "Projet partagé",
+            "Première version du 10 décembre, sans commentaires ni révisions Word",
+          ],
+          [
+            "Instruction à confirmer",
+            "Je vous autorise à demander les justificatifs au bailleur.",
+          ],
+          ["Hors partage", "Note interne et versions ultérieures du courrier"],
         ],
-        note: "Une nouvelle version du courrier devra faire l’objet d’un nouveau partage.",
+        note: "Toute personne détenant les deux éléments peut ouvrir cet espace pendant sa durée de validité. Le cabinet vérifie les coordonnées de la gérante avant de les lui transmettre.",
+        source: {
+          label: "CNIL · Sécuriser les échanges avec l’extérieur",
+          url: "https://www.cnil.fr/fr/securite-securiser-les-echanges-avec-lexterieur",
+        },
       },
       {
         kind: "document",
         label: "Côté cliente",
         title: "Retour sur le projet du 10 décembre",
         paragraphs: [
-          "Commentaire de la gérante",
+          "Commentaire sur la première version",
           "« Merci de demander aussi sur quelles surfaces le gestionnaire s’est fondé. Je n’ai jamais agrandi ma réserve. »",
           "Instruction confirmée · *Je vous autorise à demander les justificatifs au bailleur.*",
         ],
-        note: "Le cabinet retrouve séparément le commentaire sur le projet et la confirmation de l’instruction.",
+        note: "Le portail consigne l’instruction sans vérifier l’identité civile de l’auteur ni recueillir de signature. Noé ajoute la demande sur les surfaces au projet soumis au visa de Camille.",
       },
     ],
     link: {
@@ -72,7 +86,7 @@ export const operations = {
     panels: [
       {
         kind: "document",
-        label: "Courriel",
+        label: "Extrait du courriel",
         title: "Direction des achats · 10 décembre 2026",
         paragraphs: [
           "Le déploiement du logiciel reprend *en janvier*. Nos deux seuls projets de maintenance restent ceux de juin. Nous rencontrons Services Zêta *le 16 décembre*.",
@@ -93,7 +107,7 @@ export const operations = {
             "Plafond de responsabilité et restitution des données",
           ],
         ],
-        note: "Une seule échéance est retenue pour le calendrier du cabinet.",
+        note: "Camille inscrit la réunion du 16 décembre à l’agenda. Il s’agit d’un rendez-vous de négociation sur deux projets non signés.",
       },
     ],
     link: {
@@ -111,12 +125,12 @@ export const operations = {
         title: "Livraison MS-417 · Pièces attendues",
         columns: ["Justificatif", "Auprès de", "État"],
         rows: [
-          ["Bon signé", "Restaurant", "Reçu"],
-          ["Photos des plateaux", "Restaurant", "En attente"],
-          ["Crédit de l’acompte", "Restaurant", "En attente"],
-          ["Verso du bon", "Lysandre", "En attente"],
+          ["Recto du bon signé", "Restaurant", "Reçu"],
+          ["Photos originales des plateaux", "Restaurant", "En attente"],
+          ["Crédit des 6 000 € à Solance", "Restaurant", "En attente"],
+          ["Bon du chauffeur, recto verso", "Lysandre", "En attente"],
         ],
-        note: "Le transporteur détient l’exemplaire du chauffeur. La gérante n’a pas à le fournir.",
+        note: "L’ordre de virement et le débit du compte du restaurant ne prouvent pas à eux seuls le montant crédité à Solance. Lysandre détient l’exemplaire du chauffeur.",
       },
       {
         kind: "document",
@@ -124,10 +138,14 @@ export const operations = {
         title: "Projet de message à la gérante",
         paragraphs: [
           "Madame,",
-          "Nous avons bien reçu votre copie du bon signé. Pour notre rendez-vous du 15 décembre, pourriez-vous nous transmettre *les photos originales des deux plateaux* et *la confirmation bancaire du crédit de l’acompte* ?",
-          "Nous sollicitons directement le transporteur pour le verso du bon.",
+          "Merci pour le recto du bon signé. Pourriez-vous nous envoyer dès aujourd’hui *les photos originales des deux plateaux* et, si vous pouvez l’obtenir, *la confirmation bancaire du crédit de 6 000 € au fournisseur* ?",
+          "Avez-vous adressé une réclamation au transporteur après la livraison ? Si oui, joignez-en une copie avec le destinataire et la preuve d’envoi. Nous relançons Lysandre pour le bon complet.",
         ],
-        note: "La relance au restaurant reprend uniquement les deux justificatifs qui lui restent à transmettre.",
+        note: "Le cabinet recherche aussi les démarches faites dès la réception. La relance de décembre ne prolonge pas le délai de protestation pour avarie.",
+        source: {
+          label: "Code de commerce, art. L. 133-3",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021486442",
+        },
       },
     ],
     link: {
@@ -157,13 +175,17 @@ export const operations = {
         title: "Décisions du cabinet",
         left: [
           "Bon signé",
-          "La date et les réserves sont lisibles. Le recto rejoint le dossier comme *pièce n° 3*.",
+          "La date et les réserves sont lisibles. Le recto signé par le destinataire rejoint le dossier comme *pièce n° 3*.",
         ],
         right: [
           "Aperçu des tables",
           "Les vignettes ne permettent pas de distinguer les éclats. *Demander les originaux* à la gérante.",
         ],
-        note: "La demande de photos reste ouverte malgré le dépôt d’un fichier.",
+        note: "Le recto ne montre aucun visa du chauffeur. Il reste à vérifier si le transporteur a accepté les réserves, même tacitement, lors de la réception. La demande de photos reste ouverte.",
+        source: {
+          label: "Cass. com., 3 janv. 1978, n° 76-14.269 · Ancien art. 105",
+          url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000007000400",
+        },
       },
     ],
     link: { label: "Ouvrir la pièce acceptée", href: "/demo#brumes/pieces/3" },
@@ -175,12 +197,16 @@ export const operations = {
       {
         kind: "document",
         label: "Dispositif",
-        title: "Jugement du 9 octobre · Extrait",
+        title: "Jugement fictif du 9 octobre · Extrait",
         paragraphs: [
           "Condamne la société Verneuil Agencement à verser aux Ateliers du Lin *4 800 €* au titre des travaux de reprise.",
           "Ordonne à la société Verneuil Agencement de remettre aux Ateliers du Lin *les plans définitifs de l’atelier*.",
         ],
-        note: "Le cabinet suit chaque obligation séparément, même lorsque le débiteur est le même.",
+        note: "Le cabinet distingue la remise des plans de l’indemnité. Celle-ci porte en principe intérêt au taux légal dès le prononcé, même si le jugement est silencieux.",
+        source: {
+          label: "Code civil, art. 1231-7",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010135",
+        },
       },
       {
         kind: "timeline",
@@ -191,23 +217,27 @@ export const operations = {
           ["5 nov.", "Plans remis", "Accusé de réception signé"],
           ["2 déc.", "Deuxième versement", "1 000 € · Avis de crédit"],
         ],
-        note: "Les plans ont été remis. Après 2 800 € reçus, il reste 2 000 € à recouvrer.",
+        note: "Les plans sont remis. L’écart entre 4 800 € et les 2 800 € reçus est de 2 000 € hors intérêts. Pour établir le solde réel, imputer chaque versement d’abord sur les intérêts échus, puis sur le capital.",
+        source: {
+          label: "Code civil, art. 1343-1",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032035259",
+        },
       },
     ],
   },
   echeancier: {
     context:
-      "L’Atelier des Brumes attend une réponse aux écritures de Solance après le rendez-vous du 15 décembre.",
+      "Le cabinet prépare la réponse de l’Atelier des Brumes aux conclusions de Solance du 8 décembre.",
     panels: [
       {
         kind: "document",
-        label: "Pièce source",
-        title: "Calendrier de travail · Pièce n° 6",
+        label: "Note interne",
+        title: "Calendrier du cabinet · Document n° 6 du dossier",
         paragraphs: [
           "15 décembre à 10 h · Rendez-vous avec la gérante du restaurant. Reprendre le bon de transport et demander si les deux plateaux ont été remplacés.",
           "*21 décembre* · Relecture interne de la réponse avec le décompte actualisé et les justificatifs reçus.",
         ],
-        note: "Le 21 décembre est la date de relecture choisie par le cabinet.",
+        note: "Le cabinet a fixé la relecture au 21 décembre. Ce document de travail ne fixe aucun délai judiciaire et reste à l’écart des pièces à communiquer.",
       },
       {
         kind: "timeline",
@@ -218,15 +248,19 @@ export const operations = {
           [
             "18 déc.",
             "Rappel dans l’application",
-            "Vérifier si Lysandre a transmis le verso.",
+            "Vérifier si Lysandre a transmis le bon recto verso.",
           ],
           [
             "21 déc.",
             "Relecture interne",
-            "À défaut du verso, joindre la demande de production.",
+            "Si le bon complet manque, relire la demande de production à présenter au tribunal.",
           ],
         ],
-        note: "Le rappel du 18 laisse à Camille le temps de préparer la demande avant la relecture.",
+        note: "Le tribunal est déjà saisi du litige avec Solance. Camille peut lui demander d’ordonner la production du bon détenu par Lysandre, tiers à cette instance.",
+        source: {
+          label: "Code de procédure civile, art. 138",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410261",
+        },
       },
     ],
     link: {
@@ -236,7 +270,7 @@ export const operations = {
   },
   preavis: {
     context:
-      "Dans le dossier fictif Maison du Canal, le cabinet suit le non-renouvellement d’un contrat d’entretien.",
+      "La société fictive Maison du Canal souhaite éviter la reconduction du contrat d’entretien de son atelier.",
     panels: [
       {
         kind: "document",
@@ -246,7 +280,11 @@ export const operations = {
           "Article 9 · Reconduction",
           "Le contrat sera reconduit pour une année le 1er janvier 2027, sauf notification écrite reçue *au plus tard le 15 décembre 2026* par le prestataire.",
         ],
-        note: "La clause vise la réception de la notification. Le cabinet suit aussi la preuve de cette réception.",
+        note: "La date du 15 décembre vient de ce contrat. La clause retient la réception de la notification par le prestataire, d’où l’importance de conserver l’avis de réception.",
+        source: {
+          label: "Code civil, art. 1103",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040777",
+        },
       },
       {
         kind: "timeline",
@@ -254,14 +292,22 @@ export const operations = {
         title: "Portefeuille de Noé Martin",
         events: [
           ["2 déc.", "Décision du client", "Ne pas reconduire le contrat."],
-          ["4 déc.", "Notification envoyée", "Copie de la lettre signée."],
+          [
+            "4 déc.",
+            "Notification envoyée",
+            "Lettre signée et preuve de dépôt.",
+          ],
           [
             "8 déc.",
             "Réception confirmée",
             "Avis de réception joint au contrat.",
           ],
         ],
-        note: "La pièce du 8 décembre documente la réception avant le 15 décembre.",
+        note: "La lettre est arrivée à temps selon la clause. En présence d’une relation commerciale établie, vérifier aussi si le préavis écrit suffit au regard de l’ancienneté de la relation et des usages.",
+        source: {
+          label: "Code de commerce, art. L. 442-1, II",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054716237",
+        },
       },
     ],
   },
@@ -284,14 +330,14 @@ export const operations = {
       {
         kind: "table",
         label: "Budget",
-        title: "Budget de la mission · 1 200 € TTC",
+        title: "Budget de la mission initiale · 1 200 € TTC",
         columns: ["Diligence", "Durée", "Montant TTC"],
         rows: [
           ["Étude des projets de juin", "2 h", "480 €"],
           ["Réunion de cadrage", "1 h", "240 €"],
           ["Comparaison des clauses", "1 h 15", "300 €"],
         ],
-        note: "Après validation, 1 020 € sont consommés, soit 85 % du budget. Il reste 180 € pour la suite.",
+        note: "Les 4 h 15 validées représentent 1 020 € TTC, soit 85 % du budget initial. Les 180 € disponibles concernent cette mission. Le supplément convenu pour l’atelier est suivi séparément.",
       },
     ],
     link: {
@@ -301,37 +347,48 @@ export const operations = {
   },
   honoraires: {
     context:
-      "Pour Rivage, Epsilon a accepté une prestation supplémentaire après la revue des deux projets.",
+      "Epsilon confie au cabinet un atelier juridique sur la migration. Le devis technique de Services Zêta reste attendu.",
     panels: [
       {
         kind: "fields",
         label: "Convention",
-        title: "Revue du contrat de maintenance",
+        title: "Convention écrite · Projets de maintenance",
         rows: [
           ["Mission", "Analyse et négociation des clauses"],
           ["Tarif horaire", "240 € TTC"],
           ["Provision reçue", "400 € TTC"],
-          ["Hors mission", "Atelier de préparation à la migration · 180 € TTC"],
+          [
+            "Avenant",
+            "Atelier juridique sur la migration · Forfait de 180 € TTC",
+          ],
         ],
-        note: "La direction des achats a donné son accord pour l’atelier par courriel du 11 décembre.",
+        note: "Le 11 décembre, la représentante habilitée d’Epsilon a renvoyé par courriel l’avenant signé précisant l’objet et le prix de l’atelier.",
+        source: {
+          label: "Code de déontologie des avocats, art. 10",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047776360",
+        },
       },
       {
         kind: "table",
         label: "Relevé Word",
-        title: "Annexe au projet de facture",
+        title: "Relevé préparatoire · Extrait",
         columns: ["Nature", "Libellé", "Montant TTC"],
         rows: [
-          ["Diligences", "Revue et réunion · 4 h 15", "1 020 €"],
-          ["Supplément accepté", "Atelier migration", "180 €"],
-          ["Provision reçue", "Acompte sur honoraires", "400 €"],
+          ["Diligences réalisées", "Revue et réunion · 4 h 15", "1 020 €"],
+          ["Supplément accepté", "Atelier à venir", "180 €"],
+          ["Provision reçue", "À déduire sur la mission initiale", "400 €"],
         ],
-        note: "La provision figure à part pour distinguer les prestations des sommes déjà versées.",
+        note: "Après déduction de la provision, les diligences réalisées représentent 620 € TTC à régler. L’atelier à venir est exclu de ce calcul. Le cabinet remettra un compte détaillé avant le règlement définitif.",
+        source: {
+          label: "Code de déontologie des avocats, art. 12",
+          url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047776364",
+        },
       },
     ],
   },
   aide: {
     context:
-      "Le Cabinet des Alizés vérifie deux missions d’aide juridictionnelle avant de relancer la CARPA.",
+      "Le Cabinet des Alizés suit la rétribution de deux missions judiciaires au titre de l’aide juridictionnelle.",
     panels: [
       {
         kind: "table",
@@ -342,33 +399,49 @@ export const operations = {
           ["Dunes", "Attestation à corriger", "Greffe"],
           ["Orée", "Paiement à vérifier", "CARPA"],
         ],
-        note: "Pour Dunes, la correction porte sur la référence de la décision. Seul le dossier Orée a déjà été transmis.",
+        note: "Pour Dunes, le cabinet demande au greffe de corriger la référence portée sur l’attestation de mission. Pour Orée, il vérifie la désignation de l’avocat et le règlement de la mission.",
+        source: {
+          label: "Décret n° 2020-1717, art. 110",
+          url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042873142",
+        },
       },
       {
         kind: "timeline",
         label: "Mission Orée",
-        title: "Suivi de l’attestation de fin de mission",
+        title: "De la désignation au paiement",
         events: [
-          ["6 oct.", "Décision enregistrée", "Référence interne · Orée"],
+          [
+            "6 oct.",
+            "Décision d’admission enregistrée",
+            "Désignation de l’avocat vérifiée.",
+          ],
           [
             "12 nov.",
-            "Attestation reçue",
-            "Référence de la décision vérifiée.",
+            "Attestation de mission reçue",
+            "Nature de la procédure et diligences vérifiées.",
           ],
-          ["16 nov.", "Transmission à la CARPA", "Règlement en attente."],
+          [
+            "16 nov.",
+            "Attestation transmise à la CARPA",
+            "Règlement en attente.",
+          ],
           [
             "11 déc.",
             "Relance prévue",
             "Vérifier le paiement avant de contacter la CARPA.",
           ],
         ],
-        note: "Au 12 décembre, la relance reste visible tant que le paiement n’est pas enregistré.",
+        note: "Le bureau d’aide juridictionnelle adresse la copie de la décision d’admission à la CARPA. La relance du 11 décembre est un rappel interne du cabinet.",
+        source: {
+          label: "Décret n° 96-887, annexe, art. 13 et 15",
+          url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053775901",
+        },
       },
     ],
   },
   remise: {
     context:
-      "Pour clore le suivi des reprises aux Saules, le cabinet remet au conseil de la résidence les justificatifs des travaux.",
+      "Pour clore le suivi des reprises aux Saules, le cabinet remet les justificatifs à l’avocat qui lui succède, expressément mandaté par la résidence.",
     panels: [
       {
         kind: "table",
@@ -380,18 +453,26 @@ export const operations = {
           ["Pièce n° 2", "Fiche de l’électricien", "PDF"],
           ["Pièce n° 3", "Levée des réserves", "PDF et original papier"],
         ],
-        note: "L’empreinte de la fiche de l’électricien correspond au fichier d’origine rattaché à la remise.",
+        note: "L’empreinte de la fiche correspond au fichier d’origine. Le cabinet vérifie aussi que le confrère reçoit sans délai tous les éléments nécessaires à la reprise du dossier.",
+        source: {
+          label: "CNB · Règlement intérieur national, art. 9.2",
+          url: "https://cnb.avocat.fr/medias/rinconsolide-final---maj-26112026-6b07ed11935589.44008166.pdf#page=17",
+        },
       },
       {
         kind: "fields",
-        label: "Réception",
-        title: "Remise au conseil de la résidence",
+        label: "Accusé de remise",
+        title: "Remise au confrère successeur",
         rows: [
           ["Archive", "Trois copies et inventaire Word"],
           ["Original papier", "Procès-verbal signé du 30 novembre"],
           ["Accusé joint", "Reçu du 2 décembre signé par le destinataire"],
         ],
-        note: "Le reçu précise quel original a été remis en main propre en complément du lot numérique.",
+        note: "Le reçu identifie l’original remis en main propre. Ni cette remise ni la levée de la réserve ne fixent à elles seules la date de réception des travaux, point de départ de la garantie de parfait achèvement.",
+        source: {
+          label: "Code civil, art. 1792-6",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552",
+        },
       },
     ],
     link: {
@@ -401,7 +482,7 @@ export const operations = {
   },
   expurgation: {
     context:
-      "Dans le dossier fictif des Ateliers du Lin, le cabinet prépare pour l’expert une copie du relevé de livraison.",
+      "Les Ateliers du Lin demandent au cabinet une copie du bon de réception des plans pour leur suivi technique, sans le nom du contact.",
     panels: [
       {
         kind: "compare",
@@ -412,10 +493,14 @@ export const operations = {
           "Accès par la cour. Contact sur place · *Léa Prunel*. Réception des plans le 5 novembre.",
         ],
         right: [
-          "Copie pour l’expert",
+          "Copie pour le client",
           "Accès par la cour. Contact sur place · ▬▬▬▬▬. Réception des plans le 5 novembre.",
         ],
-        note: "L’expert peut vérifier la date de remise des plans sans connaître le nom de la personne présente.",
+        note: "Le client peut vérifier la date de remise des plans sans diffuser le nom du contact auprès de son équipe technique.",
+        source: {
+          label: "RGPD, art. 5, § 1, c) · Minimisation",
+          url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_5",
+        },
       },
       {
         kind: "fields",
@@ -424,10 +509,14 @@ export const operations = {
         rows: [
           ["Zone retirée", "Nom du contact · page 1"],
           ["Mention conservée", "Réception des plans le 5 novembre"],
-          ["Copie relue", "Bon de réception expurgé.pdf"],
+          ["Copie relue", "PDF expurgé pour les Ateliers du Lin"],
           ["Original", "Conservé au dossier, exclu de la remise"],
         ],
-        note: "La copie vérifiée est celle qui figure dans la sélection destinée à l’expert.",
+        note: "Le cabinet relit toutes les pages du PDF destiné au client. Retirer un nom ne suffit pas à garantir l’anonymat du contact.",
+        source: {
+          label: "CNIL · L’anonymisation de données personnelles",
+          url: "https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles",
+        },
       },
     ],
   },
@@ -441,22 +530,30 @@ export const operations = {
         title: "Pièces sélectionnées",
         columns: ["N°", "Intitulé", "Contrôle"],
         rows: [
-          ["1", "Décision de refus", "PDF · 210 Ko"],
-          ["2", "Demande initiale", "PDF · 450 Ko"],
-          ["2", "Accusé de réception", "Numéro déjà pris"],
+          ["1", "Décision de refus de subvention", "PDF · 210 Ko"],
+          ["2", "Demande de subvention", "PDF · 450 Ko"],
+          ["2", "Accusé de réception de la demande", "Numéro déjà pris"],
         ],
-        note: "La troisième copie reprend le numéro 2. Le cabinet corrige la numérotation avant de constituer l’archive.",
+        note: "Le numéro 2 est répété. Le cabinet rétablit une numérotation continue et croissante et vérifie que chaque intitulé permet d’identifier la pièce.",
+        source: {
+          label: "Code de justice administrative, art. R. 412-2",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036782817",
+        },
       },
       {
         kind: "document",
-        label: "Archive prête",
-        title: "Inventaire après correction",
+        label: "Lot préparé",
+        title: "Inventaire des annexes après correction",
         paragraphs: [
-          "001 Decision de refus.pdf",
-          "002 Demande initiale.pdf",
-          "*003 Accuse de reception.pdf*",
+          "001 Decision de refus de subvention.pdf",
+          "002 Demande de subvention.pdf",
+          "*003 Accuse de reception de la demande.pdf*",
         ],
-        note: "L’archive contient les copies et leur inventaire. Le dépôt s’effectue ensuite depuis le compte Télérecours du cabinet.",
+        note: "Le cabinet décompresse le ZIP puis dépose la requête et chaque pièce séparément sur Télérecours. Il joint l’inventaire détaillé, sauf s’il choisit de le faire générer par Télérecours.",
+        source: {
+          label: "Code de justice administrative, art. R. 414-5",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042416950",
+        },
       },
     ],
   },
@@ -470,13 +567,17 @@ export const operations = {
         title: "Deux environnements de travail",
         left: [
           "Sur mon ordinateur",
-          "Camille essaie Peritumia avec Docker sur son poste et prépare une trame privée.",
+          "Camille essaie Peritumia avec Docker sur son poste et prépare une trame privée avec des données fictives.",
         ],
         right: [
           "Sur le serveur du cabinet",
           "L’équipe utilise ses propres domaines en HTTPS. La messagerie du cabinet sert aux invitations.",
         ],
-        note: "Pour travailler à plusieurs à distance, le cabinet retient l’installation serveur.",
+        note: "Pour travailler à distance, le cabinet choisit le serveur. Avant d’y déposer un dossier réel, il vérifie les accès, la sécurité des échanges et la restauration des sauvegardes.",
+        source: {
+          label: "RGPD, art. 32 · Sécurité du traitement",
+          url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_32",
+        },
       },
       {
         kind: "fields",
@@ -514,14 +615,18 @@ export const operations = {
       {
         kind: "table",
         label: "Membres",
-        title: "Équipe du Cabinet des Alizés",
+        title: "Cabinet des Alizés · Exemples de rôles",
         columns: ["Membre", "Rôle", "Exemple d’usage"],
         rows: [
           ["Camille", "Administratrice", "Inviter un membre"],
           ["Noé", "Éditeur", "Préparer le courrier"],
           ["Lou", "Lectrice", "Consulter le projet"],
         ],
-        note: "Ces rôles s’appliquent dans le cabinet, sur les dossiers accessibles à chacun.",
+        note: "Ces rôles s’exercent sur les dossiers accessibles à chacun. Camille vérifie les habilitations et rappelle aux membres de l’équipe les consignes de secret professionnel.",
+        source: {
+          label: "CNB · Règlement intérieur national, art. 2.3",
+          url: "https://cnb.avocat.fr/medias/rinconsolide-final---maj-26112026-6b07ed11935589.44008166.pdf#page=9",
+        },
       },
     ],
     link: {
@@ -539,18 +644,23 @@ export const operations = {
         title: "Azur · Règles du dossier",
         rows: [
           ["Équipe autorisée", "Camille Laurent, Noé Martin et Iris Valin"],
-          ["IA autorisée", "Ollama local uniquement"],
-          ["Nom du client", "Masquage obligatoire"],
-          ["Exports", "Camille Laurent · Deux visas sur la même version Word"],
+          ["IA autorisée", "Ollama sur le serveur local uniquement"],
+          ["Masquage avant envoi à l’IA", "Nom exact du client"],
+          ["Exports", "Réservés à Camille Laurent"],
+          ["Versions Word", "Deux visas successifs sur la même version"],
         ],
-        note: "Camille soumet la version 3 de la consultation à Noé pour une première relecture.",
+        note: "Ces règles internes ne suffisent pas à préserver le secret. Camille contrôle aussi la configuration d’Ollama, les variantes du nom et les autres éléments identifiants avant tout envoi.",
+        source: {
+          label: "Secret professionnel · Loi du 31 décembre 1971, art. 66-5",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802",
+        },
       },
       {
         kind: "timeline",
         label: "Journal",
         title: "Consultation Word · Version 3",
         events: [
-          ["9 déc.", "Camille Laurent", "Soumet la version 3."],
+          ["9 déc.", "Camille Laurent", "Soumet la version 3 à Noé."],
           ["10 déc.", "Noé Martin", "Donne le premier visa."],
           ["11 déc.", "Iris Valin", "Donne le second visa sur la version 3."],
         ],
@@ -560,7 +670,7 @@ export const operations = {
   },
   fournisseurs: {
     context:
-      "Sur son installation locale, Camille compare les connexions proposées pour préparer la note de négociation Rivage.",
+      "Sur son installation locale, Camille compare les connexions IA avec un exemple de négociation entièrement fictif.",
     panels: [
       {
         kind: "compare",
@@ -572,9 +682,13 @@ export const operations = {
         ],
         right: [
           "Compte ChatGPT",
-          "Camille choisit son compte personnel et utilise le quota de son forfait éligible ou ses crédits.",
+          "Sur une installation locale, Camille peut utiliser le quota de son forfait éligible ou ses crédits.",
         ],
-        note: "Dans cet exemple, Camille retient son compte ChatGPT. Le passage à la clé API exige un changement explicite.",
+        note: "Le passage du compte à la clé API exige un choix explicite. Aucun de ces modes de facturation n’autorise à lui seul l’envoi de données confidentielles. Camille écarte les dossiers réels de cet essai.",
+        source: {
+          label: "CNIL · Précautions d’usage de l’IA générative",
+          url: "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+        },
       },
       {
         kind: "fields",
@@ -586,7 +700,7 @@ export const operations = {
           ["Modèle", "Modèle de texte installé sur le poste"],
           ["Clé", "Aucune dans cet exemple"],
         ],
-        note: "Sur son installation, Camille peut tester la connexion et choisir un modèle disponible. La démo ne contacte aucun fournisseur.",
+        note: "Camille vérifie que le modèle s’exécute sur son poste et contrôle les journaux et les connexions sortantes. La démo ne contacte aucun fournisseur.",
       },
     ],
     link: {
@@ -596,7 +710,7 @@ export const operations = {
   },
   temporaire: {
     context:
-      "Avant de préparer une relance pour La Verrière, Noé vérifie les extraits retenus dans une session temporaire.",
+      "Pour préparer le courrier de La Verrière, Noé relit la demande destinée au modèle local autorisé par le cabinet.",
     panels: [
       {
         kind: "compare",
@@ -604,13 +718,17 @@ export const operations = {
         title: "Passages de la demande à l’assistant",
         left: [
           "Sélection initiale",
-          "Pour la librairie *La Verrière*, demander les factures de chauffage. Prochain rendez-vous le 17 décembre.",
+          "Pour *la librairie La Verrière*, demander les factures de chauffage. Prochain rendez-vous le 17 décembre.",
         ],
         right: [
           "Après relecture",
           "Pour *[CLIENT]*, demander les factures de chauffage.",
         ],
-        note: "Noé masque le nom de la librairie et retire la date du rendez-vous, inutile à la rédaction.",
+        note: "Noé retire la date inutile et masque le nom. Le remplacement reste réversible et ne garantit pas l’anonymat. Noé contrôle le reste de la demande avant l’envoi.",
+        source: {
+          label: "CNIL · Minimisation des données",
+          url: "https://www.cnil.fr/fr/definition/minimisation",
+        },
       },
       {
         kind: "document",
@@ -620,7 +738,7 @@ export const operations = {
           "Madame, Monsieur,",
           "Pour le compte de la librairie *La Verrière*, nous vous remercions de nous adresser les factures de chauffage collectif correspondant au relevé de juillet à novembre.",
         ],
-        note: "La conversation temporaire et ses nouveaux imports restent hors de la base. Noé peut enregistrer le brouillon séparément.",
+        note: "Peritumia ne conserve ni la conversation temporaire ni ses nouveaux imports en base. Le fournisseur peut garder ses propres journaux. Si Noé enregistre le brouillon, il restera dans son espace.",
       },
     ],
     link: {

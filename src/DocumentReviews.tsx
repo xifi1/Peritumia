@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { api } from "./api";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { downloadBlob } from "./download";
 import { Modal } from "./components";
 import type { Piece } from "./types";
@@ -29,7 +30,7 @@ type Props = {
 };
 type Screen = "table" | "rules" | "setup";
 type Selection = { pieceId: string; columnId: string };
-type Mutation = (input: object, next?: Screen) => Promise<void>;
+type Mutation = (input: object, clear: () => Promise<void>) => Promise<void>;
 export default function DocumentReviews({
   matterId,
   pieces,
@@ -90,7 +91,53 @@ export default function DocumentReviews({
       );
     });
   }
-  const mutate: Mutation = async (input, next = "table") => {
+  const opening = useRef(false);
+  function resumeReview(key: string) {
+    if (busy || readOnly || error || cell) return;
+    const view = key.startsWith("review-cell:")
+      ? "table"
+      : key.startsWith("review-setup:")
+        ? "setup"
+        : key.startsWith("review-rules:")
+          ? "rules"
+          : undefined;
+    if (!view) return;
+    if (!data || !sheet) {
+      if (!opening.current) {
+        opening.current = true;
+        void load(view).finally(() => {
+          opening.current = false;
+        });
+      }
+      return;
+    }
+    if (
+      key === "review-setup:" + sheet.revision ||
+      (data.admin && key === "review-rules:" + data.policy.revision)
+    ) {
+      setScreen(view);
+      return true;
+    }
+    if (view !== "table" || outdated) return;
+    for (const row of sheet.rows) {
+      const column = columns.find(
+        (col) =>
+          key === `review-cell:${row.pieceId}:${col.id}:${sheet.revision}`,
+      );
+      if (!column) continue;
+      const state = row.results[column.id]?.state;
+      if (state !== "open" && !(data.admin && state === "pending")) return;
+      setScreen("table");
+      setCell({ pieceId: row.pieceId, columnId: column.id });
+      return true;
+    }
+  }
+  useResumeInput(matterId, resumeReview);
+  useResumeInput(
+    "",
+    (key) => key.startsWith("review-rules:") && resumeReview(key),
+  );
+  const mutate: Mutation = async (input, clear) => {
     if (!data) return;
     await perform(async () => {
       const d = await api<ReviewData>(base, {
@@ -98,8 +145,9 @@ export default function DocumentReviews({
         policy: data.policy.revision,
         ...input,
       });
+      await clear();
       setData(d);
-      setScreen(next);
+      setScreen("table");
       setCell(undefined);
     });
   };
@@ -165,6 +213,7 @@ export default function DocumentReviews({
           >
             {screen === "setup" && (
               <Setup
+                matterId={matterId}
                 data={data}
                 pieces={pieces}
                 mutate={mutate}
@@ -280,6 +329,8 @@ export default function DocumentReviews({
                 }}
               >
                 <Cell
+                  matterId={matterId}
+                  revision={sheet.revision}
                   row={current}
                   column={selected}
                   mutate={mutate}
@@ -470,15 +521,19 @@ function Matrix({
 }
 
 function Cell({
+  matterId,
+  revision,
   row,
   column,
   readOnly,
-  busy,
+  busy: saving,
   admin,
   mutate,
   onSource,
   clauses,
 }: {
+  matterId: string;
+  revision: number;
   row: ReviewRow;
   column: ReviewColumn;
   readOnly: boolean;
@@ -493,23 +548,40 @@ function Cell({
     [note, setNote] = useState(""),
     [selected, setSelected] = useState(cell.selected);
   const editable = !readOnly && cell.state === "open";
+  const draft = useInputDraft(
+    editable || (!readOnly && admin && cell.state === "pending")
+      ? `review-cell:${row.pieceId}:${column.id}:${revision}`
+      : null,
+    matterId,
+    { answer, note, selected },
+    (saved) => {
+      setAnswer(saved.answer);
+      setNote(saved.note);
+      setSelected(saved.selected);
+    },
+  );
   const hit = cell.findings[selected];
+  const busy = saving || !draft.ready;
   const preview = { ...cell, answer, selected };
   const needs = needsApproval(column, preview);
   const submit = (action: string) =>
-    void mutate({
-      action,
-      answer,
-      selected,
-      note,
-      pieceId: row.pieceId,
-      columnId: column.id,
-    });
+    void mutate(
+      {
+        action,
+        answer,
+        selected,
+        note,
+        pieceId: row.pieceId,
+        columnId: column.id,
+      },
+      draft.clear,
+    );
   return (
     <div className="review-body">
       <h3>
         {row.name} · {cellStates[cell.state]}
       </h3>
+      {draft.status}
       <div className="review-extract">
         <span>
           {row.read}/{row.total} pages ou blocs de texte accessibles ·{" "}
@@ -793,12 +865,13 @@ function ColumnSettings({
   );
 }
 function Setup({
+  matterId,
   data,
   pieces: documents,
   busy,
   back,
   mutate,
-}: Settings & { pieces: Piece[] }) {
+}: Settings & { pieces: Piece[]; matterId: string }) {
   const pieces = [...documents].sort(
     (a, b) => (a.number ?? 0) - (b.number ?? 0),
   );
@@ -811,6 +884,18 @@ function Setup({
   );
   const [confirmReplace, confirm] = useState(false);
   const [retry, setRetry] = useState(false);
+  const draft = useInputDraft(
+    "review-setup:" + sheet.revision,
+    matterId,
+    { columns, pieceIds },
+    (saved) => {
+      setColumns(saved.columns);
+      setPieceIds(
+        saved.pieceIds.filter((id) => pieces.some((p) => p.id === id)),
+      );
+      confirm(false);
+    },
+  );
   const next = [...columns, ...policy.rules];
   const replacing =
     sheet.rows.length > 0 &&
@@ -831,15 +916,20 @@ function Setup({
       className="review-body"
       onSubmit={(e) => {
         e.preventDefault();
-        void mutate({
-          action: "run",
-          columns,
-          pieceIds,
-          confirmReplace,
-          retry,
-        });
+        if (!draft.ready) return;
+        void mutate(
+          {
+            action: "run",
+            columns,
+            pieceIds,
+            confirmReplace,
+            retry,
+          },
+          draft.clear,
+        );
       }}
     >
+      {draft.status}
       <div className="review-toolbar">
         <strong>
           Pièces retenues · {pieceIds.length} / {pieces.length}
@@ -968,6 +1058,7 @@ function Setup({
           className="primary"
           disabled={
             busy ||
+            !draft.ready ||
             !pieceIds.length ||
             !next.length ||
             (replacing && !confirmReplace)
@@ -993,16 +1084,23 @@ function Rules({
 }: Settings & { clauses: Clause[] }) {
   const { admin, policy } = data;
   const [rules, setRules] = useState(policy.rules);
+  const draft = useInputDraft(
+    admin ? "review-rules:" + policy.revision : null,
+    "",
+    { rules },
+    (saved) => setRules(saved.rules),
+  );
   const latest = latestPublishedClauses(clauses);
-  const editable = admin && !busy;
+  const editable = admin && !busy && draft.ready;
   return (
     <form
       className="review-body"
       onSubmit={(e) => {
         e.preventDefault();
-        if (editable) void mutate({ action: "rules", rules });
+        if (editable) void mutate({ action: "rules", rules }, draft.clear);
       }}
     >
+      {draft.status}
       <p>
         Ces règles s’appliquent aux tableaux de tous les dossiers du cabinet.
         Évitez les informations propres à un client. Seule l’administration du

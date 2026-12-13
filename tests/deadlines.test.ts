@@ -14,6 +14,8 @@ test("Échéances confirmées : source, responsable, rappels, droits par dossier
   await import("../server/auth");
   const { deadlineMembers, listDeadlines, saveDeadline } =
     await import("../server/deadlines");
+  const { readInputDrafts, saveInputDraft } =
+    await import("../server/input-drafts");
   const workspaceId = randomUUID();
   const admin: Access = {
     workspaceId,
@@ -72,6 +74,100 @@ test("Échéances confirmées : source, responsable, rappels, droits par dossier
           size: 12,
         });
       }
+      const pendingId = randomUUID();
+      const scope = {
+        userId: admin.userId,
+        workspaceId,
+        matterId: matter,
+        key: "deadline-new",
+      };
+      const saveForm = (revision: number, title: string) =>
+        saveInputDraft({
+          ...scope,
+          revision,
+          values: { id: pendingId, title },
+        });
+      const first = saveForm(0, "Premier texte");
+      const second = saveForm(first.revision, content.title);
+      const submission = (revision: number) => ({
+        id: pendingId,
+        expected: 0,
+        content,
+        inputDraft: {
+          userId: admin.userId,
+          workspaceId,
+          key: scope.key,
+          revision,
+        },
+      });
+      assert.throws(() => saveDeadline(matter, submission(first.revision)), {
+        status: 409,
+      });
+      assert.throws(
+        () =>
+          as(editor, () => saveDeadline(matter, submission(second.revision))),
+        { status: 403 },
+      );
+      assert.deepEqual(listDeadlines(matter), []);
+      assert.throws(
+        () =>
+          saveDeadline(matter, {
+            ...submission(second.revision),
+            content: { ...content, assigneeId: reader.userId },
+          }),
+        { status: 400 },
+      );
+      assert.deepEqual(readInputDrafts(scope), {
+        revision: second.revision,
+        values: { id: pendingId, title: content.title },
+      });
+      const fromDraft = saveDeadline(matter, submission(second.revision));
+      assert.equal(fromDraft.revision, 1);
+      assert.deepEqual(readInputDrafts(scope), {
+        revision: second.revision + 1,
+        values: null,
+      });
+      const third = saveForm(second.revision + 1, "Autre échéance");
+      assert.deepEqual(
+        saveDeadline(matter, submission(second.revision)),
+        fromDraft,
+      );
+      assert.throws(
+        () =>
+          saveDeadline(matter, {
+            ...submission(second.revision),
+            id: randomUUID(),
+          }),
+        { status: 409 },
+      );
+      assert.equal(listDeadlines(matter).length, 1);
+      assert.deepEqual(readInputDrafts(scope), {
+        revision: third.revision,
+        values: { id: pendingId, title: "Autre échéance" },
+      });
+
+      const editKey = { ...scope, key: "deadline-" + pendingId };
+      saveInputDraft({
+        ...editKey,
+        revision: 0,
+        values: { id: pendingId, title: "Révision" },
+      });
+      const edit = {
+        id: pendingId,
+        expected: 1,
+        content: { ...content, title: "Révision" },
+        inputDraft: { ...submission(1).inputDraft, key: editKey.key },
+      };
+      assert.equal(saveDeadline(matter, edit).revision, 2);
+      assert.equal(saveDeadline(matter, edit).revision, 2);
+      assert.equal(
+        saveDeadline(matter, submission(second.revision)).revision,
+        2,
+      );
+      assert.equal(listDeadlines(matter)[0].title, "Révision");
+      store.db
+        .prepare("DELETE FROM matter_deadlines WHERE matter_id=? AND id=?")
+        .run(matter, pendingId);
       assert.equal(deadlineMembers(matter).members.length, 2);
       assert.deepEqual(
         deadlineMembers(other).members.map((m) => m.id),

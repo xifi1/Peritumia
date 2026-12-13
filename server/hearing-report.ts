@@ -3,6 +3,7 @@ import { createHash, randomUUID } from "node:crypto";
 import { z } from "zod";
 import type { Draft, Matter } from "../src/types";
 import { findWorkflow, invalidWordCharacter } from "../shared/workflows";
+import { consumeInputDraft } from "./input-drafts";
 import { currentAccess } from "./access";
 import { saveDeadline } from "./deadlines";
 import { htmlToWord } from "./office";
@@ -21,6 +22,13 @@ db.exec(`CREATE TABLE IF NOT EXISTS hearing_reports (
 const date = z.iso.date().refine((value) => value >= "1000-01-01");
 const reportSchema = z.object({
   requestId: z.uuid(),
+  inputDraft: z
+    .object({
+      userId: z.uuid(),
+      workspaceId: z.uuid(),
+      revision: z.int().nonnegative(),
+    })
+    .optional(),
   hearingDate: date,
   court: z.string().trim().min(1).max(220),
   subject: z.string().trim().min(1).max(300),
@@ -48,8 +56,13 @@ const fail = (message: string, status = 400) =>
   new PublicError(message, status);
 
 export async function saveHearingReport(matterId: string, input: unknown) {
-  const { userId } = currentAccess(true);
-  const form = reportSchema.parse(input);
+  const { userId, workspaceId } = currentAccess(true);
+  const { inputDraft, ...form } = reportSchema.parse(input);
+  if (
+    inputDraft &&
+    (inputDraft.userId !== userId || inputDraft.workspaceId !== workspaceId)
+  )
+    throw fail("Le compte ou l’espace actif a changé.", 403);
   const { adjournment } = form;
   if (adjournment && adjournment.dueDate <= form.hearingDate)
     throw fail("La date de renvoi doit être postérieure à l’audience.");
@@ -126,6 +139,8 @@ export async function saveHearingReport(matterId: string, input: unknown) {
       matterId,
       updatedAt: new Date().toISOString(),
     };
+    if (inputDraft)
+      consumeInputDraft("hearing-report", matterId, inputDraft.revision);
     writeDraft(draft, bytes.toString("base64"));
     if (adjournment) {
       const [version] = draftVersions(draft.id);

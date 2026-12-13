@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import type { APIRequestContext } from "@playwright/test";
 import JSZip from "jszip";
 import type { Clause, ClauseText } from "../../shared/clauses";
+import { findWorkflow } from "../../shared/workflows";
 import { test, expect } from "./fixtures";
 
 const headers = { "x-peritumia-client": "local" };
@@ -228,6 +229,90 @@ test("Assembler un contrat pour un dossier conserve les valeurs partagées et le
       inserted.getByText(word.controls[0].text, { exact: true }),
     ).toBeVisible();
   }
+});
+
+test("Reprendre l’accord de confidentialité préserve les trois rubriques et les révisions choisies", async ({
+  page,
+  context,
+}) => {
+  const api = context.request;
+  const template = findWorkflow("accord-confidentialite")!;
+  const clauses = [];
+  for (const label of ["Périmètre", "Durée", "Restitution"]) {
+    clauses.push(
+      await publish(api, {
+        title: label + " du projet Boréal",
+        family: "Variantes du cabinet",
+        body: label + " retenu pour {{Nom du projet}}.",
+      }),
+    );
+  }
+  async function open() {
+    await page.goto("/app");
+    await page
+      .getByRole("button", { name: "Modèles juridiques", exact: true })
+      .click();
+    await page
+      .getByRole("button", { name: /Accord de confidentialité/ })
+      .click();
+    await page
+      .getByRole("button", { name: "Assembler avec le clausier" })
+      .click();
+  }
+  const form = page.getByRole("dialog");
+  await open();
+  for (const [i, label] of ["Périmètre", "Durée", "Restitution"].entries()) {
+    await form.getByLabel(label, { exact: true }).selectOption(clauses[i].id);
+  }
+  await form.getByLabel("Nom du projet", { exact: true }).fill("Boréal");
+  const preview = form.getByRole("complementary", {
+    name: "Aperçu des clauses",
+  });
+  await expect(
+    preview.getByText("5. Durée et fin des échanges · Restitution"),
+  ).toBeVisible();
+  await expect(
+    preview.getByText("Restitution retenu pour Boréal."),
+  ).toBeVisible();
+  await expect(
+    form.getByText("Brouillon enregistré", { exact: false }).first(),
+  ).toBeVisible();
+  await publish(
+    api,
+    {
+      ...clauses[2],
+      body: "Version ultérieure : {{Nom du projet}}.",
+    },
+    clauses[2],
+  );
+  await open();
+  await expect(form.getByLabel("Nom du projet", { exact: true })).toHaveValue(
+    "Boréal",
+  );
+  await expect(
+    preview.getByText("Restitution retenu pour Boréal."),
+  ).toBeVisible();
+  await expect(
+    form.getByLabel("Restitution", { exact: true }).locator("option:checked"),
+  ).toContainText("v1");
+  for (const field of template.fields.filter((f) => f.required)) {
+    await form.getByLabel(field.label).fill("Saisie " + field.id);
+  }
+  const generated = page.waitForResponse(
+    (response) =>
+      new URL(response.url()).pathname === "/api/drafts/assemble" &&
+      response.request().method() === "POST",
+  );
+  await form.getByRole("button", { name: "Créer le contrat Word" }).click();
+  const response = await generated;
+  expect(response.ok(), await response.text()).toBe(true);
+  const document = await response.json();
+  for (const clause of clauses)
+    expect(document.html).toContain(`pt-clause:${clause.id}:1`);
+  expect(document.html).not.toContain("Version ultérieure");
+  await expect(page.getByLabel("Titre du document")).toHaveValue(
+    document.title,
+  );
 });
 
 test("Sur mobile, un clausier sans publication conserve la préparation et la session temporaire ouvre une trame sans l’enregistrer", async ({

@@ -119,7 +119,7 @@ export default function TemplateWordFile({
             />
           </label>
         )}
-        {info && (
+        {info && (file || revisionId) && (
           <button className="text-button" type="button" onClick={download}>
             <DownloadSimple size={16} aria-hidden /> Télécharger le fichier
             source

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import App from "./App";
+import { InputDraftProvider } from "./inputDrafts";
 import {
   IdentityConfirmation,
   proof,
@@ -296,12 +297,16 @@ export default function Auth() {
       <>
         <IdentityConfirmation key={identity.user.id + identity.workspace.id} />
         <SessionWarning session={identity.session} />
-        <App
+        <InputDraftProvider
           key={`${identity.user.id}:${identity.workspace.id}:${identity.workspace.role}:${identity.accessEpoch ?? 0}`}
           identity={identity}
-          onIdentityChange={setIdentity}
-          onLogout={logout}
-        />
+        >
+          <App
+            identity={identity}
+            onIdentityChange={setIdentity}
+            onLogout={logout}
+          />
+        </InputDraftProvider>
       </>
     );
   return (

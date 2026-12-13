@@ -9,6 +9,7 @@ import {
 import { z } from "zod";
 import { renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { consumeInputDraft, initInputDrafts } from "./input-drafts";
 import { db, dataDir, list } from "./store";
 import { checkAdminTransfer } from "./matter-policy";
 import { serverMode } from "./runtime";
@@ -52,6 +53,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT UNIQUE 
 CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY,name TEXT NOT NULL,kind TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS memberships(user_id TEXT NOT NULL REFERENCES users(id),workspace_id TEXT NOT NULL REFERENCES workspaces(id),role TEXT NOT NULL,PRIMARY KEY(user_id,workspace_id));
 CREATE TABLE IF NOT EXISTS invitations(id TEXT PRIMARY KEY,workspace_id TEXT NOT NULL REFERENCES workspaces(id),email TEXT NOT NULL,role TEXT NOT NULL,token_hash TEXT UNIQUE NOT NULL,expires INTEGER NOT NULL);`);
+initInputDrafts();
 db.exec(`CREATE TABLE IF NOT EXISTS onboarding(
   user_id TEXT NOT NULL REFERENCES users(id),
   workspace_id TEXT NOT NULL REFERENCES workspaces(id),
@@ -895,12 +897,28 @@ accountApi.post("/workspace", (req, res) => {
   });
   res.json(identity(accessFor(access.sessionId)!));
 });
-accountApi.post("/teams", (req, res) => {
+accountApi.post("/teams", async (req, res) => {
   const access = currentAccess(),
     name = z.string().trim().min(1).max(120).parse(req.body.name),
     id = randomUUID();
+  const inputDraft = z
+    .object({
+      key: z.enum(["account-new-team", "onboarding-team-name"]),
+      userId: z.uuid(),
+      workspaceId: z.uuid(),
+      revision: z.int().nonnegative(),
+    })
+    .optional()
+    .parse(req.body.inputDraft);
+  if (
+    inputDraft &&
+    (access.userId !== inputDraft.userId ||
+      access.workspaceId !== inputDraft.workspaceId)
+  )
+    throw error("Le compte ou l’espace actif a changé.", 403);
   db.exec("BEGIN");
   try {
+    if (inputDraft) consumeInputDraft(inputDraft.key, "", inputDraft.revision);
     db.prepare("INSERT INTO workspaces VALUES(?,?,?)").run(id, name, "team");
     db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
       access.userId,

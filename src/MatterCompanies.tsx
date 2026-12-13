@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { ArrowUpRight, Buildings } from "@phosphor-icons/react";
 import { api } from "./api";
+import { useResumeInput } from "./inputDrafts";
 import { Busy, Markdown, Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import { IntakeEditor, Review } from "./Intake";
@@ -65,6 +66,13 @@ export default function MatterCompanies({
     return () => req.abort();
   }, [path, revision, update]);
   const company = data?.find((c) => c.id === selected) ?? data?.[0];
+  useResumeInput(matter.id, (key) => {
+    const record = data?.find((c) => key === "bodacc-search:" + c.siren);
+    if (!record || readOnly) return;
+    select(record.id);
+    setTab("bodacc");
+    return true;
+  });
   async function edit() {
     setError("");
     setBusy("Ouverture des parties…");

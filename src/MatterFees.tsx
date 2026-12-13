@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -18,9 +19,10 @@ import {
   type FeeStatement,
 } from "../shared/matter-fees";
 
-type FeeForm =
+type FeeForm = { revision: number } & (
   | { kind: "mission"; scope: string; convention: string; terms: string }
-  | { kind: "entry"; entry: FeeEntry; amount: string };
+  | { kind: "entry"; existing: boolean; entry: FeeEntry; amount: string }
+);
 
 export default function MatterFees({
   matter,
@@ -62,17 +64,103 @@ export default function MatterFees({
     };
   }, [base, reload]);
 
-  function editEntry(entry: FeeEntry) {
+  const feeKey =
+    form?.kind === "entry" && form.existing ? form.entry.id : form?.kind;
+  const autosave = useInputDraft(
+    feeKey && !readOnly ? "fees-" + feeKey : null,
+    matter.id,
+    { form },
+    (saved) => setForm(saved.form),
+  );
+  const outdated = Boolean(
+    form && statement && form.revision !== statement.revision,
+  );
+  const reviewOnly = conflict || outdated;
+  async function open(kind: "mission" | "entry", entry?: FeeEntry) {
+    if (busy || readOnly) return;
     setError("");
-    setForm({
-      kind: "entry",
-      entry,
-      amount:
-        entry.cents === null
-          ? ""
-          : (entry.cents / 100).toFixed(2).replace(".", ","),
+    setBusy(true);
+    try {
+      const current = await api<FeeStatement>(base);
+      setStatement(current);
+      if (kind === "mission") {
+        setForm({
+          kind,
+          revision: current.revision,
+          scope: current.scope,
+          terms: current.terms,
+          convention: current.convention,
+        });
+      } else if (entry) {
+        const existing = !!statement?.entries.some(
+          (row) => row.id === entry.id,
+        );
+        const updated = current.entries.find((row) => row.id === entry.id);
+        const row = updated ?? entry;
+        // A colleague can remove the line after this panel was loaded. Keep its
+        // personal draft available for consultation without recreating the line.
+        if (existing && !updated) setConflict(true);
+        setForm({
+          kind,
+          existing,
+          entry: row,
+          revision: current.revision,
+          amount:
+            row.cents === null
+              ? ""
+              : (row.cents / 100).toFixed(2).replace(".", ","),
+        });
+      }
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  function addEntry() {
+    const now = new Date();
+    const date = [
+      now.getFullYear(),
+      String(now.getMonth() + 1).padStart(2, "0"),
+      String(now.getDate()).padStart(2, "0"),
+    ].join("-");
+    void open("entry", {
+      id: crypto.randomUUID(),
+      kind: "service",
+      date,
+      label: "",
+      cents: null,
+      approval: "",
     });
   }
+  useResumeInput(matter.id, (key, values) => {
+    if (
+      !key.startsWith("fees-") ||
+      !statement ||
+      busy ||
+      readOnly ||
+      form ||
+      error
+    )
+      return;
+    if (key === "fees-mission") void open("mission");
+    else if (key === "fees-entry") addEntry();
+    else {
+      const row = statement.entries.find((r) => key === "fees-" + r.id);
+      if (row) void open("entry", row);
+      else {
+        const saved = (values as { form?: FeeForm } | null)?.form;
+        if (
+          saved?.kind === "entry" &&
+          saved.existing &&
+          key === "fees-" + saved.entry.id
+        ) {
+          setConflict(true);
+          setForm(saved);
+        }
+      }
+    }
+  });
   function changeEntry(changes: Partial<FeeEntry>) {
     if (form?.kind === "entry")
       setForm({ ...form, entry: { ...form.entry, ...changes } });
@@ -80,12 +168,20 @@ export default function MatterFees({
   function close() {
     if (busy) return;
     setForm(undefined);
-    if (conflict) setReload((n) => n + 1);
+    if (reviewOnly) setReload((n) => n + 1);
     else setError("");
   }
   async function save(e: FormEvent, removeEntry = false) {
     e.preventDefault();
-    if (!form || !statement || busy || conflict) return;
+    if (
+      !form ||
+      !statement ||
+      busy ||
+      reviewOnly ||
+      readOnly ||
+      !autosave.ready
+    )
+      return;
     setError("");
     setBusy(true);
     try {
@@ -118,6 +214,7 @@ export default function MatterFees({
       setStatement(
         await api<FeeStatement>(base, { expected: revision, content }),
       );
+      await autosave.clear();
       setForm(undefined);
     } catch (e) {
       setError((e as Error).message);
@@ -207,37 +304,12 @@ export default function MatterFees({
             <div className="matter-work-actions">
               <button
                 className="secondary"
-                onClick={() => {
-                  setError("");
-                  setForm({
-                    kind: "mission",
-                    scope: statement.scope,
-                    terms: statement.terms,
-                    convention: statement.convention,
-                  });
-                }}
+                disabled={busy}
+                onClick={() => void open("mission")}
               >
                 Renseigner la mission
               </button>
-              <button
-                className="secondary"
-                onClick={() => {
-                  const now = new Date();
-                  const date = [
-                    now.getFullYear(),
-                    String(now.getMonth() + 1).padStart(2, "0"),
-                    String(now.getDate()).padStart(2, "0"),
-                  ].join("-");
-                  editEntry({
-                    id: crypto.randomUUID(),
-                    kind: "service",
-                    date,
-                    label: "",
-                    cents: null,
-                    approval: "",
-                  });
-                }}
-              >
+              <button className="secondary" disabled={busy} onClick={addEntry}>
                 Ajouter une ligne au relevé
               </button>
             </div>
@@ -254,7 +326,8 @@ export default function MatterFees({
                 <button
                   className="text-button"
                   aria-label={"Modifier " + item.label}
-                  onClick={() => editEntry(item)}
+                  disabled={busy}
+                  onClick={() => void open("entry", item)}
                 >
                   Modifier
                 </button>
@@ -279,103 +352,124 @@ export default function MatterFees({
           onClose={close}
         >
           <form className="modal-form" onSubmit={save}>
-            {form.kind === "mission" ? (
-              <>
-                <label>
-                  Mission convenue
-                  <textarea
-                    maxLength={4000}
-                    value={form.scope}
-                    onChange={(e) =>
-                      setForm({ ...form, scope: e.target.value })
-                    }
-                  />
-                </label>
-                <label>
-                  Référence de la convention
-                  <input
-                    maxLength={400}
-                    value={form.convention}
-                    onChange={(e) =>
-                      setForm({ ...form, convention: e.target.value })
-                    }
-                  />
-                </label>
-                <label>
-                  Conditions d’honoraires
-                  <textarea
-                    maxLength={2000}
-                    value={form.terms}
-                    onChange={(e) =>
-                      setForm({ ...form, terms: e.target.value })
-                    }
-                  />
-                </label>
-              </>
-            ) : (
-              <>
-                <label>
-                  Nature de la ligne
-                  <select
-                    value={form.entry.kind}
-                    onChange={(e) =>
-                      changeEntry({ kind: e.target.value as FeeKind })
-                    }
-                  >
-                    {feeKinds.map((k) => (
-                      <option value={k} key={k}>
-                        {feeLabels[k]}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label>
-                  Date de la ligne
-                  <input
-                    type="date"
-                    required
-                    value={form.entry.date}
-                    onChange={(e) => changeEntry({ date: e.target.value })}
-                  />
-                </label>
-                <label>
-                  Libellé pour le client
-                  <textarea
-                    required
-                    maxLength={1000}
-                    value={form.entry.label}
-                    onChange={(e) => changeEntry({ label: e.target.value })}
-                  />
-                </label>
-                <label>
-                  Montant TTC en euros{" "}
-                  {form.entry.kind !== "advance" && "(facultatif)"}
-                  <input
-                    inputMode="decimal"
-                    maxLength={12}
-                    required={form.entry.kind === "advance"}
-                    value={form.amount}
-                    onChange={(e) =>
-                      setForm({ ...form, amount: e.target.value })
-                    }
-                  />
-                </label>
-                {form.entry.kind === "agreed" && (
+            {autosave.status}
+            {reviewOnly && (
+              <p role="alert">
+                Le relevé a changé depuis le début de la saisie. Votre brouillon
+                est affiché en lecture seule. Vous pouvez en copier les passages
+                à reprendre avant de l’effacer.
+              </p>
+            )}
+            <fieldset
+              disabled={busy || !autosave.ready || readOnly}
+              className="workflow-fields"
+            >
+              {form.kind === "mission" ? (
+                <>
                   <label>
-                    Référence de l’accord du client
-                    <input
-                      required
-                      maxLength={400}
-                      placeholder="Courriel du 12 mars, avenant signé…"
-                      value={form.entry.approval}
+                    Mission convenue
+                    <textarea
+                      readOnly={reviewOnly}
+                      maxLength={4000}
+                      value={form.scope}
                       onChange={(e) =>
-                        changeEntry({ approval: e.target.value })
+                        setForm({ ...form, scope: e.target.value })
                       }
                     />
                   </label>
-                )}
-              </>
-            )}
+                  <label>
+                    Référence de la convention
+                    <input
+                      readOnly={reviewOnly}
+                      maxLength={400}
+                      value={form.convention}
+                      onChange={(e) =>
+                        setForm({ ...form, convention: e.target.value })
+                      }
+                    />
+                  </label>
+                  <label>
+                    Conditions d’honoraires
+                    <textarea
+                      readOnly={reviewOnly}
+                      maxLength={2000}
+                      value={form.terms}
+                      onChange={(e) =>
+                        setForm({ ...form, terms: e.target.value })
+                      }
+                    />
+                  </label>
+                </>
+              ) : (
+                <>
+                  <label>
+                    Nature de la ligne
+                    <select
+                      disabled={reviewOnly}
+                      value={form.entry.kind}
+                      onChange={(e) =>
+                        changeEntry({ kind: e.target.value as FeeKind })
+                      }
+                    >
+                      {feeKinds.map((k) => (
+                        <option value={k} key={k}>
+                          {feeLabels[k]}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label>
+                    Date de la ligne
+                    <input
+                      readOnly={reviewOnly}
+                      type="date"
+                      required
+                      value={form.entry.date}
+                      onChange={(e) => changeEntry({ date: e.target.value })}
+                    />
+                  </label>
+                  <label>
+                    Libellé pour le client
+                    <textarea
+                      readOnly={reviewOnly}
+                      required
+                      maxLength={1000}
+                      value={form.entry.label}
+                      onChange={(e) => changeEntry({ label: e.target.value })}
+                    />
+                  </label>
+                  <label>
+                    Montant TTC en euros{" "}
+                    {form.entry.kind !== "advance" && "(facultatif)"}
+                    <input
+                      readOnly={reviewOnly}
+                      inputMode="decimal"
+                      maxLength={12}
+                      required={form.entry.kind === "advance"}
+                      value={form.amount}
+                      onChange={(e) =>
+                        setForm({ ...form, amount: e.target.value })
+                      }
+                    />
+                  </label>
+                  {form.entry.kind === "agreed" && (
+                    <label>
+                      Référence de l’accord du client
+                      <input
+                        readOnly={reviewOnly}
+                        required
+                        maxLength={400}
+                        placeholder="Courriel du 12 mars, avenant signé…"
+                        value={form.entry.approval}
+                        onChange={(e) =>
+                          changeEntry({ approval: e.target.value })
+                        }
+                      />
+                    </label>
+                  )}
+                </>
+              )}
+            </fieldset>
             {error && <p role="alert">{error}</p>}
             <div className="modal-footer">
               {form.kind === "entry" &&
@@ -385,7 +479,7 @@ export default function MatterFees({
                   <button
                     type="button"
                     className="danger-text"
-                    disabled={busy || conflict}
+                    disabled={busy || reviewOnly || !autosave.ready || readOnly}
                     onClick={(e) => {
                       if (
                         window.confirm(
@@ -404,9 +498,18 @@ export default function MatterFees({
                 disabled={busy}
                 onClick={close}
               >
-                {conflict ? "Recharger le relevé" : "Annuler"}
+                {reviewOnly ? "Recharger le relevé" : "Annuler"}
               </button>
-              <button className="primary" disabled={busy || conflict}>
+              <button
+                className="primary"
+                disabled={
+                  busy ||
+                  reviewOnly ||
+                  !autosave.ready ||
+                  readOnly ||
+                  !statement
+                }
+              >
                 Enregistrer
               </button>
             </div>

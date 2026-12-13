@@ -16,6 +16,7 @@ import LegiBrowser from "./LegiBrowser";
 import CompanyUse from "./CompanyUse";
 import { legiCitation } from "../shared/legi";
 import { useEffect, useRef, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import {
   FloppyDisk,
   DownloadSimple,
@@ -93,8 +94,8 @@ export default function Editor({
   role: Role;
   matters: Matter[];
   onChange: (d: Draft) => void;
-  onSaved: (d: Draft) => void;
-  onAsk: (question: string, text: string) => void;
+  onSaved: (d: Draft, automatic?: boolean) => void;
+  onAsk: (question: string, text: string, onSuccess?: () => void) => void;
   busy: string;
   answer: string;
   onRestoreNames?: () => void;
@@ -124,8 +125,76 @@ export default function Editor({
     } catch {}
   }
   const [clausesOpen, setClausesOpen] = useState(false);
-  const [legiOpen, setLegiOpen] = useState(false);
+  const [legiOpen, setLegiOpen] = useState<false | "document" | "legacy">(
+    false,
+  );
+  const [resumeFocus, setResumeFocus] = useState<"title" | "instruction">();
+  const titleField = useRef<HTMLInputElement>(null);
+  const instructionField = useRef<HTMLTextAreaElement>(null);
   const [instruction, setInstruction] = useState("");
+  const titleDraft = useInputDraft(
+    savedDraft && !readOnly
+      ? "editor-title:" + draft.id + ":" + draft.updatedAt
+      : null,
+    savedDraft?.matterId ?? "",
+    { title: draft.title },
+    (saved) => {
+      if (saved.title !== draft.title)
+        onChange({ ...draft, title: saved.title });
+    },
+  );
+  const promptDraft = useInputDraft(
+    savedDraft && !readOnly ? "editor-request:" + draft.id : null,
+    savedDraft?.matterId ?? "",
+    { instruction },
+    (saved) => setInstruction(saved.instruction),
+  );
+  useResumeInput(draft.matterId, (key) => {
+    if (!savedDraft || readOnly) return;
+    if (key === "clausier:" + draft.id) {
+      setLegiOpen(false);
+      setClausesOpen(true);
+      return true;
+    }
+    if (
+      key === "search:legi:editor" ||
+      key === "search:legi:editor:" + draft.id
+    ) {
+      setClausesOpen(false);
+      setAssistantHidden(false);
+      setLegiOpen(key === "search:legi:editor" ? "legacy" : "document");
+      return true;
+    }
+    if (key === "editor-request:" + draft.id) {
+      setClausesOpen(false);
+      setLegiOpen(false);
+      setAssistantHidden(false);
+      setResumeFocus("instruction");
+      return true;
+    }
+    if (key === "editor-title:" + draft.id + ":" + draft.updatedAt) {
+      setClausesOpen(false);
+      setLegiOpen(false);
+      setResumeFocus("title");
+      return true;
+    }
+    if (key === "passages:" + draft.id) {
+      setClausesOpen(false);
+      setLegiOpen(false);
+      setAssistantHidden(false);
+      // PassageReview opens the personal revision sheet.
+    }
+  });
+  useEffect(() => {
+    if (resumeFocus === "title" && titleDraft.ready) {
+      titleField.current?.focus();
+      setResumeFocus(undefined);
+    }
+    if (resumeFocus === "instruction" && promptDraft.ready) {
+      instructionField.current?.focus();
+      setResumeFocus(undefined);
+    }
+  }, [resumeFocus, titleDraft.ready, promptDraft.ready]);
   const [selection, setSelection] = useState("");
   const [target, setTarget] = useState<Passage>();
   const [batch, setBatch] = useState(false);
@@ -133,6 +202,7 @@ export default function Editor({
   const [loading, setLoading] = useState(true);
   const [ready, setReady] = useState(false);
   const changes = useRef({ pending: false, generation: 0, saved: 0 });
+  const [officeActivity, setOfficeActivity] = useState(0);
   const [bridgeReady, setBridgeReady] = useState(false);
   const [error, setError] = useState("");
   const [working, setWorking] = useState("");
@@ -158,10 +228,16 @@ export default function Editor({
   const download = useRef<{
     action: "save" | "docx" | "pdf";
     draft: Draft;
+    generation: number;
+    automatic: boolean;
     timer: ReturnType<typeof setTimeout>;
   } | null>(null);
-  const live = useRef({ draft, temporaryWord, onChange, onSaved, onAsk });
-  live.current = { draft, temporaryWord, onChange, onSaved, onAsk };
+  function savedVersion(saved: Draft, automatic: boolean) {
+    void titleDraft.clear();
+    onSaved(saved, automatic);
+  }
+  const live = useRef({ draft, temporaryWord, onChange, savedVersion, onAsk });
+  live.current = { draft, temporaryWord, onChange, savedVersion, onAsk };
 
   useEffect(() => {
     let cancelled = false;
@@ -216,6 +292,7 @@ export default function Editor({
           onDocumentStateChange: (e: { data: boolean }) => {
             if (cancelled) return;
             changes.current.pending = e.data;
+            setOfficeActivity((n) => n + 1);
             if (e.data) {
               changes.current.generation++;
               window.dispatchEvent(new Event("peritumia-office-activity"));
@@ -244,7 +321,12 @@ export default function Editor({
                   { draft: job.draft, url: event.data.url },
                 );
                 if (!cancelled) {
-                  live.current.onSaved(saved);
+                  changes.current.saved = job.generation;
+                  if (
+                    changes.current.generation === job.generation &&
+                    live.current.draft === job.draft
+                  )
+                    live.current.savedVersion(saved, job.automatic);
                   if (saved.matterId !== openingMatter) setRetry((n) => n + 1);
                 }
               } else {
@@ -360,7 +442,7 @@ export default function Editor({
       );
     });
   }
-  async function saveProtected(session: Office) {
+  async function saveProtected(session: Office, automatic: boolean) {
     const edits = changes.current;
     try {
       // Wait for the editing service to acknowledge the last local change.
@@ -381,13 +463,8 @@ export default function Editor({
       );
       if (office.current !== session) return;
       edits.saved = generation;
-      if (edits.generation !== generation || live.current.draft !== snapshot) {
-        setError(
-          "Une version a été enregistrée. Enregistrez aussi vos dernières modifications.",
-        );
-        return;
-      }
-      live.current.onSaved(saved);
+      if (edits.generation === generation && live.current.draft === snapshot)
+        live.current.savedVersion(saved, automatic);
       if (saved.matterId !== session.openingMatter) setRetry((n) => n + 1);
     } catch (error) {
       if (office.current === session) setError((error as Error).message);
@@ -397,7 +474,7 @@ export default function Editor({
   }
   const restricted =
     office.current?.config.document?.permissions?.download === false;
-  function requestDownload(action: "save" | "docx" | "pdf") {
+  function requestDownload(action: "save" | "docx" | "pdf", automatic = false) {
     if (!editor.current || download.current) return;
     setError("");
     setWorking(
@@ -406,7 +483,7 @@ export default function Editor({
         : "Préparation du téléchargement…",
     );
     if (action === "save" && restricted && office.current) {
-      void saveProtected(office.current);
+      void saveProtected(office.current, automatic);
       return;
     }
     const timer = setTimeout(() => {
@@ -416,9 +493,50 @@ export default function Editor({
         "Le document n’a pas été enregistré : Euro-Office n’a pas répondu. Réessayez.",
       );
     }, 90000);
-    download.current = { action, draft: live.current.draft, timer };
+    download.current = {
+      action,
+      draft: live.current.draft,
+      generation: changes.current.generation,
+      automatic,
+      timer,
+    };
     editor.current.downloadAs(action === "pdf" ? "pdf" : "docx");
   }
+  // Only checkpoint an existing document, in its current matter, after the
+  // editor has acknowledged the edits. Transfers and temporary files stay explicit.
+  useEffect(() => {
+    if (
+      !dirty ||
+      !ready ||
+      !savedDraft ||
+      temporaryWord ||
+      readOnly ||
+      working ||
+      error ||
+      sharing ||
+      changes.current.pending ||
+      !draft.title.trim() ||
+      draft.matterId !== savedDraft.matterId ||
+      draft.matterId !== office.current?.openingMatter
+    )
+      return;
+    const timer = window.setTimeout(() => {
+      if (!changes.current.pending && live.current.draft === draft)
+        requestDownload("save", true);
+    }, 5000);
+    return () => window.clearTimeout(timer);
+  }, [
+    dirty,
+    ready,
+    savedDraft?.matterId,
+    temporaryWord,
+    readOnly,
+    working,
+    error,
+    sharing,
+    officeActivity,
+    draft,
+  ]);
   async function temporaryBlob() {
     const bytes = Uint8Array.from(
       atob(live.current.temporaryWord!.base64),
@@ -470,8 +588,9 @@ export default function Editor({
       live.current.onAsk(
         instruction,
         context.selection || context.text || "Document vide.",
+        () =>
+          setInstruction((current) => (current === instruction ? "" : current)),
       );
-      setInstruction("");
     } catch (e) {
       setError((e as Error).message);
     }
@@ -518,8 +637,9 @@ export default function Editor({
         <div className="document-meta">
           <input
             aria-label="Titre du document"
+            ref={titleField}
             value={draft.title}
-            disabled={readOnly || !!working}
+            disabled={readOnly || !!working || !titleDraft.ready}
             onChange={(e) => onChange({ ...draft, title: e.target.value })}
           />
           <select
@@ -536,6 +656,7 @@ export default function Editor({
             ))}
           </select>
         </div>
+        {titleDraft.status}
         {sharing && (
           <DraftSharing
             draft={draft}
@@ -749,6 +870,9 @@ export default function Editor({
       )}
       {clausesOpen && (
         <ClauseLibrary
+          matterId={draft.matterId}
+          documentId={draft.id}
+          temporary={!savedDraft}
           role={role}
           connected={ready && bridgeReady}
           onClose={() => setClausesOpen(false)}
@@ -790,7 +914,7 @@ export default function Editor({
         <button
           className="secondary"
           disabled={readOnly || !bridgeReady || !!working}
-          onClick={() => setLegiOpen(true)}
+          onClick={() => setLegiOpen("document")}
         >
           <Quotes size={17} /> Citer un article LEGI
         </button>
@@ -834,6 +958,8 @@ export default function Editor({
         {!readOnly && (
           <PassageReview
             key={retry + "-" + questionId}
+            draftId={savedDraft?.id}
+            matterId={draft.matterId}
             busy={!!busy || !bridgeReady || !!working}
             answer={answer}
             selection={target}
@@ -866,6 +992,15 @@ export default function Editor({
             onClose={() => setLegiOpen(false)}
           >
             <LegiBrowser
+              key={JSON.stringify([
+                draft.id,
+                draft.matterId,
+                legiOpen,
+                !!savedDraft,
+              ])}
+              editorDocumentId={legiOpen === "legacy" ? undefined : draft.id}
+              temporary={!savedDraft}
+              matterId={draft.matterId}
               onInsert={async (a) => {
                 setWorking("Insertion de la citation…");
                 try {
@@ -936,6 +1071,7 @@ export default function Editor({
             </button>
           </div>
         )}
+        {promptDraft.status}
         <form
           className="writing-input"
           onSubmit={(e) => {
@@ -945,8 +1081,10 @@ export default function Editor({
         >
           <textarea
             aria-label="Instruction de rédaction"
+            ref={instructionField}
             placeholder="Que souhaitez-vous améliorer ?"
             value={instruction}
+            disabled={readOnly || !promptDraft.ready}
             onChange={(e) => setInstruction(e.target.value)}
           />
           <button

@@ -5,6 +5,7 @@ export type PendingAction = {
 } & (
   | { kind: "procedure"; id: string }
   | { kind: "deadline"; id: string; dueDate: string }
+  | { kind: "contract"; id: string; contractId: string; dueDate: string }
   | { kind: "deposit"; id: string; receipt: string; receivedAt: string | null }
   | {
       kind: "approval";

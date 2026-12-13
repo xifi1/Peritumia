@@ -3,7 +3,7 @@ import type { Example } from "./example";
 
 // Use the same field substitution as the editor, with fixed fictional values.
 const handover =
-  "À la fin du contrat, {{Prestataire}} remet à {{Client}}, sans surcoût, un export {{Format}} accompagné de la description des champs. La remise intervient dans les {{Délai}} suivant la demande formulée par {{Client}}.";
+  "À la fin du contrat, {{Prestataire}} remet à {{Client}}, sans surcoût et par un canal sécurisé, un export {{Format}} des données du client accompagné d’une description des champs, dans les {{Délai}} suivant la demande du client. Si le prestataire traite des données personnelles pour le compte du client, celui-ci choisit, à la fin de la prestation de traitement, entre leur restitution dans l’export et leur effacement sans restitution. Le prestataire détruit les copies existantes de ces données personnelles, sauf si le droit de l’Union ou d’un État membre en impose la conservation.";
 const contract = new Map([
   ["Prestataire", "Services Zêta"],
   ["Client", "Epsilon"],
@@ -15,7 +15,7 @@ const completedHandover = fillClause(handover, contract);
 export const drafting = {
   projet: {
     context:
-      "Pour l’Atelier des Brumes, préparez une demande ciblée au tribunal afin d’obtenir les observations du chauffeur.",
+      "Pour l’Atelier des Brumes, demandez au tribunal déjà saisi du litige de paiement la production du bon conservé par le transporteur.",
     panels: [
       {
         kind: "fields",
@@ -24,30 +24,37 @@ export const drafting = {
         rows: [
           ["Pour", "Atelier des Brumes, défenderesse"],
           ["Destinataire", "Tribunal de commerce de Nantes"],
-          ["Objet", "Obtenir les deux faces du bon MS-417"],
-          ["Pièces", "3, 5, 7 et 8"],
+          [
+            "Objet",
+            "Obtenir le recto et le verso de l’exemplaire du chauffeur",
+          ],
+          ["Repères internes", "Documents n° 3, 5, 7 et 8"],
         ],
-        note: "Le restaurant possède déjà le recto. Pourquoi demander une deuxième copie ?",
+        note: "Les numéros du dossier servent ici à préparer le projet. Avant communication, rapprocher les renvois du bordereau des pièces effectivement produites.",
       },
       {
         kind: "table",
         label: "Plan",
         title: "Moyens à développer",
-        columns: ["Point", "Élément du dossier", "Pièce"],
+        columns: ["Point", "Élément du dossier", "N° interne"],
         rows: [
           ["Instance en cours", "Avis d’enrôlement du 30 novembre", "7"],
           [
             "Remise contestée",
-            "Une livraison sans réserve selon Solance, deux éclats selon le bon",
+            "Solance invoque le 16 novembre et une remise sans réserve. Le recto daté du 20 mentionne deux plateaux endommagés.",
             "5 et 3",
           ],
           [
             "Intérêt du verso",
-            "Lysandre confirme les annotations du chauffeur",
+            "Lysandre signale des observations au verso. Leur contenu reste à vérifier.",
             "8",
           ],
         ],
-        note: "La demande se limite au seul bon de cette livraison.",
+        note: "L’article 138 du code de procédure civile permet à une partie de demander au juge de l’instance une pièce détenue par un tiers, ici Transports Lysandre.",
+        source: {
+          label: "Code de procédure civile, art. 138",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410261",
+        },
       },
       {
         kind: "document",
@@ -57,7 +64,11 @@ export const drafting = {
           "Transports Lysandre confirme détenir l’exemplaire du chauffeur, dont le verso comporte ses observations (pièce n° 8).",
           "Seul ce bon est sollicité. Sa communication permettra de *confronter les mentions des deux exemplaires* et de discuter la date et les conditions de la remise.",
         ],
-        note: "Le projet complet précise qui communiquera le document, à qui et dans quel délai.",
+        note: "Le cabinet propose les destinataires et le délai. Si le juge fait droit à la demande, il fixe les modalités de la production.",
+        source: {
+          label: "Code de procédure civile, art. 139",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410262",
+        },
       },
     ],
     link: {
@@ -87,7 +98,7 @@ export const drafting = {
           "En vue de l’échange du 17 décembre, nous vous prions de nous adresser *les factures de chauffage, les deux grilles successives, le détail des surfaces et coefficients retenus* ainsi que la date d’effet du changement.",
           "À défaut de justification de la nouvelle clé, nous vous demandons de rectifier le relevé sur la base de 12 %.",
         ],
-        note: "Le commentaire a conduit à préciser les justificatifs attendus et la demande de rectification.",
+        note: "L’annexe signée fixe la quote-part à 12 %. Relire le bail et ses avenants pour vérifier si une formule convenue autorise une révision et à quelle date elle s’appliquerait.",
       },
     ],
     link: {
@@ -125,10 +136,14 @@ export const drafting = {
           ["30 novembre", "La pièce n° 3 constate la levée de la réserve."],
           [
             "À obtenir",
-            "Le procès-verbal complet et l’identité du signataire pour la résidence.",
+            "Le procès-verbal du 18 novembre, s’il existe, et les éléments montrant qui pouvait accepter les travaux pour la résidence.",
           ],
         ],
-        note: "La correction porte sur la réception. Le constat de remise en état reste inchangé.",
+        note: "La garantie de parfait achèvement court un an à partir de la réception. Pour la dater, rechercher quand le maître de l’ouvrage a accepté les travaux, avec ou sans réserves. La levée signée le 30 novembre atteste la reprise des deux éclairages.",
+        source: {
+          label: "Code civil, art. 1792-6",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443552",
+        },
       },
     ],
     link: {
@@ -153,7 +168,7 @@ export const drafting = {
           [
             "12 déc.",
             "Version 2",
-            "Ajout d’une question sur la présence du chauffeur lors des réserves.",
+            "Ajout de questions sur ce que le chauffeur a lu ou dit lors de la remise et sur les témoins présents.",
           ],
         ],
         note: "Les deux versions restent consultables. La plus récente est le projet du 12 décembre.",
@@ -170,7 +185,12 @@ export const drafting = {
           "Version 2",
           "Votre copie mentionne deux éclats. *Le chauffeur a-t-il lu ou commenté cette mention avant de repartir ? Qui pourrait en témoigner ?*",
         ],
-        note: "La comparaison fait ressortir les questions ajoutées sans lancer d’analyse IA.",
+        note: "Pour un éventuel recours contre Lysandre, rechercher si le transporteur a accepté les réserves lors de la remise et si une protestation motivée lui a été notifiée. La simple présence du chauffeur ne tranche pas ces questions.",
+        source: {
+          label:
+            "Cass. com., 3 janvier 1978, n° 76-14.269 · Acceptation des réserves",
+          url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000007000400",
+        },
       },
     ],
     link: { label: "Lire la dernière version", href: "/demo#brumes/travaux/1" },
@@ -201,7 +221,7 @@ export const drafting = {
           ["À demander", "Quelle interruption l’équipe peut-elle absorber ?"],
           [
             "Position proposée",
-            "Diagnostic sous huit heures et reprise sous vingt-quatre heures ouvrées.",
+            "Commencer le diagnostic sous huit heures ouvrées et permettre la reprise de l’activité sous vingt-quatre heures ouvrées.",
           ],
           [
             "Point à discuter",
@@ -218,7 +238,7 @@ export const drafting = {
           "En cas d’incident bloquant, le prestataire commence le diagnostic dans les huit heures ouvrées suivant le signalement.",
           "Dans les *vingt-quatre heures ouvrées suivant ce même signalement*, il rétablit le service ou fournit une solution de contournement permettant la reprise de l’activité.",
         ],
-        note: "Seul le texte proposé figure dans cet extrait destiné au prestataire.",
+        note: "Ces deux délais sont proposés à la négociation. Il reste à convenir des horaires d’assistance et du canal de signalement qui fera courir les délais.",
       },
     ],
     link: {
@@ -228,7 +248,7 @@ export const drafting = {
   },
   regles: {
     context:
-      "Confrontez le préavis de résiliation du projet Rivage à une règle de négociation fictive du cabinet.",
+      "Comparez le préavis qu’Epsilon devrait respecter pour mettre fin au contrat à son échéance aux consignes de négociation du cabinet.",
     panels: [
       {
         kind: "table",
@@ -240,7 +260,7 @@ export const drafting = {
           ["Repli", "60 jours", "Obtenir l’accord du client"],
           ["Au-delà", "Plus de 60 jours", "Soumettre une dérogation"],
         ],
-        note: "Ces seuils illustrent les instructions du cabinet pour la négociation.",
+        note: "Le cabinet propose ces seuils pour négocier cette clause de fin de contrat à l’échéance. Le client peut accepter ou refuser le repli.",
       },
       {
         kind: "fields",
@@ -275,7 +295,7 @@ export const drafting = {
           "À l’échéance, le prestataire organise la restitution des données selon les modalités prévues *à l’article 6*.",
           "Article 7 · Confidentialité et droit applicable",
         ],
-        note: "Le brouillon reprend un renvoi de la version A alors que la version B passe directement de la clause 5 à la clause 7.",
+        note: "Le renvoi a été ajouté dans ce brouillon. La version A contient une clause 6 de réversibilité. Dans la version B de Zêta, la clause 7 suit immédiatement la clause 5.",
       },
       {
         kind: "fields",
@@ -312,16 +332,25 @@ export const drafting = {
             "À corriger. Identifier le détenteur du bon et préciser les faces à produire.",
           ],
         ],
-        note: "La demande de correction reste attachée à la version soumise.",
+        note: "L’article 11 du code de procédure civile permet au juge d’ordonner, à la demande d’une partie et en l’absence d’empêchement légitime, la production d’un document détenu par un tiers.",
+        source: {
+          label: "Code de procédure civile, art. 11 · Production par un tiers",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410104",
+        },
       },
       {
         kind: "document",
         label: "Nouvelle version",
         title: "Version 2 · Visa à recueillir",
         paragraphs: [
-          "Ordonner à *Transports Lysandre*, sauf empêchement légitime, de communiquer aux conseils des deux parties une copie lisible et intégrale, *recto verso*, du bon MS-417 relatif à la livraison Angers – Nantes du 16 au 20 novembre 2026, avec ses annotations et signatures, dans les quinze jours de la notification de la décision.",
+          "Ordonner à *Transports Lysandre*, sauf empêchement légitime, de communiquer aux conseils des deux parties une copie lisible et intégrale, *recto verso*, du bon MS-417 relatif à la livraison Angers – Nantes de novembre 2026, avec ses annotations et signatures, dans les quinze jours de la notification de la décision.",
         ],
-        note: "Le nouveau texte répond à l’observation. Le cabinet doit encore valider cette version.",
+        note: "Le cabinet doit encore valider ce projet. Les quinze jours sont le délai qu’il demande au juge de fixer pour cette pièce.",
+        source: {
+          label:
+            "Code de procédure civile, art. 139 · Modalités fixées par le juge",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006410262",
+        },
       },
     ],
     link: {
@@ -341,6 +370,10 @@ export const drafting = {
           "En vue de l’échange du 17 décembre, nous vous prions de *nous adresser les factures de chauffage*, les deux grilles successives, le détail des surfaces et coefficients retenus ainsi que la date d’effet du changement.",
         ],
         note: "Le bailleur pourrait-il se limiter à proposer une consultation sur place ?",
+        source: {
+          label: "Code de commerce, art. R. 145-36 · Justificatifs des charges",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029704640",
+        },
       },
       {
         kind: "fields",
@@ -352,10 +385,14 @@ export const drafting = {
           ["Relecture", "Noé Martin · 10 décembre 2026"],
           [
             "Conclusion",
-            "Conserver la demande d’envoi et vérifier que le régime examiné s’applique au bail.",
+            "À la demande de la locataire, le bailleur doit lui adresser les justificatifs des charges imputées. Une consultation sur place ne suffit pas.",
           ],
         ],
-        note: "L’arrêt concerne la communication des justificatifs. La clé de répartition de la librairie reste à examiner séparément.",
+        note: "Vérifier que le bail a été conclu ou renouvelé à compter du 5 novembre 2014 pour appliquer l’article R. 145-36. La date de l’annexe ne suffit pas. L’arrêt ne fixe pas la quote-part de la librairie.",
+        source: {
+          label: "Cass. 3e civ., 29 janvier 2026, n° 24-14.982, § 9 et 12",
+          url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053430199",
+        },
       },
     ],
     link: {
@@ -379,7 +416,7 @@ export const drafting = {
           ],
           [
             "Faits décisifs",
-            "Solance conteste les réserves. Le chauffeur a annoté le verso.",
+            "Solance invoque une livraison sans réserve. D’après le courriel de Lysandre, le chauffeur a annoté le verso.",
           ],
           ["Objection", "Le restaurant dispose déjà d’une copie."],
         ],
@@ -390,7 +427,7 @@ export const drafting = {
         label: "Note préparée",
         title: "Développement et réponses",
         paragraphs: [
-          "La pièce n° 3 ne montre qu’une face du bon. Le transporteur confirme avoir conservé celle où le chauffeur a écrit ses observations.",
+          "La pièce n° 3 est la copie du recto du restaurant. D’après la pièce n° 8, le transporteur conserve l’exemplaire du chauffeur, qui porte ses observations au verso.",
           "Si Solance fait valoir que nous détenons déjà la pièce, *montrer le recto et lire le courriel du transporteur* (pièce n° 8).",
           "Demander la communication des deux faces du seul bon MS-417.",
         ],
@@ -415,7 +452,11 @@ export const drafting = {
           ["Client", "Librairie La Verrière"],
           ["Local", "Immeuble des Ormes · Local 04"],
           ["Période", "Juillet à novembre 2026"],
-          ["Pièce attendue", "Annexe au bail signée"],
+          ["Pièce reçue", "Annexe au bail signée, pièce n° 1"],
+          [
+            "Pièces à obtenir",
+            "Factures de chauffage et grilles de répartition",
+          ],
         ],
         note: "Le cabinet conserve son en-tête et remplit les champs propres au dossier.",
       },
@@ -439,11 +480,11 @@ export const drafting = {
   },
   memoire: {
     context:
-      "Réutilisez le raisonnement du dossier Les Saules sans reprendre les détails qui identifient la résidence.",
+      "Préparez un extrait de méthode pour la mémoire du cabinet et repérez les détails qui permettraient de reconnaître le dossier Les Saules.",
     panels: [
       {
         kind: "compare",
-        label: "Anonymisation",
+        label: "Retrait des identifiants",
         title: "Extrait du compte rendu de clôture",
         left: [
           "Source interne",
@@ -453,7 +494,7 @@ export const drafting = {
           "Extrait proposé",
           "Le procès-verbal de levée des réserves précise que l’entreprise a aussi repris une connexion sur *le second équipement*.",
         ],
-        note: "La date et le repère du plan ont été retirés de l’extrait proposé.",
+        note: "La date et le repère du plan ont été retirés. La fiche reste reliée au dossier source. Pour réutiliser la méthode dans une autre affaire, rédiger une consigne générale et écarter les détails qui permettraient de reconnaître le client.",
       },
       {
         kind: "fields",
@@ -467,7 +508,11 @@ export const drafting = {
             "Pour chaque équipement, rapprocher la réserve initiale de l’intervention réalisée et de l’essai final.",
           ],
         ],
-        note: "La fiche conserve la provenance de l’extrait pour permettre au cabinet de relire le contexte.",
+        note: "La référence au dossier permet aux membres habilités du cabinet de retrouver la pièce couverte par le secret professionnel.",
+        source: {
+          label: "Loi du 31 décembre 1971, art. 66-5 · Secret professionnel",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802",
+        },
       },
     ],
     link: {
@@ -488,7 +533,7 @@ export const drafting = {
           "À la fin du contrat, {{Prestataire}} remet à {{Client}} un export {{Format}} sur demande.",
         ],
         right: ["Révision 2", handover],
-        note: "La deuxième rédaction précise le délai, le coût et la documentation attendue.",
+        note: "La deuxième rédaction précise le délai, le coût et le mode de transmission de l’export. Elle réserve au client le choix du sort des données personnelles traitées pour son compte.",
       },
       {
         kind: "clause",
@@ -496,7 +541,11 @@ export const drafting = {
         title: "Clause 6 proposée · Restitution",
         template: handover,
         fields: Array.from(contract),
-        note: "Le cabinet peut reprendre cette variante dans sa contre-proposition et compléter les modalités de transmission.",
+        note: "Epsilon et Zêta négocient le format et le délai de l’export. Si Zêta agit comme sous-traitant pour les données personnelles, cette clause de sortie complète les autres stipulations requises par l’article 28 du RGPD.",
+        source: {
+          label: "RGPD, art. 28, § 3, g) · Fin de la sous-traitance",
+          url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_28",
+        },
       },
     ],
     link: {
@@ -537,12 +586,16 @@ export const drafting = {
             contract,
           ),
           fillClause(
-            "Facturation · {{Prestataire}} soumet à {{Client}} un devis distinct pour toute assistance à la migration.",
+            "Facturation · {{Prestataire}} soumet à {{Client}} un devis distinct pour l’assistance à l’intégration des données dans un autre logiciel. La remise de l’export prévu à la clause de réversibilité est incluse dans le forfait.",
             contract,
           ),
           "Réversibilité · " + completedHandover,
         ],
-        note: "Ces extraits illustrent un scénario de négociation. Les projets A et B restent inchangés.",
+        note: "Ces extraits constituent une contre-proposition. Les pièces du dossier ne montrent aucun accord de Zêta et d’Epsilon sur son contenu.",
+        source: {
+          label: "Code civil, art. 1113 · Offre et acceptation",
+          url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040896",
+        },
       },
     ],
     link: {

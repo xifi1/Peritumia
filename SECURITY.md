@@ -46,6 +46,6 @@ Depuis la **bêta 6**, ces protections concernent les installations initialisée
 
 La compromission d’un hôte actif peut exposer les données et les clés. Chiffrez aussi les disques hébergeant les caches et journaux d’Euro-Office. Protégez les exports et les instantanés. L’index public LEGI reste en clair. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
 
-Les sources de la bêta 8 incluent un [centre de sécurité](docs/security/centre.md), une [vérification des pièces](docs/security/pieces.md) et un [guide de réponse aux incidents](docs/security/cabinet.md). L’activation des sauvegardes hors site et du collecteur incombe à l’exploitant. Les règles GitHub en exemple sont désactivées. L’évaluation indépendante est prévue pour le passage en version stable de production.
+Les sources de la bêta 9 incluent un [centre de sécurité](docs/security/centre.md), une [vérification des pièces](docs/security/pieces.md) et un [guide de réponse aux incidents](docs/security/cabinet.md). L’activation des sauvegardes hors site et du collecteur incombe à l’exploitant. Les règles GitHub en exemple sont désactivées. L’évaluation indépendante est prévue pour le passage en version stable de production.
 
 Les scans de dépendances et de secrets complètent les tests ; leur réussite ne certifie pas l’absence de vulnérabilité. Les logs et rapports de scan susceptibles de révéler des identifiants doivent rester privés et expurgés.

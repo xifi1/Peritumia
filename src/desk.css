@@ -1,10 +1,40 @@
-/* Home and matters share one desk. Editors retain the compact navigation rail. */
+/* Home, pilotage and matters share one desk. Editors retain the compact navigation rail. */
 .desk {
   --desk-gutter: clamp(24px, 3.2vw, 52px);
   --desk-gap: 18px;
 }
 .desk .main {
   background: var(--surface);
+}
+.modal.workspace-modal {
+  --modal-inset: clamp(16px, 3vw, 28px);
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--line-strong);
+  overscroll-behavior: contain;
+}
+.modal.workspace-modal > header {
+  padding: 18px var(--modal-inset);
+  gap: 8px;
+}
+.modal.workspace-modal > header h2 {
+  margin: 0;
+  font: 400 30px/1.15 var(--serif);
+  color: var(--ink);
+}
+.modal.workspace-modal > header .icon-button {
+  flex: none;
+  min-width: 40px;
+  min-height: 40px;
+  color: var(--muted);
+}
+@media (max-width: 650px) {
+  .modal.workspace-modal > header {
+    padding-block: 12px;
+  }
+  .modal.workspace-modal > header h2 {
+    font-size: clamp(24px, 6.7vw, 28px);
+  }
 }
 .desk .main > .topbar {
   height: 54px;
@@ -133,7 +163,7 @@
   line-height: 1.5;
   border-top: 1px solid var(--line);
 }
-.desk .main > :is(.home-content, .matter-journey) {
+.desk .main > :is(.home-content, .matter-journey, .practice) {
   width: 100%;
   max-width: 1360px;
   padding: 28px var(--desk-gutter) 42px;
@@ -149,7 +179,12 @@
   font-size: 38px;
   letter-spacing: -0.025em;
 }
-.desk .home-intro .primary,
+.desk .home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.desk .home-intro :is(.primary, .secondary),
 .desk .matter-title .primary,
 .desk .matter-request .primary {
   min-height: 36px;
@@ -196,6 +231,7 @@
   align-items: stretch;
   margin: 0;
 }
+.desk .resume-work,
 .desk .home-bottom > section,
 .desk .matter-brief section {
   margin: 0;
@@ -208,7 +244,7 @@
 .desk .recent-section:only-child {
   grid-column: 1 / -1;
 }
-.desk .home-bottom :is(.section-heading, .pending-heading) {
+.desk :is(.home-bottom, .resume-work) :is(.section-heading, .pending-heading) {
   display: flex;
   align-items: center;
   gap: 5px 12px;
@@ -219,7 +255,10 @@
 .desk .home-bottom .section-heading .text-button {
   margin-left: auto;
 }
-.desk .home-bottom :is(.section-heading, .pending-heading) .text-button {
+.desk
+  :is(.home-bottom, .resume-work)
+  :is(.section-heading, .pending-heading)
+  .text-button {
   font-size: 13px;
   min-height: 36px;
   color: var(--muted);
@@ -336,7 +375,7 @@
     --desk-gutter: 16px;
     --desk-gap: 14px;
   }
-  .desk .main > :is(.home-content, .matter-journey) {
+  .desk .main > :is(.home-content, .matter-journey, .practice) {
     padding-top: 16px;
   }
   .desk .main > .matter-space {
@@ -345,6 +384,16 @@
   .desk .home-intro {
     gap: 12px;
     margin-bottom: 16px;
+  }
+  .desk .home-intro .home-links button {
+    min-height: 42px;
+    padding: 8px 12px;
+  }
+  .desk .home-links .home-link-detail {
+    display: none;
+  }
+  .desk .home-links button > span::first-letter {
+    text-transform: uppercase;
   }
   .desk .home-intro h1 {
     font-size: 32px;
@@ -358,6 +407,7 @@
   .desk .workspace-wordmark small {
     display: none;
   }
+  .desk .resume-work,
   .desk .home-bottom > section,
   .desk .matter-brief section {
     padding-inline: 12px;

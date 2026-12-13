@@ -56,6 +56,7 @@ export function citationAlerts(): WatchAlert[] {
           versionId: head.id,
           versionNumber: head.number,
           document: draft.title,
+          matterId: matter.id,
           matter: matter.title,
           articleId,
           reference: `${row.title}, article ${row.num || articleId}`,

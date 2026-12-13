@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
+import { useResumeInput } from "./inputDrafts";
 import type { Piece, Draft } from "./types";
 import CitationAudit from "./CitationAudit";
 import type { JudilibreDecision } from "../shared/judilibre";
@@ -81,6 +82,7 @@ export default function LitigationTools({
     };
   }, [path, reload]);
   const actions = {
+    matterId,
     onSave: async (command: unknown) => {
       const updated = await api<LitigationState>(path, command);
       setState(updated);
@@ -103,6 +105,51 @@ export default function LitigationTools({
   const selected = sets.find((s) => s.id === chosenSet) ?? sets.at(-1);
   const previous = selected ? sets[sets.indexOf(selected) - 1] : undefined;
   const editable = open && selected === sets.at(-1);
+  useResumeInput(matterId, (key) => {
+    if (!open || editor || !state) return;
+    if (section === "conclusions") {
+      const last = sets.at(-1);
+      if (key === `pleading-set-${last?.id ?? "new"}-${last?.revision ?? 0}`) {
+        open({ kind: "set", previous: last });
+        return true;
+      }
+      if (!last) return;
+      if (key.startsWith("pleading:" + last.id + ":")) {
+        setChosenSet(last.id);
+        return;
+      }
+      const base = `pleading-point-${last.id}-${last.revision}-`;
+      const point = last.points.find((p) => key === base + p.id);
+      if (point || key === base + "new") {
+        setChosenSet(last.id);
+        open({ kind: "point", set: last, point });
+        return true;
+      }
+    }
+    if (section !== "execution") return;
+    if (key === "obligation-new-0") {
+      open({ kind: "obligation" });
+      return true;
+    }
+    for (const obligation of state.obligations) {
+      const suffix = obligation.id + "-" + obligation.revision;
+      if (key === "obligation-" + suffix) {
+        open({ kind: "obligation", obligation });
+        return true;
+      }
+      const base = "performance-" + suffix + "-";
+      const entry = obligation.performances.find((p) => key === base + p.id);
+      if (
+        entry ||
+        (key === base + "new" &&
+          remainingCents(obligation) !== 0 &&
+          executionStatus(obligation) !== "Exécutée")
+      ) {
+        open({ kind: "performance", obligation, entry });
+        return true;
+      }
+    }
+  });
   const removed =
     previous?.points.filter(
       (p) => !selected?.points.some((current) => current.id === p.id),
@@ -214,6 +261,7 @@ export default function LitigationTools({
             <p>Conclusions sources · {sourceLink(selected.pieceId)}</p>
             {editable && (
               <PleadingProposals
+                matterId={matterId}
                 key={selected.id}
                 current={selected}
                 previous={previous}

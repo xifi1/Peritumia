@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useState, useEffect, type FormEvent } from "react";
 import { api } from "./api";
 import type { Matter } from "./types";
@@ -12,6 +13,9 @@ import { when, titleOf, FeeLines } from "./PortalShared";
 type Props = { matter: Matter; readOnly: boolean; onChange: () => void };
 export function ClientPortal(props: Props) {
   const [open, setOpen] = useState(false);
+  useResumeInput(props.matter.id, (key) => {
+    if (key === "client-portal" && !props.readOnly && !open) setOpen(true);
+  });
   return (
     <>
       <button
@@ -42,6 +46,34 @@ function PortalManager({
   const [documents, setDocuments] = useState<Record<string, boolean>>({});
   const [requests, setRequests] = useState<string[]>([]);
   const [notice, setNotice] = useState("");
+  const initialFields = {
+    recipient: matter.client,
+    days: "7",
+    next: "",
+    instruction: "",
+    fees: false,
+  };
+  const [fields, setFields] = useState(initialFields);
+  const autosave = useInputDraft(
+    creating && overview && !readOnly ? "client-portal" : null,
+    matter.id,
+    { fields, documents, requests },
+    (saved) => {
+      setFields(saved.fields);
+      setDocuments(
+        Object.fromEntries(
+          Object.entries(saved.documents).filter(([id]) =>
+            overview?.documents.some((d) => d.id === id && d.available),
+          ),
+        ),
+      );
+      setRequests(
+        saved.requests.filter((id) =>
+          overview?.requests.some((r) => r.id === id),
+        ),
+      );
+    },
+  );
   useEffect(() => {
     const c = new AbortController();
     setBusy(true);
@@ -60,8 +92,20 @@ function PortalManager({
       });
     return () => c.abort();
   }, [path, refresh]);
+  useResumeInput(matter.id, (key) => {
+    if (
+      key === "client-portal" &&
+      overview?.publishable &&
+      !readOnly &&
+      !busy &&
+      !handoff &&
+      !creating
+    )
+      setCreating(true);
+  });
   function reload() {
     setRefresh((n) => n + 1);
+    setFields(initialFields);
     setCreating(false);
     setDocuments({});
     setRequests([]);
@@ -88,6 +132,7 @@ function PortalManager({
           .map(({ id, revision }) => ({ id, revision })),
         confirmed: data.has("confirmed"),
       });
+      await autosave.clear();
       setHandoff(result);
       setCopied("");
       onChange();
@@ -287,14 +332,21 @@ function PortalManager({
         ) : (
           overview && (
             <form onSubmit={publish}>
-              <fieldset disabled={busy} className="portal-fields">
+              {autosave.status}
+              <fieldset
+                disabled={busy || !autosave.ready}
+                className="portal-fields"
+              >
                 <div className="portal-line">
                   <label>
                     Destinataire du partage
                     <input
                       name="recipient"
                       maxLength={130}
-                      defaultValue={matter.client}
+                      value={fields.recipient}
+                      onChange={(e) =>
+                        setFields({ ...fields, recipient: e.target.value })
+                      }
                       required
                     />
                   </label>
@@ -305,7 +357,10 @@ function PortalManager({
                       type="number"
                       min={1}
                       max={30}
-                      defaultValue={7}
+                      value={fields.days}
+                      onChange={(e) =>
+                        setFields({ ...fields, days: e.target.value })
+                      }
                       required
                     />
                   </label>
@@ -314,6 +369,10 @@ function PortalManager({
                   Prochaines étapes
                   <textarea
                     name="next"
+                    value={fields.next}
+                    onChange={(e) =>
+                      setFields({ ...fields, next: e.target.value })
+                    }
                     maxLength={2000}
                     rows={3}
                     placeholder="Décrivez les étapes à communiquer au client."
@@ -323,6 +382,10 @@ function PortalManager({
                   Instruction à faire confirmer
                   <textarea
                     name="instruction"
+                    value={fields.instruction}
+                    onChange={(e) =>
+                      setFields({ ...fields, instruction: e.target.value })
+                    }
                     maxLength={1500}
                     rows={2}
                     placeholder="Ex. Vous me demandez de solliciter un renvoi."
@@ -401,7 +464,14 @@ function PortalManager({
                     <h3>Honoraires</h3>
                     <FeeLines fees={overview.fees} />
                     <label className="portal-check">
-                      <input type="checkbox" name="fees" />
+                      <input
+                        type="checkbox"
+                        name="fees"
+                        checked={fields.fees}
+                        onChange={(e) =>
+                          setFields({ ...fields, fees: e.target.checked })
+                        }
+                      />
                       Partager ces lignes du relevé
                     </label>
                   </>

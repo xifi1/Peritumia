@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { PencilLine } from "@phosphor-icons/react";
 import { Modal } from "./components";
 import { documentText } from "./DocumentText";
@@ -14,6 +15,8 @@ import "./workshop.css";
 type Proposal = Passage & { after: string; verdict?: "accepted" | "refused" };
 
 export default function PassageReview({
+  draftId,
+  matterId,
   answer,
   busy,
   selection,
@@ -24,6 +27,8 @@ export default function PassageReview({
   restore,
   canSave,
 }: {
+  draftId?: string;
+  matterId: string;
   answer: string;
   busy: boolean;
   selection?: Passage;
@@ -46,6 +51,83 @@ export default function PassageReview({
   const [working, setWorking] = useState(false);
   const [error, setError] = useState("");
   const [limit, setLimit] = useState(50);
+  const [checkSnapshot, setCheckSnapshot] = useState(false);
+  const reader = useRef(read);
+  reader.current = read;
+  const pending = review?.filter((p) => !p.verdict);
+  const draft = useInputDraft(
+    open && draftId && pending?.length !== 0 ? "passages:" + draftId : null,
+    matterId,
+    {
+      instruction,
+      selection: review
+        ? []
+        : chosen.map(({ index, text }) => ({ index, text })),
+      pending: pending?.map(({ index, text, before, offset, after }) => ({
+        index,
+        text,
+        before,
+        offset,
+        after,
+      })),
+    },
+    (saved) => {
+      const current = (p: { index: number; text: string }) =>
+        paragraphs.find((row) => row.index === p.index && row.text === p.text);
+      setInstruction(saved.instruction);
+      setChosen(
+        saved.selection.map((p) => {
+          const row = current(p);
+          return { ...p, key: row?.key ?? "", offset: 0, before: p.text };
+        }),
+      );
+      // Rebind only exact matches. A changed source stays visible for copying,
+      // but cannot be sent to Word for replacement.
+      if (!review || saved.pending)
+        setReview(
+          saved.pending?.map((p) => ({ ...p, key: current(p)?.key ?? "" })),
+        );
+    },
+  );
+  useResumeInput(matterId, (key) => {
+    if (!draftId || key !== "passages:" + draftId) return;
+    setCheckSnapshot(true);
+    setError("");
+    setOpen(true);
+    return true;
+  });
+  useEffect(() => {
+    if (!checkSnapshot || !open || busy || !draft.ready) return;
+    let active = true;
+    reader
+      .current()
+      .then((rows) => {
+        if (!active) return;
+        if (!Array.isArray(rows))
+          throw new Error("Impossible de lire les paragraphes.");
+        const current = rows.filter((p) => p.text.trim());
+        const bind = <T extends Passage>(p: T) => ({
+          ...p,
+          key:
+            current.find((row) => row.index === p.index && row.text === p.text)
+              ?.key ?? "",
+        });
+        setParagraphs(current);
+        setChosen((old) => old.map(bind));
+        setReview((old) => old?.map(bind));
+        setError("");
+      })
+      .catch((e) => {
+        if (active) setError((e as Error).message);
+      })
+      .finally(() => {
+        if (active) setCheckSnapshot(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [checkSnapshot, open, busy, draft.ready]);
+  const unbound = chosen.filter((p) => !p.key);
 
   async function choose() {
     setWorking(true);
@@ -87,6 +169,7 @@ export default function PassageReview({
     setOpen(false);
   }
   function change(item: Proposal, updates: Partial<Proposal>) {
+    if (updates.verdict && pending?.length === 1) void draft.clear();
     setReview((items) =>
       items?.map((p) => (p.index === item.index ? { ...p, ...updates } : p)),
     );
@@ -115,6 +198,7 @@ export default function PassageReview({
     if (working) return;
     setError("");
     setOpen(false);
+    setCheckSnapshot(false);
     if (review) setSource(undefined);
   }
   return (
@@ -168,6 +252,23 @@ export default function PassageReview({
           onClose={close}
         >
           <div className="modal-form workshop">
+            {draft.status}
+            {checkSnapshot && (
+              <p role="status">
+                Les passages enregistrés sont consultables pendant la connexion
+                au document Word.
+              </p>
+            )}
+            {!checkSnapshot &&
+              (unbound.length > 0 || review?.some((p) => !p.key) || error) && (
+                <button
+                  className="secondary"
+                  disabled={busy || working}
+                  onClick={() => setCheckSnapshot(true)}
+                >
+                  Vérifier les passages dans Word
+                </button>
+              )}
             {!review ? (
               <>
                 <p>
@@ -186,6 +287,24 @@ export default function PassageReview({
                   />
                 </label>
                 <div className="workshop-list">
+                  {unbound.map((p) => (
+                    <div key={"saved-" + p.index}>
+                      <strong>
+                        § {p.index + 1} · Passage enregistré à vérifier
+                      </strong>
+                      <p className="workshop-text">{p.before}</p>
+                      <button
+                        className="text-button"
+                        onClick={() =>
+                          setChosen((old) =>
+                            old.filter((item) => item.index !== p.index),
+                          )
+                        }
+                      >
+                        Retirer ce passage de la sélection
+                      </button>
+                    </div>
+                  ))}
                   {!candidates.length && <p>Aucun passage trouvé.</p>}
                   {candidates.slice(0, limit).map((p) => {
                     const checked = chosen.some((c) => c.index === p.index);
@@ -246,7 +365,9 @@ export default function PassageReview({
                 <div className="modal-footer">
                   <button
                     className="secondary"
-                    disabled={!chosen.length}
+                    disabled={
+                      !chosen.length || !draft.ready || !!unbound.length
+                    }
                     onClick={() => prepare(chosen)}
                   >
                     Réviser manuellement
@@ -255,6 +376,8 @@ export default function PassageReview({
                     className="primary"
                     disabled={
                       !chosen.length ||
+                      !!unbound.length ||
+                      !draft.ready ||
                       !instruction.trim() ||
                       content.length > 50000 ||
                       busy
@@ -298,6 +421,12 @@ export default function PassageReview({
                   <section className="workshop-entry" key={item.index}>
                     <strong>§ {item.index + 1} · Avant</strong>
                     <p className="workshop-text">{item.before}</p>
+                    {!item.key && (
+                      <p role="alert">
+                        Le texte source reste à vérifier dans Word. Vous pouvez
+                        copier votre proposition en attendant.
+                      </p>
+                    )}
                     <label>
                       Après · § {item.index + 1}
                       <textarea
@@ -328,6 +457,8 @@ export default function PassageReview({
                           className="primary"
                           disabled={
                             working ||
+                            !draft.ready ||
+                            !item.key ||
                             busy ||
                             !item.after.trim() ||
                             item.before === item.after ||

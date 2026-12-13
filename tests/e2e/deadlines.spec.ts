@@ -51,6 +51,19 @@ test("Fixer une échéance depuis une décision, retrouver le rappel et le trait
   await expect(form.getByLabel("Page ou bloc source")).toHaveValue("1");
   await form.getByLabel("Intitulé de l’échéance").fill("Confirmer le recours");
   await form.getByLabel("Date vérifiée sur la pièce").fill("2020-04-04");
+  await form.getByLabel("Rappel dans l’application").selectOption("2");
+  await expect(form.getByText("Brouillon enregistré")).toBeVisible();
+  await form.getByRole("button", { name: "Annuler" }).click();
+  await page
+    .getByRole("button", { name: "Fixer une échéance depuis cette pièce" })
+    .click();
+  await expect(form.getByLabel("Intitulé de l’échéance")).toHaveValue(
+    "Confirmer le recours",
+  );
+  await expect(form.getByLabel("Date vérifiée sur la pièce")).toHaveValue(
+    "2020-04-04",
+  );
+  await expect(form.getByLabel("Rappel dans l’application")).toHaveValue("2");
   await form.getByRole("button", { name: "Confirmer l’échéance" }).click();
   await page
     .getByRole("dialog", { name: "decision-fictive.md" })

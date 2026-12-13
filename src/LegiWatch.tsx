@@ -1,4 +1,10 @@
-import { useEffect, useState } from "react";
+import {
+  useDraftNavigation,
+  useInputDraft,
+  useResumeInput,
+} from "./inputDrafts";
+import { useEffect, useRef, useState } from "react";
+import { focusRow } from "./components";
 import type { LegiArticle } from "../shared/legi";
 import { legiReference } from "../shared/legi";
 import type {
@@ -48,6 +54,41 @@ function AlertComparison({
   const [error, setError] = useState("");
   const [inspect, setInspect] = useState("");
   const [successor, setSuccessor] = useState<LegiArticle>();
+  const comparison = useRef<HTMLDivElement>(null);
+  useResumeInput(item.matterId, (key) => {
+    if (
+      !detail ||
+      item.decision ||
+      readOnly ||
+      key !==
+        [
+          "legi-alert",
+          item.versionId,
+          item.changeId,
+          detail.corpusRevision,
+        ].join("-")
+    )
+      return;
+    focusRow(comparison.current);
+    return true;
+  });
+  const autosave = useInputDraft(
+    detail && !item.decision && !readOnly
+      ? "legi-alert-" +
+          item.versionId +
+          "-" +
+          item.changeId +
+          "-" +
+          detail.corpusRevision
+      : null,
+    item.matterId,
+    { choice, date, reason },
+    (saved) => {
+      setChoice(saved.choice);
+      setDate(saved.date);
+      setReason(saved.reason);
+    },
+  );
   useEffect(() => {
     const controller = new AbortController();
     api<WatchComparison>(path, undefined, undefined, controller.signal)
@@ -74,7 +115,7 @@ function AlertComparison({
     return () => controller.abort();
   }, [inspect]);
   return (
-    <div className="watch-comparison">
+    <div className="watch-comparison" ref={comparison} tabIndex={-1}>
       <button className="secondary" onClick={onOpen}>
         Ouvrir la version {item.versionNumber} du document
       </button>
@@ -147,14 +188,14 @@ function AlertComparison({
                   setBusy(true);
                   setError("");
                   try {
-                    onDecided(
-                      await api<WatchDecision>(path, {
-                        choice,
-                        corpusRevision: detail.corpusRevision,
-                        applicableDate: date,
-                        reason,
-                      }),
-                    );
+                    const decision = await api<WatchDecision>(path, {
+                      choice,
+                      corpusRevision: detail.corpusRevision,
+                      applicableDate: date,
+                      reason,
+                    });
+                    await autosave.clear();
+                    onDecided(decision);
                   } catch (e) {
                     setError((e as Error).message);
                   } finally {
@@ -162,6 +203,7 @@ function AlertComparison({
                   }
                 }}
               >
+                {autosave.status}
                 <label>
                   Version retenue pour les faits
                   <select
@@ -242,6 +284,17 @@ export default function LegiWatch({
   const [loading, setLoading] = useState(true);
   const [revision, setRevision] = useState(0);
   const [expanded, setExpanded] = useState("");
+  const { request } = useDraftNavigation();
+  useResumeInput(request?.matterId ?? "", (key) => {
+    if (readOnly || loading || error || !key.startsWith("legi-alert-")) return;
+    const item = alerts.find(
+      (alert) =>
+        !alert.decision &&
+        alert.matterId === request?.matterId &&
+        key.startsWith(`legi-alert-${alert.versionId}-${alert.changeId}-`),
+    );
+    if (item) setExpanded(item.versionId + item.changeId);
+  });
   useEffect(() => {
     const controller = new AbortController();
     setLoading(true);

@@ -1,3 +1,8 @@
+import {
+  useFlushInputDrafts,
+  useInputDraft,
+  useResumeInput,
+} from "./inputDrafts";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { api } from "./api";
 import OpenlegiSettings from "./OpenlegiSettings";
@@ -48,6 +53,27 @@ export default function Onboarding({
   const [error, setError] = useState("");
   const [office, setOffice] = useState<OfficeStatus>();
   const [title, setTitle] = useState("Mon premier document");
+  useResumeInput("", (key) => {
+    if (key === "onboarding-team-name" && progress.step === 0) {
+      setKind("team");
+      setTeamId("new");
+      return true;
+    }
+  });
+  const nameDraft = useInputDraft(
+    progress.step === 0 && kind === "team" && teamId === "new"
+      ? "onboarding-team-name"
+      : null,
+    "",
+    { name },
+    (saved) => setName(saved.name),
+  );
+  const titleDraft = useInputDraft(
+    progress.step === 4 ? "onboarding-document" : null,
+    "",
+    { title },
+    (saved) => setTitle(saved.title),
+  );
   const created = useRef<Draft | undefined>(undefined);
   const heading = useRef<HTMLHeadingElement>(null);
   const canManage = identity.workspace.role === "admin";
@@ -81,17 +107,31 @@ export default function Onboarding({
       await api<OnboardingProgress>("/account/onboarding", { step, status }),
     );
   }
+  const flushDrafts = useFlushInputDrafts();
   async function chooseSpace() {
     let next: Identity | undefined;
     if (kind === "team" && teamId === "new") {
-      next = await api<Identity>("/account/teams", { name });
+      await flushDrafts();
+      next = await api<Identity>("/account/teams", {
+        name,
+        inputDraft:
+          nameDraft.revision() === undefined
+            ? undefined
+            : {
+                key: "onboarding-team-name",
+                ...nameDraft.identity,
+                revision: nameDraft.revision(),
+              },
+      });
     } else {
       const id =
         kind === "team"
           ? teamId
           : identity.workspaces.find((w) => w.kind === "individual")?.id;
-      if (id && id !== identity.workspace.id)
+      if (id && id !== identity.workspace.id) {
+        await flushDrafts();
         next = await api<Identity>("/account/workspace", { workspaceId: id });
+      }
     }
     if (next) {
       // The server session already changed; always refresh the shell identity, even if saving progress fails.
@@ -109,6 +149,7 @@ export default function Onboarding({
         matterId: "",
         html: "<h1>Document de travail</h1><p>Objet : [À COMPLÉTER]</p><h2>Faits et contexte</h2><p>[À COMPLÉTER]</p><h2>Points à examiner</h2><p>[À COMPLÉTER]</p><p>Trame sans génération IA. Les éléments juridiques restent à rechercher et à vérifier.</p>",
       });
+    await titleDraft.clear();
     await save(4, "completed");
     onDocument(created.current);
   }
@@ -190,6 +231,7 @@ export default function Onboarding({
               void act(chooseSpace);
             }}
           >
+            {nameDraft.status}
             <div className="setup-choices">
               <label>
                 <input
@@ -370,6 +412,7 @@ export default function Onboarding({
                   void act(createDocument);
                 }}
               >
+                {titleDraft.status}
                 <label>
                   Titre du premier document
                   <input

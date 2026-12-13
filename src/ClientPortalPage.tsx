@@ -9,6 +9,7 @@ import type { PublicPortal, PortalDocument } from "../shared/client-portal";
 import { downloadBlob } from "./download";
 import { when, titleOf, FeeLines } from "./PortalShared";
 import DepositNotice from "./DepositNotice";
+import { portalMessageDraft } from "./portalMessageDraft";
 
 type Props = { prefix: string; deposit: (key: string) => ReactNode };
 export function PortalPage({ prefix, deposit }: Props) {
@@ -20,11 +21,28 @@ export function PortalPage({ prefix, deposit }: Props) {
   const [target, setTarget] = useState("");
   const [feedback, setFeedback] = useState("");
   const [message, setMessage] = useState("");
+  const [draftStatus, setDraftStatus] = useState("");
+  const draft = useRef<Awaited<ReturnType<typeof portalMessageDraft>> | null>(
+    null,
+  );
   const [consent, setConsent] = useState(false);
   const nonce = useRef("");
   const request = useRef<AbortController | null>(null);
-  function lock() {
+  function clearDraft() {
+    try {
+      draft.current?.clear();
+      setDraftStatus("");
+    } catch {
+      setDraftStatus(
+        "Le navigateur n’a pas pu supprimer le brouillon de cet onglet.",
+      );
+    }
+  }
+  function lock(keepDraft = false) {
     request.current?.abort();
+    if (!keepDraft) clearDraft();
+    draft.current = null;
+    setDraftStatus("");
     setBusy(false);
     setPortal(undefined);
     setToken("");
@@ -42,10 +60,11 @@ export function PortalPage({ prefix, deposit }: Props) {
         setError("Accès expiré. Contactez votre cabinet.");
       }
     }, 1000);
-    window.addEventListener("pagehide", lock);
+    const hide = () => lock(true);
+    window.addEventListener("pagehide", hide);
     return () => {
       window.clearInterval(timer);
-      window.removeEventListener("pagehide", lock);
+      window.removeEventListener("pagehide", hide);
     };
   }, [portal]);
   useEffect(() => {
@@ -71,7 +90,7 @@ export function PortalPage({ prefix, deposit }: Props) {
   async function perform(
     path: string,
     key: string,
-    action: (r: Response) => Promise<void>,
+    action: (r: Response, signal: AbortSignal) => Promise<void>,
     body?: unknown,
   ) {
     if (busy) return;
@@ -104,7 +123,7 @@ export function PortalPage({ prefix, deposit }: Props) {
         }
         throw new Error((await r.json()).error || "La demande a échoué.");
       }
-      if (!controller.signal.aborted) await action(r);
+      if (!controller.signal.aborted) await action(r, controller.signal);
     } catch (e) {
       if (!controller.signal.aborted) setError((e as Error).message);
     } finally {
@@ -112,13 +131,59 @@ export function PortalPage({ prefix, deposit }: Props) {
     }
   }
   function open(key: string) {
-    void perform("", key, async (r) => {
+    void perform("", key, async (r, signal) => {
       const data = (await r.json()) as PublicPortal;
+      if (signal.aborted) return;
+      if (!token) {
+        try {
+          const local = await portalMessageDraft(key);
+          const saved = await local.read();
+          if (signal.aborted) return;
+          draft.current = local;
+          if (saved) {
+            setMessage(saved.message);
+            setTarget(saved.target);
+            nonce.current = saved.nonce;
+            setDraftStatus("Brouillon repris dans cet onglet.");
+          }
+        } catch {
+          if (signal.aborted) return;
+          setDraftStatus(
+            "Enregistrement du brouillon indisponible dans cet onglet.",
+          );
+        }
+      } else if (!data.documents.some((d) => d.id === target)) setTarget("");
       setToken(key);
       setPortal(data);
       setPreview(undefined);
-      if (!data.documents.some((d) => d.id === target)) setTarget("");
     });
+  }
+  function editMessage(next: string, documentId: string) {
+    setMessage(next);
+    setTarget(documentId);
+    nonce.current = crypto.randomUUID();
+    const local = draft.current;
+    if (!portal || !local) return;
+    if (!next && !documentId) return clearDraft();
+    setDraftStatus("Enregistrement…");
+    const currentNonce = nonce.current;
+    void local
+      .save(
+        { message: next, target: documentId, nonce: currentNonce },
+        portal.expiresAt,
+      )
+      .then((saved) => {
+        if (saved && draft.current === local && currentNonce === nonce.current)
+          setDraftStatus(
+            "Brouillon chiffré dans cet onglet. Le cabinet le recevra à l’envoi.",
+          );
+      })
+      .catch(() => {
+        if (draft.current === local && currentNonce === nonce.current)
+          setDraftStatus(
+            "Enregistrement du brouillon indisponible dans cet onglet.",
+          );
+      });
   }
   function login(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -138,12 +203,15 @@ export function PortalPage({ prefix, deposit }: Props) {
     void perform(
       "/messages",
       token,
-      async (r) => {
-        setPortal(await r.json());
+      async (r, signal) => {
+        const data = await r.json();
+        if (signal.aborted) return;
+        setPortal(data);
         setFeedback(
           confirm ? "Instruction confirmée." : "Message transmis au cabinet.",
         );
         if (!confirm) {
+          clearDraft();
           setMessage("");
           setTarget("");
           nonce.current = "";
@@ -286,8 +354,7 @@ export function PortalPage({ prefix, deposit }: Props) {
                     <button
                       disabled={busy}
                       onClick={() => {
-                        setTarget(d.id);
-                        nonce.current = "";
+                        editMessage(message, d.id);
                         document.getElementById("portal-comment")?.focus();
                       }}
                     >
@@ -329,10 +396,7 @@ export function PortalPage({ prefix, deposit }: Props) {
                 <select
                   value={target}
                   disabled={busy}
-                  onChange={(e) => {
-                    setTarget(e.target.value);
-                    nonce.current = "";
-                  }}
+                  onChange={(e) => editMessage(message, e.target.value)}
                 >
                   <option value="">Message ou instruction</option>
                   {portal.documents.map((d) => (
@@ -351,12 +415,10 @@ export function PortalPage({ prefix, deposit }: Props) {
                   required
                   maxLength={2000}
                   value={message}
-                  onChange={(e) => {
-                    setMessage(e.target.value);
-                    nonce.current = "";
-                  }}
+                  onChange={(e) => editMessage(e.target.value, target)}
                 />
               </label>
+              {draftStatus && <small role="status">{draftStatus}</small>}
               <button className="primary" disabled={busy || !message.trim()}>
                 Envoyer au cabinet
               </button>

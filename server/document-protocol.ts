@@ -110,6 +110,16 @@ function decodeReply(
   }
   const result: unknown = JSON.parse(data.toString("utf8"));
   switch (job.kind) {
+    case "preflight-word":
+      return z
+        .strictObject({
+          comments: z.boolean(),
+          changes: z.boolean(),
+          hidden: z.boolean(),
+          placeholders: z.boolean(),
+          text: z.string().max(2_000_000),
+        })
+        .parse(result);
     case "check-deposit":
       return z.null().parse(result) ?? undefined;
     case "inspect-zip":

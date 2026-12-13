@@ -5,6 +5,7 @@ import { currentAccess, requireAdmin } from "./access";
 import { db } from "./store";
 import {
   validClauseFields,
+  negotiationPositions,
   type Clause,
   type ClauseText,
 } from "../shared/clauses";
@@ -53,6 +54,7 @@ const content = z.object({
   contract: field(120),
   party: field(120),
   guidance: field(2500),
+  position: z.enum(negotiationPositions).optional(),
   body: field(16000).refine(
     validClauseFields,
     "Vérifiez les champs entre doubles accolades.",

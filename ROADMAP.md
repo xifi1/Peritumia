@@ -112,7 +112,7 @@ Pour évaluer le premier lot, reprendre le dossier fictif d’assignation et y j
 
 ### Troisième lot livré — clausier de rédaction
 
-- [x] Reprendre un passage Word ou adapter un exemple de prestation de services, renseigner ses conditions d’usage et soumettre un brouillon dans l’espace de travail.
+- [x] Reprendre un passage Word ou adapter l’un des 38 exemples du clausier couvrant les 13 modèles de contrats, renseigner ses conditions d’usage et soumettre un brouillon dans l’espace de travail.
 - [x] Publier une révision avec le rôle administrateur, rechercher une variante et compléter ses champs avant de l’insérer au curseur.
 - [x] Retrouver la révision dans le document enregistré, comparer les formulations puis remplacer le passage choisi. Le [parcours navigateur](tests/e2e/clauses.spec.ts) couvre la sélection, la réouverture et l’export dans Euro-Office. Les [tests du clausier](tests/clauses.test.ts) vérifient les rôles, les révisions concurrentes et l’isolation des espaces.
 
@@ -128,7 +128,8 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 ### Cinquième lot — assemblage du contrat de prestation
 
 - [x] Choisir les variantes publiées de recette, facturation et réversibilité depuis le modèle de prestation de services ou une adaptation du cabinet.
-- [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](docs/modeles-word.md#assembler-un-contrat-de-prestation-avec-le-clausier)
+- [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](docs/modeles-word.md#assembler-un-contrat-avec-le-clausier)
+- [x] Étendre l’assemblage à tous les modèles de rédaction de contrats et aux modèles personnalisés, en utilisant le plan de chaque révision.
 
 ### Sixième lot — créateur de modèles de rédaction
 
@@ -217,7 +218,16 @@ La [bêta 5](docs/beta5.md) raccourcit les parcours depuis l’accueil et la lis
 - [x] Retrouver un dossier actif ou clos par plusieurs critères et revenir aux résultats filtrés.
 - [x] Ouvrir une vue d’ensemble, puis une rubrique à la fois, avec un sommaire filtrable sur ordinateur et téléphone.
 - [x] Conserver la question et les pièces choisies en ouvrant l’assistant depuis le dossier.
+- [x] [Reprendre une saisie](docs/dossiers.md#reprendre-une-saisie) après interruption, avec un brouillon privé et un contrôle des modifications entre onglets.
 - [ ] Compléter les [mesures de navigation](docs/audit-ux-dossiers.md) par des essais sur appareils physiques et avec un lecteur d’écran.
+
+### Seizième lot — continuité du travail et suivi des contrats
+
+- [x] [Retrouver les brouillons privés](docs/dossiers.md#reprendre-une-saisie) depuis l’accueil et rouvrir les formulaires avec leur contexte.
+- [x] [Guider le choix des clauses](docs/clausier-guide.md) selon le contrat, la partie, la position de négociation et les règles du cabinet.
+- [x] [Suivre les obligations](docs/suivi-contrats.md), les rappels validés, les avenants et leurs justificatifs à partir des passages signés.
+- [x] [Contrôler la sélection avant transmission](docs/revue-transmission.md) et exporter un rapport Word interne.
+- [x] [Piloter le cabinet](docs/pilotage.md) à partir des actions attribuées, délais, visas, dossiers sans activité, temps validés et budgets.
 
 ## 8. Chiffrement au repos et récupération — bêta 6
 

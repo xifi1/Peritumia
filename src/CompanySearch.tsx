@@ -121,13 +121,14 @@ function CompanyResult({
 
 export default function CompanySearch({
   onSelect,
-  initialQuery = "",
+  query,
+  setQuery,
 }: {
-  initialQuery?: string;
+  query: string;
+  setQuery: (value: string) => void;
   onSelect: (company: CompanyHit) => void;
 }) {
   const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState(initialQuery);
   const [results, setResults] = useState<CompanyResults>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);

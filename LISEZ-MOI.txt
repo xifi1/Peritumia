@@ -1,12 +1,13 @@
-Peritumia · 0.1.0-beta.8
+Peritumia · 0.1.0-beta.9
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
 ----------------------------------------
-Lisez docs/beta8.md avant le premier démarrage. Gardez une copie restaurable
+Lisez docs/beta9.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis la bêta 7, reconstruisez les images selon docs/security/images.md.
+Depuis la bêta 8, fermez les documents, sauvegardez et vérifiez la restauration
+avec les anciennes sources avant de reconstruire les images depuis la bêta 9.
 Pour restaurer une archive sur une installation neuve, lancez la restauration
 avant le premier démarrage. Ne remplacez jamais une base existante.
 

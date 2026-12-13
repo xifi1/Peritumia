@@ -18,7 +18,19 @@ import { db, get } from "./store";
 import { deadlineMembers } from "./deadlines";
 import { feeStatement, saveFeeStatement } from "./matter-fees";
 
-db.exec(`CREATE TABLE IF NOT EXISTS time_settings(
+db.exec(`CREATE TABLE IF NOT EXISTS validated_time(
+ matter_id TEXT NOT NULL REFERENCES matter_fees(matter_id) ON DELETE CASCADE,
+ entry_id TEXT NOT NULL,
+ minutes INTEGER NOT NULL CHECK(minutes>0),
+ PRIMARY KEY(matter_id,entry_id)
+);
+CREATE TRIGGER IF NOT EXISTS prune_validated_time AFTER UPDATE OF content ON matter_fees BEGIN
+ DELETE FROM validated_time WHERE matter_id=NEW.matter_id AND NOT EXISTS (
+   SELECT 1 FROM json_each(NEW.content, '$.entries') e
+   WHERE json_extract(e.value,'$.id')=entry_id AND json_extract(e.value,'$.kind')='service'
+ );
+END;
+CREATE TABLE IF NOT EXISTS time_settings(
  matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
  content TEXT NOT NULL
 );
@@ -28,6 +40,12 @@ CREATE TABLE IF NOT EXISTS active_timers(
  matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
  content TEXT NOT NULL,
  PRIMARY KEY (workspace_id,user_id)
+);
+CREATE TABLE IF NOT EXISTS interrupted_timers(
+ workspace_id TEXT NOT NULL, user_id TEXT NOT NULL,
+ matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+ content TEXT NOT NULL,
+ PRIMARY KEY(workspace_id,user_id,matter_id)
 )`);
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
@@ -75,7 +93,7 @@ function canManage(matter: Matter & { ownerId: string }) {
       role !== "reader")
   );
 }
-function configured(id: string): TimeSettings {
+export function configured(id: string): TimeSettings {
   const row = db
     .prepare("SELECT content FROM time_settings WHERE matter_id=?")
     .get(id);
@@ -154,22 +172,58 @@ export function updateTimeSettings(id: string, input: unknown) {
 export function currentTimer(now = Date.now()): TrackedTime | null {
   const { workspaceId, userId, role } = currentAccess();
   if (role === "reader") return null;
-  const row = db
+  const rows = db
+    .prepare(
+      `SELECT matter_id,content,0 rank FROM active_timers WHERE workspace_id=? AND user_id=?
+       UNION ALL SELECT matter_id,content,1 rank FROM interrupted_timers WHERE workspace_id=? AND user_id=?
+       ORDER BY rank, matter_id`,
+    )
+    .all(workspaceId, userId, workspaceId, userId);
+  for (const row of rows) {
+    const matter = get<Matter>("matters", String(row.matter_id));
+    if (!matter) continue;
+    const timer: TrackedTime = {
+      ...JSON.parse(String(row.content)),
+      title: matter.title,
+    };
+    const state = measured(timer, now);
+    return state.idle
+      ? { ...timer, started: null, elapsed: state.elapsed, idle: true }
+      : timer;
+  }
+  return null;
+}
+// A change of access can make the current timer invisible. Preserve its
+// elapsed time before replacing the slot, without disclosing the matter.
+function reserveTimerSlot(
+  workspaceId: string,
+  userId: string,
+  mid: string,
+  now: number,
+) {
+  const previous = db
     .prepare(
       "SELECT matter_id,content FROM active_timers WHERE workspace_id=? AND user_id=?",
     )
     .get(workspaceId, userId);
-  if (!row) return null;
-  const matter = get<Matter>("matters", String(row.matter_id));
-  if (!matter) return null;
-  const timer: TrackedTime = {
-    ...JSON.parse(String(row.content)),
-    title: matter.title,
-  };
-  const state = measured(timer, now);
-  return state.idle
-    ? { ...timer, started: null, elapsed: state.elapsed, idle: true }
-    : timer;
+  if (previous && previous.matter_id !== mid) {
+    const hidden: TrackedTime = JSON.parse(String(previous.content));
+    const paused = {
+      ...hidden,
+      elapsed: measured(hidden, now).elapsed,
+      started: null,
+      revision: hidden.revision + 1,
+    };
+    db.prepare("INSERT INTO interrupted_timers VALUES(?,?,?,?)").run(
+      workspaceId,
+      userId,
+      previous.matter_id,
+      JSON.stringify(paused),
+    );
+  }
+  db.prepare(
+    "DELETE FROM interrupted_timers WHERE workspace_id=? AND user_id=? AND matter_id=?",
+  ).run(workspaceId, userId, mid);
 }
 export function changeTimer(input: unknown, now = Date.now()) {
   const { workspaceId, userId } = currentAccess(true);
@@ -177,6 +231,7 @@ export function changeTimer(input: unknown, now = Date.now()) {
   db.exec("SAVEPOINT change_timer");
   try {
     let timer = currentTimer(now);
+    const previousMatter = timer?.matterId;
     if (data.action === "start") {
       const matter = requireMatter(data.matterId);
       if (timer)
@@ -231,6 +286,9 @@ export function changeTimer(input: unknown, now = Date.now()) {
           expected: revision,
           content: { ...content, entries: [...content.entries, entry] },
         });
+        db.prepare(
+          "INSERT INTO validated_time(matter_id,entry_id,minutes) VALUES(?,?,?)",
+        ).run(matterId, entry.id, data.minutes);
         auditMatter(matterId, "Diligence chronométrée validée");
         timer = null;
       } else if (data.action === "discard") timer = null;
@@ -247,6 +305,8 @@ export function changeTimer(input: unknown, now = Date.now()) {
       } else if (data.action === "pulse" && timer.started !== null)
         timer.lastActivity = Math.max(timer.lastActivity, now - data.since);
     }
+    const mid = timer?.matterId ?? previousMatter;
+    if (mid) reserveTimerSlot(workspaceId, userId, mid, now);
     if (timer)
       db.prepare(
         `INSERT INTO active_timers VALUES(?,?,?,?) ON CONFLICT(workspace_id,user_id) DO UPDATE SET

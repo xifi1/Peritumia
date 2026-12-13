@@ -1,3 +1,4 @@
+import { useInputDraft } from "./inputDrafts";
 import { useState, useEffect } from "react";
 import type {
   DeliveryOverview,
@@ -33,6 +34,7 @@ export default function ExhibitStamp({
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(true);
   const [reload, setReload] = useState(0);
+  const [loaded, setLoaded] = useState(false);
   const path = "/matters/" + matterId;
   useEffect(() => {
     let active = true;
@@ -49,6 +51,7 @@ export default function ExhibitStamp({
             /\.pdf$/i.test(f.name),
         );
         setFiles(pdfs);
+        setLoaded(true);
         const ready = pdfs.filter(available).map((f) => f.id);
         select((previous) =>
           reload
@@ -70,6 +73,21 @@ export default function ExhibitStamp({
       active = false;
     };
   }, [path, reload]);
+  const autosave = useInputDraft(
+    loaded ? "exhibit-stamp" : null,
+    matterId,
+    { stamp, selected, focus },
+    (saved) => {
+      setStamp(saved.stamp);
+      select(
+        saved.selected.filter((id) =>
+          files.some((file) => file.id === id && available(file)),
+        ),
+      );
+      setFocus(saved.focus);
+      setPreview(undefined);
+    },
+  );
   function change(patch: Partial<Stamp>) {
     setStamp({ ...stamp, ...patch });
     setPreview(undefined);
@@ -113,6 +131,7 @@ export default function ExhibitStamp({
       }}
     >
       <div className="piece-form case-stamp">
+        {autosave.status}
         <p>
           Les copies reprennent les numéros du bordereau. Les originaux et leurs
           signatures restent intacts. Vérifiez que le tampon ne recouvre aucun
@@ -324,13 +343,14 @@ export default function ExhibitStamp({
             className="primary"
             disabled={busy || !picked.length || picked.length > 30}
             onClick={() =>
-              void run(() =>
-                downloadCaseFile(
+              void run(async () => {
+                await downloadCaseFile(
                   path + "/stamp",
                   body(selected),
                   "Pieces-tamponnees.zip",
-                ),
-              )
+                );
+                await autosave.clear();
+              })
             }
           >
             Télécharger le ZIP avec bordereau ({picked.length})

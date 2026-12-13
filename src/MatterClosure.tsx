@@ -1,3 +1,4 @@
+import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import type { ClosurePoint, ClosureReview } from "../shared/matter-closure";
 import { api } from "./api";
@@ -21,6 +22,15 @@ type Props = {
 export default function MatterClosure(props: Props) {
   const [open, setOpen] = useState(false);
   const { closedAt } = props.matter;
+  useResumeInput(props.matter.id, (key) => {
+    if (
+      key.startsWith("matter-closure-") &&
+      !closedAt &&
+      !props.readOnly &&
+      !open
+    )
+      setOpen(true);
+  });
   return (
     <div className="matter-closure">
       {closedAt && (
@@ -48,6 +58,15 @@ function ClosureDialog({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [reload, setReload] = useState(0);
+  const [choices, setChoices] = useState<Record<string, string>>({});
+  const autosave = useInputDraft(
+    review && !review.closed && !readOnly
+      ? "matter-closure-" + review.snapshot
+      : null,
+    matter.id,
+    { choices },
+    (saved) => setChoices(saved.choices),
+  );
   const url = "/matters/" + matter.id + "/closure";
   useEffect(() => {
     const controller = new AbortController();
@@ -73,6 +92,7 @@ function ClosureDialog({
         snapshot: review.snapshot,
         assignments,
       });
+      await autosave.clear();
       onChanged(updated);
       onClose();
     } catch (e) {
@@ -85,6 +105,7 @@ function ClosureDialog({
   return (
     <Modal title="Bilan de clôture" onClose={() => !busy && onClose()} wide>
       <form className="modal-form closure-form" onSubmit={submit}>
+        {autosave.status}
         <strong>
           {matter.title} · {matter.reference}
         </strong>
@@ -133,9 +154,16 @@ function ClosureDialog({
                       <select
                         aria-label={"Responsable du suivi · " + point.label}
                         name={point.key}
+                        onChange={(e) =>
+                          setChoices({
+                            ...choices,
+                            [point.key]: e.target.value,
+                          })
+                        }
                         required
                         disabled={busy}
-                        defaultValue={
+                        value={
+                          choices[point.key] ??
                           assigned?.id ??
                           (eligible.length === 1 ? eligible[0].id : "")
                         }

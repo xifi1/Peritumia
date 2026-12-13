@@ -20,16 +20,19 @@ type Props = {
   onAccepted: () => void;
   onPiece: (piece: Piece, page?: number) => void;
   onProcedure: (mid: string) => void;
+  onContract: (mid: string, contractId: string, obligationId: string) => void;
   onVersion: (draftId: string, versionId: string) => void;
 };
 
 const icons = {
+  contract: CalendarBlank,
   procedure: FileText,
   approval: FileText,
   deposit: Paperclip,
   deadline: CalendarBlank,
 };
 const labels = {
+  contract: "Obligation contractuelle",
   procedure: "Poursuivre la procédure",
   approval: "Viser le document",
   deposit: "Examiner la pièce",
@@ -39,7 +42,7 @@ const shortDate = new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium" });
 
 function actionDate(action: PendingAction, day: string) {
   if (action.kind === "procedure") return "À traiter";
-  if (action.kind === "deadline") {
+  if (action.kind === "deadline" || action.kind === "contract") {
     const date = shortDate.format(new Date(action.dueDate + "T12:00:00"));
     if (action.dueDate === day) return "Aujourd’hui";
     return action.dueDate < day ? "En retard · " + date : "Pour le " + date;
@@ -53,7 +56,7 @@ function actionDate(action: PendingAction, day: string) {
 }
 
 function priority(action: PendingAction, day: string) {
-  if (action.kind !== "deadline") return 1;
+  if (action.kind !== "deadline" && action.kind !== "contract") return 1;
   return action.dueDate <= day ? 0 : 2;
 }
 
@@ -64,10 +67,13 @@ export default function PendingActions({
   onPiece,
   onVersion,
   onProcedure,
+  onContract,
 }: Props) {
   const [rows, setRows] = useState<PendingAction[]>();
   const [selected, setSelected] =
-    useState<Exclude<PendingAction, { kind: "approval" | "procedure" }>>();
+    useState<
+      Exclude<PendingAction, { kind: "approval" | "procedure" | "contract" }>
+    >();
   const [error, setError] = useState("");
   const [expanded, setExpanded] = useState(false);
   const [refresh, setRefresh] = useState(0);
@@ -103,11 +109,16 @@ export default function PendingActions({
     }, 60_000);
     window.addEventListener("focus", load);
     window.addEventListener(deadlinesChanged, load);
+    window.addEventListener("peritumia-contract-obligations-changed", load);
     return () => {
       controller.abort();
       window.clearInterval(timer);
       window.removeEventListener("focus", load);
       window.removeEventListener(deadlinesChanged, load);
+      window.removeEventListener(
+        "peritumia-contract-obligations-changed",
+        load,
+      );
     };
   }, [revision, refresh]);
 
@@ -149,9 +160,11 @@ export default function PendingActions({
             onClick={() =>
               row.kind === "approval"
                 ? onVersion(row.draftId, row.versionId)
-                : row.kind === "procedure"
-                  ? onProcedure(row.matterId)
-                  : setSelected(row)
+                : row.kind === "contract"
+                  ? onContract(row.matterId, row.contractId, row.id)
+                  : row.kind === "procedure"
+                    ? onProcedure(row.matterId)
+                    : setSelected(row)
             }
           >
             <Icon size={20} />
@@ -165,7 +178,10 @@ export default function PendingActions({
             </span>
             <span
               className={
-                row.kind === "deadline" && row.dueDate < day ? "late" : ""
+                (row.kind === "deadline" || row.kind === "contract") &&
+                row.dueDate < day
+                  ? "late"
+                  : ""
               }
             >
               {date}

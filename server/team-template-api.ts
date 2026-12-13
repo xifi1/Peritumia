@@ -54,7 +54,7 @@ function inspect(file: Express.Multer.File, res: express.Response) {
 teamTemplateApi.post("/inspect", adminUpload, async (req, res) => {
   if (!req.file) throw new PublicError("Choisissez un fichier Word.");
   const upload = await inspect(req.file, res);
-  res.json(upload.meta);
+  res.json({ ...upload.meta, digest: upload.digest });
 });
 
 teamTemplateApi.post("/", adminUpload, async (req, res) => {

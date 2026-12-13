@@ -20,6 +20,7 @@ import {
 } from "@phosphor-icons/react";
 import { Modal } from "./components";
 import { MatterBrief } from "./MatterBrief";
+import { useInputDraft } from "./inputDrafts";
 import { api } from "./api";
 import type { Draft, Matter, Piece, Conversation } from "./types";
 import type { FollowupData } from "../shared/client-followup";
@@ -103,7 +104,8 @@ const synonyms: Partial<Record<MatterSection, string>> = {
   audience: "audience plaidoirie retour",
   suivi: "timeline faits vérifications notes",
   honoraires: "provision temps diligences",
-  remises: "masquage occultation PDF",
+  remises:
+    "masquage occultation PDF revue avant transmission client confrère juridiction",
 };
 const normalize = (value: string) =>
   value
@@ -308,6 +310,7 @@ function Overview({
 }
 
 type Props = SummaryProps & {
+  temporary: boolean;
   section: MatterSection;
   onBack: () => void;
   onStart: (preparation: { text: string; pieces: string[] }) => void;
@@ -315,15 +318,29 @@ type Props = SummaryProps & {
   panels: Record<Exclude<Panel, "overview">, ReactNode>;
 };
 function MatterRequest({
+  matter,
   pieces,
   onStart,
   preparingDisabled,
-}: Pick<Props, "pieces" | "onStart" | "preparingDisabled">) {
+  temporary,
+}: Pick<
+  Props,
+  "matter" | "pieces" | "onStart" | "preparingDisabled" | "temporary"
+>) {
   const [text, setText] = useState("");
   const [selection, setSelection] = useState<string[]>();
   const [editing, edit] = useState<string[]>();
   const opener = useRef<HTMLButtonElement>(null);
   const selected = pieces.filter((p) => !selection || selection.includes(p.id));
+  const draft = useInputDraft(
+    temporary ? null : "matter-request",
+    matter.id,
+    { text, selection },
+    (saved) => {
+      setText(saved.text);
+      setSelection(saved.selection);
+    },
+  );
   function close() {
     edit(undefined);
     requestAnimationFrame(() => opener.current?.focus());
@@ -346,6 +363,7 @@ function MatterRequest({
           value={text}
           onChange={(event) => setText(event.target.value)}
         />
+        {draft.status}
         <div className="composer-bottom">
           {pieces.length > 0 && (
             <button
@@ -586,6 +604,8 @@ export default function MatterWorkspace(props: Props) {
         {!readOnly && (
           <div hidden={section !== "overview"}>
             <MatterRequest
+              matter={props.matter}
+              temporary={props.temporary}
               pieces={props.pieces}
               onStart={props.onStart}
               preparingDisabled={props.preparingDisabled}

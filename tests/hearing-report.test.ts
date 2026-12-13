@@ -177,6 +177,69 @@ test("Retour d’audience et renvoi confirmé sur sa version Word", async (t) =>
     );
 
     await t.test(
+      "la création du Word consomme uniquement la révision relue du brouillon privé",
+      async () => {
+        const { saveInputDraft, readInputDrafts } =
+          await import("../server/input-drafts");
+        const scope = { userId: owner.userId, workspaceId: owner.workspaceId };
+        const target = { ...scope, matterId: mid, key: "hearing-report" };
+        const requestId = randomUUID();
+        const values = { requestId, notes: { subject: "Saisie en cours" } };
+        const first = saveInputDraft({ ...target, revision: 0, values });
+        const second = saveInputDraft({
+          ...target,
+          revision: first.revision,
+          values: { ...values, day: report.hearingDate },
+        });
+        const submit = (revision: number) => ({
+          ...report,
+          requestId,
+          adjournment: null,
+          inputDraft: { ...scope, revision },
+        });
+        const documents = store.list("drafts").length;
+        await assert.rejects(saveHearingReport(mid, submit(first.revision)), {
+          status: 409,
+        });
+        await assert.rejects(
+          saveHearingReport(mid, {
+            ...submit(second.revision),
+            inputDraft: {
+              ...scope,
+              userId: randomUUID(),
+              revision: second.revision,
+            },
+          }),
+          { status: 403 },
+        );
+        assert.equal(store.list("drafts").length, documents);
+        assert.equal(
+          (readInputDrafts(target) as { revision: number }).revision,
+          second.revision,
+        );
+        await assert.rejects(
+          saveHearingReport(mid, {
+            ...submit(second.revision),
+            adjournment: { ...adjournment, assigneeId: randomUUID() },
+          }),
+        );
+        assert.equal(
+          (readInputDrafts(target) as { revision: number }).revision,
+          second.revision,
+        );
+        const submitted = await saveHearingReport(mid, submit(second.revision));
+        assert.deepEqual(readInputDrafts(target), {
+          values: null,
+          revision: second.revision + 1,
+        });
+        assert.equal(
+          (await saveHearingReport(mid, submit(second.revision))).id,
+          submitted.id,
+        );
+        assert.equal(store.list("drafts").length, documents + 1);
+      },
+    );
+    await t.test(
       "un compte rendu sans renvoi n’ajoute aucune échéance",
       async () => {
         const draft = await saveHearingReport(mid, {

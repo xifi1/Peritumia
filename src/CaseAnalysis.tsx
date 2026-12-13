@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { focusRow } from "./components";
 import { Graph, Scales, ArrowRight } from "@phosphor-icons/react";
 import { api } from "./api";
 import type { Matter, Piece } from "./types";
@@ -42,9 +44,7 @@ type Tool = Props & {
   selection: Piece[];
   gaps: Discrepancy[];
   busy: boolean;
-  markEdited: () => void;
-  canLeave: () => boolean;
-  save: (body: unknown, notice: string) => Promise<void>;
+  save: (body: unknown, notice: string) => Promise<boolean>;
 };
 const tabs = [
   "Synthèse",
@@ -87,22 +87,23 @@ export default function CaseAnalysis(props: Props) {
     [status, setStatus] = useState("");
   const [chosen, setChosen] = useState<string[]>();
   const [outdated, setOutdated] = useState(false);
-  const dirty = useRef(false);
-  const markEdited = () => {
-    dirty.current = true;
-  };
-  function canLeave() {
-    if (busy) return false;
-    if (
-      dirty.current &&
-      !window.confirm(
-        "Les modifications de la réponse ne sont pas enregistrées. Quitter cette saisie ?",
-      )
-    )
-      return false;
-    dirty.current = false;
-    return true;
-  }
+  const selectionPanel = useRef<HTMLDetailsElement>(null);
+  useResumeInput(props.matter.id, (key) => {
+    if (key === "analysis-selection" && selectionPanel.current) {
+      selectionPanel.current.open = true;
+      focusRow(selectionPanel.current.querySelector("summary"));
+      return true;
+    }
+    if (key.startsWith("analysis-gap:")) setTab("Contradictions");
+    if (key.startsWith("analysis-plan:")) setTab("Contre-arguments");
+    if (key === "analysis-brief") setTab("Avocat adverse");
+  });
+  const selectionDraft = useInputDraft(
+    info ? "analysis-selection" : null,
+    props.matter.id,
+    { chosen },
+    (saved) => setChosen(saved.chosen),
+  );
   const path = "/matters/" + props.matter.id + "/case-analysis";
   useEffect(() => {
     const request = new AbortController();
@@ -126,7 +127,7 @@ export default function CaseAnalysis(props: Props) {
     return () => window.removeEventListener("case-litigation-saved", changed);
   }, [props.matter.id]);
   async function save(body?: unknown, notice = "") {
-    if (busy) return;
+    if (busy) return false;
     setBusy(true);
     setError("");
     setStatus("");
@@ -136,21 +137,22 @@ export default function CaseAnalysis(props: Props) {
       setOutdated(false);
       setStatus(notice);
       if ((body as { action?: string })?.action === "plan") {
-        dirty.current = false;
         window.dispatchEvent(
           new CustomEvent("case-analysis-saved", {
             detail: { id: props.matter.id, set: data.set },
           }),
         );
       }
+      return true;
     } catch (e) {
       setError((e as Error).message);
+      return false;
     } finally {
       setBusy(false);
     }
   }
   async function draft() {
-    if (!info || !canLeave()) return;
+    if (!info || busy) return;
     setBusy(true);
     setError("");
     setStatus("");
@@ -186,8 +188,6 @@ export default function CaseAnalysis(props: Props) {
     selection,
     busy,
     save,
-    markEdited,
-    canLeave,
   };
   const approved =
     info && Object.values(info.plans).filter((p) => p.approved).length;
@@ -204,8 +204,7 @@ export default function CaseAnalysis(props: Props) {
             disabled={busy}
             className="secondary"
             onClick={() => {
-              if (canLeave())
-                save(undefined, info ? "Analyse actualisée." : "");
+              void save(undefined, info ? "Analyse actualisée." : "");
             }}
           >
             {busy ? "Chargement…" : info ? "Actualiser l’analyse" : "Réessayer"}
@@ -227,12 +226,6 @@ export default function CaseAnalysis(props: Props) {
                 disabled={busy}
                 aria-pressed={tab === t}
                 onClick={() => {
-                  if (
-                    t !== "Contre-arguments" &&
-                    t !== "Avocat adverse" &&
-                    !canLeave()
-                  )
-                    return;
                   setTab(t);
                   setError("");
                   setStatus("");
@@ -248,10 +241,11 @@ export default function CaseAnalysis(props: Props) {
               derniers moyens.
             </p>
           )}
-          <details className="ca-selection">
+          <details className="ca-selection" ref={selectionPanel}>
             <summary>
               Pièces à examiner · {selection.length} sur {pieces.length}
             </summary>
+            {selectionDraft.status}
             <p>
               Cette sélection sert à repérer les écarts et les mentions, et à
               préparer les questions à l’assistant. Les liens déjà renseignés
@@ -559,7 +553,6 @@ function Ask({
         className="secondary"
         disabled={ctx.busy}
         onClick={() =>
-          ctx.canLeave() &&
           ctx.onAsk?.(
             prompt,
             ctx.selection.map((p) => p.id),
@@ -667,6 +660,68 @@ function Network({ ctx }: { ctx: Tool }) {
     </div>
   );
 }
+function GapForm({ ctx, gap }: { ctx: Tool; gap: Discrepancy }) {
+  const ruling = ctx.info.rulings[gapKey(gap)];
+  const [note, setNote] = useState(ruling?.note ?? "");
+  const [state, setState] = useState<string>(ruling?.state ?? gapStates[0]);
+  const positions = [gap.left, gap.right]
+    .map((s) => [s.pieceId, s.page, s.offset].join(":"))
+    .join(":");
+  const key = `analysis-gap:${positions}:${ruling?.revision ?? 0}`;
+  const form = useRef<HTMLFormElement>(null);
+  useResumeInput(ctx.matter.id, (requested) => {
+    if (key !== requested) return;
+    focusRow(form.current?.querySelector("textarea, input, select") ?? null);
+    return true;
+  });
+  const draft = useInputDraft(key, ctx.matter.id, { state, note }, (saved) => {
+    setState(saved.state);
+    setNote(saved.note);
+  });
+  return (
+    <form
+      ref={form}
+      className="ca-row"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        if (!draft.ready) return;
+        const saved = await ctx.save(
+          {
+            action: "ruling",
+            left: gap.left,
+            right: gap.right,
+            note,
+            state,
+            expected: ruling?.revision ?? 0,
+          },
+          "Décision enregistrée pour ces deux passages.",
+        );
+        if (saved) await draft.clear();
+      }}
+    >
+      <label>
+        Décision sur l’écart
+        <select value={state} onChange={(e) => setState(e.target.value)}>
+          {gapStates.map((s) => (
+            <option key={s}>{s}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Explication
+        <input
+          maxLength={800}
+          value={note}
+          onChange={(e) => setNote(e.target.value)}
+        />
+      </label>
+      <button className="secondary" disabled={ctx.busy || !draft.ready}>
+        Enregistrer la décision
+      </button>
+      {draft.status}
+    </form>
+  );
+}
 function Gaps({ ctx }: { ctx: Tool }) {
   const [open, setOpen] = useState(false);
   const gaps = ctx.gaps.filter(
@@ -716,44 +771,7 @@ function Gaps({ ctx }: { ctx: Tool }) {
                 {ruling?.state || "À vérifier"} · {ruling?.note}
               </p>
             ) : (
-              <form
-                className="ca-row"
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  const f = new FormData(e.currentTarget);
-                  ctx.save(
-                    {
-                      action: "ruling",
-                      left: g.left,
-                      right: g.right,
-                      note: f.get("note"),
-                      state: f.get("state"),
-                      expected: ruling?.revision ?? 0,
-                    },
-                    "Décision enregistrée pour ces deux passages.",
-                  );
-                }}
-              >
-                <label>
-                  Décision sur l’écart
-                  <select name="state" defaultValue={ruling?.state}>
-                    {gapStates.map((s) => (
-                      <option key={s}>{s}</option>
-                    ))}
-                  </select>
-                </label>
-                <label>
-                  Explication
-                  <input
-                    maxLength={800}
-                    name="note"
-                    defaultValue={ruling?.note}
-                  />
-                </label>
-                <button className="secondary" disabled={ctx.busy}>
-                  Enregistrer la décision
-                </button>
-              </form>
+              <GapForm ctx={ctx} gap={g} />
             )}
           </article>
         );
@@ -783,7 +801,23 @@ function Strategy({
   const set = ctx.info.set;
   const [id, select] = useState("");
   const current = set?.points.find((p) => p.id === id) ?? set?.points[0];
+  useResumeInput(ctx.matter.id, (key) => {
+    if (!set || ctx.readOnly || !key.startsWith("analysis-plan:")) return;
+    const point = set.points.find(
+      (p) =>
+        p.source &&
+        key ===
+          `analysis-plan:${set.id}:${p.id}:${ctx.info.plans[p.id]?.revision ?? 0}`,
+    );
+    if (point) select(point.id);
+  });
   const [brief, edit] = useState("");
+  const briefDraft = useInputDraft(
+    opposing && !current ? "analysis-brief" : null,
+    ctx.matter.id,
+    { brief },
+    (saved) => edit(saved.brief),
+  );
   if (!current || !set)
     return (
       <div className="ca-stack">
@@ -800,6 +834,7 @@ function Strategy({
         </p>
         {opposing && (
           <>
+            {briefDraft.status}
             <label>
               Position à mettre à l’épreuve
               <textarea
@@ -836,9 +871,7 @@ function Strategy({
         <select
           value={current.id}
           disabled={ctx.busy}
-          onChange={(e) => {
-            if (ctx.canLeave()) select(e.target.value);
-          }}
+          onChange={(e) => select(e.target.value)}
         >
           {set.points.map((p, i) => (
             <option key={p.id} value={p.id}>
@@ -898,9 +931,19 @@ function Argument({
     counter: saved?.counter ?? "",
   }));
   const update = (patch: Partial<ArgumentPlan>) => {
-    ctx.markEdited();
     edit((p) => ({ ...p, ...patch }));
   };
+  const draft = useInputDraft(
+    ctx.readOnly || !point.source
+      ? null
+      : `analysis-plan:${info.set!.id}:${point.id}:${saved?.revision ?? 0}`,
+    ctx.matter.id,
+    { plan, reply },
+    (values) => {
+      edit(values.plan);
+      setReply(values.reply);
+    },
+  );
   const [fileId, choose] = useState(""),
     [query, filter] = useState("");
   const [page, setPage] = useState(0);
@@ -923,8 +966,8 @@ function Argument({
   }, [file, point, selection, query]);
   const add = (source: PiecePassage, side: ArgumentEvidence["side"]) =>
     update({ evidence: [...plan.evidence, { source, side }] });
-  function submit(approved: boolean) {
-    ctx.save(
+  async function submit(approved: boolean) {
+    const success = await ctx.save(
       {
         action: "plan",
         stamp: info.stamp,
@@ -940,6 +983,7 @@ function Argument({
         ? "Réponse validée et reprise dans les conclusions."
         : "Travail enregistré en préparation.",
     );
+    if (success) await draft.clear();
   }
   if (!point.source)
     return (
@@ -986,7 +1030,7 @@ function Argument({
     "Lacunes · " + plan.gap.slice(0, 600),
     "Objection · " + plan.counter.slice(0, 700),
   ].join("\n");
-  const locked = ctx.readOnly || ctx.busy;
+  const locked = ctx.readOnly || ctx.busy || !draft.ready;
   return (
     <div className="ca-stack">
       <Source ctx={ctx} source={point.source} />
@@ -1310,16 +1354,14 @@ function Argument({
         <textarea
           disabled={locked}
           value={reply}
-          onChange={(e) => {
-            ctx.markEdited();
-            setReply(e.target.value);
-          }}
+          onChange={(e) => setReply(e.target.value)}
           maxLength={8000}
           rows={4}
         />
       </label>
       {!ctx.readOnly && (
         <>
+          {draft.status}
           <div className="ca-row">
             <button
               className="secondary"
@@ -1337,8 +1379,7 @@ function Argument({
             </button>
           </div>
           <small>
-            Enregistrez avant de changer de moyen ou de quitter la page. Pour
-            valider, rédigez une réponse et traitez les éléments manquants.
+            Pour valider, rédigez une réponse et traitez les éléments manquants.
             Enregistrer en préparation lève la validation précédente.
           </small>
           <Ask

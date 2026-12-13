@@ -122,14 +122,20 @@ export function procedureView(mid: string): ProcedureView {
     })),
   };
 }
-export function pendingSteps(mid: string) {
-  const a = currentAccess();
+export function activeSteps(mid: string) {
   return runs(mid)
-    .filter((r) => r.plan.steps[r.point] && r.assignments[r.point] === a.userId)
+    .filter((r) => r.plan.steps[r.point])
     .map((r) => ({
       id: r.id,
+      assigneeId: r.assignments[r.point],
       title: r.plan.title + " · " + r.plan.steps[r.point].title,
     }));
+}
+export function pendingSteps(mid: string) {
+  const a = currentAccess();
+  return activeSteps(mid)
+    .filter((r) => r.assigneeId === a.userId)
+    .map(({ id, title }) => ({ id, title }));
 }
 function instantiate(text: string, m: Matter) {
   return text.replace(/\{\{(client|reference|dossier)\}\}/g, (_, k: string) =>

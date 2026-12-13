@@ -22,7 +22,7 @@ const files = [
   'src/analytics-consent.css', 'src/base.css',
   'src/demo/Workspace.tsx', 'src/demo/Matter.tsx', 'src/demo/Library.tsx',
   'src/demo/Reader.tsx', 'src/demo/data.ts', 'src/demo/workspace.css',
-  'src/MatterList.tsx', 'src/MatterBrief.tsx', 'src/desk.css',
+  'src/MatterList.tsx', 'src/DeskSearch.tsx', 'src/MatterBrief.tsx', 'src/desk.css',
   'src/matter-directory.css', 'src/matter-workspace.css',
   'shared/workflows.ts', 'shared/clauses.ts', 'shared/document-template-parts.ts',
   'shared/contract-document-templates.ts', 'shared/litigation-document-templates.ts',

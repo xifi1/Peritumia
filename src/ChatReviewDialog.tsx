@@ -1,6 +1,7 @@
 import { riskMessage, sensitiveValues } from "../shared/sensitive";
 import { useMemo, useState } from "react";
 import { Modal } from "./components";
+import { useInputDraft } from "./inputDrafts";
 import {
   aliasError,
   aliasToken,
@@ -16,6 +17,7 @@ import {
 import "./chat-review.css";
 
 export default function ChatReviewDialog({
+  draftMatterId,
   preview,
   destination,
   initialAliases,
@@ -24,13 +26,14 @@ export default function ChatReviewDialog({
   onClose,
   onConfirm,
 }: {
+  draftMatterId: string | null;
   preview: ChatPreview;
   destination: string;
   initialAliases: Alias[];
   initialPassages: PassageEdit[];
   client?: string;
   onClose: () => void;
-  onConfirm: (review: ChatReview) => void;
+  onConfirm: (review: ChatReview, clear: () => Promise<void>) => void;
 }) {
   const [aliases, setAliases] = useState(() => {
     const original = preview.requiredMask;
@@ -76,6 +79,19 @@ export default function ChatReviewDialog({
   const [research, setResearch] = useState(false);
   const [editing, setEditing] = useState("");
   const [accepted, setAccepted] = useState("");
+  const draft = useInputDraft(
+    draftMatterId === null ? null : "chat-review:" + preview.digest,
+    draftMatterId ?? "",
+    { edits, aliases, original, alias },
+    (saved) => {
+      setEdits(saved.edits);
+      setAliases(saved.aliases);
+      setOriginal(saved.original);
+      setAlias(saved.alias);
+      setAccepted("");
+      setResearch(false);
+    },
+  );
   const effective = useMemo(
     () => reviewedBlocks(preview.blocks, { edits, aliases }),
     [preview.blocks, edits, aliases],
@@ -167,6 +183,7 @@ export default function ChatReviewDialog({
   }
   return (
     <Modal title="Relire avant l’envoi à l’IA" wide onClose={onClose}>
+      {draft.status}
       <div className="chat-review">
         <p>
           Destinataire <strong>{destination}</strong>. Vérifiez la demande et
@@ -387,7 +404,9 @@ export default function ChatReviewDialog({
               !last.text.trim() ||
               !!(original.trim() || alias.trim())
             }
-            onClick={() => onConfirm(review)}
+            onClick={() => {
+              onConfirm(review, draft.clear);
+            }}
           >
             Confirmer l’envoi
           </button>

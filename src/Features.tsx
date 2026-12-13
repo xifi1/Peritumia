@@ -183,8 +183,8 @@ export default function Features() {
             <h1>Les fonctionnalités de Peritumia</h1>
             <p>
               Explorez les {catalog.length} fonctionnalités à travers des cas
-              fictifs. Comparez deux clauses, vérifiez un arrêt ou suivez la
-              préparation d’un dossier de plaidoirie.
+              fictifs. Comparez deux clauses ou vérifiez un raisonnement en
+              consultant les textes et les décisions cités.
             </p>
             <a href="/demo" className="lp-text-link">
               Explorer Peritumia sans compte{" "}
