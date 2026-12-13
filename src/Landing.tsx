@@ -435,9 +435,9 @@ export default function Landing() {
               <h3>Reprenez vos brouillons et suivez vos contrats</h3>
               <p>
                 La bêta 9 enregistre vos brouillons pendant la saisie et vous
-                aide à choisir les clauses de vos contrats. Après signature,
-                suivez les obligations et leurs échéances. Avant la mise à jour,
-                vérifiez votre sauvegarde. Le code original est sous licence
+                aide à suivre vos obligations contractuelles. Avant la mise à
+                jour, vérifiez votre sauvegarde. Le dépôt public contient les
+                sources de Peritumia. Le code original est sous licence
                 AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
