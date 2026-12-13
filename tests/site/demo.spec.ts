@@ -71,6 +71,9 @@ test("Cabinet public · les exemples de la vitrine et du catalogue ouvrent la bo
   await expect(page.getByRole("article")).toContainText("24-14.982");
   await page.goto("/fonctionnalites");
   await page
+    .getByRole("link", { name: "Examiner la réception des travaux" })
+    .click();
+  await page
     .getByRole("link", { name: /Déterminer la date de réception/ })
     .click();
   await expect(page.getByRole("article")).toContainText("22-22.938");

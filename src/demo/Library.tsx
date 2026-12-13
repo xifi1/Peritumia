@@ -1,3 +1,4 @@
+import { normalize } from "../normalizeSearch";
 import { useState } from "react";
 import {
   ArrowLeft,
@@ -6,7 +7,6 @@ import {
   MagnifyingGlass,
 } from "@phosphor-icons/react";
 import { workflowTemplates } from "../../shared/workflows";
-import { normalize } from "./Reader";
 
 // Only the built-in definitions. Opening a model never starts a workflow.
 export default function Library({ id }: { id: string }) {

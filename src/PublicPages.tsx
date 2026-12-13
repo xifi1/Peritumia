@@ -1,4 +1,4 @@
-// Include the styles in the initial HTML, but load fictional records only on /demo.
+// Load fictional records only when visiting the demo or opening a catalogue example.
 import "./matter-directory.css";
 import "./matter-workspace.css";
 import "./desk.css";
@@ -20,7 +20,7 @@ export const publicPages = [
     path: "/fonctionnalites",
     title: "Fonctionnalités | Peritumia",
     description:
-      "Explorez les outils de Peritumia pour la recherche juridique, la gestion des dossiers, la comparaison de contrats et la rédaction d’actes.",
+      "Essayez chaque fonctionnalité de Peritumia sur un cas fictif, de la recherche juridique à la rédaction d’actes et au suivi du cabinet.",
     render: () => <Features />,
   },
   {

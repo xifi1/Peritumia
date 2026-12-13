@@ -33,6 +33,22 @@
   border-radius: var(--radius);
   background: var(--lp-tint);
 }
+.features-preview span {
+  position: absolute;
+  bottom: 8%;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 11px 16px;
+  background: #22231f;
+  color: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 3px 14px #0002;
+  font-size: 13px;
+}
+.features-preview:hover span {
+  background: #423e35;
+}
 .features-backdrop {
   position: absolute;
   inset: 0;
@@ -59,6 +75,42 @@
   align-self: start;
   scroll-margin-top: 20px;
 }
+.features-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-inline: 12px;
+  margin-bottom: 24px;
+  border: 1px solid var(--lp-line);
+  border-radius: var(--radius);
+  color: var(--lp-muted);
+}
+.features-filter:focus-within {
+  border-color: var(--lp-text);
+}
+.features-filter input {
+  width: 100%;
+  border: 0;
+  color: var(--lp-text);
+  background: transparent;
+  outline: 0;
+  padding: 12px 0;
+  font-size: 14px;
+}
+.features-filter input::placeholder {
+  color: var(--lp-muted);
+}
+.features-filter input::-webkit-search-cancel-button {
+  display: none;
+}
+.features-filter button {
+  display: grid;
+  place-items: center;
+  min-height: 36px;
+}
+.features-empty p {
+  margin-block: 10px 24px;
+}
 @media (min-width: 901px) and (min-height: 540px) {
   .features-contents {
     position: sticky;
@@ -77,11 +129,18 @@
   padding: 0;
 }
 .features-contents a {
-  display: block;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
   border-left: 1px solid var(--lp-line);
   padding: 10px 0 10px 16px;
   font-size: 14px;
   color: var(--lp-muted);
+}
+.features-contents a span {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
 }
 .features-contents a[aria-current="location"],
 .features-contents a:hover {
@@ -115,7 +174,11 @@
 }
 .features-list li {
   border-top: 1px solid var(--lp-line);
-  padding-block: 21px 24px;
+  padding-block: 21px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  scroll-margin-top: 30px;
 }
 .features-list h3 {
   font-size: 18px;
@@ -124,9 +187,24 @@
   font-size: 15px;
   color: var(--lp-muted);
   margin-top: 8px;
+  margin-bottom: 12px;
 }
-.features-list .lp-text-link {
-  margin-top: 12px;
+.feature-demo {
+  margin-top: auto;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  min-height: 38px;
+}
+.lp .feature-demo:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.feature-demo svg {
+  color: var(--lp-muted);
 }
 @media (max-width: 900px) {
   .features-directory {
@@ -152,6 +230,9 @@
   }
 }
 @media (max-width: 720px) {
+  .features-filter input {
+    font-size: 16px;
+  }
   .features-intro {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;

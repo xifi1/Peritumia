@@ -1,3 +1,4 @@
+import { normalize } from "../normalizeSearch";
 import { useState } from "react";
 import {
   ArrowLeft,
@@ -22,7 +23,7 @@ import {
   type DemoIssue,
   type DemoQuestion,
 } from "./data";
-import { Dialog, Sources, formatDay, normalize, type Open } from "./Reader";
+import { Dialog, Sources, formatDay, type Open } from "./Reader";
 
 type Props = { matter: DemoMatter; open: Open };
 const sections = [

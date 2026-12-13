@@ -1,15 +1,45 @@
-import { useEffect, useState } from "react";
-import { ArrowRight, ArrowUp } from "@phosphor-icons/react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArrowRight,
+  ArrowUp,
+  MagnifyingGlass,
+  PlayCircle,
+  X,
+} from "@phosphor-icons/react";
 import SiteFooter from "./SiteFooter";
 import SiteHeader from "./SiteHeader";
-import { featureCatalog } from "./featureCatalog";
+import { normalize } from "./normalizeSearch";
+import { featureCatalog, type Feature } from "./featureCatalog";
 import { useInitialAnchor } from "./useInitialAnchor";
 import "./features.css";
 
-function Contents() {
-  const [current, setCurrent] = useState(featureCatalog[0].id);
+const Viewer = lazy(() => import("./demo/ExampleViewer"));
+
+type Group = { id: string; title: string; features: Feature[] };
+const catalog = featureCatalog.flatMap<Feature>((group) => group.features);
+const fragment = "#exemple/";
+
+function Contents({
+  groups,
+  query,
+  filter,
+}: {
+  groups: Group[];
+  query: string;
+  filter: (q: string) => void;
+}) {
+  const [current, setCurrent] = useState<string>(featureCatalog[0].id);
+  const input = useRef<HTMLInputElement>(null);
+  const count = groups.reduce((sum, group) => sum + group.features.length, 0);
+  function updateSearch(value: string) {
+    const directory = input.current?.closest(".features-directory");
+    if (directory && directory.getBoundingClientRect().top < 0)
+      directory.scrollIntoView({ block: "start" });
+    filter(value);
+  }
   useEffect(() => {
-    const headings = featureCatalog
+    if (!groups.length) return;
+    const headings = groups
       .map(({ id }) => document.getElementById(id)!)
       .reverse();
     function trackSection() {
@@ -33,7 +63,7 @@ function Contents() {
         (heading) =>
           heading.getBoundingClientRect().top <= window.innerHeight * 0.25,
       );
-      setCurrent(currentHeading?.id ?? featureCatalog[0].id);
+      setCurrent(currentHeading?.id ?? groups[0].id);
     }
     trackSection();
     window.addEventListener("scroll", trackSection, { passive: true });
@@ -44,7 +74,7 @@ function Contents() {
       window.removeEventListener("resize", trackSection);
       window.removeEventListener("hashchange", trackSection);
     };
-  }, []);
+  }, [groups]);
 
   return (
     <nav
@@ -52,15 +82,41 @@ function Contents() {
       className="features-contents"
       aria-label="Sommaire des fonctionnalités"
     >
-      <p>Sommaire</p>
+      <div className="features-filter">
+        <MagnifyingGlass size={18} />
+        <input
+          ref={input}
+          type="search"
+          autoComplete="off"
+          placeholder="Rechercher…"
+          aria-label="Rechercher une fonctionnalité"
+          value={query}
+          onChange={(e) => updateSearch(e.target.value)}
+        />
+        {query && (
+          <button
+            aria-label="Effacer la recherche"
+            onClick={() => {
+              updateSearch("");
+              input.current?.focus();
+            }}
+          >
+            <X size={16} />
+          </button>
+        )}
+      </div>
+      <p role="status">
+        {count} {count === 1 ? "démonstration" : "démonstrations"}
+      </p>
       <ul>
-        {featureCatalog.map(({ id, title }) => (
+        {groups.map(({ id, title, features }) => (
           <li key={id}>
             <a
               href={`#${id}`}
               aria-current={current === id ? "location" : undefined}
             >
               {title}
+              <span aria-hidden="true">{features.length}</span>
             </a>
           </li>
         ))}
@@ -71,6 +127,50 @@ function Contents() {
 
 export default function Features() {
   useInitialAnchor();
+  const [query, filter] = useState("");
+  const [hash, setHash] = useState("");
+  const fromCatalog = useRef(false);
+  useEffect(() => {
+    const changed = () => {
+      setHash(location.hash);
+      if (!location.hash.startsWith(fragment)) fromCatalog.current = false;
+    };
+    changed();
+    window.addEventListener("hashchange", changed);
+    return () => window.removeEventListener("hashchange", changed);
+  }, []);
+  const groups = useMemo(() => {
+    const words = normalize(query).split(" ");
+    return featureCatalog
+      .map(({ id, title, features }) => ({
+        id,
+        title,
+        features: features.filter((feature) => {
+          const description = normalize(
+            [
+              title,
+              feature.title,
+              feature.description,
+              feature.preview,
+              feature.id,
+              "keywords" in feature ? feature.keywords : "",
+            ].join(" "),
+          );
+          return words.every((word) => description.includes(word));
+        }),
+      }))
+      .filter((group) => group.features.length);
+  }, [query]);
+  const selected = catalog.find((feature) => hash === fragment + feature.id);
+  const matches = groups.flatMap((group) => group.features);
+  const sequence = selected && !matches.includes(selected) ? catalog : matches;
+  const openExample = () => {
+    fromCatalog.current = true;
+  };
+  function closeExample() {
+    if (fromCatalog.current) history.back();
+    else if (selected) location.replace("#fonction-" + selected.id);
+  }
   return (
     <div className="lp features-page">
       <a className="lp-skip" href="#contenu">
@@ -82,16 +182,21 @@ export default function Features() {
           <div>
             <h1>Les fonctionnalités de Peritumia</h1>
             <p>
-              Du premier rendez-vous à la remise du dossier, retrouvez les
-              outils disponibles sur votre ordinateur ou le serveur de votre
-              cabinet.
+              Explorez les {catalog.length} fonctionnalités à travers des cas
+              fictifs. Comparez deux clauses, vérifiez un arrêt ou suivez la
+              préparation d’un dossier de plaidoirie.
             </p>
             <a href="/demo" className="lp-text-link">
               Explorer Peritumia sans compte{" "}
               <ArrowRight size={17} aria-hidden="true" />
             </a>
           </div>
-          <div className="features-preview">
+          <a
+            className="features-preview"
+            href="#exemple/contrats"
+            aria-haspopup="dialog"
+            onClick={openExample}
+          >
             <img
               className="features-backdrop"
               src="/landing/architecture-720.webp"
@@ -106,14 +211,26 @@ export default function Features() {
               sizes="(max-width: 720px) 84vw, 40vw"
               width="1440"
               height="960"
-              alt="L’accueil de Peritumia avec l’assistant et le choix d’un parcours juridique."
+              alt=""
             />
-          </div>
+            <span>
+              <PlayCircle size={20} /> Comparer deux contrats
+            </span>
+          </a>
         </div>
         <div className="features-directory">
-          <Contents />
+          <Contents groups={groups} query={query} filter={filter} />
           <div className="features-groups">
-            {featureCatalog.map(({ id, title, features }) => (
+            {!groups.length && (
+              <div className="features-empty">
+                <h2>Aucun résultat</h2>
+                <p>Essayez « contrat », « audience » ou « veille ».</p>
+                <button className="lp-text-link" onClick={() => filter("")}>
+                  Afficher toutes les fonctionnalités
+                </button>
+              </div>
+            )}
+            {groups.map(({ id, title, features }) => (
               <section key={id} aria-labelledby={id}>
                 <div className="features-group-heading">
                   <h2 id={id} tabIndex={-1}>
@@ -125,15 +242,18 @@ export default function Features() {
                 </div>
                 <ul className="features-list">
                   {features.map((feature) => (
-                    <li key={feature.title}>
+                    <li key={feature.id} id={"fonction-" + feature.id}>
                       <h3>{feature.title}</h3>
                       <p>{feature.description}</p>
-                      {feature.example && (
-                        <a className="lp-text-link" href={feature.example.href}>
-                          {feature.example.title}
-                          <ArrowRight size={16} aria-hidden="true" />
-                        </a>
-                      )}
+                      <a
+                        className="feature-demo"
+                        aria-haspopup="dialog"
+                        href={fragment + feature.id}
+                        onClick={openExample}
+                      >
+                        <PlayCircle size={19} />
+                        {feature.preview}
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -143,6 +263,18 @@ export default function Features() {
         </div>
       </main>
       <SiteFooter />
+      {selected && (
+        <Suspense
+          fallback={<p role="status">Ouverture de la démonstration…</p>}
+        >
+          <Viewer
+            feature={selected}
+            sequence={sequence}
+            close={closeExample}
+            go={(id) => location.replace(fragment + id)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

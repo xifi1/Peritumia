@@ -1,3 +1,4 @@
+import { normalize } from "../normalizeSearch";
 import {
   useEffect,
   useLayoutEffect,
@@ -22,14 +23,6 @@ export const formatDay = (date: string) =>
     month: "short",
     year: "numeric",
   });
-export const normalize = (text: string) =>
-  text
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .replace(/œ/g, "oe")
-    .replace(/[^\p{L}\d]+/gu, " ")
-    .trim();
 export type Reading = {
   matter: DemoMatter;
   kind: "pieces" | "works";

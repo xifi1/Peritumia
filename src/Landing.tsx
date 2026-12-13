@@ -190,8 +190,8 @@ function ProductTour() {
         <div>
           <h2 id="tour-title">Tout le fil de votre travail.</h2>
           <p className="lp-intro">
-            Une question, des pièces, un document à produire. Un seul espace
-            pour avancer.
+            De la question de droit au projet d’acte, chaque fonctionnalité du
+            catalogue propose une démonstration sur un cas fictif.
           </p>
         </div>
         <a className="lp-text-link" href="/fonctionnalites">

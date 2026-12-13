@@ -21,6 +21,7 @@ import {
   BookOpen,
   LockSimple,
   MagnifyingGlass,
+  PlayCircle,
   Scales,
   SidebarSimple,
   Sparkle,
@@ -238,6 +239,17 @@ export default function DemoWorkspace() {
   useEffect(() => {
     setMenu(false);
     search(false);
+    const kind =
+      section === "pieces"
+        ? "pieces"
+        : section === "travaux"
+          ? "works"
+          : undefined;
+    const index = Number(number) - 1;
+    if (matter && kind && matter[kind][index]) {
+      open({ matter, kind, index });
+      return;
+    }
     open(undefined);
     const frame = requestAnimationFrame(() => {
       if (!main.current) return;
@@ -248,7 +260,7 @@ export default function DemoWorkspace() {
         ?.scrollIntoView({ block: "nearest" });
     });
     return () => cancelAnimationFrame(frame);
-  }, [path]);
+  }, [path, matter, section, number]);
 
   const sidebar = (
     <div className="visit-side">
@@ -291,6 +303,10 @@ export default function DemoWorkspace() {
         ))}
       </nav>
       <div className="visit-exit">
+        <a href="/fonctionnalites#sommaire">
+          <PlayCircle size={18} />
+          Toutes les démos
+        </a>
         <a href="/#installation">
           <ArrowUpRight size={18} />
           Installer Peritumia
@@ -398,7 +414,21 @@ export default function DemoWorkspace() {
         )}
       </main>
       {finder && <Finder close={() => search(false)} open={open} />}
-      {reading && <Reader initial={reading} close={() => open(undefined)} />}
+      {reading && (
+        <Reader
+          key={path}
+          initial={reading}
+          close={() => {
+            open(undefined);
+            if (
+              matter &&
+              number &&
+              (section === "pieces" || section === "travaux")
+            )
+              location.replace("#" + matter.id + "/" + section);
+          }}
+        />
+      )}
     </div>
   );
 }
