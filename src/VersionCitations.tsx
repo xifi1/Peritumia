@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api } from "./api";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { DecisionReview, checkArticle } from "./CitationAudit";
@@ -52,6 +52,7 @@ export default function VersionCitations({
   onReserve,
 }: Props) {
   const [report, setReport] = useState<CitationReport>();
+  const reportDetails = useRef<HTMLDetailsElement>(null);
   const [filter, setFilter] = useState(false),
     [active, setActive] = useState("");
   const [error, setError] = useState(""),
@@ -79,7 +80,9 @@ export default function VersionCitations({
     const item = report?.entries.find(
       (e) => key === `citation:${versionId}:${e.id}:${e.history.length}`,
     );
-    if (!item || readOnly) return;
+    if (!item || readOnly || !reportDetails.current) return;
+    // Reveal a resumed draft without closing the report when editing ends.
+    reportDetails.current.open = true;
     setActive(item.id);
     return true;
   });
@@ -115,7 +118,7 @@ export default function VersionCitations({
         Actualiser le rapport
       </button>
       {report && (
-        <details open={active ? true : undefined}>
+        <details ref={reportDetails}>
           <summary>
             Version {report.version} · {pending.length} référence(s) à examiner
             sur {report.count}

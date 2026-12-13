@@ -1,6 +1,8 @@
 # Bêta 9 · Reprise du travail et suivi des contrats
 
-Cette préversion est destinée aux essais sur données fictives. [Archive et empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9) · [Installation locale](installation.md) · [Serveur de cabinet](serveur-cabinet.md)
+Cette préversion est destinée aux essais sur données fictives. [Archive et empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1) · [Installation locale](installation.md) · [Serveur de cabinet](serveur-cabinet.md)
+
+La révision **9.1** conserve le rapport de contrôle avant visa ouvert après l’enregistrement d’un avis sur une référence. Vous pouvez relire la note sans rouvrir le rapport.
 
 ## Ce qui change
 

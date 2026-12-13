@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9"><img src="https://img.shields.io/badge/v0.1.0--beta.9-645544" alt="Version 0.1.0 bêta 9"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1"><img src="https://img.shields.io/badge/v0.1.0--beta.9.1-645544" alt="Version 0.1.0 bêta 9.1"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
 </p>
@@ -64,9 +64,9 @@ Depuis l’accueil, retrouvez vos [brouillons privés](docs/dossiers.md#reprendr
 
 Installez **Docker avec Docker Compose v2 ou supérieur** sur macOS, Linux ou Windows avec WSL2. Prévoyez 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-**[Télécharger la bêta 9](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9/peritumia-0.1.0-beta.9-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9/peritumia-0.1.0-beta.9-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9)
+**[Télécharger la bêta 9.1](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1)
 
-Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.9-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
+Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.9.1-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
 
 <details>
 <summary>Obtenir la dernière révision de <code>main</code> avec Git</summary>

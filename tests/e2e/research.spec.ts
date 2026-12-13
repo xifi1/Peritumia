@@ -68,16 +68,18 @@ test("Comparatif Judilibre, veille consentie et contrôle d’une version avant 
   await expect(button("Arrêter cette programmation")).toHaveCount(0);
   await button("Mes documents").click();
   await button("Historique de Conclusions de contrôle").click();
-  await page
+  const report = page
     .locator("summary")
-    .filter({ hasText: "référence(s) à examiner" })
-    .click();
+    .filter({ hasText: "référence(s) à examiner" });
+  await report.click();
   await button("Vérifier la portée").click();
   await page.getByLabel("Date d’application à vérifier").fill("2025-04-04");
   await page
     .getByLabel("Motifs et limites")
     .fill("Réserve sur le contexte du pourvoi.");
   await button("Enregistrer le contrôle").click();
+  await expect(button("Enregistrer le contrôle")).toHaveCount(0);
+  await expect(report.locator("..")).toHaveJSProperty("open", true);
   await expect(
     page.getByText("Réserve sur le contexte du pourvoi.", { exact: true }),
   ).toBeVisible();
