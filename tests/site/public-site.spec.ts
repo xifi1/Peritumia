@@ -27,7 +27,7 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.10");
+  await expect(release).toContainText("Préversion · v0.1.0-beta.10.1");
   await expect(release).toContainText("Onze nouveaux parcours pour le cabinet");
   await expect(
     release.getByRole("link", { name: "Image Docker Hub" }),
@@ -42,7 +42,7 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
