@@ -524,6 +524,9 @@ export function reviewLegacy(id: string, input: unknown) {
   });
 }
 export function recordDecision(id: string, input: unknown) {
+  return transaction(() => recordDecisionInTransaction(id, input));
+}
+export function recordDecisionInTransaction(id: string, input: unknown) {
   const b = z
     .object({
       id: z.uuid(),
@@ -533,51 +536,49 @@ export function recordDecision(id: string, input: unknown) {
       note: z.string().trim().max(1200),
     })
     .parse(input);
-  return transaction(() => {
-    const a = currentAccess(true);
-    const file = summary(findFile(id));
-    if (file.revision !== b.expected)
-      throw fail("Les parties ont changé. Reprenez le contrôle.", 409);
-    const match = b.source
-      ? visibleMatches(findMatches(file.parties, ownKey(file))).find(
-          (m) => m.key === b.source,
-        )
-      : undefined;
-    if (b.source && !match) throw fail("Rapprochement introuvable.", 404);
-    if (b.outcome === "homonym" && !b.source)
-      throw fail("Choisissez le rapprochement concerné.");
-    const old = db
-      .prepare("SELECT * FROM intake_decisions WHERE id=?")
-      .get(b.id);
-    if (old) {
-      if (
-        old.file_id !== id ||
-        old.author !== a.userId ||
-        old.revision !== file.revision ||
-        old.outcome !== b.outcome ||
-        old.source_key !== b.source ||
-        old.note !== b.note
+  const a = currentAccess(true);
+  const file = summary(findFile(id));
+  if (file.revision !== b.expected)
+    throw fail("Les parties ont changé. Reprenez le contrôle.", 409);
+  const match = b.source
+    ? visibleMatches(findMatches(file.parties, ownKey(file))).find(
+        (m) => m.key === b.source,
       )
-        throw fail("Cette décision a déjà été enregistrée.", 409);
-    } else {
-      db.prepare("INSERT INTO intake_decisions VALUES(?,?,?,?,?,?,?,?)").run(
+    : undefined;
+  if (b.source && !match) throw fail("Rapprochement introuvable.", 404);
+  if (b.outcome === "homonym" && !b.source)
+    throw fail("Choisissez le rapprochement concerné.");
+  const old = db
+    .prepare("SELECT * FROM intake_decisions WHERE id=?")
+    .get(b.id);
+  if (old) {
+    if (
+      old.file_id !== id ||
+      old.author !== a.userId ||
+      old.revision !== file.revision ||
+      old.outcome !== b.outcome ||
+      old.source_key !== b.source ||
+      old.note !== b.note
+    )
+      throw fail("Cette décision a déjà été enregistrée.", 409);
+  } else {
+    db.prepare("INSERT INTO intake_decisions VALUES(?,?,?,?,?,?,?,?)").run(
+      b.id,
+      id,
+      a.userId,
+      file.revision,
+      b.outcome,
+      b.note,
+      b.source,
+      new Date().toISOString(),
+    );
+    if (match)
+      db.prepare("INSERT INTO intake_decision_matches VALUES(?,?)").run(
         b.id,
-        id,
-        a.userId,
-        file.revision,
-        b.outcome,
-        b.note,
-        b.source,
-        new Date().toISOString(),
+        match.query + " / " + match.party + " · " + match.source,
       );
-      if (match)
-        db.prepare("INSERT INTO intake_decision_matches VALUES(?,?)").run(
-          b.id,
-          match.query + " / " + match.party + " · " + match.source,
-        );
-    }
-    return intakeDetails(id);
-  });
+  }
+  return intakeDetails(id);
 }
 function pendingRequests() {
   const a = currentAccess(true);

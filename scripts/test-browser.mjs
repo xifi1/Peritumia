@@ -5,7 +5,9 @@ import { createRequire } from "node:module";
 // follows normal registration and the per-address limit remains unchanged.
 const cli = createRequire(import.meta.url).resolve("@playwright/test/cli");
 const options = process.argv.slice(2);
-const groups = options.length ? [options] : [["--shard=1/2"], ["--shard=2/2"]];
+const groups = options.length
+  ? [options]
+  : [1, 2, 3, 4].map((n) => [`--shard=${n}/4`]);
 for (const group of groups) {
   const result = spawnSync(process.execPath, [cli, "test", ...group], {
     stdio: "inherit",

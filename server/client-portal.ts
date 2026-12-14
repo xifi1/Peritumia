@@ -20,9 +20,11 @@ import {
 import "./version-approvals";
 import "./auth"; // Initialize memberships before installing revocation triggers on first launch.
 import { htmlToWord } from "./office";
+import { createPortalSignatures } from "./portal-signatures";
 import { screenDocument } from "./document-security";
 import { feeStatement } from "./matter-fees";
 import { requestedPieces } from "./client-followup";
+import * as forms from "./questionnaires";
 import {
   depositPortal,
   depositSelection,
@@ -70,6 +72,9 @@ for (const operation of ["INSERT", "UPDATE"]) {
   ]) {
     db.exec(`CREATE TRIGGER IF NOT EXISTS close_portal_after_membership_${operation} AFTER ${operation} ON memberships ${condition} BEGIN
  UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND id IN (SELECT link_id FROM client_portals WHERE actor=OLD.user_id AND workspace_id=OLD.workspace_id);
+ END`);
+    db.exec(`CREATE TRIGGER IF NOT EXISTS close_questionnaire_after_membership_${operation} AFTER ${operation} ON memberships ${condition} BEGIN
+ UPDATE client_questionnaires SET revoked=1,sealed=NULL WHERE file_id IN (SELECT id FROM intake_files WHERE owner_id=OLD.user_id AND workspace_id=OLD.workspace_id);
  END`);
   }
 }
@@ -164,8 +169,8 @@ function event(
 }
 export function portalOverview(id: string): PortalOverview {
   const matter = access(id);
-  const publishable =
-    !matter.closedAt && currentAccess().role !== "reader" && mayExport(id);
+  const canExport = currentAccess().role !== "reader" && mayExport(id);
+  const publishable = !matter.closedAt && canExport;
   const documents = publishable
     ? list<Draft>("drafts")
         .filter((d) => d.matterId === id)
@@ -182,6 +187,7 @@ export function portalOverview(id: string): PortalOverview {
     : [];
   return {
     documents,
+    canExport,
     publishable,
     fees: fees(id),
     requests: requestedPieces(id).filter((r) => !r.received),
@@ -197,7 +203,9 @@ export function portalOverview(id: string): PortalOverview {
         publishedAt: String(row.published_at),
         revoked: !!row.revoked,
         publication: JSON.parse(String(row.publication)),
+        questionnaire: forms.portalRecord(String(row.id)),
         events: events(String(row.id)),
+        signatures: signatures.states(String(row.id), true),
       })),
   };
 }
@@ -206,6 +214,7 @@ const publishSchema = depositSelection
     recipient: z.string().trim().min(1).max(130),
     next: z.string().trim().max(2000),
     instruction: z.string().trim().max(1500),
+    questionnaire: forms.questionnaireSchema.optional(),
     documents: z
       .array(z.strictObject({ id: z.uuid(), final: z.boolean() }))
       .max(25),
@@ -249,6 +258,7 @@ export function publishPortal(id: string, input: unknown): PortalAccess {
       !statement &&
       !body.next &&
       !body.instruction &&
+      !body.questionnaire &&
       !body.requests.length
     )
       throw fail("Choisissez au moins un contenu à partager.");
@@ -268,6 +278,7 @@ export function publishPortal(id: string, input: unknown): PortalAccess {
       documents,
       next: body.next,
       instruction: body.instruction,
+      questionnaire: body.questionnaire,
       fees: statement,
       labels,
     };
@@ -282,6 +293,7 @@ export function publishPortal(id: string, input: unknown): PortalAccess {
       JSON.stringify(content),
     );
     tokenLink(link.token);
+    if (body.questionnaire) forms.addPortalQuestionnaire(link, body.questionnaire);
     event(link.id, "publish");
     auditMatter(id, "Espace client ouvert · " + link.id);
     // Split a 256-bit capability for delivery via two independent channels.
@@ -324,6 +336,8 @@ function available(matterId: string, v: string) {
   return !!versionRow(matterId, v) && ready(matterId, v);
 }
 export function publicPortal(token: string, recordVisit = true): PublicPortal {
+  const contact = forms.contactPortal(token);
+  if (contact) return contact;
   const { link, publication, publishedAt } = grant(token);
   const deposit = depositPortal(token);
   if (recordVisit) {
@@ -343,8 +357,12 @@ export function publicPortal(token: string, recordVisit = true): PublicPortal {
   );
   return {
     ...publication,
+    progress: forms.portalProgress(link.id),
     labels: deposit.items.map((i) => i.label),
     documents,
+    signatures: signatures.states(link.id).filter((s) =>
+      documents.some((d) => d.id === s.version),
+    ),
     publishedAt,
     expiresAt: link.expiresAt,
     privacyNotice: deposit.privacyNotice,
@@ -424,20 +442,23 @@ export function portalPreview(token: string, id: string) {
     ),
   };
 }
-export async function portalFile(token: string, id: string) {
-  const { link, html, base64 } = fileGrant(token, id);
+function limitDownloads(linkId: string) {
   const count = Number(
     db
       .prepare(
         "SELECT count(*) n FROM client_portal_events WHERE link_id=? AND kind='download' AND at>?",
       )
-      .get(link.id, new Date(Date.now() - 60_000).toISOString())?.n,
+      .get(linkId, new Date(Date.now() - 60_000).toISOString())?.n,
   );
   if (count >= 15)
     throw fail(
       "Plusieurs téléchargements récents. Réessayez dans une minute.",
       429,
     );
+}
+export async function portalFile(token: string, id: string) {
+  const { link, html, base64 } = fileGrant(token, id);
+  limitDownloads(link.id);
   const content = base64
     ? Buffer.from(base64, "base64")
     : await htmlToWord(html);
@@ -448,6 +469,33 @@ export async function portalFile(token: string, id: string) {
 }
 export const clientPortalApi = Router();
 export const publicClientPortalApi = Router();
+const contactPath = "/contacts/:file/questionnaire";
+clientPortalApi.get(contactPath, (req, res) =>
+  res.json(forms.contactRecords(req.params.file)),
+);
+clientPortalApi.post(contactPath, (req, res) =>
+  res.json(atomic(() => forms.publishContact(req.params.file, req.body))),
+);
+clientPortalApi.post("/contacts/:file/questionnaire/:form/revoke", (req, res) => {
+  atomic(() => forms.revokeContact(req.params.file, req.params.form));
+  res.json({ ok: true });
+});
+clientPortalApi.post("/contacts/:file/questionnaire/:form/check", (req, res) =>
+  res.json(forms.checkQuestionnaire({fileId:req.params.file}, req.params.form, req.body)),
+);
+clientPortalApi.post("/contacts/:file/questionnaire/:form/review", (req, res) =>
+  res.json(atomic(() => forms.reviewQuestionnaire({fileId:req.params.file}, req.params.form, req.body))),
+);
+clientPortalApi.post("/:id/client/portal/:link/check", (req, res) =>
+  res.json(forms.checkQuestionnaire({matterId:req.params.id}, req.params.link, req.body)),
+);
+clientPortalApi.post("/:id/client/portal/:link/review", (req, res) =>
+  res.json(atomic(() => {
+    const result = forms.reviewQuestionnaire({matterId:req.params.id}, req.params.link, req.body);
+    event(req.params.link, "reviewed");
+    return result;
+  })),
+);
 clientPortalApi.get("/:id/client/portal", (req, res) =>
   res.json(portalOverview(req.params.id)),
 );
@@ -459,8 +507,19 @@ clientPortalApi.post("/:id/client/portal/:link/revoke", (req, res) =>
 );
 const bearer = (value: string | undefined) =>
   value?.match(/^Bearer ([\w-]{43})$/)?.[1] ?? "";
+export const signatures = createPortalSignatures({
+  clientPortalApi, publicClientPortalApi, bearer, grant, publicPortal,
+  access, ready, versionRow, atomic, event, limitDownloads,
+});
 publicClientPortalApi.get("/", (req, res) =>
   res.json(publicPortal(bearer(req.get("authorization")))),
+);
+publicClientPortalApi.post("/questionnaire", (req, res) =>
+  res.json(atomic(() => {
+    const {revision,submittedAt,portalId} = forms.updateQuestionnaire(bearer(req.get("authorization")), req.body);
+    if (submittedAt && portalId) event(portalId, "answered");
+    return {revision, submittedAt};
+  })),
 );
 publicClientPortalApi.post("/messages", (req, res) =>
   res.json(sendPortalMessage(bearer(req.get("authorization")), req.body)),

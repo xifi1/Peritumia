@@ -187,7 +187,13 @@ export default function ClientFollowup({
       <ClientPortal
         matter={matter}
         readOnly={readOnly}
-        onChange={() => setReload((n) => n + 1)}
+        onChange={(draftCreated) => {
+          setReload((n) => n + 1);
+          if (draftCreated && onPiecesChanged)
+            void Promise.resolve(onPiecesChanged()).catch((e) =>
+              setError(e.message),
+            );
+        }}
       />
       {!edit && !showList && alert}
       <div className="client-collection-heading">

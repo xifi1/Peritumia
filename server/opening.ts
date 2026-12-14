@@ -6,6 +6,7 @@ import { z } from "zod";
 import { currentAccess } from "./access";
 import { db, saveImportedPiece } from "./store";
 import { saveOpening } from "./intake";
+import { transferOnOpening } from "./questionnaires";
 import { saveRequest } from "./client-followup";
 import { saveDeadline } from "./deadlines";
 import { admitDocumentUpload, documentRequestSignal } from "./document-upload";
@@ -71,6 +72,7 @@ export function createMatter(body: unknown, source?: Piece) {
     updatedAt: now,
   };
   return saveOpening(data, intake, () => {
+    transferOnOpening(data.id, intake);
     if (!source) return;
     const opts = extras.parse(confirmed);
     const candidates = datesFrom(source.pages);

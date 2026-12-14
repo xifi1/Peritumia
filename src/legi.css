@@ -1,6 +1,7 @@
 .sources-page .source-tabs {
   display: flex;
-  gap: clamp(12px, 3vw, 36px);
+  flex-wrap: wrap;
+  gap: 0 clamp(12px, 3vw, 36px);
   margin: 16px 0 28px;
   border-bottom: 1px solid var(--line);
 }

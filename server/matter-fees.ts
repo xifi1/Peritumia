@@ -5,6 +5,12 @@ import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { z } from "zod";
 import { currentAccess } from "./access";
 import { db, get } from "./store";
+import {
+  billing,
+  changeBilling,
+  checkLockedLines,
+  prebillCsv,
+} from "./prebilling";
 import type { Matter } from "../src/types";
 import { invalidWordCharacter } from "../shared/workflows";
 import {
@@ -87,6 +93,7 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
         "Un autre membre a modifié le relevé. Rechargez-le avant de reprendre la modification.",
         409,
       );
+    checkLockedLines(id, old.entries, content.entries);
     db.prepare(
       `INSERT INTO matter_fees VALUES (?, ?, ?)
       ON CONFLICT(matter_id) DO UPDATE SET revision=excluded.revision, content=excluded.content`,
@@ -154,6 +161,17 @@ export function feeStatementWord(matter: Matter, statement: FeeStatement) {
   return Packer.toBuffer(new Document({ sections: [{ children }] }));
 }
 export const feeApi = Router();
+feeApi.get("/:id/fees/prebilling", (req, res) =>
+  res.json(billing(req.params.id, feeStatement(req.params.id))),
+);
+feeApi.post("/:id/fees/prebilling", (req, res) =>
+  res.json(changeBilling(req.params.id, feeStatement, req.body)),
+);
+feeApi.get("/:id/fees/prebilling/:batch/export", (req, res) => {
+  requireMatter(req.params.id);
+  const csv = prebillCsv(req.params.id, req.params.batch);
+  res.attachment("prefacturation.csv").type("text/csv").send(csv);
+});
 feeApi.get("/:id/fees", (req, res) => res.json(feeStatement(req.params.id)));
 feeApi.post("/:id/fees", (req, res) =>
   res.json(saveFeeStatement(req.params.id, req.body)),

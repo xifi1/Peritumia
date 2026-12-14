@@ -187,6 +187,13 @@ export function contractTracking(mid: string, cid: string): ContractTracking {
     );
   return {
     documents: [original, ...documents],
+    interpretations: db
+      .prepare(
+        `SELECT decision FROM contract_interpretations
+        WHERE matter_id=? AND contract_id=? ORDER BY revision DESC`,
+      )
+      .all(mid, cid)
+      .map((row) => JSON.parse(String(row.decision))),
     obligations: db
       .prepare(
         obligationSelect +
@@ -219,6 +226,78 @@ const input = z.object({
     .nullable()
     .default(null),
 });
+const interpretation = z.strictObject({
+  criterion: z.union([
+    z.uuid(),
+    z.enum([
+      "duration",
+      "notice",
+      "liability",
+      "amount",
+      "renewal",
+      "termination",
+      "confidentiality",
+      "assignment",
+    ]),
+  ]),
+  documents: z.array(docId).min(1),
+  expected: z.int().nonnegative(),
+  source: input.shape.source.nullable(),
+});
+export function chooseContractPassage(mid: string, cid: string, body: unknown) {
+  const { criterion, documents, expected, source } = interpretation.parse(body);
+  return transaction(() => {
+    requireContract(mid, cid, true);
+    const tracking = contractTracking(mid, cid);
+    const previous = tracking.interpretations?.find(
+      (i) => i.criterion === criterion,
+    );
+    if (
+      (previous?.revision ?? 0) !== expected ||
+      signature(documents) !== signature(tracking.documents.map((d) => d.id))
+    )
+      throw fail(
+        "Les actes ou la sélection ont changé. Relancez l’analyse.",
+        409,
+      );
+    if (source) {
+      const { documentId, page, offset, quote } = source;
+      const current = cachedPages(mid, cid, documentId)?.find(
+        (p) => p.number === page,
+      );
+      if (
+        !documents.includes(documentId) ||
+        !quote.trim() ||
+        current?.text.slice(offset, offset + quote.length) !== quote ||
+        tracking.obligations.some(
+          (o) =>
+            o.status === "superseded" &&
+            signature(o.source) === signature(source),
+        )
+      )
+        throw fail("Sélectionnez un passage actuel des actes du contrat.", 409);
+    }
+    const author =
+      tracking.members.find((m) => m.id === tracking.currentUserId)?.name ??
+      "Cabinet";
+    const decision = {
+      criterion,
+      documents,
+      source,
+      revision: expected + 1,
+      author,
+      at: new Date().toISOString(),
+    };
+    db.prepare("INSERT INTO contract_interpretations VALUES(?,?,?,?,?)").run(
+      mid,
+      cid,
+      criterion,
+      decision.revision,
+      JSON.stringify(decision),
+    );
+    return decision;
+  });
+}
 export function validateContractObligation(
   mid: string,
   cid: string,
@@ -531,6 +610,10 @@ r.get("/proofs/:proof", async (req, res) => {
   requireContract(mid, id);
   requireMatterExport(mid);
   res.attachment(String(row.proof_name)).type("application/pdf").send(bytes);
+});
+r.post("/interpretations", (req, res) => {
+  const { mid, id } = req.params as Record<string, string>;
+  res.json(chooseContractPassage(mid, id, req.body));
 });
 r.post("/validate", (req, res) => {
   const { mid, id } = req.params as Record<string, string>;

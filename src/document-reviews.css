@@ -30,7 +30,10 @@
   min-width: 0;
   width: auto;
 }
-.review-toolbar button {
+.review-toolbar button,
+.review-body .matter-work-actions button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
   white-space: normal;
 }
 .review-body fieldset,

@@ -5,6 +5,8 @@ import { recordSecurity, requireAiEnabled } from "./security-log";
 import { appHeaders, clientError } from "./security-http";
 import { officeBrowserUrl } from "./office";
 import { betaWorkshopApi } from "./beta-workshop";
+import { connectionsApi } from "./connections";
+import { agentApi, startAgentTimer } from "./agents";
 import { proceduresApi } from "./procedures";
 import { approvalApi } from "./version-approvals";
 import { pendingActions } from "./pending-actions";
@@ -23,6 +25,7 @@ import { createMatter, openingApi } from "./opening";
 import { publicClientPortalApi, clientPortalApi } from "./client-portal";
 import { researchApi, startResearchTimer } from "./research";
 import { workspaceSearchApi } from "./workspace-search";
+import { officialSourcesApi } from "./official-sources";
 import { caseAnalysisApi } from "./case-analysis";
 import { companySearchApi } from "./company-search";
 import { matterCompanyApi } from "./company-api";
@@ -191,13 +194,15 @@ app.use("/api", (req, res, next) => {
   const event =
     req.method === "GET"
       ? undefined
-      : /^\/matters\/[^/]+\/client\/(portal|deposits)$/.test(path)
+      : /^\/matters\/[^/]+\/client\/(portal|deposits|portal\/[^/]+\/signatures\/[^/]+)$/.test(path) ||
+        /^\/matters\/contacts\/[^/]+\/questionnaire$/.test(path)
         ? "share"
-        : /^\/matters\/[^/]+\/client\/(portal|deposits)\/[^/]+\/revoke$/.test(
+        : /^\/matters\/contacts\/[^/]+\/questionnaire\/[^/]+\/revoke$/.test(path) ||
+          /^\/matters\/[^/]+\/client\/(portal|deposits)\/[^/]+\/revoke$/.test(
               path,
             )
           ? "unshare"
-          : /^\/(keys|openlegi\/config|openai\/oauth(\/start)?|judilibre\/settings|inpi\/settings)$/.test(
+          : /^\/(keys|connections\/(?:imap|device|confirm|disconnect)|openlegi\/config|openai\/oauth(\/start)?|judilibre\/settings|inpi\/settings)$/.test(
                 path,
               )
             ? "provider"
@@ -228,7 +233,10 @@ app.get("/api/practice-dashboard", (_req, res) =>
   res.json(practiceDashboard()),
 );
 app.use("/api/calendar", calendarApi);
+app.use("/api", agentApi);
+app.use("/api/connections", connectionsApi);
 app.use("/api", workspaceSearchApi);
+app.use("/api/official-sources", officialSourcesApi);
 app.use(
   "/api/matters",
   openingApi,
@@ -996,6 +1004,7 @@ app.use(
 );
 app.listen(port, bindHost, () => {
   startResearchTimer();
+  startAgentTimer();
   console.log(
     `Peritumia : ${process.env.PUBLIC_APP_URL || `http://127.0.0.1:${port}`}`,
   );

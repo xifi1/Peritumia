@@ -2,6 +2,8 @@
 
 Judilibre est accessible depuis **Sources juridiques → Judilibre**. La consultation passe par la connexion PISTE de l’espace actif. Elle fonctionne indépendamment de la bibliothèque LEGI locale, d’Openlegi et des fournisseurs d’IA.
 
+Pour rechercher une décision à partir d’une sélection Word, relire la requête, qualifier sa portée et insérer un extrait, suivez le [guide de recherche contextuelle](recherche-contextuelle.md).
+
 ## Configurer l’accès
 
 1. Dans **Paramètres → Judilibre**, un administrateur choisit l’environnement correspondant à son application PISTE. Utilisez **Bac à sable** pour des essais et **Production** pour vos recherches de travail.

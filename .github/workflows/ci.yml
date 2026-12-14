@@ -92,7 +92,11 @@ jobs:
           gateway="$(docker network inspect "${COMPOSE_PROJECT_NAME}_default" --format '{{(index .IPAM.Config 0).Gateway}}')"
           test -n "$gateway"
           export EURO_OFFICE_CALLBACK_BASE="http://$gateway:3411"
-          npm run test:e2e:ci -- --shard="$SHARD/2"
+          # Keep the two check names and the normal registration limits. Each
+          # batch gets an isolated database and its own test artifacts.
+          for batch in "$((SHARD * 2 - 1))" "$((SHARD * 2))"; do
+            npm run test:e2e:ci -- --shard="$batch/4" --output="test-results/batch-$batch"
+          done
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: failure()
         with:

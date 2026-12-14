@@ -7,16 +7,21 @@ import {
 } from "../shared/workspace-search";
 import { api } from "./api";
 import { Modal } from "./components";
+import type { Matter } from "./types";
 export default function WorkspaceSearch({
   onOpen,
   onClose,
+  matters,
 }: {
   onOpen: (h: WorkspaceHit) => void;
   onClose: () => void;
+  matters: Matter[];
 }) {
   const [query, search] = useState("");
   const [kind, filter] = useState("");
   const [related, expand] = useState(false);
+  const [semantic, setSemantic] = useState(false);
+  const [matterId, setMatterId] = useState("");
   const [offset, setOffset] = useState(0);
   const [result, set] = useState<WorkspaceResults>();
   const [error, fail] = useState("");
@@ -31,7 +36,14 @@ export default function WorkspaceSearch({
       () =>
         void api<WorkspaceResults>(
           "/search",
-          { query, kind: kind || undefined, related, offset },
+          {
+            query,
+            kind: kind || undefined,
+            related,
+            semantic,
+            matterId: matterId || undefined,
+            offset,
+          },
           "POST",
           c.signal,
         )
@@ -47,7 +59,7 @@ export default function WorkspaceSearch({
       clearTimeout(timer);
       c.abort();
     };
-  }, [query, kind, related, offset]);
+  }, [query, kind, related, semantic, matterId, offset]);
   return (
     <Modal title="Recherche dans l’espace" wide onClose={onClose}>
       <div className="modal-form universal-search">
@@ -58,7 +70,11 @@ export default function WorkspaceSearch({
               type="search"
               autoFocus
               maxLength={180}
-              placeholder="Client, numéro RG, expression, pourvoi…"
+              placeholder={
+                semantic
+                  ? "Ex. Le client n’a toujours pas payé malgré les relances"
+                  : "Client, numéro RG, expression, pourvoi…"
+              }
               value={query}
               onChange={(e) => {
                 search(e.target.value);
@@ -75,15 +91,59 @@ export default function WorkspaceSearch({
                 setOffset(0);
               }}
             >
-              <option value="">Tout l’espace</option>
-              {Object.entries(groups).map(([v, l]) => (
-                <option key={v} value={v}>
-                  {l}
+              <option value="">
+                {matterId ? "Tout le dossier" : "Tout l’espace"}
+              </option>
+              {Object.entries(groups)
+                .filter(
+                  ([v]) => !matterId || (v !== "memory" && v !== "clause"),
+                )
+                .map(([v, l]) => (
+                  <option key={v} value={v}>
+                    {l}
+                  </option>
+                ))}
+            </select>
+          </label>
+        </div>
+        <div className="search-fields">
+          <label>
+            Dossier
+            <select
+              value={matterId}
+              onChange={(e) => {
+                setMatterId(e.target.value);
+                if (kind === "memory" || kind === "clause") filter("");
+                setOffset(0);
+              }}
+            >
+              <option value="">Tous les dossiers accessibles</option>
+              {matters.map((m) => (
+                <option value={m.id} key={m.id}>
+                  {m.title}
                 </option>
               ))}
             </select>
           </label>
+          <label className="search-toggle">
+            <input
+              type="checkbox"
+              checked={semantic}
+              onChange={(e) => {
+                setSemantic(e.target.checked);
+                setOffset(0);
+              }}
+            />
+            Recherche sémantique locale
+          </label>
         </div>
+        {semantic && (
+          <small>
+            Décrivez la situation avec vos mots. Les thèmes juridiques reconnus
+            rapprochent les passages de sens voisin. Vérifiez le contexte dans
+            chaque source.
+          </small>
+        )}
         <label className="search-toggle">
           <input
             type="checkbox"
@@ -130,6 +190,23 @@ export default function WorkspaceSearch({
             <small role="status">
               {result.total} résultat{result.total === 1 ? "" : "s"}{" "}
               {result.partial && " · Périmètre partiel, filtrez par catégorie."}
+              {semantic && (
+                <>
+                  {" "}
+                  · {result.coverage.items}{" "}
+                  {result.coverage.items === 1
+                    ? "élément examiné"
+                    : "éléments examinés"}{" "}
+                  · {result.coverage.pages}{" "}
+                  {result.coverage.pages === 1
+                    ? "page ou bloc de pièce lu"
+                    : "pages ou blocs de pièces lus"}
+                  {result.coverage.unreadable > 0 &&
+                    " · " +
+                      result.coverage.unreadable +
+                      " sans texte exploitable"}
+                </>
+              )}
             </small>
             <div className="search-results">
               {result.hits.map((h) => (
@@ -147,6 +224,11 @@ export default function WorkspaceSearch({
                       .join(" · ")}
                   </small>
                   <strong>{h.title}</strong>
+                  {semantic && (
+                    <small>
+                      {h.signals?.join(" · ") || "Correspondance textuelle"}
+                    </small>
+                  )}
                   <span>{h.excerpt}</span>
                   <ArrowUpRight size={17} />
                 </button>

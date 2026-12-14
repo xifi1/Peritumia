@@ -44,6 +44,7 @@ type ReaderProps = {
   onAttach?: Attach;
   expectedEnvironment?: JudilibreEnvironment;
   renderCheck?: (decision: JudilibreDecision) => ReactNode;
+  renderExcerpt?: (decision: JudilibreDecision, selection: string) => ReactNode;
 };
 
 const defaults = {
@@ -472,7 +473,7 @@ export function JudilibreReader(props: ReaderProps) {
   );
 }
 
-function LoadDecision({ id, expectedEnvironment, ...actions }: ReaderProps) {
+export function LoadDecision({ id, expectedEnvironment, ...actions }: ReaderProps) {
   const [decision, setDecision] = useState<JudilibreDecision>();
   const [attempt, retry] = useState(0);
   const [error, setError] = useState("");
@@ -554,6 +555,7 @@ function DecisionBody({
   onClose,
   onAttach,
   renderCheck,
+  renderExcerpt,
 }: Omit<ReaderProps, "id"> & { decision: JudilibreDecision }) {
   const body = useRef<HTMLTextAreaElement>(null);
   const [copied, setCopied] = useState(false);
@@ -569,11 +571,12 @@ function DecisionBody({
   const text = selection || d.text;
   const overLimit = text.length > judilibreExcerptLimit;
   const attachable = !!(onAttach && d.sourceToken && d.text.trim());
+  const selectable = attachable || !!renderExcerpt;
   // Native selection events cover keyboard, touch and selection handles in
   // read-only textareas, even when React's synthetic select event is absent.
   useEffect(() => {
     const field = body.current;
-    if (!field || !attachable) return;
+    if (!field || !selectable) return;
     const update = () =>
       setSelection(
         extractRange(d.text, field.selectionStart, field.selectionEnd),
@@ -584,7 +587,7 @@ function DecisionBody({
       field.removeEventListener("select", update);
       field.removeEventListener("selectionchange", update);
     };
-  }, [d.text, attachable]);
+  }, [d.text, selectable]);
   async function copy() {
     try {
       await navigator.clipboard.writeText(citation);
@@ -625,6 +628,9 @@ function DecisionBody({
         </label>
       )}
       {renderCheck?.(d)}
+      {renderExcerpt && d.text.trim() && (
+        <p className="judi-hint">Sélectionnez le passage à citer dans le texte intégral. Distinguez les arguments des parties des motifs retenus par la juridiction.</p>
+      )}
       {attachable && (
         <p className="judi-hint">
           Sélectionnez un passage dans le texte pour ne joindre que cet extrait
@@ -633,7 +639,7 @@ function DecisionBody({
       )}
       {d.text.trim() ? (
         <textarea
-          className="judi-decision"
+          className={renderExcerpt && d.text.length < 240 ? "judi-decision judi-short" : "judi-decision"}
           aria-label="Texte intégral de la décision"
           ref={body}
           readOnly
@@ -644,6 +650,7 @@ function DecisionBody({
           Le texte intégral est indisponible. Consultez la source officielle.
         </p>
       )}
+      {renderExcerpt?.(d, selection)}
       {attachable && (
         <>
           <div className="judi-line">

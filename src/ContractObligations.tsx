@@ -54,11 +54,13 @@ export default function ContractObligations({
   contract: c,
   readOnly,
   targetId,
+  proposal,
   close,
 }: {
   contract: SignedContract;
   readOnly: boolean;
   targetId?: string;
+  proposal?: ContractSuggestion;
   close: () => void;
 }) {
   const [data, setData] = useState<ContractTracking>();
@@ -68,7 +70,9 @@ export default function ContractObligations({
     id: string;
     source?: ContractSource;
   }>();
-  const [editing, edit] = useState<Editing>();
+  const [editing, edit] = useState<Editing | undefined>(() =>
+    proposal && !readOnly ? { proposal } : undefined,
+  );
   const [proof, setProof] = useState<ContractObligation>();
   const [amending, amend] = useState(false);
   const [focus, setFocus] = useState(targetId);
@@ -417,7 +421,7 @@ export default function ContractObligations({
   );
 }
 
-function SourceReader({
+export function SourceReader({
   base,
   document: doc,
   readOnly,

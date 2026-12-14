@@ -22,6 +22,7 @@ import {
   type PartyRole,
 } from "../shared/intake";
 import "./intake.css";
+import { ContactQuestionnaires, TransferQuestionnaire } from "./Questionnaires";
 
 const CompanySearch = lazy(() => import("./CompanySearch"));
 type PartyInput = {
@@ -80,6 +81,7 @@ export function IntakeEditor({
     {},
   );
   const [visibility, setVisibility] = useState("private");
+  const [questionnaireId, setQuestionnaireId] = useState("");
   const [expectedHash, setExpectedHash] = useState("");
   const [requestId, setRequestId] = useState(() => crypto.randomUUID());
   const draft = useInputDraft(
@@ -90,6 +92,7 @@ export function IntakeEditor({
       title,
       area,
       visibility,
+      questionnaireId,
       documentFields,
       expectedHash,
       parties: values.map(({ company, ...party }) => ({
@@ -101,6 +104,7 @@ export function IntakeEditor({
       setTitle(saved.title);
       setArea(saved.area);
       setVisibility(saved.visibility);
+      setQuestionnaireId(saved.questionnaireId ?? "");
       setDocumentFields(saved.documentFields);
       setExpectedHash(saved.expectedHash);
       setRequestId(saved.requestId);
@@ -187,6 +191,20 @@ export function IntakeEditor({
         .filter(Boolean),
     }));
   }
+  const reconfirmParties = !!(
+    opening && file && questionnaireId &&
+    (values.length !== file.parties.length ||
+      parties().some((party, i) => {
+        const old = file.parties[i];
+        return (
+          old.name !== party.name ||
+          old.role !== party.role ||
+          old.company?.siren !== party.company?.siren ||
+          !!party.company?.sourceToken ||
+          JSON.stringify(old.aliases) !== JSON.stringify(party.aliases)
+        );
+      }))
+  );
   async function check() {
     return await api<IntakeMatch[]>("/intake/preview", {
       parties: parties(),
@@ -217,9 +235,11 @@ export function IntakeEditor({
         const found = await check();
         reviewed = found;
         setMatches(found);
-        if (found.length) {
+        if (found.length || reconfirmParties) {
           setError(
-            "Consultez les rapprochements avant de confirmer l’ouverture du dossier.",
+            reconfirmParties
+              ? "Confirmez votre décision pour les parties modifiées."
+              : "Consultez les rapprochements avant de confirmer l’ouverture du dossier.",
           );
           return;
         }
@@ -232,6 +252,9 @@ export function IntakeEditor({
           intake: {
             parties: payload,
             contactId: file?.id,
+            questionnaireId: questionnaireId || undefined,
+            questionnaireStamp: fields.get("questionnaireStamp") || undefined,
+            confirmedParties: reconfirmParties && fields.has("confirmedParties"),
             expected: file?.revision,
             reviewed: reviewed?.map((m) => m.key),
           },
@@ -616,6 +639,9 @@ export function IntakeEditor({
             </button>
           )}
         </fieldset>
+        {opening && file && !file.matterId && (
+          <TransferQuestionnaire fileId={file.id} value={questionnaireId} choose={setQuestionnaireId} />
+        )}
         {opening && (
           <div className="form-grid">
             <label>
@@ -654,6 +680,22 @@ export function IntakeEditor({
           Vérifier les noms
         </button>
         {matches && <MatchList matches={matches} />}
+        {reconfirmParties && (
+          <div className="portal-fields">
+            {matches ? (
+              <label className="portal-check" key={questionnaireId}>
+                <input type="checkbox" name="confirmedParties" required />
+                J’ai revérifié les parties modifiées et les rapprochements.
+                Je confirme l’intervention et la reprise du questionnaire.
+              </label>
+            ) : (
+              <p className="field-help">
+                Vérifiez les noms avant de reprendre le questionnaire pour les
+                parties modifiées.
+              </p>
+            )}
+          </div>
+        )}
         {team && (
           <p className="field-help">
             À l’enregistrement, un rapprochement privé est adressé au confrère
@@ -892,6 +934,7 @@ export function Review({
                 </ul>
               </>
             )}
+            <ContactQuestionnaires key={file.id} file={file} />
             {!file.matterId && onCreate && (
               <button
                 type="button"
@@ -931,7 +974,7 @@ export function IntakePanel({
   const [view, setView] = useState<View>();
   useResumeInput(matter?.id ?? "", (key) => {
     const [type, mode, fileId] = key.split(":");
-    if (type === "intake-decision" && mode)
+    if ((type === "intake-decision" || type === "intake-questionnaire") && mode)
       setView({ kind: "review", id: mode });
     else if (type === "intake" && mode === "contact" && !fileId)
       setView({ kind: "contact" });

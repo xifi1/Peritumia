@@ -727,7 +727,7 @@ function sensitive(req: express.Request) {
     /^\/account\/(?:members|invitations|password|teams|sessions|keys)(?:\/|$)/.test(
       path,
     ) ||
-    /^\/security(?:\/|$)/.test(path) ||
+    /^\/(security|connections)(?:\/|$)/.test(path) ||
     [
       "/keys",
       "/openlegi/config",

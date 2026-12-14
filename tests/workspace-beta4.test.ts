@@ -26,6 +26,7 @@ const content = [
   "Audience le 31/02/2027",
   "Pièce 2 : Facture initiale",
   "Pièce 2 : Facture initiale",
+  "Une mise en demeure de régler les factures échues est restée sans réponse.",
 ].join("\n");
 const original: Piece = {
   id: randomUUID(),
@@ -91,7 +92,7 @@ test("Ouverture atomique, recherche limitée aux dossiers accessibles et abonnem
   const { setupCalendar, calendarByToken, issueCalendar, revokeCalendar } =
     await import("../server/calendar");
   const { searchWorkspace } = await import("../server/workspace-search");
-  const { listDeadlines } = await import("../server/deadlines");
+  const { calendarCode, listDeadlines } = await import("../server/deadlines");
   const { requestedPieces } = await import("../server/client-followup");
   t.after(() => {
     db.close();
@@ -157,6 +158,27 @@ test("Ouverture atomique, recherche limitée aux dossiers accessibles et abonnem
     assert.equal(listDeadlines().length, 1);
     const query = { query: "cimes alize" };
     assert.equal(searchWorkspace(query).total, 2);
+    const situation = {
+      query: "Le client n’a toujours pas payé",
+      kind: "piece",
+      matterId: m.id,
+      semantic: true,
+    };
+    const semantic = searchWorkspace(situation);
+    assert.equal(semantic.total, 1);
+    assert.deepEqual(semantic.hits[0].signals, ["Recouvrement de créance"]);
+    assert.equal(semantic.hits[0].page, 1);
+    assert.equal(semantic.coverage.pages, 1);
+    assert.equal(searchWorkspace({ ...situation, semantic: false }).total, 0);
+    assert.equal(
+      searchWorkspace({ ...situation, matterId: randomUUID() }).total,
+      0,
+    );
+    runWithAccess({ ...me, userId: other }, () => {
+      const hidden = searchWorkspace(situation);
+      assert.equal(hidden.total, 0);
+      assert.equal(hidden.coverage.pages, 0);
+    });
     assert.equal(
       searchWorkspace({ query: "18294", kind: "piece" }).hits[0].page,
       1,
@@ -170,8 +192,14 @@ test("Ouverture atomique, recherche limitée aux dossiers accessibles et abonnem
     const link = issueCalendar();
     const text = calendarByToken(link.token)!;
     assert.match(text, /DTSTART;VALUE=DATE:20270415/);
-    assert.doesNotMatch(text, /Cimes|18294|Audience|Rivage|DOS-|Personne/);
-    assert.ok(text.includes(listDeadlines()[0].calendarCode!));
+    // A random hexadecimal UID may contain the five docket digits by chance.
+    const key = calendarCode(m.id, listDeadlines()[0].id);
+    assert.ok(text.includes("UID:" + key + "@peritumia"));
+    assert.ok(text.includes("SUMMARY:Échéance Peritumia · " + key.slice(0, 6)));
+    const fields = text
+      .replace("UID:" + key, "UID:")
+      .replace(" · " + key.slice(0, 6), "");
+    assert.doesNotMatch(fields, /Cimes|18294|Audience|Rivage|DOS-|Personne/);
     assert.equal(calendarByToken("bad"), undefined);
     const next = issueCalendar();
     assert.equal(calendarByToken(link.token), undefined);

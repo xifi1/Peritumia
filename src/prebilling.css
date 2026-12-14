@@ -1,0 +1,74 @@
+.prebilling {
+  border-block: 1px solid var(--line);
+  padding-block: 1rem;
+  margin-block: 1rem;
+  overflow-wrap: anywhere;
+}
+.prebilling summary {
+  cursor: pointer;
+  margin-block: 0.6rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+.prebilling p {
+  white-space: pre-line;
+}
+.prebilling .matter-note:last-child {
+  margin-bottom: 0;
+}
+.prebill-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  overflow-wrap: anywhere;
+}
+.prebill-line > div {
+  flex: 1 1 15rem;
+  min-width: 0;
+}
+.prebill-line > label {
+  flex: 0 1 11rem;
+}
+.prebill-line strong {
+  display: block;
+}
+.prebill-entry {
+  border-block-start: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.prebill-entry > label {
+  margin-top: 0.7rem;
+}
+.prebilling-form label.prebill-check {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+.prebilling-form label.prebill-check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+  margin: 0.2rem 0;
+  accent-color: var(--ink);
+}
+.prebilling-form small {
+  color: var(--muted);
+}
+.prebilling-form .workflow-fields {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.prebilling-form .workflow-fields :is(input, select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+}
+.prebilling .prebill-line {
+  width: 100%;
+}

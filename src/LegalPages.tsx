@@ -85,7 +85,7 @@ export const legalPages: Record<string, LegalPage> = {
     title: "Confidentialité",
     description:
       "Découvrez quelles données le site public Peritumia traite, comment gérer votre choix de mesure d’audience et comment exercer vos droits.",
-    updated: <time dateTime="2026-12-12">12 décembre 2026</time>,
+    updated: <time dateTime="2026-12-14">14 décembre 2026</time>,
     content: (
       <>
         <section>
@@ -212,18 +212,43 @@ export const legalPages: Record<string, LegalPage> = {
             absente du logiciel installé.
           </p>
           <p>
-            La consultation du corpus LEGI se fait sur l’installation. Une
+            La consultation du corpus LEGI et la recherche sémantique dans les
+            dossiers se font sur l’installation du cabinet. Une
             recherche effectuée avec le connecteur Openlegi lui transmet les
             termes de la requête. Lorsque vous lancez une recherche, une veille
             ou un contrôle sur Judilibre, la Cour de cassation reçoit via PISTE
-            les critères saisis ou la référence demandée. Pour rechercher une
+            les critères saisis ou la référence demandée. Dans Word, la
+            proposition de recherche est préparée localement. Seuls les termes
+            et le filtre que vous validez sont envoyés à Judilibre.
+          </p>
+          <p>
+            Lors d’une consultation de publications officielles, le serveur
+            transmet l’identifiant du bulletin au BOFiP, le numéro CELEX à
+            l’Office des publications de l’Union européenne pour EUR-Lex ou
+            les mots-clés saisis au portail choisi de la CNIL ou de l’AMF.
+            Relisez la requête avant de l’envoyer et retirez toute information
+            confidentielle. Pour rechercher une
             entreprise, le logiciel transmet les termes saisis à l’API Recherche
             d’entreprises. Les consultations du BODACC et du registre national
             des entreprises transmettent le SIREN et, selon l’action choisie,
             les filtres ou la référence du document à la DILA ou à l’INPI. Si
             vous activez une veille périodique, les requêtes correspondantes
             sont répétées par le serveur jusqu’à l’arrêt ou la suspension du
-            suivi. Le cabinet choisit les versions, justificatifs et
+            suivi.
+          </p>
+          <p>
+            Chaque membre peut consulter sa messagerie en lecture seule sur un
+            serveur IMAP autorisé par le cabinet. Pour Outlook, le membre
+            choisit les autorisations Microsoft Graph de lecture des messages
+            (Mail.Read) ou de lecture et d’écriture du calendrier
+            (Calendars.ReadWrite). Le serveur chiffre les identifiants
+            personnels de connexion. Lors d’une copie manuelle dans Outlook,
+            l’événement contient le jour de l’échéance et un repère technique,
+            sans nom de client ni intitulé du dossier. Ces connexions
+            n’envoient aucun courriel.
+          </p>
+          <p>
+            Le cabinet choisit les versions, justificatifs et
             informations accessibles au destinataire d’un espace client. Un
             abonnement à l’agenda permet à tout détenteur du lien de lire les
             dates attribuées et leurs repères, sans intitulé de dossier. Si vous

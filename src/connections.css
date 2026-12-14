@@ -1,0 +1,42 @@
+details.connect-panel {
+  display: block;
+  border-block: 1px solid var(--line);
+  margin-block: 6px;
+  min-width: 0;
+  max-width: 100%;
+  text-align: left;
+}
+.connect-panel > summary {
+  padding-block: 12px;
+}
+.connect-panel .connect-stack,
+.connect-panel .connect-list,
+.connect-panel article {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.connect-panel .connect-list {
+  max-height: 22rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.connect-panel article {
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.connect-panel .text-button {
+  min-height: 32px;
+  text-align: left;
+}
+.connect-panel small,
+.connect-panel p {
+  overflow-wrap: anywhere;
+}
+.connect-panel .connect-list:empty {
+  display: none;
+}

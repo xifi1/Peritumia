@@ -1,3 +1,4 @@
+import { linkOutlook } from "./outlook-links";
 import { PublicError } from "./public-error";
 import { createHash } from "node:crypto";
 import { Router } from "express";
@@ -28,6 +29,10 @@ CREATE TABLE IF NOT EXISTS deadline_input_submissions (
 const bodySchema = z.object({
   id: z.uuid(),
   expected: z.number().int().nonnegative(),
+  outlookCalendar: z
+    .string()
+    .regex(/^[a-f0-9]{64}$/)
+    .optional(),
   inputDraft: z
     .object({
       userId: z.uuid(),
@@ -149,7 +154,8 @@ export function saveDeadline(
     hearingDate: string;
   },
 ): Deadline {
-  const { id, expected, content, inputDraft } = bodySchema.parse(body);
+  const { id, expected, content, inputDraft, outlookCalendar } =
+    bodySchema.parse(body);
   db.exec("SAVEPOINT save_deadline");
   try {
     const matter = requireMatter(matterId, true);
@@ -161,7 +167,7 @@ export function saveDeadline(
     const signature =
       inputDraft &&
       createHash("sha256")
-        .update(JSON.stringify({ id, expected, content }))
+        .update(JSON.stringify({ id, expected, content, outlookCalendar }))
         .digest("hex");
     if (inputDraft) {
       const { userId, workspaceId } = currentAccess(true);
@@ -278,6 +284,7 @@ export function saveDeadline(
       assigneeName!,
       remindOn,
     );
+    if (!old && outlookCalendar) linkOutlook(matterId, outlookCalendar, id, id);
     finishDraft();
     db.exec("RELEASE save_deadline");
     return {

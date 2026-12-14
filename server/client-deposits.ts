@@ -126,7 +126,7 @@ function requireNoticeWorkspace(workspaceId: string, write = false) {
   )
     throw fail("Cabinet introuvable dans cet espace.", 404);
 }
-function readNotice(workspaceId: string): DepositNoticeSettings {
+export function readNotice(workspaceId: string): DepositNoticeSettings {
   const row = db
     .prepare(
       "SELECT revision,notice FROM workspace_deposit_notices WHERE workspace_id=?",

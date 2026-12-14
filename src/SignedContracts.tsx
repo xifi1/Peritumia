@@ -3,7 +3,11 @@ import ContractObligations, {
   obligationsChanged,
   type ContractTarget,
 } from "./ContractObligations";
-import type { ContractObligation } from "../shared/contract-obligations";
+import type {
+  ContractObligation,
+  ContractSuggestion,
+} from "../shared/contract-obligations";
+import ContractAnalysis from "./ContractAnalysis";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { useEffect, useState } from "react";
 import { api } from "./api";
@@ -63,6 +67,7 @@ export default function SignedContracts({
     id: string;
     matterId: string;
     obligationId?: string;
+    proposal?: ContractSuggestion;
   }>();
   const [reminders, setReminders] = useState<ContractObligation[]>([]);
   useEffect(() => {
@@ -188,6 +193,16 @@ export default function SignedContracts({
           </button>
         )}
       </div>
+      {ready && !!rows.length && (
+        <ContractAnalysis
+          contracts={rows}
+          matters={matters}
+          readOnly={readOnly}
+          track={(c, proposal) =>
+            setTracking({ matterId: c.matterId, id: c.id, proposal })
+          }
+        />
+      )}
       {!matterId && reminders.length > 0 && (
         <section
           className="contract-reminders"
@@ -336,6 +351,7 @@ export default function SignedContracts({
                 Boolean(matters.find((m) => m.id === r.matterId)?.closedAt)
               }
               targetId={tracking.obligationId}
+              proposal={tracking.proposal}
               close={() => setTracking(undefined)}
             />
           ))}

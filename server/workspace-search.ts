@@ -6,6 +6,7 @@ import { currentAccess } from "./access";
 import { listClauses } from "./clauses";
 import { latestPublishedClauses } from "../shared/clauses";
 import { searchMemory } from "./cabinet-memory";
+import { contextualRanker } from "../shared/context-search";
 import {
   groups,
   rankText,
@@ -22,20 +23,34 @@ const input = z.strictObject({
   query: z.string().trim().min(2).max(180),
   kind: z.enum(Object.keys(groups) as SearchGroup[]).optional(),
   related: z.boolean().default(false),
+  semantic: z.boolean().default(false),
+  matterId: z.uuid().optional(),
   offset: z.number().int().min(0).max(2000).default(0),
 });
 export function searchWorkspace(raw: unknown): WorkspaceResults {
   const { role } = currentAccess();
-  const { query, kind, related, offset } = input.parse(raw);
+  const { query, kind, related, semantic, matterId, offset } = input.parse(raw);
+  const context = semantic ? contextualRanker(query) : undefined;
+  const coverage = { items: 0, pages: 0, unreadable: 0 };
   const terms = searchTerms(query, related);
   const wants = (k: SearchGroup) => !kind || k === kind;
-  const matters = list<Matter>("matters");
+  const matters = list<Matter>("matters").filter(
+    (m) => !matterId || m.id === matterId,
+  );
   const accessible = new Map(matters.map((m) => [m.id, m.title]));
   const matches = new Map<string, WorkspaceHit & { score: number }>();
   let budget = 24_000_000;
   let partial = false;
-  function add(hit: Omit<WorkspaceHit, "excerpt">, body = "") {
-    if (hit.mid && !accessible.has(hit.mid)) return;
+  function add(
+    hit: Omit<WorkspaceHit, "excerpt">,
+    body = "",
+    pageText?: string,
+  ) {
+    if (
+      (matterId && hit.mid !== matterId) ||
+      (hit.mid && !accessible.has(hit.mid))
+    )
+      return;
     if (budget <= 0) {
       partial = true;
       return;
@@ -45,15 +60,25 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
     const checked = text.slice(0, budget);
     if (text.length > budget) partial = true;
     budget -= checked.length;
+    if (hit.kind === "piece") {
+      if (pageText?.trim()) coverage.pages++;
+      else coverage.unreadable++;
+    } else coverage.items++;
     const result = rankText(terms, checked, related);
-    if (!result) return;
-    const score = result.score + (rankText(terms, title, false) ? 6 : 0);
+    const similar = context?.(checked);
+    const excerpt = similar?.excerpt || result?.excerpt;
+    if (!excerpt) return;
+    const score =
+      (result?.score ?? 0) +
+      (similar?.score ?? 0) +
+      (rankText(terms, title, false) ? 6 : 0);
     const key = [hit.kind, hit.mid, hit.id].join("/");
     if ((matches.get(key)?.score ?? 0) >= score) return;
     matches.set(key, {
       ...hit,
       score,
-      excerpt: result.excerpt,
+      excerpt,
+      signals: similar?.signals,
       matter: hit.mid ? accessible.get(hit.mid) : undefined,
     });
   }
@@ -65,7 +90,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
           " ",
         ),
       );
-  if (wants("clause"))
+  if (!matterId && wants("clause"))
     for (const c of latestPublishedClauses(listClauses()).values())
       add(
         {
@@ -76,8 +101,8 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
         },
         [c.family, c.party, c.contract, c.guidance, c.body].join(" "),
       );
-  if (wants("memory")) {
-    const result = searchMemory(related ? "" : query);
+  if (!matterId && wants("memory")) {
+    const result = searchMemory(related || semantic ? "" : query);
     partial ||= result.more;
     for (const m of result.entries)
       add(
@@ -183,6 +208,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
     }
   if (wants("draft"))
     for (const d of list<Draft>("drafts")) {
+      if (matterId && d.matterId !== matterId) continue;
       if (budget <= 0) {
         partial = true;
         break;
@@ -197,6 +223,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
     }
   if (wants("conversation") && role !== "reader")
     for (const c of list<Conversation>("conversations")) {
+      if (matterId && c.matterId !== matterId) continue;
       if (budget <= 0) {
         partial = true;
         break;
@@ -208,6 +235,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
     }
   if (wants("piece"))
     for (const p of list<Piece>("pieces")) {
+      if (matterId && p.matterId !== matterId) continue;
       if (budget <= 0) {
         partial = true;
         break;
@@ -222,6 +250,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
             page: page.number,
           },
           (p.label ? p.name + " " : "") + page.text,
+          page.text,
         );
         if (budget <= 0) {
           partial = true;
@@ -232,6 +261,7 @@ export function searchWorkspace(raw: unknown): WorkspaceResults {
   return {
     total: matches.size,
     partial,
+    coverage,
     hits: [...matches.values()]
       .sort((a, b) => b.score - a.score)
       .slice(offset, offset + 30)

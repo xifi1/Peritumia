@@ -3,6 +3,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
 import { TimePanel } from "./TimeTracking";
+import Prebilling from "./Prebilling";
 import { downloadBlob } from "./download";
 import type { Matter } from "./types";
 import {
@@ -38,6 +39,7 @@ export default function MatterFees({
   const [error, setError] = useState("");
   const [conflict, setConflict] = useState(false);
   const [reload, setReload] = useState(0);
+  const [locked, setLocked] = useState(new Set<string>());
   const base = "/matters/" + matter.id + "/fees";
   useEffect(() => {
     function reloadFees(event: Event) {
@@ -314,15 +316,23 @@ export default function MatterFees({
               </button>
             </div>
           )}
+          <Prebilling
+            matterId={matter.id}
+            statement={statement}
+            readOnly={readOnly || Boolean(matter.closedAt)}
+            setLocked={setLocked}
+            refresh={() => setReload((n) => n + 1)}
+          />
           {orderedFees(statement.entries).map((item) => (
             <article className="matter-note" key={item.id}>
               <small>
                 {feeDate(item.date)} · {feeLabels[item.kind]}
+                {locked.has(item.id) && " · Préfacturation validée"}
               </small>
               <h3>{item.label}</h3>
               {item.cents !== null && <span>{formatFee(item.cents)} TTC</span>}
               {item.approval && <p>Accord du client · {item.approval}</p>}
-              {!readOnly && (
+              {!readOnly && !locked.has(item.id) && (
                 <button
                   className="text-button"
                   aria-label={"Modifier " + item.label}

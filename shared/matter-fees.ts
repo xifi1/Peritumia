@@ -1,7 +1,14 @@
-export const feeKinds = ["service", "advance", "proposed", "agreed"] as const;
+export const feeKinds = [
+  "service",
+  "expense",
+  "advance",
+  "proposed",
+  "agreed",
+] as const;
 export type FeeKind = (typeof feeKinds)[number];
 export const feeLabels: Record<FeeKind, string> = {
   service: "Diligence réalisée",
+  expense: "Frais à refacturer",
   advance: "Provision reçue",
   proposed: "Travail supplémentaire proposé",
   agreed: "Travail supplémentaire accepté",

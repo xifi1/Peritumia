@@ -16,7 +16,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.9.1";
+const releaseTag = "v0.1.0-beta.10";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -432,12 +432,12 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Reprenez vos brouillons et suivez vos contrats</h3>
+              <h3>Onze nouveaux parcours pour le cabinet</h3>
               <p>
-                La bêta 9 enregistre vos brouillons pendant la saisie et vous
-                aide à suivre vos obligations contractuelles. Avant la mise à
-                jour, vérifiez votre sauvegarde. Le dépôt public contient les
-                sources de Peritumia. Le code original est sous licence
+                Avec la bêta 10, préparez un questionnaire client, négociez une
+                clause dans Word ou suivez les règlements du dossier. Avant la
+                mise à jour, vérifiez votre sauvegarde. Le dépôt public contient
+                les sources de Peritumia. Le code original est sous licence
                 AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
@@ -457,7 +457,7 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/beta9.md`}
+                  href={`${repositoryUrl}/blob/main/docs/beta10.md`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />

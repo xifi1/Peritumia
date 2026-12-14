@@ -25,6 +25,9 @@
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
+.modal > .control-body {
+  padding: clamp(16px, 4vw, 28px);
+}
 .control-body fieldset,
 .control-run {
   padding: 16px;

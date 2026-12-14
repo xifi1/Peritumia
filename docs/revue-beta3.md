@@ -26,6 +26,17 @@ Les règles publiées sont communes à tous les dossiers de cet espace. Ne saisi
 
 La comparaison ignore les différences de casse, d’accents et d’espaces. Les valeurs doivent correspondre à la formulation prévue. Par exemple, « trois mois » et « 3 mois » restent distincts. En cas d’écart, de résultat ambigu, de correction d’une valeur extraite ou d’absence de texte, indiquez la réponse retenue et motivez une **demande de dérogation**. Un administrateur ayant accès au dossier peut l’accorder ou la refuser avec un motif. Seul un administrateur peut ensuite rouvrir cette décision. Cette étape permet au cabinet de consigner un choix sur une clause. Les visas portant sur la version Word restent indépendants.
 
+## Négocier dans Word
+
+Ouvrez un document enregistré dans un dossier et choisissez **Négocier les clauses** dans le volet de rédaction. Le repérage local applique les règles publiées et recherche aussi les thèmes habituels tels que prix, durée ou résiliation. Un thème sans règle n’a aucune position prédéfinie.
+
+1. Vérifiez le passage relevé et choisissez **Préparer une réponse**. Une valeur isolée permet de reprendre la position souhaitée ou le repli. Dans un exemple fictif, la clause prévoit 90 jours, le cabinet souhaite 30 jours et admet un repli à 60 jours. Cliquez sur **Repli** pour relire la phrase avec 60 jours.
+2. Adaptez la phrase entière, consultez la variante du clausier si elle existe et notez séparément le motif interne. Le brouillon personnel conserve la saisie.
+3. Choisissez **Ajouter au tableau** pour préparer une réponse sans toucher au document. **Enregistrer et proposer dans Word** conserve le point et soumet le remplacement dans le suivi des modifications. Acceptez ou refusez la révision dans Word. **Écarter le point** enregistre un point retiré.
+4. Vérifiez les points dans le tableau de négociation de l’historique. La demande et la réponse sont partageables après sélection. La marge de négociation et le motif restent internes.
+
+L’aide à la négociation et [la comparaison des contrats signés](suivi-contrats.md) rapprochent certaines durées usuelles écrites en lettres ou en chiffres, par exemple « trois mois » et « 3 mois ». Elles conservent la distinction entre jours et mois ou entre jours et jours ouvrés. La validation formelle du tableau des pièces reste littérale. Vérifiez les exceptions, les champs à remplir et les passages ambigus. Si Word, sa version enregistrée ou les règles ont changé, relisez la source avant de poursuivre.
+
 ## Relire avant signature
 
 Dans l’éditeur ou dans l’historique d’une version enregistrée, choisissez **Contrôler la cohérence de l’acte**.

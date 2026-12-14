@@ -9,6 +9,7 @@ import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import type { BarreauMessage } from "../shared/exhibits";
 import { uploadForm } from "./api";
+import Connections from "./Connections";
 import { DeadlineForm } from "./Deadlines";
 import { useInputDraft } from "./inputDrafts";
 
@@ -190,6 +191,7 @@ export default function MailTriage({
               Lecture sur votre installation. Vérifiez le dossier, les dates et
               les documents à numéroter avant le classement.
             </small>
+            <Connections onMail={read} disabled={busy} />
           </>
         ) : (
           <>

@@ -20,12 +20,14 @@ export type WorkspaceHit = {
   page?: number;
   version?: string;
   detail?: string;
+  signals?: string[];
   url?: string;
 };
 export type WorkspaceResults = {
   hits: WorkspaceHit[];
   total: number;
   partial: boolean;
+  coverage: { items: number; pages: number; unreadable: number };
 };
 const ignored = new Set(
   "retrouve retrouver trouve trouver chercher recherche moi dossier dossiers les leur le la des cet cette ces aux au une un est ont ou et pour de dans en que du par nous je quelles quels qui avec dont sur pour pourrions avons tous toutes traite lesquels chaque nos sans".split(

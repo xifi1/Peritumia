@@ -12,6 +12,16 @@ Dans **Mes dossiers**, ouvrez le dossier puis **Contrats signés**. Utilisez **S
 
 Pour suspendre la saisie, revenez plus tard dans **Vue d’ensemble → Reprendre mon travail**. Le brouillon rouvre le passage et les champs saisis. Relisez le passage et cochez à nouveau la vérification avant validation. Pour un avenant ou une preuve, joignez de nouveau le PDF.
 
+## Comparer les contrats et avenants
+
+Depuis **Contrats signés**, choisissez **Comparer les contrats et avenants**. Sélectionnez les fiches à étudier puis **Analyser les actes**. Depuis la vue générale, la sélection peut regrouper plusieurs dossiers accessibles. Vous pouvez aussi partir d’une fiche créée après [signature depuis l’espace client](espace-client.md#demander-une-signature-électronique).
+
+Le tableau rapproche le contrat initial et ses avenants pour chaque thème et règle du cabinet. Ouvrez une cellule pour retrouver les citations et leur page. **Voir le passage** ouvre la source surlignée. Comparez-la avec le PDF, notamment en cas d’OCR, de date d’effet particulière ou de passage tronqué. L’analyse retient jusqu’à 30 passages par thème et par acte. La mention « Non repéré » appelle un contrôle du texte original.
+
+**Retenir ce passage** enregistre le choix du relecteur avec la citation exacte, son nom et la date. L’historique reste consultable après correction. Un nouvel avenant rend le choix antérieur à revoir. La comparaison signale les divergences et ne présume aucune primauté d’après la date du document. Un passage marqué comme remplacé par le suivi reste visible mais sort de la synthèse. **Préparer une obligation** ouvre la fiche correspondante, à valider séparément. Choisir un passage dans le tableau ne programme aucune échéance.
+
+La mention **À interpréter** invite à relire le passage complet. Par exemple, « 500 € HT par mois » et « 500 € TTC par an » ne se résument pas au même montant de 500 €. Les délais fractionnaires comme « trois mois et demi » demandent aussi une lecture du texte intégral. Dans Word, rédigez la réponse complète pour ces passages.
+
 ## Enregistrer un avenant et justifier l’exécution
 
 Utilisez **Ajouter un avenant** pour conserver son PDF signé et sa date de signature. Examinez ensuite ses passages. Lors de la validation, choisissez **Obligation supplémentaire** ou sélectionnez l’obligation active de l’acte antérieur que l’avenant modifie. La validation marque l’ancienne obligation comme remplacée. Sa citation et ses justificatifs restent consultables, et son rappel s’arrête.

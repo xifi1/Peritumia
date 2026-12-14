@@ -8,8 +8,10 @@ import {
 import type { PublicPortal, PortalDocument } from "../shared/client-portal";
 import { downloadBlob } from "./download";
 import { when, titleOf, FeeLines } from "./PortalShared";
+import { SignDocument, SignatureVerifier } from "./PortalSignature";
 import DepositNotice from "./DepositNotice";
 import { portalMessageDraft } from "./portalMessageDraft";
+import { PublicQuestionnaire } from "./PublicQuestionnaire";
 
 type Props = { prefix: string; deposit: (key: string) => ReactNode };
 export function PortalPage({ prefix, deposit }: Props) {
@@ -22,6 +24,7 @@ export function PortalPage({ prefix, deposit }: Props) {
   const [feedback, setFeedback] = useState("");
   const [message, setMessage] = useState("");
   const [draftStatus, setDraftStatus] = useState("");
+  const clearSigners = useRef(new Set<() => void>());
   const draft = useRef<Awaited<ReturnType<typeof portalMessageDraft>> | null>(
     null,
   );
@@ -40,7 +43,10 @@ export function PortalPage({ prefix, deposit }: Props) {
   }
   function lock(keepDraft = false) {
     request.current?.abort();
-    if (!keepDraft) clearDraft();
+    if (!keepDraft) {
+      clearDraft();
+      clearSigners.current.forEach((clear) => clear());
+    }
     draft.current = null;
     setDraftStatus("");
     setBusy(false);
@@ -294,6 +300,19 @@ export function PortalPage({ prefix, deposit }: Props) {
               <p>{portal.next}</p>
             </section>
           )}
+          {portal.questionnaire && portal.progress && (
+            <PublicQuestionnaire
+              key={token + ":" + portal.progress.revision}
+              template={portal.questionnaire}
+              progress={portal.progress}
+              token={token}
+              busy={busy}
+              lock={() => {
+                lock();
+                setError("Accès indisponible. Contactez votre cabinet.");
+              }}
+            />
+          )}
           {portal.instruction && (
             <section className="portal-section">
               <h2>Instruction à confirmer</h2>
@@ -372,8 +391,30 @@ export function PortalPage({ prefix, deposit }: Props) {
                       </p>
                     </>
                   )}
+                  {portal.signatures?.filter((s) => s.version === d.id).map((state) => (
+                    <SignDocument
+                      key={state.id}
+                      state={state}
+                      token={token}
+                      expiresAt={portal.expiresAt}
+                      clearSigners={clearSigners.current}
+                      disabled={busy}
+                      perform={(path, callback, body) =>
+                        perform(path, token, async (r, signal) => {
+                          if (!body) return callback(r, signal);
+                          const next = await r.json();
+                          if (!signal.aborted) setPortal(next);
+                        }, body)
+                      }
+                    />
+                  ))}
                 </article>
               ))}
+            </section>
+          )}
+          {portal.signatures?.some((s) => s.signedAt) && (
+            <section className="portal-section">
+              <SignatureVerifier signatures={portal.signatures} />
             </section>
           )}
           {portal.fees && (
@@ -382,7 +423,7 @@ export function PortalPage({ prefix, deposit }: Props) {
             </section>
           )}
           {portal.labels.length > 0 && deposit(token)}
-          <section className="portal-section">
+          {!portal.contactOnly && <section className="portal-section">
             <h2>Écrire au cabinet</h2>
             <form
               className="portal-fields"
@@ -440,7 +481,7 @@ export function PortalPage({ prefix, deposit }: Props) {
                 </article>
               );
             })}
-          </section>
+          </section>}
           <DepositNotice notice={portal.privacyNotice} />
           {error && (
             <p role="alert" className="portal-error">

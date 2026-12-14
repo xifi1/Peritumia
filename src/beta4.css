@@ -27,6 +27,21 @@
   margin: 0;
   flex-shrink: 0;
 }
+:is(.universal-search, .official-query, .case-research, .judi-reader) .search-toggle {
+  min-height: 32px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+:is(.universal-search, .official-query, .case-research, .judi-reader) .search-toggle input[type="checkbox"] {
+  accent-color: var(--ink);
+  width: 16px;
+  height: 16px;
+}
+.universal-search > small {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
 .search-results {
   overflow: auto;
   max-height: 49vh;

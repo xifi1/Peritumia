@@ -1,0 +1,50 @@
+.agent-grid,
+.agent-stack,
+.agent-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  min-width: 0;
+}
+.agent-result {
+  padding: 14px;
+  background: var(--paper);
+  border-left: 3px solid var(--line-strong);
+  border-radius: 4px;
+}
+.agent-result p {
+  white-space: pre-wrap;
+  max-height: 17rem;
+  overflow: auto;
+  color: var(--ink);
+}
+.agent-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+}
+.agent-body .text-button {
+  min-height: 32px;
+}
+.agent-body .control-run,
+.agent-body fieldset {
+  gap: 12px;
+}
+.agent-body :is(.agent-result, .control-run) p {
+  font-size: 14px;
+}
+.agent-body .agent-result p {
+  color: var(--ink);
+}
+@media (max-width: 600px) {
+  .agent-body .control-actions {
+    gap: 6px 12px;
+  }
+  .agent-body .text-button {
+    min-height: 40px;
+  }
+  .agent-body .agent-result {
+    padding: 10px;
+  }
+  .agent-body small {
+    font-size: 12px;
+  }
+}

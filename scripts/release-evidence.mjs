@@ -202,6 +202,8 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "docs/beta7.md",
     "docs/beta8.md",
     "docs/beta9.md",
+    "docs/beta10.md",
+    "docs/parcours-cabinet.md",
     "docs/docker-hub.md",
     "docs/legal/revue-exemples.md",
     "docs/security/images.md",

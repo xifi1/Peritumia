@@ -202,6 +202,10 @@
 .judi-reader > .judi-actions:last-child {
   justify-content: flex-end;
 }
+.judi-reader .judi-decision.judi-short {
+  min-height: 100px;
+  height: clamp(100px, 16dvh, 180px);
+}
 :is(.judi-line, .judi-actions, .judi-connection, .judi-settings, .judi-search)
   button {
   white-space: normal;
@@ -241,4 +245,37 @@
   .judi-search nav.judi-actions button {
     padding: 8px;
   }
+}
+.official-query {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 18px;
+}
+.official-query .search-toggle {
+  flex: 1 1 280px;
+  line-height: 1.5;
+}
+.case-research {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.case-research > :is(label, p) {
+  margin-bottom: 0;
+}
+.case-research details {
+  background: var(--soft);
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.case-research summary {
+  cursor: pointer;
+}
+.case-research details p {
+  margin: 8px 0 0;
+}
+.case-research .search-fields :is(input, select) {
+  min-width: 0;
+  max-width: 100%;
 }

@@ -105,7 +105,9 @@ export function writePersonalCredential(kind: string, value: unknown) {
 }
 // A provider can rotate a refresh token while the initiating browser logs out.
 // Only this exact credential version may receive the replacement after I/O.
-export function personalCredentialForRotation<T>(kind: "openai-oauth") {
+export function personalCredentialForRotation<T>(
+  kind: "openai-oauth" | "microsoft-graph",
+) {
   const { workspaceId, userId } = currentAccess(true);
   const memberKind = `member:${userId}:${kind}`;
   const sealed = readSealed(workspaceId, memberKind);

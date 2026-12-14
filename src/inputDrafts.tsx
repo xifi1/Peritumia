@@ -308,7 +308,7 @@ function createStore({ user, workspace }: Identity) {
       );
     return data.values;
   }
-  return { get, flush, beforeUnload, index, inspect };
+  return { get, flush, beforeUnload, index, inspect, identity };
 }
 
 const DraftContext = createContext<ReturnType<typeof createStore> | null>(null);

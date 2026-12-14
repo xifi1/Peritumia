@@ -15,9 +15,28 @@ Une adresse locale est accessible sur l’ordinateur qui héberge Peritumia. Pou
 
 ## Consulter et répondre
 
-Le destinataire ouvre le lien et saisit le code. Il peut relire le texte extrait, télécharger la version Word partagée, commenter un document précis, envoyer un message et confirmer l’instruction affichée. La confirmation est distincte d’une consultation et ne vaut pas signature. L’aperçu en texte peut omettre la mise en forme ou certains objets. La version Word reste le fichier de référence.
+Le cabinet peut joindre un [questionnaire à embranchements](questionnaires-prefacturation.md). Les réponses peuvent être reprises avant l’envoi. Le cabinet vérifie ensuite chaque donnée avant de préparer un projet de courrier.
+
+Le destinataire ouvre le lien et saisit le code. Il peut relire le texte extrait, télécharger la version Word partagée, commenter un document précis, envoyer un message et confirmer l’instruction affichée. La confirmation est distincte d’une consultation et ne vaut pas signature. L’aperçu en texte peut omettre la mise en forme ou certains objets. La version Word reste le fichier de référence des commentaires. Une demande de signature porte uniquement sur le PDF identifié par son empreinte.
 
 Utilisez **Fermer l’espace** après consultation. La page se verrouille après dix minutes d’inactivité. Un onglet suspendu peut différer ce verrouillage. Le cabinet retrouve les retours avec **Actualiser les échanges**. Un message adressé au cabinet ne déclenche aucun courriel. Une même publication accepte 100 messages et une confirmation.
+
+## Demander une signature électronique
+
+1. Partagez la version Word définitive. Dans l’historique de l’espace, choisissez **Demander une signature** à côté de cette version. Après toute modification du texte, créez un nouvel accès et révoquez l’ancien. Les visas exigés pour la publication restent nécessaires.
+2. Cliquez sur **Télécharger le PDF à vérifier**. Peritumia recompose le texte de la version enregistrée. Ce PDF possède une mise en page simplifiée. Comparez-le intégralement au Word et vérifiez notamment la numérotation, les renvois et les montants. Les documents complexes, par exemple avec tableaux ou images, nécessitent un autre circuit. La génération est limitée à 200 000 caractères et 150 pages.
+3. Si le résultat convient, confirmez votre vérification et choisissez **Publier la demande de signature**. Le serveur compare l’empreinte du PDF à celle du fichier contrôlé. Informez le destinataire par le canal habituel. Aucun courriel ne part automatiquement.
+4. Le destinataire ouvre l’espace avec son lien et son code. Il peut refuser la demande. Pour signer, il télécharge et relit le PDF, saisit son prénom et son nom, coche son consentement et confirme **Signer ce PDF**. Une seule réponse est admise par version et par accès. Si le navigateur le permet, le nom saisi reste chiffré dans l’onglet pendant dix minutes au maximum, dans la limite de la durée d’accès. Le consentement ne se rétablit jamais automatiquement.
+5. Les deux parties conservent **le PDF et la preuve JSON**. Le PDF signé garde les mêmes octets. La signature est détachée et ne s’affiche pas dans un lecteur PDF. Dans le cabinet, choisissez **Actualiser les échanges**, puis **Vérifier un PDF et sa preuve de signature**. Le contrôle se fait dans le navigateur, sans téléverser les fichiers. Lorsque la référence est connue, le contrôle compare aussi l’empreinte du JSON à la trace conservée dans ce dossier.
+6. Cliquez sur **Ajouter aux contrats signés** pour rattacher le PDF au suivi avec le membre actuel comme responsable. Ajustez ensuite le responsable, les obligations et les échéances dans [Contrats signés](suivi-contrats.md). La preuve de signature reste accessible dans l’historique de l’espace client. Elle est distincte du justificatif de notification d’une décision de reconduction.
+
+Après signature, la version Word reste attachée au dossier. Vous pouvez enregistrer de nouvelles versions, mais le document ne peut plus être supprimé ou déplacé. Même après révocation du lien ou clôture du dossier, les rédacteurs habilités à exporter retrouvent **Télécharger le PDF** et **Preuve de signature** dans l’historique. Les règles d’accès et de visa en vigueur continuent de s’appliquer. La suppression du dossier efface aussi cette archive.
+
+### Portée de la preuve
+
+Le navigateur génère une clé de signature éphémère avec Web Crypto sur une connexion HTTPS ou locale. Il signe le champ `payload` encodé en UTF-8 avec ECDSA P-256 et SHA-256. La signature au format P1363 et la clé publique SPKI sont encodées en base64. Le texte signé inclut le nom déclaré, le consentement, la référence unique de la demande, la version, l’empreinte de sa source enregistrée et l’empreinte SHA-256 du PDF. La clé privée reste dans le navigateur. Les deux parties peuvent contrôler les empreintes des fichiers sans les transmettre à un fournisseur.
+
+L’accès repose sur la possession du lien et du code. L’identité civile et les pouvoirs du signataire ne sont pas vérifiés. L’heure de réception est celle du serveur, hors du texte signé. Ce circuit ne délivre aucun certificat qualifié, aucun horodatage de confiance ni signature intégrée de type PAdES. Un couple PDF et preuve inconnu du dossier peut être cohérent avec une clé fournie par un tiers. Comparez la référence et les empreintes avec l’historique conservé par le cabinet. Vérifiez que le procédé convient à l’acte envisagé.
 
 ## Contrôle et conservation
 

@@ -2,6 +2,7 @@ import { downloadBlob } from "./download";
 import ExhibitCheck, { useExhibitCheck, wordAnalysis } from "./ExhibitCheck";
 import ActConsistency from "./ActConsistency";
 import PassageReview from "./PassageReview";
+import WordNegotiation from "./WordNegotiation";
 import { CabinetMemory } from "./CabinetMemory";
 import {
   selectedPassage,
@@ -14,6 +15,7 @@ import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
 import type { DocumentClause } from "../shared/clauses";
 import LegiBrowser from "./LegiBrowser";
 import CompanyUse from "./CompanyUse";
+import WordCaseSearch from "./WordCaseSearch";
 import { legiCitation } from "../shared/legi";
 import { useEffect, useRef, useState } from "react";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
@@ -151,6 +153,12 @@ export default function Editor({
   );
   useResumeInput(draft.matterId, (key) => {
     if (!savedDraft || readOnly) return;
+    if (key === "editor-case:" + draft.id) {
+      setClausesOpen(false);
+      setLegiOpen(false);
+      setAssistantHidden(false);
+      return;
+    }
     if (key === "clausier:" + draft.id) {
       setLegiOpen(false);
       setClausesOpen(true);
@@ -178,11 +186,11 @@ export default function Editor({
       setResumeFocus("title");
       return true;
     }
-    if (key === "passages:" + draft.id) {
+    if (key === "passages:" + draft.id || key === "word-negotiation:" + draft.id) {
       setClausesOpen(false);
       setLegiOpen(false);
       setAssistantHidden(false);
-      // PassageReview opens the personal revision sheet.
+      // The requested tool opens its own revision sheet.
     }
   });
   useEffect(() => {
@@ -557,6 +565,13 @@ export default function Editor({
     officeActivity,
     draft,
   ]);
+  async function replacePassage(edit: Replacement) {
+    if ((await call("replacePassage", undefined, undefined, edit)) !== true)
+      throw new Error(
+        "Le passage a changé ou Word ne peut pas le sélectionner avec certitude. Relisez le document et sélectionnez-le à nouveau.",
+      );
+    onChange(live.current.draft);
+  }
   async function temporaryBlob() {
     const bytes = Uint8Array.from(
       atob(live.current.temporaryWord!.base64),
@@ -938,6 +953,39 @@ export default function Editor({
         >
           <Quotes size={17} /> Citer un article LEGI
         </button>
+        {!readOnly && (
+          <WordCaseSearch
+            key={JSON.stringify([draft.id, draft.matterId, retry])}
+            draftId={savedDraft?.id}
+            matterId={draft.matterId}
+            busy={!!busy || !bridgeReady || !!working}
+            read={() => call("clauseSelection")}
+            append={async (selection, text) => {
+              setWorking("Insertion de la citation…");
+              try {
+                if (
+                  readOnly ||
+                  (await call("clauseSelection")) !== selection ||
+                  live.current.draft.id !== draft.id ||
+                  live.current.draft.matterId !== draft.matterId
+                )
+                  throw new Error(
+                    "La sélection ou le document a changé. Sélectionnez le passage et rouvrez la recherche.",
+                  );
+                const html = text.split(/\r?\n/).map((line) => {
+                  const p = document.createElement("p");
+                  p.textContent = line;
+                  return p.outerHTML;
+                }).join("");
+                if ((await call("append", html)) !== true)
+                  throw new Error("Euro-Office n’a pas confirmé l’insertion.");
+                onChange(live.current.draft);
+              } finally {
+                setWorking("");
+              }
+            }}
+          />
+        )}
         {!readOnly && draft.matterId && (
           <CompanyUse
             key={draft.matterId}
@@ -990,19 +1038,21 @@ export default function Editor({
               setSelection("");
               live.current.onAsk(q, t);
             }}
-            replace={async (edit) => {
-              if (
-                (await call("replacePassage", undefined, undefined, edit)) !==
-                true
-              )
-                throw new Error(
-                  "Le passage a changé ou Word ne peut pas le sélectionner avec certitude. Relisez le document et sélectionnez-le à nouveau.",
-                );
-              onChange(live.current.draft);
-            }}
+            replace={replacePassage}
             restore={batch ? onRestoreNames : undefined}
             canSave={ready && !!draft.title.trim()}
             save={() => requestDownload("save")}
+          />
+        )}
+        {!readOnly && savedDraft?.matterId && savedDraft.matterId === draft.matterId && (
+          <WordNegotiation
+            key={savedDraft.id}
+            draftId={savedDraft.id}
+            matterId={savedDraft.matterId}
+            busy={!!busy || !bridgeReady || !!working}
+            dirty={dirty}
+            read={() => call("revisionSnapshot")}
+            replace={replacePassage}
           />
         )}
         {legiOpen && (

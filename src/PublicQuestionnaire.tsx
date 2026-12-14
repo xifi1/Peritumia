@@ -1,0 +1,274 @@
+import { useState, useRef, useEffect, type FormEvent } from "react";
+import {
+  activeAnswers,
+  questions,
+  questionnaireTitles,
+  type Questionnaire,
+  type Answers,
+  type FormProgress,
+} from "../shared/questionnaires";
+import { portalDraftKey } from "./portalMessageDraft";
+import { when } from "./PortalShared";
+
+async function seal(key: CryptoKey, answers: Answers) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const result = await crypto.subtle.encrypt(
+    { name: "AES-GCM", iv },
+    key,
+    new TextEncoder().encode(JSON.stringify(answers)),
+  );
+  return btoa(String.fromCharCode(...iv, ...new Uint8Array(result)));
+}
+async function recover(key: CryptoKey, sealed: string): Promise<Answers> {
+  const bytes = Uint8Array.from(atob(sealed), (c) => c.charCodeAt(0));
+  const result = await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv: bytes.slice(0, 12) },
+    key,
+    bytes.slice(12),
+  );
+  return JSON.parse(new TextDecoder().decode(result));
+}
+
+type Props = {
+  template: Questionnaire;
+  progress: FormProgress;
+  token: string;
+  busy: boolean;
+  lock: () => void;
+};
+export function PublicQuestionnaire({
+  template,
+  progress,
+  token,
+  busy,
+  lock,
+}: Props) {
+  const [values, setValues] = useState<Answers>({});
+  const [ready, setReady] = useState(false);
+  const [saved, setSaved] = useState("");
+  const [sent, setSent] = useState(progress.submittedAt);
+  const [error, setError] = useState("");
+  const [posting, setPosting] = useState(false);
+  const [confirmed, setConfirmed] = useState(false);
+  const state = useRef<{
+    key: CryptoKey;
+    revision: number;
+    pending?: Answers;
+    writing?: Promise<boolean>;
+    live: boolean;
+  } | null>(null);
+  useEffect(() => {
+    let live = true;
+    async function init() {
+      if (progress.submittedAt) {
+        setSent(progress.submittedAt);
+        return;
+      }
+      try {
+        const key = await portalDraftKey(token, "questionnaire");
+        const restored = progress.sealed
+          ? await recover(key, progress.sealed)
+          : undefined;
+        if (!live) return;
+        state.current = { key, revision: progress.revision, live: true };
+        if (restored) {
+          setValues(restored);
+          setSaved("Vos réponses ont été reprises.");
+        }
+        setReady(true);
+      } catch {
+        if (live)
+          setError(
+            "Impossible d’ouvrir le brouillon chiffré. Vérifiez que la connexion est sécurisée et actualisez l’espace.",
+          );
+      }
+    }
+    void init();
+    return () => {
+      live = false;
+      if (state.current) state.current.live = false;
+    };
+  }, [token]);
+  async function send(payload: object) {
+    const response = await fetch("/api/client-portal/questionnaire", {
+      method: "POST",
+      cache: "no-store",
+      credentials: "omit",
+      headers: {
+        "Content-Type": "application/json",
+        "x-peritumia-client": "local",
+        Authorization: "Bearer " + token,
+      },
+      body: JSON.stringify(payload),
+    });
+    if (!response.ok) {
+      if (response.status === 404 && state.current?.live) lock();
+      if (response.status === 409)
+        throw new Error(
+          "Une autre saisie a été enregistrée. Conservez votre texte avant d’actualiser l’espace.",
+        );
+      throw new Error(
+        (await response.json()).error || "Vérifiez votre connexion.",
+      );
+    }
+    return (await response.json()) as {
+      revision: number;
+      submittedAt?: string;
+    };
+  }
+  async function flush(): Promise<boolean> {
+    const s = state.current;
+    if (!s) return false;
+    if (s.writing) return s.writing;
+    if (!s.pending) return true;
+    const write = async () => {
+      while (s.pending) {
+        const input = s.pending;
+        s.pending = undefined;
+        try {
+          const sealed = await seal(s.key, input);
+          const result = await send({
+            kind: "draft",
+            expected: s.revision,
+            sealed,
+          });
+          s.revision = result.revision;
+        } catch (e) {
+          s.pending ??= input;
+          if (s.live) {
+            setSaved("");
+            setError("Brouillon non enregistré. " + (e as Error).message);
+          }
+          return false;
+        }
+      }
+      if (s.live) {
+        setSaved(
+          "Brouillon chiffré enregistré. Reprise avec votre lien et votre code.",
+        );
+        setError("");
+      }
+      return true;
+    };
+    s.writing = write().finally(() => {
+      s.writing = undefined;
+    });
+    return s.writing;
+  }
+  function change(id: string, value: string) {
+    const s = state.current;
+    if (!s || posting) return;
+    const next = activeAnswers(template, { ...values, [id]: value });
+    setValues(next);
+    setConfirmed(false);
+    setSaved("Enregistrement…");
+    s.pending = next;
+    void flush();
+  }
+  async function submit(e: FormEvent) {
+    e.preventDefault();
+    const s = state.current;
+    if (!s || posting || busy || !confirmed || sent) return;
+    setPosting(true);
+    setError("");
+    try {
+      if (!(await flush()) || !s.live) return;
+      const result = await send({
+        kind: "submit",
+        expected: s.revision,
+        confirmed,
+        answers: activeAnswers(template, values),
+      });
+      if (s.live) {
+        setSent(result.submittedAt);
+        setValues({});
+      }
+    } catch (e) {
+      if (s.live) setError((e as Error).message);
+    } finally {
+      if (s.live) setPosting(false);
+    }
+  }
+  const { fields, pieces } = questions(template, values);
+  return (
+    <section className="portal-section" aria-label="Questionnaire">
+      <h2>{questionnaireTitles[template.kind]}</h2>
+      {sent ? (
+        <p role="status">Réponses transmises au cabinet le {when(sent)}.</p>
+      ) : (
+        <form className="portal-fields" onSubmit={submit}>
+          <p>
+            Votre brouillon est chiffré jusqu’à l’envoi. Vous pouvez reprendre
+            la saisie avec le même accès. Répondez à chaque question et indiquez
+            si une information vous manque.
+          </p>
+          <fieldset
+            className="portal-fields"
+            disabled={!ready || posting || busy}
+          >
+            {fields.map((f) => (
+              <label key={f.id}>
+                {f.label}
+                {f.options ? (
+                  <select
+                    required
+                    value={values[f.id] ?? ""}
+                    onChange={(e) => change(f.id, e.target.value)}
+                  >
+                    <option value="">Choisir une réponse</option>
+                    {f.options.map((v) => (
+                      <option key={v}>{v}</option>
+                    ))}
+                  </select>
+                ) : f.max ? (
+                  <input
+                    required
+                    value={values[f.id] ?? ""}
+                    maxLength={f.max}
+                    onChange={(e) => change(f.id, e.target.value)}
+                  />
+                ) : (
+                  <textarea
+                    required
+                    rows={3}
+                    maxLength={1500}
+                    value={values[f.id] ?? ""}
+                    onChange={(e) => change(f.id, e.target.value)}
+                  />
+                )}
+              </label>
+            ))}
+            {!!pieces.length && (
+              <div>
+                <strong>Justificatifs à préparer</strong>
+                <ul>
+                  {pieces.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+                <small>
+                  Transmettez uniquement les documents pour lesquels le cabinet
+                  a ouvert un dépôt.
+                </small>
+              </div>
+            )}
+            <label className="portal-check">
+              <input
+                type="checkbox"
+                checked={confirmed}
+                onChange={(e) => setConfirmed(e.target.checked)}
+                required
+              />
+              J’ai relu mes réponses et je souhaite les transmettre au cabinet.
+            </label>
+            <button className="primary" disabled={!confirmed}>
+              Transmettre mes réponses
+            </button>
+          </fieldset>
+          {saved && <small role="status">{saved}</small>}
+          {error && <p role="alert">{error}</p>}
+        </form>
+      )}
+    </section>
+  );
+}

@@ -8,7 +8,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent aux sources de la **bêta 9**. Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la **bêta 10**. Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 Utilisez une version à jour de Node.js 24 (24.19 ou plus récente) ou 26 (26.7 ou plus récente). Les essais initiaux ont porté sur Node 24.19.0 et 26.7.0. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
@@ -73,11 +73,11 @@ npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
 
-Pour la [bêta 9](beta9.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
+Pour la [bêta 10](beta10.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 
-Sur les pull requests et les pushs sur `main`, GitHub Actions découvre automatiquement les tests de `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les parcours de l’application tournent en deux groupes sur des bases temporaires, avec Euro-Office et le petit corpus LEGI de test. Pour afficher les parcours d’un groupe, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/2`. Le contrôle du corpus LEGI complet reste optionnel et celui des redirections Vercel nécessite un site déployé.
+Sur les pull requests et les pushs sur `main`, GitHub Actions découvre automatiquement les tests de `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les deux tâches de contrôle de l’application exécutent chacune deux lots sur des bases temporaires distinctes, avec Euro-Office et le petit corpus LEGI de test. Cette séparation respecte la limite de connexions par adresse sans modifier l’authentification. Pour afficher les parcours d’un lot, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/4`. Le contrôle du corpus LEGI complet reste optionnel et celui des redirections Vercel nécessite un site déployé.
 
 Le [guide de qualification métier](qualification-metier.md) fournit quatre dossiers fictifs (recherche, analyse, comparaison, acte), sept pièces et des grilles de relecture. Le kit est généré dans `test-results/qualification-kit/` ; le copier ailleurs avant de l’annoter. Les essais réels OpenAI, Anthropic et Mistral sont différés ; les résultats techniques ne valident pas la qualité juridique des réponses.
 

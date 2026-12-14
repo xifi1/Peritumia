@@ -2,6 +2,7 @@ import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import "./beta4.css";
 import type { WorkspaceHit } from "../shared/workspace-search";
+import { AgentInbox } from "./MatterAgents";
 import ResearchInbox from "./ResearchInbox";
 import "./workflow-journeys.css";
 import "./legi.css";
@@ -152,6 +153,7 @@ const SecurityCenter = lazy(() => import("./SecurityCenter"));
 const AccountSecurity = lazy(() => import("./AccountSecurity"));
 const LitigationTools = lazy(() => import("./LitigationTools"));
 const JudilibreSearch = lazy(() => import("./JudilibreSearch"));
+const OfficialSources = lazy(() => import("./OfficialSources"));
 const JudilibreSettings = lazy(() => import("./JudilibreSettings"));
 const LegiBrowser = lazy(() => import("./LegiBrowser"));
 const DocumentReviews = lazy(() => import("./DocumentReviews"));
@@ -280,7 +282,7 @@ export default function App({
   }, [page]);
   const legiLoad = useRef(0);
   const [sourceMode, setSourceMode] = useState<
-    "local" | "openlegi" | "judilibre"
+    "local" | "openlegi" | "judilibre" | "official"
   >("local");
   const [decisions, setDecisions] = useState<JudilibreDecision[]>([]);
   function attachDecision(decision: JudilibreDecision, fromMatter?: string) {
@@ -1229,7 +1231,7 @@ export default function App({
     } else if (section && mid) {
       visitMatter(mid, section);
     } else if (
-      /^(editor-title|editor-request|clausier|passages):/.test(key) ||
+      /^(editor-title|editor-request|editor-case|clausier|passages|word-negotiation):/.test(key) ||
       key.startsWith("search:legi:editor")
     ) {
       const available = state.drafts.filter((d) => d.matterId === mid);
@@ -1302,13 +1304,17 @@ export default function App({
             ? "openlegi"
             : key.startsWith("search:judilibre:")
               ? "judilibre"
-              : "local",
+              : key === "search:official"
+                ? "official"
+                : "local",
         );
         navigate("sources");
       }
     } else if (/^(account-|security-control-|deposit-notice-)/.test(key)) {
       setSettingsTab(key.startsWith("security-") ? "security" : "team");
       navigate("settings");
+    } else if (key === "imap-setup") {
+      showTriage(true);
     } else if (key.startsWith("mail-reply:")) {
       showTriage({ matterId: mid, fileId: id });
       return;
@@ -2341,7 +2347,10 @@ export default function App({
               </div>
             </div>
             {!readOnly && (
-              <ResearchInbox onOpen={(id) => visitMatter(id, "citations")} />
+              <>
+                <AgentInbox onOpen={(id) => visitMatter(id, "gestion")} />
+                <ResearchInbox onOpen={(id) => visitMatter(id, "citations")} />
+              </>
             )}
             {!readOnly && (
               <div className="home-question">
@@ -3001,6 +3010,15 @@ export default function App({
                       <h3>Accès et organisation</h3>
                       <MatterControls
                         key={"controls-" + currentMatter.id}
+                        onAsk={
+                          busy || uploading || readOnly
+                            ? undefined
+                            : (text) => {
+                                newSession(tasks[0], currentMatter.id, undefined, "analysis");
+                                setPrompt(text);
+                                setPieceIds([]);
+                              }
+                        }
                         matter={currentMatter}
                         user={identity.user.id}
                         drafts={matterDrafts}
@@ -3490,8 +3508,8 @@ export default function App({
               <div>
                 <h1>Sources juridiques</h1>
                 <p>
-                  Consultez la bibliothèque LEGI locale, Openlegi ou les
-                  décisions de Judilibre. Aucune clé IA n’est nécessaire.
+                  Consultez les textes, décisions et publications officielles
+                  sans clé IA.
                 </p>
               </div>
               {sourceMode === "openlegi" && (
@@ -3529,6 +3547,12 @@ export default function App({
                 onClick={() => setSourceMode("judilibre")}
               >
                 Judilibre
+              </button>
+              <button
+                aria-pressed={sourceMode === "official"}
+                onClick={() => setSourceMode("official")}
+              >
+                BOFiP, EUR-Lex et régulateurs
               </button>
             </div>
             {decisionChips}
@@ -3575,6 +3599,16 @@ export default function App({
                       matterId,
                     )
                   }
+                />
+              </Suspense>
+            ) : sourceMode === "official" ? (
+              <Suspense fallback={<Busy text="Ouverture des publications…" />}>
+                <OfficialSources
+                  key={matterId + ":" + temporary}
+                  matterId={matterId}
+                  matters={activeMatters}
+                  temporary={temporary}
+                  create={readOnly ? undefined : createDraft}
                 />
               </Suspense>
             ) : sourceMode === "judilibre" ? (
@@ -3828,7 +3862,7 @@ export default function App({
       )}
       {finder && (
         <Suspense fallback={null}>
-          <WorkspaceSearch onClose={() => showFinder(false)} onOpen={openHit} />
+          <WorkspaceSearch matters={state.matters} onClose={() => showFinder(false)} onOpen={openHit} />
         </Suspense>
       )}
       {modal === "matter" && (

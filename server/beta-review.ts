@@ -126,12 +126,18 @@ function requirePiece(id: string, pieceId: string) {
     throw fail(404, "Pièce indisponible dans ce dossier.");
   return piece;
 }
+function reviewPolicy(): ReviewData["policy"] {
+  const definition = db
+    .prepare("SELECT revision,rules FROM review_policies WHERE workspace_id=?")
+    .get(currentAccess().workspaceId);
+  return {
+    revision: Number(definition?.revision ?? 0),
+    rules: JSON.parse(String(definition?.rules ?? "[]")),
+  };
+}
 export function reviewData(id: string): ReviewData {
   requireMatter(id);
   const { workspaceId, role } = currentAccess();
-  const definition = db
-    .prepare("SELECT revision,rules FROM review_policies WHERE workspace_id=?")
-    .get(workspaceId);
   const config = db
     .prepare("SELECT * FROM document_reviews WHERE matter_id=?")
     .get(id);
@@ -146,10 +152,7 @@ export function reviewData(id: string): ReviewData {
   return {
     admin: role === "admin",
     canExport: mayExport(id),
-    policy: {
-      revision: Number(definition?.revision ?? 0),
-      rules: JSON.parse(String(definition?.rules ?? "[]")),
-    },
+    policy: reviewPolicy(),
     sheet: {
       revision: Number(config?.revision ?? 0),
       applied: Number(config?.applied ?? 0),
@@ -385,6 +388,10 @@ export function changeReview(id: string, body: unknown) {
   }
 }
 export const betaReviewApi = Router();
+betaReviewApi.get("/:matter/reviews/policy", (req, res) => {
+  requireMatter(req.params.matter);
+  res.json(reviewPolicy());
+});
 betaReviewApi.get("/:matter/reviews", (req, res) =>
   res.json(reviewData(req.params.matter)),
 );

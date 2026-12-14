@@ -236,6 +236,33 @@ function widensAudience(previous: Draft, destination: string, owner: string) {
   const to = audience(destination, owner);
   return to !== from;
 }
+// A signed PDF and its detached proof are exported against the original
+// snapshot and its current matter policy. Keep that chain intact even after
+// revocation of the public link. Deleting the entire matter remains separate.
+function protectSignedSource(kind: "drafts" | "draftVersions", id: string) {
+  if (
+    !db
+      .prepare(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='portal_signatures'",
+      )
+      .get()
+  )
+    return;
+  const field = kind === "drafts" ? "json_extract(v.data,'$.draftId')" : "v.id";
+  if (
+    db
+      .prepare(
+        `SELECT 1 FROM records v JOIN portal_signatures s ON s.version_id=v.id
+     WHERE v.kind='draftVersions' AND v.workspace_id=? AND ${field}=?
+     AND s.signed_at IS NOT NULL LIMIT 1`,
+      )
+      .get(currentAccess().workspaceId, id)
+  )
+    throw new PublicError(
+      "Une version de ce document a été signée. Conservez-le dans son dossier pour accéder au PDF et à sa preuve de signature.",
+      409,
+    );
+}
 function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
   const access = currentAccess(true);
   requireKind(kind);
@@ -247,16 +274,16 @@ function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
   if (old && (old.kind !== kind || !visible(kind, old)))
     throw new PublicError("Élément introuvable.", 404);
   const target = (data as any).matterId;
-  if (
-    kind === "drafts" &&
-    old &&
-    !shareHistory &&
-    widensAudience(JSON.parse(String(old.data)), target, String(old.owner_id))
-  )
-    throw new PublicError(
-      "Utilisez « Partager le document » pour choisir les versions à rendre accessibles.",
-      409,
-    );
+  if (old && kind === "drafts") {
+    const previous: Draft = JSON.parse(String(old.data));
+    if (previous.matterId !== target) protectSignedSource(kind, data.id);
+    if (!shareHistory && widensAudience(previous, target, String(old.owner_id)))
+      throw new PublicError(
+        "Utilisez « Partager le document » pour choisir les versions à rendre accessibles.",
+        409,
+      );
+  }
+  if (old && kind === "draftVersions") protectSignedSource(kind, data.id);
   if (target && !get("matters", target))
     throw new PublicError("Dossier introuvable.", 404);
   if (kind === "draftVersions" || kind === "office") {
@@ -322,6 +349,8 @@ export function saveImportedPiece(piece: Piece): Piece {
 export function remove(kind: string, id: string) {
   const access = currentAccess(true);
   if (!get(kind, id)) throw new PublicError("Élément introuvable.", 404);
+  if (kind === "drafts" || kind === "draftVersions")
+    protectSignedSource(kind, id);
   if (kind === "drafts") {
     db.prepare(
       "DELETE FROM records WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId')=?",

@@ -1,6 +1,8 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Bell } from "@phosphor-icons/react";
 import { useEffect, useState, type FormEvent } from "react";
+import Connections from "./Connections";
+import type { CalendarPreview } from "../shared/connections";
 import { CalendarSubscription, exportDates } from "./CalendarSubscription";
 import { api } from "./api";
 import { focusRow, Modal } from "./components";
@@ -84,11 +86,13 @@ async function save(
     key: string;
     revision: number;
   },
+  outlookCalendar?: string,
 ) {
   await api("/matters/" + matterId + "/deadlines", {
     id,
     expected,
     content,
+    outlookCalendar,
     inputDraft,
   });
   window.dispatchEvent(new Event(deadlinesChanged));
@@ -179,6 +183,7 @@ export function DeadlineForm({
   pieces,
   initialPage,
   suggestion,
+  outlook,
   onSaved,
   original,
   onClose,
@@ -187,20 +192,26 @@ export function DeadlineForm({
   pieces: Piece[];
   initialPage?: number;
   resumeKey?: string;
+  outlook?: CalendarPreview;
   suggestion?: { date: string; label: string; excerpt: string };
   onSaved?: () => void;
   original?: Deadline;
   onClose: () => void;
 }) {
   const [id, setId] = useState(
-    () => original?.id || String(crypto.randomUUID()),
+    () => original?.id || outlook?.id || String(crypto.randomUUID()),
+  );
+  const [outlookCalendar, setOutlookCalendar] = useState(
+    original ? undefined : outlook?.calendar,
   );
   const [baseRevision, setBaseRevision] = useState(original?.revision ?? 0);
   const stale = Boolean(original && baseRevision !== original.revision);
   const [title, setTitle] = useState(
-    original?.title ?? suggestion?.label ?? "",
+    original?.title ?? outlook?.label ?? suggestion?.label ?? "",
   );
-  const [date, setDate] = useState(original?.dueDate ?? suggestion?.date ?? "");
+  const [date, setDate] = useState(
+    outlook?.date ?? original?.dueDate ?? suggestion?.date ?? "",
+  );
   const invalidDate = Boolean(
     original?.hearingDate && date && date <= original.hearingDate,
   );
@@ -228,6 +239,7 @@ export function DeadlineForm({
     matterId,
     {
       id,
+      outlookCalendar,
       baseRevision,
       title,
       date,
@@ -237,7 +249,10 @@ export function DeadlineForm({
       reminderDays: assignment.reminderDays,
     },
     (saved) => {
-      if (!original && saved.id) setId(saved.id);
+      if (!original && saved.id) {
+        setId(saved.id);
+        setOutlookCalendar(saved.outlookCalendar);
+      }
       setBaseRevision(saved.baseRevision ?? original?.revision ?? 0);
       setTitle(saved.title);
       setDate(saved.date);
@@ -276,6 +291,7 @@ export function DeadlineForm({
         autosave.identity && revision !== undefined
           ? { ...autosave.identity, key: draftKey, revision }
           : undefined,
+        outlookCalendar,
       );
       autosave.consumed(revision);
       onSaved?.();
@@ -319,6 +335,16 @@ export function DeadlineForm({
               Reprendre ma saisie sur cette version
             </button>
           </div>
+        )}
+        {outlook && (
+          <p>
+            Outlook propose le {formatDate(outlook.date)} · {outlook.label}.{" "}
+            {original &&
+              "Date actuelle du dossier · " +
+                formatDate(original.dueDate) +
+                ". "}
+            Vérifiez la date sur la source avant de confirmer.
+          </p>
         )}
         {suggestion && (
           <p>
@@ -449,6 +475,7 @@ export function DeadlinePanel({
   const { rows, loading, error, reload } = useDeadlines(
     target ? path + "?assigned=" + target.id : path,
   );
+  const [outlook, setOutlook] = useState<CalendarPreview>();
   const [edit, setEdit] = useState<Deadline | "new">();
   const [resumeKey, setResumeKey] = useState<string>();
   useResumeInput(matter?.id ?? "", (key) => {
@@ -457,6 +484,7 @@ export function DeadlinePanel({
     if (
       !row &&
       key !== "deadline-new" &&
+      !key.startsWith("deadline-outlook-") &&
       !pieces.some(
         (p) =>
           p.matterId === matter.id && key.startsWith("deadline-" + p.id + "-"),
@@ -515,6 +543,22 @@ export function DeadlinePanel({
         </div>
       )}
       {!target && !matter && !readOnly && <CalendarSubscription />}
+      {!target && matter && !readOnly && (
+        <Connections
+          key={matter.id}
+          mid={matter.id}
+          rows={rows}
+          disabled={loading || busy}
+          hasPieces={inMatter.length > 0}
+          onChoose={(event, row) => {
+            setOutlook(event);
+            setResumeKey(
+              row ? "deadline-" + row.id : "deadline-outlook-" + event.id,
+            );
+            setEdit(row ?? "new");
+          }}
+        />
+      )}
       {!target && matter && (done || rows.some((r) => r.completed)) && (
         <label className="note-filter">
           Afficher les échéances
@@ -661,7 +705,9 @@ export function DeadlinePanel({
           pieces={inMatter}
           original={edit === "new" ? undefined : edit}
           resumeKey={resumeKey}
+          outlook={outlook}
           onClose={() => {
+            setOutlook(undefined);
             setResumeKey(undefined);
             setEdit(undefined);
           }}

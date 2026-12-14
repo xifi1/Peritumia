@@ -44,7 +44,16 @@ export type ContractPerformance = {
   completed: boolean;
   author: string;
 };
+export type ContractInterpretation = {
+  criterion: string;
+  documents: string[];
+  revision: number;
+  source: ContractSource | null;
+  at: string;
+  author: string;
+};
 export type ContractTracking = {
+  interpretations?: ContractInterpretation[];
   obligations: ContractObligation[];
   documents: ContractDocument[];
   performances: ContractPerformance[];

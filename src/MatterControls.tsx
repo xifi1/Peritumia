@@ -12,6 +12,7 @@ import {
   type ProcedureStep,
   type ProcedureView,
 } from "../shared/procedures";
+import { MatterAgents } from "./MatterAgents";
 import "./matter-controls.css";
 type Props = {
   matter: Matter;
@@ -19,6 +20,7 @@ type Props = {
   readOnly: boolean;
   refresh: () => Promise<void>;
   drafts: Draft[];
+  onAsk?: (text: string) => void;
   onDraft: (draft: Draft) => void;
   onVersion: (draftId: string, id: string) => void;
 };
@@ -835,6 +837,16 @@ export default function MatterControls(props: Props) {
         <ListChecks size={17} />
         Procédures
       </button>
+      {!props.readOnly && (
+        <MatterAgents
+          key={matter.id}
+          mid={matter.id}
+          refresh={props.refresh}
+          onAsk={props.onAsk}
+          onDraft={props.onDraft}
+          onProcedure={() => void load("procedures")}
+        />
+      )}
       {view?.policy.doubleApproval && <small>Double visa</small>}
       {open && (
         <Modal

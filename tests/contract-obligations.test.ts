@@ -24,6 +24,7 @@ test("Le suivi extrait les passages sans créer de rappel et préserve le contra
     contractTracking,
     contractObligations,
     contractPages,
+    chooseContractPassage,
     validateContractObligation,
     addContractAmendment,
     addContractPerformance,
@@ -145,6 +146,29 @@ test("Le suivi extrait les passages sans créer de rappel et préserve le contra
     assert.throws(() => validateContractObligation(other, cid, form));
     assert.deepEqual(contractObligations(), []);
     const first = validateContractObligation(mid, cid, form);
+    const choice = {
+      criterion: "duration",
+      documents: ["signed"],
+      expected: 0,
+      source: p.source,
+    };
+    assert.throws(
+      () =>
+        runWithAccess(reader, () => chooseContractPassage(mid, cid, choice)),
+      { status: 403 },
+    );
+    assert.throws(
+      () =>
+        chooseContractPassage(mid, cid, {
+          ...choice,
+          source: { ...p.source, quote: "Passage inventé" },
+        }),
+      { status: 409 },
+    );
+    assert.equal(chooseContractPassage(mid, cid, choice).revision, 1);
+    assert.throws(() => chooseContractPassage(mid, cid, choice), {
+      status: 409,
+    });
     assert.equal(first.remindOn, "2026-09-08");
     assert.equal(first.assigneeName, "Lou");
     assert.equal(validateContractObligation(mid, cid, form).revision, 1);
@@ -164,6 +188,10 @@ test("Le suivi extrait les passages sans créer de rappel et préserve le contra
       amendment,
     );
     assert.equal(amendmentId, aid);
+    assert.throws(
+      () => chooseContractPassage(mid, cid, { ...choice, expected: 1 }),
+      { status: 409 },
+    );
     assert.equal(
       (
         await addContractAmendment(
@@ -207,6 +235,15 @@ test("Le suivi extrait les passages sans créer de rappel et préserve le contra
       { status: 409 },
     );
     const second = validateContractObligation(mid, cid, replacement);
+    const changed = { ...choice, expected: 1, documents: ["signed", aid] };
+    assert.throws(() => chooseContractPassage(mid, cid, changed), {
+      status: 409,
+    });
+    chooseContractPassage(mid, cid, { ...changed, source: suggestion.source });
+    assert.deepEqual(
+      contractTracking(mid, cid).interpretations?.map((i) => i.revision),
+      [2, 1],
+    );
     assert.equal(second.supersedes, id);
     assert.equal(
       contractObligations(mid).find((o) => o.id === id)?.status,

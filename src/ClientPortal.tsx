@@ -9,12 +9,19 @@ import {
   type PortalAccess,
 } from "../shared/client-portal";
 import { when, titleOf, FeeLines } from "./PortalShared";
+import { ChooseQuestionnaire, ReviewQuestionnaire } from "./Questionnaires";
+import type { Questionnaire } from "../shared/questionnaires";
+import { RequestSignature, SignatureVerifier } from "./PortalSignature";
 
-type Props = { matter: Matter; readOnly: boolean; onChange: () => void };
+type Props = {
+  matter: Matter;
+  readOnly: boolean;
+  onChange: (draftCreated?: boolean) => void;
+};
 export function ClientPortal(props: Props) {
   const [open, setOpen] = useState(false);
   useResumeInput(props.matter.id, (key) => {
-    if (key === "client-portal" && !props.readOnly && !open) setOpen(true);
+    if ((key === "client-portal" || key.startsWith("questionnaire:")) && !props.readOnly && !open) setOpen(true);
   });
   return (
     <>
@@ -51,6 +58,7 @@ function PortalManager({
     days: "7",
     next: "",
     instruction: "",
+    questionnaire: undefined as Questionnaire | undefined,
     fees: false,
   };
   const [fields, setFields] = useState(initialFields);
@@ -122,6 +130,7 @@ function PortalManager({
         days: Number(data.get("days")),
         next: data.get("next"),
         instruction: data.get("instruction"),
+        questionnaire: fields.questionnaire,
         fees: data.has("fees") ? overview.fees.revision : null,
         documents: Object.entries(documents).map(([id, final]) => ({
           id,
@@ -272,6 +281,12 @@ function PortalManager({
             {overview?.history.length === 0 && (
               <p>Aucun accès créé pour ce dossier.</p>
             )}
+            {overview?.publishable && !readOnly && (
+              <p>Pour demander une signature, publiez une version définitive puis vérifiez son PDF dans cet espace.</p>
+            )}
+            {overview && (
+              <SignatureVerifier signatures={overview.history.flatMap((row) => row.signatures ?? [])} />
+            )}
             {overview?.history.map((row) => {
               const expired = Date.parse(row.expiresAt) <= Date.now();
               const p = row.publication;
@@ -307,6 +322,31 @@ function PortalManager({
                     ))}
                     {p.fees && <FeeLines fees={p.fees} />}
                   </details>
+                  {row.questionnaire && (
+                    <ReviewQuestionnaire
+                      item={row.questionnaire}
+                      path={path + "/" + row.id}
+                      matterId={matter.id}
+                      readOnly={readOnly || Boolean(matter.closedAt)}
+                      reload={() => {
+                        setNotice("Projet de courrier ajouté aux documents du dossier. Aucun message envoyé.");
+                        onChange(true);
+                        reload();
+                      }}
+                    />
+                  )}
+                  {p.documents.filter((d) => d.final).map((doc) => (
+                    <RequestSignature
+                      key={doc.id}
+                      doc={doc}
+                      active={overview.publishable && !readOnly && !row.revoked && !expired}
+                      disabled={busy || !overview.canExport}
+                      canTrack={overview.publishable && !readOnly}
+                      state={row.signatures?.find((s) => s.version === doc.id)}
+                      path={path + "/" + row.id}
+                      reload={() => { onChange(); reload(); }}
+                    />
+                  ))}
                   <details open>
                     <summary>Historique · {row.events.length}</summary>
                     <ol className="portal-log">
@@ -391,6 +431,11 @@ function PortalManager({
                     placeholder="Ex. Vous me demandez de solliciter un renvoi."
                   />
                 </label>
+                <ChooseQuestionnaire
+                  optional
+                  value={fields.questionnaire}
+                  change={(questionnaire) => setFields({ ...fields, questionnaire })}
+                />
                 <h3>Documents Word à transmettre</h3>
                 <p>
                   Vérifiez le contenu, les commentaires, les révisions et les

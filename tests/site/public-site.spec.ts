@@ -27,8 +27,8 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.9.1");
-  await expect(release).toContainText("enregistre vos brouillons");
+  await expect(release).toContainText("Préversion · v0.1.0-beta.10");
+  await expect(release).toContainText("Onze nouveaux parcours pour le cabinet");
   await expect(
     release.getByRole("link", { name: "Image Docker Hub" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
@@ -36,13 +36,13 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/beta9.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/beta10.md",
   );
   await expect(
     release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -238,7 +238,11 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
     }
     if (path === "/confidentialite") {
       const notice = page.getByRole("main");
-      await expect(notice.locator('time[datetime="2026-12-12"]')).toBeVisible();
+      await expect(notice.locator('time[datetime="2026-12-14"]')).toBeVisible();
+      await expect(notice).toContainText("BOFiP");
+      await expect(notice).toContainText("EUR-Lex");
+      await expect(notice).toContainText("IMAP");
+      await expect(notice).toContainText("Microsoft Graph");
       await expect(notice).toContainText("Judilibre");
       await expect(notice).toContainText("BODACC");
       await expect(notice).toContainText("INPI");

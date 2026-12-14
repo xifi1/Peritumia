@@ -1,12 +1,12 @@
-Peritumia · 0.1.0-beta.9.1
+Peritumia · 0.1.0-beta.10
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
 ----------------------------------------
-Lisez docs/beta9.md avant le premier démarrage. Gardez une copie restaurable
+Lisez docs/beta10.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis la bêta 8, fermez les documents, sauvegardez et vérifiez la restauration
+Depuis les bêtas 8, 9 et 9.1, fermez les documents, sauvegardez et vérifiez la restauration
 avec l’ancienne version avant de changer d’image ou de reconstruire les sources.
 Pour restaurer une archive sur une installation neuve, lancez la restauration
 avant le premier démarrage. Ne remplacez jamais une base existante.
@@ -17,13 +17,13 @@ Image Linux AMD64 et ARM64 sur https://hub.docker.com/r/xifi1/peritumia
 Pour le lanceur de ce dépôt, utilisez de préférence Compose 2.24.4 ou plus.
 Ouvrez un terminal à la racine du projet et exécutez les commandes une par une.
 
-    ./scripts/peritumia.sh init --docker-hub
+    ./scripts/peritumia.sh init
     ./scripts/peritumia.sh up
 
-Le lanceur conserve l’empreinte de l’image dans .env.docker et construit
-Euro-Office séparément. Pour compiler aussi Peritumia depuis les sources,
-omettez --docker-hub lors de l’initialisation. Pour le kit sans Git ou le
-changement de version, consultez docs/docker-hub.md.
+Ces commandes construisent la bêta 10 depuis les sources. Dans l’archive
+du tag, --docker-hub pointe vers la bêta 9.1. Pour installer l’image de
+la bêta 10, consultez le kit Compose et les empreintes de la release
+https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10
 
 Conservez le kit de secours hors ligne, séparément des archives. Son chemin
 est indiqué au premier démarrage. Pour un déverrouillage manuel, utilisez

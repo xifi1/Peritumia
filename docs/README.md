@@ -1,14 +1,16 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 9](beta9.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 10](beta10.md)
 
 ## Pour commencer
 
-Cette documentation décrit la **bêta 9**. Pour une installation antérieure, retrouvez les guides de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+Cette documentation décrit la **bêta 10**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
 1. Pour essayer la bêta 9.1 sur données fictives, [lancez l’image publiée sur Docker Hub](../README.md#lancer). Suivez le [guide local](installation.md) ou celui du [serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
 3. [Explorez les rubriques d’un dossier](beta5.md) avec des pièces fictives, puis [vérifiez les dates et les montants](analyse-dossier.md) dans les passages d’origine.
+
+**Bêta 10** · [Onze parcours, automatisations, messagerie et agenda](parcours-cabinet.md) · [Recherche contextuelle et sources officielles](recherche-contextuelle.md)
 
 ## Travailler sur un dossier
 
@@ -20,6 +22,7 @@ Cette documentation décrit la **bêta 9**. Pour une installation antérieure, r
 | Rédiger dans Word | [Modèles et papier à en-tête](modeles-word.md) · [Clausier et positions de négociation](clausier-guide.md) · [Révision et suivi du temps](atelier-beta3.md) |
 | Négocier un contrat | [Revue et contrôle avant signature](revue-beta3.md) · [Obligations, avenants et justificatifs](suivi-contrats.md) |
 | Échanger avec le client | [Espace client](espace-client.md) · [Pièces manquantes et relances](dossiers.md#suivre-les-pièces-attendues-et-informer-le-client) · [Revue avant transmission](revue-transmission.md) · [Remise et clôture](dossiers.md#remise-et-clôture) |
+| Préparer un dossier et ses honoraires | [Questionnaires et projets de courrier](questionnaires-prefacturation.md) · [Préfacturation, CSV et suivi des règlements](questionnaires-prefacturation.md#préparer-les-honoraires-dun-dossier) |
 
 ## Consulter les sources
 
@@ -30,7 +33,7 @@ Cette documentation décrit la **bêta 9**. Pour une installation antérieure, r
 ## Administrer une installation
 
 - [Dépôt Docker Hub](https://hub.docker.com/r/xifi1/peritumia) · [Image publiée, kit Compose et empreintes](docker-hub.md)
-- [Passage à la bêta 9](beta9.md) · [Contrôle des images Docker](security/images.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
+- [Passage à la bêta 10](beta10.md) · [Contrôle des images Docker](security/images.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
 - [Contrôles du cabinet](security/cabinet.md) · [Vérification des pièces](security/pieces.md) · [Sauvegardes et isolation](security/exploitation.md)
 
 - [Installation locale](installation.md) · [Serveur HTTPS et invitations](serveur-cabinet.md) · [Migration d’un cabinet](serveur-cabinet.md#migrer-un-cabinet-depuis-la-bêta-5)
