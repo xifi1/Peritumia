@@ -1,6 +1,6 @@
 # Installation avec Docker Compose
 
-Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un premier essai sur données fictives, utilisez [l’image de la bêta 9.1 sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia). Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
+Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un premier essai sur données fictives, utilisez [l’image de la bêta 10.2 sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia). Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
 
 **Choisissez le parcours correspondant à votre version.**
 
@@ -8,7 +8,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un 
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
 - **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).
 - **Bêta 8.** Retrouvez le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.8/docs/installation.md).
-- **Bêta 9 et 9.1.** Pour une installation existante, consultez la [procédure de mise à jour](beta9.md#avant-de-changer-de-version). Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêtas 9 à 10.2.** Pour une installation existante, consultez la [procédure de mise à jour](beta10.md#avant-de-changer-de-version). Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
@@ -21,9 +21,9 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
-## Passage à la bêta 9
+## Passage à la bêta 10
 
-Lisez la [procédure de mise à jour](beta9.md) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
+Lisez la [procédure de mise à jour](beta10.md) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
 
 ## Première installation
 
@@ -35,7 +35,7 @@ Depuis la racine du [dépôt sur la branche `main`](../README.md#lancer), prépa
 
 Le lanceur enregistre la référence de l’image avec son empreinte SHA-256 dans `.env.docker` et génère un secret partagé avec Euro-Office. Ce fichier privé a les permissions `0600`. Le lanceur applique ensuite automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Pour changer de version sur une installation existante, suivez la [mise à jour](#mettre-à-jour).
 
-Si vous avez téléchargé le kit Compose `0.1.0-beta.9.1-sources`, utilisez la [commande avec `PERITUMIA_APP_IMAGE`](docker-hub.md) à la place de `init --docker-hub`. Pour compiler Peritumia depuis les sources, utilisez `./scripts/peritumia.sh init` sans option. C’est le seul mode de l’archive source GitHub d’origine de la bêta 9.1.
+Le kit Compose de la bêta 10.2 accepte également `init --docker-hub`. Pour compiler Peritumia depuis les sources, utilisez `./scripts/peritumia.sh init` sans option. Dans l’archive source du tag, suivez le [guide de cette version](beta10.md#première-installation).
 
 Choisissez ensuite **une seule** des commandes suivantes.
 

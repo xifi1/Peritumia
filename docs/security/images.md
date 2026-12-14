@@ -1,18 +1,18 @@
 # Vérifier les images Docker
 
-Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia), suivez le [guide de la bêta 9.1](../docker-hub.md). Les commandes de construction ci-dessous s’adressent aux personnes qui préparent ou contrôlent les images. Les archives déjà publiées conservent leur procédure d’origine.
+Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia), suivez le [guide de la bêta 10.2](../docker-hub.md). Les commandes de construction ci-dessous s’adressent aux personnes qui préparent ou contrôlent les images. Les archives déjà publiées conservent leur procédure d’origine.
 
 ## Préparer une image Docker Hub en local
 
 Le [kit Compose](../docker-hub.md) permet d’essayer l’image de l’application. Les images auxiliaires gardent leur propre cycle de construction. Les commandes suivantes nécessitent le dépôt avec le tag de version, Buildx avec le [stockage multiarchitecture](https://docs.docker.com/build/building/multi-platform/), une machine capable d’exécuter les deux architectures, Node.js et les [outils d’analyse du projet](../../scripts/install-image-tools.sh) dans le `PATH`. Utilisez un contexte Docker de test. Chaque construction remplace son tag local dans ce contexte.
 
-Exemple pour la bêta 9.1, depuis la racine du dépôt. Vérifiez le tag et l’empreinte de l’archive à partir de la [version publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1). La construction utilise uniquement cette archive. Le lanceur modifié est distribué séparément, dans le kit Compose.
+Exemple pour la bêta 10.2, depuis la racine du dépôt. Vérifiez le tag et l’empreinte de l’archive à partir de la [version publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2). La construction utilise uniquement cette archive. Le kit Compose contient le lanceur et la nouvelle empreinte de l’image.
 
 ```sh
 set -eu
-src=releases/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz
-sha=58a0e2eba0974b9cbdc0b4be17682aadbc6a0b44f48bad2801b7bfbc00e41603
-out=releases/dockerhub-0.1.0-beta.9.1
+src=releases/v0.1.0-beta.10.2/peritumia-0.1.0-beta.10.2-source.tar.gz
+sha=a236fb18d6539442d3d06d3cbb78e5e3b66311f3eb27056f14aad1fd130f0fe2
+out=releases/dockerhub-0.1.0-beta.10.2
 mkdir -p "$out"
 grype db update
 for arch in arm64 amd64; do
@@ -20,9 +20,9 @@ for arch in arm64 amd64; do
   SYFT_PLATFORM="linux/$arch" node scripts/audit-dockerhub.mjs "$arch" "$out/$arch"
 done
 sh scripts/build-dockerhub.sh "$src" "$sha" multi
-tag=xifi1/peritumia:0.1.0-beta.9.1
-docker image save -o "$out/peritumia-0.1.0-beta.9.1-linux.tar" "$tag"
-gzip -n -2 "$out/peritumia-0.1.0-beta.9.1-linux.tar"
+tag=xifi1/peritumia:0.1.0-beta.10.2
+docker image save -o "$out/peritumia-0.1.0-beta.10.2-linux.tar" "$tag"
+gzip -n -2 "$out/peritumia-0.1.0-beta.10.2-linux.tar"
 PERITUMIA_APP_IMAGE="$(docker image inspect --format '{{.Id}}' "$tag")" npm run test:docker
 ```
 

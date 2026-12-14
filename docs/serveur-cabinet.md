@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-La [bêta 9.1](beta9.md), disponible sur [Docker Hub](https://hub.docker.com/r/xifi1/peritumia), est destinée aux essais sur données fictives. Pour une [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Sauvegardez et testez la restauration avant tout changement.
+La [bêta 10.2](beta10.md), disponible sur [Docker Hub](https://hub.docker.com/r/xifi1/peritumia), est destinée aux essais sur données fictives. Pour une [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Sauvegardez et testez la restauration avant tout changement.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
@@ -26,7 +26,7 @@ Pour un **nouveau serveur**, placez-vous à la racine du [dépôt sur la branche
 ./scripts/peritumia-server.sh init --docker-hub
 ```
 
-Le lanceur enregistre l’empreinte de l’image dans `.env.server` et applique automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Avec le kit Compose `0.1.0-beta.9.1-sources`, utilisez plutôt [la commande avec `PERITUMIA_APP_IMAGE`](docker-hub.md) et le lanceur serveur. Pour compiler l’application depuis les sources, utilisez `./scripts/peritumia-server.sh init` sans option. C’est le seul mode de l’archive source GitHub d’origine de la bêta 9.1.
+Le lanceur enregistre l’empreinte de l’image dans `.env.server` et applique automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Le kit Compose de la bêta 10.2 utilise la même commande. Pour compiler Peritumia depuis les sources du tag, lancez `./scripts/peritumia-server.sh init` sans option.
 
 La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 

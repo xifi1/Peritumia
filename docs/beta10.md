@@ -14,6 +14,8 @@ La **révision 10.2** conserve le texte natif des courtes pages PDF sans illustr
 
 ## Première installation
 
+Depuis la [branche principale](../README.md#lancer) ou le [kit Compose](docker-hub.md#installation-sans-git), lancez `./scripts/peritumia.sh init --docker-hub` puis `./scripts/peritumia.sh up` pour installer l’image **0.1.0-beta.10.2**.
+
 Dans l’archive source du tag, utilisez `./scripts/peritumia.sh init` puis `./scripts/peritumia.sh up` pour construire la bêta 10. Dans cette archive, `init --docker-hub` pointe sur la version antérieure, la bêta 9.1. Pour installer l’image de la bêta 10, utilisez le kit Compose et l’empreinte indiqués sur la [page de la version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2).
 
 ## Avant de changer de version
