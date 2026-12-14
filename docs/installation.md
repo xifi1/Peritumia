@@ -1,6 +1,6 @@
 # Installation avec Docker Compose
 
-Cette installation Docker exécute Peritumia et Euro-Office sur votre machine. Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
+Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un premier essai sur données fictives, utilisez [l’image de la bêta 9.1 sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia). Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
 
 **Choisissez le parcours correspondant à votre version.**
 
@@ -8,39 +8,43 @@ Cette installation Docker exécute Peritumia et Euro-Office sur votre machine. L
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
 - **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).
 - **Bêta 8.** Retrouvez le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.8/docs/installation.md).
-- **Bêta 9.** Les commandes de cette page utilisent les nouvelles sources. Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêta 9 et 9.1.** Pour une installation existante, consultez la [procédure de mise à jour](beta9.md#avant-de-changer-de-version). Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
 ## Prérequis
 
-- Docker Engine ou Docker Desktop, avec Docker Compose v2 ou supérieur. Le script accepte aussi la commande autonome `docker-compose`.
+- Docker Engine ou Docker Desktop avec Docker Compose v2 ou supérieur. Pour l’image Docker Hub, nous recommandons **Compose 2.24.4 ou plus récent**. Le script accepte aussi la commande autonome `docker-compose`.
 - macOS, Linux, ou Windows avec Docker Desktop et un terminal **WSL2**. Les scripts s’exécutent dans un shell POSIX, pas directement dans PowerShell.
 - Prévoir **6 Go de RAM pour Docker** et **15 Go d’espace libre**, davantage pour les documents et sauvegardes. Euro-Office seul demande au moins 4 Go de RAM ; sa première initialisation peut prendre plusieurs minutes.
-- Accès aux sources du dépôt, à GitHub pour SQLCipher, aux dépôts Debian et Ubuntu, à Docker Hub, GHCR et npm pendant la construction. Compose construit localement Peritumia et Euro-Office. Node.js est fourni par l’image finale de Peritumia. npm reste dans l’étape de compilation. Consultez le [guide des images](security/images.md) pour appliquer les correctifs sans réutiliser le cache.
+- Accès à Docker Hub pour l’image de Peritumia, à GHCR et aux dépôts Ubuntu pour la construction locale d’Euro-Office. Pour compiler aussi Peritumia depuis les sources, prévoyez l’accès à GitHub pour SQLCipher, aux dépôts Debian et à npm. Node.js est fourni par l’image finale. Consultez le [guide des images](security/images.md) pour appliquer les correctifs.
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
 ## Passage à la bêta 9
 
-Lisez la [procédure de mise à jour](beta9.md) avant de démarrer ces sources sur une installation existante. Prévoyez le temps de reconstruire les images de Peritumia et d’Euro-Office. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
+Lisez la [procédure de mise à jour](beta9.md) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
 
 ## Première installation
 
-Depuis la racine des [sources de développement](../README.md#lancer), préparez une **installation neuve**.
+Depuis la racine du [dépôt sur la branche `main`](../README.md#lancer), préparez une **installation neuve** avec l’image publiée.
 
 ```sh
-./scripts/peritumia.sh init
+./scripts/peritumia.sh init --docker-hub
 ```
 
-Cette commande crée `.env.docker` avec des permissions `0600` et un secret aléatoire partagé avec Euro-Office. Un second `init` conserve le fichier. Choisissez ensuite **une seule** des commandes suivantes.
+Le lanceur enregistre la référence de l’image avec son empreinte SHA-256 dans `.env.docker` et génère un secret partagé avec Euro-Office. Ce fichier privé a les permissions `0600`. Le lanceur applique ensuite automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Pour changer de version sur une installation existante, suivez la [mise à jour](#mettre-à-jour).
+
+Si vous avez téléchargé le kit Compose `0.1.0-beta.9.1-sources`, utilisez la [commande avec `PERITUMIA_APP_IMAGE`](docker-hub.md) à la place de `init --docker-hub`. Pour compiler Peritumia depuis les sources, utilisez `./scripts/peritumia.sh init` sans option. C’est le seul mode de l’archive source GitHub d’origine de la bêta 9.1.
+
+Choisissez ensuite **une seule** des commandes suivantes.
 
 | Démarrage | Commande initiale | À prévoir |
 | --- | --- | --- |
 | Automatique | `./scripts/peritumia.sh up` | La clé de démarrage réside par défaut dans le volume `unlock`, distinct des données. Protégez les deux volumes. |
 | Manuel | `./scripts/peritumia.sh up --manual` | Choisissez dans le terminal une phrase secrète longue et unique de 20 à 1 024 octets. L’exploitant devra la fournir à chaque démarrage. |
 
-Le lanceur construit l’image, initialise la base SQLCipher, démarre les services et attend leurs contrôles de santé. **Relevez le chemin du kit de secours affiché dans le terminal.** Par défaut, le fichier est créé dans `~/.config/peritumia/recovery/` ou sous `XDG_CONFIG_HOME` si cette variable est définie. Pour choisir un autre emplacement, donnez à `PERITUMIA_RECOVERY_FILE` le chemin absolu d’un fichier neuf avant le premier `up`.
+Le lanceur construit Euro-Office, initialise la base SQLCipher, démarre les services et attend leurs contrôles de santé. **Relevez le chemin du kit de secours affiché dans le terminal.** Par défaut, le fichier est créé dans `~/.config/peritumia/recovery/` ou sous `XDG_CONFIG_HOME` si cette variable est définie. Pour choisir un autre emplacement, donnez à `PERITUMIA_RECOVERY_FILE` le chemin absolu d’un fichier neuf avant le premier `up`.
 
 Placez le kit dans un coffre hors ligne distinct des sauvegardes. Contrôlez sa copie avec [la procédure de vérification](#vérifier-le-kit-et-récupérer-un-accès), puis retirez la copie de travail de l’hôte. Ne transmettez jamais ce fichier ou la phrase au navigateur. Après connexion, un administrateur peut lire l’empreinte publique et le mode de déverrouillage dans **Paramètres → Sécurité**.
 
@@ -71,17 +75,17 @@ Saisissez le code lors de la création du premier compte. Les dossiers rejoignen
 
 Le fichier `.env.docker.example` décrit les paramètres du projet. Gardez privés `.env.docker`, les sauvegardes et les sorties de `docker compose config` ou `docker inspect`, susceptibles de contenir des secrets.
 
-Pour choisir d’autres ports, utilisez cette variante de `init` lors de la création.
+Pour choisir d’autres ports avec le lanceur de `main`, utilisez cette variante de `init` lors de la création.
 
 ```sh
-PERITUMIA_APP_PORT=9090 PERITUMIA_OFFICE_PORT=9091 ./scripts/peritumia.sh init
+PERITUMIA_APP_PORT=9090 PERITUMIA_OFFICE_PORT=9091 ./scripts/peritumia.sh init --docker-hub
 ```
 
 Pour une installation distincte, utilisez un autre fichier, un autre nom de projet et des ports libres.
 
 ```sh
 PERITUMIA_ENV_FILE=.env.autre PERITUMIA_PROJECT=peritumia-autre \
-  PERITUMIA_APP_PORT=9090 PERITUMIA_OFFICE_PORT=9091 ./scripts/peritumia.sh init
+  PERITUMIA_APP_PORT=9090 PERITUMIA_OFFICE_PORT=9091 ./scripts/peritumia.sh init --docker-hub
 PERITUMIA_ENV_FILE=.env.autre ./scripts/peritumia.sh up
 ```
 
@@ -179,12 +183,12 @@ Copiez l’archive hors de l’hôte. Consignez sa date, sa provenance, la versi
 
 Pour une archive **`data.ptbackup`**, utilisez une version compatible des sources, le dossier contenant l’archive et le fichier de secours correspondant. Pour `data.tar.gz`, suivez la [procédure bêta 5](#migrer-depuis-la-bêta-5). Travaillez sur un hôte de confiance, avec un projet et des ports inutilisés. Évitez tout envoi aux services externes pendant un exercice.
 
-**Exécutez `restore` avant le premier `up`**. La destination doit être vide. Cet exemple utilise un terminal dédié et choisit le déverrouillage manuel.
+**Exécutez `restore` avant le premier `up`**. La destination doit être vide. Ouvrez un terminal dédié. Cet exemple utilise le lanceur de `main`, l’image publiée et le déverrouillage manuel. Si votre sauvegarde exige une autre version, utilisez le lanceur et [le mode d’installation](#première-installation) correspondants.
 
 ```sh
 export PERITUMIA_ENV_FILE=/chemin/prive/restauration.env
 PERITUMIA_PROJECT=peritumia-restauration PERITUMIA_APP_PORT=9190 \
-  PERITUMIA_OFFICE_PORT=9191 ./scripts/peritumia.sh init
+  PERITUMIA_OFFICE_PORT=9191 ./scripts/peritumia.sh init --docker-hub
 ./scripts/peritumia.sh check-backup /chemin/prive/sauvegarde /support/kit.recovery.key
 ```
 
@@ -216,7 +220,7 @@ Le [guide de chiffrement](security/chiffrement.md) détaille aussi les opératio
 
 ## Mettre à jour
 
-Pour une installation déjà chiffrée issue d’un clonage Git, lisez les notes de version et fermez les documents. Conservez votre configuration privée et une sauvegarde vérifiée avant de modifier les sources.
+Pour une installation déjà chiffrée, lisez les notes de version, enregistrez et fermez les documents, puis suspendez les saisies. Conservez votre configuration privée et préparez une sauvegarde vérifiée avec le lanceur actuel.
 
 ```sh
 ./scripts/peritumia.sh backup /chemin/prive/avant-mise-a-jour
@@ -224,15 +228,24 @@ Pour une installation déjà chiffrée issue d’un clonage Git, lisez les notes
 ./scripts/peritumia.sh check-backup /chemin/prive/avant-mise-a-jour /support/kit.recovery.key
 ```
 
-Après un essai de restauration, retirez le kit puis mettez les sources à jour. Pour reconstruire les images sans cache avec la configuration par défaut, utilisez les commandes suivantes.
+Après un essai de restauration réussi, retirez le kit. Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes et ses secrets. Ne relancez pas `init`.**
+
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.docker` avec cette référence complète. Le changement de version reste manuel. Passez directement au redémarrage sans reconstruire `app`.
+- **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les images sans cache.
 
 ```sh
-git pull --ff-only
+# Uniquement pour la construction depuis les sources
 docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache app editor
-./scripts/peritumia.sh up
 ```
 
-Vérifiez `status`, la connexion, l’ouverture d’un document et son export. Les volumes, le nom du projet et `.env.docker` sont conservés. Pour revenir à une version antérieure, utilisez ses sources et restaurez la sauvegarde correspondante dans **un nouveau projet Docker**. Ne lancez pas l’ancienne version sur une base migrée.
+Dans les deux cas, redémarrez puis contrôlez les services.
+
+```sh
+./scripts/peritumia.sh up
+./scripts/peritumia.sh status
+```
+
+Vérifiez la connexion, l’ouverture d’un document et son export. Les volumes, le nom du projet et `.env.docker` sont conservés. Pour revenir à une version antérieure, utilisez ses sources et restaurez la sauvegarde correspondante dans **un nouveau projet Docker**. Ne lancez pas l’ancienne version sur une base migrée.
 
 N’utilisez pas `docker compose down -v` pour une mise à jour. L’option `-v` supprime définitivement les volumes. `stop` conserve les données.
 
@@ -251,7 +264,7 @@ Références : [ordre de démarrage Compose](https://docs.docker.com/compose/how
 
 ## Reproduire la validation d’installation
 
-Pour les contributeurs, suivez le [guide de développement](developpement.md) pour les prérequis Node.js et natifs. Installez les dépendances avec `npm ci --ignore-scripts`. Sur macOS, installez Chrome. Ailleurs, installez Chromium avec `npx playwright install chromium` ou définissez `PLAYWRIGHT_CHROME`. Lancez ensuite `npm run test:docker`.
+Pour les contributeurs, suivez le [guide de développement](developpement.md) pour les prérequis Node.js et natifs. Installez les dépendances avec `npm ci --ignore-scripts`. Sur macOS, installez Chrome. Ailleurs, installez Chromium avec `npx playwright install chromium` ou définissez `PLAYWRIGHT_CHROME`. Lancez `npm run test:docker -- --docker-hub` pour tester l’image publiée ou `npm run test:docker` pour construire et tester la révision du dépôt.
 
 Ce test utilise les ports 18090 à 18093 et deux projets Docker avec des volumes neufs. Il crée un compte fictif et une clé IA de test sans appel au fournisseur, ouvre un document dans Euro-Office et exporte en Word et PDF. Il contrôle la sauvegarde, le redémarrage, la validité du kit avant et après rotation de la clé de la base, la vérification de l’archive et sa restauration dans le second projet. Il vérifie aussi le refus d’écraser une destination non vide et l’absence d’Analytics dans l’application locale. Il n’importe aucune donnée de `.data/`.
 

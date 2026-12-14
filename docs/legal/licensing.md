@@ -26,7 +26,7 @@ Pour chaque diffusion :
 4. Exclure toute configuration privée, secret, base de données, sauvegarde et document de cabinet. Relire et analyser les archives avant leur mise en ligne.
 5. Conserver les sources et leur accès pendant la durée requise par le mode de diffusion retenu.
 
-Les notices générées au build regroupent la licence du projet et celles des paquets installés. Elles ne constituent pas, à elles seules, une archive de sources correspondantes. Les obligations relatives aux composants natifs, à Euro-Office et aux images système restent à compléter avant distribution officielle d’images précompilées, comme décrit dans [la revue de publication](open-source-review.md).
+Les notices générées au build regroupent la licence du projet et celles des paquets installés. Elles ne constituent pas, à elles seules, une archive de sources correspondantes. La [revue de l’image Docker bêta 9.1](docker-hub-beta9.1.md) documente les fichiers et les sources complémentaires associés aux deux manifestes examinés. La [revue du dépôt source](open-source-review.md) est historique. Une redistribution des images auxiliaires d’Euro-Office, de Caddy ou de ClamAV demande une analyse distincte de leurs propres composants.
 
 ## Vérifications du dépôt
 

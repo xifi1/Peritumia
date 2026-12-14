@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1"><img src="https://img.shields.io/badge/v0.1.0--beta.9.1-645544" alt="Version 0.1.0 bêta 9.1"></a>
+  <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
 </p>
@@ -62,41 +63,36 @@ Depuis l’accueil, retrouvez vos [brouillons privés](docs/dossiers.md#reprendr
 > [!IMPORTANT]
 > La [bêta 9](docs/beta9.md) est destinée aux essais sur données fictives. Avant de mettre à jour une installation existante, [sauvegardez vos données et testez la restauration](docs/beta9.md#avant-de-changer-de-version). **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
-Installez **Docker avec Docker Compose v2 ou supérieur** sur macOS, Linux ou Windows avec WSL2. Prévoyez 6 Go de mémoire pour Docker et 15 Go d’espace libre.
+L’image [**xifi1/peritumia:0.1.0-beta.9.1**](https://hub.docker.com/r/xifi1/peritumia) est disponible pour **Linux AMD64 et ARM64**. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-**[Télécharger la bêta 9.1](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz)** · [Empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz.sha256) · [Notes de version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1)
-
-Comparez le résultat de `shasum -a 256 peritumia-0.1.0-beta.9.1-source.tar.gz` avec l’empreinte publiée avant d’extraire l’archive. Ouvrez un terminal dans le dossier contenant `LISEZ-MOI.txt`. L’archive exclut les 9,51 Go du corpus LEGI facultatif.
-
-<details>
-<summary>Obtenir la dernière révision de <code>main</code> avec Git</summary>
-
-Pour suivre le développement, vous pouvez remplacer le téléchargement de l’archive par un clonage léger. Si vous avez déjà une installation, lisez le [guide de migration](docs/security/chiffrement.md) avant de lancer les nouvelles sources.
+Pour une **installation neuve**, récupérez le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur récupère l’image par son empreinte SHA-256, prépare les volumes et les secrets, puis construit Euro-Office.
 
 ```sh
 git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
 cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
-```
-
-</details>
-
-Pour une **installation neuve**, démarrez Peritumia et son éditeur Word intégré.
-
-```sh
-./scripts/peritumia.sh init
+./scripts/peritumia.sh init --docker-hub
 ./scripts/peritumia.sh up
 ```
+
+**Sans Git**, [récupérez le kit Compose sur Docker Hub](docs/docker-hub.md#installation-sans-git). Ce kit utilise la même image avec une commande d’initialisation différente. La bêta n’a pas de tag `latest`.
 
 **Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, choisissez `./scripts/peritumia.sh up --manual` dès le premier lancement.
 
 Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votre compte. Le [parcours de prise en main](docs/premiers-pas.md) permet de créer un premier document sans clé IA ni connexion Openlegi.
 
-[Installation et dépannage](docs/installation.md) · [Serveur de cabinet avec HTTPS](docs/serveur-cabinet.md) · [Développement avec Node.js](docs/developpement.md)
+[Image, sources et empreintes](docs/docker-hub.md) · [Installation et dépannage](docs/installation.md) · [Serveur de cabinet avec HTTPS](docs/serveur-cabinet.md) · [Développement avec Node.js](docs/developpement.md)
+
+<details>
+<summary>Construire Peritumia depuis les sources</summary>
+
+Dans un nouveau dossier du dépôt, lancez `./scripts/peritumia.sh init` sans option puis `./scripts/peritumia.sh up` pour construire le code de votre révision. Vous pouvez aussi télécharger [l’archive source légère de la bêta 9.1](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz), vérifier [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz.sha256) avec `shasum -a 256 peritumia-0.1.0-beta.9.1-source.tar.gz`, puis suivre son fichier `LISEZ-MOI.txt`. Cette archive précède l’option `--docker-hub`.
+
+</details>
 
 ## Sécurité du cabinet
 
-La [bêta 8](docs/beta8.md) a mis à jour les images Docker de Peritumia, Euro-Office, ClamAV et Caddy. Un [contrôle quotidien](docs/security/images.md) signale les vulnérabilités détectées. Pour appliquer les correctifs, reconstruisez les images sur votre installation.
+La [bêta 8](docs/beta8.md) a mis à jour les images Docker de Peritumia, Euro-Office, ClamAV et Caddy. Un [contrôle quotidien](docs/security/images.md) signale les vulnérabilités détectées. Pour appliquer un correctif, [mettez à jour l’empreinte de l’image publiée ou reconstruisez les services concernés](docs/security/images.md).
 
 La [bêta 7](docs/beta7.md) a introduit les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
 

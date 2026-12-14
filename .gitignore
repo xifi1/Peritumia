@@ -21,6 +21,7 @@ keyring-*.json
 .data/
 .codex/config.toml
 test-results/
+/releases/dockerhub-*/
 playwright-report/
 *.log
 *.traineddata

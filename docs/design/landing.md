@@ -18,7 +18,8 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.
 - Le bouton « Explorer Peritumia » et le lien « Démo » du menu ouvrent le cabinet fictif. L’aperçu du dossier Atelier des Brumes ouvre directement `/demo#brumes/assistant/1`. Les onglets de la vitrine et le catalogue proposent aussi des liens vers des cas précis. Le lien « Installer Peritumia » mène au choix ordinateur ou serveur, qui affiche les prérequis et commandes du parcours choisi. L’accès à `/app` reste disponible pour une installation existante.
-- La section d’installation donne accès au dépôt GitHub public, au guide local et au guide serveur. Elle indique la licence AGPL-3.0-only du code original.
+- La section d’installation donne accès à l’image [Docker Hub](https://hub.docker.com/r/xifi1/peritumia), aux sources GitHub et aux guides de migration, d’installation locale et du serveur. Elle indique la licence AGPL-3.0-only du code original.
+- Les commandes pour une installation neuve partent du [clonage léger de la branche principale](../../README.md#lancer). Les deux profils utilisent `init --docker-hub`. Le parcours serveur précise comment placer le kit de secours sur un support distinct et choisir le déverrouillage manuel.
 - Les connexions individuelles et celles du cabinet sont distinguées. Le stockage local ne masque pas les transmissions aux fournisseurs IA et à Openlegi. Le stade pilote local, les coûts externes et la nécessité de relecture sont précisés.
 
 ## Footer et pages légales

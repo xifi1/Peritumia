@@ -1,6 +1,34 @@
 # Vérifier les images Docker
 
-Ce guide concerne les sources qui contiennent le dossier `deploy/images/`. Les archives déjà publiées conservent leurs images et leur procédure d’origine.
+Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia), suivez le [guide de la bêta 9.1](../docker-hub.md). Les commandes de construction ci-dessous s’adressent aux personnes qui préparent ou contrôlent les images. Les archives déjà publiées conservent leur procédure d’origine.
+
+## Préparer une image Docker Hub en local
+
+Le [kit Compose](../docker-hub.md) permet d’essayer l’image de l’application. Les images auxiliaires gardent leur propre cycle de construction. Les commandes suivantes nécessitent le dépôt avec le tag de version, Buildx avec le [stockage multiarchitecture](https://docs.docker.com/build/building/multi-platform/), une machine capable d’exécuter les deux architectures, Node.js et les [outils d’analyse du projet](../../scripts/install-image-tools.sh) dans le `PATH`. Utilisez un contexte Docker de test. Chaque construction remplace son tag local dans ce contexte.
+
+Exemple pour la bêta 9.1, depuis la racine du dépôt. Vérifiez le tag et l’empreinte de l’archive à partir de la [version publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1). La construction utilise uniquement cette archive. Le lanceur modifié est distribué séparément, dans le kit Compose.
+
+```sh
+set -eu
+src=releases/v0.1.0-beta.9.1/peritumia-0.1.0-beta.9.1-source.tar.gz
+sha=58a0e2eba0974b9cbdc0b4be17682aadbc6a0b44f48bad2801b7bfbc00e41603
+out=releases/dockerhub-0.1.0-beta.9.1
+mkdir -p "$out"
+grype db update
+for arch in arm64 amd64; do
+  sh scripts/build-dockerhub.sh "$src" "$sha" "$arch"
+  SYFT_PLATFORM="linux/$arch" node scripts/audit-dockerhub.mjs "$arch" "$out/$arch"
+done
+sh scripts/build-dockerhub.sh "$src" "$sha" multi
+tag=xifi1/peritumia:0.1.0-beta.9.1
+docker image save -o "$out/peritumia-0.1.0-beta.9.1-linux.tar" "$tag"
+gzip -n -2 "$out/peritumia-0.1.0-beta.9.1-linux.tar"
+PERITUMIA_APP_IMAGE="$(docker image inspect --format '{{.Id}}' "$tag")" npm run test:docker
+```
+
+Les dossiers d’analyse doivent être neufs. Le contrôle réutilise le seuil de vulnérabilités corrigibles de la CI pour l’application seule. L’export local désactive les attestations Buildx et ne déclenche aucun envoi. Les attestations GitHub de l’archive source ne couvrent pas ces nouveaux binaires.
+
+Avant diffusion, vérifiez que les digests des deux manifestes du dernier build correspondent aux images analysées et que les deux rapports portent sur la même base Grype. En cas de divergence, refaites les contrôles sur les variantes finales. Conservez les sources et notices décrites dans le [guide de distribution](../legal/licensing.md), les inventaires SPDX, le kit d’installation, les empreintes et le résultat des essais. Gardez les rapports Grype bruts en interne car ils peuvent contenir des chemins locaux.
 
 ## Ce qui est contrôlé
 
@@ -31,9 +59,13 @@ Cette règle s’applique à la chaîne de livraison du dépôt. Les permissions
 
 1. Examiner les propositions [Dependabot](../../.github/dependabot.yml) sur les quatre Dockerfile. Les vérifications ont lieu les jours ouvrés et les sauts de version majeure restent à examiner séparément. Relire les modifications de version, d’empreinte et de compatibilité des deux architectures. Suivre la [procédure de mise à jour des notices](../legal/licensing.md) pour l’éditeur et le proxy.
 2. Si une alerte concerne un paquet système, reconstruire sans cache. Si elle persiste, vérifier le dépôt de la distribution ou la dépendance compilée concernée. Exécuter les essais après toute correction.
-3. Enregistrer les inventaires, vérifier les écarts et conserver le rapport avec les preuves de publication. Une image corrigée doit ensuite être reconstruite sur l’installation du cabinet. Ni Dependabot ni le contrôle quotidien ne remplacent les conteneurs en service.
+3. Enregistrer les inventaires, vérifier les écarts et conserver le rapport avec les preuves de publication. Ni Dependabot ni le contrôle quotidien ne remplacent les conteneurs en service.
 
-Pour un cabinet existant, sauvegarder et éprouver la restauration avant la mise à jour. Depuis le répertoire des nouvelles sources, après arrêt selon le guide d’installation, reconstruire sans cache. Conserver le même projet Compose et les mêmes fichiers de configuration. Pour un serveur, inclure les éventuels profils de secrets et de collecte des journaux utilisés sur le site.
+Sauvegarder et éprouver la restauration avant la mise à jour. Conserver le même projet Compose et les mêmes fichiers de configuration. Pour un serveur, inclure les éventuels profils de secrets et de collecte des journaux utilisés sur le site.
+
+**Image Docker Hub.** Après arrêt, [vérifier et changer l’empreinte](../docker-hub.md#configuration-et-mises-à-jour) de l’application dans le fichier privé. Pour reconstruire aussi les services auxiliaires sans cache, utiliser les commandes ci-dessous en retirant `app` de la liste des services à construire. Suivre la procédure [locale](../installation.md#mettre-à-jour) ou [serveur](../serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes).
+
+**Construction depuis les sources.** Depuis le répertoire des nouvelles sources, après arrêt selon le guide d’installation, reconstruire sans cache.
 
 ```sh
 # Profil local

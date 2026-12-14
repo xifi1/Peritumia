@@ -443,14 +443,21 @@ export default function Landing() {
               <div className="lp-release-links">
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
+                  href="https://hub.docker.com/r/xifi1/peritumia"
                 >
-                  Archive et empreinte SHA-256
+                  Image Docker Hub
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/${releaseTag}/docs/beta9.md`}
+                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
+                >
+                  Sources et empreinte SHA-256
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a
+                  className="lp-text-link"
+                  href={`${repositoryUrl}/blob/main/docs/beta9.md`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />
@@ -488,25 +495,35 @@ export default function Landing() {
           {installation && (
             <div className="lp-install-options">
               <p>
-                Prévoyez Docker avec Docker Compose, au moins 6 Go de RAM et 15
-                Go d’espace libre pour Peritumia et Euro-Office.
+                Pour une installation neuve, préparez Git et Docker avec Compose
+                (2.24.4 ou plus récent recommandé). Suivez les étapes du{" "}
+                <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+                  clonage léger
+                </a>{" "}
+                de la branche <code>main</code> sur GitHub. Lancez les commandes
+                à la racine du dépôt pour utiliser l’image publiée sur Docker
+                Hub.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
                   <h3 id="local-install-title">Découvrir à votre rythme.</h3>
                   <p>
-                    Décompressez l’archive source légère, puis lancez ces
-                    commandes dans le dossier obtenu. L’accès reste limité à
-                    votre machine. Sur Windows, utilisez WSL2.
+                    Prévoyez au moins 6 Go de RAM et 15 Go d’espace libre pour
+                    Docker. L’accès reste limité à votre machine. Sur Windows,
+                    utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>{`./scripts/peritumia.sh init
+                    <code>{`./scripts/peritumia.sh init --docker-hub
 ./scripts/peritumia.sh up`}</code>
                   </pre>
                   <p className="lp-install-address">
-                    Ouvrez <code>http://127.0.0.1:8090/app</code>.
+                    Conservez le kit de secours hors ligne, séparément des
+                    sauvegardes. Ouvrez <code>http://127.0.0.1:8090/app</code>.
                   </p>
-                  <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+                  <a
+                    className="lp-text-link"
+                    href={`${repositoryUrl}/blob/main/docs/installation.md`}
+                  >
                     Guide d’installation locale
                     <ArrowUpRight size={17} aria-hidden="true" />
                   </a>
@@ -515,23 +532,29 @@ export default function Landing() {
                 <article aria-labelledby="server-install-title">
                   <h3 id="server-install-title">Réunir votre équipe.</h3>
                   <p>
-                    Préparez un serveur Linux, deux sous-domaines et votre
-                    service SMTP. Initialisez la configuration avec la commande
-                    suivante.
+                    Préparez un serveur Linux, deux sous-domaines et un service
+                    SMTP. Nous recommandons 10 Go de RAM et 20 Go d’espace libre
+                    pour ce premier essai avec l’antivirus.
                   </p>
                   <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init</code>
+                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
                   </pre>
                   <p>
-                    Renseignez vos domaines et votre messagerie dans le fichier
-                    privé
-                    <code> .env.server</code>, puis vérifiez et démarrez les
-                    services.
+                    Renseignez vos domaines et les paramètres SMTP dans le
+                    fichier privé <code>.env.server</code>. Pour le kit de
+                    secours, montez un support chiffré distinct des sauvegardes.
+                    Adaptez le chemin ci-dessous pour créer un nouveau fichier
+                    sur ce support.
                   </p>
                   <pre aria-label="Vérification et démarrage du serveur">
                     <code>{`./scripts/peritumia-server.sh check
-./scripts/peritumia-server.sh up`}</code>
+export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
+./scripts/peritumia-server.sh up --manual`}</code>
                   </pre>
+                  <p>
+                    Saisissez votre phrase secrète à chaque démarrage. Vérifiez
+                    le kit de secours et rangez-le hors ligne.
+                  </p>
                   <a
                     className="lp-text-link"
                     href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
@@ -586,10 +609,10 @@ export default function Landing() {
             </li>
           </ol>
           <p className="lp-install-limit">
-            Projet en phase de test. Les guides couvrent aussi les mises à jour,
-            les sauvegardes et leur restauration. Sur un serveur, vérifiez les
-            certificats HTTPS et la réception des e-mails avant d’inviter votre
-            équipe.
+            Bêta réservée aux essais sur données fictives. Les guides couvrent
+            aussi les mises à jour, les sauvegardes et leur restauration. Sur un
+            serveur, vérifiez les certificats HTTPS et la réception des e-mails
+            avant d’inviter votre équipe.
           </p>
         </section>
 

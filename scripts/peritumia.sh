@@ -16,12 +16,66 @@ else
 fi
 docker info >/dev/null 2>&1 || die "Démarrez Docker avant de continuer."
 server_mode() { [ -f "$ENV_FILE" ] && [ "$(value DEPLOYMENT_MODE)" = server ]; }
+APP_IMAGE=""
+APP_ID=""
+HUB_PROFILE="$ROOT/compose.docker-hub.yaml"
+hub_image() { case "$APP_IMAGE" in docker.io/xifi1/peritumia@sha256:*) return 0 ;; *) return 1 ;; esac; }
+valid_id() {
+  case "$1" in sha256:*) ;; *) return 1 ;; esac
+  case "${1#sha256:}" in *[!0123456789abcdef]*) return 1 ;; esac
+  [ "${#1}" -eq 71 ]
+}
+select_image() {
+  if [ -f "$ENV_FILE" ]; then
+    assignments=$(grep -Ec '^[[:space:]]*(export[[:space:]]+)?PERITUMIA_APP_IMAGE([[:space:]]|=|$)' "$ENV_FILE" || [ "$?" -eq 1 ])
+    if [ "$assignments" = 0 ]; then
+      [ "${PERITUMIA_APP_IMAGE+x}" != x ] ||
+        die "Configuration existante. Ajoutez la ligne PERITUMIA_APP_IMAGE=… dans $ENV_FILE pour conserver ce choix lors des prochaines opérations."
+      return 0
+    fi
+    [ "$assignments" = 1 ] || die "Indiquez PERITUMIA_APP_IMAGE une seule fois dans $ENV_FILE."
+    APP_IMAGE=$(value PERITUMIA_APP_IMAGE)
+    [ "${PERITUMIA_APP_IMAGE-$APP_IMAGE}" = "$APP_IMAGE" ] ||
+      die "Image différente de celle enregistrée. Vérifiez PERITUMIA_APP_IMAGE dans $ENV_FILE."
+  elif [ "${PERITUMIA_APP_IMAGE+x}" = x ]; then
+    APP_IMAGE=$PERITUMIA_APP_IMAGE
+  else
+    return 0
+  fi
+  valid_id "${APP_IMAGE#docker.io/xifi1/peritumia@}" ||
+    die "PERITUMIA_APP_IMAGE attend docker.io/xifi1/peritumia@sha256:… ou un identifiant local sha256:… (64 chiffres hexadécimaux minuscules)."
+}
+resolve_image() {
+  if ! APP_ID=$(docker image inspect --format '{{.Id}}' "$APP_IMAGE" 2>/dev/null); then
+    case "$APP_IMAGE" in sha256:*) die "Image locale absente. Chargez-la avec docker load." ;; esac
+    case "$ACTION" in
+      init|init-server|up|check|restore|migrate) docker image pull "$APP_IMAGE" >&2 ;;
+      *) die "Image épinglée absente. Chargez-la avant cette opération hors ligne." ;;
+    esac
+    APP_ID=$(docker image inspect --format '{{.Id}}' "$APP_IMAGE")
+  fi
+  valid_id "$APP_ID" || die "Identifiant d’image Docker invalide."
+  case "$APP_IMAGE" in sha256:*) [ "$APP_ID" = "$APP_IMAGE" ] || die "Image locale inattendue." ;; esac
+}
+run_image() {
+  if [ -n "$APP_ID" ]; then set -- --pull=never "$@"; fi
+  docker run "$@"
+}
 base_image() {
+  if [ -n "$APP_ID" ]; then printf '%s' "$APP_ID"; return; fi
   image=$(sed -n 's/^FROM \(node:[^ ]*@sha256:[a-f0-9]\{64\}\) AS base$/\1/p' "$ROOT/Dockerfile")
   [ -n "$image" ] || die "Image Node épinglée introuvable."
   printf '%s' "$image"
 }
 dc() {
+  if [ -n "$APP_ID" ]; then
+    # Only imported archives need a mutable project alias. Remote images
+    # are used by digest, including after a long build or a manual unlock.
+    case "$1" in
+      up) check_app_alias; shift; set -- up --no-build --pull never "$@" ;;
+      run) check_app_alias; shift; set -- run --pull never "$@" ;;
+    esac
+  fi
   config="$ROOT/compose.yaml"
   if server_mode; then config="$ROOT/compose.server.yaml"; fi
   if [ -n "${PERITUMIA_MASTER_FILE:-}" ]; then
@@ -31,7 +85,13 @@ dc() {
   if server_mode && [ -n "${PERITUMIA_SYSLOG_HOST:-$(value PERITUMIA_SYSLOG_HOST)}" ]; then
     set -- -f "$ROOT/compose.syslog.yaml" "$@"
   fi
-  compose --env-file "$ENV_FILE" -f "$config" "$@"
+  if hub_image; then
+    # Keep the validated value even if the private file changes during startup.
+    set -- -f "$HUB_PROFILE" "$@"
+    PERITUMIA_APP_IMAGE="$APP_IMAGE" compose --env-file "$ENV_FILE" -f "$config" "$@"
+  else
+    compose --env-file "$ENV_FILE" -f "$config" "$@"
+  fi
 }
 value() { sed -n "s/^$1=//p" "$ENV_FILE"; }
 # The operator's recovery key lives outside Compose and outside the app volume.
@@ -106,8 +166,28 @@ choose_mode() {
 }
 installation_image() {
   project=$(value COMPOSE_PROJECT_NAME)
+  if [ -n "$APP_IMAGE" ]; then
+    case "$project" in ''|[!a-z0-9]*) die "Précisez COMPOSE_PROJECT_NAME dans $ENV_FILE." ;; esac
+    [ "${COMPOSE_PROJECT_NAME-$project}" = "$project" ] ||
+      die "COMPOSE_PROJECT_NAME ne correspond pas à la configuration de cette installation."
+  fi
   project=${project:-peritumia}
   case "$project" in ''|*[!a-z0-9_-]*) die "Nom de projet invalide." ;; esac
+}
+check_app_alias() {
+  if hub_image; then return; fi
+  [ "$(docker image inspect --format '{{.Id}}' "${project}-app:local" </dev/null)" = "$APP_ID" ] ||
+    die "L’image du projet ne correspond pas à la référence épinglée."
+}
+prepare_app() {
+  if [ -z "$APP_IMAGE" ]; then dc build app "$@"; return; fi
+  installation_image
+  resolve_image
+  if ! hub_image; then
+    docker image tag "$APP_ID" "${project}-app:local"
+    check_app_alias
+  fi
+  if [ "$#" -gt 0 ]; then dc build "$@"; fi
 }
 fresh_kit() {
   installation_image
@@ -122,7 +202,7 @@ fresh_kit() {
   KIT=${PERITUMIA_RECOVERY_FILE:-"${XDG_CONFIG_HOME:-$HOME/.config}/peritumia/recovery/$project-$(date +%Y%m%d-%H%M%S).recovery.key"}
   mkdir -p "$(dirname "$KIT")"
   # Run without network, mounts, or a Docker log file. Never show the key.
-  (set -C; docker run --rm --network none --log-driver none --read-only "${project}-app:local" node scripts/data-maintenance.mjs keygen --output-pipe > "$KIT") ||
+  (set -C; run_image --rm --network none --log-driver none --read-only "${APP_ID:-${project}-app:local}" node scripts/data-maintenance.mjs keygen --output-pipe > "$KIT") ||
     die "Création du kit impossible. Choisissez un nouveau chemin PERITUMIA_RECOVERY_FILE."
   [ -s "$KIT" ] || die "Kit de secours vide."
   printf '%s\n' "Kit créé dans $KIT" "Placez-le dans un coffre hors ligne distinct des sauvegardes." >&2
@@ -165,10 +245,24 @@ usage() {
     "check-storage : contrôle Linux des volumes et du swap" \
     "verify | recovery-check kit | recover kit [--manual|--automatic]" \
     "rotate-key | rotate-recovery | change-mode --manual|--automatic" \
+    "init --docker-hub : installer l’image publiée. init seul : construire depuis les sources." \
+    "Pour choisir une autre empreinte, consultez docs/docker-hub.md (PERITUMIA_APP_IMAGE)." \
     "En cabinet, utilisez ./scripts/peritumia-server.sh et choisissez --manual ou --automatic au premier démarrage, à la migration et à la restauration." \
     "En cabinet, --automatic exige PERITUMIA_MASTER_FILE. Tout nouveau kit exige PERITUMIA_RECOVERY_FILE. Utilisez des chemins absolus hors du projet."
 }
 ACTION=${1:-help}
+case "$ACTION" in
+  init|init-server)
+    if [ "$#" -gt 1 ]; then
+      [ "$#" -eq 2 ] && [ "$2" = --docker-hub ] || die "Usage : init [--docker-hub]"
+      [ "${PERITUMIA_APP_IMAGE+x}" != x ] || die "Choisissez --docker-hub ou PERITUMIA_APP_IMAGE."
+      PERITUMIA_APP_IMAGE=$(sed -n 's/^x-peritumia-release: //p' "$HUB_PROFILE")
+      case "$PERITUMIA_APP_IMAGE" in
+        docker.io/xifi1/peritumia@sha256:*) ;;
+        *) die "Référence Docker Hub absente ou invalide dans $HUB_PROFILE." ;;
+      esac
+    fi ;;
+esac
 STARTED=$(date +%s)
 case "$ACTION" in
   check|up|backup|verify|migrate|recover|rotate-*|restore|change-mode|recovery-check|check-backup)
@@ -233,12 +327,18 @@ finish() {
 }
 trap finish EXIT
 trap 'exit 130' HUP INT TERM
+case "$ACTION" in
+  stop|check-storage) ;;
+  *) select_image ;;
+esac
 if [ "$ACTION" = init-server ]; then
   if [ -f "$ENV_FILE" ]; then printf '%s\n' "Configuration existante conservée : $ENV_FILE"; exit 0; fi
-  secrets=$(docker run --rm --network none --log-driver none --read-only "$(base_image)" node -e "const c=require('node:crypto'); process.stdout.write(c.randomBytes(32).toString('hex')+' '+c.randomBytes(32).toString('hex'))")
+  if [ -n "$APP_IMAGE" ]; then resolve_image; fi
+  secrets=$(run_image --rm --network none --log-driver none --read-only "$(base_image)" node -e "const c=require('node:crypto'); process.stdout.write(c.randomBytes(32).toString('hex')+' '+c.randomBytes(32).toString('hex'))")
   office_secret=${secrets%% *}
   setup_secret=${secrets#* }
   sed -e "s/^EURO_OFFICE_JWT_SECRET=.*/EURO_OFFICE_JWT_SECRET=$office_secret/" -e "s/^SETUP_TOKEN=.*/SETUP_TOKEN=$setup_secret/" "$ROOT/.env.server.example" > "$ENV_FILE"
+  if [ -n "$APP_IMAGE" ]; then printf 'PERITUMIA_APP_IMAGE=%s\n' "$APP_IMAGE" >> "$ENV_FILE"; fi
   chmod 600 "$ENV_FILE"
   printf '%s\n' "Configuration privée créée : $ENV_FILE" "Renseignez vos domaines et SMTP, puis lancez ./scripts/peritumia-server.sh check et up."
   exit 0
@@ -257,8 +357,10 @@ if [ "$ACTION" = init ]; then
     [ "$port" -ge 1024 ] && [ "$port" -le 65535 ] || die "Ports attendus : 1024 à 65535."
   done
   [ "$app_port" != "$office_port" ] || die "Les deux ports doivent être distincts."
-  secret=$(docker run --rm --network none --log-driver none --read-only "$(base_image)" node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))")
+  if [ -n "$APP_IMAGE" ]; then resolve_image; fi
+  secret=$(run_image --rm --network none --log-driver none --read-only "$(base_image)" node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))")
   printf 'COMPOSE_PROJECT_NAME=%s\nAPP_PORT=%s\nOFFICE_PORT=%s\nEURO_OFFICE_JWT_SECRET=%s\n' "$project" "$app_port" "$office_port" "$secret" > "$ENV_FILE"
+  if [ -n "$APP_IMAGE" ]; then printf 'PERITUMIA_APP_IMAGE=%s\n' "$APP_IMAGE" >> "$ENV_FILE"; fi
   chmod 600 "$ENV_FILE"
   printf '%s\n' "Configuration privée créée : $ENV_FILE" "Lancez ./scripts/peritumia.sh up, puis ouvrez http://127.0.0.1:$app_port/app."
   exit 0
@@ -267,7 +369,7 @@ fi
 case "$ACTION" in
   check)
     server_mode || die "Cette vérification concerne le mode serveur."
-    dc build app proxy
+    prepare_app proxy
     dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts
     dc run --rm --no-deps -T proxy caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
     ;;
@@ -280,9 +382,9 @@ case "$ACTION" in
       [ "$(value APP_DOMAIN)" != "$(value OFFICE_DOMAIN)" ] || die "Les domaines doivent être distincts."
     fi
     if server_mode; then
-      dc build app editor scanner-updates proxy
+      prepare_app editor scanner-updates proxy
     else
-      dc build app editor
+      prepare_app editor
     fi
     if server_mode; then dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts; fi
     MODE=$(maintenance state)
@@ -325,6 +427,7 @@ case "$ACTION" in
   backup)
     target=${2:-"$ROOT/backups/$(date +%Y%m%d-%H%M%S)"}
     [ ! -e "$target" ] || die "Le dossier de sauvegarde existe déjà."
+    if [ -n "$APP_IMAGE" ]; then prepare_app; fi
     MODE=$(maintenance state)
     case "$MODE" in
       manual) ask_pass; transfer unlock-check "" "" manual ;;
@@ -346,17 +449,18 @@ case "$ACTION" in
     [ -s "${2:-}/data.ptbackup" ] && [ -n "${3:-}" ] || die "Indiquez le dossier de sauvegarde et le kit."
     private_file "$3"
     installation_image
+    if [ -n "$APP_IMAGE" ]; then resolve_image; fi
     # Anonymous encrypted data volume removed by --rm. Throwaway key in RAM only.
-    send_input "$3" "$2/data.ptbackup" | docker run --rm -i --network none --log-driver none \
+    send_input "$3" "$2/data.ptbackup" | run_image --rm -i --network none --log-driver none \
       --read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 128 \
       -v /data --tmpfs /unlock:rw,noexec,nosuid,nodev,size=1m,uid=1000,mode=700 \
       -e PERITUMIA_KEY_DIR=/unlock -e "PERITUMIA_BACKUP_MAX_HOURS=$(value PERITUMIA_BACKUP_MAX_HOURS)" \
-      "${project}-app:local" sh -ec 'node scripts/data-maintenance.mjs restore --pipe --automatic && node scripts/data-maintenance.mjs verify'
+      "${APP_ID:-${project}-app:local}" sh -ec 'node scripts/data-maintenance.mjs restore --pipe --automatic && node scripts/data-maintenance.mjs verify'
     ;;
   restore|check-backup)
     [ -n "${2:-}" ] && [ -n "${3:-}" ] || die "Indiquez le dossier de sauvegarde et le fichier de secours."
     require_stopped
-    dc build app
+    prepare_app
     if [ "$ACTION" = restore ] && { server_mode || [ -n "${4:-}" ]; }; then
       choose_mode "${4:-}"
     fi
@@ -364,7 +468,7 @@ case "$ACTION" in
     ;;
   migrate|rotate-key|rotate-recovery|change-mode|recover|recovery-check|verify)
     require_stopped
-    dc build app
+    prepare_app
     MODE=$(maintenance state)
     case "$ACTION" in
       migrate)

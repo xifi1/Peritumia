@@ -2,12 +2,14 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Ce guide concerne la [bêta 9](beta9.md). Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Avant la mise à jour, sauvegardez et testez la restauration. Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une installation ou une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
+La [bêta 9.1](beta9.md), disponible sur [Docker Hub](https://hub.docker.com/r/xifi1/peritumia), est destinée aux essais sur données fictives. Pour une [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Sauvegardez et testez la restauration avant tout changement.
+
+Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 
-- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2 récent. Pour dimensionner un premier essai avec l’antivirus, nous conseillons 10 Go de RAM et 20 Go libres. Mesurez la charge réelle des imports et de l’éditeur. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
-- Pendant la construction des [quatre images](security/images.md), autoriser les registres Docker Hub et GHCR, les dépôts Debian, Ubuntu et Alpine, GitHub, npm ainsi que `proxy.golang.org` et `sum.golang.org` pour la compilation du proxy. Cette opération peut prendre plusieurs minutes.
+- Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2 récent. Pour l’image Docker Hub, nous recommandons **Compose 2.24.4 ou plus récent**. Pour dimensionner un premier essai avec l’antivirus, nous conseillons 10 Go de RAM et 20 Go libres. Mesurez la charge réelle des imports et de l’éditeur. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
+- Prévoyez l’accès à Docker Hub pour l’application. La [construction locale d’Euro-Office, de ClamAV et de Caddy](security/images.md) utilise les registres Docker Hub et GHCR, les dépôts Debian, Ubuntu et Alpine, ainsi que `proxy.golang.org` et `sum.golang.org`. Si vous compilez aussi Peritumia depuis les sources, autorisez GitHub et npm. Cette opération peut prendre plusieurs minutes.
 - Des volumes sur disque chiffré, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
 - Deux noms DNS distincts, par exemple `juridique.votre-cabinet.fr` et `office.votre-cabinet.fr`, avec des enregistrements A et, si utilisé, AAAA pointant vers le serveur. Ne publiez pas d’AAAA vers une machine inaccessible.
 - Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie. Express et Euro-Office restent sur le réseau interne.
@@ -18,15 +20,20 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 ## Configurer l’installation
 
+Pour un **nouveau serveur**, placez-vous à la racine du [dépôt sur la branche `main`](../README.md#lancer) et sélectionnez l’image publiée.
+
 ```sh
-./scripts/peritumia-server.sh init
+./scripts/peritumia-server.sh init --docker-hub
 ```
 
-Cette commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Si ce fichier existe, il est conservé. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
+Le lanceur enregistre l’empreinte de l’image dans `.env.server` et applique automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Avec le kit Compose `0.1.0-beta.9.1-sources`, utilisez plutôt [la commande avec `PERITUMIA_APP_IMAGE`](docker-hub.md) et le lanceur serveur. Pour compiler l’application depuis les sources, utilisez `./scripts/peritumia-server.sh init` sans option. C’est le seul mode de l’archive source GitHub d’origine de la bêta 9.1.
+
+La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 
 | Paramètre | Valeur à fournir |
 | --- | --- |
 | `COMPOSE_PROJECT_NAME` | Nom unique de l’installation, à conserver ensuite pour retrouver ses volumes. |
+| `PERITUMIA_APP_IMAGE` | Référence complète de l’image enregistrée à l’initialisation en mode Docker Hub. Conservez-la jusqu’à la prochaine mise à jour vérifiée. |
 | `APP_DOMAIN` | Nom DNS de l’application, sans `https://`, port, chemin ou slash. |
 | `OFFICE_DOMAIN` | Nom DNS distinct de l’éditeur, de préférence sous le même domaine du cabinet. |
 | `ACME_EMAIL` | Adresse de l’exploitant pour la gestion des certificats. |
@@ -54,7 +61,7 @@ Vérifiez la configuration avant de démarrer.
 ./scripts/peritumia-server.sh check
 ```
 
-`check` construit l’image, valide les origines HTTPS, teste la connexion et l’authentification SMTP/TLS **sans envoyer d’e-mail**, puis valide le Caddyfile. Pour une restauration, passez maintenant à la [procédure sur un volume vide](#restaurer-une-sauvegarde-chiffrée).
+`check` prépare l’application et construit le proxy, valide les origines HTTPS, teste la connexion et l’authentification SMTP/TLS **sans envoyer d’e-mail**, puis valide le Caddyfile. Pour une restauration, passez maintenant à la [procédure sur un volume vide](#restaurer-une-sauvegarde-chiffrée).
 
 ## Démarrer une installation neuve
 
@@ -129,12 +136,25 @@ Le script arrête le proxy, Euro-Office et l’application, vérifie la base pui
 - Conservez séparément et sous protection **`.env.server`**, les réglages DNS, le secret Euro-Office et les identifiants SMTP. Ces éléments, les volumes Caddy et Euro-Office, la clé de démarrage et le kit privé sont exclus de la sauvegarde. Consultez le [périmètre détaillé](installation.md#stockage-et-sauvegarde).
 - Vérifiez régulièrement la restauration sur une destination isolée. Testez aussi la délivrance d’une invitation fictive vers une boîte que vous contrôlez. Évitez les envois réels et les tâches de veille externes sur une copie de travail.
 
-Pour mettre à jour un déploiement Git, commencez par une sauvegarde vérifiée. Les commandes suivantes reconstruisent les quatre images sans cache avec la configuration par défaut. Adaptez le chemin de `.env.server` et conservez les éventuels fichiers Compose supplémentaires pour les secrets et les journaux.
+Pour une mise à jour, vérifiez la sauvegarde et testez sa restauration avant de poursuivre. Suspendez les saisies jusqu’à la fin des contrôles. Avec le lanceur actuel, arrêtez le serveur.
 
 ```sh
 ./scripts/peritumia-server.sh stop
-git pull --ff-only
+```
+
+Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes, ses domaines, son mode de déverrouillage et ses secrets. Ne relancez pas `init`.** Conservez les éventuels réglages de collecte des journaux.
+
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.server` avec cette référence complète. Le changement de version reste manuel. Passez directement à `check` sans reconstruire `app`.
+- **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les quatre images sans cache. Adaptez le chemin du fichier privé et les éventuels fichiers Compose supplémentaires pour les secrets et les journaux.
+
+```sh
+# Uniquement pour la construction depuis les sources
 docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache app editor scanner-updates proxy
+```
+
+Dans les deux cas, contrôlez la configuration et redémarrez.
+
+```sh
 ./scripts/peritumia-server.sh check
 ./scripts/peritumia-server.sh up
 ./scripts/peritumia-server.sh status
@@ -144,7 +164,7 @@ Testez la connexion, la consultation d’un dossier et l’export d’un documen
 
 ## Restaurer une sauvegarde chiffrée
 
-Sur la destination, utilisez une version compatible des sources. Depuis un terminal dédié, créez une configuration privée neuve avec `./scripts/peritumia-server.sh init`. [Renseignez le nouveau projet](#configurer-linstallation), les domaines, les listes de destinations autorisées et le SMTP. Contrôlez que le fichier d’environnement sélectionne des volumes vides et que le serveur d’origine ne peut pas être modifié par ces commandes.
+Sur la destination, utilisez une version compatible avec la sauvegarde. Depuis un terminal dédié, [créez la configuration d’un nouveau projet](#configurer-linstallation) et renseignez les domaines, les listes de destinations autorisées et le SMTP. Contrôlez que le fichier d’environnement sélectionne des volumes vides et que le serveur d’origine ne peut pas être modifié par ces commandes.
 
 **Ne lancez pas `up` avant la restauration.** Présentez le kit correspondant à l’archive sur cet hôte de confiance. Faites d’abord les contrôles suivants.
 

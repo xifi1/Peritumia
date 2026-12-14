@@ -13,15 +13,19 @@ export DOCKER_TEST_URL=http://127.0.0.1:18090
 export DOCKER_RESTORE_URL=http://127.0.0.1:18092
 PROJECT="peritumia-test-$(date +%s)-$$"
 # All volumes belong to unique test projects; no existing installation is reused.
-PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" PERITUMIA_PROJECT="$PROJECT" PERITUMIA_APP_PORT=18090 PERITUMIA_OFFICE_PORT=18091 ./scripts/peritumia.sh init
-PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" PERITUMIA_PROJECT="$PROJECT-restored" PERITUMIA_APP_PORT=18092 PERITUMIA_OFFICE_PORT=18093 ./scripts/peritumia.sh init
+PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" PERITUMIA_PROJECT="$PROJECT" PERITUMIA_APP_PORT=18090 PERITUMIA_OFFICE_PORT=18091 ./scripts/peritumia.sh init "$@"
+PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" PERITUMIA_PROJECT="$PROJECT-restored" PERITUMIA_APP_PORT=18092 PERITUMIA_OFFICE_PORT=18093 ./scripts/peritumia.sh init "$@"
 printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
 npx playwright test --config playwright.docker.config.ts --output="$TEST_DIR/results"
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" ./scripts/peritumia.sh stop
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh drill "$DOCKER_TEST_BACKUP" "$PERITUMIA_RECOVERY_FILE"
 if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then
-  printf 'image=%s-app:local\n' "$PROJECT" >> "$GITHUB_OUTPUT"
+  if grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
+    sed -n 's/^PERITUMIA_APP_IMAGE=/image=/p' "$DOCKER_TEST_ENV" >> "$GITHUB_OUTPUT"
+  else
+    printf 'image=%s-app:local\n' "$PROJECT" >> "$GITHUB_OUTPUT"
+  fi
 fi
 printf 'Test réussi. Volumes conservés pour inspection ; nettoyage :\n'
 printf 'docker compose --env-file "%s" down -v\n' "$DOCKER_TEST_ENV" "$DOCKER_RESTORE_ENV"

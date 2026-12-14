@@ -1,4 +1,6 @@
 name: ${COMPOSE_PROJECT_NAME:-peritumia}
+# ./scripts/peritumia.sh init --docker-hub selects compose.docker-hub.yaml
+# for app, documents and maintenance. Keep the source build for development.
 services:
   maintenance:
     extends: { file: compose.isolation.yaml, service: maintenance }

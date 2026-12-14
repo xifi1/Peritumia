@@ -140,7 +140,7 @@ export function includeClamAV(sbom, reference, output) {
   });
 }
 
-function scan(name, image, reference, dir) {
+export function scan(name, image, reference, dir) {
   const inventory = join(dir, name + ".spdx.json");
   const results = join(dir, name + ".grype.json");
   const id = run("docker", ["image", "inspect", "--format", "{{.Id}}", image]);

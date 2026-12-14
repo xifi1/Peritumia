@@ -1,4 +1,5 @@
 # Shared definitions only. The maintenance profile runs on demand via compose run.
+# compose.docker-hub.yaml pins both isolated services to the same digest as app.
 services:
   isolated:
     image: ${COMPOSE_PROJECT_NAME:-peritumia}-app:local

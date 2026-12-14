@@ -8,10 +8,24 @@ else
   render() { docker-compose "$@"; }
 fi
 export EURO_OFFICE_JWT_SECRET=fictitious SETUP_TOKEN=fictitious
+release=$(sed -n 's/^x-peritumia-release: //p' compose.docker-hub.yaml)
+printf '%s\n' "$release" | grep -Eq '^docker\.io/xifi1/peritumia@sha256:[0-9a-f]{64}$'
 for profile in compose.yaml compose.server.yaml; do
+  for image in "$release" "docker.io/xifi1/peritumia@sha256:$(printf '%064d' 1)"; do
+    PERITUMIA_APP_IMAGE="$image" render --env-file .env.server.example -f "$profile" -f compose.docker-hub.yaml --profile maintenance config --format json |
+      jq -e --arg image "$image" '
+        .services as $s |
+        all([$s.app,$s.documents,$s.maintenance][];
+          .image == $image and .pull_policy == "never" and .build == null) and
+        all([$s.documents,$s.maintenance][]; .network_mode == "none") and
+        $s.editor.build != null and
+        (if $s.proxy then $s.proxy.build != null and $s["scanner-updates"].build != null else true end)' > /dev/null
+  done
   render --env-file .env.server.example -f "$profile" --profile maintenance config --format json |
     jq -e '
       .services as $s |
+      $s.app.build != null and ($s.app.image | endswith("-app:local")) and
+      $s.documents.image == $s.app.image and $s.maintenance.image == $s.app.image and
       ($s.editor.build.context | endswith("/deploy/images/euro-office")) and
       $s.editor.pull_policy == "never" and
       all([$s.documents,$s.maintenance][];
@@ -49,4 +63,4 @@ render -f compose.server.yaml -f compose.secret.yaml -f compose.syslog.yaml --pr
     .services.app.logging.options["syslog-tls-skip-verify"] == "false" and
     .services.app.logging.options["syslog-address"] == "tcp+tls://collector.example:6514" and
     ([.services|to_entries[] | select(.value.secrets) | .key] | sort == ["app","maintenance"])' > /dev/null
-printf '%s\n' "Isolation locale et serveur, secrets et TLS du collecteur validés dans les profils Compose."
+printf '%s\n' "Profils Compose locaux et serveur validés avec les sources et Docker Hub. Isolation, secrets et TLS du collecteur vérifiés."

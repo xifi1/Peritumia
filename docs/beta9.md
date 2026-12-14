@@ -1,8 +1,10 @@
 # Bêta 9 · Reprise du travail et suivi des contrats
 
-Cette préversion est destinée aux essais sur données fictives. [Archive et empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1) · [Installation locale](installation.md) · [Serveur de cabinet](serveur-cabinet.md)
+Cette préversion est destinée aux essais sur données fictives. [Image Docker Hub](https://hub.docker.com/r/xifi1/peritumia) · [Guide de l’image et du kit Compose](docker-hub.md) · [Archive source et empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1)
 
 La révision **9.1** conserve le rapport de contrôle avant visa ouvert après l’enregistrement d’un avis sur une référence. Dans l’éditeur Word, l’enregistrement manuel et les exports attendent la synchronisation avec Euro-Office après une insertion.
+
+Pour une **première installation**, [récupérez le lanceur de la branche `main`](../README.md#lancer). Sur un poste, utilisez `./scripts/peritumia.sh init --docker-hub` puis `./scripts/peritumia.sh up` pour un [démarrage automatique](installation.md#première-installation). Sur un serveur, utilisez `./scripts/peritumia-server.sh init --docker-hub` puis [configurez le cabinet](serveur-cabinet.md#configurer-linstallation). L’archive GitHub d’origine construit Peritumia depuis les sources.
 
 ## Ce qui change
 
@@ -18,7 +20,7 @@ La [démo publique du Cabinet des Alizés](https://peritumia.fr/demo) permet d�
 
 ## Avant de changer de version
 
-**Depuis la bêta 8**, demandez aux utilisateurs d’enregistrer et de fermer les documents Word, puis suspendez les modifications. Depuis les anciennes sources, utilisez le lanceur local ci-dessous ou `./scripts/peritumia-server.sh` pour le profil serveur. Choisissez un nouveau dossier de sauvegarde et indiquez le chemin du kit correspondant.
+**Depuis les bêtas 8 et 9**, y compris pour passer de la construction locale à l’image publiée, demandez aux utilisateurs d’enregistrer et de fermer les documents Word, puis suspendez les modifications. Depuis l’installation actuelle, utilisez le lanceur local ci-dessous ou `./scripts/peritumia-server.sh` pour le profil serveur. Choisissez un nouveau dossier de sauvegarde et indiquez le chemin du kit correspondant.
 
 ```sh
 ./scripts/peritumia.sh backup /chemin/prive/avant-beta9
@@ -32,8 +34,8 @@ Le contrôle `drill` restaure l’archive et vérifie la base sur un volume temp
 
 ## Installer et vérifier
 
-1. Vérifiez l’empreinte de l’archive, puis extrayez les nouvelles sources dans un répertoire distinct. Reprenez le même projet Compose, ses volumes et son fichier privé (`.env.docker` ou `.env.server`). Sur serveur, conservez vos domaines HTTPS, le mode de déverrouillage et les secrets associés.
-2. Depuis les nouvelles sources, [reconstruisez les images et redémarrez votre profil](security/images.md#corriger-et-revérifier). Le démarrage prépare les tables nécessaires aux brouillons et aux guides de clauses dans la base de l’installation.
+1. Une fois la restauration vérifiée, récupérez le lanceur correspondant à la version cible. Si vous utilisez une archive, vérifiez son empreinte avant de l’extraire dans un répertoire distinct. Conservez le même projet Compose, ses volumes et son fichier privé (`.env.docker` ou `.env.server`). Ne relancez pas `init`. Sur serveur, conservez vos domaines HTTPS, le mode de déverrouillage et les secrets associés.
+2. Suivez la [mise à jour locale](installation.md#mettre-à-jour) ou la [mise à jour du serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes). En mode Docker Hub, vérifiez puis inscrivez manuellement la référence complète de la version cible dans `PERITUMIA_APP_IMAGE` avant le redémarrage. Seul le parcours depuis les sources nécessite de reconstruire `app`. Le démarrage prépare les tables nécessaires aux brouillons et aux guides de clauses.
 3. Rouvrez un dossier d’essai existant et vérifiez ses pièces et sa dernière version Word. Modifiez une préparation fictive, attendez **Brouillon enregistré**, puis retrouvez-la depuis l’accueil. Les saisies incomplètes peuvent désormais figurer dans la base chiffrée et dans ses sauvegardes. Les préparations en mode temporaire et le contenu des fichiers à joindre sont exclus de cette reprise. [Données conservées](privacy.md)
 4. Pour vérifier le nouveau suivi, ouvrez un contrat signé existant, contrôlez une citation sur son PDF et validez vous-même l’obligation et son éventuel rappel. Les obligations antérieures et les temps historiques ne sont pas déduits des documents ou des libellés à la mise à jour. [Suivi des obligations](suivi-contrats.md) · [Données de pilotage](pilotage.md)
 

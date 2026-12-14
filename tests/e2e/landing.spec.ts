@@ -43,12 +43,21 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   await expect(
     page.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
+  await expect(
+    page.getByRole("link", { name: "Image Docker Hub" }),
+  ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(
-    page.getByRole("link", { name: "Guide d’installation locale" }),
+    page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
-  await expect(page.getByLabel("Commandes d’installation")).toContainText(
-    "./scripts/peritumia.sh up",
+  await expect(
+    page.getByRole("link", { name: "Guide d’installation locale" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/installation.md",
+  );
+  await expect(page.getByLabel("Commandes d’installation")).toHaveText(
+    "./scripts/peritumia.sh init --docker-hub\n./scripts/peritumia.sh up",
   );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(

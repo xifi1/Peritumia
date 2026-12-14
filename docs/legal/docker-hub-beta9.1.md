@@ -1,0 +1,40 @@
+# Licences de l’image Peritumia 0.1.0 bêta 9.1
+
+Revue du 14 décembre 2026 pour le [dépôt Docker Hub `xifi1/peritumia`](https://hub.docker.com/r/xifi1/peritumia). Elle porte sur l’image applicative préparée depuis le [tag GitHub v0.1.0-beta.9.1](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.9.1), commit `6f8611a05e50c49aed5c6afde00c7e8445ea8bbf`.
+
+Le tag `0.1.0-beta.9.1-sources` fournit les archives et la copie originale de cette revue. [Extraire les notices, le kit et les sources complémentaires](../docker-hub.md#installation-sans-git).
+
+**Conclusion de la revue documentaire.** Les contrôles n’ont pas mis en évidence de licence interdisant la diffusion du candidat avec les notices et sources réunies. Pour diffuser cette version, fournir le dossier complémentaire en même temps que l’image. Le fichier de notices existant dans la bêta omet notamment des textes de PDF.js et les sources MPL de Canvas sont fournies séparément. La revue ne vaut pas certification juridique ni validation de sécurité.
+
+| Objet contrôlé | SHA-256 |
+| --- | --- |
+| Index Linux | `fe213f4003ff9cd410ce4ede9cc59815623106f4dedb99fa82e07986219fc5d2` |
+| Manifeste ARM64 | `3e247c97dca254066df88b61d2c667afce83bd714f2ed710b017431b61790f40` |
+| Manifeste AMD64 | `850d589bc642a73d0941bf60c998689b46ac5068c33c8ab6939a7142ce322e2b` |
+| Archive source de l’application | `58a0e2eba0974b9cbdc0b4be17682aadbc6a0b44f48bad2801b7bfbc00e41603` |
+
+## Ce qui accompagne l’image
+
+Les chemins ci-dessous sont relatifs à l’archive `peritumia-0.1.0-beta.9.1-sources-complementaires.tar.gz`. Les fichiers de contrôle associent les objets réellement lus dans les couches Docker à leurs versions. Un paquet cité dans le verrou ou un outil utilisé pour compiler n’est pas nécessairement livré dans le conteneur.
+
+| Ensemble | Constat et pièces de distribution |
+| --- | --- |
+| Application et intégration bureautique | Le code original est sous AGPL-3.0-only. Le fichier lisible [plugins.dev.js d’ONLYOFFICE](https://github.com/ONLYOFFICE/onlyoffice.github.io/blob/c2d42ebc6ef4b454246a6c87e21630bc33440ae9/sdkjs-plugins/v1/plugins.dev.js) est inchangé dans les deux images. Conserver son en-tête, ses mentions additionnelles, celles relatives aux marques et aux interfaces, et les indications CC BY-SA 4.0 concernant les éléments auxquels elles s’appliquent. |
+| npm | Sur les 500 entrées du verrou, 421 figurent dans les notices de construction par architecture et 348 sont installées après suppression des outils de développement. `revue/application/` fournit deux inventaires et deux recueils additionnels. Les 14 archives distinctes sans texte autonome sont reliées à 45 documents dans `revue/npm/`. Les métadonnées des auteurs restent identifiées comme telles pour brotli, dfa et fontkit. Conserver les textes et attributions, dont les options MIT de JSZip et MIT avec Zlib de pako. Voir les [conditions MIT](https://opensource.org/license/mit), [BSD](https://spdx.org/licenses/BSD-3-Clause.html) et [Apache 2.0, section 4](https://www.apache.org/licenses/LICENSE-2.0). |
+| PDF et polices | Les 14 tables compressées de métriques conservent leurs mentions Adobe. Le recueil indique la conversion JSON et reproduit le [texte Adobe AFM](https://spdx.org/licenses/APAFML.html). Les 4 172 largeurs correspondent aux tables de référence. DM Sans et Libre Caslon Display conservent leurs mentions [OFL 1.1](https://openfontlicense.org/open-font-license-official-text/). Les huit fichiers web correspondent octet pour octet aux fichiers installés. Conserver les dix notices imbriquées de PDF.js, les quatre polices Liberation 1.07.4 avec leurs exceptions GPLv2 et les dessins FontForge dans `tiers/`. |
+| Canvas et Skia | Les variantes GNU et musl des deux architectures sont incluses. Dix attestations signées rattachent les cinq paquets npm à la même construction. Les 93 archives Rust ont été vérifiées contre Cargo.lock. Les quatre paquets sous MPL-2.0 sont cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0 et dtoa-short 0.3.5. Indiquer comment obtenir leurs fichiers sources sous `revue/canvas/rust/sources/` et conserver leurs conditions. La [MPL, sections 3.1 à 3.4](https://www.mozilla.org/en-US/MPL/2.0/) vise les fichiers couverts. Le seul verrou npm ne permettait pas de repérer ces dépendances. |
+| WebAssembly, OCR et données | Les 33 fichiers contrôlés sont identiques entre architectures. `revue/wasm/` complète les notices du moteur QuickJS, d’Unicode, des bibliothèques d’exécution, des codecs PDF et de neuf modules du worker OCR. Conserver les crédits de l’Independent JPEG Group. Le paquet de vocabulaire zxcvbn impose de conserver sa notice, qui distingue les deux sources de données et renvoie aux [conditions de l’EFF](https://www.eff.org/copyright). |
+| Node.js et SQLCipher | Les licences livrées correspondent aux textes des deux archives de `amont/`. Conserver notamment les mentions de Node.js et de ses composants, celles de SQLCipher Community 4.21.0, du pilote better-sqlite3 et d’OpenSSL. Les sources et options de compilation du module natif sont accessibles avec l’archive applicative et les sources complémentaires. |
+| Système Debian | 85 paquets par variante, 82 fichiers copyright distincts, trois répertoires partagés avec gcc-14-base, 58 paquets sources et 185 fichiers vérifiés. `revue/systeme/` associe chaque binaire à sa notice et au descripteur Debian. Conserver les licences communes et les sources des utilitaires, de Berkeley DB et des bibliothèques qui les utilisent. Les paquets système restent sous leurs licences respectives. Voir la [politique Debian](https://www.debian.org/doc/debian-policy/ch-docs.html#copyright-information), [Sleepycat, clause 3](https://spdx.org/licenses/Sleepycat.html) et [LGPL 2.1, section 6](https://spdx.org/licenses/LGPL-2.1-only.html). |
+
+## Modalités de diffusion retenues
+
+1. Mettre à disposition des destinataires, sans surcoût, les trois archives du tag `0.1.0-beta.9.1-sources` sur le même dépôt Docker Hub. Il s’agit du code de l’application, du kit Compose avec le lanceur modifié et du dossier complémentaire. Les annoncer sur la fiche de l’image, avec les empreintes et un moyen simple de les extraire. Cette méthode permet un accès depuis le même emplacement pour les composants sous [GPLv2, section 3](https://spdx.org/licenses/GPL-2.0-only.html). Un miroir GitHub peut compléter cet accès.
+2. Préserver ces fichiers et leurs avis de licence pendant la diffusion. Tester le téléchargement avec les droits d’un destinataire. En cas de changement, relier la nouvelle empreinte aux fichiers effectivement fournis. L’[AGPLv3, sections 5, 6, 7 et 13](https://spdx.org/licenses/AGPL-3.0-only.html) traite notamment des mentions, de l’accès aux sources et des versions modifiées utilisées en réseau. Pour une telle version, offrir aux utilisateurs concernés un accès visible et gratuit à ses propres sources. Le lien du candidat vers la racine du dépôt ne suffit pas à lui seul à identifier une version modifiée.
+3. Les services Euro-Office, ClamAV et Caddy sont construits séparément par Compose. Aucune conclusion de cette revue ne couvre la redistribution de leurs images. Vérifier leurs propres licences, sources et marques avant toute redistribution distincte.
+
+## Limites des preuves
+
+Les signatures de publication de Canvas et les rapprochements binaires ne permettent pas de reconstituer chaque objet Skia après optimisation. Les révisions exactes des compilateurs de QuickJS et d’OpenJPEG restent indéterminées. Des textes supplémentaires sont joints par prudence, sans prétendre que chaque objet des chaînes de compilation est présent dans le binaire. Les sources et notices fournies couvrent les dépendances identifiées. Une nouvelle compilation, même à partir du même tag, doit être comparée à ces deux manifestes.
+
+Le générateur du dépôt a été étendu après le tag. Pour vérifier une future construction avec les dépendances installées, exécuter `npm run licenses:check`, `node scripts/license-audit.mjs --notices --strict` et `node --test scripts/license-audit.test.mjs`. Un contrôle séparé des dépendances natives reste nécessaire.

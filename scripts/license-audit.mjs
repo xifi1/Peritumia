@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
+import { inflateSync } from "node:zlib";
 
 const read = (path) => readFileSync(path, "utf8");
 const hash = (value) => createHash("sha256").update(value).digest("hex");
@@ -87,6 +88,79 @@ if (
 )
   throw new Error("Texte AGPL absent.");
 
+// Bind each supplement to the tarball reviewed, even on a different host.
+const supplements = JSON.parse(read("third-party/npm-notices.json"));
+for (const [id, { files, integrity }] of Object.entries(supplements.packages)) {
+  const found = packages.find(
+    (entry) => entry.name + "@" + entry.version === id,
+  );
+  if (!found || found.integrity !== integrity || !integrity || !files.length)
+    throw new Error("Compléments à réexaminer pour " + id);
+  for (const file of files) {
+    const doc = supplements.documents[file];
+    if (!doc?.text || !doc.source || hash(doc.text) !== doc.sha256)
+      throw new Error("Notice complémentaire absente ou altérée : " + file);
+  }
+}
+
+// An explicit list avoids treating the Copyright.es.js icon as a notice.
+const nestedNotices = {
+  "pdfjs-dist": [
+    "cmaps/LICENSE",
+    "iccs/LICENSE",
+    "standard_fonts/LICENSE_FOXIT",
+    "standard_fonts/LICENSE_LIBERATION",
+    "wasm/LICENSE_JBIG2",
+    "wasm/LICENSE_OPENJPEG",
+    "wasm/LICENSE_PDFJS_JBIG2",
+    "wasm/LICENSE_PDFJS_OPENJPEG",
+    "wasm/LICENSE_PDFJS_QCMS",
+    "wasm/LICENSE_QCMS",
+  ],
+  "@zxcvbn-ts/language-common": ["THIRD_PARTY_LICENSES.md"],
+  "tesseract.js": [
+    "dist/tesseract.min.js.LICENSE.txt",
+    "dist/worker.min.js.LICENSE.txt",
+  ],
+  "reflect-metadata": ["CopyrightNotice.txt"],
+  tslib: ["CopyrightNotice.txt"],
+  jszip: ["lib/license_header.js"],
+};
+
+function metricNotices(directory) {
+  const metrics = join(directory, "lib");
+  const files = readdirSync(metrics)
+    .filter(
+      (name) =>
+        name.endsWith(".compressed.json") &&
+        name !== "all-encodings.compressed.json",
+    )
+    .sort();
+  if (files.length !== 14)
+    throw new Error("Les métriques Adobe PDF Core 14 ont changé.");
+  const credits = files.map((name) => {
+    const data = Buffer.from(JSON.parse(read(join(metrics, name))), "base64");
+    const font = JSON.parse(
+      inflateSync(data, { maxOutputLength: 2 ** 20 }).toString(),
+    );
+    if (
+      name !== font.FontName + ".compressed.json" ||
+      !font.Notice?.includes("Adobe")
+    )
+      throw new Error("Mention Adobe absente ou inattendue dans " + name);
+    return font.FontName + "\n" + font.Notice;
+  });
+  return [
+    "Métriques PDF Core 14 converties au format JSON et compressées dans @pdf-lib/standard-fonts.",
+    read("third-party/licenses/Adobe-AFM.txt"),
+    ...credits,
+    "afm — https://github.com/chbrown/afm",
+    read("third-party/licenses/afm-MIT.txt"),
+    "base64-arraybuffer — https://github.com/niklasvh/base64-arraybuffer",
+    read("third-party/licenses/base64-arraybuffer.txt"),
+  ].join("\n\n");
+}
+
 if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
   let notices =
     "PERITUMIA — NOTICES DE DISTRIBUTION\n\n" +
@@ -106,12 +180,18 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
     "\n\n";
   let count = 0;
   const metadataOnly = [];
+  const credits = new Map();
   for (const entry of packages) {
     if (!existsSync(join(entry.path, "package.json"))) continue; // optional binary for another platform
     const pkg = JSON.parse(read(join(entry.path, "package.json")));
+    if (pkg.version !== entry.version)
+      throw new Error(
+        "Version installée différente du verrou pour " + entry.path,
+      );
     const paths = readdirSync(entry.path).filter((name) =>
       /^(licen[sc]e|copying|copyright|notice|ofl)([.-]|$)/i.test(name),
     );
+    paths.push(...(nestedNotices[entry.name] ?? []));
     notices += `\n${"=".repeat(72)}\n${entry.name}@${entry.version}\nLicence déclarée : ${entry.declaredLicense || "voir fichier fourni"}\nLicence examinée : ${entry.reviewedLicense}\n`;
     notices +=
       JSON.stringify(
@@ -123,6 +203,8 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
         null,
         2,
       ) + "\n";
+    if (entry.name === "@pdf-lib/standard-fonts")
+      notices += "\n" + metricNotices(entry.path) + "\n";
     if (paths.length)
       for (const file of paths) {
         const full = join(entry.path, file);
@@ -141,7 +223,41 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
         for (const item of files)
           notices += `\n--- ${item.name} ---\n${item.text}\n`;
       }
-    else {
+    else if (supplements.packages[entry.name + "@" + entry.version]) {
+      const id = entry.name + "@" + entry.version;
+      const { files } = supplements.packages[id];
+      notices +=
+        "Voir les notices complémentaires en annexe : " +
+        files.join(", ") +
+        "\n";
+      for (const file of files) {
+        if (!credits.has(file)) credits.set(file, new Set());
+        credits.get(file).add(id);
+      }
+    } else {
+      // Outside the reviewed Linux targets, refer to the parent package
+      // only for its own license and only when its installed version matches.
+      const parent = entry.name.startsWith("@esbuild/")
+        ? "esbuild"
+        : entry.name.startsWith("@napi-rs/canvas-")
+          ? "@napi-rs/canvas"
+          : entry.name.startsWith("@rolldown/binding-")
+            ? "rolldown"
+            : undefined;
+      if (
+        parent &&
+        !entry.name.includes("linux-") &&
+        packages.some(
+          (p) =>
+            p.name === parent &&
+            p.version === entry.version &&
+            existsSync(join(p.path, "package.json")),
+        )
+      ) {
+        notices += `Licence du projet dans la section ${parent}@${entry.version}. La composition de cette variante hors Linux n’a pas été vérifiée.\n`;
+        count++;
+        continue;
+      }
       const readme = readdirSync(entry.path).find((name) =>
         /^readme([.]|$)/i.test(name),
       );
@@ -174,12 +290,21 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
     }
     count++;
   }
+  if (process.argv.includes("--strict") && metadataOnly.length)
+    throw new Error("Notices à examiner : " + metadataOnly.join(", "));
+  notices += "\nNOTICES COMPLÉMENTAIRES\n";
+  for (const [file, ids] of credits) {
+    const doc = supplements.documents[file];
+    notices += "\n--- " + file + " · " + [...ids].join(", ") + " ---\n";
+    notices += doc.source + "\n" + doc.scope + "\n\n" + doc.text + "\n";
+  }
   notices +=
     "\nINVENTAIRE DU VERROU (toutes plateformes ; les binaires facultatifs absents ne sont pas distribués dans ce build)\n" +
     inventory;
   writeFileSync("public/third-party-notices.txt", notices);
   console.log(
-    `${count} paquets installés inclus dans les notices ; ${metadataOnly.length} sans fichier autonome : ${metadataOnly.join(", ")}`,
+    `${count} paquets installés, ${credits.size} notices complémentaires. ${metadataOnly.length} sans texte autonome ni complément.` +
+      (metadataOnly.length ? " " + metadataOnly.join(", ") : ""),
   );
 }
 console.log(
