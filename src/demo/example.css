@@ -31,6 +31,7 @@ body:has(.sample[open]) {
 .sample-footer,
 .sample-footer > *,
 .sample-source,
+.sample-related,
 .sample-paper h3 {
   display: flex;
   align-items: center;
@@ -242,6 +243,44 @@ body:has(.sample[open]) {
 .sample-events p {
   color: var(--lp-muted);
 }
+.sample-choice {
+  padding-block: 18px 22px;
+}
+.sample-choice fieldset {
+  border: none;
+  min-width: 0;
+  padding: 0;
+  margin: 0 0 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+}
+.sample-choice legend {
+  padding: 0;
+  margin-bottom: 6px;
+  color: var(--lp-muted);
+}
+.sample-choice label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  cursor: pointer;
+}
+.sample-choice input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  color-scheme: light dark;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.sample-choice p {
+  padding: 14px 16px;
+  background: var(--lp-bg);
+  white-space: pre-line;
+}
 .sample-clause > div {
   display: flex;
   flex-wrap: wrap;
@@ -377,7 +416,8 @@ body:has(.sample[open]) {
   margin-top: 20px;
   font-size: 14px;
 }
-.sample-source {
+.sample-source,
+.sample-related {
   display: inline-flex;
   margin-top: 14px;
   color: var(--accent);
@@ -402,6 +442,7 @@ body:has(.sample[open]) {
   padding: 0;
 }
 .lp .sample-source:hover,
+.lp .sample-related:hover,
 .sample-footer :is(a, button):hover {
   text-decoration: underline;
   text-underline-offset: 4px;

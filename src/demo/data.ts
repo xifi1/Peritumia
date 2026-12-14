@@ -283,7 +283,7 @@ const brumes: DemoMatter = {
           source: {
             label: "Code de commerce, art. L. 133-3",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021486442",
-            rule: "Le destinataire dispose des trois jours suivant la réception, hors jours fériés, pour notifier au transporteur une protestation motivée par recommandé ou acte extrajudiciaire. Une demande d’expertise au titre de l’article L. 133-4 formée dans ce délai vaut protestation.",
+            rule: "Pour l’avarie ou la perte partielle dans ce transport intérieur entre professionnels, le destinataire doit en principe notifier au transporteur une protestation motivée par lettre recommandée ou acte extrajudiciaire dans les trois jours suivant la réception, hors jours fériés. Une demande d’expertise au titre de l’article L. 133-4 formée dans ce délai vaut protestation.",
           },
         },
         {
@@ -379,7 +379,7 @@ const rivage: DemoMatter = {
     "Epsilon négocie la maintenance de son logiciel avec Services Zêta. En cas de panne bloquante, le prestataire propose de plafonner sa responsabilité à 1 440 € sans garantir de délai de rétablissement. Son dernier projet supprime aussi la clause de restitution des données.",
   pieces: [
     {
-      title: "Version A · Référence du contrat",
+      title: "Version A · Projet initial",
       date: "2026-06-01",
       body: `Client : Société Démo Client Epsilon. Prestataire : Société Démo Services Zêta. Projet du 1er juin 2026, non signé. Identités et données entièrement fictives.
 
@@ -451,7 +451,9 @@ Sortie · Le préavis à l’échéance passerait de trente à quatre-vingt-dix 
 
 Clause 6 à proposer · « À la fin du contrat, le prestataire remet au client, sans surcoût et par un canal sécurisé, un export CSV des données du client accompagné d’une description des champs, dans les dix jours suivant sa demande. Pour les données personnelles traitées pour le compte du client, celui-ci peut choisir leur suppression au lieu de leur restitution. Le prestataire détruit les copies de ces données, sauf si le droit de l’Union ou d’un État membre en impose la conservation. »
 
-Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400 € supplémentaires. Le délai proposé passerait de trente à soixante jours après émission de la facture. Vérifier la nature des factures. Pour une facture périodique au sens fiscal, le plafond est de quarante-cinq jours après émission (article L. 441-10, I, du code de commerce). Faire chiffrer séparément l’assistance à la migration.`,
+Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400 € supplémentaires. Le délai proposé passerait de trente à soixante jours après émission de la facture. Vérifier la nature des factures. Pour une facture périodique au sens fiscal, le plafond est de quarante-cinq jours après émission (article L. 441-10, I, du code de commerce).
+
+Migration · La maintenance seule ne permet pas de savoir si Zêta fournit un service de traitement de données au sens de l’article 2, point 8, du règlement (UE) 2023/2854. Vérifier les prestations et les exceptions de l’article 31. Si l’article 29 s’applique, les frais de changement de fournisseur sont plafonnés aux coûts directement liés à ce changement, puis interdits à compter du 12 janvier 2027. Isoler dans le devis les prestations supplémentaires réellement distinctes.`,
       refs: [1, 2, 3],
     },
   ],
@@ -583,7 +585,7 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
           source: {
             label: "Code civil, art. 1170",
             url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041115",
-            rule: "Le juge répute la clause non écrite si elle vide de sa substance un engagement essentiel du débiteur. Le texte ne fixe aucun seuil chiffré.",
+            rule: "Une clause qui vide de sa substance une obligation essentielle du débiteur est réputée non écrite. Le texte ne fixe aucun seuil chiffré.",
           },
         },
         {
@@ -637,7 +639,7 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
           source: {
             label: "RGPD, art. 4, points 7 et 8",
             url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_4",
-            rule: "La qualification dépend des responsabilités effectives de chaque partie dans le traitement des données personnelles.",
+            rule: "Le responsable du traitement en détermine les finalités et les moyens, seul ou avec d’autres. Le sous-traitant traite les données personnelles pour son compte. Les rôles dépendent des fonctions réellement exercées.",
           },
         },
         {
@@ -651,13 +653,13 @@ Budget · Le forfait annuel passerait de 12 000 € à 14 400 € HT, soit 2 400
           source: {
             label: "RGPD, art. 28, § 3, g) et § 9",
             url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679#art_28",
-            rule: "L’acte écrit doit organiser ce choix en fin de prestation et prévoir la destruction des copies, sauf conservation imposée par le droit de l’Union ou d’un État membre.",
+            rule: "L’écrit encadrant la sous-traitance doit prévoir qu’en fin de prestation, le sous-traitant supprime ou renvoie les données personnelles au choix du responsable du traitement et détruit les copies, sauf conservation imposée par le droit de l’Union ou d’un État membre.",
           },
         },
       ],
       work: 1,
       action:
-        "Annexer un inventaire des données à restituer et demander un export d’essai avant signature. Préciser le format, le délai et la gratuité de l’export, puis obtenir un devis distinct pour l’assistance à la migration.",
+        "Annexer un inventaire des données à restituer et demander un export d’essai avant signature. Négocier le format, le délai et la gratuité de l’export. Avant d’accepter un devis de migration, vérifier si le règlement (UE) 2023/2854 limite ou interdit les frais de changement de fournisseur.",
     },
   ],
 };
@@ -762,7 +764,7 @@ const verriere: DemoMatter = {
           source: {
             label: "Cass. 3e civ., 29 janv. 2026, n° 24-14.982",
             url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053430199",
-            rule: "Le bailleur doit envoyer les justificatifs demandés au locataire. Les tenir à sa disposition ne suffit pas.",
+            rule: "Pour un bail commercial soumis à l’article R. 145-36, le bailleur doit adresser au locataire qui les demande les justificatifs des charges imputées. Les tenir à sa disposition ne suffit pas."
           },
           evidence: {
             piece: 3,

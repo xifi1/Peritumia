@@ -52,6 +52,7 @@ export default function Library({ id }: { id: string }) {
           <MagnifyingGlass size={18} />
           <input
             autoComplete="off"
+            spellCheck={false}
             type="search"
             aria-label="Rechercher un modèle"
             placeholder="Rechercher un modèle…"

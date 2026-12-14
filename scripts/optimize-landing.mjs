@@ -6,6 +6,9 @@ for (const name of [
   "workspace",
   "research",
   "templates",
+  "questionnaire",
+  "agents",
+  "prebilling",
   "analysis",
 ]) {
   const image = await loadImage(`public/landing/${name}.jpg`);

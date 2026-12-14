@@ -15,6 +15,7 @@ import {
   MagnifyingGlass,
   X,
 } from "@phosphor-icons/react";
+import { journeys, journeyHref } from "./journeys";
 import { matters, type DemoMatter } from "./data";
 
 export const formatDay = (date: string) =>
@@ -271,6 +272,20 @@ const searchable: Result[] = matters.flatMap((matter) => {
   return results;
 });
 
+for (const item of journeys) {
+  const matter = matters.find((m) => m.id === item.matter)!;
+  searchable.push({
+    title: item.title,
+    description: "Parcours · " + matter.title,
+    index: normalize(
+      [item.title, item.group, item.detail, item.keywords, matter.title].join(
+        " ",
+      ),
+    ),
+    route: "parcours/" + item.slug,
+  });
+}
+
 export function Finder({ open, close }: { open: Open; close: () => void }) {
   const [value, setValue] = useState("");
   const words = normalize(value).split(" ");
@@ -296,7 +311,7 @@ export function Finder({ open, close }: { open: Open; close: () => void }) {
           if (!["ArrowDown", "ArrowUp"].includes(event.key)) return;
           const elements = [
             ...event.currentTarget.querySelectorAll<HTMLElement>(
-              "input,button",
+              "input,button,a",
             ),
           ];
           const index = elements.indexOf(event.target as HTMLElement);
@@ -312,8 +327,9 @@ export function Finder({ open, close }: { open: Open; close: () => void }) {
           <input
             type="search"
             autoComplete="off"
+            spellCheck={false}
             aria-label="Recherche locale"
-            placeholder="Dossier, pièce, article, arrêt…"
+            placeholder="Dossier, pièce, article, parcours…"
             value={value}
             onChange={(event) => setValue(event.target.value)}
             onKeyDown={(event) => {
@@ -321,6 +337,13 @@ export function Finder({ open, close }: { open: Open; close: () => void }) {
             }}
           />
         </label>
+        <a
+          className="visit-link visit-search-demo"
+          href={journeyHref("recherche-locale")}
+          onClick={close}
+        >
+          Essayer la recherche sémantique locale <ArrowUpRight size={15} />
+        </a>
         <p role="status">
           {!results.length
             ? "Aucun résultat. Essayez un nom ou une référence."

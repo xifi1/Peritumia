@@ -3,13 +3,19 @@ import {
   ArrowRight,
   ArrowUpRight,
   Plus,
-  Check,
+  Path,
+  ChatText,
+  Receipt,
+  X,
+  MagnifyingGlassMinus,
+  MagnifyingGlassPlus,
+  ArrowsOutSimple,
   BookOpen,
-  Buildings,
   Files,
   Scales,
   PenNib,
 } from "@phosphor-icons/react";
+import { journeyHref } from "./demo/journeys";
 import "./landing.css";
 import SiteHeader from "./SiteHeader";
 import { useInitialAnchor } from "./useInitialAnchor";
@@ -23,52 +29,93 @@ const uses = [
   {
     label: "Rechercher",
     icon: BookOpen,
-    title: "Remontez à la source.",
+    title: "Des mots du client aux sources.",
     description:
-      "Le bailleur doit-il envoyer les factures au locataire ou peut-il se contenter de les tenir à disposition ? Retrouvez les textes et les arrêts pertinents avec Openlegi.",
+      "Avant de signer, le client veut savoir comment sortir du contrat à l’échéance. Retrouvez le préavis proposé dans chaque projet, même si la question ne reprend pas les mots de la clause.",
+    links: [
+      ["recherche-locale", "Essayer la recherche sémantique locale"],
+      ["publications", "Citer une publication officielle"],
+    ],
     example: "Lire l’analyse du bail commercial",
     href: "/demo#verriere/assistant/1",
-    points: [
-      "Recherche en droit français",
-      "Liens vers les sources juridiques",
-      "Citations reliées aux pièces du dossier",
-    ],
     image: "/landing/research.webp",
-    alt: "L’atelier de recherche juridique Peritumia avec son champ de question et ses suggestions.",
+    alt: "Recherche dans les dossiers du cabinet avec les extraits des pièces retrouvées.",
   },
   {
     label: "Analyser",
     icon: Files,
-    title: "Faites parler vos pièces.",
+    title: "Quelle version retenir ?",
     description:
-      "Une clause promet une intervention sous 48 heures ouvrées. Garantit-elle la remise en service du logiciel ? Comparez les versions du contrat et anticipez les arguments du prestataire.",
+      "Imaginez la suite en 2027. Le contrat signé et son avenant indiquent deux préavis différents. Vérifiez la date de notification et le champ de chaque clause avant de retenir un délai.",
+    links: [
+      ["comparaison", "Comparer le contrat et son avenant"],
+      ["negociation", "Négocier une clause dans Word"],
+    ],
     example: "Examiner la clause de responsabilité",
     href: "/demo#rivage/assistant/1",
-    points: [
-      "Analyse des risques contractuels",
-      "Comparaison de versions A et B",
-      "Synthèse et chronologie du dossier",
-    ],
     image: "/landing/analysis.webp",
-    alt: "Les modèles Peritumia pour la rédaction, l’analyse des risques et la comparaison de contrats.",
+    alt: "Comparaison des passages du contrat et de son avenant avec les documents sources.",
   },
   {
     label: "Rédiger",
     icon: PenNib,
-    title: "Du premier plan à l’acte.",
+    title: "Du modèle à l’acte relu.",
     description:
-      "Précisez la pièce à obtenir, son détenteur et ce qu’elle permettrait d’établir. Préparez une demande de production, puis reprenez le projet dans Euro-Office, l’éditeur Word intégré.",
-    example: "De la question de preuve au projet de demande",
-    href: "/demo#brumes/assistant/1",
-    points: [
-      "Contrats, assignations et conclusions",
-      "Édition et historique des versions",
-      "Export Word et PDF",
+      "Préparez un document Word dans Euro-Office. À partir d’une sélection, vérifiez les termes à envoyer à Judilibre, puis commentez la portée de l’arrêt retenu.",
+    links: [
+      ["jurisprudence-word", "Insérer une décision commentée"],
+      ["signature-simple", "Simuler une signature simple"],
     ],
+    example: "Parcourir les modèles juridiques",
+    href: "/demo#modeles",
     image: "/landing/templates.webp",
-    alt: "La bibliothèque de modèles juridiques Peritumia : assignation, défense, réponse aux conclusions et mise en demeure.",
+    alt: "Bibliothèque de modèles de rédaction juridique du cabinet.",
   },
-];
+  {
+    label: "Clients",
+    icon: ChatText,
+    title: "Demandez les précisions utiles.",
+    description:
+      "Des tables ont été livrées endommagées. Adaptez les questions aux réponses du restaurant, puis choisissez les faits à reprendre dans le courrier.",
+    links: [
+      ["questionnaire", "Répondre au questionnaire client"],
+      ["connecteurs", "Classer un courriel et vérifier une date"],
+    ],
+    example: "Consulter le suivi client",
+    href: "/demo#brumes/client",
+    image: "/landing/questionnaire.webp",
+    alt: "Questionnaire du cabinet pour recueillir les informations du client.",
+  },
+  {
+    label: "Automatiser",
+    icon: Path,
+    title: "À réception des justificatifs.",
+    description:
+      "Définissez les pièces attendues et le responsable du suivi. Programmez un contrôle local, puis relisez le rapport avant de lancer la procédure interne.",
+    links: [
+      ["declencheurs", "Déclencher une procédure"],
+      ["agents", "Programmer un agent du dossier"],
+    ],
+    example: "Voir les échéances du cabinet",
+    href: "/demo#echeancier",
+    image: "/landing/agents.webp",
+    alt: "Gestion des automatisations et des contrôles du dossier.",
+  },
+  {
+    label: "Honoraires",
+    icon: Receipt,
+    title: "Des diligences au règlement.",
+    description:
+      "Choisissez les lignes à facturer, à offrir ou à reporter. Exportez la préfacture en CSV. Vous émettez la facture dans votre logiciel de facturation, puis suivez le règlement dans Peritumia.",
+    links: [
+      ["prefacturation", "Préparer les honoraires et imputer un règlement"],
+    ],
+    example: "Ouvrir le dossier du restaurant",
+    href: "/demo#brumes",
+    image: "/landing/prebilling.webp",
+    alt: "Préfacturation des diligences et suivi des règlements du dossier.",
+  },
+] as const;
 const questions = [
   [
     "Quel est le modèle de Peritumia ?",
@@ -84,12 +131,12 @@ const questions = [
   ],
   [
     "Comment sont traités les documents ?",
-    "Les dossiers sont conservés dans la base de votre installation, sur votre ordinateur ou votre serveur. Les demandes et les extraits de pièces sélectionnés sont transmis au fournisseur IA choisi. Le mode temporaire évite leur conservation dans la base Peritumia ; Euro-Office conserve toutefois son propre cache de travail. Vous gérez l’hébergement et les sauvegardes.",
+    "Votre installation conserve les dossiers. Pour l’édition, l’instance Euro-Office configurée reçoit le document complet et conserve un cache de travail. Le service d’IA sollicité reçoit la demande et les extraits inclus. Le mode temporaire évite d’enregistrer la conversation et les nouveaux imports dans Peritumia. Il n’efface ni les documents existants, ni le journal de sécurité, ni les copies éventuelles chez un prestataire.",
   ],
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
     (publicSite
-      ? "Vous pouvez explorer les dossiers fictifs de la démo en lecture seule. Les réponses de l’assistant sont préparées à l’avance. Le site public ne permet pas de déposer vos documents et il ne propose pas de compte en ligne. "
+      ? "Les parcours utilisent des dossiers fictifs et des analyses préparées à l’avance. La démo ne fournit pas de consultation personnalisée. Elle ne signe aucun document et ne déclenche aucun envoi ni paiement. Le site public ne permet pas de déposer vos documents et il ne propose pas de compte en ligne. "
       : "Cette installation donne accès à l’application en mode test. ") +
       "Vous pouvez installer Peritumia avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
   ],
@@ -111,56 +158,121 @@ const questions = [
   ],
 ];
 
+function Screenshot({
+  image,
+  alt,
+  label,
+  hero = false,
+}: {
+  image: string;
+  alt: string;
+  label: string;
+  hero?: boolean;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [zoom, setZoom] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+  return (
+    <>
+      <button
+        type="button"
+        className="lp-screenshot"
+        aria-haspopup="dialog"
+        aria-label={"Agrandir la capture · " + label}
+        onClick={() => {
+          setExpanded(true);
+          dialog.current?.showModal();
+        }}
+      >
+        <img
+          src={image}
+          srcSet={`${image.replace(".webp", "-720.webp")} 720w, ${image} 1440w`}
+          sizes={
+            hero
+              ? "(max-width: 1050px) 84vw, 940px"
+              : "(max-width: 767px) 88vw, 55vw"
+          }
+          alt={alt}
+          width="1440"
+          height="960"
+          loading={hero ? "eager" : "lazy"}
+        />
+        <span>
+          <ArrowsOutSimple size={17} aria-hidden="true" />
+        </span>
+      </button>
+      <dialog
+        ref={dialog}
+        className="lp-viewer"
+        aria-label={label}
+        onClose={() => {
+          setExpanded(false);
+          setZoom(false);
+          dialog.current?.querySelector(".lp-canvas")?.scrollTo(0, 0);
+        }}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) dialog.current?.close();
+        }}
+      >
+        <div className="lp-viewer-head">
+          <strong>{label}</strong>
+          <button
+            type="button"
+            aria-label="Taille réelle"
+            aria-pressed={zoom}
+            onClick={() => setZoom(!zoom)}
+          >
+            {zoom ? (
+              <MagnifyingGlassMinus size={20} aria-hidden="true" />
+            ) : (
+              <MagnifyingGlassPlus size={20} aria-hidden="true" />
+            )}
+          </button>
+          <button
+            type="button"
+            aria-label="Fermer la capture"
+            onClick={() => dialog.current?.close()}
+          >
+            <X size={20} aria-hidden="true" />
+          </button>
+        </div>
+        <div
+          className="lp-canvas"
+          data-zoom={zoom}
+          tabIndex={0}
+          role="region"
+          aria-label="Capture de l’application"
+        >
+          {expanded && <img src={image} alt={alt} width="1440" height="960" />}
+        </div>
+      </dialog>
+    </>
+  );
+}
+
 function WorkspacePreview() {
   return (
-    <a
-      className="lp-workspace-preview"
-      href="/demo#brumes/assistant/1"
-      aria-label="Lire l’analyse de l’article 145 dans la démo du Cabinet des Alizés"
-    >
-      <div className="lp-preview-bar">
+    <div className="lp-workspace-preview">
+      <Screenshot
+        hero
+        label="Vue d’ensemble du cabinet"
+        image="/landing/workspace.webp"
+        alt="Accueil de Peritumia avec les dossiers et les échéances du cabinet fictif."
+      />
+      <a
+        className="lp-preview-bar"
+        href="/demo#brumes/assistant/1"
+        aria-label="Lire l’analyse de l’article 145 dans la démo du Cabinet des Alizés"
+      >
         <span>
-          <Buildings size={18} aria-hidden="true" />
-          Cabinet des Alizés
+          <Scales size={18} aria-hidden="true" /> Comment obtenir une pièce
+          détenue par un tiers ?
         </span>
         <span>
           Lire l’analyse <ArrowUpRight size={17} aria-hidden="true" />
         </span>
-      </div>
-      <div className="lp-preview-matter">
-        <p className="lp-eyebrow">Atelier des Brumes c. Mobilier Solance</p>
-        <h2>Comment obtenir une pièce détenue par un tiers ?</h2>
-        <dl>
-          <div>
-            <dt>
-              <Files size={18} aria-hidden="true" />
-              Enjeu de preuve
-            </dt>
-            <dd>
-              Le vendeur conteste les réserves. Le chauffeur a annoté le verso
-              du bon de livraison.
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <Scales size={18} aria-hidden="true" />
-              Procédure civile
-            </dt>
-            <dd>
-              Le tribunal est déjà saisi. Peut-on encore invoquer l’article 145
-              ?
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <PenNib size={18} aria-hidden="true" />
-              Acte à préparer
-            </dt>
-            <dd>Demande de production du bon devant le tribunal de commerce</dd>
-          </div>
-        </dl>
-      </div>
-    </a>
+      </a>
+    </div>
   );
 }
 
@@ -190,14 +302,19 @@ function ProductTour() {
         <div>
           <h2 id="tour-title">Tout le fil de votre travail.</h2>
           <p className="lp-intro">
-            De la question de droit au projet d’acte, chaque fonctionnalité du
-            catalogue propose une démonstration sur un cas fictif.
+            Explorez les écrans de Peritumia, puis essayez les parcours du
+            cabinet sur des dossiers fictifs.
           </p>
         </div>
-        <a className="lp-text-link" href="/fonctionnalites">
-          Voir toutes les fonctionnalités{" "}
-          <ArrowRight size={17} aria-hidden="true" />
-        </a>
+        <div className="lp-tour-links">
+          <a className="lp-text-link" href="/demo#parcours">
+            Essayer les 11 parcours <ArrowRight size={17} aria-hidden="true" />
+          </a>
+          <a className="lp-text-link" href="/fonctionnalites">
+            Voir toutes les fonctionnalités{" "}
+            <ArrowRight size={17} aria-hidden="true" />
+          </a>
+        </div>
       </div>
       <div
         className="lp-tabs"
@@ -233,11 +350,13 @@ function ProductTour() {
         <div className="lp-tour-copy">
           <h3>{use.title}</h3>
           <p>{use.description}</p>
-          <ul>
-            {use.points.map((point) => (
-              <li key={point}>
-                <Check size={16} aria-hidden="true" />
-                {point}
+          <ul aria-label="Essayer dans la démo">
+            {use.links.map(([slug, label]) => (
+              <li key={slug}>
+                <a href={journeyHref(slug)}>
+                  {label}
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
               </li>
             ))}
           </ul>
@@ -246,16 +365,13 @@ function ProductTour() {
           </a>
         </div>
         <figure className="lp-tour-image">
-          <img
-            src={use.image}
-            srcSet={`${use.image.replace(".webp", "-720.webp")} 720w, ${use.image} 1440w`}
-            sizes="(max-width: 767px) 88vw, 55vw"
+          <Screenshot
+            key={use.image}
+            image={use.image}
+            label={use.label}
             alt={use.alt}
-            width="1440"
-            height="960"
-            loading="lazy"
           />
-          <figcaption>Aperçu du pilote Peritumia</figcaption>
+          <figcaption>Capture de l’application · Données fictives</figcaption>
         </figure>
       </div>
     </section>
@@ -285,9 +401,9 @@ export default function Landing() {
             </h1>
             <div className="lp-hero-aside">
               <p>
-                Un espace de travail à installer sur votre ordinateur ou le
-                serveur de votre cabinet pour rechercher, analyser et rédiger.
-                Vos accès, l’IA de votre choix.
+                Du premier échange avec le client au suivi des honoraires,
+                analysez vos pièces et rédigez vos actes sur votre ordinateur ou
+                le serveur de votre cabinet.
               </p>
               <div className="lp-hero-actions">
                 <a href="/demo" className="lp-button">
@@ -298,7 +414,7 @@ export default function Landing() {
                 </a>
               </div>
               <span className="lp-hero-note">
-                Dossiers fictifs · Lecture seule · Sans compte
+                11 parcours interactifs · Dossiers fictifs · Sans compte
               </span>
             </div>
           </div>
@@ -366,9 +482,10 @@ export default function Landing() {
             <article>
               <h3>Vos propres connexions.</h3>
               <p>
-                Reliez votre fournisseur IA et votre accès MCP Openlegi. Les
-                demandes et extraits utiles sont transmis aux services choisis
-                lors de leur utilisation.
+                La recherche sémantique dans vos pièces reste locale. Openlegi
+                et Judilibre reçoivent les critères de recherche que vous leur
+                adressez. Le service d’IA choisi reçoit votre demande et les
+                extraits inclus.
               </p>
             </article>
             <article>
@@ -382,9 +499,10 @@ export default function Landing() {
             <article>
               <h3>Un accès à distance pour votre équipe.</h3>
               <p>
-                Le mode serveur associe vos domaines à HTTPS. Votre messagerie
-                prend en charge la vérification des adresses, les invitations et
-                la récupération de compte par lien à usage unique.
+                Le mode serveur associe vos domaines à HTTPS. Si le cabinet
+                active les connecteurs, chaque membre peut autoriser la lecture
+                de ses messages IMAP ou Outlook et l’accès en lecture et en
+                écriture à son calendrier Outlook.
               </p>
             </article>
           </div>
@@ -398,7 +516,7 @@ export default function Landing() {
           <p className="lp-intro">
             Utilisez les clés de votre espace individuel ou de votre cabinet.
             Sur une installation locale, vous pouvez aussi connecter votre
-            compte ChatGPT pour utiliser votre forfait.
+            compte ChatGPT pour utiliser votre forfait éligible.
           </p>
           <ul aria-label="Fournisseurs IA compatibles">
             <li>OpenAI</li>
@@ -407,6 +525,12 @@ export default function Landing() {
             <li>Ollama</li>
             <li>Open WebUI</li>
           </ul>
+          <p className="lp-provider-note">
+            Pour vos essais, utilisez des données fictives. Ne communiquez à
+            l’IA aucune information couverte par le secret professionnel.
+            Vérifiez les sources et relisez chaque projet avant utilisation.{" "}
+            <a href="/confidentialite#cabinet">Données et services externes</a>
+          </p>
           <p className="lp-provider-note">
             Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les
             consommations des services externes restent à votre charge.
@@ -434,11 +558,12 @@ export default function Landing() {
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
               <h3>Onze nouveaux parcours pour le cabinet</h3>
               <p>
-                Avec la bêta 10, préparez un questionnaire client, négociez une
-                clause dans Word ou suivez les règlements du dossier. Avant la
-                mise à jour, vérifiez votre sauvegarde. Le dépôt public contient
-                les sources de Peritumia. Le code original est sous licence
-                AGPL-3.0-only.
+                Avant l’installation,{" "}
+                <a href="/demo#parcours">explorez les simulations</a> de
+                questionnaire client, de négociation ou de suivi d’un règlement.
+                Avant la mise à jour, vérifiez votre sauvegarde. Le dépôt public
+                contient les sources de Peritumia. Le code original est sous
+                licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a

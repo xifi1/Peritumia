@@ -10,6 +10,7 @@ import SiteFooter from "./SiteFooter";
 import SiteHeader from "./SiteHeader";
 import { normalize } from "./normalizeSearch";
 import { featureCatalog, type Feature } from "./featureCatalog";
+import { journeys } from "./demo/journeys";
 import { useInitialAnchor } from "./useInitialAnchor";
 import "./features.css";
 
@@ -18,24 +19,32 @@ const Viewer = lazy(() => import("./demo/ExampleViewer"));
 type Group = { id: string; title: string; features: Feature[] };
 const catalog = featureCatalog.flatMap<Feature>((group) => group.features);
 const fragment = "#exemple/";
+const journeyById = new Map<string, (typeof journeys)[number]>(
+  journeys.map((journey) => [journey.slug, journey]),
+);
 
 function Contents({
   groups,
   query,
   filter,
+  recentOnly,
+  setRecentOnly,
 }: {
   groups: Group[];
   query: string;
   filter: (q: string) => void;
+  recentOnly: boolean;
+  setRecentOnly: (next: boolean) => void;
 }) {
   const [current, setCurrent] = useState<string>(featureCatalog[0].id);
   const input = useRef<HTMLInputElement>(null);
   const count = groups.reduce((sum, group) => sum + group.features.length, 0);
-  function updateSearch(value: string) {
+  function updateSearch(value: string, recent = recentOnly) {
     const directory = input.current?.closest(".features-directory");
     if (directory && directory.getBoundingClientRect().top < 0)
       directory.scrollIntoView({ block: "start" });
     filter(value);
+    setRecentOnly(recent);
   }
   useEffect(() => {
     if (!groups.length) return;
@@ -88,6 +97,7 @@ function Contents({
           ref={input}
           type="search"
           autoComplete="off"
+          spellCheck={false}
           placeholder="Rechercher…"
           aria-label="Rechercher une fonctionnalité"
           value={query}
@@ -105,6 +115,14 @@ function Contents({
           </button>
         )}
       </div>
+      <label className="features-recent">
+        <input
+          type="checkbox"
+          checked={recentOnly}
+          onChange={(e) => updateSearch(query, e.target.checked)}
+        />
+        Les {journeys.length} nouveautés de la bêta 10
+      </label>
       <p role="status">
         {count} {count === 1 ? "démonstration" : "démonstrations"}
       </p>
@@ -128,6 +146,7 @@ function Contents({
 export default function Features() {
   useInitialAnchor();
   const [query, filter] = useState("");
+  const [recentOnly, setRecentOnly] = useState(false);
   const [hash, setHash] = useState("");
   const fromCatalog = useRef(false);
   useEffect(() => {
@@ -146,6 +165,8 @@ export default function Features() {
         id,
         title,
         features: features.filter((feature) => {
+          const journey = journeyById.get(feature.id);
+          if (recentOnly && !journey) return false;
           const description = normalize(
             [
               title,
@@ -153,6 +174,8 @@ export default function Features() {
               feature.description,
               feature.preview,
               feature.id,
+              journey?.title,
+              journey?.keywords,
               "keywords" in feature ? feature.keywords : "",
             ].join(" "),
           );
@@ -160,7 +183,7 @@ export default function Features() {
         }),
       }))
       .filter((group) => group.features.length);
-  }, [query]);
+  }, [query, recentOnly]);
   const selected = catalog.find((feature) => hash === fragment + feature.id);
   const matches = groups.flatMap((group) => group.features);
   const sequence = selected && !matches.includes(selected) ? catalog : matches;
@@ -182,9 +205,9 @@ export default function Features() {
           <div>
             <h1>Les fonctionnalités de Peritumia</h1>
             <p>
-              Explorez les {catalog.length} fonctionnalités à travers des cas
-              fictifs. Comparez deux clauses ou vérifiez un raisonnement en
-              consultant les textes et les décisions cités.
+              Explorez les {catalog.length} fonctionnalités sur des dossiers
+              fictifs. Essayez un questionnaire client, comparez deux clauses ou
+              vérifiez la portée d’un arrêt avant de le citer dans Word.
             </p>
             <a href="/demo" className="lp-text-link">
               Explorer Peritumia sans compte{" "}
@@ -193,7 +216,7 @@ export default function Features() {
           </div>
           <a
             className="features-preview"
-            href="#exemple/contrats"
+            href="#exemple/comparaison"
             aria-haspopup="dialog"
             onClick={openExample}
           >
@@ -206,26 +229,38 @@ export default function Features() {
             />
             <img
               className="features-screen"
-              src="/landing/workspace.webp"
-              srcSet="/landing/workspace-720.webp 720w, /landing/workspace.webp 1440w"
+              src="/landing/analysis.webp"
+              srcSet="/landing/analysis-720.webp 720w, /landing/analysis.webp 1440w"
               sizes="(max-width: 720px) 84vw, 40vw"
               width="1440"
               height="960"
               alt=""
             />
             <span>
-              <PlayCircle size={20} /> Comparer deux contrats
+              <PlayCircle size={20} /> Comparer un contrat et son avenant
             </span>
           </a>
         </div>
         <div className="features-directory">
-          <Contents groups={groups} query={query} filter={filter} />
+          <Contents
+            groups={groups}
+            query={query}
+            filter={filter}
+            recentOnly={recentOnly}
+            setRecentOnly={setRecentOnly}
+          />
           <div className="features-groups">
             {!groups.length && (
               <div className="features-empty">
                 <h2>Aucun résultat</h2>
                 <p>Essayez « contrat », « audience » ou « veille ».</p>
-                <button className="lp-text-link" onClick={() => filter("")}>
+                <button
+                  className="lp-text-link"
+                  onClick={() => {
+                    filter("");
+                    setRecentOnly(false);
+                  }}
+                >
                   Afficher toutes les fonctionnalités
                 </button>
               </div>

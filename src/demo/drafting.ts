@@ -231,14 +231,25 @@ export const drafting = {
         note: "Ces questions sont réservées au client et à son conseil.",
       },
       {
-        kind: "document",
+        kind: "choice",
         label: "Réponse",
-        title: "Contre-proposition à soumettre à Zêta",
-        paragraphs: [
-          "En cas d’incident bloquant, le prestataire commence le diagnostic dans les huit heures ouvrées suivant le signalement.",
-          "Dans les *vingt-quatre heures ouvrées suivant ce même signalement*, il rétablit le service ou fournit une solution de contournement permettant la reprise de l’activité.",
+        title: "Contre-proposition dans Word · Révision à relire",
+        question: "Quelle variante soumettre à l’accord d’Epsilon ?",
+        options: [
+          [
+            "Position du cabinet",
+            "En cas d’incident bloquant, le prestataire commence le diagnostic dans les huit heures ouvrées suivant le signalement. Il *rétablit le service* dans les vingt-quatre heures ouvrées suivant ce même signalement.",
+          ],
+          [
+            "Repli",
+            "En cas d’incident bloquant, le prestataire commence le diagnostic dans les huit heures ouvrées suivant le signalement. Dans les vingt-quatre heures ouvrées suivant ce même signalement, il rétablit le service *ou fournit une solution de contournement* permettant la reprise de l’activité.",
+          ],
         ],
-        note: "Ces deux délais sont proposés à la négociation. Il reste à convenir des horaires d’assistance et du canal de signalement qui fera courir les délais.",
+        note: "Précisez les horaires et le canal de signalement. La révision reste un projet. Pour engager irrévocablement Epsilon par une offre, son avocat doit obtenir une autorisation spéciale écrite.",
+        source: {
+          label: "Code de déontologie des avocats, art. 8 · Mandat",
+          url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047776446",
+        },
       },
     ],
     link: {

@@ -11,6 +11,7 @@ import {
   ArrowUpRight,
   Buildings,
   CalendarBlank,
+  ChartBar,
   CaretLeft,
   CaretRight,
   FileText,
@@ -22,12 +23,16 @@ import {
   LockSimple,
   MagnifyingGlass,
   PlayCircle,
+  Path,
   Scales,
   SidebarSimple,
   Sparkle,
 } from "@phosphor-icons/react";
 import { MatterList } from "../MatterList";
 import { matters } from "./data";
+import { Practice, SourcesDirectory } from "./CabinetViews";
+import { journeys, journeyHref } from "./journeys";
+import { JourneyBrowser } from "./JourneyBrowser";
 import {
   Assistant,
   calendar,
@@ -44,10 +49,13 @@ const active = matters.filter((m) => !m.closedAt);
 const pieces = matters.flatMap((m) => m.pieces.map(() => ({ matterId: m.id })));
 const pages = [
   ["accueil", "Vue d’ensemble", House],
+  ["parcours", "Parcours du cabinet", Path],
+  ["pilotage", "Pilotage", ChartBar],
   ["assistant", "Assistant juridique", Sparkle],
   ["modeles", "Modèles juridiques", Files],
   ["dossiers", "Mes dossiers", FolderOpen],
   ["documents", "Mes documents", FileText],
+  ["sources", "Sources juridiques", BookOpen],
   ["echeancier", "Échéancier", CalendarBlank],
 ] as const;
 const hash = () => location.hash.slice(1);
@@ -68,11 +76,18 @@ function Home({ open }: { open: Open }) {
   return (
     <div className="home-content">
       <div className="home-intro">
-        <h1>Votre espace de travail</h1>
-        <p className="home-introduction">
-          Explorez les dossiers fictifs du Cabinet des Alizés au 12 décembre
-          2026.
-        </p>
+        <div>
+          <h1>Votre espace de travail</h1>
+          <p className="home-introduction">
+            Explorez les dossiers fictifs du Cabinet des Alizés au 12 décembre
+            2026. Les analyses sont préparées à l’avance et ne constituent pas
+            une consultation personnalisée.
+          </p>
+        </div>
+        <a className="visit-action" href="#parcours">
+          <Path size={18} /> Essayer les {journeys.length} parcours{" "}
+          <ArrowRight size={16} />
+        </a>
       </div>
       <section className="visit-feature" aria-label="Analyse du dossier">
         <div className="visit-meta">
@@ -189,6 +204,9 @@ function Directory({ closed }: { closed: boolean }) {
     <div className="matter-directory">
       <div className="directory-heading">
         <h1>Mes dossiers</h1>
+        <a className="visit-link" href={journeyHref("connecteurs")}>
+          Classer un message <ArrowUpRight size={16} />
+        </a>
       </div>
       <MatterList
         matters={matters}
@@ -305,7 +323,7 @@ export default function DemoWorkspace() {
       <div className="visit-exit">
         <a href="/fonctionnalites#sommaire">
           <PlayCircle size={18} />
-          Toutes les démos
+          Fonctionnalités
         </a>
         <a href="/#installation">
           <ArrowUpRight size={18} />
@@ -314,6 +332,10 @@ export default function DemoWorkspace() {
         <a href="/licence">
           <BookOpen size={18} />
           Licence et sources
+        </a>
+        <a href="/confidentialite#demo">
+          <LockSimple size={18} />
+          Confidentialité
         </a>
         <a href="/" className="visit-mobile">
           <ArrowUpRight size={18} />
@@ -375,8 +397,17 @@ export default function DemoWorkspace() {
             <kbd>⌘ K</kbd>
           </button>
           <span className="visit-mode">
-            <LockSimple size={15} />
-            Lecture seule
+            {page === "parcours" ? (
+              <>
+                <Path size={15} />
+                Simulation
+              </>
+            ) : (
+              <>
+                <LockSimple size={15} />
+                Lecture seule
+              </>
+            )}
           </span>
           <a className="visit-return" href="/">
             Retour au site
@@ -395,6 +426,9 @@ export default function DemoWorkspace() {
           />
         ) : (
           <div className="matter-journey">
+            {page === "pilotage" && <Practice />}
+            {page === "sources" && <SourcesDirectory />}
+            {page === "parcours" && <JourneyBrowser slug={section} />}
             {page === "dossiers" && <Directory closed={section === "clos"} />}
             {page === "documents" && <Documents kind="works" open={open} />}
             {page === "echeancier" && <Schedule />}

@@ -18,6 +18,13 @@ export const featureCatalog = [
           "Avec Ctrl K ou ⌘ K, retrouvez un dossier, un passage de pièce, un courriel, une décision ou un travail accessible. Élargissez la recherche aux termes voisins.",
       },
       {
+        id: "recherche-locale",
+        preview: "Retrouver la clause de sortie d’un contrat",
+        title: "Recherche sémantique locale",
+        description:
+          "Décrivez une situation avec vos mots. Le moteur du cabinet rapproche les thèmes juridiques et les formulations dans les documents accessibles. Relisez le passage sur la pièce d’origine.",
+      },
+      {
         id: "graphe",
         preview: "Relier les faits aux pièces",
         title: "Synthèse et graphe des faits",
@@ -37,6 +44,13 @@ export const featureCatalog = [
         title: "Premiers contacts et conflits d’intérêts",
         description:
           "Gardez la trace d’une consultation, même sans mandat. À l’ouverture d’un dossier, vérifiez les noms des parties parmi les contacts antérieurs et consignez votre décision en cas de correspondance.",
+      },
+      {
+        id: "questionnaire",
+        preview: "Adapter les questions au bon de réception",
+        title: "Questionnaires clients conditionnels",
+        description:
+          "Proposez un questionnaire adapté aux réponses depuis la fiche d’un contact après décision d’intervenir, ou depuis un dossier. Le client peut reprendre son brouillon chiffré. Choisissez les éléments utiles au courrier et les pièces à demander.",
       },
       {
         id: "bodacc",
@@ -65,6 +79,20 @@ export const featureCatalog = [
         title: "Procédures du cabinet",
         description:
           "Composez une suite de tâches, de demandes de pièces, de projets Word et de décisions. Désignez un responsable par étape et retrouvez les actions sur la vue d’ensemble.",
+      },
+      {
+        id: "declencheurs",
+        preview: "Lancer une procédure à réception des factures",
+        title: "Déclenchement de procédures",
+        description:
+          "Choisissez l’événement, le modèle et le responsable. Après acceptation des justificatifs, l’agent peut proposer le lancement d’une procédure interne ou ouvrir automatiquement la première étape. L’équipe garde la main sur les validations.",
+      },
+      {
+        id: "agents",
+        preview: "Tester un contrôle du dossier",
+        title: "Agents de suivi programmés",
+        description:
+          "Programmez un contrôle local des pièces, des justificatifs ou des échéances. Précisez la fréquence et la consigne du rapport. Consultez les résultats et conservez une note dans le dossier.",
       },
       {
         id: "travaux",
@@ -129,6 +157,13 @@ export const featureCatalog = [
           "Déposez un courriel .eml ou le ZIP d’un échange e-Barreau, puis choisissez les pièces jointes à inscrire au bordereau. Deux messages portant la même pièce conservent leurs originaux et partagent son numéro.",
       },
       {
+        id: "connecteurs",
+        preview: "Vérifier le rendez-vous du 15 décembre",
+        title: "Messagerie IMAP et agenda Outlook",
+        description:
+          "Après configuration, examinez les messages IMAP ou Microsoft 365 avant de les classer dans le dossier. Comparez les rendez-vous Outlook aux pièces et confirmez les dates à retenir.",
+      },
+      {
         id: "tampon",
         preview: "Déplacer le tampon sur un plan",
         title: "Tamponnage des pièces PDF",
@@ -178,6 +213,22 @@ export const featureCatalog = [
         title: "Décisions et veille Judilibre",
         description:
           "Avec votre accès PISTE, filtrez la jurisprudence par juridiction, chambre, date et solution. Lisez la décision, joignez un passage à votre question ou relancez une veille dans le dossier.",
+      },
+      {
+        id: "jurisprudence-word",
+        keywords: "bail commercial charges locatives 24-14.982",
+        preview: "Qualifier un arrêt avant de le citer",
+        title: "Jurisprudence sur une sélection Word",
+        description:
+          "Avec votre accès Judilibre, sélectionnez un passage et relisez les termes publics à transmettre. Vérifiez la décision et précisez en quoi l’extrait retenu appuie ou nuance votre argument avant de l’insérer dans Word.",
+      },
+      {
+        id: "publications",
+        keywords: "RGPD article 28 sous-traitant CELEX",
+        preview: "Citer l’article 28 du RGPD",
+        title: "BOFiP, EUR-Lex et régulateurs",
+        description:
+          "Interrogez le BOFiP ou EUR-Lex par référence et consultez les notices de la CNIL ou de l’AMF. Vérifiez la version sur le portail officiel, puis créez un document de citation avec sa provenance.",
       },
       {
         id: "jurisprudence",
@@ -291,9 +342,9 @@ export const featureCatalog = [
       {
         id: "negociation",
         preview: "Suivre une contre-proposition",
-        title: "Négociation par clause",
+        title: "Négociation par clause dans Word",
         description:
-          "Conservez les demandes reçues, les instructions du client et les contre-propositions au fil des versions. Choisissez les points à partager et exportez leur réponse en Word.",
+          "Confrontez le passage à la position du cabinet et à sa solution de repli. Conservez la réponse dans le tableau de négociation ou proposez une révision suivie dans Word. Le motif reste interne.",
       },
       {
         id: "regles",
@@ -386,6 +437,13 @@ export const featureCatalog = [
           "Partagez des versions Word et un relevé d’honoraires. Le client peut déposer ses pièces, commenter un document et confirmer une instruction avec son lien et son code.",
       },
       {
+        id: "signature-simple",
+        preview: "Contrôler le PDF et sa preuve",
+        title: "Signature électronique simple",
+        description:
+          "Vérifiez le PDF recomposé à partir du texte Word avant de le proposer à la signature dans l’espace client. Conservez le PDF et sa preuve détachée. L’identité est déclarative, les pouvoirs restent à vérifier.",
+      },
+      {
         id: "agenda",
         preview: "Retrouver la date dans un message",
         title: "Du message à l’agenda",
@@ -428,6 +486,13 @@ export const featureCatalog = [
           "Reliez la date limite de préavis à la clause du contrat signé. Le portefeuille rassemble les décisions et notifications à traiter, avec leur responsable et leur justificatif.",
       },
       {
+        id: "comparaison",
+        preview: "Arbitrer un écart de préavis",
+        title: "Comparaison des contrats signés et avenants",
+        description:
+          "Retrouvez les clauses divergentes dans les PDF signés. Vérifiez les pages d’origine, motivez le choix du passage retenu et préparez l’obligation à valider séparément.",
+      },
+      {
         id: "budget",
         preview: "Suivre le budget d’un dossier",
         title: "Temps passé et budget",
@@ -440,6 +505,13 @@ export const featureCatalog = [
         title: "Honoraires et provisions",
         description:
           "Consignez la convention, les diligences, les provisions et les travaux supplémentaires acceptés. Exportez le relevé Word à joindre à la facture du client.",
+      },
+      {
+        id: "prefacturation",
+        preview: "Calculer le solde d’une préfacture",
+        title: "Préfacturation et règlements",
+        description:
+          "Choisissez les diligences à facturer, à offrir ou à reporter. Imputez les provisions et exportez le relevé interne en CSV. Saisissez la référence de la facture émise dans votre logiciel et rapprochez les règlements avant toute relance.",
       },
       {
         id: "aide",

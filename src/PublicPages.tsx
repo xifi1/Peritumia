@@ -13,7 +13,7 @@ export const publicPages = [
     path: "/",
     title: "Peritumia | L’IA juridique open source pour les cabinets",
     description:
-      "Installez Peritumia sur votre ordinateur ou le serveur de votre cabinet pour rechercher en droit français, analyser vos pièces et rédiger des actes avec l’IA de votre choix.",
+      "Installez Peritumia pour gérer vos dossiers, préparer des actes et suivre vos honoraires. Choisissez vos services de recherche juridique et d’IA.",
     render: () => <Landing />,
   },
   {
@@ -27,7 +27,7 @@ export const publicPages = [
     path: "/demo",
     title: "Cabinet de démonstration | Peritumia",
     description:
-      "Explorez un cabinet fictif en lecture seule. Suivez une analyse juridique, vérifiez les pièces et la jurisprudence citées, puis consultez le projet d’acte.",
+      "Essayez onze parcours du Cabinet des Alizés sans compte, du questionnaire client à la négociation d’une clause et au suivi des règlements. Dossiers fictifs.",
     render: async () => {
       const { default: DemoWorkspace } = await import("./demo/Workspace");
       return <DemoWorkspace />;

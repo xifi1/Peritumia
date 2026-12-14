@@ -6,6 +6,7 @@ import {
   CaretRight,
   FileText,
   ListBullets,
+  RadioButton,
   ClockCounterClockwise,
   Columns,
   Table,
@@ -18,6 +19,7 @@ import {
 import type { Feature } from "../featureCatalog";
 import { fillClause } from "../../shared/clauses";
 import { examples } from "./examples";
+import { journeys, journeyHref } from "./journeys";
 import type { Panel } from "./example";
 import "./example.css";
 
@@ -30,6 +32,7 @@ const panelIcons = {
   relations: Graph,
   stamp: Stamp,
   clause: TextT,
+  choice: RadioButton,
 };
 
 function excerpt(value: string) {
@@ -103,8 +106,38 @@ function Relations({
   );
 }
 
-function Exhibit({ panel }: { panel: Panel }) {
+function Exhibit({
+  panel,
+  choice,
+  choose,
+}: {
+  panel: Panel;
+  choice: number;
+  choose: (value: number) => void;
+}) {
   switch (panel.kind) {
+    case "choice":
+      return (
+        <div className="sample-choice">
+          <fieldset>
+            <legend>{panel.question}</legend>
+            {panel.options.map(([label], i) => (
+              <label key={label}>
+                <input
+                  type="radio"
+                  name="sample-choice"
+                  checked={choice === i}
+                  onChange={() => choose(i)}
+                />
+                {label}
+              </label>
+            ))}
+          </fieldset>
+          <p aria-live="polite" aria-atomic="true">
+            {excerpt(panel.options[choice][1])}
+          </p>
+        </div>
+      );
     case "relations":
       return <Relations panel={panel} />;
     case "clause":
@@ -225,6 +258,8 @@ function ExampleBody({
 }) {
   const { context, panels, link } = examples[feature.id];
   const [index, select] = useState(0);
+  const [choices, setChoices] = useState<Record<number, number>>({});
+  const journey = journeys.find(({ slug }) => slug === feature.id);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const panel = panels[index];
   const Icon = panelIcons[panel.kind];
@@ -279,7 +314,11 @@ function ExampleBody({
               <Icon size={18} />
               {panel.title}
             </h3>
-            <Exhibit panel={panel} />
+            <Exhibit
+              panel={panel}
+              choice={choices[index] ?? 0}
+              choose={(value) => setChoices({ ...choices, [index]: value })}
+            />
           </div>
           <p className="sample-note">{excerpt(panel.note)}</p>
           {panel.source && (
@@ -293,13 +332,22 @@ function ExampleBody({
               <ArrowUpRight size={16} />
             </a>
           )}
+          {journey && link && !panel.source && (
+            <a className="sample-related" href={link.href}>
+              {link.label} <ArrowRight size={16} />
+            </a>
+          )}
         </div>
       </div>
       <div className="sample-footer">
         <span>
           <LockSimple size={15} /> Lecture seule
         </span>
-        {link ? (
+        {journey ? (
+          <a href={journeyHref(journey.slug)}>
+            Essayer dans le cabinet <ArrowRight size={17} />
+          </a>
+        ) : link ? (
           <a href={link.href}>
             {link.label} <ArrowRight size={17} />
           </a>

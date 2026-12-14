@@ -17,6 +17,10 @@ const files = [
   'src/featureCatalog.ts', 'src/useInitialAnchor.ts', 'src/PublicPages.tsx',
   'src/normalizeSearch.ts', 'src/demo/example.ts', 'src/demo/examples.ts',
   'src/demo/cases.ts', 'src/demo/drafting.ts', 'src/demo/research.ts', 'src/demo/operations.ts',
+  'src/demo/journeys.ts', 'src/demo/JourneyBrowser.tsx', 'src/demo/CabinetViews.tsx', 'src/demo/cabinet.ts',
+  'src/demo/Journey.tsx', 'src/demo/journey.css', 'src/demo/journeyData.ts',
+  'shared/prebilling.ts', 'shared/matter-fees.ts',
+  'shared/context-search.ts', 'shared/workspace-search.ts', 'shared/office-intake.ts', 'shared/questionnaires.ts',
   'src/demo/ExampleViewer.tsx', 'src/demo/example.css',
   'scripts/prerender-site.tsx', 'scripts/public-site-discovery.ts',
   'src/analytics-consent.css', 'src/base.css',
@@ -31,7 +35,7 @@ const files = [
   'src/features.css', 'src/landing.css', 'src/legal.css',
   'public/favicon.svg', 'public/robots.txt', 'public/third-party-notices.txt',
 ];
-for (const image of ['analysis', 'architecture', 'research', 'templates', 'workspace']) {
+for (const image of ['analysis', 'architecture', 'research', 'templates', 'workspace', 'questionnaire', 'agents', 'prebilling']) {
   files.push(`public/landing/${image}.jpg`, `public/landing/${image}.webp`, `public/landing/${image}-720.webp`);
 }
 

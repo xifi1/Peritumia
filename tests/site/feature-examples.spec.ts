@@ -1,6 +1,51 @@
 import { test, expect } from "@playwright/test";
 import { featureCatalog, type Feature } from "../../src/featureCatalog";
 import { examples } from "../../src/demo/examples";
+import { journeys, journeyHref } from "../../src/demo/journeys";
+
+test("Catalogue · filtrer les nouveautés, changer les réponses et poursuivre dans le cabinet", async ({
+  page,
+}) => {
+  const requests: string[] = [];
+  page.on("request", (req) => {
+    if (
+      req.method() !== "GET" ||
+      ["fetch", "xhr", "ping"].includes(req.resourceType())
+    )
+      requests.push(req.url());
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/fonctionnalites");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
+  await page.getByRole("checkbox", { name: /11 nouveautés/ }).check();
+  await expect(page.locator(".feature-demo")).toHaveCount(journeys.length);
+  const dialog = page.getByRole("dialog");
+  for (const { slug } of journeys) {
+    await page.locator("#fonction-" + slug + " .feature-demo").click();
+    const panel = examples[slug].panels.find((item) => item.kind === "choice")!;
+    const tab = dialog.getByRole("tab", { name: panel.label, exact: true });
+    await tab.click();
+    const result = dialog.locator(".sample-choice p");
+    for (const [name, text] of panel.options) {
+      await dialog.getByRole("radio", { name, exact: true }).check();
+      await expect(result).toHaveText(text.replaceAll("*", ""));
+    }
+    await dialog.getByRole("tab").first().click();
+    await tab.click();
+    await expect(dialog.getByRole("radio").last()).toBeChecked();
+    await expect(
+      dialog.getByRole("link", { name: "Essayer dans le cabinet" }),
+    ).toHaveAttribute("href", journeyHref(slug));
+    await page.keyboard.press("Escape");
+    await expect(dialog).toHaveCount(0);
+  }
+  await page.getByRole("searchbox").fill("Outlook");
+  await expect(page.locator(".feature-demo")).toHaveCount(1);
+  await page.locator(".feature-demo").click();
+  await dialog.getByRole("link", { name: "Essayer dans le cabinet" }).click();
+  await expect(page).toHaveURL(/\/demo#parcours\/connecteurs$/);
+  expect(requests).toEqual([]);
+});
 
 test("Démos · recherche, vues au clavier, navigation et retour au catalogue", async ({
   page,
@@ -131,7 +176,8 @@ for (const width of [320, 1440]) {
         await expect(dialog.getByRole("heading", { level: 2 })).toHaveText(
           title,
         );
-        const { panels } = examples[id];
+        const { panels, link } = examples[id];
+        const journey = journeys.find(({ slug }) => slug === id);
         await expect(dialog.getByRole("tab")).toHaveCount(panels.length);
         for (const [i, panel] of panels.entries()) {
           if (i)
@@ -147,6 +193,12 @@ for (const width of [320, 1440]) {
             await expect(source).toHaveAttribute("href", panel.source.url);
             await expect(source).toHaveAttribute("rel", /noreferrer/);
           } else await expect(source).toHaveCount(0);
+          const related = shown.locator(".sample-related");
+          if (journey && link && !panel.source) {
+            await expect(related).toHaveText(link.label);
+            await expect(related).toHaveAttribute("href", link.href);
+            await expect(related).not.toHaveAttribute("target", "_blank");
+          } else await expect(related).toHaveCount(0);
           expect(
             await dialog
               .locator(".sample-body")

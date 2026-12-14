@@ -1110,3 +1110,171 @@ body:has(.visit-dialog[open]) {
     padding: 7px 4px;
   }
 }
+
+/* The cabinet's fictional scenarios keep the desk typography and controls. */
+.visit .home-intro,
+.visit-trail,
+.visit-run-context,
+.visit-related,
+.visit-related :is(span, a) {
+  display: flex;
+  align-items: center;
+}
+.visit .home-intro {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.visit-index-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px clamp(22px, 3vw, 54px);
+  margin-top: 32px;
+}
+.visit-index-groups h2 {
+  font: 400 28px/1.2 var(--serif);
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+.visit-index-groups section > div {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--edge);
+  overflow: hidden;
+}
+.visit-index-groups a {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  justify-content: space-between;
+  line-height: 1.55;
+  padding: 15px 19px;
+}
+.visit-heading select {
+  max-width: 100%;
+  font-size: 13px;
+}
+.visit-index-groups .visit-task {
+  gap: 12px;
+}
+.visit-task > span {
+  flex: 1;
+}
+.visit-search-demo {
+  margin-top: 8px;
+  color: var(--file-accent);
+}
+.visit-index-groups a + a {
+  border-top: 1px solid var(--line);
+}
+.visit-index-groups a:hover {
+  background: var(--surface);
+}
+.visit-index-groups a:focus-visible {
+  outline-offset: -3px;
+}
+.visit-index-groups strong {
+  font-weight: 500;
+  font-size: 15px;
+}
+.visit-index-groups small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+  max-width: 60ch;
+}
+.visit-index-groups svg,
+.visit-trail svg,
+.visit-run-context svg,
+.visit-related svg {
+  flex: none;
+}
+.visit-trail,
+.visit-run-context,
+.visit-related {
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.visit-trail {
+  margin-bottom: 20px;
+}
+.visit-trail :last-child:is(a, button) {
+  margin-left: auto;
+}
+.visit-trail .visit-link {
+  color: var(--ink);
+}
+.visit-run-context {
+  margin: 8px 0 20px;
+}
+.visit-run-context a {
+  color: var(--file-accent);
+}
+.visit-continue {
+  margin: 24px 0 0;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.visit-continue a:last-child {
+  font-weight: 500;
+}
+.visit-related {
+  gap: 1px 18px;
+  margin: 12px 0 0;
+  line-height: 1.5;
+}
+.visit-related :is(span, a) {
+  gap: 6px;
+  min-height: 34px;
+}
+.visit-related span {
+  color: var(--file-accent);
+  font-weight: 500;
+}
+.visit-related a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 760px) {
+  .visit-index-groups {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 22px;
+  }
+  .visit-index-groups a {
+    padding: 13px 15px;
+  }
+  .visit-trail,
+  .visit-run-context {
+    margin-bottom: 14px;
+    column-gap: 9px;
+  }
+  .visit-related a {
+    min-height: 40px;
+  }
+  .visit-continue a:last-child {
+    margin-left: 0;
+  }
+  .visit-run-context span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .visit .directory-heading .visit-link {
+    flex: none;
+  }
+  .visit-related {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .visit-related a {
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+  }
+  .visit-trail:not(.visit-continue) > span {
+    display: none;
+  }
+}

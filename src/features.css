@@ -45,6 +45,9 @@
   border-radius: var(--radius);
   box-shadow: 0 3px 14px #0002;
   font-size: 13px;
+  max-width: 92%;
+  line-height: 1.35;
+  text-wrap: balance;
 }
 .features-preview:hover span {
   background: #423e35;
@@ -80,7 +83,7 @@
   align-items: center;
   gap: 9px;
   padding-inline: 12px;
-  margin-bottom: 24px;
+  margin-bottom: 4px;
   border: 1px solid var(--lp-line);
   border-radius: var(--radius);
   color: var(--lp-muted);
@@ -108,10 +111,29 @@
   place-items: center;
   min-height: 36px;
 }
+.features-recent {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.features-recent input {
+  flex: 0 0 16px;
+  height: 16px;
+  padding: 0;
+  margin: 0;
+  color-scheme: light dark;
+  accent-color: var(--lp-text);
+  cursor: pointer;
+}
 .features-empty p {
   margin-block: 10px 24px;
 }
-@media (min-width: 901px) and (min-height: 540px) {
+@media (min-width: 901px) and (min-height: 660px) {
   .features-contents {
     position: sticky;
     top: 28px;

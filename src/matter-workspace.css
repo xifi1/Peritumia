@@ -279,7 +279,8 @@
   color: var(--muted);
   margin-top: 3px;
 }
-.brief-row time {
+.brief-row time,
+time.visit-date {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -292,7 +293,8 @@
   background: var(--file-wash);
   border-radius: var(--radius);
 }
-.brief-row time strong {
+.brief-row time strong,
+time.visit-date strong {
   font-weight: 500;
   font-size: 20px;
   font-variant-numeric: tabular-nums;

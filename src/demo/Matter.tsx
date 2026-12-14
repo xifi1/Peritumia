@@ -16,6 +16,8 @@ import {
   Scales,
   Sparkle,
 } from "@phosphor-icons/react";
+import { journeyHref } from "./journeys";
+import { RelatedJourneys } from "./JourneyBrowser";
 import { MatterBrief } from "../MatterBrief";
 import {
   matters,
@@ -137,6 +139,7 @@ export function Documents({
           <MagnifyingGlass size={18} />
           <input
             autoComplete="off"
+            spellCheck={false}
             type="search"
             aria-label="Filtrer par titre ou contenu"
             placeholder="Titre ou contenu…"
@@ -183,7 +186,7 @@ export const calendar = matters
   .sort((a, b) => a.date.localeCompare(b.date));
 export function DateTile({ date }: { date: string }) {
   return (
-    <time dateTime={date}>
+    <time className="visit-date" dateTime={date}>
       <strong>{Number(date.slice(8))}</strong>
       {new Date(date + "T12:00:00").toLocaleDateString("fr-FR", {
         month: "short",
@@ -201,7 +204,16 @@ export function Schedule({
   const items = calendar.filter((d) => !matter || d.m === matter);
   return (
     <>
-      {matter ? <h2>Échéances du dossier</h2> : <h1>Échéancier</h1>}
+      {matter ? (
+        <h2>Échéances du dossier</h2>
+      ) : (
+        <div className="visit-heading">
+          <h1>Échéancier</h1>
+          <a className="visit-link" href={journeyHref("connecteurs")}>
+            Examiner une date Outlook <ArrowUpRight size={16} />
+          </a>
+        </div>
+      )}
       <div className="visit-list">
         {items.map(({ m, number, title, date, assignee, detail }) => (
           <article
@@ -454,6 +466,7 @@ export function MatterPage({
           </a>
         </Dialog>
       )}
+      <RelatedJourneys matter={matter.id} section={tab} />
       <div className="matter-body">
         {tab === "apercu" && <Overview matter={matter} open={open} />}
         {tab === "analyse" && (

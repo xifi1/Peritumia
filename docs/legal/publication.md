@@ -1,6 +1,17 @@
 # Pages légales — préparation de publication
 
-La notice de confidentialité a été revue le **11 décembre 2026**. Mert Ozgur édite le site à titre personnel. Son adresse de contact pour les données personnelles est **admin@peritumia.fr**.
+La notice de confidentialité a été revue le **14 décembre 2026**. Mert Ozgur édite le site à titre personnel. Son adresse de contact pour les données personnelles est **admin@peritumia.fr**.
+
+## Périmètre du 14 décembre 2026
+
+La revue concerne les ajouts de la vitrine, les sept captures, les onze exercices, les fiches du catalogue qui leur correspondent, le pilotage, l’annuaire et les notices publiques. La [revue des exemples](revue-exemples.md) détaille les références et les hypothèses. Le périmètre des tests est la compilation locale du site public isolé. Les paramètres des prestataires en production et les traitements propres à un cabinet ne sont pas audités ici.
+
+- Les exercices reposent sur des faits fictifs et des analyses préparées. Ils ne traitent pas de situations réelles soumises par les visiteurs. Cette limite vaut aussi pour les accès directs aux exercices. Voir la [loi du 31 décembre 1971, articles 54 et 66-1](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508793).
+- L’accueil et la notice distinguent les recherches locales des connexions à des tiers. Ils rappellent les précautions de secret professionnel, la transmission du document complet à l’éditeur bureautique configuré et les limites du mode temporaire. Voir l’[article 66-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802) et le [guide du CNB sur la déontologie et l’IA](https://cnb.avocat.fr/actualite/le-cnb-adopte-un-guide-sur-la-deontologie-et-l-intelligence-artificielle).
+- Les recherches et choix de démonstration restent en mémoire, sous réserve des fonctions propres au navigateur. Les adresses de page, les requêtes d’hébergement, le choix de mesure d’audience et l’ouverture volontaire d’une source sont distingués des saisies. Les [tests du consentement](../../tests/site/analytics-consent.spec.ts) vérifient que l’outil Analytics est absent du catalogue et de la démo, y compris après accord. Le retrait est possible sur les pages proposant le choix. Voir les [articles 12 et 13 du RGPD](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) et les [recommandations de la CNIL sur les traceurs](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ).
+- La notice du site explique des fonctions du logiciel installé. Chaque cabinet détermine en situation réelle ses finalités, bases légales, habilitations, délais de conservation, contrats de sous-traitance et garanties de transfert. Il informe les personnes concernées avant la collecte, notamment par questionnaire ou lors d’une demande de signature. Voir les [flux de données](../privacy.md) et les [articles 28 et 32 du RGPD](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4).
+
+Les mentions d’éditeur reposent sur le statut non professionnel et les informations fournies à l’hébergeur déjà déclarés par l’éditeur. Réexaminer ces mentions en cas de changement de statut, d’exploitation commerciale ou d’hébergeur, au regard de l’[article 1-1 de la LCEN](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614).
 
 ## Informations confirmées
 

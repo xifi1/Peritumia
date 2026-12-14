@@ -49,6 +49,46 @@ test("Analytics : pages vues sur mobile avant accord, après refus, accord et re
   );
 });
 
+test("Catalogue et démo restent hors mesure même avec un accord valide", async ({
+  page,
+  baseURL,
+}) => {
+  const calls = await observeAnalytics(page, baseURL!, endpoints);
+  const sample = "essai-fictif-78941";
+  const leaked: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes(sample) || request.postData()?.includes(sample))
+      leaked.push(request.url());
+  });
+  await page.goto("/fonctionnalites");
+  await page.getByRole("button", { name: "Accepter", exact: true }).click();
+  for (const [path, name] of [
+    ["/fonctionnalites", "Rechercher une fonctionnalité"],
+    ["/demo#sources", "Rechercher une référence citée"],
+  ]) {
+    await page.goto(path);
+    const search = page.getByRole("searchbox", { name }).first();
+    await expect(search).toHaveAttribute("spellcheck", "false");
+    await search.fill(sample);
+    await expect(search).toHaveValue(sample);
+    expect(page.url()).not.toContain(sample);
+    expect(
+      await page.evaluate(() => JSON.stringify([localStorage, sessionStorage])),
+    ).not.toContain(sample);
+  }
+  await page.goto("/demo#parcours/signature-simple");
+  await expect(page.locator(".visit-run-context")).toContainText(
+    "Simulation locale",
+  );
+  expect(calls).toEqual({ scripts: 0, views: [], events: 0 });
+  await page
+    .getByRole("link", { name: "Confidentialité", exact: true })
+    .click();
+  await expect(page.locator("#demo h2")).toBeInViewport();
+  await expect.poll(() => calls.views.length).toBe(1);
+  expect(leaked).toEqual([]);
+});
+
 test("Analytics : consentement expiré, mobile et stockage indisponible", async ({
   page,
   baseURL,

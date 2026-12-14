@@ -54,6 +54,19 @@ test("Site public : installation sans compte ni appel API", async ({
     "il ne propose pas de compte en ligne",
   );
   await expect(page.locator("form")).toHaveCount(0);
+  await expect(page.locator("details[open]")).toContainText(
+    "aucun envoi ni paiement",
+  );
+  await expect(page.locator(".lp-providers")).toContainText(
+    "secret professionnel",
+  );
+  await page
+    .getByRole("link", { name: "Données et services externes" })
+    .click();
+  await expect(page.locator("#cabinet h2")).toBeInViewport();
+  await expect(page.locator("#cabinet")).toContainText(
+    "Le nom déclaré ne garantit pas",
+  );
   await page.goto("/#installation");
   await page.reload();
   await expect(
@@ -231,6 +244,9 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
       ),
     ).toBe(true);
     if (path === "/mentions-legales") {
+      await expect(page.locator("main")).toContainText(
+        "aucune facture n’est émise",
+      );
       await expect(page.locator("main")).toContainText("Mert Ozgur");
       await expect(
         page.locator('main a[href="mailto:admin@peritumia.fr"]'),
@@ -238,6 +254,10 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
     }
     if (path === "/confidentialite") {
       const notice = page.getByRole("main");
+      await expect(notice.locator("#demo")).toContainText("données fictives");
+      await expect(notice).toContainText(
+        "La démo et le catalogue ne chargent pas cet outil",
+      );
       await expect(notice.locator('time[datetime="2026-12-14"]')).toBeVisible();
       await expect(notice).toContainText("BOFiP");
       await expect(notice).toContainText("EUR-Lex");

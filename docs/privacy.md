@@ -6,9 +6,11 @@ Mise à jour du 14 décembre 2026. Ce document décrit le pilote en cours de dé
 
 Le site Vercel est statique : aucun compte, dossier, document juridique ou secret d’accès n’y est demandé. Les polices et captures fictives sont servies avec le site. L’hébergement traite les requêtes réseau nécessaires à sa consultation.
 
+La [démo](https://peritumia.fr/demo) et le [catalogue](https://peritumia.fr/fonctionnalites) fonctionnent sur des dossiers fictifs. Le site traite les termes des recherches et les choix des exercices en mémoire dans le navigateur, sans les transmettre au serveur ni les écrire dans le stockage local ou de session. Le bouton « Recommencer » réinitialise un parcours. Le navigateur peut restaurer une page ou conserver son adresse dans l’historique. Utilisez uniquement des données fictives. Ouvrir une source officielle déclenche une requête vers le site concerné. Les exercices ne consultent aucun service d’IA, compte de messagerie ou calendrier réel.
+
 Vercel Analytics est réservé au build `public-site`. Son module et son script ne sont chargés qu’après consentement. Accepter et refuser ont la même présentation ; le choix expire après 180 jours. Le pied de page permet de le modifier ou de le retirer. Une absence de choix, un choix expiré ou un stockage inaccessible désactive la mesure. Un retrait bloque les prochains événements ; un rechargement retire le SDK déjà chargé. Si le navigateur refuse d’enregistrer le retrait, la mesure est bloquée sur la page et un message demande d’effacer les données du site pour retirer aussi l’accord précédemment mémorisé.
 
-Seules les pages `/`, `/mentions-legales`, `/confidentialite` et `/licence` peuvent produire une vue Analytics. Les paramètres et fragments d’URL sont retirés ; les événements personnalisés et chemins applicatifs sont rejetés. Le navigateur et Vercel peuvent néanmoins traiter des informations réseau, de provenance et d’appareil : cette protection n’est pas une promesse d’anonymat absolu.
+Seules les pages `/`, `/mentions-legales`, `/confidentialite` et `/licence` peuvent charger l’outil Analytics et produire une vue. La démo et le catalogue ne le chargent pas, même après accord. Le catalogue donne accès au choix de mesure d’audience. Le site retire les paramètres et fragments de l’adresse mesurée et rejette les événements personnalisés et les chemins applicatifs. Le navigateur et Vercel peuvent néanmoins traiter des informations réseau, de provenance et d’appareil.
 
 Le contrôle de publication vérifie que le script Analytics du déploiement se charge après acceptation. Un parcours mobile utilise un script de test qui émet une vue après l’accord. Le test intercepte cette requête, vérifie l’adresse de la page, puis contrôle qu’aucune autre vue ne part après le retrait. Ces essais n’ajoutent aucune visite aux statistiques.
 
@@ -16,7 +18,7 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 
 ## Installation personnelle ou cabinet
 
-**Version installée.** La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette version. Cette page décrit les sources de la **bêta 9**. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
+**Version installée.** Ce guide décrit les fonctions de la **bêta 10.2**. La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette ancienne version. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
 
 | Données | Destination et usage | Conservation et limites |
 | --- | --- | --- |

@@ -17,6 +17,11 @@ export type Panel = {
     }
   | { kind: "stamp"; position: "top" | "bottom" }
   | { kind: "clause"; template: string; fields: [string, string][] }
+  | {
+      kind: "choice";
+      question: string;
+      options: [label: string, result: string][];
+    }
 );
 export type Example = {
   context: string;

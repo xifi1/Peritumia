@@ -65,7 +65,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   ).toBeInViewport();
   await page.getByRole("tab", { name: "Analyser", exact: true }).click();
   await expect(page.getByRole("tabpanel")).toContainText(
-    "Faites parler vos pièces.",
+    "Quelle version retenir ?",
   );
   await page
     .getByRole("tab", { name: "Analyser", exact: true })
@@ -74,7 +74,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     page.getByRole("tab", { name: "Rédiger", exact: true }),
   ).toBeFocused();
   await expect(page.getByRole("tabpanel")).toContainText(
-    "Du premier plan à l’acte.",
+    "Du modèle à l’acte relu.",
   );
   await page.getByRole("tab", { name: "Rédiger", exact: true }).press("Home");
   await expect(
@@ -84,7 +84,10 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     .getByText("Comment sont traités les documents ?", { exact: true })
     .click();
   await expect(page.locator("details[open]")).toContainText(
-    "Euro-Office conserve toutefois son propre cache",
+    "Euro-Office configurée reçoit le document complet et conserve un cache de travail",
+  );
+  await expect(page.locator("details[open]")).toContainText(
+    "ni le journal de sécurité, ni les copies éventuelles chez un prestataire",
   );
   expect(apiRequests).toEqual([]);
   expect(errors).toEqual([]);

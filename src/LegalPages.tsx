@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { ArrowLeft } from "@phosphor-icons/react";
 import SiteFooter from "./SiteFooter";
+import { useInitialAnchor } from "./useInitialAnchor";
 import "./landing.css";
 import "./legal.css";
 import licenseText from "../LICENSE?raw";
@@ -14,7 +15,7 @@ type LegalPage = {
 export const legalPages: Record<string, LegalPage> = {
   "/mentions-legales": {
     title: "Mentions légales",
-    updated: <time dateTime="2026-09-30">30 septembre 2026</time>,
+    updated: <time dateTime="2026-12-14">14 décembre 2026</time>,
     description:
       "Retrouvez les coordonnées de l’éditeur et de l’hébergeur du site Peritumia, ainsi que les informations sur le projet open source.",
     content: (
@@ -72,10 +73,17 @@ export const legalPages: Record<string, LegalPage> = {
         <section>
           <h2>Informations juridiques et logiciel</h2>
           <p>
-            Les présentations et exemples décrivent les fonctionnalités du
-            pilote. Ils ne constituent pas une consultation juridique
-            personnalisée. Les résultats produits par l’IA doivent être relus et
-            leurs sources vérifiées avant toute utilisation professionnelle.
+            Les exemples et captures illustrent le pilote à partir de dossiers
+            fictifs. Les analyses sont préparées à l’avance et ne constituent
+            pas une consultation juridique personnalisée. Vérifiez la version
+            applicable des textes, les faits et la portée de chaque décision
+            avant toute utilisation professionnelle.
+          </p>
+          <p>
+            Les simulations n’engagent aucune partie. Aucun acte n’est signé,
+            aucune facture n’est émise et aucune démarche n’est accomplie auprès
+            d’un tiers. Dans le logiciel installé, les productions de l’IA et
+            les projets d’actes restent à vérifier par le professionnel.
           </p>
         </section>
       </>
@@ -96,13 +104,24 @@ export const legalPages: Record<string, LegalPage> = {
             pouvez lui écrire à{" "}
             <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
           </p>
+        </section>
+        <section id="demo">
+          <h2>Démo et exemples interactifs</h2>
           <p>
-            Vous pouvez parcourir le site et essayer la démo sans créer de
-            compte. La démo contient des dossiers fictifs en lecture seule et
-            des analyses préparées à l’avance. La recherche reste dans votre
-            navigateur. La démo ne transmet aucune requête à un service d’IA.
-            Les liens vers Légifrance et EUR-Lex ouvrent les sites officiels si
-            vous choisissez de consulter une source.
+            Vous pouvez essayer les parcours sans compte. Utilisez uniquement
+            des données fictives, y compris dans les recherches. Le site traite
+            les termes saisis et vos choix dans la mémoire du navigateur. Il ne
+            les envoie ni à l’éditeur ni à un service externe et ne les
+            enregistre pas dans le stockage local du navigateur.
+          </p>
+          <p>
+            « Recommencer » réinitialise le parcours. Votre navigateur peut
+            conserver les pages visitées dans son historique ou restaurer une
+            page précédente. Les requêtes nécessaires à l’affichage du site
+            restent visibles de l’hébergeur. La démo ne consulte aucune boîte de
+            messagerie et ne sollicite aucun service d’IA. Si vous ouvrez un
+            lien vers une source officielle, le site de destination reçoit la
+            requête selon ses propres règles de confidentialité.
           </p>
         </section>
         <section>
@@ -145,17 +164,19 @@ export const legalPages: Record<string, LegalPage> = {
           <p>
             Avec votre accord, l’éditeur utilise Vercel Web Analytics pour
             savoir quelles pages sont lues et améliorer le site. Seules les
-            visites de l’accueil et des trois pages légales sont comptées.
-            Vercel reçoit l’adresse de la page visitée sans ses paramètres ni
-            son fragment, ainsi que des informations sur la provenance de la
-            visite, le navigateur et le type d’appareil.
+            visites de l’accueil et des trois pages légales sont comptées. La
+            démo et le catalogue ne chargent pas cet outil. Vercel reçoit
+            l’adresse de la page visitée sans ses paramètres ni son fragment,
+            ainsi que des informations sur la provenance de la visite, le
+            navigateur et le type d’appareil.
           </p>
           <p>
             Le site charge l’outil uniquement si vous choisissez « Accepter ».
             Vous pouvez choisir « Refuser » et consulter toutes les pages. Votre
             navigateur mémorise votre réponse pendant 180 jours. Pour la
             modifier à tout moment, ouvrez « Choix de mesure d’audience » en bas
-            de page. Le retrait prend effet pour les visites suivantes.
+            de page. Le retrait arrête la mesure et ne remet pas en cause la
+            licéité des traitements antérieurs fondés sur votre accord.
           </p>
           <p>
             Vercel distingue les visites au moyen d’un identifiant calculé à
@@ -203,7 +224,7 @@ export const legalPages: Record<string, LegalPage> = {
             .
           </p>
         </section>
-        <section>
+        <section id="cabinet">
           <h2>Si votre demande concerne un dossier de cabinet</h2>
           <p>
             Adressez-vous directement au cabinet qui gère le dossier. Il choisit
@@ -212,29 +233,40 @@ export const legalPages: Record<string, LegalPage> = {
             absente du logiciel installé.
           </p>
           <p>
+            Dans une installation de cabinet, les brouillons de questionnaire
+            sont chiffrés dans le navigateur avant sauvegarde sur le serveur. Le
+            cabinet peut lire les réponses transmises. Pour une signature
+            simple, l’installation conserve notamment le PDF, le nom déclaré, le
+            consentement, la signature, la clé publique et la date de réception.
+            Le nom déclaré ne garantit pas l’identité du signataire. Demandez au
+            cabinet sa notice sur les finalités, les destinataires, les durées
+            de conservation et vos droits.
+          </p>
+          <p>
             La consultation du corpus LEGI et la recherche sémantique dans les
-            dossiers se font sur l’installation du cabinet. Une
-            recherche effectuée avec le connecteur Openlegi lui transmet les
-            termes de la requête. Lorsque vous lancez une recherche, une veille
-            ou un contrôle sur Judilibre, la Cour de cassation reçoit via PISTE
-            les critères saisis ou la référence demandée. Dans Word, la
-            proposition de recherche est préparée localement. Seuls les termes
-            et le filtre que vous validez sont envoyés à Judilibre.
+            dossiers se font sur l’installation du cabinet. Une recherche
+            effectuée avec le connecteur Openlegi lui transmet les termes de la
+            requête. Lorsque vous lancez une recherche, une veille ou un
+            contrôle sur Judilibre, la Cour de cassation reçoit via PISTE les
+            critères saisis ou la référence demandée. Dans Word, la proposition
+            de recherche est préparée localement. Seuls les termes et le filtre
+            que vous validez sont envoyés à Judilibre pour cette recherche. Les
+            agents programmés contrôlent localement les critères définis. Une
+            analyse par un fournisseur d’IA demande un envoi distinct.
           </p>
           <p>
             Lors d’une consultation de publications officielles, le serveur
             transmet l’identifiant du bulletin au BOFiP, le numéro CELEX à
-            l’Office des publications de l’Union européenne pour EUR-Lex ou
-            les mots-clés saisis au portail choisi de la CNIL ou de l’AMF.
-            Relisez la requête avant de l’envoyer et retirez toute information
-            confidentielle. Pour rechercher une
-            entreprise, le logiciel transmet les termes saisis à l’API Recherche
-            d’entreprises. Les consultations du BODACC et du registre national
-            des entreprises transmettent le SIREN et, selon l’action choisie,
-            les filtres ou la référence du document à la DILA ou à l’INPI. Si
-            vous activez une veille périodique, les requêtes correspondantes
-            sont répétées par le serveur jusqu’à l’arrêt ou la suspension du
-            suivi.
+            l’Office des publications de l’Union européenne pour EUR-Lex ou les
+            mots-clés saisis au portail choisi de la CNIL ou de l’AMF. Relisez
+            la requête avant de l’envoyer et retirez toute information
+            confidentielle. Pour rechercher une entreprise, le logiciel transmet
+            les termes saisis à l’API Recherche d’entreprises. Les consultations
+            du BODACC et du registre national des entreprises transmettent le
+            SIREN et, selon l’action choisie, les filtres ou la référence du
+            document à la DILA ou à l’INPI. Si vous activez une veille
+            périodique, les requêtes correspondantes sont répétées par le
+            serveur jusqu’à l’arrêt ou la suspension du suivi.
           </p>
           <p>
             Chaque membre peut consulter sa messagerie en lecture seule sur un
@@ -244,17 +276,18 @@ export const legalPages: Record<string, LegalPage> = {
             (Calendars.ReadWrite). Le serveur chiffre les identifiants
             personnels de connexion. Lors d’une copie manuelle dans Outlook,
             l’événement contient le jour de l’échéance et un repère technique,
-            sans nom de client ni intitulé du dossier. Ces connexions
-            n’envoient aucun courriel.
+            sans nom de client ni intitulé du dossier. Ces connexions n’envoient
+            aucun courriel.
           </p>
           <p>
-            Le cabinet choisit les versions, justificatifs et
-            informations accessibles au destinataire d’un espace client. Un
-            abonnement à l’agenda permet à tout détenteur du lien de lire les
-            dates attribuées et leurs repères, sans intitulé de dossier. Si vous
+            Le cabinet choisit les versions, justificatifs et informations
+            accessibles au destinataire d’un espace client. Un abonnement à
+            l’agenda permet à tout détenteur du lien de lire les dates
+            attribuées et leurs repères, sans intitulé de dossier. Si vous
             utilisez l’assistant IA, le service sélectionné reçoit la demande et
-            les extraits inclus. L’édition d’un document Word transmet le
-            document complet à l’instance Euro-Office configurée.{" "}
+            les extraits inclus. Ne transmettez à l’IA aucune information
+            couverte par le secret professionnel. L’édition d’un document Word
+            transmet le document complet à l’instance Euro-Office configurée.{" "}
             <a href="https://github.com/xifi1/Peritumia/blob/main/docs/privacy.md">
               Consulter le détail des données traitées par le logiciel
             </a>
@@ -363,6 +396,7 @@ export default function LegalPages({
   page: LegalPage;
   path: string;
 }) {
+  useInitialAnchor();
   return (
     <div className="lp lp-legal">
       <a className="lp-skip" href="#contenu">

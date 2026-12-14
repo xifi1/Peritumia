@@ -12,6 +12,11 @@ const lifetime = 180 * 24 * 60 * 60 * 1000;
 type Choice = { allowed: boolean; expires: number };
 // Also stop an already-loaded SDK if persisting a withdrawal fails.
 let blockedForPage = false;
+function measuredPage(path: string) {
+  return ["/", "/mentions-legales", "/confidentialite", "/licence"].includes(
+    path.replace(/\/$/, "") || "/",
+  );
+}
 function readChoice(): Choice | null {
   try {
     const value = JSON.parse(localStorage.getItem(key) || "null");
@@ -37,12 +42,7 @@ export function filterAnalytics(
   } catch {
     return null;
   }
-  if (
-    url.origin !== location.origin ||
-    !["/", "/mentions-legales", "/confidentialite", "/licence"].includes(
-      url.pathname.replace(/\/$/, "") || "/",
-    )
-  )
+  if (url.origin !== location.origin || !measuredPage(url.pathname))
     return null;
   url.search = "";
   url.hash = "";
@@ -109,12 +109,14 @@ export default function AnalyticsConsent() {
   }
   return (
     <>
-      {choice?.allowed && (
+      {choice?.allowed && measuredPage(location.pathname) && (
         <Suspense fallback={null}>
           <Analytics
             mode="production"
             debug={false}
-            configString={import.meta.env.VITE_VERCEL_OBSERVABILITY_CLIENT_CONFIG}
+            configString={
+              import.meta.env.VITE_VERCEL_OBSERVABILITY_CLIENT_CONFIG
+            }
             beforeSend={filterAnalytics}
           />
         </Suspense>
