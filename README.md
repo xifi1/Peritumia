@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1"><img src="https://img.shields.io/badge/v0.1.0--beta.10.1-645544" alt="Version 0.1.0 bêta 10.1"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2"><img src="https://img.shields.io/badge/v0.1.0--beta.10.2-645544" alt="Version 0.1.0 bêta 10.2"></a>
   <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
@@ -58,7 +58,7 @@
 
 [Découvrez les onze parcours](docs/parcours-cabinet.md). Recueillez les réponses du client, négociez une clause dans Word et comparez les avenants. Organisez le suivi des pièces, des échéances et des règlements depuis le dossier. Les agents programmés s’exécutent localement.
 
-Pour **construire la bêta 10** depuis l’archive ou le tag, utilisez `./scripts/peritumia.sh init` sans option. Dans le tag, `--docker-hub` sélectionne encore la bêta 9.1. Pour l’image de la bêta 10, consultez le [kit et les empreintes de la release](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1).
+Pour **construire la bêta 10** depuis l’archive ou le tag, utilisez `./scripts/peritumia.sh init` sans option. Dans le tag, `--docker-hub` sélectionne encore la bêta 9.1. Pour l’image de la bêta 10, consultez le [kit et les empreintes de la release](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2).
 
 ## Lancer
 
@@ -88,7 +88,7 @@ Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votr
 <details>
 <summary>Construire Peritumia depuis les sources</summary>
 
-Dans un nouveau dossier du dépôt, lancez `./scripts/peritumia.sh init` sans option puis `./scripts/peritumia.sh up` pour construire le code de votre révision. Vous pouvez aussi télécharger [l’archive source légère de la bêta 10](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.10.1/peritumia-0.1.0-beta.10.1-source.tar.gz), vérifier [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.10.1/peritumia-0.1.0-beta.10.1-source.tar.gz.sha256) avec `shasum -a 256 peritumia-0.1.0-beta.10.1-source.tar.gz`, puis suivre son fichier `LISEZ-MOI.txt`.
+Dans un nouveau dossier du dépôt, lancez `./scripts/peritumia.sh init` sans option puis `./scripts/peritumia.sh up` pour construire le code de votre révision. Vous pouvez aussi télécharger [l’archive source légère de la bêta 10](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.10.2/peritumia-0.1.0-beta.10.2-source.tar.gz), vérifier [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.10.2/peritumia-0.1.0-beta.10.2-source.tar.gz.sha256) avec `shasum -a 256 peritumia-0.1.0-beta.10.2-source.tar.gz`, puis suivre son fichier `LISEZ-MOI.txt`.
 
 </details>
 

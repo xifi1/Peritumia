@@ -16,7 +16,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.10.1";
+const releaseTag = "v0.1.0-beta.10.2";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [

@@ -1,8 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import PDFDocument from "pdfkit";
+import { PDFDocument as NativePdf } from "pdf-lib";
 import { createCanvas } from "@napi-rs/canvas";
-import { extractDocument, selectContext } from "../server/documents";
+import {
+  extractDocument,
+  previewPdfPage,
+  selectContext,
+} from "../server/documents";
 async function pdf(draw: (doc: PDFKit.PDFDocument) => void) {
   const doc = new PDFDocument({ size: "A4" });
   const chunks: Buffer[] = [];
@@ -26,22 +31,49 @@ test("Extraction PDF: texte et numéros de pages préservés", async () => {
   assert.equal(pages[1].number, 2);
   assert.equal(pages[0].ocr, false);
 });
-test("OCR réel sur une page PDF scannée", { timeout: 120000 }, async () => {
-  const canvas = createCanvas(1000, 400);
-  const ctx = canvas.getContext("2d");
-  ctx.fillStyle = "white";
-  ctx.fillRect(0, 0, 1000, 400);
-  ctx.fillStyle = "black";
-  ctx.font = "40px Arial";
-  ctx.fillText("CONTRAT DE DEMONSTRATION", 40, 110);
-  ctx.fillText("Document de test pour Peritumia", 40, 180);
-  const buffer = await pdf((d) => {
-    d.image(canvas.toBuffer("image/png"), 45, 70, { width: 500 });
-  });
-  const pages = await extractDocument(buffer, "scan.pdf");
-  assert.equal(pages[0].ocr, true);
-  assert.match(pages[0].text, /DEMONSTRATION/i);
+test("Un avenant court conserve son texte natif sauf demande explicite d’OCR", async () => {
+  const clause = "Le préavis est de 45 jours.";
+  const doc = await NativePdf.create();
+  doc.addPage().drawText(clause, { x: 22, y: 700, size: 12 });
+  const buffer = Buffer.from(await doc.save());
+  const preview = await previewPdfPage(buffer, 1, false);
+  const [page] = await extractDocument(buffer, "avenant.pdf");
+  for (const result of [preview, page]) {
+    assert.equal(result.ocr, false);
+    assert.equal(result.text.trim(), clause);
+  }
+  const [manual] = await extractDocument(buffer, "avenant.pdf", [1]);
+  assert.equal(manual.ocr, true);
 });
+test(
+  "OCR réel sur un scan avec ou sans pied de page natif",
+  { timeout: 120000 },
+  async () => {
+    const canvas = createCanvas(1000, 400);
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "white";
+    ctx.fillRect(0, 0, 1000, 400);
+    ctx.fillStyle = "black";
+    ctx.font = "40px Arial";
+    ctx.fillText("CONTRAT DE DEMONSTRATION", 40, 110);
+    ctx.fillText("Document de test pour Peritumia", 40, 180);
+    const buffer = await pdf((d) => {
+      const scan = canvas.toBuffer("image/png");
+      d.image(scan, 45, 70, { width: 500 });
+      d.addPage().image(scan, 45, 70, { width: 500 });
+      d.text("Page 2", 45, 700);
+      d.addPage().rect(45, 70, 300, 150).stroke();
+      d.text("Page 3", 45, 700);
+    });
+    const pages = await extractDocument(buffer, "scan.pdf");
+    assert.deepEqual(
+      pages.map((page) => page.ocr),
+      [true, true, true],
+    );
+    assert.match(pages[0].text, /DEMONSTRATION/i);
+    assert.match(pages[1].text, /DEMONSTRATION/i);
+  },
+);
 test("Les dossiers trop grands sont signalés comme partiels avec références", () => {
   const r = selectContext(
     [

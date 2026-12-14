@@ -1,6 +1,6 @@
 # Bêta 10 · Onze nouveaux parcours pour le cabinet
 
-[Guide des onze parcours](parcours-cabinet.md) · [Version et empreintes](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1) · [Docker Hub](https://hub.docker.com/r/xifi1/peritumia)
+[Guide des onze parcours](parcours-cabinet.md) · [Version et empreintes](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2) · [Docker Hub](https://hub.docker.com/r/xifi1/peritumia)
 
 Utilisez cette préversion avec des données fictives. Pour découvrir les nouveautés, partez d’un questionnaire de premier contact, vérifiez les conflits et ouvrez un dossier. Préparez une réponse dans Word, comparez les avenants puis vérifiez les justificatifs et la préfacturation.
 
@@ -10,11 +10,11 @@ Utilisez cette préversion avec des données fictives. Pour découvrir les nouve
 - Les [connexions IMAP et Microsoft](parcours-cabinet.md#messagerie-et-agenda) sont facultatives et désactivées par défaut. Vérifiez les permissions avant de les activer. Aucune connexion directe au RPVA n’est ajoutée.
 - Pour la [recherche juridique](recherche-contextuelle.md), le rapprochement sémantique se fait localement. Vérifiez les termes des requêtes avant de consulter les services publics.
 
-La **révision 10.1** actualise l’empreinte du verrou de dépendances dans l’inventaire des licences. Elle remplace le tag 10 pour les installations.
+La **révision 10.2** conserve le texte natif des courtes pages PDF sans illustration. Elle évite qu’une reconnaissance optique altère une clause déjà lisible, par exemple un préavis dans un avenant. Elle intègre la mise à jour de l’inventaire des licences et remplace les tags 10 et 10.1 pour les installations.
 
 ## Première installation
 
-Dans l’archive source du tag, utilisez `./scripts/peritumia.sh init` puis `./scripts/peritumia.sh up` pour construire la bêta 10. Dans cette archive, `init --docker-hub` pointe sur la version antérieure, la bêta 9.1. Pour installer l’image de la bêta 10, utilisez le kit Compose et l’empreinte indiqués sur la [page de la version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1).
+Dans l’archive source du tag, utilisez `./scripts/peritumia.sh init` puis `./scripts/peritumia.sh up` pour construire la bêta 10. Dans cette archive, `init --docker-hub` pointe sur la version antérieure, la bêta 9.1. Pour installer l’image de la bêta 10, utilisez le kit Compose et l’empreinte indiqués sur la [page de la version](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2).
 
 ## Avant de changer de version
 

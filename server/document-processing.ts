@@ -70,6 +70,30 @@ async function nativeText(page: PDFPageProxy, remaining = maxText) {
   return parts.join("");
 }
 
+// A short native clause may be the entire page, or just a footer on a scan.
+// Only replace it automatically if there is also graphical content to read.
+async function needsOcr(page: PDFPageProxy, text: string, force: boolean) {
+  const length = text.trim().length;
+  if (force || !length) return true;
+  if (length >= 30) return false;
+  const { OPS } = await import("pdfjs-dist/legacy/build/pdf.mjs");
+  const graphics = new Set([
+    OPS.paintImageXObject,
+    OPS.paintImageXObjectRepeat,
+    OPS.paintInlineImageXObject,
+    OPS.paintInlineImageXObjectGroup,
+    OPS.paintImageMaskXObject,
+    OPS.paintImageMaskXObjectGroup,
+    OPS.paintImageMaskXObjectRepeat,
+    OPS.paintSolidColorImageMask,
+    OPS.constructPath,
+    OPS.rawFillPath,
+    OPS.shadingFill,
+  ]);
+  const { fnArray } = await page.getOperatorList();
+  return fnArray.some((op) => graphics.has(op));
+}
+
 // A short native-text preview lets the cabinet identify an attachment before
 // import. Scans are handled by the regular extraction workflow after selection.
 export async function previewAttachmentText(buffer: Buffer, name: string) {
@@ -157,7 +181,7 @@ export async function previewPdfPage(
         "L’image d’aperçu dépasse la taille maximale admise.",
       );
     let text = await nativeText(page);
-    const ocr = forceOcr || text.trim().length < 30;
+    const ocr = await needsOcr(page, text, forceOcr);
     if (ocr) {
       worker = await startOcr();
       text = textBudget((await worker.recognize(image)).data.text);
@@ -220,7 +244,7 @@ export async function extractDocument(
     for (let i = 1; i <= pdf.numPages; i++) {
       const page = await pdf.getPage(i);
       let text = await nativeText(page, remaining);
-      const ocr = ocrPages.includes(i) || text.trim().length < 30;
+      const ocr = await needsOcr(page, text, ocrPages.includes(i));
       if (ocr) {
         const image = await renderPage(page, budget);
         worker ||= await startOcr();

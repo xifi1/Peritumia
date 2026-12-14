@@ -1,4 +1,4 @@
-Peritumia · 0.1.0-beta.10.1
+Peritumia · 0.1.0-beta.10.2
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
@@ -23,7 +23,7 @@ Ouvrez un terminal à la racine du projet et exécutez les commandes une par une
 Ces commandes construisent la bêta 10 depuis les sources. Dans l’archive
 du tag, --docker-hub pointe vers la bêta 9.1. Pour installer l’image de
 la bêta 10, consultez le kit Compose et les empreintes de la release
-https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.1
+https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2
 
 Conservez le kit de secours hors ligne, séparément des archives. Son chemin
 est indiqué au premier démarrage. Pour un déverrouillage manuel, utilisez
