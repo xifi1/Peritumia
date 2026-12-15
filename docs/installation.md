@@ -4,6 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un 
 
 **Choisissez le parcours correspondant à votre version.**
 
+- **RC1 en préparation.** Pour tester une copie isolée construite depuis les sources, suivez la [procédure de qualification](rc1.md). L’option `--docker-hub` charge la bêta 11.
 - **Bêta 5.** L’[archive de la bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les dossiers et sauvegardes y restent en clair.
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
 - **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).

@@ -11,3 +11,5 @@ RUN set -eu; \
       dpkg --compare-versions "$(dpkg-query -W -f='${Version}' "$package")" ge 2.41-12+deb13u6; \
     done; \
     rm -rf /var/lib/apt/lists/*
+
+COPY check-signatures.sh /usr/local/bin/check-signatures.sh

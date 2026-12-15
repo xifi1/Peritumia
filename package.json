@@ -1,6 +1,6 @@
 {
   "name": "peritumia",
-  "version": "0.1.0-beta.11",
+  "version": "0.1.0-rc.1",
   "description": "Espace de travail juridique assisté par IA — pilote local",
   "main": "index.js",
   "scripts": {
@@ -11,6 +11,7 @@
     "pretest:e2e": "npm run db:build",
     "pretest:e2e:ci": "npm run db:build",
     "pretest:metier": "npm run db:build",
+    "pretest:upgrade": "npm run db:build",
     "pretest:legi": "npm run db:build",
     "prestart": "npm run db:build",
     "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite --host 127.0.0.1\"",
@@ -26,6 +27,8 @@
     "test:docker": "./scripts/test-installation.sh",
     "qualification:prepare": "node scripts/prepare-qualification.mjs",
     "test:metier": "tsx --test tests/qualification.test.ts",
+    "test:upgrade": "node scripts/test-upgrade.mjs",
+    "release:verify": "node scripts/verify-release.mjs",
     "licenses:generate": "node scripts/license-audit.mjs --generate",
     "licenses:check": "node scripts/license-audit.mjs",
     "licenses:notices": "node scripts/license-audit.mjs --notices",

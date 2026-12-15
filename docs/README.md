@@ -2,6 +2,8 @@
 
 [Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Bêta 11](beta11.md) · [Version précédente 10.2](beta10.md)
 
+**RC1 en préparation** · [Tester les sources et la reprise](rc1.md) · [Consigner les essais des pilotes et du praticien](recette-rc1.md)
+
 ## Pour commencer
 
 Cette documentation couvre les **bêtas 10 et 11**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.

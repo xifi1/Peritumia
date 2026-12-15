@@ -20,7 +20,7 @@ const privateFiles: Plugin = {
         return;
       }
       if (
-        (/(?:^|\/)(?:\.data|\.codex|\.git|backups|server|legi|test-results|playwright-report)(?:\/|$)/i.test(
+        (/(?:^|\/)(?:\.data|\.codex|\.git|backups|releases|server|legi|test-results|playwright-report)(?:\/|$)/i.test(
           path,
         ) &&
           !/^\/api\/legi\/(?:status|texts|search|articles\/LEGIARTI\d{12})$/.test(
@@ -57,7 +57,9 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
-    watch: { ignored: ["**/legi", "**/legi/**"] },
+    // A staged release can include another tsconfig.json. It must not
+    // restart the current session when packaging runs alongside development.
+    watch: { ignored: ["**/legi", "**/legi/**", "**/releases", "**/releases/**"] },
     fs: {
       strict: true,
       deny: [
@@ -67,6 +69,7 @@ export default defineConfig({
         "**/.codex/**",
         "**/.data/**",
         "**/backups/**",
+        "**/releases/**",
         "**/keyring-*.json",
         "**/keyring-*.json.recovery",
         "**/*.ptbackup.partial",

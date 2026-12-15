@@ -1,12 +1,12 @@
-Peritumia · 0.1.0-beta.11
+Peritumia · 0.1.0-rc.1 en préparation
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
 ----------------------------------------
-Lisez docs/beta11.md avant le premier démarrage. Gardez une copie restaurable
+Lisez docs/rc1.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis les bêtas 8, 9 et 10, fermez les documents, sauvegardez et vérifiez la restauration
+Depuis les bêtas 8 à 11, fermez les documents, sauvegardez et vérifiez la restauration
 avec l’ancienne version avant de changer d’image ou de reconstruire les sources.
 Pour restaurer une archive sur une installation neuve, lancez la restauration
 avant le premier démarrage. Ne remplacez jamais une base existante.
@@ -20,20 +20,18 @@ Utilisez de préférence Compose 2.24.4 ou plus. À la racine des sources, lance
 
 Le lanceur vérifie le poste puis construit Peritumia et Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
-Pour utiliser l’image de la bêta 11 sur un poste vierge, lancez à la place
-« ./scripts/peritumia.sh install --docker-hub » depuis la branche main ou
-le kit Compose de la bêta 11. Dans les sources du tag v0.1.0-beta.11,
---docker-hub reste fixé à la bêta 10.2.
+L’option --docker-hub installe la bêta 11 publiée. Pour tester la RC1,
+utilisez la commande ci-dessus sans cette option.
 Pour un déverrouillage manuel, ajoutez --manual à la fin de la commande
 d’installation dès le premier lancement.
 Gardez le kit de secours hors ligne, séparément des archives.
 
 Ouvrez http://127.0.0.1:8090/app et créez votre compte. Choisissez
 « Essayer avec des dossiers fictifs » pour ouvrir le Cabinet des Alizés.
-Dans la bêta 11, les nouveaux règlements et provisions sont réservés aux essais
+Les nouveaux règlements et provisions sont réservés aux essais
 fictifs. Le diagnostic contrôle la disponibilité technique. Vérifiez séparément
 les accès et les sauvegardes. Le guide de la distribution complète se trouve
-dans docs/beta11.md. Les sources de construction sont accessibles depuis
+dans docs/rc1.md. Les sources de construction sont accessibles depuis
 Compte & équipe après installation.
 Pour arrêter les services sans supprimer les données, exécutez
 « ./scripts/peritumia.sh stop ».
@@ -44,5 +42,5 @@ Suivez docs/serveur-cabinet.md pour le profil HTTPS avec authentification
 WebAuthn et antivirus. Le profil local est réservé aux essais.
 Les guides complémentaires, SECURITY.md et la notice du corpus LEGI
 facultatif sont dans la distribution complète sur GitHub.
-https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11
+https://github.com/xifi1/Peritumia
 Licence du code original AGPL-3.0-only. Voir LICENSE et THIRD_PARTY_NOTICES.md.

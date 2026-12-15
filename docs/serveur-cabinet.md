@@ -20,6 +20,8 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 ## Configurer l’installation
 
+Avec les sources de la [RC1](rc1.md), le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
+
 Pour un **nouveau serveur**, placez-vous à la racine du [dépôt sur la branche `main`](../README.md#lancer) et sélectionnez l’image publiée.
 
 ```sh

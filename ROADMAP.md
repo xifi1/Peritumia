@@ -278,12 +278,13 @@ La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. L
 - [x] Ouvrir les commandes depuis la recherche avec ⌘ K ou Ctrl K.
 - [x] Simplifier la première installation locale et diagnostiquer Docker.
 
-### Avant la RC
+## 13. Préparation de la [RC1](docs/rc1.md) · 0.1.0-rc.1
 
 - [x] Vérifier les fonctions historiques et les flux de la vitrine dans la [revue globale de conformité](docs/legal/revue-globale.md).
 - [x] Intégrer les [corrections de la revue juridique](docs/legal/suivi-beta11.md) aux douze parcours de la bêta.
 - [ ] Faire valider les parcours par un praticien et documenter les conditions réelles d’exploitation. Maintenir le blocage des encaissements réels tant que le périmètre fiscal n’est pas qualifié.
-
+- [x] Préparer la [recette des douze parcours](docs/recette-rc1.md) et les contrôles de retrait des accès.
 - [ ] Faire relire les [exercices de la bêta 11](docs/beta11.md) par les pilotes et corriger les blocages relevés.
-- [ ] Répéter la mise à niveau depuis la dernière version publiée, la restauration et le retour arrière sur des copies fictives.
+- [x] Répéter sur des données fictives la mise à niveau depuis la bêta 11 publiée, la restauration chiffrée et le retour arrière avec réapplication des révocations.
+- [x] Ajouter à la CI les contrôles de reprise, de concordance avec Git et de cohérence des inventaires et rapports des quatre images.
 - [ ] Vérifier les images des architectures cibles, les parcours du serveur HTTPS et les preuves de compilation avant publication.

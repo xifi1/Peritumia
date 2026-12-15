@@ -39,6 +39,8 @@ test("Les sources distribuées incluent les éléments de reconstruction et éca
     "docs/beta11.md",
     "docs/docker-hub.md",
     "docs/installation.md",
+    "docs/rc1.md",
+    "docs/recette-rc1.md",
     "deploy/images/euro-office/Dockerfile",
     "LICENSE",
     "NOTICE",
@@ -48,6 +50,19 @@ test("Les sources distribuées incluent les éléments de reconstruction et éca
     "shared/legal-review.ts",
   ])
     assert.ok(names.has(name), name);
+});
+
+test("Docker sélectionne les fichiers Compose et de déploiement sans parcourir le corpus LEGI", () => {
+  const rules = readFileSync(".dockerignore", "utf8").split(/\r?\n/);
+  for (const rule of rules.filter((line) => line.startsWith("!")))
+    assert.doesNotMatch(rule.split("/")[0], /[*?\[]/, rule);
+  const files = readFileSync("scripts/application-sources.txt", "utf8")
+    .split(/\r?\n/)
+    .filter((name) => /^(compose[.]|deploy\/)/.test(name));
+  assert.deepEqual(
+    rules.filter((line) => /^!(compose[.]|deploy\/.+)/.test(line)).sort(),
+    files.map((name) => "!" + name).sort(),
+  );
 });
 
 test("L’archive refuse les liens et les secrets, même s’ils ont été ajoutés à la liste", (t) => {

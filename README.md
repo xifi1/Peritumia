@@ -30,6 +30,8 @@
 
 > **Bêta 11** · [Essayer les douze nouveautés](docs/beta11.md) avec deux dossiers fictifs, sans clé IA. Sur un poste vierge avec Docker, [installez l’image publiée](#lancer). Pour une installation existante, commencez par [vérifier la restauration](docs/beta11.md#avant-de-changer-de-version). La saisie de règlements et de provisions fictifs reste réservée au cabinet d’essai. [Revue globale et précautions de mise à jour](docs/legal/revue-globale.md)
 
+**RC1 en préparation** · Pour tester les sources candidates sur un poste vierge, suivez le [guide de préparation](docs/rc1.md) et la [recette des pilotes](docs/recette-rc1.md). La dernière image publiée reste la bêta 11.
+
 ## Du dossier au courrier
 
 **La livraison a-t-elle eu lieu le 16 ou le 20 novembre ?** Le bon du transporteur contredit les conclusions adverses. Comparez les deux extraits, ouvrez les pièces d’origine, puis rédigez dans Euro-Office un courrier demandant au client de confirmer la date.

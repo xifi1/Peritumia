@@ -45,6 +45,8 @@ Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Le
 
 La [CI de publication](../../.github/workflows/ci.yml) teste l’installation, la reprise et le serveur HTTPS avant de scanner les images locales. Le [contrôle quotidien](../../.github/workflows/image-audit.yml) reconstruit les quatre images sans cache à 04 h 17 UTC sur la branche par défaut. Il peut aussi être lancé manuellement depuis GitHub Actions. Il ne modifie aucun déploiement.
 
+La CI relève l’identifiant du conteneur applicatif dès le premier démarrage et conserve son image avec l’étiquette locale `:tested`. Les commandes de maintenance peuvent reconstruire `:local` pendant les essais. L’identifiant analysé doit rester celui de l’installation vérifiée. Avant de conserver les fichiers de livraison, `npm run release:verify -- evidence image-audit` compare l’archive à la révision Git, contrôle les empreintes des inventaires et recalcule les résultats des quatre rapports.
+
 L’artefact `image-audit` de chaque analyse contient les éléments suivants.
 
 - `SUMMARY.md` donne les totaux par gravité et disponibilité du correctif. Une alerte correspond à un couple paquet et avis de sécurité. Un avis peut donc être compté plusieurs fois.

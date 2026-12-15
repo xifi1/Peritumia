@@ -19,6 +19,13 @@ printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
 # A published image may correspond to a different revision than this checkout.
 if ! grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
+  # Maintenance can rebuild :local. Keep the exact running image available
+  # for the subsequent audit, including on Docker's containerd image store.
+  if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then
+    app=$(docker ps -q --filter "label=com.docker.compose.project=$PROJECT" --filter "label=com.docker.compose.service=app")
+    tested=$(docker inspect --format '{{.Image}}' "$app")
+    docker image tag "$tested" "$PROJECT-app:tested"
+  fi
   for file in peritumia-sources.zip peritumia-sources.zip.sha256; do
     curl --fail --silent --show-error --max-time 30 "$DOCKER_TEST_URL/$file" --output "$TEST_DIR/$file"
   done
@@ -31,7 +38,8 @@ if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then
   if grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
     sed -n 's/^PERITUMIA_APP_IMAGE=/image=/p' "$DOCKER_TEST_ENV" >> "$GITHUB_OUTPUT"
   else
-    printf 'image=%s-app:local\n' "$PROJECT" >> "$GITHUB_OUTPUT"
+    [ "$(docker image inspect --format '{{.Id}}' "$PROJECT-app:tested")" = "$tested" ]
+    printf 'image=%s-app:tested\ndockerId=%s\n' "$PROJECT" "$tested" >> "$GITHUB_OUTPUT"
   fi
 fi
 printf 'Test réussi. Volumes conservés pour inspection ; nettoyage :\n'
