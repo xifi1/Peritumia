@@ -122,6 +122,8 @@ test("Démos · ouverture par lien, clause locale et pièce du cabinet sur mobil
   await dialog
     .getByRole("combobox", { name: "Délai" })
     .selectOption("cinq jours ouvrés");
+  await dialog.getByRole("tab").first().click();
+  await dialog.getByRole("tab", { name: "Insertion" }).click();
   await expect(dialog.locator(".sample-letter")).toContainText("export JSON");
   await expect(dialog.locator(".sample-letter")).toContainText(
     "cinq jours ouvrés",
@@ -134,6 +136,11 @@ test("Démos · ouverture par lien, clause locale et pièce du cabinet sur mobil
   await page.goto("/fonctionnalites#exemple/graphe");
   await dialog.getByRole("tab", { name: "Graphe des faits" }).click();
   await dialog.getByRole("button", { name: /Lysandre/ }).click();
+  await dialog.getByRole("tab").first().click();
+  await dialog.getByRole("tab", { name: "Graphe des faits" }).click();
+  await expect(
+    dialog.getByRole("button", { name: /Lysandre/ }),
+  ).toHaveAttribute("aria-pressed", "true");
   await expect(dialog.getByRole("tabpanel")).toContainText(
     "observations du conducteur",
   );

@@ -1,3 +1,4 @@
+import { inspectCommunication, requireCleanWord } from "./word-communication";
 import { PublicError } from "./public-error";
 import { approvalCount, requireMatterExport } from "./matter-policy";
 import { policyFor } from "./store";
@@ -191,6 +192,7 @@ export async function hearingArchive(
       ? Buffer.from(version.base64, "base64")
       : await htmlToWord(version.draft.html);
     await screenDocument(exact, active);
+    requireCleanWord(await inspectCommunication(exact, active));
     archive.file(
       "02 - Écritures/" +
         (safeFilePart(version.title).slice(0, 120) || "Écritures") +
@@ -199,9 +201,10 @@ export async function hearingArchive(
         ".docx",
       exact,
     );
-    const register = frontPages("Bordereau des pièces communiquées", [
+    const register = frontPages("Bordereau · Projet à finaliser", [
+      "Avant communication relevant du RIN, vérifier numérotation et cachet des pièces, date et signature du bordereau.",
       ...refs,
-      ...pieces.map((p) => "Pièce n° " + p.number + " — " + p.label),
+      ...pieces.map((p) => "Pièce n° " + p.number + " — " + p.exportLabel),
     ]);
     const pdfs = new JSZip();
     if (form.combined) pdfs.file("0000000.pdf", register);
@@ -210,16 +213,15 @@ export async function hearingArchive(
     for (const p of pieces) {
       if (active.aborted) throw fail("Préparation interrompue.", 408);
       const data = await sourceBytes(id, p, active);
+      if (/\.docx$/i.test(p.name))
+        requireCleanWord(await inspectCommunication(data, active));
       bytes += data.length;
       if (bytes > maxBytes) throw fail("Le dossier à imprimer dépasse 96 Mo.");
       const index = String(p.number).padStart(7, "0");
       if (form.combined) pdfs.file(index + ".pdf", data);
       else
         archive.file(
-          "03 - Pièces/" +
-            index +
-            " - " +
-            (safeFilePart(p.name).slice(-180) || "Pièce"),
+          "03 - Pièces/" + index + " - " + (p.exportName || "Pièce"),
           data,
         );
     }

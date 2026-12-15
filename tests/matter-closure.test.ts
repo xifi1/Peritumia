@@ -16,6 +16,8 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
   const { changeClosure, closureReview } =
     await import("../server/matter-closure");
   const { saveDeadline, listDeadlines } = await import("../server/deadlines");
+  const { createDepositLink, depositPortal, receiveDeposit, reviewFile } =
+    await import("../server/client-deposits");
   const { saveRequest } = await import("../server/client-followup");
   const { saveMatterNote } = await import("../server/matter-notes");
   const { saveHandover, attachReceipt } =
@@ -111,7 +113,7 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
         received: false,
         pieceId: null,
       };
-      saveRequest(id, missing);
+      const requested = saveRequest(id, missing);
       saveRequest(id, {
         ...missing,
         id: randomUUID(),
@@ -142,7 +144,21 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
         Buffer.from("Reçu"),
       );
       assert.throws(() => changeClosure(id, close(stale)), { status: 409 });
+      const link = createDepositLink(id, { days: 1, requests: [requested] });
+      const beforeDeposit = closureReview(id);
+      const slot = depositPortal(link.token).items[0].id;
+      const receipt = randomUUID();
+      const bytes = Buffer.from("Copie pour test");
+      await receiveDeposit(link.token, slot, receipt, "copie.txt", bytes);
+      assert.throws(() => changeClosure(id, close(beforeDeposit)), {
+        status: 409,
+      });
       const data = closureReview(id);
+      assert.match(
+        data.points.find((p) => p.kind === "request")!.label,
+        /dépôt reçu à vérifier/,
+      );
+      assert.doesNotMatch(JSON.stringify(data), /copie.txt/);
       assert.equal(data.closed, false);
       assert.deepEqual(
         data.points.map((p) => p.kind),
@@ -163,6 +179,8 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
       const request = close(data);
       const closed = changeClosure(id, request);
       assert.ok(closed.closedAt);
+      assert.throws(() => depositPortal(link.token), { status: 404 });
+      assert.deepEqual(reviewFile(id, slot, receipt).bytes, bytes);
       assert.equal(changeClosure(id, request).closedAt, closed.closedAt);
       assert.equal(closureReview(id).history.length, 1);
       assert.throws(() => changeClosure(id, close(data, admin.userId)), {

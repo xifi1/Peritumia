@@ -1,6 +1,44 @@
 import { test, expect } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 
+test("Recherche et modèles sur écran étroit · filtres et retour du focus", async ({
+  page,
+}) => {
+  await page.goto("/app");
+  await page.setViewportSize({ width: 320, height: 568 });
+  const trigger = page.getByRole("button", {
+    name: "Recherche dans tout l’espace",
+  });
+  await trigger.click();
+  const modal = page.getByRole("dialog", { name: "Recherche dans l’espace" });
+  const query = modal.getByLabel("Texte à retrouver");
+  await expect(query).toBeFocused();
+  await expect(query).toBeInViewport();
+  await query.fill("x");
+  await expect(modal.getByRole("status")).toContainText(
+    "au moins deux caractères",
+  );
+  await query.fill("zzintrouvable");
+  await expect(modal.getByRole("status")).toContainText("0 résultat");
+  await modal
+    .getByRole("button", { name: "Réinitialiser la recherche" })
+    .click();
+  await expect(query).toBeFocused();
+  await expect(query).toHaveValue("");
+  await query.press("Escape");
+  await expect(trigger).toBeFocused();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page
+    .getByRole("button", { name: "Modèles juridiques", exact: true })
+    .click();
+  const search = page.getByLabel("Rechercher un modèle");
+  await search.fill("zzintrouvable");
+  await page.getByRole("button", { name: "Réinitialiser les filtres" }).click();
+  await expect(search).toHaveValue("");
+  await expect(search).toBeFocused();
+  await expect(page.locator(".workflow-item").first()).toBeVisible();
+});
+
 test("Navigation réduite : survol, clavier et menu mobile", async ({
   page,
 }) => {

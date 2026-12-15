@@ -54,11 +54,7 @@ export default function ExhibitStamp({
         setLoaded(true);
         const ready = pdfs.filter(available).map((f) => f.id);
         select((previous) =>
-          reload
-            ? previous.filter((id) => ready.includes(id))
-            : ready.length === 1
-              ? ready
-              : [],
+          reload ? previous.filter((id) => ready.includes(id)) : [],
         );
         if (!reload) setFocus(ready.length === 1 ? ready[0] : "");
         setPreview(undefined);
@@ -135,7 +131,8 @@ export default function ExhibitStamp({
         <p>
           Les copies reprennent les numéros du bordereau. Les originaux et leurs
           signatures restent intacts. Vérifiez que le tampon ne recouvre aucun
-          texte.
+          texte. Avant communication, finalisez le projet de bordereau et
+          vérifiez les intitulés, le cachet, la date et la signature.
         </p>
         <fieldset disabled={busy}>
           <legend>PDF du cabinet · 30 fichiers et 50 Mo par lot</legend>
@@ -177,7 +174,8 @@ export default function ExhibitStamp({
                     }
                   }}
                 />{" "}
-                N° {file.number} · {file.label}
+                N° {file.number} · {file.label} · Bordereau sous «{" "}
+                {file.exportLabel} »
               </label>
               {file.state === "missing" &&
                 (readOnly ? (

@@ -155,6 +155,9 @@ test("Catalogue mobile : accès depuis la navigation et lecture à largeur rédu
       level: 1,
     }),
   ).toBeVisible();
+  const search = page.getByRole("searchbox", {
+    name: "Rechercher une fonctionnalité",
+  });
   for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 844 });
     expect(
@@ -162,6 +165,17 @@ test("Catalogue mobile : accès depuis la navigation et lecture à largeur rédu
         () => document.documentElement.scrollWidth <= innerWidth,
       ),
     ).toBe(true);
+    if (width === 320 || width === 1440) {
+      await test.step(`Retour à la recherche à ${width} × 844`, async () => {
+        await search.fill("aucunexemple0123456789");
+        await page
+          .getByRole("button", { name: "Afficher toutes les fonctionnalités" })
+          .click();
+        await expect(search).toBeFocused();
+        await expect(search).toHaveValue("");
+        await expect(search).toBeInViewport();
+      });
+    }
   }
   await page.getByRole("main").locator('a[href="/demo"]').click();
   await expect(page).toHaveTitle("Cabinet de démonstration | Peritumia");
@@ -172,6 +186,8 @@ test("Site public : routes inconnues, API et fichiers privés absents", async ({
 }) => {
   for (const path of [
     "/api/auth/me",
+    "/peritumia-sources.zip",
+    "/peritumia-sources.zip.sha256",
     "/depot",
     "/page-inconnue",
     "/.data/peritumia.sqlite",
@@ -258,7 +274,13 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
       await expect(notice).toContainText(
         "La démo et le catalogue ne chargent pas cet outil",
       );
-      await expect(notice.locator('time[datetime="2026-12-14"]')).toBeVisible();
+      await expect(notice.locator('time[datetime="2026-12-15"]')).toBeVisible();
+      await expect(notice).toContainText("sa propre notice");
+      await expect(notice).toContainText("conservation chez ce prestataire");
+      await expect(page.locator('meta[name="referrer"]')).toHaveAttribute(
+        "content",
+        "no-referrer",
+      );
       await expect(notice).toContainText("BOFiP");
       await expect(notice).toContainText("EUR-Lex");
       await expect(notice).toContainText("IMAP");

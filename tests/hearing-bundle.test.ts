@@ -206,7 +206,7 @@ test("Dossier de plaidoirie d’un cabinet", async (t) => {
         const zip = await JSZip.loadAsync(
           await hearingArchive(matterId, input),
         );
-        const entry = zip.file("03 - Pièces/0000001 - Formulaire.pdf");
+        const entry = zip.file("03 - Pièces/0000001 - Pièce 1.pdf");
         assert.ok(entry);
         const retained = await entry.async("nodebuffer");
         assert.deepEqual(retained, original);

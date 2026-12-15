@@ -178,6 +178,9 @@
 .matter-journey .icon-button {
   min-width: 40px;
 }
+.document-journey > .secondary {
+  margin-bottom: 16px;
+}
 .document-register {
   border-top: 1px solid var(--line);
 }
@@ -217,7 +220,7 @@
   background: transparent;
   box-shadow: none;
 }
-.document-register .document-preview h3 {
+.document-register .document-preview h2 {
   font: 400 clamp(22px, 2.3vw, 30px)/1.12 var(--serif);
   margin: 0 0 6px;
   color: var(--ink);
@@ -535,7 +538,7 @@
   background: var(--soft);
   border-radius: 3px;
 }
-:is(.matter-journey, .document-journey) .empty h3 {
+:is(.matter-journey, .document-journey) .empty h2 {
   color: var(--ink);
 }
 :is(.matter-journey, .document-journey) .empty p {

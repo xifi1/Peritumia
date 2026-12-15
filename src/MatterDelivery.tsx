@@ -182,7 +182,7 @@ function Preparation({
           file.id +
           "?revision=" +
           encodeURIComponent(file.revision),
-        file.name,
+        file.exportName || file.name,
       );
     } catch (e) {
       setError((e as Error).message);
@@ -265,7 +265,7 @@ function Preparation({
             id: file.id,
             number: file.number || 1,
             revision: file.revision,
-            label: file.label,
+            label: file.exportLabel || file.label,
             redaction,
           };
           setItems((old) =>
@@ -343,15 +343,17 @@ function Preparation({
           <legend>{filing ? "Pièces à déposer" : "Fichiers à remettre"}</legend>
           {visible.length > 0 && (
             <p>
-              Les originaux conservent leurs annotations et métadonnées. Vous
-              pouvez vérifier chaque fichier avant de le sélectionner.
+              Les pièces internes sont exclues. Vérifiez chaque fichier et ses
+              métadonnées avant de le sélectionner. Les DOCX avec commentaires,
+              modifications suivies ou texte masqué nécessitent une copie
+              nettoyée.
             </p>
           )}
           {!visible.length && (
             <p>
               {filing
-                ? "Aucune pièce inscrite au dossier."
-                : "Aucun fichier numérique dans ce dossier."}
+                ? "Aucune pièce ouverte à la communication. Vérifiez la fiche de la pièce."
+                : "Aucun fichier communicable dans ce dossier."}
             </p>
           )}
           {visible.map((file) => {
@@ -372,7 +374,7 @@ function Preparation({
                               {
                                 id: file.id,
                                 revision: file.revision,
-                                label: file.label,
+                                label: file.exportLabel || file.label,
                                 number: file.number || 1,
                               },
                             ]
@@ -391,6 +393,9 @@ function Preparation({
                         ? "Pièce n° " + file.number + " · "
                         : "Document Word · "}
                     {file.label}
+                    {!filing && file.exportName && !selected?.redaction && (
+                      <small>Nom de sortie · {file.exportName}</small>
+                    )}
                   </span>
                 </label>
                 {file.state === "barreau" && (
@@ -700,7 +705,7 @@ export default function MatterDelivery({
   });
   // A new import or a renamed piece refreshes the available originals.
   const signature = JSON.stringify(
-    pieces.map((p) => [p.id, p.label, p.number]),
+    pieces.map((p) => [p.id, p.label, p.number, p.communicationLabel]),
   );
   useEffect(() => {
     let active = true;

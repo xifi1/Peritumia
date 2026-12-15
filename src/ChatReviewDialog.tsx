@@ -9,6 +9,7 @@ import {
   allowsResearch,
   providerContent,
   reviewedBlocks,
+  requiredMaskIssue,
   type Alias,
   type PassageEdit,
   type ChatPreview,
@@ -95,6 +96,10 @@ export default function ChatReviewDialog({
   const effective = useMemo(
     () => reviewedBlocks(preview.blocks, { edits, aliases }),
     [preview.blocks, edits, aliases],
+  );
+  const maskIssue = useMemo(
+    () => requiredMaskIssue(preview.requiredMask, effective, aliases),
+    [preview.requiredMask, effective, aliases],
   );
   const findings = useMemo(() => sensitiveValues(effective), [effective]);
   const key = JSON.stringify(findings);
@@ -189,12 +194,26 @@ export default function ChatReviewDialog({
           Destinataire <strong>{destination}</strong>. Vérifiez la demande et
           les extraits retenus pour cet envoi.
         </p>
+        {preview.ollamaCloud && (
+          <p role="alert">
+            Ce modèle Ollama porte la mention cloud. Les données peuvent être
+            transmises à un service externe même si l’adresse est locale.
+          </p>
+        )}
+        {preview.localOnly && (
+          <p>
+            Ce dossier exige un traitement local. Avant l’envoi, assurez-vous
+            que le serveur Ollama a ses fonctions cloud désactivées et que le
+            modèle et les relais réseau restent locaux.
+          </p>
+        )}
         {preview.requiredMask && (
           <p>
-            Le nom du client est masqué pour ce dossier. Vérifiez aussi les
+            Ce dossier impose de masquer le nom du client. Vérifiez aussi les
             variantes et les autres données sensibles.
           </p>
         )}
+        {maskIssue && <p role="alert">{maskIssue}</p>}
         {findings.length > 0 && (
           <fieldset className="dlp-check">
             <legend>Vérification locale avant envoi</legend>
@@ -400,6 +419,7 @@ export default function ChatReviewDialog({
             type="button"
             className="primary"
             disabled={
+              !!maskIssue ||
               !!warning ||
               !last.text.trim() ||
               !!(original.trim() || alias.trim())

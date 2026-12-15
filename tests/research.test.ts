@@ -289,6 +289,50 @@ test("Recherches du cabinet · source canonique, relecture par version, retraits
   await researchTick(now + 3 * 86_400_000);
   assert.equal(requests, 3);
   assert.equal(as(() => researchAlerts(mid)).schedules[0].state, "paused");
+  // A temporary loss of matter access revokes the subscription between ticks.
+  const { changePolicy } = await import("../server/matter-policy");
+  const { policyFor } = await import("../server/store");
+  const editor = randomUUID();
+  db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
+    editor,
+    "editor@example.test",
+    "Éditeur",
+    "",
+  );
+  db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+    editor,
+    actor.workspaceId,
+    "editor",
+  );
+  const share = (visibility: "team" | "private") => {
+    const updated = { ...matter, visibility };
+    as(() => put("matters", updated));
+  };
+  const restrict = (members: string[] | null) =>
+    as(() => changePolicy(mid, { ...policyFor(mid), members }));
+  share("team");
+  for (const reason of ["insert", "update", "private"]) {
+    const previous = as(() => researchAlerts(mid)).schedules[0];
+    as(() => changeSchedule(mid, { action: "remove", id: previous.id }));
+    as(
+      () =>
+        changeSchedule(mid, {
+          ...sub,
+          fingerprint: renewed.options[0].fingerprint,
+        }),
+      { userId: editor, role: "editor" },
+    );
+    if (reason === "private") {
+      share("private");
+      share("team");
+    } else {
+      restrict([actor.userId]);
+      restrict(null);
+    }
+    await researchTick(now + 3 * 86_400_000);
+    assert.equal(requests, 3);
+    assert.equal(as(() => researchAlerts(mid)).schedules[0].state, "paused");
+  }
   const { mockBodacc } = await import("./helpers/mock-bodacc");
   const { mockInpi } = await import("./helpers/mock-inpi");
   const { writeInpiCredential } = await import("../server/credentials");

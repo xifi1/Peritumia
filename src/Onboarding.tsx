@@ -1,3 +1,4 @@
+import { TrialEntry } from "./TrialWorkspace";
 import {
   useFlushInputDrafts,
   useInputDraft,
@@ -300,6 +301,7 @@ export default function Onboarding({
             <button className="primary" type="submit">
               Confirmer mon espace
             </button>
+            <TrialEntry identity={identity} disabled={locked} act={act} onIdentityChange={onIdentityChange} />
           </form>
         )}
         {progress.step === 1 && (

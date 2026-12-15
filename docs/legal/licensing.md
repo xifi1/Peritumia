@@ -18,11 +18,15 @@ Le [dépôt public de Peritumia](https://github.com/xifi1/Peritumia) donne accè
 
 Avant toute nouvelle diffusion de versions compilées, y compris le JavaScript du site public, préparer un accès aux sources correspondantes conformément à l’article 6. Pour une version modifiée avec interaction par réseau, proposer également un accès gratuit, visible et effectif aux sources aux utilisateurs concernés conformément à l’article 13. Cet accès peut être servi par l’exploitant ; il doit correspondre à la version effectivement utilisée, pas simplement à une branche susceptible de changer.
 
-Pour chaque diffusion :
+En bêta 11, `npm run build` crée aussi `dist/peritumia-sources.zip` et son empreinte SHA-256. Les fichiers proviennent de la construction du logiciel installé. Les utilisateurs peuvent télécharger l’archive depuis la connexion, les paramètres du compte, l’espace client, le dépôt et la page de licence. La vitrine statique et les versions antérieures ont des circuits de diffusion distincts.
+
+La liste `scripts/application-sources.txt` est explicite. À chaque ajout ou suppression, vérifiez les fichiers de construction requis puis mettez à jour cette liste et les règles de contexte Docker. Les fichiers applicatifs inconnus bloquent l’archivage. Le modèle public vide de configuration serveur est vérifié par empreinte. Les configurations privées ne doivent jamais être copiées dans les sources, y compris dans des fichiers déjà autorisés. Contrôlez les modifications locales et le ZIP avant d’exposer l’installation. Le ZIP contient les sources de Peritumia et son nécessaire de construction. Il ne contient pas les sources de tous les paquets npm ni des images tierces.
+
+Pour chaque diffusion, appliquez les contrôles suivants.
 
 1. Identifier le commit ou l’archive exacte, en incluant les modifications locales distribuées.
 2. Fournir le code requis, les fichiers d’interface, la configuration de construction et les scripts nécessaires pour construire et installer cette version. Inclure les sources tierces requises ou organiser leur mise à disposition selon les licences applicables ; un verrou npm ou un digest Docker seuls ne sont pas des sources.
-3. Conserver `LICENSE`, `NOTICE`, les notices tierces et les mentions des modifications. Afficher depuis l’interface une offre de sources réellement accessible aux utilisateurs concernés. Le lien « Licence et sources » actuel donne accès aux informations de licence ; il ne remplace pas une offre effective de téléchargement des sources.
+3. Conserver `LICENSE`, `NOTICE`, les notices tierces et les mentions des modifications. Afficher depuis l’interface une offre de sources réellement accessible aux utilisateurs concernés. Vérifier sur le serveur la version et l’empreinte de l’archive effectivement téléchargée.
 4. Exclure toute configuration privée, secret, base de données, sauvegarde et document de cabinet. Relire et analyser les archives avant leur mise en ligne.
 5. Conserver les sources et leur accès pendant la durée requise par le mode de diffusion retenu.
 

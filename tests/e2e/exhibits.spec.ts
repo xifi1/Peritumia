@@ -92,10 +92,16 @@ test("Classer un ZIP e-Barreau, retrouver ses originaux et contrôler un export 
   await page
     .getByRole("button", { name: "Exporter le bordereau Word" })
     .click();
+  const project = page.getByRole("dialog", { name: "Projet de bordereau" });
+  await expect(project.getByRole("checkbox")).toHaveCount(1);
+  for (const box of await project.getByRole("checkbox").all())
+    await box.check();
+  await project.getByRole("button", { name: "Télécharger le projet" }).click();
   const register = await mammoth.extractRawText({
     buffer: await readFile((await (await regDownload).path())!),
   });
-  expect(register.value).toContain("Facture.txt");
+  expect(register.value).toContain("Pièce 1");
+  expect(register.value).not.toContain("Facture.txt");
   expect(register.value).not.toContain("Réponse.txt");
 
   await request.post("/api/drafts", {

@@ -1,5 +1,10 @@
-import { useEffect, useState } from "react";
-import { ArrowUpRight } from "@phosphor-icons/react";
+import { useEffect, useId, useRef, useState } from "react";
+import {
+  ArrowUpRight,
+  ArrowBendDownLeft,
+  Command,
+  FolderOpen,
+} from "@phosphor-icons/react";
 import {
   groups,
   type WorkspaceHit,
@@ -8,11 +13,27 @@ import {
 import { api } from "./api";
 import { Modal } from "./components";
 import type { Matter } from "./types";
+import { sections, synonyms, type MatterSection } from "./MatterWorkspace";
+import { normalize } from "./normalizeSearch";
+
+type Action = {
+  label: string;
+  terms?: string;
+  run: () => void;
+  context?: string;
+};
+
 export default function WorkspaceSearch({
+  onMatter,
+  activeMatterId,
+  commands,
   onOpen,
   onClose,
   matters,
 }: {
+  commands: Action[];
+  onMatter: (id: string, section: MatterSection) => void;
+  activeMatterId?: string;
   onOpen: (h: WorkspaceHit) => void;
   onClose: () => void;
   matters: Matter[];
@@ -26,27 +47,142 @@ export default function WorkspaceSearch({
   const [result, set] = useState<WorkspaceResults>();
   const [error, fail] = useState("");
   const [current, focus] = useState<WorkspaceHit>();
+  const input = useRef<HTMLInputElement>(null);
+  const returnButton = useRef<HTMLButtonElement>(null);
+  const lastResult = useRef<number | null>(null);
+  const hitList = useRef<HTMLDivElement>(null);
+  const activeSearch = useRef<AbortController | null>(null);
   useEffect(() => {
+    input.current?.focus();
+  }, []);
+  const listId = useId();
+  const navigating = useRef(false);
+  const [selected, select] = useState(0);
+  const commandsOnly = kind === "commands" || query.trimStart().startsWith(">");
+  const context = matters.find((m) => m.id === (matterId || activeMatterId));
+  const terms = normalize(query).split(" ").filter(Boolean);
+  const options =
+    !current && (commandsOnly || (!kind && !semantic && !related))
+      ? [
+          ...(context
+            ? (Object.keys(sections) as MatterSection[]).map((id): Action => ({
+                label:
+                  id === "overview"
+                    ? "Vue d’ensemble du dossier"
+                    : sections[id],
+                terms: synonyms[id],
+                context: context.title,
+                run: () => onMatter(context.id, id),
+              }))
+            : []),
+          ...commands,
+        ]
+          .map((item) => {
+            const title = normalize(item.label);
+            const keys = normalize(item.terms ?? "");
+            const rank = terms.reduce(
+              (sum, term) =>
+                sum +
+                (title.startsWith(term)
+                  ? 4
+                  : title.includes(term)
+                    ? 3
+                    : keys.includes(term)
+                      ? 1
+                      : -1000),
+              0,
+            );
+            return { item, rank };
+          })
+          .filter((x) => x.rank >= 0)
+          .sort((a, b) => b.rank - a.rank)
+          .map((x) => x.item)
+      : [];
+  const cursor = Math.min(selected, Math.max(0, options.length - 1));
+  function reset() {
+    search("");
+    filter("");
+    expand(false);
+    setSemantic(false);
+    setMatterId("");
+    setOffset(0);
+    input.current?.focus();
+  }
+  useEffect(() => {
+    if (current) returnButton.current?.focus();
+    else if (lastResult.current !== null) {
+      hitList.current?.querySelectorAll("button")[lastResult.current]?.focus();
+      lastResult.current = null;
+    }
+  }, [current]);
+  function run(action: Action) {
+    onClose();
+    action.run();
+  }
+  useEffect(() => {
+    if (document.activeElement === input.current && navigating.current)
+      document
+        .getElementById(listId + "-" + cursor)
+        ?.scrollIntoView({ block: "nearest" });
+    navigating.current = false;
+  }, [cursor, listId, options.length]);
+  function results(signal: AbortSignal) {
+    return api<WorkspaceResults>(
+      "/search",
+      {
+        query,
+        kind: kind || undefined,
+        related,
+        semantic,
+        matterId: matterId || undefined,
+        offset,
+      },
+      "POST",
+      signal,
+    );
+  }
+  async function openDetail(hit: WorkspaceHit) {
+    // A detail can outlive a policy change. Ask for the current authorized
+    // result again before expanding any previously returned text.
+    const signal = activeSearch.current?.signal;
+    if (!signal || signal.aborted || commandsOnly) return;
+    try {
+      const fresh = await results(signal);
+      if (signal.aborted) return;
+      set(fresh);
+      const found = fresh.hits.find(
+        (r) =>
+          r.kind === hit.kind &&
+          r.id === hit.id &&
+          r.mid === hit.mid &&
+          r.version === hit.version,
+      );
+      if (!found?.detail)
+        throw new Error(
+          "Cet élément n’est plus disponible. Relancez la recherche.",
+        );
+      lastResult.current = fresh.hits.indexOf(found);
+      focus(found);
+    } catch (e) {
+      if (!signal.aborted) {
+        set(undefined);
+        fail((e as Error).message);
+      }
+    }
+  }
+  useEffect(() => {
+    lastResult.current = null;
+    document.getElementById(listId)?.scrollTo(0, 0);
+    select(0);
     set(undefined);
     fail("");
     focus(undefined);
-    if (query.trim().length < 2) return;
+    if (query.trim().length < 2 || commandsOnly) return;
     const c = new AbortController();
+    activeSearch.current = c;
     const timer = setTimeout(
       () =>
-        void api<WorkspaceResults>(
-          "/search",
-          {
-            query,
-            kind: kind || undefined,
-            related,
-            semantic,
-            matterId: matterId || undefined,
-            offset,
-          },
-          "POST",
-          c.signal,
-        )
+        void results(c.signal)
           .then((r) => {
             if (!c.signal.aborted) set(r);
           })
@@ -59,24 +195,56 @@ export default function WorkspaceSearch({
       clearTimeout(timer);
       c.abort();
     };
-  }, [query, kind, related, semantic, matterId, offset]);
+  }, [query, kind, related, semantic, matterId, offset, commandsOnly]);
   return (
     <Modal title="Recherche dans l’espace" wide onClose={onClose}>
       <div className="modal-form universal-search">
         <div className="search-fields">
           <label>
-            <span>Texte à retrouver</span>
+            <span>Texte à retrouver ou commande</span>
             <input
               type="search"
-              autoFocus
+              ref={input}
+              role="combobox"
+              aria-expanded={options.length > 0}
+              aria-controls={options.length ? listId : undefined}
+              aria-autocomplete="list"
+              aria-activedescendant={
+                options.length ? listId + "-" + cursor : undefined
+              }
+              onKeyDown={(event) => {
+                if (event.nativeEvent.isComposing) return;
+                if (event.key === "Escape") {
+                  event.preventDefault();
+                  onClose();
+                  return;
+                }
+                if (!options.length) return;
+                if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+                  event.preventDefault();
+                  navigating.current = true;
+                  select(
+                    (cursor +
+                      (event.key === "ArrowDown" ? 1 : -1) +
+                      options.length) %
+                      options.length,
+                  );
+                } else if (event.key === "Enter") {
+                  event.preventDefault();
+                  run(options[cursor]);
+                }
+              }}
               maxLength={180}
               placeholder={
-                semantic
-                  ? "Ex. Le client n’a toujours pas payé malgré les relances"
-                  : "Client, numéro RG, expression, pourvoi…"
+                commandsOnly
+                  ? "Ex. Échéancier, fiches clients…"
+                  : semantic
+                    ? "Ex. Le client n’a toujours pas payé malgré les relances"
+                    : "Client, numéro RG, commande…"
               }
               value={query}
               onChange={(e) => {
+                select(0);
                 search(e.target.value);
                 setOffset(0);
               }}
@@ -88,12 +256,16 @@ export default function WorkspaceSearch({
               value={kind}
               onChange={(e) => {
                 filter(e.target.value);
+                if (e.target.value !== "commands")
+                  search(query.trimStart().replace(/^>\s*/, ""));
+                input.current?.focus();
                 setOffset(0);
               }}
             >
               <option value="">
                 {matterId ? "Tout le dossier" : "Tout l’espace"}
               </option>
+              <option value="commands">Commandes uniquement</option>
               {Object.entries(groups)
                 .filter(
                   ([v]) => !matterId || (v !== "memory" && v !== "clause"),
@@ -125,42 +297,109 @@ export default function WorkspaceSearch({
               ))}
             </select>
           </label>
-          <label className="search-toggle">
-            <input
-              type="checkbox"
-              checked={semantic}
-              onChange={(e) => {
-                setSemantic(e.target.checked);
-                setOffset(0);
-              }}
-            />
-            Recherche sémantique locale
-          </label>
+          {!commandsOnly && (
+            <label className="search-toggle">
+              <input
+                type="checkbox"
+                checked={semantic}
+                onChange={(e) => {
+                  setSemantic(e.target.checked);
+                  setOffset(0);
+                }}
+              />
+              Recherche sémantique locale
+            </label>
+          )}
         </div>
-        {semantic && (
+        {!commandsOnly && semantic && (
           <small>
             Décrivez la situation avec vos mots. Les thèmes juridiques reconnus
             rapprochent les passages de sens voisin. Vérifiez le contexte dans
             chaque source.
           </small>
         )}
-        <label className="search-toggle">
-          <input
-            type="checkbox"
-            checked={related}
-            onChange={(e) => {
-              expand(e.target.checked);
-              setOffset(0);
-            }}
-          />{" "}
-          Inclure les termes juridiques voisins et les correspondances
-          partielles
-        </label>
-        {error ? (
+        {!commandsOnly && (
+          <label className="search-toggle">
+            <input
+              type="checkbox"
+              checked={related}
+              onChange={(e) => {
+                expand(e.target.checked);
+                setOffset(0);
+              }}
+            />{" "}
+            Inclure les termes juridiques voisins et les correspondances
+            partielles
+          </label>
+        )}
+        {options.length > 0 && (
+          <section className="quick-commands" aria-label="Commandes rapides">
+            <div className="quick-heading">
+              <strong>
+                Commandes{context && <small> · {context.title}</small>}
+              </strong>
+              <span>↑ ↓ Choisir · Entrée pour ouvrir</span>
+            </div>
+            <div
+              id={listId}
+              role="listbox"
+              aria-label="Commandes disponibles"
+              className={
+                commandsOnly || !terms.length
+                  ? "command-list"
+                  : "command-list compact"
+              }
+            >
+              {options.map((action, i) => (
+                <button
+                  key={
+                    (action.context ? "matter:" : "workspace:") + action.label
+                  }
+                  type="button"
+                  role="option"
+                  aria-label={
+                    action.context
+                      ? action.label + " · " + action.context
+                      : undefined
+                  }
+                  aria-selected={cursor === i}
+                  id={listId + "-" + i}
+                  tabIndex={-1}
+                  onClick={() => run(action)}
+                >
+                  {action.context ? (
+                    <FolderOpen aria-hidden size={17} />
+                  ) : (
+                    <Command aria-hidden size={17} />
+                  )}
+                  <span>{action.label}</span>
+                  {cursor === i && <ArrowBendDownLeft aria-hidden size={16} />}
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+        {commandsOnly ? (
+          !options.length && (
+            <div className="search-empty">
+              <p role="status">
+                Aucune commande. Essayez un autre mot ou sélectionnez un
+                dossier.
+              </p>
+              <button className="secondary" onClick={reset}>
+                Réinitialiser la recherche
+              </button>
+            </div>
+          )
+        ) : error ? (
           <p role="alert">{error}</p>
         ) : current ? (
           <article className="search-detail">
-            <button className="text-button" onClick={() => focus(undefined)}>
+            <button
+              ref={returnButton}
+              className="text-button"
+              onClick={() => focus(undefined)}
+            >
               ← Résultats
             </button>
             <h3>{current.title}</h3>
@@ -181,9 +420,11 @@ export default function WorkspaceSearch({
           </article>
         ) : !result ? (
           <p role="status">
-            {query.trim().length < 2
-              ? "Saisissez au moins deux caractères. La recherche reste dans votre espace."
-              : "Recherche en cours…"}
+            {query.trim().length === 1
+              ? "Saisissez au moins deux caractères pour chercher dans les contenus."
+              : !query.trim()
+                ? "Tapez « > » pour afficher uniquement les commandes."
+                : "Recherche en cours…"}
           </p>
         ) : (
           <>
@@ -208,11 +449,22 @@ export default function WorkspaceSearch({
                 </>
               )}
             </small>
-            <div className="search-results">
+            {!result.total && (
+              <div className="search-empty">
+                <p>
+                  Essayez un autre terme ou élargissez le périmètre de
+                  recherche.
+                </p>
+                <button className="secondary" onClick={reset}>
+                  Réinitialiser la recherche
+                </button>
+              </div>
+            )}
+            <div className="search-results" ref={hitList}>
               {result.hits.map((h) => (
                 <button
                   key={h.kind + h.mid + h.id}
-                  onClick={() => (h.detail ? focus(h) : onOpen(h))}
+                  onClick={() => (h.detail ? void openDetail(h) : onOpen(h))}
                 >
                   <small>
                     {[

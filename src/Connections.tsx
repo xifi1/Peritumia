@@ -229,6 +229,21 @@ export default function Connections(props: Props) {
         )}
         {state && (
           <div className="connect-stack" inert={busy || props.disabled}>
+            {props.onMail && (state.hosts.length > 0 || state.microsoft) && (
+              <small>
+                La consultation charge les en-têtes de 20 messages au maximum.
+                Examiner un message transfère son contenu et ses pièces jointes
+                au serveur du cabinet et à votre navigateur.
+              </small>
+            )}
+            {props.mid && state.microsoft && (
+              <small>
+                La consultation charge les intitulés et les dates de 100
+                rendez-vous au maximum, depuis hier et sur les 90 prochains
+                jours. Déconnecter Microsoft ne retire pas les événements déjà
+                copiés dans Outlook.
+              </small>
+            )}
             {props.onMail && (
               <>
                 {state.imap ? (

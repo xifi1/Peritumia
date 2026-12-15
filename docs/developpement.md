@@ -10,7 +10,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 Ces instructions s’appliquent aux sources de la **bêta 10**. Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
-Utilisez une version à jour de Node.js 24 (24.19 ou plus récente) ou 26 (26.7 ou plus récente). Les essais initiaux ont porté sur Node 24.19.0 et 26.7.0. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
+La CI utilise Node.js 24 à partir de la version 24.24.0. Un arrêt du module natif SQLCipher a été reproduit sous Node 24.19.0 sur macOS ARM64. Pour les essais locaux, utilisez la même branche que la CI ou Node 26 à partir de la version 26.7. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
 - Sur Debian ou Ubuntu, installez `build-essential`, `libssl-dev`, `tcl`, `curl` et `ca-certificates`.
 - Sur macOS, installez les outils de développement Xcode, Tcl et OpenSSL 3. Le script reconnaît les emplacements habituels de Homebrew pour `openssl@3`.
@@ -55,12 +55,13 @@ Pour les revues de code et les essais de sécurité, consultez la [grille de vé
 ```sh
 npm run licenses:check
 npm audit --audit-level=high
+node --test scripts/*.test.mjs
 npm run build
+node scripts/verify-source-archive.mjs dist
 npm test
-node --test scripts/backup-cabinet.test.mjs
-npm run test:site
-# Deux lots avec des bases distinctes, sur les ports 3411 et 5175. Euro-Office doit être prêt.
-npm run test:e2e
+npm run test:site -- --forbid-only
+# Quatre lots sur les ports 3411 et 5175. Euro-Office doit être prêt.
+PERITUMIA_TEST_LEGI=1 PERITUMIA_TEST_LEGI_OFFICE=1 CLAUSE_OFFICE_TEST=1 npm run test:e2e
 # Installation complète et restauration dans des projets Docker temporaires :
 npm run test:docker
 # Docker Compose et jq sont requis pour vérifier les flux et les montages.
@@ -77,7 +78,11 @@ Pour la [bêta 10](beta10.md), contrôlez le comportement des deux profils sur d
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 
-Sur les pull requests et les pushs sur `main`, GitHub Actions découvre automatiquement les tests de `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les deux tâches de contrôle de l’application exécutent chacune deux lots sur des bases temporaires distinctes, avec Euro-Office et le petit corpus LEGI de test. Cette séparation respecte la limite de connexions par adresse sans modifier l’authentification. Pour afficher les parcours d’un lot, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/4`. Le contrôle du corpus LEGI complet reste optionnel et celui des redirections Vercel nécessite un site déployé.
+GitHub Actions découvre les tests de `scripts/*.test.mjs`, `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. La première tâche Playwright de l’application exécute les lots 1 et 3, la seconde les lots 2 et 4. Chaque lot démarre une API et une base temporaires, avec Euro-Office et le petit corpus LEGI de test. Un lot en échec laisse le suivant s’exécuter et bloque la validation. Pour afficher les parcours d’un lot, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/4`. Le corpus LEGI complet reste optionnel. Les redirections Vercel nécessitent un déploiement.
+
+Les contrôles de l’assistant, du portail client et du parcours de la vitrine à la démo partagent [six formats](../tests/helpers/viewports.ts), de 320 × 568 à 1 440 × 900. Le parcours public utilise les interactions tactiles sur les formats mobile et tablette. En cas d’échec, les captures et le contexte Playwright sont conservés trois jours.
+
+Après compilation, la CI vérifie l’empreinte SHA-256 du ZIP et compare chaque entrée aux fichiers de la [liste de diffusion](../scripts/application-sources.txt). Le test Docker répète ce contrôle sur les fichiers téléchargés depuis l’installation construite localement. Une image préconstruite peut provenir d’une autre révision et reste hors de cette comparaison. La vitrine doit répondre HTTP 404 pour le ZIP et son empreinte.
 
 Le [guide de qualification métier](qualification-metier.md) fournit quatre dossiers fictifs (recherche, analyse, comparaison, acte), sept pièces et des grilles de relecture. Le kit est généré dans `test-results/qualification-kit/` ; le copier ailleurs avant de l’annoter. Les essais réels OpenAI, Anthropic et Mistral sont différés ; les résultats techniques ne valident pas la qualité juridique des réponses.
 
@@ -133,6 +138,6 @@ La prévisualisation Vite permet de vérifier le HTML public et le sitemap. Apr�
 - [Licences et attributions](../THIRD_PARTY_NOTICES.md), inventaire reproductible avec `npm run licenses:check` et notices générées à chaque build.
 - [Revue de publication](legal/open-source-review.md) : périmètre des scans, confidentialité et réserves à traiter avant redistribution de binaires.
 
-La CI GitHub vérifie les builds, tests, licences, dépendances et secrets sur chaque pull request et poussée sur `main`. Le test Docker complet tourne chaque semaine et sur lancement manuel. Aucun secret IA/Openlegi réel n’est nécessaire.
+La CI GitHub vérifie les compilations, les tests, les licences, les dépendances, les secrets et l’installation Docker sur chaque pull request, sur `main`, sur les tags `v*`, chaque semaine et sur lancement manuel. Aucun secret IA ou Openlegi réel n’est nécessaire.
 
 Documentation utilisée : [OpenAI Responses et outils](https://developers.openai.com/api/docs/guides/function-calling), [Anthropic Messages](https://platform.claude.com/docs/en/api/messages/create), [Mistral Chat](https://docs.mistral.ai/api/endpoint/chat), [client MCP TypeScript](https://ts.sdk.modelcontextprotocol.io/client).

@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Revue du 12 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
+Revue du 15 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -257,3 +257,33 @@ La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. L
 - [x] Inventorier et [analyser les quatre images](docs/security/images.md) chaque jour et avant publication.
 - [x] Bloquer la préparation de la version si une alerte élevée ou critique dispose d’un correctif.
 - [ ] Réexaminer les alertes restantes sur les images construites chez l’hébergeur et [tester la mise à jour](docs/beta8.md) sur des données fictives.
+
+## 11. Du premier contact au suivi du cabinet · bêtas 9 et 10
+
+- [x] [Bêta 9](docs/beta9.md) · Reprendre le travail, négocier les clauses, suivre les contrats signés, préparer une remise et piloter le cabinet.
+- [x] [Bêta 10](docs/beta10.md) · Relier questionnaires, procédures, espace client, préfacturation, recherche contextuelle, messagerie et agenda.
+
+## 12. Dernière bêta avant la RC · sources 0.1.0-beta.11
+
+- [x] Rapprocher demandes et dispositif, préparer l’exécution et le courrier client.
+- [x] Rassembler les éléments à facturer et réserver le suivi des nouveaux règlements et provisions au cabinet fictif.
+- [x] Importer une arborescence, vérifier le classement et les doublons.
+- [x] Commenter les passages Word enregistrés, mentionner un collègue et résoudre les fils.
+- [x] Retrouver les dossiers, échanges et contrats d’un client en contrôlant les homonymes.
+- [x] Déléguer temporairement les échéances et visas à un membre déjà habilité.
+- [x] Mesurer l’impact d’une pièce sur les faits, réponses et projets.
+- [x] Contrôler les écritures, consigner les vérifications et transmettre les réserves.
+- [x] Réutiliser les décisions et retours validés dans une jurisprudence interne.
+- [x] Proposer deux dossiers fictifs dans un espace local séparé.
+- [x] Ouvrir les commandes depuis la recherche avec ⌘ K ou Ctrl K.
+- [x] Simplifier la première installation locale et diagnostiquer Docker.
+
+### Avant la RC
+
+- [x] Vérifier les fonctions historiques et les flux de la vitrine dans la [revue globale de conformité](docs/legal/revue-globale.md).
+- [x] Intégrer les [corrections de la revue juridique](docs/legal/suivi-beta11.md) aux douze parcours de la bêta.
+- [ ] Faire valider les parcours par un praticien et documenter les conditions réelles d’exploitation. Maintenir le blocage des encaissements réels tant que le périmètre fiscal n’est pas qualifié.
+
+- [ ] Faire relire les [exercices de la bêta 11](docs/beta11.md) par les pilotes et corriger les blocages relevés.
+- [ ] Répéter la mise à niveau depuis la dernière version publiée, la restauration et le retour arrière sur des copies fictives.
+- [ ] Vérifier les images des architectures cibles, les parcours du serveur HTTPS et les preuves de compilation avant publication.

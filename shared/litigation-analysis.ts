@@ -40,15 +40,44 @@ export function datesOf(text: string) {
   }
   return [...found];
 }
-function amounts(text: string) {
+// Keep the sign and separators until the caller has decided whether the
+// notation is safe to reuse. Never parse a suffix of a malformed amount.
+export function euroTokens(text: string) {
+  const clean = plain(text);
+  // A breakdown can omit the currency on each term of an addition.
+  const withUnits = /€|\beuros?\b|\beur\b/.test(clean)
+    ? clean.replace(
+        /\b\d+(?:[ .]\d{3})*(?:,\d{1,2})?(?:\s*\+\s*\d+(?:[ .]\d{3})*(?:,\d{1,2})?)+/g,
+        (sum, offset) =>
+          sum.split(/\s*\+\s*/).join(" € et ") +
+          (/^\s*(?:€|eur)/.test(clean.slice(offset + sum.length)) ? "" : " €"),
+      )
+    : clean;
   return [
-    ...plain(text).matchAll(
-      /\b(\d{1,3}(?:[ .]\d{3})+|\d+)(?:[,.](\d{1,2}))?\s*(?:€|euros?\b|eur\b)/g,
+    ...withUnits.matchAll(
+      /(?:^|[^\d.,'’\s+\-–—−(]|[.,] ) *([+\-–—−(]?) *(\d{1,3}(?: \d{3})+|\d{1,3}(?:\.\d{3})+|\d+)(?:([,.])(\d{1,2}))? *(?:€|euros?\b|eur\b)/g,
     ),
-  ].map((m) => m[1].replace(/[ .]/g, "") + "." + (m[2] ?? "").padEnd(2, "0"));
+  ].map((m) => ({
+    sign: m[1],
+    whole: m[2].replace(/[ .]/g, ""),
+    separator: m[3],
+    decimal: m[4],
+  }));
+}
+export function amounts(text: string) {
+  return euroTokens(text).map(
+    ({ sign, whole, decimal }) =>
+      (sign && sign !== "+" ? "-" : "") +
+      whole +
+      "." +
+      (decimal ?? "").padEnd(2, "0"),
+  );
 }
 function different(a: string[], b: string[]) {
-  return a.length > 0 && b.length > 0 && !a.some((x) => b.includes(x));
+  if (!a.length || !b.length) return false;
+  const left = new Set(a),
+    right = new Set(b);
+  return left.size !== right.size || [...left].some((x) => !right.has(x));
 }
 export function differences(a: string, b: string) {
   const out: string[] = [];

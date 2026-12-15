@@ -104,6 +104,11 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   await page
     .getByRole("button", { name: "Exporter le bordereau Word" })
     .click();
+  const project = page.getByRole("dialog", { name: "Projet de bordereau" });
+  await expect(project.getByRole("checkbox")).toHaveCount(2);
+  for (const box of await project.getByRole("checkbox").all())
+    await box.check();
+  await project.getByRole("button", { name: "Télécharger le projet" }).click();
   const download = await downloaded;
   const { value } = await mammoth.extractRawText({
     buffer: await readFile((await download.path())!),
@@ -111,7 +116,8 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   expect(value).toContain("Assignation en paiement");
   expect(value).toContain("Facture acquittée");
   expect(value).toContain("14/07/2026");
-  expect(value.match(/facture.pdf/g)?.length).toBe(3);
+  expect(value).not.toContain("facture.pdf");
+  expect(value).toContain("Projet à finaliser");
   const state = await (await request.get("/api/state", { headers })).json();
   const second = state.pieces.find((p: { number: number }) => p.number === 2);
   expect(second.name).toBe("facture.pdf");

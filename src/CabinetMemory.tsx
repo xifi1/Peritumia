@@ -184,10 +184,10 @@ export function PublishExcerpt({
                   />
                 </label>
                 <p className="field-help">
-                  Le client, la référence et certaines coordonnées sont masqués
-                  automatiquement. Vérifiez aussi les noms partiels, les
-                  montants et les détails qui permettraient d’identifier une
-                  personne.
+                  Le masquage automatique recherche le nom du client, la
+                  référence et certaines coordonnées. Il peut manquer des
+                  identifiants. Contrôlez les noms partiels, les montants et
+                  tout détail qui permettrait de reconnaître une personne.
                 </p>
               </>
             ) : (
@@ -202,8 +202,9 @@ export function PublishExcerpt({
                     checked={confirmed}
                     onChange={(e) => setConfirmed(e.target.checked)}
                   />
-                  J’ai vérifié le fond et l’anonymisation du titre, des
-                  mots-clés et de l’extrait. J’autorise leur réutilisation.
+                  J’ai relu le titre, les mots-clés et l’extrait, contrôlé le
+                  risque de réidentification et autorisé leur réutilisation au
+                  cabinet.
                 </label>
               </>
             )}
@@ -358,9 +359,10 @@ function MemoryBrowser({
     >
       <div className="modal-form workshop">
         <p>
-          Extraits validés et anonymisés, issus des versions accessibles dans
-          cet espace. Vérifiez toujours leur pertinence pour le dossier en
-          cours.
+          Extraits relus par le cabinet et liés aux versions accessibles dans
+          cet espace. Le masquage ne garantit pas l’anonymat. Vérifiez la
+          confidentialité et la pertinence de chaque extrait avant
+          réutilisation.
         </p>
         <label>
           Rechercher un extrait

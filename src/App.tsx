@@ -2,6 +2,9 @@ import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import "./beta4.css";
 import type { WorkspaceHit } from "../shared/workspace-search";
+import { TrialGuide } from "./TrialWorkspace";
+import { InternalDocument } from "./InternalDocument";
+import { DocumentMentions } from "./DocumentThreads";
 import { AgentInbox } from "./MatterAgents";
 import ResearchInbox from "./ResearchInbox";
 import "./workflow-journeys.css";
@@ -138,6 +141,7 @@ import {
 } from "./inputDrafts";
 import ResumeWork, { DraftPreview } from "./ResumeWork";
 import { destination } from "./draftDestinations";
+const CabinetHub = lazy(() => import("./CabinetHub"));
 const PracticeDashboard = lazy(() => import("./PracticeDashboard"));
 import {
   nameSubstitution,
@@ -166,7 +170,9 @@ const CaseAnalysis = lazy(() => import("./CaseAnalysis"));
 const Editor = lazy(() => import("./Editor"));
 const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
+type CabinetView = "clients" | "billing" | "absences";
 type Page =
+  | "cabinet"
   | "pilotage"
   | "setup"
   | "templates"
@@ -259,8 +265,14 @@ export default function App({
   onLogout: () => Promise<void>;
 }) {
   const readOnly = identity.workspace.role === "reader";
+  const trial = !!identity.workspace.isTrial;
   const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
+  const [cabinetView, setCabinetView] = useState<CabinetView>("clients");
+  function showCabinet(view: CabinetView) {
+    setCabinetView(view);
+    navigate("cabinet");
+  }
   const { request: resumeRequest, select: requestResume } =
     useDraftNavigation();
   const [unavailable, showUnavailable] = useState<ResumeRequest>();
@@ -497,7 +509,11 @@ export default function App({
   }>();
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const desk = page === "home" || page === "matters" || page === "pilotage";
+  const desk =
+    page === "home" ||
+    page === "matters" ||
+    page === "pilotage" ||
+    page === "cabinet";
   const [railOnly, setRailOnly] = useState(false);
   const [wideDesk, setWideDesk] = useState(
     () => matchMedia("(min-width: 1152px)").matches,
@@ -809,6 +825,10 @@ export default function App({
     onSuccess?: () => void,
   ) {
     if (readOnly || !text.trim() || busy || abort.current) return;
+    if (trial) {
+      setNotice("L’envoi à l’IA est désactivé dans le cabinet d’essai.");
+      return;
+    }
     if (!connectionConfigured || !model) {
       setNotice(
         "Configurez votre connexion IA et choisissez un modèle pour commencer.",
@@ -1013,6 +1033,7 @@ export default function App({
     title = "Nouveau document",
     mid = "",
     temporaryDraft = temporary,
+    internalOnly = false,
   ) {
     if (readOnly) {
       setNotice("Votre rôle ne permet pas de créer un document.");
@@ -1045,6 +1066,7 @@ export default function App({
     try {
       const d = await api<Draft>("/drafts", {
         title,
+        ...(internalOnly && { internalOnly: true }),
         html: content ? markdownHtml(content) : "",
         matterId: mid,
       });
@@ -1231,7 +1253,9 @@ export default function App({
     } else if (section && mid) {
       visitMatter(mid, section);
     } else if (
-      /^(editor-title|editor-request|editor-case|clausier|passages|word-negotiation):/.test(key) ||
+      /^(editor-title|editor-request|editor-case|clausier|passages|word-negotiation):/.test(
+        key,
+      ) ||
       key.startsWith("search:legi:editor")
     ) {
       const available = state.drafts.filter((d) => d.matterId === mid);
@@ -1326,17 +1350,21 @@ export default function App({
   async function openHit(hit: WorkspaceHit) {
     showFinder(false);
     try {
-      if (hit.kind === "memory" && hit.version) {
-        await openVersion(hit.id, hit.version);
-        return;
-      }
       if (hit.kind === "conversation" && busy) {
         setNotice("Terminez ou arrêtez la demande en cours.");
         return;
       }
       const fresh = await api<State>("/state");
       setState(fresh);
-      if (hit.kind === "draft") {
+      if (hit.kind === "memory" && hit.version) {
+        const doc = fresh.drafts.find((d) => d.id === hit.id);
+        if (doc) {
+          await api(`/office/drafts/${doc.id}/versions/${hit.version}`);
+          setHistoryVersion(hit.version);
+          setHistoryDraft(doc);
+          return;
+        }
+      } else if (hit.kind === "draft") {
         const d = fresh.drafts.find((x) => x.id === hit.id);
         if (d) {
           await openDraft(d);
@@ -1502,6 +1530,7 @@ export default function App({
   const workflowTemplate =
     workflow && findWorkflow(workflow.templateId, state.teamTemplates);
   const pageTitles: Record<Page, string> = {
+    cabinet: "Clients et cabinet",
     pilotage: "Pilotage",
     setup: "Premiers pas",
     home: "Vue d’ensemble",
@@ -1514,7 +1543,15 @@ export default function App({
     editor: "Atelier de rédaction",
   };
   const keyConfigured = !!status?.keys[provider]?.[scope];
-  const aiSettings = (
+  const aiSettings = trial ? (
+    <section className="settings-panel">
+      <h2>Cabinet d’essai</h2>
+      <p>
+        Les connexions à l’IA et à la messagerie sont désactivées dans cet
+        espace fictif.
+      </p>
+    </section>
+  ) : (
     <>
       <div className="settings-intro">
         <h2>Votre IA, à votre adresse.</h2>
@@ -1626,7 +1663,7 @@ export default function App({
                     </label>
                     <p className="field-help">
                       {provider === "ollama"
-                        ? "Ollama local : http://localhost:11434/v1, sans clé. Ollama Cloud : https://ollama.com/v1, avec votre clé."
+                        ? "Ollama local utilise http://localhost:11434/v1 sans clé. Pour un traitement local, désactivez les fonctions cloud et vérifiez les alias de modèles et les relais réseau. L’adresse locale seule ne garantit pas la destination. Ollama Cloud utilise https://ollama.com/v1 avec votre clé."
                         : "Indiquez l’adresse d’Open WebUI suivie de /api. Créez votre clé dans Settings → Account ; les clés API doivent être activées par son administrateur."}{" "}
                       L’adresse est contactée depuis le serveur Peritumia. Dans
                       Docker, localhost désigne le conteneur.
@@ -1810,6 +1847,7 @@ export default function App({
           <textarea
             id={home ? undefined : "assistant-request"}
             aria-label="Votre demande juridique"
+            aria-describedby={trial ? "trial-assistant-hint" : undefined}
             disabled={readOnly || !!busy || !requestDraft.ready}
             placeholder={
               home
@@ -1864,27 +1902,31 @@ export default function App({
               >
                 <Paperclip size={21} />
               </button>
-              <span className="separator" />
-              <select
-                aria-label="Fournisseur IA"
-                value={provider}
-                onChange={(e) => setProvider(e.target.value as Provider)}
-                disabled={!!busy || settingsBusy}
-              >
-                {providerIds.map((p) => (
-                  <option key={p} value={p}>
-                    {names[p]}
-                  </option>
-                ))}
-              </select>
-              <span
-                className={`connection-dot ${connectionConfigured ? "ready" : ""}`}
-                title={
-                  connectionConfigured
-                    ? "Connexion configurée"
-                    : "Connexion à configurer"
-                }
-              />
+              {!trial && (
+                <>
+                  <span className="separator" />
+                  <select
+                    aria-label="Fournisseur IA"
+                    value={provider}
+                    onChange={(e) => setProvider(e.target.value as Provider)}
+                    disabled={!!busy || settingsBusy}
+                  >
+                    {providerIds.map((p) => (
+                      <option key={p} value={p}>
+                        {names[p]}
+                      </option>
+                    ))}
+                  </select>
+                  <span
+                    className={`connection-dot ${connectionConfigured ? "ready" : ""}`}
+                    title={
+                      connectionConfigured
+                        ? "Connexion configurée"
+                        : "Connexion à configurer"
+                    }
+                  />
+                </>
+              )}
             </div>
             <div className="composer-controls">
               <button
@@ -1911,7 +1953,7 @@ export default function App({
                 <button
                   className="send-button"
                   aria-label="Envoyer la demande"
-                  disabled={readOnly || !prompt.trim() || uploading}
+                  disabled={trial || readOnly || !prompt.trim() || uploading}
                 >
                   <ArrowUp size={21} />
                 </button>
@@ -1990,7 +2032,7 @@ export default function App({
       {menuOpen && (
         <div className="sidebar-scrim" onClick={closeMenu} aria-hidden="true" />
       )}
-      <aside
+      <div
         id="workspace-menu"
         onClick={(event) => {
           if (event.detail > 0 && (event.target as Element).closest("button"))
@@ -1999,7 +2041,7 @@ export default function App({
         onPointerLeave={(event) => {
           delete event.currentTarget.dataset.dismissed;
         }}
-        role={menuOpen ? "dialog" : undefined}
+        role={menuOpen ? "dialog" : "complementary"}
         aria-modal={menuOpen || undefined}
         aria-label="Navigation de l’espace de travail"
         className={`sidebar ${menuOpen ? "open" : pinned ? "pinned" : ""}`}
@@ -2043,7 +2085,9 @@ export default function App({
             P
           </span>
           <span className="brand-name">Peritumia</span>
-          {pinned && <span className="test-badge">Pilote</span>}
+          {pinned && (
+            <span className="test-badge">{trial ? "Essai" : "Pilote"}</span>
+          )}
         </button>
         <div className="workspace-label">
           <span className="workspace-avatar" aria-hidden="true">
@@ -2083,6 +2127,7 @@ export default function App({
               { id: "templates", label: "Modèles juridiques", icon: Files },
               { id: "matters", label: "Mes dossiers", icon: FolderOpen },
               { id: "documents", label: "Mes documents", icon: FileText },
+              { id: "cabinet", label: "Clients et cabinet", icon: Users },
               { id: "sources", label: "Sources juridiques", icon: BookOpen },
             ] as { id: Page; label: string; icon: Icon }[]
           ).map((n) => (
@@ -2097,6 +2142,7 @@ export default function App({
               }
               onClick={() => {
                 if (n.id === "matters") setSelectedMatter("");
+                if (n.id === "cabinet") setCabinetView("clients");
                 navigate(n.id);
               }}
             >
@@ -2158,7 +2204,7 @@ export default function App({
             </div>
           </button>
         </div>
-      </aside>
+      </div>
       <main
         id="workspace-main"
         ref={mainContent}
@@ -2183,18 +2229,25 @@ export default function App({
               <SidebarSimple size={19} /> {!pinned && "Menu"}
             </button>
             <span className="workspace-divider" aria-hidden="true" />
-            <strong>{pageTitles[page]}</strong>
+            {page === "editor" ? (
+              <h1>{pageTitles[page]}</h1>
+            ) : (
+              <strong title={pageTitles[page]}>{pageTitles[page]}</strong>
+            )}
           </div>
           <div className="topbar-actions">
             <button
               className="workspace-finder"
               aria-label="Recherche dans tout l’espace"
-              title="Tout l’espace · Ctrl K ou ⌘ K"
+              title="Rechercher ou lancer une commande · Ctrl K ou ⌘ K"
+              aria-keyshortcuts="Control+k Meta+k"
               onClick={() => showFinder(true)}
             >
               <MagnifyingGlass size={17} />
-              <span>Tout l’espace</span>
-              <kbd>⌘ K</kbd>
+              <span>Recherche et commandes</span>
+              <kbd>
+                {/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K"}
+              </kbd>
             </button>
             <button
               className="top-search"
@@ -2217,7 +2270,7 @@ export default function App({
               aria-label="Peritumia, revenir à l’accueil"
               onClick={() => navigate("home")}
             >
-              Peritumia <small>Pilote</small>
+              Peritumia <small>{trial ? "Essai" : "Pilote"}</small>
             </button>
           </div>
         </header>
@@ -2291,6 +2344,17 @@ export default function App({
             }}
           />
         )}
+        {page === "cabinet" && (
+          <Suspense fallback={<Busy text="Ouverture du cabinet…" />}>
+            <CabinetHub
+              view={cabinetView}
+              onView={setCabinetView}
+              onMatter={visitMatter}
+              onContract={visitContract}
+              onVersion={openVersion}
+            />
+          </Suspense>
+        )}
         {page === "pilotage" && canManage && (
           <Suspense fallback={<Busy text="Ouverture du pilotage…" />}>
             <PracticeDashboard
@@ -2346,13 +2410,29 @@ export default function App({
                 </button>
               </div>
             </div>
+            {trial && (
+              <TrialGuide
+                matters={state.matters}
+                onMatter={visitMatter}
+                onBilling={canManage ? () => showCabinet("billing") : undefined}
+                onAccount={() => {
+                  setSettingsTab("team");
+                  navigate("settings");
+                }}
+              />
+            )}
+            <DocumentMentions
+              onOpen={(id) =>
+                void openHit({ kind: "draft", id, title: "", excerpt: "" })
+              }
+            />
             {!readOnly && (
               <>
                 <AgentInbox onOpen={(id) => visitMatter(id, "gestion")} />
                 <ResearchInbox onOpen={(id) => visitMatter(id, "citations")} />
               </>
             )}
-            {!readOnly && (
+            {!readOnly && !trial && (
               <div className="home-question">
                 {composer(true)}
                 <div className="composer-caption">
@@ -2921,18 +3001,26 @@ export default function App({
               <p className="input-hint">
                 {temporary
                   ? "Session temporaire · les échanges et nouveaux imports ne sont pas enregistrés."
-                  : "Les échanges sont enregistrés après chaque réponse."}{" "}
-                {status && (!connectionConfigured || !model) && (
-                  <button
-                    type="button"
-                    className="text-button"
-                    onClick={() => {
-                      setSettingsTab("ai");
-                      navigate("settings");
-                    }}
-                  >
-                    Configurer l’IA pour envoyer
-                  </button>
+                  : !trial &&
+                    "Les échanges sont enregistrés après chaque réponse."}{" "}
+                {trial ? (
+                  <span id="trial-assistant-hint">
+                    Envoi à l’IA désactivé dans le cabinet d’essai.
+                  </span>
+                ) : (
+                  status &&
+                  (!connectionConfigured || !model) && (
+                    <button
+                      type="button"
+                      className="text-button"
+                      onClick={() => {
+                        setSettingsTab("ai");
+                        navigate("settings");
+                      }}
+                    >
+                      Configurer l’IA pour envoyer
+                    </button>
+                  )
                 )}
               </p>
             </div>
@@ -3014,7 +3102,12 @@ export default function App({
                           busy || uploading || readOnly
                             ? undefined
                             : (text) => {
-                                newSession(tasks[0], currentMatter.id, undefined, "analysis");
+                                newSession(
+                                  tasks[0],
+                                  currentMatter.id,
+                                  undefined,
+                                  "analysis",
+                                );
                                 setPrompt(text);
                                 setPieceIds([]);
                               }
@@ -3083,8 +3176,14 @@ export default function App({
                       pieces={matterPieces}
                       readOnly={readOnly}
                       onOpen={openPiece}
-                      onDraft={(text, title) =>
-                        createDraft(text, title, currentMatter.id, false)
+                      onDraft={(text, title, internalOnly) =>
+                        createDraft(
+                          text,
+                          title,
+                          currentMatter.id,
+                          false,
+                          internalOnly,
+                        )
                       }
                       onAsk={
                         busy || uploading || readOnly
@@ -3205,6 +3304,9 @@ export default function App({
                     fallback={<Busy text="Ouverture de la rubrique…" />}
                   >
                     <LitigationTools
+                      onDraft={(text: string, title: string) =>
+                        createDraft(text, title, currentMatter.id, false)
+                      }
                       section={
                         isLitigationSection(matterSection)
                           ? matterSection
@@ -3375,7 +3477,10 @@ export default function App({
                     >
                       <FileText size={24} weight="light" aria-hidden="true" />
                       <div>
-                        <h3>{d.title}</h3>
+                        <h2>{d.title}</h2>
+                        {d.internalOnly && (
+                          <small>Note interne · diffusion bloquée</small>
+                        )}
                         <p className="document-excerpt">
                           {documentText(d.html.slice(0, 2500)).slice(0, 180) ||
                             "Document vide"}
@@ -3462,9 +3567,24 @@ export default function App({
                 <span>Enregistrer conservera ce document localement.</span>
               )}
             </div>
+            {draft.internalOnly && (
+              <InternalDocument
+                key={draft.id}
+                draft={draft}
+                disabled={readOnly || dirty || !!busy}
+                onCreated={async (copy) => {
+                  await openDraft(copy);
+                  await refresh();
+                  setNotice(
+                    "Projet distinct créé. Vérifiez le contenu et faites viser cette version si nécessaire.",
+                  );
+                }}
+              />
+            )}
             <Suspense fallback={<Busy text="Ouverture de l’éditeur…" />}>
               <Editor
                 role={identity.workspace.role}
+                trial={trial}
                 readOnly={readOnly}
                 key={`${draft.id}:${editorRevision}`}
                 onHistory={() => setHistoryDraft(draft)}
@@ -3821,6 +3941,7 @@ export default function App({
             )}
             {settingsTab === "team" && (
               <AccountSettings
+                blockTrial={dirty || !!busy || uploading}
                 identity={identity}
                 onIdentityChange={onIdentityChange}
                 onLogout={onLogout}
@@ -3862,7 +3983,148 @@ export default function App({
       )}
       {finder && (
         <Suspense fallback={null}>
-          <WorkspaceSearch matters={state.matters} onClose={() => showFinder(false)} onOpen={openHit} />
+          <WorkspaceSearch
+            matters={state.matters}
+            onClose={() => showFinder(false)}
+            onOpen={openHit}
+            activeMatterId={
+              page === "matters"
+                ? selectedMatter
+                : page === "editor"
+                  ? draft?.matterId
+                  : page === "assistant"
+                    ? matterId
+                    : undefined
+            }
+            onMatter={async (id, section) => {
+              try {
+                const fresh = await api<State>("/state");
+                setState(fresh);
+                if (fresh.matters.some((m) => m.id === id))
+                  visitMatter(id, section);
+                else
+                  setNotice(
+                    "Ce dossier n’est plus disponible dans cet espace.",
+                  );
+              } catch (e) {
+                setError((e as Error).message);
+              }
+            }}
+            commands={[
+              ...(!readOnly
+                ? [
+                    {
+                      label: "Nouveau dossier",
+                      terms: "créer ouvrir affaire",
+                      run: () => setModal("matter"),
+                    },
+                    {
+                      label: "Parcourir les modèles",
+                      terms: "rédiger contrat acte trame",
+                      run: () => navigate("templates"),
+                    },
+                    {
+                      label: "Classer un message",
+                      terms: "mail courriel eml outlook",
+                      run: () => showTriage(true),
+                    },
+                    {
+                      label: "Assistant juridique",
+                      terms: "ia recherche",
+                      run: () => navigate("assistant"),
+                    },
+                  ]
+                : []),
+              {
+                label: "Fiches clients",
+                terms: "cabinet coordonnées",
+                run: () => showCabinet("clients"),
+              },
+              ...(canManage
+                ? [
+                    {
+                      label: "Facturation du cabinet",
+                      terms: "impayés provisions répartir règlement",
+                      run: () => showCabinet("billing"),
+                    },
+                    {
+                      label: "Pilotage du cabinet",
+                      terms: "budget charge équipe",
+                      run: () => navigate("pilotage"),
+                    },
+                  ]
+                : []),
+              ...(scope === "team" && !readOnly
+                ? [
+                    {
+                      label: "Mes absences",
+                      terms: "congés déléguer délégation remplacement",
+                      run: () => showCabinet("absences"),
+                    },
+                  ]
+                : []),
+              {
+                label: "Mes dossiers",
+                terms: "affaires",
+                run: () => {
+                  setSelectedMatter("");
+                  navigate("matters");
+                },
+              },
+              {
+                label: "Échéancier",
+                terms: "échéances agenda dates rappels",
+                run: () => {
+                  setSelectedMatter("");
+                  setDirectoryView("echeances");
+                  navigate("matters");
+                },
+              },
+              {
+                label: "Contrats signés du cabinet",
+                terms: "avenants obligations",
+                run: () => {
+                  setSelectedMatter("");
+                  setDirectoryView("contrats-signes");
+                  navigate("matters");
+                },
+              },
+              {
+                label: "Mes documents",
+                terms: "word éditeur",
+                run: () => navigate("documents"),
+              },
+              {
+                label: "Bibliothèque LEGI",
+                terms: "codes articles sources",
+                run: () => {
+                  setSourceMode("local");
+                  navigate("sources");
+                },
+              },
+              {
+                label: "Rechercher dans Judilibre",
+                terms: "décisions jurisprudence",
+                run: () => {
+                  setSourceMode("judilibre");
+                  navigate("sources");
+                },
+              },
+              {
+                label: "Compte et équipe",
+                terms: "paramètres changer espace cabinet essai",
+                run: () => {
+                  setSettingsTab("team");
+                  navigate("settings");
+                },
+              },
+              {
+                label: "Accueil de l’espace",
+                terms: "vue d’ensemble",
+                run: () => navigate("home"),
+              },
+            ]}
+          />
         </Suspense>
       )}
       {modal === "matter" && (
@@ -4152,6 +4414,8 @@ function OpenlegiSearch({
         <MagnifyingGlass size={21} />
         <input
           aria-label="Recherche Openlegi"
+          aria-describedby="openlegi-transmission"
+          spellCheck={false}
           placeholder="Une notion juridique, une expression, des mots-clés…"
           value={sourceQuery}
           onChange={(e) => setSourceQuery(e.target.value)}
@@ -4166,6 +4430,14 @@ function OpenlegiSearch({
           <ArrowRight size={16} />
         </button>
       </div>
+      <p className="field-help" id="openlegi-transmission">
+        La requête
+        {sourceKind === "code"
+          ? " et le nom du code sont transmis"
+          : " est transmise"}{" "}
+        au serveur Openlegi configuré. Retirez les noms des parties et toute
+        information confidentielle.
+      </p>
       {draft.status}
     </form>
   );

@@ -3,6 +3,26 @@ import { ArrowUpRight, List, X } from "@phosphor-icons/react";
 
 const publicSite = import.meta.env.MODE === "public-site";
 
+export function SiteShortcuts() {
+  return (
+    <>
+      <a className="lp-skip" href="#contenu">
+        Aller au contenu
+      </a>
+      {publicSite && (
+        <button
+          className="lp-skip lp-skip-consent"
+          onClick={() =>
+            window.dispatchEvent(new Event("peritumia-analytics-choice"))
+          }
+        >
+          Aller aux options de mesure d’audience
+        </button>
+      )}
+    </>
+  );
+}
+
 export default function SiteHeader({
   onFeaturesPage = false,
 }: {

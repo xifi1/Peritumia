@@ -2,6 +2,8 @@
 
 Dans **Mes dossiers**, ouvrez le dossier puis **Contrats signés**. Utilisez **Suivre un contrat signé** pour joindre le PDF et désigner le responsable du suivi de la fiche. Si l’acte ne contient pas de reconduction ou de préavis à suivre, décochez **Suivre une reconduction ou un préavis**. Les contrats déjà enregistrés donnent également accès à **Obligations et avenants**.
 
+Pour un PDF importé, vérifiez vous-même les signatures, les pouvoirs des signataires et la version de l’acte. Le suivi conserve le fichier sans authentifier ses signatures. Conservez les éléments de preuve séparés qui l’accompagnent. Pour un PDF ajouté depuis l’espace client, le téléchargement depuis la fiche ou le suivi des obligations reste soumis aux droits d’écriture, d’export et de visa en vigueur sur la version signée. Récupérez aussi la preuve JSON depuis l’historique de l’espace client.
+
 ## Examiner un acte et attribuer une obligation
 
 1. Ouvrez **Obligations et avenants**, puis **Examiner les passages** sur le contrat ou l’avenant. La première ouverture extrait localement le texte des pages. Le traitement peut recourir à l’OCR sur les pages peu lisibles. **Voir la page PDF** affiche le rendu de la page pour comparer la transcription à l’original.

@@ -1,7 +1,7 @@
 import { PublicError } from "./public-error";
 import { requireAiEnabled } from "./security-log";
 import { riskMessage, sensitiveValues } from "../shared/sensitive";
-import { aiPolicy } from "./matter-policy";
+import { aiPolicy, isOllamaCloudModel } from "./matter-policy";
 import { judilibreRevision } from "./judilibre";
 import {
   judilibreSelections,
@@ -30,6 +30,7 @@ import {
   aliasError,
   providerContent,
   reviewedBlocks,
+  requiredMaskIssue,
   type ChatBlock,
   type ChatPreview,
 } from "../shared/chat-review";
@@ -156,7 +157,7 @@ export function prepareChat(input: unknown) {
       ? connection.connection.baseUrl || providerBases[b.provider]
       : providerBases[b.provider];
   const providerOrigin = providerUrl ? new URL(providerUrl).origin : undefined;
-  const policy = aiPolicy(b.matterId, b.provider, providerOrigin);
+  const policy = aiPolicy(b.matterId, b.provider, providerOrigin, b.model);
   const researchDestination =
     policy?.local || policy?.client ? undefined : openlegiReviewDestination();
   const openlegiConfigured = !!researchDestination;
@@ -275,6 +276,8 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
     blocks,
     hasTools,
     providerOrigin,
+    localOnly: policy?.local,
+    ollamaCloud: b.provider === "ollama" && isOllamaCloudModel(b.model),
     requiredMask: policy?.client?.trim() || undefined,
     researchOrigin: researchDestination?.origin,
   };
@@ -315,22 +318,8 @@ export function reviewChat(preview: ChatPreview, input?: unknown) {
   )
     throw fail("Cette section ne peut pas être modifiée.");
   const blocks = reviewedBlocks(preview.blocks, review);
-  if (preview.requiredMask) {
-    const norm = (value: string) =>
-      value.normalize("NFC").toLocaleLowerCase("fr");
-    const client = norm(preview.requiredMask);
-    if (
-      !review.aliases.some((a) => norm(a.original) === client) ||
-      blocks.some(
-        (b) =>
-          !b.fixed &&
-          [client, JSON.stringify(client).slice(1, -1)].some((v) =>
-            norm(b.text).includes(v),
-          ),
-      )
-    )
-      throw fail("Le nom du client doit être masqué avant l’envoi.", 403);
-  }
+  const issue = requiredMaskIssue(preview.requiredMask, blocks, review.aliases);
+  if (issue) throw fail(issue, 403);
   if (!blocks.at(-1)?.text.trim()) throw fail("Précisez la demande à envoyer.");
   const findings = sensitiveValues(blocks);
   const warning = riskMessage(findings, review.sensitiveConfirmed);

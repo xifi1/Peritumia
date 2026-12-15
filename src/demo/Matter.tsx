@@ -65,7 +65,7 @@ function Excerpts({ matter, issue, open }: Props & { issue: DemoIssue }) {
 }
 
 function Analysis({ matter, open, row }: Props & { row: number }) {
-  const [selected, select] = useState(matter.issues[row - 1] ? row - 1 : 0);
+  const selected = matter.issues[row - 1] ? row - 1 : 0;
   const issue = matter.issues[selected];
   return (
     <section className="visit-analysis">
@@ -80,7 +80,7 @@ function Analysis({ matter, open, row }: Props & { row: number }) {
         ))}
       </div>
       <h2>Comparaison des pièces</h2>
-      <div className="visit-issues">
+      <div className="visit-issues" data-selected={!!matter.issues[row - 1]}>
         <div role="group" aria-label="Écarts à examiner">
           <h3>
             Écarts à examiner <small>{matter.issues.length}</small>
@@ -89,7 +89,9 @@ function Analysis({ matter, open, row }: Props & { row: number }) {
             <button
               key={item.title}
               aria-pressed={i === selected}
-              onClick={() => select(i)}
+              onClick={() => {
+                location.hash = matter.id + "/analyse/" + (i + 1);
+              }}
             >
               {item.title.split(" · ")[0]}
               <CaretRight size={15} />
@@ -116,13 +118,20 @@ export function Documents({
   open: Open;
 }) {
   const [query, filter] = useState("");
+  const terms = normalize(query).split(" ");
   const documents = (matter ? [matter] : matters)
     .flatMap((m) => m[kind].map((doc, index) => ({ doc, m, index })))
-    .filter(({ doc, m }) =>
-      normalize([m.title, doc.title, doc.body].join(" ")).includes(
-        normalize(query),
-      ),
-    );
+    .filter(({ doc, m, index }) => {
+      const search = normalize(
+        [
+          m.title,
+          kind === "pieces" ? "Pièce n° " + (index + 1) : "",
+          doc.title,
+          doc.body,
+        ].join(" "),
+      );
+      return terms.every((term) => search.includes(term));
+    });
   if (!matter) documents.sort((a, b) => b.doc.date.localeCompare(a.doc.date));
   const Heading = matter ? "h2" : "h1";
   return (

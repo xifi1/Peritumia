@@ -130,8 +130,10 @@ test("Deux courriels et une seule pièce imprimée avec les écritures retenues"
       name: "Télécharger le dossier de plaidoirie",
     }),
   ).toBeDisabled();
-  for (let i = 1; i <= 6; i++)
-    await dialog.getByLabel("Pièce n° " + i + " · Note").uncheck();
+  await expect(
+    dialog.getByRole("checkbox", { name: /Pièce n° 1 · Note/ }),
+  ).not.toBeChecked();
+  await dialog.getByRole("checkbox", { name: /Pièce n° 7 · Facture/ }).check();
   const done = page.waitForEvent("download");
   await dialog
     .getByRole("button", { name: "Télécharger le dossier de plaidoirie" })
@@ -151,7 +153,8 @@ test("Deux courriels et une seule pièce imprimée avec les écritures retenues"
     .async("nodebuffer");
   const pages = await extractDocument(merged, "Cahier.pdf");
   expect(pages).toHaveLength(2);
-  expect(pages[0].text).toMatch(/Pièce n° 7.*Facture.pdf/);
+  expect(pages[0].text).toMatch(/Pièce n° 7.*Pièce 7/);
+  expect(pages[0].text).not.toContain("Facture.pdf");
   expect(pages[1].text).toContain("473 euros");
 });
 

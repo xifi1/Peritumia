@@ -87,6 +87,7 @@
 .desk .sidebar.pinned .workspace-label > div,
 .desk .sidebar.pinned .profile > div:last-child {
   min-width: 0;
+  flex-shrink: 1;
   overflow-wrap: anywhere;
   white-space: normal;
 }
@@ -432,6 +433,10 @@
 @media (max-width: 370px) {
   .desk .home-composer .composer-bottom {
     flex-wrap: wrap;
+    row-gap: 4px;
+  }
+  .desk .home-composer .composer-controls:last-child {
+    margin-left: auto;
   }
   .desk .home-composer .composer-controls {
     gap: 3px;

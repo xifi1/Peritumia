@@ -1,4 +1,5 @@
 import type { PiecePassage } from "./matter-notes";
+import { dayInParis } from "./prebilling";
 
 export const replyStatuses = [
   "À traiter",
@@ -58,22 +59,24 @@ export function pointChange(point: PleadingPoint, previous?: PleadingSet) {
 
 export function remainingCents(
   obligation: Pick<Obligation, "cents" | "performances">,
+  through = dayInParis(),
 ) {
   if (obligation.cents === null) return null;
   return obligation.performances.reduce(
-    (due, item) => due - (item.cents ?? 0),
+    (due, item) => due - (item.date <= through ? (item.cents ?? 0) : 0),
     obligation.cents,
   );
 }
 export function executionStatus(obligation: Obligation) {
-  if (obligation.cents !== null && remainingCents(obligation) === 0)
+  const today = dayInParis();
+  if (obligation.cents !== null && remainingCents(obligation, today) === 0)
     return "Soldée";
   if (
     obligation.cents === null &&
-    obligation.performances.some((p) => p.completed)
+    obligation.performances.some((p) => p.completed && p.date <= today)
   )
     return "Exécutée";
-  if (obligation.performances.length)
+  if (obligation.performances.some((p) => p.date <= today))
     return obligation.cents === null ? "En cours" : "Partiellement réglée";
   return "En attente";
 }

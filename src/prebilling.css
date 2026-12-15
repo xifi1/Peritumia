@@ -72,3 +72,6 @@
 .prebilling .prebill-line {
   width: 100%;
 }
+.matter-fees .matter-note small {
+  overflow-wrap: anywhere;
+}

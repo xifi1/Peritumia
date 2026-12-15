@@ -28,6 +28,7 @@ import {
   type FileAnalysis,
 } from "../shared/case-analysis";
 import "./case-analysis.css";
+import LegalReview, { reviewTabs } from "./LegalReview";
 
 import type { MatterSection } from "./MatterWorkspace";
 type Props = {
@@ -36,7 +37,11 @@ type Props = {
   pieces: Piece[];
   readOnly: boolean;
   onOpen: (piece: Piece, page?: number, source?: PiecePassage) => void;
-  onDraft: (text: string, title: string) => Promise<boolean>;
+  onDraft: (
+    text: string,
+    title: string,
+    internalOnly?: boolean,
+  ) => Promise<boolean>;
   onAsk?: (prompt: string, ids: string[]) => void;
 };
 type Tool = Props & {
@@ -52,6 +57,7 @@ const tabs = [
   "Contradictions",
   "Contre-arguments",
   "Avocat adverse",
+  ...reviewTabs,
 ] as const;
 type Tab = (typeof tabs)[number];
 const date = (v: string) => v.slice(0, 10).split("-").reverse().join("/");
@@ -241,7 +247,11 @@ export default function CaseAnalysis(props: Props) {
               derniers moyens.
             </p>
           )}
-          <details className="ca-selection" ref={selectionPanel}>
+          <details
+            className="ca-selection"
+            ref={selectionPanel}
+            hidden={reviewTabs.some((t) => t === tab)}
+          >
             <summary>
               Pièces à examiner · {selection.length} sur {pieces.length}
             </summary>
@@ -282,7 +292,7 @@ export default function CaseAnalysis(props: Props) {
               ))}
             </div>
           </details>
-          {truncated && (
+          {truncated && !reviewTabs.some((t) => t === tab) && (
             <small>
               Le repérage a atteint une limite. Réduisez la sélection pour
               examiner les autres passages.
@@ -291,6 +301,9 @@ export default function CaseAnalysis(props: Props) {
           {tab === "Synthèse" && <Overview ctx={ctx} go={setTab} />}
           {tab === "Graphe des faits" && <Network ctx={ctx} />}
           {tab === "Contradictions" && <Gaps ctx={ctx} />}
+          {reviewTabs.map(
+            (t) => t === tab && <LegalReview key={t} tab={t} {...props} />,
+          )}
           {(tab === "Contre-arguments" || tab === "Avocat adverse") && (
             <Strategy
               ctx={ctx}

@@ -166,11 +166,17 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
   await page
     .getByRole("button", { name: "Exporter le bordereau Word" })
     .click();
+  const project = page.getByRole("dialog", { name: "Projet de bordereau" });
+  await expect(project.getByRole("checkbox")).toHaveCount(2);
+  for (const box of await project.getByRole("checkbox").all())
+    await box.check();
+  await project.getByRole("button", { name: "Télécharger le projet" }).click();
   const word = await mammoth.extractRawText({
     path: (await (await download).path())!,
   });
-  expect(word.value).toContain("facture-et-suivi.pdf");
-  expect(word.value).toContain("chronologie-litige.md");
+  expect(word.value).toContain("Pièce 1");
+  expect(word.value).toContain("Pièce 2");
+  expect(word.value).not.toMatch(/facture-et-suivi|chronologie-litige/);
 
   const email = "confrere-" + crypto.randomUUID() + "@example.test";
   const invitation = await (

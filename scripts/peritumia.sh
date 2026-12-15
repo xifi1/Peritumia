@@ -7,14 +7,16 @@ cd "$ROOT"
 ENV_FILE=${PERITUMIA_ENV_FILE:-$ROOT/.env.docker}
 case "$ENV_FILE" in /*) ;; *) ENV_FILE="$ROOT/$ENV_FILE" ;; esac
 die() { printf '%s\n' "$*" >&2; exit 1; }
-if docker compose version >/dev/null 2>&1; then
-  compose() { docker compose "$@"; }
-elif docker-compose version >/dev/null 2>&1; then
-  compose() { docker-compose "$@"; }
-else
-  die "Installez Docker avec Docker Compose (version 2 ou supérieure)."
-fi
-docker info >/dev/null 2>&1 || die "Démarrez Docker avant de continuer."
+require_docker() {
+  if docker compose version >/dev/null 2>&1; then
+    compose() { docker compose "$@"; }
+  elif docker-compose version >/dev/null 2>&1; then
+    compose() { docker-compose "$@"; }
+  else
+    die "Installez Docker avec Docker Compose (version 2 ou supérieure)."
+  fi
+  docker info >/dev/null 2>&1 || die "Démarrez Docker avant de continuer et vérifiez le contexte actif."
+}
 server_mode() { [ -f "$ENV_FILE" ] && [ "$(value DEPLOYMENT_MODE)" = server ]; }
 APP_IMAGE=""
 APP_ID=""
@@ -235,8 +237,109 @@ ready() {
   dc up -d --wait --wait-timeout 600 app editor
   if server_mode; then dc up -d proxy; fi
 }
+# The CLI can run on a different filesystem from its daemon (Colima, WSL,
+# Desktop). Report the two independently and never pull an image to diagnose.
+report_space() {
+  case "$2" in
+    ''|*[!0-9]*) printf '%s\n' "$1 : espace inconnu. Vérifiez le disque avant installation." ;;
+    *)
+      printf '%s : %s Mo libres.\n' "$1" "$(($2 / 1024))"
+      if [ "$2" -lt 14648438 ]; then
+        printf '%s\n' "Attention, prévoyez 15 Go libres pour une installation neuve."
+      fi
+      ;;
+  esac
+}
+check_port() {
+  case "$1" in ''|*[!0-9]*) die "Port invalide." ;; esac
+  [ "$1" -ge 1024 ] && [ "$1" -le 65535 ] || die "Ports attendus : 1024 à 65535."
+  # Existing healthy services legitimately own these ports.
+  if [ -f "$ENV_FILE" ] && [ -n "$(dc ps -q "$2" 2>/dev/null)" ]; then return; fi
+  if command -v lsof >/dev/null 2>&1; then
+    if ! lsof -nP -iTCP:"$1" -sTCP:LISTEN >/dev/null 2>&1; then return; fi
+  elif command -v ss >/dev/null 2>&1; then
+    if [ -z "$(ss -H -ltn "sport = :$1" 2>/dev/null)" ]; then return; fi
+  elif command -v nc >/dev/null 2>&1; then
+    if ! nc -z 127.0.0.1 "$1" >/dev/null 2>&1; then return; fi
+  else
+    printf '%s\n' "Port $1 non vérifié. Contrôlez sa disponibilité."
+    return
+  fi
+  die "Port $1 déjà occupé. Choisissez des ports libres avec PERITUMIA_APP_PORT et PERITUMIA_OFFICE_PORT avant init."
+}
+docker_space() {
+  probe=$APP_IMAGE
+  if [ -z "$probe" ]; then probe=$(sed -n 's/^x-peritumia-release: //p' "$HUB_PROFILE" 2>/dev/null || :); fi
+  if ! valid_id "${probe#docker.io/xifi1/peritumia@}" || ! docker image inspect --format '{{.Id}}' "$probe" >/dev/null 2>&1; then
+    probe=$(base_image 2>/dev/null || :)
+  fi
+  available=""
+  if [ -n "$probe" ]; then
+    available=$(docker run --rm --pull=never --network none --read-only --cap-drop ALL --security-opt no-new-privileges --entrypoint /bin/df "$probe" -Pk / 2>/dev/null | awk 'END {print $4}')
+  fi
+  report_space "Disque du moteur Docker" "$available"
+}
+diagnose() {
+  printf '%s\n' "Diagnostic technique de disponibilité. Vérifiez séparément les accès, la sécurité, les sauvegardes et les obligations du cabinet."
+  context=$(docker context show 2>/dev/null || :)
+  printf 'Contexte Docker actif : %s\n' "${context:-à vérifier}"
+  if [ -n "${DOCKER_HOST:-}" ]; then printf '%s\n' "DOCKER_HOST est défini. Vérifiez la destination réelle avant de poursuivre."; fi
+  version=$(compose version --short 2>/dev/null || :)
+  printf 'Docker Compose : %s\n' "${version:-version inconnue}"
+  case "${version#v}" in
+    0.*|1.*) die "Installez Docker Compose 2 ou supérieur." ;;
+    2.*)
+      if printf '%s\n' "${version#v}" | awk -F. '{exit !(($2+0)<24 || (($2+0)==24 && ($3+0)<4))}'; then
+        printf '%s\n' "Compose 2.24.4 ou plus récent recommandé pour Docker Hub."
+      fi ;;
+  esac
+  platform=$(docker info --format '{{.OSType}}/{{.Architecture}}')
+  case "$platform" in
+    linux/amd64|linux/x86_64|linux/aarch64|linux/arm64) printf 'Moteur Docker : %s\n' "$platform" ;;
+    *) die "Plateforme Docker non prise en charge. Activez les conteneurs Linux AMD64 ou ARM64." ;;
+  esac
+  ram=$(docker info --format '{{.MemTotal}}')
+  case "$ram" in
+    ''|*[!0-9]*) printf '%s\n' "Vérifiez la mémoire attribuée à Docker." ;;
+    *) printf 'Mémoire Docker : %s Mo.\n' "$((ram / 1048576))"
+       if [ "$ram" -lt 6000000000 ]; then printf '%s\n' "Attention, prévoyez 6 Go de mémoire pour Docker."; fi ;;
+  esac
+  report_space "Disque local" "$(df -Pk "$ROOT" | awk 'END {print $4}')"
+  docker_space
+  if [ -f "$ENV_FILE" ]; then
+    dc config --quiet >/dev/null 2>&1 || die "Configuration Compose invalide. Vérifiez les paramètres de l’installation."
+    printf '%s\n' "Configuration Compose valide."
+    unhealthy=0
+    services="documents app editor"
+    if server_mode; then services="$services scanner proxy"; fi
+    for service in $services; do
+      container=$(dc ps -a -q "$service")
+      if [ -z "$container" ]; then
+        printf '%s : non démarré\n' "$service"
+      else
+        state=$(docker inspect --format '{{.State.Status}}{{if .State.Health}} / {{.State.Health.Status}}{{end}}' "$container")
+        printf '%s : %s\n' "$service" "$state"
+        case "$state" in *unhealthy*|*restarting*|*dead*) unhealthy=1 ;; esac
+      fi
+    done
+    [ "$unhealthy" = 0 ] || die "Service en échec. Consultez les journaux avec la commande logs."
+    if server_mode; then return; fi
+    app_port=$(value APP_PORT)
+    office_port=$(value OFFICE_PORT)
+  else
+    printf '%s\n' "Installation neuve. Les services seront contrôlés au démarrage."
+    app_port=${PERITUMIA_APP_PORT:-8090}
+    office_port=${PERITUMIA_OFFICE_PORT:-8091}
+  fi
+  [ "$app_port" != "$office_port" ] || die "Les deux ports doivent être distincts."
+  check_port "$app_port" app
+  check_port "$office_port" editor
+  printf 'Accès local prévu sur les ports %s et %s.\n' "$app_port" "$office_port"
+}
 usage() {
   printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up [--manual|--automatic]|stop|status|logs" \
+    "doctor : contrôler le moteur, le disque, les ports et les services" \
+    "install [--docker-hub] [--manual] : première installation locale avec diagnostic" \
     "migrate [--manual|--automatic] : conversion hors ligne d’une base en clair" \
     "backup [dossier] : sauvegarde chiffrée et authentifiée" \
     "restore dossier kit [--manual|--automatic] : restauration sur volume vide" \
@@ -251,6 +354,41 @@ usage() {
     "En cabinet, --automatic exige PERITUMIA_MASTER_FILE. Tout nouveau kit exige PERITUMIA_RECOVERY_FILE. Utilisez des chemins absolus hors du projet."
 }
 ACTION=${1:-help}
+case "$ACTION" in
+  help|--help|-h) usage; exit 0 ;;
+  doctor)
+    require_docker
+    select_image
+    diagnose
+    exit 0 ;;
+  install)
+    [ ! -e "$ENV_FILE" ] && [ ! -L "$ENV_FILE" ] || die "Installation existante. Utilisez doctor puis suivez le guide de mise à jour."
+    shift
+    hub=""
+    if [ "${1:-}" = --docker-hub ]; then hub="--docker-hub"; shift; fi
+    if [ "$#" -gt 1 ] || { [ "$#" -eq 1 ] && [ "$1" != --manual ]; }; then
+      die "Usage : install [--docker-hub] [--manual]"
+    fi
+    require_docker
+    project=${PERITUMIA_PROJECT:-peritumia}
+    case "$project" in ''|[!a-z0-9]*|*[!a-z0-9_-]*) die "Nom de projet invalide." ;; esac
+    [ "${COMPOSE_PROJECT_NAME-$project}" = "$project" ] || die "Choisissez un nom de projet unique."
+    existing=$(docker volume ls -q --filter "label=com.docker.compose.project=$project")
+    containers=$(docker ps -aq --filter "label=com.docker.compose.project=$project")
+    [ -z "$containers" ] || die "Nom de projet déjà utilisé. Choisissez un autre PERITUMIA_PROJECT."
+    [ -z "$existing" ] || die "Des volumes existent déjà. Choisissez un autre PERITUMIA_PROJECT pour une installation neuve."
+    [ "${APP_PORT-${PERITUMIA_APP_PORT:-8090}}" = "${PERITUMIA_APP_PORT:-8090}" ] &&
+      [ "${OFFICE_PORT-${PERITUMIA_OFFICE_PORT:-8091}}" = "${PERITUMIA_OFFICE_PORT:-8091}" ] ||
+      die "Vérifiez les variables APP_PORT et OFFICE_PORT du terminal."
+    select_image
+    diagnose
+    if [ -n "$hub" ]; then "$ROOT/scripts/peritumia.sh" init --docker-hub
+    else "$ROOT/scripts/peritumia.sh" init; fi
+    # On a new machine the first local image is only available after init.
+    if [ -z "$available" ]; then select_image; docker_space; fi
+    exec "$ROOT/scripts/peritumia.sh" up "$@" ;;
+esac
+require_docker
 case "$ACTION" in
   init|init-server)
     if [ "$#" -gt 1 ]; then
@@ -288,7 +426,6 @@ case "$ACTION" in
       done
     fi ;;
 esac
-case "$ACTION" in help|--help|-h) usage; exit 0 ;; esac
 # Inspection must remain available while another command waits for startup.
 case "$ACTION" in
   status|logs)

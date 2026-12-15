@@ -1,4 +1,5 @@
 import { downloadBlob } from "./download";
+import DocumentThreads from "./DocumentThreads";
 import ExhibitCheck, { useExhibitCheck, wordAnalysis } from "./ExhibitCheck";
 import ActConsistency from "./ActConsistency";
 import PassageReview from "./PassageReview";
@@ -31,6 +32,7 @@ import {
   Books,
   SidebarSimple,
   ClockCounterClockwise,
+  Chats,
 } from "@phosphor-icons/react";
 import type { Draft, Matter, Role, TemporaryTemplateWord } from "./types";
 import { api } from "./api";
@@ -77,6 +79,7 @@ export default function Editor({
   draft,
   temporaryWord,
   readOnly = false,
+  trial,
   role,
   matters,
   onChange,
@@ -93,6 +96,7 @@ export default function Editor({
   draft: Draft;
   temporaryWord?: TemporaryTemplateWord;
   readOnly?: boolean;
+  trial: boolean;
   role: Role;
   matters: Matter[];
   onChange: (d: Draft) => void;
@@ -186,7 +190,10 @@ export default function Editor({
       setResumeFocus("title");
       return true;
     }
-    if (key === "passages:" + draft.id || key === "word-negotiation:" + draft.id) {
+    if (
+      key === "passages:" + draft.id ||
+      key === "word-negotiation:" + draft.id
+    ) {
       setClausesOpen(false);
       setLegiOpen(false);
       setAssistantHidden(false);
@@ -204,6 +211,7 @@ export default function Editor({
     }
   }, [resumeFocus, titleDraft.ready, promptDraft.ready]);
   const [selection, setSelection] = useState("");
+  const [discussing, setDiscussing] = useState(false);
   const [target, setTarget] = useState<Passage>();
   const [batch, setBatch] = useState(false);
   const [questionId, setQuestionId] = useState(0);
@@ -609,6 +617,7 @@ export default function Editor({
     }
   }
   async function ask() {
+    if (trial || readOnly) return;
     setError("");
     try {
       const context = await call("read");
@@ -748,6 +757,16 @@ export default function Editor({
           >
             <ClockCounterClockwise />
           </button>
+          {!!savedDraft?.matterId && savedDraft.matterId === draft.matterId && (
+            <button
+              title="Commentaires internes"
+              aria-label="Commentaires internes"
+              disabled={!!working}
+              onClick={() => setDiscussing(true)}
+            >
+              <Chats />
+            </button>
+          )}
           <button
             title="Vérifier les pièces citées"
             aria-label="Vérifier les pièces citées"
@@ -765,22 +784,26 @@ export default function Editor({
           >
             <ListChecks />
           </button>
-          <button
-            title="Exporter en Word"
-            aria-label="Exporter en Word"
-            disabled={!ready || !!working || restricted}
-            onClick={() => requestDownload("docx")}
-          >
-            <DownloadSimple />
-          </button>
-          <button
-            title="Exporter en PDF"
-            aria-label="Exporter en PDF"
-            disabled={!ready || !!working || restricted}
-            onClick={() => requestDownload("pdf")}
-          >
-            <FilePdf />
-          </button>
+          {!draft.internalOnly && (
+            <>
+              <button
+                title="Exporter en Word"
+                aria-label="Exporter en Word"
+                disabled={!ready || !!working || restricted}
+                onClick={() => requestDownload("docx")}
+              >
+                <DownloadSimple />
+              </button>
+              <button
+                title="Exporter en PDF"
+                aria-label="Exporter en PDF"
+                disabled={!ready || !!working || restricted}
+                onClick={() => requestDownload("pdf")}
+              >
+                <FilePdf />
+              </button>
+            </>
+          )}
           <button
             className="save"
             disabled={readOnly || !ready || !!working || !draft.title.trim()}
@@ -825,7 +848,7 @@ export default function Editor({
                   ce projet dans Euro-Office pour l’enregistrer.
                 </p>
               )}
-              {temporaryWord?.base64 && (
+              {!draft.internalOnly && temporaryWord?.base64 && (
                 <a
                   className="secondary"
                   href="#"
@@ -879,6 +902,41 @@ export default function Editor({
           </span>
         </div>
       </section>
+      {discussing &&
+        !!savedDraft?.matterId &&
+        savedDraft.matterId === draft.matterId && (
+          <DocumentThreads
+            key={savedDraft.id + savedDraft.matterId}
+            draft={savedDraft}
+            dirty={dirty}
+            readOnly={readOnly}
+            onClose={() => setDiscussing(false)}
+            readSelection={
+              ready && bridgeReady ? () => call("clauseSelection") : undefined
+            }
+            locate={
+              ready && bridgeReady
+                ? async (quote) => {
+                    const text: string = await call("exhibitText");
+                    const at = text.indexOf(quote);
+                    if (at < 0 || text.indexOf(quote, at + 1) !== -1)
+                      return false;
+                    const paragraphIndex =
+                      text.slice(0, at).split("\n").length - 1;
+                    const paragraph = text.split("\n")[paragraphIndex];
+                    return (
+                      (await call("locateExhibit", undefined, undefined, {
+                        paragraphIndex,
+                        paragraph,
+                        reference: quote,
+                        offset: paragraph.indexOf(quote),
+                      })) === true
+                    );
+                  }
+                : undefined
+            }
+          />
+        )}
       {exhibit.review && (
         <ExhibitCheck
           review={exhibit.review}
@@ -938,10 +996,10 @@ export default function Editor({
         className="writing-assistant"
         hidden={assistantHidden}
       >
-        <h3>
+        <h2>
           <Sparkle size={20} />
           Assistant de rédaction
-        </h3>
+        </h2>
         <p>
           Sélectionnez un passage dans Euro-Office ou travaillez sur le document
           entier.
@@ -972,11 +1030,14 @@ export default function Editor({
                   throw new Error(
                     "La sélection ou le document a changé. Sélectionnez le passage et rouvrez la recherche.",
                   );
-                const html = text.split(/\r?\n/).map((line) => {
-                  const p = document.createElement("p");
-                  p.textContent = line;
-                  return p.outerHTML;
-                }).join("");
+                const html = text
+                  .split(/\r?\n/)
+                  .map((line) => {
+                    const p = document.createElement("p");
+                    p.textContent = line;
+                    return p.outerHTML;
+                  })
+                  .join("");
                 if ((await call("append", html)) !== true)
                   throw new Error("Euro-Office n’a pas confirmé l’insertion.");
                 onChange(live.current.draft);
@@ -1023,7 +1084,7 @@ export default function Editor({
             }}
           />
         )}
-        {!readOnly && (
+        {!readOnly && !trial && (
           <PassageReview
             key={retry + "-" + questionId}
             draftId={savedDraft?.id}
@@ -1044,17 +1105,19 @@ export default function Editor({
             save={() => requestDownload("save")}
           />
         )}
-        {!readOnly && savedDraft?.matterId && savedDraft.matterId === draft.matterId && (
-          <WordNegotiation
-            key={savedDraft.id}
-            draftId={savedDraft.id}
-            matterId={savedDraft.matterId}
-            busy={!!busy || !bridgeReady || !!working}
-            dirty={dirty}
-            read={() => call("revisionSnapshot")}
-            replace={replacePassage}
-          />
-        )}
+        {!readOnly &&
+          savedDraft?.matterId &&
+          savedDraft.matterId === draft.matterId && (
+            <WordNegotiation
+              key={savedDraft.id}
+              draftId={savedDraft.id}
+              matterId={savedDraft.matterId}
+              busy={!!busy || !bridgeReady || !!working}
+              dirty={dirty}
+              read={() => call("revisionSnapshot")}
+              replace={replacePassage}
+            />
+          )}
         {legiOpen && (
           <Modal
             wide
@@ -1095,7 +1158,14 @@ export default function Editor({
             "Renforcer l’argumentation",
             "Relever les points à vérifier",
           ].map((s) => (
-            <button key={s} onClick={() => setInstruction(s)}>
+            <button
+              key={s}
+              disabled={readOnly}
+              onClick={() => {
+                setInstruction(s);
+                instructionField.current?.focus();
+              }}
+            >
               {s}
               <ArrowUp size={14} />
             </button>
@@ -1151,6 +1221,7 @@ export default function Editor({
         >
           <textarea
             aria-label="Instruction de rédaction"
+            aria-describedby={trial ? "trial-editor-hint" : undefined}
             ref={instructionField}
             placeholder="Que souhaitez-vous améliorer ?"
             value={instruction}
@@ -1160,6 +1231,7 @@ export default function Editor({
           <button
             className="primary"
             disabled={
+              trial ||
               readOnly ||
               !!busy ||
               !!working ||
@@ -1170,12 +1242,18 @@ export default function Editor({
             <ArrowUp size={16} />
             Envoyer
           </button>
-          {!bridgeReady && (
-            <small>
-              {error && !ready
-                ? "L’assistant nécessite une connexion à Euro-Office."
-                : "Connexion de l’assistant à l’éditeur…"}
+          {trial ? (
+            <small id="trial-editor-hint">
+              Envoi à l’IA désactivé dans le cabinet d’essai.
             </small>
+          ) : (
+            !bridgeReady && (
+              <small>
+                {error && !ready
+                  ? "L’assistant nécessite une connexion à Euro-Office."
+                  : "Connexion de l’assistant à l’éditeur…"}
+              </small>
+            )
           )}
         </form>
       </aside>

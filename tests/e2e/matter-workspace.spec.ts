@@ -75,11 +75,19 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   await expect(menu).toBeFocused();
   await menu.click();
   const filter = index.getByLabel("Filtrer les rubriques");
+  await filter.press("ArrowDown");
+  await expect(index.locator('[data-section="overview"]')).toBeFocused();
+  await page.keyboard.press("ArrowDown");
+  await expect(index.locator('[data-section="pieces"]')).toBeFocused();
+  await page.keyboard.press("ArrowUp");
+  await page.keyboard.press("ArrowUp");
+  await expect(filter).toBeFocused();
   await filter.fill("references juridiques");
   await expect(index.locator("button[data-section]")).toHaveCount(1);
   await filter.press("Enter");
   await expect(index).toBeHidden();
   await expect(menu).toHaveAttribute("aria-current", "page");
+  await expect(menu).toHaveAccessibleDescription(/Références juridiques/);
   await expect(current).toHaveCount(1);
   await expect(
     page.getByRole("region", { name: "Références juridiques" }),

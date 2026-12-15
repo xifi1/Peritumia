@@ -50,6 +50,18 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
       "Cabinet",
       "team",
     );
+  db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
+    access.userId,
+    "owner@example.test",
+    "Rédacteur",
+    "fictif",
+  );
+  for (const id of [ws, other])
+    db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+      access.userId,
+      id,
+      access.role,
+    );
   const run = <T>(fn: () => T) => runWithAccess(access, fn);
   run(() =>
     put("matters", {

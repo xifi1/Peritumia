@@ -128,7 +128,7 @@ try {
     assert.match(response.headers, /location:\s*(?:https:\/\/[^/\s]+)?\/#installation\s*$/im, path);
     console.log(`OK ${path} redirects to installation`);
   }
-  for (const path of ['/api/status', '/depot', '/legi/README.md', '/page-inconnue']) {
+  for (const path of ['/api/status', '/depot', '/legi/README.md', '/peritumia-sources.zip', '/peritumia-sources.zip.sha256', '/page-inconnue']) {
     assert.equal(request(path).status, 404, path);
     console.log(`OK ${path} is not published`);
   }

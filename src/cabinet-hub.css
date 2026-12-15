@@ -1,0 +1,275 @@
+.cabinet-hub,
+.hub-form {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.cabinet-hub h2 {
+  margin: 0 0 12px;
+  font: 400 28px/1.1 var(--serif);
+}
+.cabinet-hub h3 {
+  font:
+    500 16px/1.4 "DM Sans",
+    sans-serif;
+  margin: 0;
+}
+.cabinet-hub .directory-tools select {
+  max-width: min(100%, 300px);
+}
+.hub-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: clamp(14px, 2cqi, 22px);
+  border-radius: 7px;
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+.hub-head,
+.hub-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.hub-actions {
+  margin-top: 12px;
+}
+.hub-head {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.hub-card .hub-head:last-child,
+.hub-head h2 {
+  margin-bottom: 0;
+}
+.cabinet-hub .hub-intro,
+.cabinet-hub .hub-notice {
+  margin-top: 20px;
+}
+.hub-head span,
+.hub-history {
+  color: var(--muted);
+  font-size: 13px;
+}
+.hub-card button,
+.hub-row,
+.hub-head button {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.hub-card .secondary,
+.hub-head .primary,
+.hub-head .secondary {
+  min-height: 36px;
+  padding: 7px 12px;
+  font-size: 13px;
+}
+.hub-contact {
+  white-space: pre-line;
+}
+.hub-open,
+.cabinet-hub .hub-back {
+  display: inline-flex;
+  text-align: left;
+  align-items: center;
+  gap: 6px;
+}
+.hub-open:hover {
+  text-decoration: underline;
+}
+.hub-open svg,
+.hub-row svg,
+.cabinet-hub .directory-name svg {
+  flex: none;
+}
+.cabinet-hub .hub-back {
+  margin: 14px 0;
+}
+.cabinet-hub details {
+  margin-top: 10px;
+}
+.cabinet-hub summary {
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 0;
+}
+.hub-balances {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+  margin: 14px 0;
+  padding: 16px 0;
+  gap: 12px 18px;
+}
+.hub-balances dt {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.hub-balances dd {
+  margin: 0;
+  font-size: clamp(15px, 2cqi, 19px);
+  font-weight: 500;
+}
+.hub-row,
+.hub-history {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 400;
+  padding: 12px 0;
+  text-align: left;
+  line-height: 1.5;
+}
+.hub-history {
+  display: block;
+}
+.hub-row:first-child {
+  border-top: 0;
+}
+.hub-row > :first-child {
+  margin-right: auto;
+  min-width: 0;
+}
+.hub-row strong,
+.hub-history strong {
+  font-weight: 500;
+  color: var(--ink);
+}
+button.hub-row:hover {
+  background: var(--surface);
+}
+.hub-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  font-size: 14px;
+}
+.modal > .hub-form {
+  padding: var(--modal-inset, 20px);
+}
+.modal > .hub-form label {
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.modal > .hub-form .hub-actions {
+  justify-content: flex-end;
+}
+.modal > .hub-form [role="status"] {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  color: var(--ink);
+  font-weight: 500;
+}
+.hub-form p {
+  margin: 0;
+}
+.hub-form fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 8px 14px;
+}
+.hub-select-fees {
+  min-width: 0;
+  margin: 0 0 16px;
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 8px 14px;
+}
+.hub-form legend {
+  font-weight: 500;
+  font-size: 13px;
+}
+.hub-select {
+  max-height: 230px;
+  overflow-y: auto;
+}
+.hub-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 12px;
+}
+.hub-form :is(input, select) {
+  min-width: 0;
+  max-width: 100%;
+}
+.hub-form .hub-check {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  font-size: 13px;
+  font-weight: 400;
+}
+.hub-form .hub-check input {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--ink);
+}
+.hub-form label.hub-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.hub-form .hub-row input {
+  width: 130px;
+  flex: none;
+  text-align: right;
+}
+@container directory (max-width: 850px) {
+  .hub-balances {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@container directory (max-width: 600px) {
+  .cabinet-hub .practice-nav {
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 0;
+  }
+  .cabinet-hub .practice-nav button {
+    line-height: 1.3;
+    text-wrap: balance;
+    padding: 6px 2px;
+    min-height: 44px;
+  }
+  .hub-balances {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hub-row {
+    flex-wrap: wrap;
+  }
+  .hub-card .secondary,
+  .hub-head :is(.primary, .secondary, .hub-open) {
+    min-height: 42px;
+  }
+}
+@media (max-width: 600px) {
+  .hub-form input,
+  .hub-form select {
+    font-size: 16px;
+  }
+  .hub-form label.hub-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 0;
+  }
+  .hub-form .hub-row input {
+    width: 100%;
+  }
+  .modal > .hub-form .hub-actions button {
+    flex: 1 1 10rem;
+    min-height: 44px;
+  }
+}

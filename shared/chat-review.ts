@@ -12,6 +12,8 @@ export type ChatBlock = {
 export type PassageEdit = { fingerprint: string; text: string };
 export type Alias = { original: string; alias: string };
 export type ChatPreview = {
+  localOnly?: boolean;
+  ollamaCloud?: boolean;
   requiredMask?: string;
   blocks: ChatBlock[];
   digest: string;
@@ -97,6 +99,47 @@ export function reviewedBlocks(
         : block.label,
     text: block.fixed ? block.text : mask(review.edits[block.id] ?? block.text),
   }));
+}
+
+// Fold only for detection. A variant may refer to a different person, so the
+// reviewer chooses how to edit it instead of silently rewriting quoted evidence.
+export function requiredMaskIssue(
+  required: string | undefined,
+  blocks: ChatBlock[],
+  aliases: Alias[],
+) {
+  if (!required) return "";
+  const norm = (value: string) =>
+    value.normalize("NFC").toLocaleLowerCase("fr");
+  const fold = (value: string) =>
+    value
+      .normalize("NFKD")
+      .replace(/[\p{M}\p{Cf}]/gu, "")
+      .toLocaleLowerCase("fr")
+      .replaceAll("œ", "oe")
+      .replaceAll("æ", "ae")
+      .replace(/[\s\p{P}]+/gu, " ")
+      .trim();
+  const client = norm(required);
+  if (!aliases.some((a) => norm(a.original) === client))
+    return "Le nom du client doit être masqué avant l’envoi. Rétablissez le pseudonyme du dossier.";
+  const escaped = JSON.stringify(client).slice(1, -1);
+  const target = fold(client);
+  for (const block of blocks) {
+    if (block.fixed) continue;
+    const text = norm(block.text);
+    if (
+      text.includes(client) ||
+      text.includes(escaped) ||
+      (target && (" " + fold(text) + " ").includes(" " + target + " "))
+    )
+      return (
+        "Nom du client ou variante encore visible dans « " +
+        block.label +
+        " ». Masquez cette forme ou modifiez le passage avant l’envoi."
+      );
+  }
+  return "";
 }
 
 export function allowsResearch(

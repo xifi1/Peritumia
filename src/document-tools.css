@@ -1,0 +1,122 @@
+.folder-import,
+.thread-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: var(--modal-inset, 22px);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+:is(.folder-import, .thread-panel) p {
+  margin: 0;
+}
+:is(.folder-import, .thread-panel) [role="alert"] {
+  color: #983b2d;
+}
+.tools-note,
+.folder-row small,
+.thread-panel small,
+.thread-event > div {
+  color: var(--muted);
+  font-size: 13px;
+}
+.tools-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+.tools-row :is(button, select) {
+  max-width: 100%;
+  min-height: 38px;
+  white-space: normal;
+}
+.tools-row > .primary {
+  margin-left: auto;
+}
+.folder-rows {
+  max-height: 37dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-block: 1px solid var(--line);
+}
+.folder-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 30%) minmax(0, 26%);
+  align-items: center;
+  gap: 8px;
+  padding: 12px 6px;
+}
+.folder-row + .folder-row {
+  border-top: 1px solid var(--line);
+}
+.folder-row label,
+.thread-composer details label {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.folder-row label:only-child,
+.folder-row [role="alert"] {
+  grid-column: 1 / -1;
+}
+.folder-row small {
+  display: block;
+}
+.folder-row :is(input[type="checkbox"]),
+.thread-composer input[type="checkbox"] {
+  flex: none;
+  accent-color: var(--ink);
+}
+.folder-path {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.thread-selection,
+.thread-panel article,
+.thread-composer,
+.thread-composer > label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.thread-selection,
+.thread-panel article {
+  border-top: 1px solid var(--line);
+  padding-block: 16px 4px;
+}
+.thread-panel textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+.thread-composer details summary {
+  cursor: pointer;
+}
+.thread-composer details > :is(label, p) {
+  padding: 5px 0;
+}
+.thread-panel blockquote {
+  border-left: 2px solid var(--line-strong);
+  margin: 0;
+  padding: 8px 16px;
+  background: var(--soft);
+}
+.thread-event p {
+  white-space: pre-wrap;
+}
+.thread-panel article > .tools-row:first-child button {
+  margin-left: auto;
+}
+@media (max-width: 650px) {
+  .folder-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .folder-row :is(input, select) {
+    max-width: 100%;
+  }
+  .tools-row > .primary {
+    margin-left: 0;
+  }
+}

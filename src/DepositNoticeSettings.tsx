@@ -89,8 +89,8 @@ export default function DepositNoticeSettings({
       setDraft(saved.notice ?? emptyNotice(workspaceName));
       setMessage(
         saved.notice
-          ? "Notice publiée sur les liens de dépôt du cabinet."
-          : "Notice retirée des liens de dépôt du cabinet.",
+          ? "Notice publiée sur les dépôts, questionnaires et espaces clients."
+          : "Notice retirée des dépôts, questionnaires et espaces clients.",
       );
     } catch (cause) {
       setError((cause as Error).message);
@@ -105,10 +105,17 @@ export default function DepositNoticeSettings({
       className="settings-panel"
       aria-label="Notice de confidentialité des dépôts"
     >
-      <h2>Notice de confidentialité des dépôts</h2>
+      <h2>Confidentialité des dépôts et espaces clients</h2>
       <p>
-        Les clients verront ces informations avant de choisir leur fichier, y
-        compris sur les liens de dépôt déjà envoyés et encore valides.
+        Cette notice s’affiche aussi avant la saisie des questionnaires, y
+        compris au premier contact, et dans les espaces clients déjà ouverts
+        lors de leur prochaine consultation. Elle est commune à tous les liens
+        de cet espace. N’y inscrivez aucune information propre à un client.
+      </p>
+      <p>
+        Avant tout échange réel, précisez chaque usage ou fournissez une notice
+        complète séparée dès le premier contact. Indiquez les coordonnées du
+        délégué à la protection des données si vous en avez désigné un.
       </p>
       {error && (
         <p role="alert" className="account-error">
@@ -150,6 +157,26 @@ export default function DepositNoticeSettings({
               />
             </label>
             <label>
+              Finalités et bases légales
+              <textarea
+                maxLength={2500}
+                rows={3}
+                placeholder="Pour chaque usage, indiquez la finalité, la base applicable, les éventuels intérêts légitimes et les conséquences d’une réponse manquante."
+                value={draft.processing ?? ""}
+                onChange={(e) => edit("processing", e.target.value)}
+              />
+            </label>
+            <label>
+              Destinataires et transferts hors de l’EEE
+              <textarea
+                maxLength={2000}
+                rows={3}
+                placeholder="Services habilités, prestataires, pays, garanties et moyen d’en obtenir copie."
+                value={draft.recipients ?? ""}
+                onChange={(e) => edit("recipients", e.target.value)}
+              />
+            </label>
+            <label>
               Durée ou critères de conservation
               <textarea
                 required
@@ -157,6 +184,16 @@ export default function DepositNoticeSettings({
                 rows={3}
                 value={draft.retention}
                 onChange={(e) => edit("retention", e.target.value)}
+              />
+            </label>
+            <label>
+              Exercice des droits et précisions du cabinet
+              <textarea
+                maxLength={2000}
+                rows={3}
+                placeholder="Modalités pratiques, contacts, droits selon la base légale et éventuelles limites."
+                value={draft.rights ?? ""}
+                onChange={(e) => edit("rights", e.target.value)}
               />
             </label>
             <label>
@@ -184,7 +221,7 @@ export default function DepositNoticeSettings({
                   onClick={() => {
                     if (
                       confirm(
-                        "Retirer la notice de tous les liens de dépôt du cabinet ? Les clients seront invités à contacter l’expéditeur.",
+                        "Retirer la notice de tous les dépôts, questionnaires et espaces clients ? Les clients seront invités à contacter l’expéditeur.",
                       )
                     )
                       void save(null);

@@ -9,18 +9,30 @@ import {
   WidthType,
 } from "docx";
 import type { Matter, Piece } from "../src/types";
+import { communicationLabel } from "../shared/matter-delivery";
+import { PublicError } from "./public-error";
 
 export function pieceRegister(matter: Matter, pieces: Piece[]) {
+  if (
+    !pieces.length ||
+    pieces.some(
+      (p) =>
+        p.matterId !== matter.id || p.opponentNumber || !communicationLabel(p),
+    )
+  )
+    throw new PublicError(
+      "Choisissez des pièces communicables du cabinet.",
+      409,
+    );
   const rows = [
-    ["N°", "Libellé", "Date de la pièce", "Fichier source"],
+    ["N°", "Libellé", "Date de la pièce"],
     ...pieces
-      .filter((piece) => !piece.opponentNumber)
+      .slice()
       .sort((a, b) => a.number! - b.number!)
       .map((piece) => [
         String(piece.number),
-        piece.label || piece.name,
+        communicationLabel(piece)!,
         piece.date ? piece.date.split("-").reverse().join("/") : "—",
-        piece.name,
       ]),
   ];
   return Packer.toBuffer(
@@ -29,9 +41,12 @@ export function pieceRegister(matter: Matter, pieces: Piece[]) {
         {
           children: [
             new Paragraph({
-              text: "Bordereau de pièces",
+              text: "Bordereau de pièces · Projet à finaliser",
               heading: HeadingLevel.TITLE,
             }),
+            new Paragraph(
+              "Avant la communication relevant du RIN, vérifiez la numérotation et le cachet sur les pièces, puis datez et signez le bordereau.",
+            ),
             new Paragraph(matter.title),
             new Paragraph([matter.reference, matter.client].join(" · ")),
             new Table({

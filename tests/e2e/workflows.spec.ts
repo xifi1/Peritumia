@@ -254,3 +254,56 @@ test("Relire une demande, masquer un nom et le rétablir dans le brouillon", asy
   ).toBe(true);
   expect(calls).toBe(1);
 });
+
+test("Le masquage obligatoire signale le passage qui contient une variante du nom", async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("pt.model.openai", "test-model"),
+  );
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    const json = await response.json();
+    json.keys.openai.personal = true;
+    await route.fulfill({ response, json });
+  });
+  await page.route("**/api/chat/preview", (route) =>
+    route.fulfill({
+      json: {
+        digest: "a".repeat(64),
+        hasTools: false,
+        requiredMask: "Élodie Durand",
+        blocks: [
+          {
+            id: "request",
+            label: "Question du client",
+            role: "user",
+            text: "Revoir le courrier de Elodie Durand.",
+          },
+        ],
+      },
+    }),
+  );
+  let sent = false;
+  await page.route("**/api/chat", (route) => {
+    sent = true;
+    return route.abort();
+  });
+  await page.goto("/app");
+  await page
+    .getByLabel("Votre demande juridique")
+    .fill("Revoir le courrier de Elodie Durand.");
+  await page.getByRole("button", { name: "Envoyer la demande" }).click();
+  const dialog = page.getByRole("dialog", {
+    name: "Relire avant l’envoi à l’IA",
+  });
+  const button = dialog.getByRole("button", { name: "Confirmer l’envoi" });
+  await expect(dialog.getByRole("alert")).toContainText("Question du client");
+  await expect(button).toBeDisabled();
+  await dialog.getByLabel("Texte à masquer").fill("Elodie Durand");
+  await dialog.getByLabel("Pseudonyme", { exact: true }).fill("Mandante");
+  await dialog.getByRole("button", { name: "Appliquer partout" }).click();
+  await expect(button).toBeEnabled();
+  await dialog.getByRole("button", { name: "Revenir sans envoyer" }).click();
+  expect(sent).toBe(false);
+});

@@ -51,6 +51,7 @@ export type IntakeDecision = {
 export type IntakeDetails = IntakeSummary & {
   matches: IntakeMatch[];
   decisions: IntakeDecision[];
+  history?: IntakeDecision[];
   replies: {
     id: string;
     label: string;

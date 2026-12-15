@@ -145,6 +145,19 @@ test("Openlegi : session HTTP 400 expirée, nouvelle initialisation et reprise d
     assert.equal(counts.initializes, 2);
   });
 });
+test("Openlegi · une révocation pendant la reconnexion empêche le second envoi", async () => {
+  await fixture("once", async ({ connection, counts }) => {
+    await assert.rejects(
+      connection.callTool("rechercher_code", { search: "preuve" }, () => {
+        if (counts.initializes > 1) throw new Error("Accès retiré");
+      }),
+      /Accès retiré/,
+    );
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.calls, 1);
+    assert.equal(counts.freshCalls, 0);
+  });
+});
 test("Openlegi : erreur JSON-RPC de session traitée comme une expiration", async () => {
   await fixture("rpc", async ({ connection, counts }) => {
     assert.match(

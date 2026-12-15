@@ -1,3 +1,4 @@
+import InstalledSources from "./InstalledSources";
 import {
   useEffect,
   useRef,
@@ -50,12 +51,15 @@ function DepositForm({
   useEffect(() => () => activeUpload.current?.abort(), []);
   const [data, setData] = useState<DepositPortal>();
   const [error, setError] = useState("");
+  const [failedItem, setFailedItem] = useState("");
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState("");
   const [revision, setRevision] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
     setLoading(true);
+    setFailedItem("");
+    setError("");
     async function read() {
       try {
         const result = await fetch("/api/client-deposits", {
@@ -91,6 +95,7 @@ function DepositForm({
     const body = new FormData(form);
     const file = body.get("file");
     setError("");
+    setFailedItem(id);
     if (!(file instanceof File) || !file.size || file.size > depositMaxBytes) {
       setError("Choisissez un fichier non vide de 20 Mo maximum.");
       return;
@@ -137,7 +142,7 @@ function DepositForm({
         </>
       )}
       {loading && <p role="status">Ouverture du dépôt…</p>}
-      {error && (
+      {error && !data?.items.some((item) => item.id === failedItem) && (
         <p role="alert" className="workflow-error">
           {error}
         </p>
@@ -157,7 +162,7 @@ function DepositForm({
           <ul className="deposit-public-items">
             {data.items.map((item) => (
               <li key={item.id}>
-                <h2>{item.label}</h2>
+                {embedded ? <h3>{item.label}</h3> : <h2>{item.label}</h2>}
                 <p role="status">
                   {busy === item.id
                     ? "Vérification en cours. Gardez cette page ouverte."
@@ -177,14 +182,23 @@ function DepositForm({
                         disabled={!!busy}
                         type="file"
                         name="file"
+                        aria-describedby={
+                          "deposit-formats-" +
+                          item.id +
+                          (failedItem === item.id && error
+                            ? " deposit-error-" + item.id
+                            : "")
+                        }
+                        aria-invalid={failedItem === item.id && !!error}
                         accept={depositFormats}
                         onChange={(event) => {
+                          if (failedItem === item.id) setError("");
                           if (event.target.form)
                             delete event.target.form.dataset.receipt;
                         }}
                       />
                     </label>
-                    <small>
+                    <small id={"deposit-formats-" + item.id}>
                       PDF, Word (.docx), texte, JPEG ou PNG · 20 Mo maximum
                     </small>
                     <button className="primary" disabled={!!busy}>
@@ -193,6 +207,15 @@ function DepositForm({
                         : "Transmettre le fichier"}
                     </button>
                   </form>
+                )}
+                {error && failedItem === item.id && (
+                  <p
+                    id={"deposit-error-" + item.id}
+                    role="alert"
+                    className="workflow-error"
+                  >
+                    {error}
+                  </p>
                 )}
               </li>
             ))}
@@ -209,6 +232,7 @@ function DepositForm({
           Actualiser le dépôt
         </button>
       )}
+      {!embedded && <InstalledSources />}
     </Container>
   );
 }

@@ -19,6 +19,19 @@
   border-bottom-color: var(--ink);
   font-weight: 600;
 }
+@media (max-width: 600px) {
+  .sources-page .source-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+    margin: 8px 0 20px;
+  }
+  .sources-page .source-tabs button {
+    font-size: 13px;
+    line-height: 1.4;
+    padding-block: 10px;
+  }
+}
 .legi-active {
   background: var(--soft);
   color: var(--ink);

@@ -27,3 +27,26 @@ scripts/*
 !scripts/public-site-discovery.ts
 !scripts/check-server.ts
 public/third-party-notices.txt
+# Only the construction and deployment files listed in scripts/application-sources.txt
+# are included in the corresponding source archive.
+!.dockerignore
+!.env.server.example
+!Dockerfile
+!compose*.yaml
+!LISEZ-MOI.txt
+!deploy/
+!deploy/Caddyfile
+!deploy/*.conf
+!deploy/images/*/Dockerfile
+!scripts/application-sources.txt
+!scripts/bundle-sources.mjs
+!scripts/peritumia.sh
+!scripts/peritumia-server.sh
+!scripts/check-office-storage.sh
+!scripts/check-isolation.sh
+!scripts/backup-cabinet.mjs
+!scripts/setup-euro-office.mjs
+!docs/beta11.md
+!docs/docker-hub.md
+!docs/installation.md
+!docs/serveur-cabinet.md

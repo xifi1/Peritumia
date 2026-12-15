@@ -1,4 +1,5 @@
 import { useInputDraft } from "./inputDrafts";
+import { dayInParis as today } from "../shared/prebilling";
 import { useState, type FormEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import type { Piece } from "./types";
@@ -115,7 +116,7 @@ function Form({
     </Modal>
   );
 }
-function PieceField({
+export function PieceField({
   label,
   value,
   pieces,
@@ -151,7 +152,7 @@ function PieceField({
     </label>
   );
 }
-function PassageField({
+export function PassageField({
   piece,
   source,
   onChange,
@@ -195,14 +196,6 @@ function PassageField({
         )}
     </div>
   );
-}
-function today() {
-  const now = new Date();
-  return [
-    String(now.getFullYear()),
-    String(now.getMonth() + 1).padStart(2, "0"),
-    String(now.getDate()).padStart(2, "0"),
-  ].join("-");
 }
 type FormProps = { pieces: Piece[]; actions: FormActions };
 export function SetForm({
@@ -577,10 +570,15 @@ export function PerformanceForm({
       }
     >
       <p>{obligation.title}</p>
+      <p className="field-help">
+        Vérifiez la preuve du paiement ou de l’exécution. Ce suivi interne ne
+        déclenche aucun mouvement de fonds.
+      </p>
       <label>
         Date de l’opération
         <input
           type="date"
+          max={money || completed ? today() : undefined}
           required
           value={date}
           onChange={(e) => setDate(e.target.value)}

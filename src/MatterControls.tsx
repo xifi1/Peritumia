@@ -165,6 +165,13 @@ function Rules({
             <option value="none">Interdire l’IA</option>
           </select>
         </label>
+        {p.ai === "local" && (
+          <small>
+            Désactivez les fonctions cloud du serveur Ollama et vérifiez les
+            alias de modèles et les relais réseau. Une adresse locale ne
+            garantit pas que le traitement reste sur le serveur.
+          </small>
+        )}
         {p.ai === "allowed" && (
           <div className="control-actions">
             {providerIds.map((id) => (

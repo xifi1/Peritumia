@@ -220,10 +220,16 @@
     height: 18px;
   }
 }
-@container directory (max-width: 465px) {
-  .practice-tools .practice-person {
+@container directory (max-width: 620px) {
+  .practice-tools select.practice-person {
     width: 100%;
+    max-width: 100%;
   }
+  .practice-nav button {
+    min-height: 44px;
+  }
+}
+@container directory (max-width: 465px) {
   .practice-line {
     grid-template-columns: minmax(0, 1fr);
   }

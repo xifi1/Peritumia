@@ -1,6 +1,6 @@
 # Revue avant transmission
 
-Dans le dossier, ouvrez **Remise et Télérecours** puis **Revue avant transmission**. Choisissez le client, le confrère ou la juridiction. La sélection porte au départ sur tous les fichiers enregistrés du dossier. Dépliez **Fichiers à contrôler** pour ajuster le lot, puis lancez le contrôle.
+Dans le dossier, ouvrez **Remise et Télérecours** puis **Revue avant transmission**. Choisissez le client, le confrère ou la juridiction. La sélection porte au départ sur les fichiers ouverts à la communication. Les notes et pièces internes sont exclues. Dépliez **Fichiers à contrôler** pour ajuster le lot, puis lancez le contrôle.
 
 Vous pouvez également utiliser **Contrôler la sélection** depuis la préparation d’une remise ou d’un dépôt Télérecours. Dans ce cas, la revue reprend le destinataire et la sélection de la préparation. **Retour à la préparation** conserve les informations déjà saisies.
 

@@ -68,7 +68,7 @@ function requireMatter(id: string, write = false) {
   if (!matter) throw fail("Dossier introuvable.", 404);
   return matter;
 }
-type RegisteredPiece = Pick<
+type RegisteredPiece = { internal?: number } & Pick<
   Piece,
   "id" | "number" | "opponentNumber" | "label" | "contentHash" | "name" | "size"
 >;
@@ -78,7 +78,10 @@ function matterPieces(id: string): RegisteredPiece[] {
       `SELECT id, json_extract(data,'$.number') number,
     json_extract(data,'$.opponentNumber') opponentNumber, json_extract(data,'$.name') name,
     json_extract(data,'$.label') label, json_extract(data,'$.contentHash') contentHash,
-    json_extract(data,'$.size') size FROM records WHERE kind='pieces' AND workspace_id=? AND json_extract(data,'$.matterId')=?`,
+    CASE WHEN json_type(data,'$.communicationLabel')='null'
+      OR (json_type(data,'$.folderImport') IS NOT NULL AND json_extract(data,'$.communicationLabel') IS NULL)
+      THEN 1 ELSE 0 END internal,
+    json_extract(data,'$.size') size FROM records WHERE kind='pieces'  AND workspace_id=? AND json_extract(data,'$.matterId')=?`,
     )
     .all(currentAccess().workspaceId, id) as RegisteredPiece[];
 }
@@ -323,14 +326,14 @@ exhibitApi.post(
 exhibitApi.get("/:id/exhibit-index", (req, res) => {
   requireMatter(req.params.id);
   res.json(
-    matterPieces(req.params.id).map(
-      ({ number, opponentNumber, label, name }) => ({
+    matterPieces(req.params.id)
+      .filter((p) => !p.internal)
+      .map(({ number, opponentNumber, label, name }) => ({
         number,
         opponentNumber,
         label,
         name,
-      }),
-    ),
+      })),
   );
 });
 exhibitApi.get("/:id/barreau", (req, res) =>

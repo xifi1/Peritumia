@@ -94,19 +94,35 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
       .getByLabel("Durée ou critères de conservation")
       .fill(retention);
     await settings.getByLabel("Lien vers la notice complète").fill(policyUrl);
+    await settings
+      .getByLabel("Finalités et bases légales")
+      .fill("Préparation du mandat fictif.");
+    await settings
+      .getByLabel("Destinataires et transferts")
+      .fill("Équipe en charge du dossier.");
+    await settings
+      .getByLabel("Exercice des droits et précisions")
+      .fill("Écrire au cabinet pour rectifier un renseignement.");
     await settings.getByText("Aperçu côté client", { exact: true }).click();
     await expect(settings.getByText(contact, { exact: true })).toBeVisible();
     await mobile.reload();
     const privacy = mobile.getByRole("region", {
       name: "Vos données personnelles",
     });
-    await expect(privacy).toContainText("la personne qui vous a envoyé ce lien");
+    await expect(privacy).toContainText(
+      "la personne qui vous a envoyé ce lien",
+    );
     await expect(mobile.getByText(contact, { exact: true })).toHaveCount(0);
     await settings.getByRole("button", { name: "Publier la notice" }).click();
     await expect(settings.getByRole("status")).toContainText(/publiée/i);
 
     await mobile.reload();
     await expect(privacy).toContainText("Cabinet Rivage");
+    await expect(privacy).toContainText("Préparation du mandat fictif.");
+    await expect(privacy).toContainText("Équipe en charge du dossier.");
+    await expect(privacy).toContainText(
+      "Écrire au cabinet pour rectifier un renseignement.",
+    );
     await expect(privacy).toContainText(contact);
     await expect(privacy).toContainText(retention);
     await expect(
@@ -140,7 +156,28 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
         .click();
       await expect(slot).toContainText("en attente de vérification");
     };
+    const emptyFile = mobile.getByLabel("Fichier pour Contrat signé");
+    await emptyFile.setInputFiles({
+      name: "vide.txt",
+      buffer: Buffer.alloc(0),
+      mimeType: "text/plain",
+    });
+    const contractSlot = items.filter({
+      has: mobile.getByRole("heading", { name: "Contrat signé", exact: true }),
+    });
+    await contractSlot
+      .getByRole("button", { name: "Transmettre le fichier" })
+      .click();
+    await expect(contractSlot.getByRole("alert")).toContainText(
+      "fichier non vide",
+    );
+    await expect(emptyFile).toHaveAccessibleDescription(/fichier non vide/);
+    await expect(mobile.getByLabel("Fichier pour Décompte")).toHaveAttribute(
+      "aria-invalid",
+      "false",
+    );
     await submit("Contrat signé", "Pages du contrat", "contrat.txt");
+    await expect(contractSlot.getByRole("alert")).toHaveCount(0);
     await submit("Décompte", "Page un", "décompte.txt");
     const mail = followup.getByRole("region", { name: "Dépôts clients" });
     await mail.getByRole("button", { name: "Actualiser les dépôts" }).click();
@@ -202,7 +239,9 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
     await settings.getByRole("button", { name: "Retirer la notice" }).click();
     await expect(settings.getByRole("status")).toContainText(/retirée/i);
     await mobile.reload();
-    await expect(privacy).toContainText("la personne qui vous a envoyé ce lien");
+    await expect(privacy).toContainText(
+      "la personne qui vous a envoyé ce lien",
+    );
     await expect(privacy).not.toContainText(contact);
     await mail.getByRole("button", { name: "Révoquer le lien" }).click();
     await expect(mail).toContainText("Lien révoqué");

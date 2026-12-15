@@ -6,6 +6,7 @@ import { titleOf, when } from "./PortalShared";
 import type { PortalDocument } from "../shared/client-portal";
 import {
   signedPayload,
+  readSignatureProof,
   signatureConsent,
   type SignatureState,
   type SignatureProof,
@@ -32,14 +33,10 @@ async function hash(pdf: Blob) {
 async function verify(pdf: File, json: File) {
   if (pdf.size > 20 * 1024 * 1024 || json.size > 16000) throw new Error();
   const proof: SignatureProof = JSON.parse(await json.text());
-  const data = JSON.parse(proof.payload);
+  const data = readSignatureProof(proof);
+  const header = new Uint8Array(await pdf.slice(0, 5).arrayBuffer());
   if (
-    !data.signer ||
-    !data.title ||
-    !data.request ||
-    !data.version ||
-    proof.payload !==
-      signedPayload({ ...data, id: data.request }, data.signer) ||
+    String.fromCharCode(...header) !== "%PDF-" ||
     data.pdfHash !== (await hash(pdf))
   )
     throw new Error();

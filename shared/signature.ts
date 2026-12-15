@@ -39,3 +39,45 @@ export type SignatureProof = {
   signature: string;
   receivedAt: string;
 };
+
+// Require the canonical consent text and all fields even when the proof is
+// checked locally without access to the issuing cabinet.
+export function readSignatureProof(proof: SignatureProof) {
+  const data = JSON.parse(proof.payload);
+  const digest = (v: unknown) =>
+    typeof v === "string" && /^[a-f0-9]{64}$/.test(v);
+  const uuid = (v: unknown) =>
+    typeof v === "string" &&
+    /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(v);
+  const date = (v: unknown) =>
+    typeof v === "string" &&
+    Number.isFinite(Date.parse(v)) &&
+    new Date(v).toISOString() === v;
+  if (
+    !uuid(data.request) ||
+    !uuid(data.version) ||
+    !Number.isSafeInteger(data.number) ||
+    data.number < 1 ||
+    typeof data.title !== "string" ||
+    !data.title.trim() ||
+    !date(data.requestedAt) ||
+    !date(proof.receivedAt) ||
+    !digest(data.sourceHash) ||
+    !digest(data.pdfHash) ||
+    typeof data.signer !== "string" ||
+    data.signer.trim() !== data.signer ||
+    data.signer.length < 2 ||
+    data.signer.length > 130 ||
+    /\p{C}/u.test(data.signer) ||
+    typeof proof.publicKey !== "string" ||
+    !/^[\w+/]{122}==$/.test(proof.publicKey) ||
+    typeof proof.signature !== "string" ||
+    !/^[\w+/]{86}==$/.test(proof.signature) ||
+    proof.payload !== signedPayload({ ...data, id: data.request }, data.signer)
+  )
+    throw new Error("Preuve de signature incomplète ou incohérente.");
+  return data as Omit<SignatureRequest, "id"> & {
+    request: string;
+    signer: string;
+  };
+}

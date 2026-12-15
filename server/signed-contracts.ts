@@ -1,10 +1,10 @@
 import "./signed-contract-schema";
 import {
   contractObligations,
+  requireContractExport,
   contractObligationsApi,
 } from "./contract-obligations";
 import { PublicError } from "./public-error";
-import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import multer from "multer";
 import { z } from "zod";
@@ -279,7 +279,7 @@ signedContractsApi.get(
     );
     await screenDocument(asset.bytes);
     checkMatter(req.params.mid);
-    requireMatterExport(req.params.mid);
+    requireContractExport(req.params.mid, req.params.id, req.params.file);
     res.attachment(asset.name).type("application/pdf").send(asset.bytes);
   },
 );

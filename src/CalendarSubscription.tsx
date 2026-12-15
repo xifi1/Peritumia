@@ -70,9 +70,9 @@ export function CalendarSubscription() {
     <details className="calendar-sub">
       <summary>Agenda Outlook ou Google Calendar</summary>
       <p>
-        Téléchargez les échéances actives exportables de cet espace. Le fichier
-        indique les jours et un code par événement, sans nom ni intitulé du
-        dossier.
+        Téléchargez les échéances actives exportables de cet espace, y compris
+        celles de vos collègues. Le fichier indique les jours et un code par
+        événement, sans nom ni intitulé du dossier.
       </p>
       <button
         className="secondary"
@@ -86,7 +86,8 @@ export function CalendarSubscription() {
           <p>
             Abonnement en lecture seule à mes échéances attribuées, actualisé au
             rythme de l’agenda. Le lien donne accès aux dates pendant 90 jours à
-            toute personne qui le détient.
+            toute personne qui le détient, y compris le fournisseur de votre
+            agenda. La révocation du lien ne supprime pas les copies existantes.
           </p>
           {info.expires ? (
             <>

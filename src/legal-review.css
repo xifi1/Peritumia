@@ -1,0 +1,88 @@
+.legal-panel {
+  margin: 0.8rem 0;
+  border-block: 1px solid var(--line);
+  padding-block: 0.5rem;
+}
+.matter-space .legal-panel label {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.matter-space
+  .legal-panel
+  label
+  :is(input:not([type="checkbox"]), select, textarea) {
+  margin-top: 0;
+  font-size: 14px;
+  min-height: 42px;
+}
+@media (max-width: 760px) {
+  .matter-space
+    .legal-panel
+    label
+    :is(input:not([type="checkbox"]), select, textarea) {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .matter-space .legal-panel .ca-row > button {
+    min-height: 44px;
+  }
+}
+.legal-panel[open] > summary {
+  margin-bottom: 0.75rem;
+}
+.legal-panel .legal-form section > * + * {
+  margin-top: 0.8rem;
+}
+.legal-panel .legal-candidate {
+  display: block;
+  line-height: 1.5;
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.5rem;
+}
+.legal-report .ca-source q,
+.legal-report .legal-note {
+  white-space: pre-wrap;
+}
+.legal-report .legal-reasons {
+  color: var(--muted);
+  padding-left: 1.25rem;
+  font-size: 0.93em;
+}
+.legal-report .legal-instruction {
+  font-weight: 500;
+  margin-block: 0.65rem;
+}
+.legal-report .legal-preview {
+  padding: 1rem;
+  border-left: 2px solid var(--line-strong);
+  background: var(--soft);
+}
+.legal-report [role="alert"] {
+  margin: 0.5rem 0;
+}
+.legal-report .legal-caption {
+  font: 1.5rem/1.2 var(--serif);
+  margin: 0;
+}
+.case-analysis .legal-panel label.ca-choice,
+.case-analysis.legal-panel .legal-choice {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  min-height: 40px;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+.case-analysis .legal-panel .ca-choice input[type="checkbox"],
+.case-analysis.legal-panel .legal-choice input[type="checkbox"] {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  accent-color: var(--ink);
+}
+
+.legal-panel .legal-letter {
+  white-space: pre-wrap;
+}

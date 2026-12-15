@@ -212,14 +212,17 @@ function options(mid: string, ref?: z.infer<typeof article>): Plan[] {
         async (old) => {
           const client = await workspaceOpenlegi();
           if (!client) throw fail("Connexion indisponible.");
-          matter(mid, true);
-          if (connection.revision !== credentialRevision("openlegi"))
-            throw fail("Connexion modifiée.");
-          const result = await client.callTool("rechercher_code", {
-            search: ref.number,
-            code_name: ref.code,
-            page_size: 5,
-          });
+          const assertCurrent = () => {
+            matter(mid, true);
+            if (connection.revision !== credentialRevision("openlegi"))
+              throw fail("Connexion modifiée.");
+          };
+          assertCurrent();
+          const result = await client.callTool(
+            "rechercher_code",
+            { search: ref.number, code_name: ref.code, page_size: 5 },
+            assertCurrent,
+          );
           const digest = hash(result);
           return {
             digest,
@@ -508,11 +511,24 @@ export function startResearchTimer() {
  BEGIN
  UPDATE research_schedules SET state='paused',error='Dossier clos. Recréez la programmation en cas de réouverture.' WHERE mid=NEW.id;
  END;
+ CREATE TRIGGER IF NOT EXISTS research_private AFTER UPDATE OF data,owner_id ON records
+ WHEN NEW.kind='matters' AND json_extract(NEW.data,'$.visibility') IS NOT 'team'
+ BEGIN
+ UPDATE research_schedules SET state='paused',error='Dossier privé. Recréez la programmation.' WHERE mid=NEW.id AND actor IS NOT NEW.owner_id;
+ END;
  CREATE TRIGGER IF NOT EXISTS research_watch_edit AFTER UPDATE OF archived,criteria,title ON judilibre_watches
  WHEN NEW.archived!=OLD.archived OR NEW.criteria!=OLD.criteria OR NEW.title!=OLD.title
  BEGIN
  UPDATE research_schedules SET state='paused',error='Veille modifiée. Recréez la programmation.' WHERE mid=NEW.matter_id AND source='j:'||NEW.id;
  END;`);
+  for (const event of ["INSERT", "UPDATE"]) {
+    db.exec(`CREATE TRIGGER IF NOT EXISTS research_members_${event} AFTER ${event} ON matter_policies
+ WHEN json_type(NEW.policy,'$.members')='array'
+ BEGIN
+ UPDATE research_schedules SET state='paused',error='Accès au dossier retiré. Recréez la programmation.'
+ WHERE mid=NEW.matter_id AND actor NOT IN (SELECT value FROM json_each(NEW.policy,'$.members'));
+ END;`);
+  }
   if (!timer) {
     timer = setInterval(() => {
       void researchTick().catch(() =>

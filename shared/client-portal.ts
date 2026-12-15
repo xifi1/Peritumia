@@ -1,9 +1,18 @@
 import type { FeeEntry } from "./matter-fees";
-import type { FormProgress, Questionnaire, QuestionnaireRecord } from "./questionnaires";
+import type {
+  FormProgress,
+  Questionnaire,
+  QuestionnaireRecord,
+} from "./questionnaires";
 import type { RequestedPiece } from "./client-followup";
 import type { DepositPrivacyNotice } from "./client-deposits";
 import type { SignatureState } from "./signature";
 
+export type PortalInspection = {
+  sha256: string;
+  annotations: string[];
+  hidden: boolean;
+};
 export type PortalDocument = {
   id: string;
   title: string;
@@ -27,6 +36,7 @@ export type PortalEvent = {
   at: string;
   kind:
     | "publish"
+    | "annotations"
     | "open"
     | "download"
     | "confirm"
@@ -76,6 +86,7 @@ export type PublicPortal = PortalPublication & {
 };
 export const eventLabels: Record<PortalEvent["kind"], string> = {
   publish: "Ouverture de l’accès",
+  annotations: "Relecture externe avec annotations autorisée",
   open: "Consultation",
   download: "Téléchargement demandé",
   confirm: "Instruction confirmée",

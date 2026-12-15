@@ -1,4 +1,4 @@
-import { useEffect, useRef, useId, type ReactNode } from "react";
+import { useLayoutEffect, useRef, useId, type ReactNode } from "react";
 import { X, ArrowUpRight, SpinnerGap, FileText } from "@phosphor-icons/react";
 import ReactMarkdown from "react-markdown";
 import { markdownImageText } from "./markdown";
@@ -31,10 +31,29 @@ export function Modal({
   workspace?: boolean;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const backdrop = useRef(false);
+  const resumeFocus = useRef<HTMLElement | null>(null);
   const titleId = useId();
-  useEffect(() => {
-    ref.current?.showModal();
+  useLayoutEffect(() => {
+    const dialog = ref.current!;
+    dialog.showModal();
+    // An effect can restart on the same DOM tree after a child has taken focus.
+    if (resumeFocus.current && dialog.contains(resumeFocus.current))
+      resumeFocus.current.focus();
+    // Close before React detaches the node so the browser restores the opener.
+    return () => {
+      const focused = document.activeElement;
+      resumeFocus.current =
+        focused instanceof HTMLElement && dialog.contains(focused)
+          ? focused
+          : null;
+      dialog.close();
+    };
   }, []);
+  function outside(x: number, y: number) {
+    const box = ref.current!.getBoundingClientRect();
+    return x < box.left || x > box.right || y < box.top || y > box.bottom;
+  }
   return (
     <dialog
       ref={ref}
@@ -44,13 +63,28 @@ export function Modal({
         event.preventDefault();
         onClose();
       }}
+      onPointerDown={(e) => {
+        backdrop.current =
+          e.target === e.currentTarget && outside(e.clientX, e.clientY);
+      }}
       onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
+        if (
+          backdrop.current &&
+          e.target === e.currentTarget &&
+          outside(e.clientX, e.clientY)
+        )
+          onClose();
+        backdrop.current = false;
       }}
     >
       <header>
         <h2 id={titleId}>{title}</h2>
-        <button className="icon-button" aria-label="Fermer" onClick={onClose}>
+        <button
+          type="button"
+          className="icon-button"
+          aria-label="Fermer"
+          onClick={onClose}
+        >
           <X size={21} />
         </button>
       </header>
@@ -180,7 +214,7 @@ export function Empty({
   return (
     <div className="empty">
       <FileText size={32} weight="thin" />
-      <h3>{title}</h3>
+      <h2>{title}</h2>
       <p>{description}</p>
       {action}
     </div>

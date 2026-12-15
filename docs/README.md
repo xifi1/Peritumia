@@ -1,14 +1,16 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Nouveautés de la bêta 10](beta10.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Bêta 11 depuis les sources](beta11.md) · [Bêta 10.2 publiée](beta10.md)
 
 ## Pour commencer
 
-Cette documentation décrit la **bêta 10**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+Cette documentation couvre les **bêtas 10 et 11**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
-1. Pour essayer la bêta 10.2 sur données fictives, [lancez l’image publiée sur Docker Hub](../README.md#lancer). Suivez le [guide local](installation.md) ou celui du [serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
+1. Pour la [bêta 11 depuis les sources](beta11.md), commencez par le [diagnostic local](installation.md#installation-locale-de-la-bêta-11). Pour essayer la bêta 10.2 sur données fictives, [lancez l’image publiée sur Docker Hub](../README.md#lancer). Suivez le [guide local](installation.md) ou celui du [serveur de cabinet](serveur-cabinet.md). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
 3. [Explorez les rubriques d’un dossier](beta5.md) avec des pièces fictives, puis [vérifiez les dates et les montants](analyse-dossier.md) dans les passages d’origine.
+
+**Bêta 11** · [Revue globale des 75 fonctionnalités](legal/revue-globale.md) · [Corrections de la revue juridique](legal/suivi-beta11.md) · [Importer une arborescence et relire dans Word](import-et-commentaires.md) · [Contrôler des écritures et analyser un jugement](analyse-dossier.md) · [Fiches clients, facturation et absences](cabinet.md)
 
 **Bêta 10** · [Onze parcours, automatisations, messagerie et agenda](parcours-cabinet.md) · [Recherche contextuelle et sources officielles](recherche-contextuelle.md)
 

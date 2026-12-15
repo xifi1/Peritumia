@@ -5,6 +5,8 @@ export type DeliverySource = {
   kind: "piece" | "document";
   label: string;
   name: string;
+  exportLabel?: string;
+  exportName?: string;
   number?: number;
   opponentNumber?: number;
   size: number;
@@ -56,6 +58,33 @@ export function safeFilePart(value: string) {
     .replace(/\s+/g, " ")
     .trim()
     .replace(/^[. ]+|[. ]+$/g, "");
+}
+
+// A folder classification or a filesystem name never grants permission to share.
+export function communicationLabel(piece: {
+  communicationLabel?: string | null;
+  folderImport?: unknown;
+  label?: string;
+  number?: number;
+  name: string;
+}) {
+  if (
+    piece.communicationLabel === null ||
+    (piece.folderImport && !piece.communicationLabel)
+  )
+    return null;
+  const label =
+    piece.communicationLabel ?? (piece.label !== piece.name ? piece.label : "");
+  return safeFilePart(label || "") || "Pièce " + piece.number;
+}
+
+export function communicationName(label: string, original: string) {
+  const extension = original.match(/\.[a-z0-9]{1,8}$/i)?.[0] || "";
+  const stem =
+    extension && label.toLowerCase().endsWith(extension.toLowerCase())
+      ? label.slice(0, -extension.length)
+      : label;
+  return (safeFilePart(stem).slice(0, 170) || "Pièce") + extension;
 }
 
 export function teleName(number: number, label: string, original: string) {

@@ -108,9 +108,7 @@ function Preparation({
     [court, setCourt] = useState("");
   const [version, setVersion] = useState(""),
     [confirmed, setConfirmed] = useState(false);
-  const [selected, setSelected] = useState(
-    () => new Set(options.pieces.map((p) => p.id)),
-  );
+  const [selected, setSelected] = useState(() => new Set<string>());
   const [combined, setCombined] = useState(true),
     [busy, setBusy] = useState(false),
     [error, setError] = useState("");
@@ -326,7 +324,8 @@ function Preparation({
                       setSelected(next);
                     }}
                   />
-                  Pièce n° {p.number} · {p.label}
+                  Pièce n° {p.number} · {p.label} · Sortie sous « {p.exportName}{" "}
+                  »
                 </label>
                 {hearingPieceIssue(p) && (
                   <small>

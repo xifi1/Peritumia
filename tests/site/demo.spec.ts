@@ -91,7 +91,12 @@ test("Cabinet public · de l’écart à la pièce, puis au document et à ses s
   await expect(
     page.getByRole("heading", { name: "Solde · Montants différents" }),
   ).toBeVisible();
-  await page.getByRole("button", { name: "Livraison", exact: true }).click();
+  const delivery = page.getByRole("button", { name: "Livraison", exact: true });
+  await delivery.click();
+  await expect(page).toHaveURL(/#brumes\/analyse\/1$/);
+  await expect(delivery).toBeFocused();
+  await page.reload();
+  await expect(delivery).toHaveAttribute("aria-pressed", "true");
   const cite = page.getByRole("button", {
     name: /Pièce n° 3 · Bon du transporteur/,
   });
@@ -190,6 +195,12 @@ test("Cabinet public · navigation, recherche locale et modèles sans écriture 
   ).toBeVisible();
   await page.keyboard.press("Control+k");
   const query = page.getByLabel("Recherche locale");
+  await expect(query).toBeFocused();
+  await query.press("ArrowDown");
+  await expect(
+    page.getByRole("dialog").locator(".visit-result").first(),
+  ).toBeFocused();
+  await page.keyboard.press("ArrowUp");
   await expect(query).toBeFocused();
   await query.fill("introuvable-fictif-123");
   await expect(page.getByRole("status")).toContainText("Aucun résultat");

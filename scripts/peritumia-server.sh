@@ -2,6 +2,10 @@
 set -eu
 ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 export PERITUMIA_ENV_FILE="${PERITUMIA_ENV_FILE:-$ROOT/.env.server}"
+if [ "${1:-}" = install ]; then
+  printf '%s\n' "install est réservé au mode local. En cabinet, utilisez init puis check et up." >&2
+  exit 1
+fi
 if [ "${1:-help}" = init ]; then
   shift
   exec "$ROOT/scripts/peritumia.sh" init-server "$@"

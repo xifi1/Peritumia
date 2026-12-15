@@ -1,3 +1,4 @@
+import { trialReceipts, verifyReceipt } from "./trial-receipts";
 import { openMatterSection } from "./matter-navigation";
 import mammoth from "mammoth";
 import { test, expect } from "./fixtures";
@@ -7,6 +8,7 @@ import { randomUUID } from "node:crypto";
 test("Le cabinet prépare le relevé client avec un supplément accepté et une provision", async ({
   page,
 }) => {
+  await trialReceipts(page.context().request);
   const headers = { "x-peritumia-client": "local" };
   await page.context().request.post("/api/matters", {
     headers,
@@ -35,6 +37,7 @@ test("Le cabinet prépare le relevé client avec un supplément accepté et une 
   await dialog.getByLabel("Nature de la ligne").selectOption("advance");
   await dialog.getByLabel("Libellé pour le client").fill("Provision initiale");
   await dialog.getByLabel("Montant TTC en euros").fill("150,50");
+  await verifyReceipt(dialog);
   await dialog.getByRole("button", { name: "Enregistrer" }).click();
   await panel
     .getByRole("button", { name: "Ajouter une ligne au relevé" })
@@ -58,6 +61,8 @@ test("Le cabinet prépare le relevé client avec un supplément accepté et une 
   await panel.getByRole("button", { name: "Exporter le relevé Word" }).click();
   const path = await (await download).path();
   const text = (await mammoth.extractRawText({ path: path! })).value;
+  expect(text).toContain("Relevé d’activité");
+  expect(text).not.toContain("AC-01");
   expect(text).toContain("Travail supplémentaire accepté");
   expect(text).toContain("Avenant A signé le 5 mai");
   expect(text).toContain("Convention 2026-09");

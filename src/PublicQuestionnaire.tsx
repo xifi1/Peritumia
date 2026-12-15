@@ -47,6 +47,10 @@ export function PublicQuestionnaire({
   const [ready, setReady] = useState(false);
   const [saved, setSaved] = useState("");
   const [sent, setSent] = useState(progress.submittedAt);
+  const confirmation = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    if (sent && !progress.submittedAt) confirmation.current?.focus();
+  }, [sent, progress.submittedAt]);
   const [error, setError] = useState("");
   const [posting, setPosting] = useState(false);
   const [confirmed, setConfirmed] = useState(false);
@@ -190,11 +194,14 @@ export function PublicQuestionnaire({
     }
   }
   const { fields, pieces } = questions(template, values);
+  const answered = fields.filter((f) => values[f.id]?.trim()).length;
   return (
     <section className="portal-section" aria-label="Questionnaire">
       <h2>{questionnaireTitles[template.kind]}</h2>
       {sent ? (
-        <p role="status">Réponses transmises au cabinet le {when(sent)}.</p>
+        <p role="status" tabIndex={-1} ref={confirmation}>
+          Réponses transmises au cabinet le {when(sent)}.
+        </p>
       ) : (
         <form className="portal-fields" onSubmit={submit}>
           <p>
@@ -202,6 +209,12 @@ export function PublicQuestionnaire({
             la saisie avec le même accès. Répondez à chaque question et indiquez
             si une information vous manque.
           </p>
+          <div className="portal-progress">
+            <label>
+              {answered} réponse{answered > 1 ? "s" : ""} sur {fields.length}
+              <progress max={fields.length} value={answered} />
+            </label>
+          </div>
           <fieldset
             className="portal-fields"
             disabled={!ready || posting || busy}
@@ -262,7 +275,7 @@ export function PublicQuestionnaire({
               J’ai relu mes réponses et je souhaite les transmettre au cabinet.
             </label>
             <button className="primary" disabled={!confirmed}>
-              Transmettre mes réponses
+              {posting ? "Envoi en cours…" : "Transmettre mes réponses"}
             </button>
           </fieldset>
           {saved && <small role="status">{saved}</small>}

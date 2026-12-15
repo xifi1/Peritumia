@@ -13,7 +13,8 @@ import {
   type DepositPortal,
   type DepositStatus,
 } from "../shared/client-deposits";
-import type { Piece } from "../src/types";
+import "./auth"; // Initialize memberships before installing revocation triggers.
+import type { Matter, Piece } from "../src/types";
 import { currentAccess, requireAdmin } from "./access";
 import { documentRequestSignal, uploadAdmission } from "./document-upload";
 import { documentError } from "./document-zip";
@@ -77,6 +78,37 @@ if (
     );
     COMMIT;`);
 }
+// A stand-alone deposit reveals the requested labels and accepts files. It
+// follows the same lifetime as a portal, even if the rights are restored later.
+db.exec(`
+  UPDATE client_deposit_links AS l SET revoked=1 WHERE revoked=0 AND
+    NOT EXISTS (SELECT 1 FROM records r JOIN memberships m ON m.workspace_id=r.workspace_id
+      WHERE r.id=l.matter_id AND m.user_id=l.issued_by AND m.role IN ('editor','admin')
+      AND (r.owner_id=m.user_id OR json_extract(r.data,'$.visibility')='team')
+      AND json_extract(r.data,'$.closedAt') IS NULL);
+  DROP TRIGGER IF EXISTS close_portal_after_closure;
+  CREATE TRIGGER IF NOT EXISTS close_deposits_after_closure AFTER UPDATE OF data,owner_id,workspace_id ON records
+  WHEN NEW.kind='matters' AND (
+    json_extract(NEW.data,'$.closedAt') IS NOT NULL OR OLD.workspace_id IS NOT NEW.workspace_id
+    OR OLD.owner_id IS NOT NEW.owner_id OR (json_extract(OLD.data,'$.visibility')='team'
+      AND json_extract(NEW.data,'$.visibility') IS NOT 'team')) BEGIN
+    UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND matter_id=NEW.id;
+  END;
+`);
+for (const operation of ["INSERT", "UPDATE", "DELETE"]) {
+  db.exec(`DROP TRIGGER IF EXISTS close_portal_after_policy_${operation};
+    CREATE TRIGGER IF NOT EXISTS close_deposits_after_policy_${operation} AFTER ${operation} ON matter_policies BEGIN
+    UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND matter_id=${operation === "DELETE" ? "OLD" : "NEW"}.matter_id;
+  END;`);
+}
+for (const operation of ["DELETE", "UPDATE"]) {
+  db.exec(`DROP TRIGGER IF EXISTS close_portal_after_membership_${operation};
+    CREATE TRIGGER IF NOT EXISTS close_deposits_after_membership_${operation} AFTER ${operation} ON memberships
+    ${operation === "UPDATE" ? "WHEN NEW.role NOT IN ('editor','admin')" : ""} BEGIN
+    UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND issued_by=OLD.user_id
+      AND matter_id IN (SELECT id FROM records WHERE kind='matters' AND workspace_id=OLD.workspace_id);
+  END;`);
+}
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
 const conflict = () =>
@@ -87,7 +119,9 @@ const digest = (data: string | Buffer) =>
   createHash("sha256").update(data).digest("hex");
 function matter(id: string, write = false) {
   currentAccess(write);
-  if (!get("matters", id)) throw fail("Dossier introuvable.", 404);
+  const value = get<Matter>("matters", id);
+  if (!value) throw fail("Dossier introuvable.", 404);
+  return value;
 }
 function transaction<T>(fn: () => T) {
   db.exec("BEGIN IMMEDIATE");
@@ -107,6 +141,9 @@ const noticeUpdateSchema = z.object({
       controllerName: z.string().trim().min(1).max(120),
       contact: z.string().trim().min(1).max(300),
       retention: z.string().trim().min(1).max(1500),
+      processing: z.string().trim().max(2500).optional(),
+      recipients: z.string().trim().max(2000).optional(),
+      rights: z.string().trim().max(2000).optional(),
       policyUrl: z
         .string()
         .trim()
@@ -121,7 +158,9 @@ function requireNoticeWorkspace(workspaceId: string, write = false) {
   if (
     access.workspaceId !== workspaceId ||
     !db
-      .prepare("SELECT 1 FROM workspaces WHERE id=? AND kind='team'")
+      .prepare(
+        "SELECT 1 FROM workspaces WHERE id=? AND kind IN ('team','individual')",
+      )
       .get(workspaceId)
   )
     throw fail("Cabinet introuvable dans cet espace.", 404);
@@ -184,7 +223,12 @@ export function createDepositLink(matterId: string, input: unknown) {
     );
   if (!selection.requests.length)
     throw fail("Choisissez au moins un justificatif.");
-  return transaction(() => issueDepositLink(matterId, selection, ""));
+  return transaction(() => {
+    requireMatterExport(matterId);
+    const link = issueDepositLink(matterId, selection, "");
+    tokenLink(link.token);
+    return link;
+  });
 }
 // Called within the publication transaction so a portal and its optional
 // collection always share the very same expiry and revocation boundary.
@@ -193,7 +237,11 @@ export function issueDepositLink(
   { days, requests }: z.infer<typeof depositSelection>,
   recipient: string,
 ) {
-  matter(matterId, true);
+  if (matter(matterId, true).closedAt)
+    throw fail(
+      "Ce dossier est clôturé. Aucun nouveau lien de dépôt ne peut être émis.",
+      409,
+    );
   const read = db.prepare(
     "SELECT provider,label FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=? AND received=0",
   );
@@ -228,7 +276,7 @@ export function tokenLink(token: string) {
   if (!/^[\w-]{43}$/.test(token)) throw unavailable();
   const row = db
     .prepare(
-      `SELECT l.id,l.expires_at,l.matter_id,m.workspace_id FROM client_deposit_links l
+      `SELECT l.id,l.expires_at,l.matter_id,l.issued_by,m.workspace_id FROM client_deposit_links l
        JOIN records m ON m.id=l.matter_id AND m.kind='matters'
        WHERE l.token_hash=? AND l.revoked=0 AND l.expires_at>?`,
     )
@@ -239,27 +287,26 @@ export function tokenLink(token: string) {
       "SELECT workspace_id,actor,policy_revision FROM client_portals WHERE link_id=?",
     )
     .get(row.id);
-  if (!portal && policyFor(String(row.matter_id)).confidential)
-    throw unavailable();
-  if (portal) {
-    const policy = policyFor(String(row.matter_id));
-    const valid = db
-      .prepare(
-        `SELECT 1 FROM records r JOIN memberships m ON m.workspace_id=r.workspace_id
+  const policy = policyFor(String(row.matter_id));
+  const valid = db
+    .prepare(
+      `SELECT 1 FROM records r JOIN memberships m ON m.workspace_id=r.workspace_id
       WHERE r.id=? AND m.user_id=? AND m.role IN ('editor','admin')
       AND (r.owner_id=m.user_id OR json_extract(r.data,'$.visibility')='team')
       AND json_extract(r.data,'$.closedAt') IS NULL`,
-      )
-      .get(row.matter_id, portal.actor);
-    if (
-      !valid ||
-      portal.workspace_id !== row.workspace_id ||
-      policy.revision !== portal.policy_revision ||
-      (policy.members && !policy.members.includes(String(portal.actor))) ||
-      (policy.exporter && policy.exporter !== portal.actor)
     )
-      throw unavailable();
-  }
+    .get(row.matter_id, row.issued_by);
+  if (
+    !valid ||
+    (portal
+      ? portal.actor !== row.issued_by ||
+        portal.workspace_id !== row.workspace_id ||
+        policy.revision !== portal.policy_revision
+      : policy.confidential) ||
+    (policy.members && !policy.members.includes(String(row.issued_by))) ||
+    (policy.exporter && policy.exporter !== row.issued_by)
+  )
+    throw unavailable();
   return {
     matterId: String(row.matter_id),
     id: String(row.id),
@@ -324,7 +371,7 @@ export function cabinetDeposits(matterId: string): CabinetDeposit[] {
 export function pendingDeposits(visibleMatterIds: string[]) {
   return db
     .prepare(
-      `SELECT i.id, i.matter_id AS matterId, i.label, i.name, i.receipt, i.received_at AS receivedAt
+      `SELECT i.id, i.matter_id AS matterId, i.request_id AS requestId, i.label, i.name, i.receipt, i.received_at AS receivedAt
      FROM client_deposit_items i
      JOIN client_piece_requests r ON r.matter_id=i.matter_id AND r.id=i.request_id
      WHERE i.state='pending' AND r.received=0 AND r.revision=i.request_revision
@@ -334,6 +381,7 @@ export function pendingDeposits(visibleMatterIds: string[]) {
     .all(JSON.stringify(visibleMatterIds)) as {
     id: string;
     matterId: string;
+    requestId: string;
     label: string;
     name: string;
     receipt: string;

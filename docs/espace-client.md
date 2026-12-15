@@ -6,7 +6,7 @@ Un espace correspond à une publication pour un destinataire. Le destinataire ac
 
 1. Dans **Mes dossiers**, ouvrez le dossier puis **Suivi client → Espace client → Créer un accès client**. Un rédacteur habilité à exporter le dossier ouvert peut publier. Un lecteur peut consulter l’historique.
 2. Renseignez le destinataire et la durée, de 1 à 30 jours. L’intitulé du destinataire aide le cabinet à identifier l’accès. Il ne déclenche aucun envoi.
-3. Choisissez les éléments à communiquer. Indiquez les prochaines étapes et, si nécessaire, le texte exact d’une instruction à confirmer. Sélectionnez les versions Word, en distinguant projets et documents définitifs. Vérifiez les commentaires, métadonnées et révisions du DOCX avant tout partage. La mention « Définitif » ne constitue pas un visa.
+3. Choisissez les éléments à communiquer. Indiquez les prochaines étapes et, si nécessaire, le texte exact d’une instruction à confirmer. Sélectionnez les versions Word, en distinguant projets et documents définitifs. Vérifiez les commentaires, métadonnées et révisions du DOCX avant tout partage. [Contrôlez le fichier remis](import-et-commentaires.md#contrôler-le-fichier-remis). Une version définitive annotée est bloquée. Pour une relecture externe d’un projet annoté, inspectez le fichier et autorisez explicitement ces annotations pour le destinataire choisi. La mention « Définitif » ne constitue pas un visa.
 4. Si vous demandez des justificatifs, contrôlez le destinataire de chaque demande sélectionnée. Le client peut déposer ses fichiers sur cette même page. Examinez-les dans **Dépôts clients** avant acceptation.
 5. Pour communiquer les honoraires, ouvrez le relevé pour contrôler les lignes et cochez la case de partage. Le relevé communiqué contient les dates, libellés, montants et catégories de la révision choisie. Les notes sur les accords restent au cabinet.
 6. Confirmez votre contrôle et publiez. **Transmettez le lien et le code de douze caractères par deux canaux distincts.** Le cabinet ne pourra pas réafficher ces éléments après fermeture. Pour changer le contenu ou remplacer un accès perdu, révoquez l’accès puis créez-en un nouveau.
@@ -30,6 +30,8 @@ Utilisez **Fermer l’espace** après consultation. La page se verrouille après
 5. Les deux parties conservent **le PDF et la preuve JSON**. Le PDF signé garde les mêmes octets. La signature est détachée et ne s’affiche pas dans un lecteur PDF. Dans le cabinet, choisissez **Actualiser les échanges**, puis **Vérifier un PDF et sa preuve de signature**. Le contrôle se fait dans le navigateur, sans téléverser les fichiers. Lorsque la référence est connue, le contrôle compare aussi l’empreinte du JSON à la trace conservée dans ce dossier.
 6. Cliquez sur **Ajouter aux contrats signés** pour rattacher le PDF au suivi avec le membre actuel comme responsable. Ajustez ensuite le responsable, les obligations et les échéances dans [Contrats signés](suivi-contrats.md). La preuve de signature reste accessible dans l’historique de l’espace client. Elle est distincte du justificatif de notification d’une décision de reconduction.
 
+Pour une nouvelle demande, le serveur compare aussi le texte du PDF avec celui du Word publié, y compris si ce Word a été généré à partir du texte de l’éditeur. Pour un ancien partage sans fichier Word conservé, republiez la version avant de demander une signature. Un écart entre la date de réception du JSON et l’archive bloque la récupération de la preuve. Cette vérification de cohérence ne certifie pas l’heure.
+
 Après signature, la version Word reste attachée au dossier. Vous pouvez enregistrer de nouvelles versions, mais le document ne peut plus être supprimé ou déplacé. Même après révocation du lien ou clôture du dossier, les rédacteurs habilités à exporter retrouvent **Télécharger le PDF** et **Preuve de signature** dans l’historique. Les règles d’accès et de visa en vigueur continuent de s’appliquer. La suppression du dossier efface aussi cette archive.
 
 ### Portée de la preuve
@@ -37,6 +39,14 @@ Après signature, la version Word reste attachée au dossier. Vous pouvez enregi
 Le navigateur génère une clé de signature éphémère avec Web Crypto sur une connexion HTTPS ou locale. Il signe le champ `payload` encodé en UTF-8 avec ECDSA P-256 et SHA-256. La signature au format P1363 et la clé publique SPKI sont encodées en base64. Le texte signé inclut le nom déclaré, le consentement, la référence unique de la demande, la version, l’empreinte de sa source enregistrée et l’empreinte SHA-256 du PDF. La clé privée reste dans le navigateur. Les deux parties peuvent contrôler les empreintes des fichiers sans les transmettre à un fournisseur.
 
 L’accès repose sur la possession du lien et du code. L’identité civile et les pouvoirs du signataire ne sont pas vérifiés. L’heure de réception est celle du serveur, hors du texte signé. Ce circuit ne délivre aucun certificat qualifié, aucun horodatage de confiance ni signature intégrée de type PAdES. Un couple PDF et preuve inconnu du dossier peut être cohérent avec une clé fournie par un tiers. Comparez la référence et les empreintes avec l’historique conservé par le cabinet. Vérifiez que le procédé convient à l’acte envisagé.
+
+## Déposer des justificatifs sans espace client
+
+Le lien joint à une relance ne demande aucun code. Toute personne qui le détient peut lire les intitulés sélectionnés et déposer un fichier. Vérifiez le destinataire, regroupez uniquement ses demandes et choisissez une durée adaptée. Pour un dossier confidentiel, utilisez l’espace avec code séparé.
+
+Seul un rédacteur habilité à exporter peut créer le lien dans un dossier ouvert. La modification des règles d’accès du dossier, la perte du droit d’écriture du créateur et la clôture révoquent aussi les liens simples. Une réouverture ne les réactive pas. Recréez les anciens liens dont l’émetteur ne peut être identifié.
+
+Le bilan de clôture distingue les justificatifs déjà déposés qui restent à vérifier. Si un fichier arrive entre le bilan et la confirmation, actualisez le bilan puis affectez le suivi. Contrôlez les fichiers reçus avant de modifier ou de supprimer la demande associée. La modification de la demande ferme les emplacements précédents et efface les fichiers en attente liés à l’ancienne demande.
 
 ## Contrôle et conservation
 

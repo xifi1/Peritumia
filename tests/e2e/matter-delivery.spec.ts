@@ -75,7 +75,7 @@ test("Rattacher un original, remettre en main propre et préparer les copies Té
     await readFile((await (await ready).path())!),
   );
   expect(
-    await handover.file("Fichiers/001 Délibération.docx")!.async("nodebuffer"),
+    await handover.file("Fichiers/001 Pièce 1.docx")!.async("nodebuffer"),
   ).toEqual(doc);
   expect(
     (

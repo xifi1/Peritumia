@@ -17,7 +17,7 @@ import {
 } from "@phosphor-icons/react";
 import { journeyHref } from "./demo/journeys";
 import "./landing.css";
-import SiteHeader from "./SiteHeader";
+import SiteHeader, { SiteShortcuts } from "./SiteHeader";
 import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
@@ -385,12 +385,10 @@ export default function Landing() {
   useInitialAnchor();
   return (
     <div className="lp">
-      <a className="lp-skip" href="#contenu">
-        Aller au contenu
-      </a>
+      <SiteShortcuts />
       <SiteHeader />
 
-      <main id="contenu">
+      <main id="contenu" tabIndex={-1}>
         <section className="lp-hero" aria-labelledby="hero-title">
           <div className="lp-hero-text">
             <p className="lp-eyebrow">Droit français · Projet open source</p>
@@ -560,7 +558,8 @@ export default function Landing() {
               <p>
                 Avant l’installation,{" "}
                 <a href="/demo#parcours">explorez les simulations</a> de
-                questionnaire client, de négociation ou de suivi d’un règlement.
+                questionnaire client, de négociation ou de suivi d’un règlement fictif.
+                Dans les sources de la bêta 11, la saisie des versements est réservée au cabinet d’essai.
                 Avant la mise à jour, vérifiez votre sauvegarde. Le dépôt public
                 contient les sources de Peritumia. Le code original est sous
                 licence AGPL-3.0-only.

@@ -172,6 +172,11 @@ export function useDeadlineAssignment(matterId: string, original?: Deadline) {
             ))}
           </select>
         </label>
+        <p className="field-help">
+          Le rappel compte les jours calendaires. Vérifiez séparément le point
+          de départ, la notification, le terme et les éventuelles prorogations
+          selon la procédure applicable.
+        </p>
       </>
     ),
   };

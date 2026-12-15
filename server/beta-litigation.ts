@@ -15,8 +15,9 @@ import { matterNotes } from "./matter-notes";
 import { litigationState } from "./litigation";
 import { deliverySources, sourceBytes } from "./matter-delivery";
 import { redactionPage, stampExhibit } from "./documents";
+import { communicationLabel } from "../shared/matter-delivery";
 import { pieceRegister } from "./piece-register";
-import { workspaceOpenlegi } from "./credentials";
+import { credentialRevision, workspaceOpenlegi } from "./credentials";
 import { codes } from "../shared/citation-audit";
 
 export const betaLitigationApi = Router();
@@ -78,16 +79,19 @@ export function citationLookup(input: unknown) {
 betaLitigationApi.post("/:id/citation-lookup", async (req, res) => {
   const mid = z.uuid().parse(req.params.id);
   const { tool, args } = citationLookup(req.body);
+  const revision = credentialRevision("openlegi");
   function checkAccess() {
     currentAccess();
     if (!get("matters", mid)) fail("Dossier introuvable.", 404);
+    if (credentialRevision("openlegi") !== revision)
+      fail("La connexion Openlegi a changé. Relancez la recherche.");
   }
   checkAccess();
   const openlegi = await workspaceOpenlegi();
   if (!openlegi)
     fail("La connexion Openlegi de cet espace n’est pas configurée.", 400);
   checkAccess();
-  const text = await openlegi.callTool(tool, args);
+  const text = await openlegi.callTool(tool, args, checkAccess);
   checkAccess();
   const urls = [
     ...new Set(
@@ -131,12 +135,16 @@ function cite(
 ) {
   const piece = id ? get<Piece>("pieces", id) : undefined;
   const valid = piece?.matterId === mid;
+  if (valid && !communicationLabel(piece))
+    fail(
+      "Le document cite une pièce interne au cabinet. Vérifiez la communication de la pièce avant de poursuivre.",
+    );
   const label = valid
     ? [
         piece.opponentNumber
           ? "Pièce adverse n° " + piece.opponentNumber
           : "Pièce n° " + piece.number,
-        piece.label || piece.name,
+        communicationLabel(piece),
       ].join(" · ")
     : "Pièce indisponible";
   if (!passage) return [line(label)];

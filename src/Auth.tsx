@@ -1,4 +1,10 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import App from "./App";
 import { InputDraftProvider } from "./inputDrafts";
 import {
@@ -46,6 +52,13 @@ export default function Auth() {
   }
   const [loading, setLoading] = useState(true);
   const [register, setRegister] = useState(false);
+  const firstField = useRef<HTMLInputElement>(null);
+  const switchingForm = useRef(false);
+  useLayoutEffect(() => {
+    if (!switchingForm.current) return;
+    switchingForm.current = false;
+    firstField.current?.focus();
+  }, [register]);
   const [firstAccount, setFirstAccount] = useState(false);
   const [legacyClaimRequired, setLegacyClaimRequired] = useState(false);
   const [kind, setKind] = useState("individual");
@@ -385,6 +398,7 @@ export default function Auth() {
                 Nom complet
                 <input
                   name="name"
+                  ref={firstField}
                   required
                   autoComplete="name"
                   maxLength={100}
@@ -395,6 +409,7 @@ export default function Auth() {
               Adresse e-mail
               <input
                 name="email"
+                ref={register ? undefined : firstField}
                 type="email"
                 required
                 autoComplete="username"
@@ -405,6 +420,7 @@ export default function Auth() {
             <label>
               Mot de passe
               <input
+                key={register ? "new-password" : "current-password"}
                 name="password"
                 type="password"
                 required
@@ -491,7 +507,9 @@ export default function Auth() {
             {(!serverMode || firstAccount || token || register) && (
               <button
                 className="text-button"
+                disabled={busy}
                 onClick={() => {
+                  switchingForm.current = true;
                   setRegister(!register);
                   setError("");
                 }}

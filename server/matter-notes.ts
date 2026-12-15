@@ -110,7 +110,8 @@ export function matterNotes(id: string): MatterNote[] {
 }
 export function saveMatterNote(matterId: string, body: unknown): MatterNote {
   const { id, expected, content } = input.parse(body);
-  db.exec("BEGIN IMMEDIATE");
+  const nested = db.isTransaction;
+  if (!nested) db.exec("BEGIN IMMEDIATE");
   try {
     requireMatter(matterId, true);
     const row = db
@@ -126,7 +127,7 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
       row?.content === encoded &&
       (expected === revision || expected + 1 === revision)
     ) {
-      db.exec("COMMIT");
+      if (!nested) db.exec("COMMIT");
       return { ...content, id, revision };
     }
     if (
@@ -164,10 +165,10 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
     db.prepare(
       `INSERT INTO matter_notes VALUES(?,?,?,?) ON CONFLICT(matter_id,id) DO UPDATE SET revision=excluded.revision, content=excluded.content`,
     ).run(matterId, id, revision + 1, encoded);
-    db.exec("COMMIT");
+    if (!nested) db.exec("COMMIT");
     return { ...content, id, revision: revision + 1 };
   } catch (e) {
-    db.exec("ROLLBACK");
+    if (!nested) db.exec("ROLLBACK");
     throw e;
   }
 }

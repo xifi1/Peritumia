@@ -113,9 +113,29 @@ test("Les contrôles identifient les variantes, excluent les espaces tiers et so
         ),
       { status: 404 },
     );
+    const approval = {
+      id: randomUUID(),
+      expected: 1,
+      outcome: "cleared",
+      note: "Parties examinées.",
+    };
+    assert.throws(
+      () =>
+        as("anne", () =>
+          intake.recordDecision(id, {
+            ...approval,
+            source: initial.matches[0].key,
+          }),
+        ),
+      /ensemble/,
+    );
+    as("anne", () => intake.recordDecision(id, approval));
     as("jacques", () =>
       intake.replyToReferral(requests[0].id, { outcome: "discuss" }),
     );
+    const challenged = as("anne", () => intake.recordDecision(id, approval));
+    assert.equal(challenged.decisions.length, 0);
+    assert.equal(challenged.history?.[0].id, approval.id);
     assert.equal(
       as("anne", () => intake.intakeDetails(id)).replies[0].colleague,
       "jacques",
@@ -142,6 +162,12 @@ test("Les contrôles identifient les variantes, excluent les espaces tiers et so
         ),
       { status: 404 },
     );
+    const restricted: Matter = { ...legacy, visibility: "private" };
+    as("jacques", () => store.put("matters", restricted));
+    const hidden = as("anne", () => intake.intakeDetails(id));
+    assert.ok(!JSON.stringify(hidden).includes(legacy.title));
+    assert.equal(hidden.decisions[0].source, "Rapprochement indisponible");
+    as("jacques", () => store.put("matters", legacy));
     const opened = matter("Entreprise Rotin", "private");
     assert.throws(
       () =>
@@ -212,6 +238,13 @@ test("Les contrôles identifient les variantes, excluent les espaces tiers et so
         intake.saveParties(legacyReview.id, { expected: 1, parties: query }),
       ),
     );
+    as("anne", () =>
+      intake.saveParties(id, {
+        expected: 1,
+        parties: [initialParty("Entreprise Rotin")],
+      }),
+    );
+    assert.equal(as("anne", () => intake.intakeDetails(id)).replies.length, 0);
     as("anne", () => store.deleteMatter(opened.id));
     assert.throws(() => as("anne", () => intake.intakeDetails(id)), {
       status: 404,

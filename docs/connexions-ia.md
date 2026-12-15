@@ -58,3 +58,7 @@ L’URL racine est acceptée : Peritumia ajoute `/v1` pour Ollama et `/api` pour
 Les questions, extraits de documents et résultats Openlegi sont transmis à l’adresse configurée. Open WebUI peut lui-même appeler des fournisseurs distants et conserver ses propres journaux. Le mode temporaire de Peritumia ne désactive pas la conservation des services en aval. Vérifiez leur configuration avant d’envoyer des dossiers confidentiels.
 
 Le bouton de test liste les modèles, sans génération payante. Les tests automatisés de cette intégration utilisent des serveurs fictifs ; ils ne remplacent pas la validation du modèle et du serveur réellement installés. Ollama et Open WebUI sont des services installés séparément, non inclus dans l’image Peritumia.
+
+## Contrôler la destination effective
+
+L’adresse de boucle locale et le nom visible du modèle ne démontrent pas un traitement local. La bêta refuse les identifiants Ollama explicitement cloud quand le dossier impose un traitement local. Vérifiez les alias, les éventuels relais et l’absence de transmission sur le réseau. Pour désactiver les fonctions cloud, configurez `OLLAMA_NO_CLOUD=1` sur le serveur Ollama et redémarrez-le, selon [la documentation d’Ollama](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features). Contrôlez séparément la destination réelle des modèles Open WebUI.

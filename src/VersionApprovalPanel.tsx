@@ -58,7 +58,10 @@ export function AssignedApprovals({
           <strong>
             {request.title} · Version {request.versionNumber}
           </strong>
-          <span>Demandé par {request.requesterName}</span>
+          <span>
+            Demandé par {request.requesterName}
+            {request.delegatedFor && " · Pour " + request.delegatedFor}
+          </span>
         </button>
       ))}
     </section>
@@ -104,7 +107,8 @@ export default function VersionApprovalPanel({
       active.state === "approved" &&
       active.requesterId === userId);
   const mayRespond =
-    active?.state === "pending" && active.reviewerId === userId;
+    active?.state === "pending" &&
+    (active.reviewerId === userId || active.delegated);
   const draft = useInputDraft(
     history.shared && !readOnly && (mayRequest || mayRespond)
       ? `approval:${version.id}:${active?.id ?? "new"}`
@@ -162,9 +166,19 @@ export default function VersionApprovalPanel({
               : approvalLabels[r.state]}
           </strong>
           <p>
-            {r.requesterName} a soumis cette version à {r.reviewerName} le{" "}
+            {r.requesterName} a soumis cette version à{" "}
+            {r.originalReviewerName || r.reviewerName} le{" "}
             {new Date(r.requestedAt).toLocaleDateString("fr-FR")}.
           </p>
+          {r.delegated && (
+            <p>
+              Vous remplacez {r.reviewerName}. Votre décision sera enregistrée
+              en votre nom.
+            </p>
+          )}
+          {r.originalReviewerName && (
+            <p>Décision prise par {r.reviewerName} par délégation.</p>
+          )}
           {r.decidedAt && (
             <small>{new Date(r.decidedAt).toLocaleString("fr-FR")}</small>
           )}

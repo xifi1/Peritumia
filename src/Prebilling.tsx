@@ -22,6 +22,7 @@ import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Modal } from "./components";
 import { downloadBlob } from "./download";
 import "./prebilling.css";
+import { blankReceipt, ReceiptFields, ReceiptDetail } from "./ReceiptFields";
 
 type Props = {
   matterId: string;
@@ -80,6 +81,7 @@ export default function Prebilling({
     if (!data || !key.startsWith("prebill:") || readOnly || operation) return;
     const [, kind, id] = key.split(":");
     const batch = data.batches.find((b) => b.id === id);
+    if (kind === "payment" && !data.trialReceipts) return;
     if (kind === "validate" || (Object.hasOwn(actions, kind) && batch))
       setOperation({ kind: kind as Action, batch });
   });
@@ -151,10 +153,7 @@ export default function Prebilling({
         )}
       </div>
       {!data.batches.length && (
-        <p>
-          Choisissez les diligences et les frais à facturer, puis déduisez les
-          provisions reçues.
-        </p>
+        <p>Choisissez les diligences et les frais à facturer.</p>
       )}
       {notice && <p role="status">{notice}</p>}
       {data.batches.map((batch) => (
@@ -208,6 +207,24 @@ export default function Prebilling({
               <p key={p.reference}>
                 Règlement du {feeDate(p.date)} · {p.reference} ·{" "}
                 {formatFee(p.cents)}
+                {p.allocationId && " · Versement ventilé"}
+                <ReceiptDetail receipt={p.receipt} />
+                {p.reversal ? (
+                  <strong>
+                    {" "}
+                    · Annulé le{" "}
+                    {new Date(p.reversal.at).toLocaleString("fr-FR")} ·{" "}
+                    {p.reversal.reason} · Réf. {p.reversal.accounting}
+                  </strong>
+                ) : (
+                  data.trialReceipts && (
+                    <small>
+                      {" "}
+                      · Correction par un administrateur dans Clients et cabinet
+                      → Facturation.
+                    </small>
+                  )
+                )}
               </p>
             ))}
             {batch.reminders.map((r) => (
@@ -228,7 +245,7 @@ export default function Prebilling({
                   {actions.invoice}
                 </button>
               )}
-              {batch.invoice && balance(batch) > 0 && (
+              {data.trialReceipts && batch.invoice && balance(batch) > 0 && (
                 <button
                   className="text-button"
                   onClick={() => setOperation({ kind: "payment", batch })}
@@ -302,7 +319,8 @@ function BillingForm({
     through: dayInParis(),
     decisions: {} as Record<string, Treatment>,
     reasons: {} as Record<string, string>,
-    useAdvances: true,
+    useAdvances: !!data.trialReceipts,
+    receipt: blankReceipt(batch?.client ?? ""),
     note: "",
     date: dayInParis(),
     amount: "",
@@ -332,7 +350,7 @@ function BillingForm({
     statement.entries,
     data,
     form.decisions,
-    form.useAdvances,
+    !!data.trialReceipts && form.useAdvances,
     form.reasons,
     form.through,
   );
@@ -377,13 +395,20 @@ function BillingForm({
               decisions: selected,
               reasons,
               through,
-              useAdvances,
+              useAdvances: !!data.trialReceipts && useAdvances,
               note,
             }
           : kind === "invoice"
             ? { kind, id, due, reference }
             : kind === "payment"
-              ? { kind, id, date, reference, cents: feeInCents(amount) }
+              ? {
+                  kind,
+                  id,
+                  date,
+                  reference,
+                  cents: feeInCents(amount),
+                  receipt: form.receipt,
+                }
               : { kind, id, message };
       const next = await api<Billing>(path, {
         expected,
@@ -516,15 +541,17 @@ function BillingForm({
                   />
                 </label>
               )}
-              <label className="prebill-check">
-                <input
-                  type="checkbox"
-                  checked={form.useAdvances}
-                  onChange={(e) => patch({ useAdvances: e.target.checked })}
-                />
-                Déduire les provisions disponibles, de la plus ancienne à la
-                plus récente, dans la limite du montant dû.
-              </label>
+              {data.trialReceipts && (
+                <label className="prebill-check">
+                  <input
+                    type="checkbox"
+                    checked={form.useAdvances}
+                    onChange={(e) => patch({ useAdvances: e.target.checked })}
+                  />
+                  Déduire les provisions disponibles, de la plus ancienne à la
+                  plus récente, dans la limite du montant dû.
+                </label>
+              )}
               {plan.lines
                 .filter((l) => l.treatment === "advance")
                 .map((l) => (
@@ -572,6 +599,11 @@ function BillingForm({
           )}
           {kind === "payment" && (
             <>
+              <ReceiptFields
+                client={batch!.client}
+                receipt={form.receipt ?? blankReceipt(batch!.client)}
+                change={(receipt) => patch({ receipt })}
+              />
               <label>
                 Montant reçu en euros
                 <input

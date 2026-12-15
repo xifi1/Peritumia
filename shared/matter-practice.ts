@@ -1,3 +1,4 @@
+import { dayInParis } from "./prebilling";
 export const certificateStates = {
   needed: "À réclamer",
   requested: "Demandée",
@@ -23,9 +24,20 @@ export type AidRow = AidMission & {
   revision: number;
 };
 
+export function aidRecordInvalid(item: AidMission, today = dayInParis()) {
+  return item.sentOn > today || item.paidOn > today || item.paidCents === 0;
+}
+export function aidNeedsFollowUp(item: AidMission, today = dayInParis()) {
+  return (
+    !item.paidOn ||
+    item.certificate === "correction" ||
+    aidRecordInvalid(item, today)
+  );
+}
 export function aidStage(item: AidMission) {
-  if (item.paidOn) return "Paiement reçu";
   if (item.certificate === "correction") return "Attestation à corriger";
+  if (aidRecordInvalid(item)) return "Transmission ou paiement à vérifier";
+  if (item.paidOn) return "Paiement reçu";
   if (item.sentOn) return "Transmise à la CARPA";
   return (
     "Attestation " + certificateStates[item.certificate].toLocaleLowerCase("fr")

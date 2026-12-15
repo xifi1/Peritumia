@@ -6,6 +6,7 @@ import { db, get } from "./store";
 import { auditMatter, mayExport, requireMatterExport } from "./matter-policy";
 import { publishedClause } from "./clauses";
 import { extractCells } from "./review-extraction";
+import { communicationLabel } from "../shared/matter-delivery";
 import { exportReview } from "./review-export";
 import type { Matter, Piece } from "../src/types";
 import {
@@ -443,11 +444,25 @@ betaReviewApi.post("/:matter/reviews/export", async (req, res) => {
     !sheet.rows.length
   )
     throw conflict();
-  const file = await exportReview(matter, sheet, format);
+  function approvedName(pieceId: string) {
+    const name = communicationLabel(requirePiece(id, pieceId));
+    if (!name)
+      throw fail(
+        409,
+        "Ce tableau contient une pièce interne. Vérifiez le périmètre de la revue avant son export.",
+      );
+    return name;
+  }
+  const rows = sheet.rows.map((row) => ({
+    ...row,
+    name: approvedName(row.pieceId),
+  }));
+  const file = await exportReview(matter, { ...sheet, rows }, format);
   requireMatter(id);
   const latest = reviewData(id);
   if (
     latest.sheet.revision !== expected ||
+    rows.some((row) => row.name !== approvedName(row.pieceId)) ||
     latest.policy.revision !== sheet.applied
   )
     throw conflict();

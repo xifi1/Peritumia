@@ -1,3 +1,5 @@
+import { isInternalDocument } from "./internal-documents";
+import { inspectCommunication, requireCleanWord } from "./word-communication";
 import { PublicError } from "./public-error";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
@@ -14,9 +16,12 @@ import { currentAccess } from "./access";
 import { canReadDraftVersion, db, get, getDraftVersion } from "./store";
 import { htmlToWord } from "./office";
 import "./exhibit-api";
+import "./version-approvals";
 import type { Draft, Matter, Piece } from "../src/types";
 import {
   safeFilePart,
+  communicationLabel,
+  communicationName,
   teleName,
   teleIssues,
   type DeliverySource,
@@ -93,6 +98,9 @@ export function deliverySources(matterId: string): DeliverySource[] {
   const pieces = db
     .prepare(
       `SELECT p.id, json_extract(p.data,'$.name') name, json_extract(p.data,'$.label') label,
+    json_type(p.data,'$.communicationLabel') label_type,
+    json_extract(p.data,'$.communicationLabel') communication_label,
+    json_type(p.data,'$.folderImport') imported,
     json_extract(p.data,'$.number') number, json_extract(p.data,'$.opponentNumber') opponent,
     json_extract(p.data,'$.contentHash') hash, json_extract(p.data,'$.size') size,
     CASE WHEN o.piece_id IS NOT NULL THEN 'attached' WHEN b.hash IS NOT NULL THEN 'barreau'
@@ -111,31 +119,57 @@ export function deliverySources(matterId: string): DeliverySource[] {
     )
     .all(ws, matterId);
   return [
-    ...pieces.map((p) => ({
-      id: String(p.id),
-      kind: "piece" as const,
-      label: String(p.label || p.name),
-      name: String(p.name),
-      number: Number(p.number),
-      ...(p.opponent ? { opponentNumber: Number(p.opponent) } : {}),
-      size: Number(p.size),
-      state: p.state as DeliverySource["state"],
-      revision: digest(
-        JSON.stringify([p.hash, p.number, p.opponent, p.label, p.name]),
-      ),
-    })),
-    ...drafts.map((d) => ({
-      id: String(d.id),
-      kind: "document" as const,
-      label: String(d.title),
-      name: (safeFilePart(String(d.title)) || "Document") + ".docx",
-      size: 0,
-      state: "word" as const,
-      revision:
-        d.version && canReadDraftVersion(String(d.id), String(d.version))
-          ? String(d.version)
-          : "legacy-" + d.updated,
-    })),
+    ...pieces.flatMap((p) => {
+      const exportLabel = communicationLabel({
+        name: String(p.name),
+        number: Number(p.number),
+        label: String(p.label || ""),
+        folderImport: p.imported,
+        communicationLabel: p.label_type
+          ? (p.communication_label as string | null)
+          : undefined,
+      });
+      if (!exportLabel) return [];
+      return [
+        {
+          exportLabel,
+          exportName: communicationName(exportLabel, String(p.name)),
+          id: String(p.id),
+          kind: "piece" as const,
+          label: String(p.label || p.name),
+          name: String(p.name),
+          number: Number(p.number),
+          ...(p.opponent ? { opponentNumber: Number(p.opponent) } : {}),
+          size: Number(p.size),
+          state: p.state as DeliverySource["state"],
+          revision: digest(
+            JSON.stringify([
+              p.hash,
+              p.number,
+              p.opponent,
+              p.label,
+              p.name,
+              exportLabel,
+              p.label_type,
+            ]),
+          ),
+        },
+      ];
+    }),
+    ...drafts
+      .filter((d) => !isInternalDocument(String(d.id)))
+      .map((d) => ({
+        id: String(d.id),
+        kind: "document" as const,
+        label: String(d.title),
+        name: (safeFilePart(String(d.title)) || "Document") + ".docx",
+        size: 0,
+        state: "word" as const,
+        revision:
+          d.version && canReadDraftVersion(String(d.id), String(d.version))
+            ? String(d.version)
+            : "legacy-" + d.updated,
+      })),
   ];
 }
 
@@ -288,6 +322,8 @@ async function makeBatch(
   for (const [index, file] of files.entries()) {
     const item = order[index];
     let buffer = await sourceBytes(matterId, file);
+    if (file.kind === "document" || /\.docx$/i.test(file.name))
+      requireCleanWord(await inspectCommunication(buffer));
     if (item.redaction) {
       if (
         filing ||
@@ -309,15 +345,21 @@ async function makeBatch(
       throw fail(
         "Le lot dépasse 128 Mo. Répartissez les fichiers en plusieurs lots.",
       );
+    const filingLabel =
+      item.label === file.name || item.label === file.label
+        ? file.exportLabel || item.label
+        : item.label;
     const name = filing
-      ? teleName(item.number, item.label, file.name).name
+      ? teleName(item.number, filingLabel, file.name).name
       : String(index + 1).padStart(3, "0") +
         " " +
         (item.redaction
           ? `Pièce ${file.number} - copie expurgée.pdf`
-          : safeFilePart(file.name).slice(-180) || "Document");
+          : file.exportName ||
+            safeFilePart(file.name).slice(-180) ||
+            "Document");
     zip.file("Fichiers/" + name, buffer);
-    names.push(filing || item.redaction ? name : name + " — " + file.label);
+    names.push(name);
   }
   const heading = filing ? "Inventaire des pièces" : "Inventaire de remise";
   const subtitle = [record.reference, record.title];
@@ -339,7 +381,20 @@ async function makeBatch(
     .filter((f) => f.kind === "document")
     .map((f) => f.revision);
   requireMatterExport(matterId);
-  for (const version of versions) requireMatterExport(matterId, version);
+  for (const version of versions) {
+    if (
+      db
+        .prepare(
+          "SELECT 1 FROM version_approvals WHERE versionId=? AND state IN ('pending','corrections')",
+        )
+        .get(version)
+    )
+      throw fail(
+        "Une version Word attend un visa ou des corrections. Vérifiez son historique.",
+        409,
+      );
+    requireMatterExport(matterId, version);
+  }
   if (details) details.versions = versions;
   return { bytes, names };
 }
@@ -519,7 +574,7 @@ matterDeliveryApi.get("/:id/delivery/files/:fileId", async (req, res) => {
     file.kind === "document" ? file.revision : undefined,
   );
   res
-    .attachment(safeFilePart(file.name) || "Document")
+    .attachment(file.exportName || safeFilePart(file.name) || "Document")
     .type("application/octet-stream")
     .send(buffer);
 });

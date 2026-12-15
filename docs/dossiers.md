@@ -56,7 +56,7 @@ Dossiers, pièces extraites, conversations conservées et documents dans une bas
 
 Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confirmez la date, désignez le responsable et programmez son rappel. **Mes dossiers → Échéancier** rassemble les dates des dossiers accessibles. Le responsable voit son rappel dans l’application à partir du jour choisi et jusqu’au traitement de l’échéance.
 
-Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences, les provisions reçues et les travaux supplémentaires proposés. Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit une annexe à remettre au client avec sa facture.
+Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences et les travaux supplémentaires proposés. En bêta 11, les nouvelles provisions et les règlements d’honoraires se saisissent uniquement dans le [cabinet d’essai fictif](cabinet.md). Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit un relevé d’activité qui ne présente ni l’ensemble des versements ni le solde. Établissez et remettez séparément le compte détaillé définitif.
 
 ## Pièces et échanges
 
@@ -64,9 +64,11 @@ Import PDF, DOCX, TXT, Markdown. Extraction des PDF page par page ; OCR local fr
 
 ### Préparer les pièces d’un dossier
 
+Pour reprendre un répertoire entier, [importez son arborescence](import-et-commentaires.md#importer-une-arborescence). La revue réunit les fichiers cochés sur toutes les pages avant validation. Les chemins relatifs restent sur le poste par défaut. Les originaux importés de cette manière sont réservés au cabinet. Dans **Modifier la pièce**, autorisez individuellement les pièces destinées à la communication et donnez-leur un intitulé vérifié.
+
 Dans **Mes dossiers**, ouvrez le dossier puis **Importer des pièces**. Chaque pièce conservée dans ce dossier reçoit un numéro stable. Les anciennes pièces sont numérotées dans leur ordre d’import. Le bouton **Modifier la pièce** permet de saisir son libellé et sa date. Le nom de fichier et les liens des citations historiques sont conservés.
 
-Le champ **Rechercher dans les pièces** retrouve un libellé, un numéro ou une expression dans le texte extrait. Un résultat ouvre la page du PDF ou le bloc Word, TXT ou Markdown correspondant. **Exporter le bordereau Word** produit la liste du dossier dans l’ordre des numéros, avec les dates renseignées et les noms de fichier. Un lecteur peut consulter les pièces partagées et télécharger ce bordereau.
+Le champ **Rechercher dans les pièces** retrouve un libellé, un numéro ou une expression dans le texte extrait. Un résultat ouvre la page du PDF ou le bloc Word, TXT ou Markdown correspondant. **Exporter le bordereau Word** propose de cocher les pièces communicables du cabinet. Le projet reprend leur numéro, leur intitulé de sortie et leur date. [Vérifiez les autorisations et les noms de sortie](import-et-commentaires.md#choisir-les-pièces-à-communiquer). Un lecteur peut consulter les pièces partagées et télécharger ce bordereau.
 
 Pour une facture ou un acte dont certains passages sont scannés, choisissez **Vérifier un PDF**. Sélectionnez une page, comparez son image au texte extrait et utilisez **Relancer l’OCR sur cette page** si nécessaire. **Importer le PDF** applique ces choix. **Annuler** ferme l’aperçu sans créer de pièce. L’image de la page sert à la vérification pendant l’import. Peritumia conserve ensuite le texte et les métadonnées.
 
@@ -78,7 +80,7 @@ Les fichiers DOCX et les archives e-Barreau doivent utiliser un ZIP classique en
 
 Dans les pièces du dossier, déposez un fichier **.eml** dans la section **Courriels et messages e-Barreau**, ou choisissez **Importer un courriel .eml**. Vérifiez l’objet, les correspondants et l’aperçu en texte, puis choisissez les pièces jointes à numéroter. Le fichier .eml complet et les pièces jointes restent téléchargeables. Deux courriels distincts qui transmettent le même justificatif partagent son numéro dans le dossier. Un nouvel import du même courriel permet de sélectionner d’autres pièces. L’import accepte des messages de 20 Mo au maximum et s’effectue sur l’installation du cabinet.
 
-Pour un échange e-Barreau, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent au bordereau. Les fichiers originaux encore référencés par un autre échange restent disponibles.
+Pour un échange e-Barreau, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent dans le dossier. Les fichiers originaux encore référencés par un autre échange restent disponibles.
 
 Dans **Modifier la pièce**, indiquez son numéro adverse si elle appartient à l’autre partie. Dans un acte rattaché au dossier, **Vérifier les pièces citées** compare les mentions numérotées avec le bordereau correspondant. « Pièce n° 4 » désigne une pièce du cabinet et « pièce adverse n° 4 » une pièce de l’adversaire. À l’export Word, un renvoi absent ou ambigu ouvre le passage à relire.
 
@@ -87,6 +89,8 @@ Dans **Modifier la pièce**, indiquez son numéro adverse si elle appartient à 
 Dans un dossier, **Analyse** rassemble synthèse, graphe des faits, contradictions, contre-arguments et préparation des objections adverses. Les [tableaux Judilibre, contrôles par version et veilles](veille-beta4.md) complètent ces parcours. Dans le suivi client, [partagez des versions précises et recueillez les instructions](espace-client.md) à l’aide d’un lien expirant et d’un code séparé.
 
 ### Chronologie et passation
+
+Pour discuter d’un passage précis de la version enregistrée, [commentez la sélection dans Word](import-et-commentaires.md#commenter-une-sélection-dans-word). Les collègues mentionnés retrouvent les discussions ouvertes sur leur accueil.
 
 Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **Ajouter à la chronologie**. Renseigner la date si elle est connue et qualifier le fait. Le lien du fait rouvre le passage surligné, même après un changement de libellé de la pièce. On peut aussi consigner un fait sans pièce et lui rattacher un passage plus tard.
 
@@ -128,9 +132,9 @@ Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant
 
 **Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié dans l’espace actif peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
 
-Dans l’aperçu d’une **relance**, créez un lien de dépôt pour les justificatifs sélectionnés et choisissez sa durée. Transmettez le lien au destinataire. Il peut déposer un fichier par demande depuis son téléphone. Dans **Suivi client → Dépôts clients**, vérifiez chaque fichier, acceptez-le au dossier ou indiquez la correction à apporter. Une pièce acceptée rejoint le bordereau avec son original. Vous pouvez révoquer le lien. Pour un client à distance, utilisez l’adresse HTTPS de l’installation du cabinet.
+Dans l’aperçu d’une **relance**, créez un lien de dépôt pour les justificatifs sélectionnés et choisissez sa durée. Transmettez le lien au destinataire. Il peut déposer un fichier par demande depuis son téléphone. Dans **Suivi client → Dépôts clients**, vérifiez chaque fichier, acceptez-le au dossier ou indiquez la correction à apporter. Une pièce acceptée rejoint le dossier avec son original. Il faut ensuite la sélectionner pour l’inclure au bordereau. Vous pouvez révoquer le lien. Pour un client à distance, utilisez l’adresse HTTPS de l’installation du cabinet.
 
-Dans **Paramètres → Compte & équipe → Notice de confidentialité des dépôts**, un administrateur peut publier le nom du cabinet, le contact à joindre, la durée ou les critères de conservation et un lien facultatif vers la notice complète. L’aperçu montre ce que verra le client avant de choisir son fichier. Une modification publiée s’applique aussi aux liens déjà envoyés qui sont encore valides. Le cabinet organise la conservation et la suppression de ses fichiers selon la durée qu’il communique au client.
+Dans **Paramètres → Compte & équipe → Confidentialité des dépôts et espaces clients**, l’administrateur d’un espace individuel ou commun peut publier sa notice. Elle s’applique aussi aux questionnaires de premier contact et se met à jour lors de la prochaine consultation. Vérifiez le contenu sur mobile, transmettez les informations manquantes séparément et conservez une copie datée de la version communiquée. Une durée saisie dans la notice ne programme aucun effacement.
 
 ### Suivre une mission d’aide juridictionnelle
 
@@ -146,7 +150,7 @@ Dans le dossier, sous **Rubriques → Contrats signés**, joignez le PDF signé 
 
 ### Remettre un dossier ou préparer les pièces pour Télérecours
 
-Dans **Remises et dépôts → Préparer la remise**, choisissez le client ou le confrère successeur, la date et les fichiers à communiquer. Indiquez les originaux papier remis. Lorsqu’une pièce importée dispose d’une empreinte mais que son fichier manque, rattachez l’original depuis la sélection. Peritumia vérifie son empreinte. Les originaux des échanges e-Barreau sont disponibles dans leur dossier. Une remise enregistrée conserve la sélection et son inventaire Word. Son historique permet de télécharger le même lot et de rattacher l’accusé de réception.
+Dans **Remises et dépôts → Préparer la remise**, choisissez le client ou le confrère successeur, la date et les fichiers à communiquer. Indiquez les originaux papier remis. Lorsqu’une pièce importée dispose d’une empreinte mais que son fichier manque, rattachez l’original depuis la sélection. Peritumia vérifie son empreinte. Les originaux des échanges e-Barreau sont disponibles dans leur dossier. Les notes et pièces internes sont exclues de la sélection. Contrôlez les noms de sortie et les propriétés des fichiers. Les DOCX annotés ou contenant du texte masqué exigent [une copie nettoyée](import-et-commentaires.md#contrôler-le-fichier-remis). Une remise enregistrée conserve la sélection et son inventaire Word. Son historique permet de télécharger le même lot et de rattacher l’accusé de réception.
 
 **Préparer un dépôt Télérecours** permet de sélectionner et numéroter les copies, de vérifier leurs noms, leur format et leur taille, puis de télécharger un ZIP avec l’inventaire. Décompressez-le pour déposer les fichiers depuis votre compte Télérecours. [Consignes de Télérecours sur les pièces](https://www.telerecours.fr/faq/verser-des-pieces/)
 
@@ -156,6 +160,6 @@ Dans **Préparer la remise**, renseignez le destinataire, puis choisissez **Pré
 
 ### Clôturer ou rouvrir un dossier
 
-Ouvrez **Gestion du dossier → Clôturer le dossier** pour vérifier les échéances, les justificatifs demandés au client ou signalés lors de la passation et les accusés de remise. Désignez un responsable pour chaque point en attente, puis confirmez. La clôture conserve les travaux, les actions à traiter et les rappels. Le bilan garde la trace des affectations et les échéances passent aux responsables choisis.
+Ouvrez **Gestion du dossier → Clôturer le dossier** pour vérifier les échéances, les justificatifs demandés au client ou signalés lors de la passation, les discussions Word et les accusés de remise. Résolvez les discussions ou justifiez chaque report avec ses suites prévues. Désignez un responsable pour chaque point en attente, puis confirmez. Un changement de discussion impose de recharger le bilan. Une fois le dossier clos, les fils passent en lecture seule et les mentions quittent l’accueil. La clôture conserve les travaux, les actions à traiter et les rappels. Le bilan garde la trace des affectations et les échéances passent aux responsables choisis.
 
 Dans **Mes dossiers → Clos**, recherchez le dossier par référence, titre, client ou matière. **Gestion du dossier → Rouvrir le dossier** donne accès au bilan et à son historique avant confirmation. Le dossier rejoint alors les dossiers actifs. Un lecteur peut consulter le bilan sur un dossier partagé.

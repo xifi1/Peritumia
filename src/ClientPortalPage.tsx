@@ -1,3 +1,4 @@
+import InstalledSources from "./InstalledSources";
 import {
   useEffect,
   useRef,
@@ -16,7 +17,11 @@ import { PublicQuestionnaire } from "./PublicQuestionnaire";
 type Props = { prefix: string; deposit: (key: string) => ReactNode };
 export function PortalPage({ prefix, deposit }: Props) {
   const [portal, setPortal] = useState<PublicPortal>();
+  const heading = useRef<HTMLHeadingElement>(null);
   const [token, setToken] = useState("");
+  useEffect(() => {
+    if (token) heading.current?.focus();
+  }, [token]);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [preview, setPreview] = useState<{ id: string; text: string }>();
@@ -255,12 +260,16 @@ export function PortalPage({ prefix, deposit }: Props) {
           </button>
         )}
       </header>
-      <h1>Mon espace client</h1>
+      <h1 tabIndex={-1} ref={heading}>
+        Mon espace client
+      </h1>
       {!portal ? (
         <section className="portal-login">
           <p>
             Pour consulter ce que le cabinet vous a transmis, saisissez le code
             reçu séparément. Ne communiquez ni le lien ni le code à un tiers.
+            Le cabinet peut enregistrer l’ouverture de votre espace et vos échanges.
+            Demandez-lui sa notice de confidentialité avant de poursuivre si vous ne l’avez pas reçue.
           </p>
           <form onSubmit={login} className="portal-fields">
             <label>
@@ -269,6 +278,9 @@ export function PortalPage({ prefix, deposit }: Props) {
                 name="code"
                 type="password"
                 autoComplete="off"
+                autoCapitalize="none"
+                spellCheck={false}
+                aria-describedby={error ? "portal-login-error" : undefined}
                 required
                 maxLength={14}
                 placeholder="12 caractères"
@@ -278,7 +290,11 @@ export function PortalPage({ prefix, deposit }: Props) {
               {busy ? "Ouverture…" : "Ouvrir mon espace"}
             </button>
           </form>
-          {error && <p role="alert">{error}</p>}
+          {error && (
+            <p id="portal-login-error" role="alert">
+              {error}
+            </p>
+          )}
         </section>
       ) : (
         <>
@@ -287,10 +303,12 @@ export function PortalPage({ prefix, deposit }: Props) {
             {when(portal.expiresAt)}
           </p>
           <p>
-            Fermeture automatique après 10 minutes d’inactivité. Les
-            consultations, les demandes de téléchargement et les échanges sont
-            enregistrés par le cabinet.
+            Fermeture automatique après 10 minutes d’inactivité.
           </p>
+          <DepositNotice
+            notice={portal.privacyNotice}
+            context={portal.contactOnly ? "questionnaire" : "portal"}
+          />
           <button type="button" disabled={busy} onClick={() => open(token)}>
             Actualiser mon espace
           </button>
@@ -482,7 +500,6 @@ export function PortalPage({ prefix, deposit }: Props) {
               );
             })}
           </section>}
-          <DepositNotice notice={portal.privacyNotice} />
           {error && (
             <p role="alert" className="portal-error">
               {error}
@@ -490,6 +507,7 @@ export function PortalPage({ prefix, deposit }: Props) {
           )}
         </>
       )}
+      <InstalledSources />
     </main>
   );
 }

@@ -43,6 +43,14 @@ test("Une réponse ne choisit jamais sa destination dans le document", () => {
   }
   assert.equal(
     maskExcerpt(
+      "+33 6 00 00 00 00 · 0033 (0)1 00 00 00 00 · fr00 0000 0000 0000 0000 0000 000. Détail.",
+      "",
+      [],
+    ),
+    "[téléphone] · [téléphone] · [compte]. Détail.",
+  );
+  assert.equal(
+    maskExcerpt(
       "Beta (SAS) · test@example.test · 06 40 20 09 22 · M. X",
       "Beta (SAS)",
       ["M. X"],

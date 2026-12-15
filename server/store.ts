@@ -96,6 +96,26 @@ function row(kind: string, id: string) {
 db.exec(`CREATE TABLE IF NOT EXISTS shared_draft_versions(
   version_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE
 )`);
+// Pre-release notes had no flag. Recover the classification from the original
+// report or its snapshots, even if a more recent revision has been renamed.
+// Scan historical Word payloads once, never at every startup.
+db.exec("CREATE TABLE IF NOT EXISTS record_migrations (name TEXT PRIMARY KEY)");
+if (
+  !db
+    .prepare("SELECT 1 FROM record_migrations WHERE name='internal-notes'")
+    .get()
+) {
+  db.exec(`BEGIN IMMEDIATE;
+  UPDATE records SET data=json_set(data,'$.internalOnly',json('true'))
+  WHERE kind='drafts' AND json_extract(data,'$.internalOnly') IS NOT 1 AND
+  (json_extract(data,'$.title') LIKE 'Note interne · %'
+   OR json_extract(data,'$.html') LIKE '%<h1>Note interne de relecture</h1>%'
+   OR id IN (SELECT json_extract(data,'$.draftId') FROM records
+     WHERE kind='draftVersions' AND (json_extract(data,'$.title') LIKE 'Note interne · %'
+     OR json_extract(data,'$.draft.html') LIKE '%<h1>Note interne de relecture</h1>%')));
+  INSERT OR IGNORE INTO record_migrations VALUES('internal-notes');
+  COMMIT;`);
+}
 db.exec(`CREATE TABLE IF NOT EXISTS matter_policies(
  matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
  policy TEXT NOT NULL
@@ -194,6 +214,17 @@ export function get<T>(kind: string, id: string): T | undefined {
     ? { ...JSON.parse(String(r!.data)), ownerId: r!.owner_id }
     : undefined;
 }
+// Also used while resolving a public token, where there is no user session.
+// This is a restriction on a document already identified by the caller. It
+// never grants access and must not be used to look up an arbitrary document.
+export function isInternalDocument(documentId: string): boolean {
+  return !!db
+    .prepare(
+      "SELECT 1 FROM records WHERE kind='drafts' AND id=? AND json_extract(data,'$.internalOnly')=1",
+    )
+    .get(documentId);
+}
+
 export function recordExists(kind: string, id: string) {
   currentAccess();
   requireKind(kind);
@@ -276,6 +307,11 @@ function storeRecord(kind: string, data: { id: string }, shareHistory = false) {
   const target = (data as any).matterId;
   if (old && kind === "drafts") {
     const previous: Draft = JSON.parse(String(old.data));
+    if (previous.internalOnly && !(data as Draft).internalOnly)
+      throw new PublicError(
+        "Le classement interne du document doit être conservé.",
+        409,
+      );
     if (previous.matterId !== target) protectSignedSource(kind, data.id);
     if (!shareHistory && widensAudience(previous, target, String(old.owner_id)))
       throw new PublicError(
@@ -478,6 +514,13 @@ export function writeDraft(
   shareHistory = false,
 ) {
   const old = get<Draft>("drafts", draft.id);
+  if (
+    old?.internalOnly ||
+    (!old &&
+      (/^Note interne · /i.test(draft.title) ||
+        draft.html.includes("<h1>Note interne de relecture</h1>")))
+  )
+    draft = { ...draft, internalOnly: true };
   if (old && !draftVersions(draft.id).length)
     snapshot(
       old,
@@ -589,6 +632,9 @@ export function shareDraft(
     const selectedDraft = selected?.draft ?? source;
     const result = {
       id: input.action === "copy" ? randomUUID() : id,
+      ...((source.internalOnly || selectedDraft.internalOnly) && {
+        internalOnly: true,
+      }),
       matterId: input.matterId,
       title: selectedDraft.title,
       html: selectedDraft.html,
@@ -639,6 +685,7 @@ export function restoreDraftVersion(
     // Restoring content never moves the document back to an old/deleted matter.
     const restored = {
       ...version.draft,
+      ...(current.internalOnly && { internalOnly: true }),
       matterId: current.matterId,
       updatedAt: new Date().toISOString(),
     };

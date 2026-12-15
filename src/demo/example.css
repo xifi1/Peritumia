@@ -55,6 +55,9 @@ body:has(.sample[open]) {
   color: var(--lp-text);
   border-radius: 4px;
 }
+.lp .sample header button:focus-visible {
+  outline-offset: -2px;
+}
 .sample header button:hover {
   background: var(--lp-tint);
 }
@@ -458,6 +461,13 @@ body:has(.sample[open]) {
   .sample {
     --gutter: 16px;
   }
+  .sample header button,
+  .sample-footer :is(a, button),
+  .sample-source,
+  .sample-related,
+  .sample-graph a {
+    min-height: 42px;
+  }
   .sample-graph button {
     font-size: 12px;
     padding-inline: 2px;
@@ -474,6 +484,16 @@ body:has(.sample[open]) {
   }
   .sample [role="tablist"] {
     gap: 12px;
+  }
+  .sample [role="tab"] {
+    flex-grow: 1;
+  }
+  .lp .sample [role="tab"]:focus-visible {
+    outline-offset: -2px;
+  }
+  .sample .sample-plan:has(.stamp-top) > div {
+    padding-right: 92px;
+    flex-wrap: wrap;
   }
   .sample [role="tab"] {
     font-size: 13px;
@@ -552,7 +572,7 @@ body:has(.sample[open]) {
     line-height: 1.4;
   }
   .sample header button {
-    min-width: 32px;
+    min-width: 36px;
   }
   .sample-footer {
     font-size: 12px;

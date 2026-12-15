@@ -975,8 +975,10 @@ test(
       assert.ok(piece.id);
       assert.equal(piece.number, 1);
       const registerPath = `/matters/${shared.id}/piece-register.docx`;
-      assert.equal((await request(reader, registerPath)).status, 200);
-      assert.equal((await request(outside, registerPath)).status, 404);
+      const register = { items: [{ id: piece.id, label: "Pièce 1", number: 1, date: "" }] };
+      assert.equal((await request(reader, registerPath, register)).status, 200);
+      assert.equal((await request(reader, registerPath, { items: [] })).status, 400);
+      assert.equal((await request(outside, registerPath, register)).status, 404);
       const editPiece = {
         label: "Justificatif",
         date: "",

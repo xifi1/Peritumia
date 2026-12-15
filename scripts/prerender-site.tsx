@@ -28,7 +28,8 @@ export const prerenderSite: Plugin = {
   async writeBundle({ dir }) {
     if (!dir) throw new Error("Missing public site output directory");
     const outDir = resolve(dir);
-    const template = await readFile(join(outDir, "index.html"), "utf8");
+    const template = (await readFile(join(outDir, "index.html"), "utf8"))
+      .replace("<head>", '<head>\n    <meta name="referrer" content="no-referrer">');
     const head = /<!--page-head-start-->[\s\S]*?<!--page-head-end-->/;
     const root = '<div id="root"></div>';
     if (!head.test(template) || !template.includes(root))

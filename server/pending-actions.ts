@@ -1,6 +1,7 @@
 import type { PendingAction } from "../shared/pending-actions";
 import type { Matter } from "../src/types";
 import { currentAccess } from "./access";
+import { activeCoverage, coverageGaps } from "./absences";
 import { pendingDeposits } from "./client-deposits";
 import { listDeadlines } from "./deadlines";
 import { list } from "./store";
@@ -36,10 +37,16 @@ export function pendingActions(): PendingAction[] {
       title: row.contractTitle + " · " + row.title,
     });
   }
+  const covers = activeCoverage();
   for (const row of listDeadlines()) {
-    if (row.assigneeId !== userId) continue;
+    if (
+      row.assigneeId !== userId &&
+      !covers(row.matterId, row.assigneeId, "deadlines")
+    )
+      continue;
     actions.push({
       kind: "deadline",
+      ...(row.assigneeId !== userId && { delegatedFor: row.assigneeName }),
       id: row.id,
       matterId: row.matterId,
       matterTitle: row.matterTitle,
@@ -47,11 +54,30 @@ export function pendingActions(): PendingAction[] {
       dueDate: row.dueDate,
     });
   }
-  for (const row of assignedApprovals()) {
+  // Several planned absences may affect the same pending visa.
+  const gaps = new Map(coverageGaps().map((g) => [g.versionId, g]));
+  for (const row of gaps.values()) {
     const matterTitle = titles.get(row.matterId);
     if (!matterTitle) continue;
     actions.push({
       kind: "approval",
+      uncovered: true,
+      matterId: row.matterId,
+      matterTitle,
+      title: row.title,
+      draftId: row.draftId,
+      versionId: row.versionId,
+      versionNumber: row.versionNumber,
+      requestedAt: row.requestedAt,
+    });
+  }
+  for (const row of assignedApprovals()) {
+    if (gaps.has(row.versionId)) continue;
+    const matterTitle = titles.get(row.matterId);
+    if (!matterTitle) continue;
+    actions.push({
+      kind: "approval",
+      ...(row.delegatedFor && { delegatedFor: row.delegatedFor }),
       matterId: row.matterId,
       matterTitle,
       draftId: row.draftId,

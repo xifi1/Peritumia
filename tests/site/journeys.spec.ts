@@ -171,6 +171,28 @@ for (const width of [320, 1440]) {
   );
 }
 
+test("Cabinet · les transitions au clavier gardent l’étape visible sur mobile", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 650 });
+  await page.goto("/demo#parcours/questionnaire");
+  const lab = page.locator(".visit-lab");
+  await expect(
+    lab.getByRole("button", { name: "Mettre en pause" }),
+  ).toBeVisible();
+  await lab.getByRole("button", { name: "Mettre en pause" }).press("Enter");
+  await expect(lab.getByRole("heading", { level: 2 }).first()).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    lab.getByRole("button", { name: "Reprendre le questionnaire" }),
+  ).toBeFocused();
+  await page.goto("/demo#parcours/connecteurs");
+  await lab.getByRole("button", { name: "Examiner ce message" }).press("Enter");
+  const next = lab.getByRole("button", { name: "Classer le message" });
+  await expect(next).toBeInViewport({ ratio: 0.99 });
+  await expect(next).toBeFocused();
+});
+
 test("Accueil · sept captures agrandissables et onze accès directs au cabinet", async ({
   page,
 }) => {

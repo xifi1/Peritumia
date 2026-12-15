@@ -511,7 +511,7 @@ export const featureCatalog = [
         preview: "Calculer le solde d’une préfacture",
         title: "Préfacturation et règlements",
         description:
-          "Choisissez les diligences à facturer, à offrir ou à reporter. Imputez les provisions et exportez le relevé interne en CSV. Saisissez la référence de la facture émise dans votre logiciel et rapprochez les règlements avant toute relance.",
+          "Choisissez les diligences à facturer, à offrir ou à reporter. Exportez le relevé interne en CSV et indiquez la référence de la facture émise ailleurs. Dans la bêta 11, les nouveaux règlements et provisions se simulent uniquement dans le cabinet fictif. Vérifiez la comptabilité avant toute relance.",
       },
       {
         id: "aide",

@@ -1,3 +1,4 @@
+import { trialReceipts, verifyReceipt } from "./trial-receipts";
 import { randomUUID } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { cabinetTest as test, expect } from "./fixtures";
@@ -46,9 +47,24 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
       await client.getByRole("button", { name: "Ouvrir mon espace" }).click();
     };
     await login();
+    await expect(
+      client.getByRole("heading", { name: "Mon espace client" }),
+    ).toBeFocused();
+    const notice = client.getByRole("region", {
+      name: "Vos données personnelles",
+    });
+    await expect(notice).toContainText(
+      "Le cabinet peut lire les réponses envoyées",
+    );
+    await expect(
+      client
+        .locator(".deposit-privacy ~ form, .deposit-privacy ~ section")
+        .getByLabel("Quel est le nom de l’autre partie"),
+    ).toBeVisible();
     await client
       .getByLabel("Quel est le nom de l’autre partie")
       .fill("Fournisseur test");
+    await expect(client.getByRole("progressbar")).toHaveJSProperty("value", 1);
     await client.getByLabel("Quelle est la référence").fill("Fac-73");
     await client
       .getByLabel("Quel montant reste impayé")
@@ -90,7 +106,7 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
       .click();
     await expect(
       client.getByText(/Réponses transmises au cabinet/),
-    ).toBeVisible();
+    ).toBeFocused();
   } finally {
     await external.close();
   }
@@ -146,6 +162,7 @@ test("Préfacturation, export répété, paiement partiel et relance contrôlée
   page,
   context,
 }) => {
+  await trialReceipts(context.request);
   const m = await (
     await context.request.post("/api/matters", {
       headers,
@@ -170,7 +187,17 @@ test("Préfacturation, export répété, paiement partiel et relance contrôlée
     entry("service", "Entretien", 8000),
     entry("service", "Suivi", 5000),
     entry("expense", "Transport", 4000),
-    entry("advance", "Provision", 5000),
+    {
+      ...entry("advance", "Provision", 5000),
+      receipt: {
+        payer: "Client fictif",
+        capacity: "client",
+        mandate: "",
+        basis: "instructions",
+        instructions: "Convention",
+        accounting: "AC0",
+      },
+    },
   ];
   expect(
     (
@@ -217,6 +244,7 @@ test("Préfacturation, export répété, paiement partiel et relance contrôlée
   await panel.getByRole("button", { name: "Enregistrer un règlement" }).click();
   await dlg.getByLabel("Référence unique du règlement").fill("VIR-01");
   await dlg.getByLabel("Montant reçu").fill("50");
+  await verifyReceipt(dlg);
   await confirm("Enregistrer un règlement");
   await expect(panel.getByText(/En retard · 40,00/)).toBeVisible();
   await panel.getByRole("button", { name: "Préparer une relance" }).click();

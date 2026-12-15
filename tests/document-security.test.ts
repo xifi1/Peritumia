@@ -65,6 +65,17 @@ test(
       "Cabinet",
       "team",
     );
+    db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
+      access.userId,
+      "owner@example.test",
+      "Responsable",
+      "fictif",
+    );
+    db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+      access.userId,
+      access.workspaceId,
+      access.role,
+    );
     const link = run(() => {
       put("matters", {
         id: matter,

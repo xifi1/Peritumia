@@ -9,6 +9,7 @@ import { collectionPlan, nextStep } from "../shared/procedures";
 test("Procédures, accès, pseudonymes imposés et isolation des pièces", async () => {
   const root = mkdtempSync(join(tmpdir(), "peritumia-procedures-"));
   process.env.DATA_DIR = root;
+  process.env.LEGI_INDEX_PATH = join(root, "legi.sqlite");
   const store = await import("../server/store");
   const { db } = store;
   await import("../server/auth");
@@ -19,7 +20,9 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
     await import("../server/client-followup");
   const { changePolicy, aiPolicy, checkAdminTransfer } =
     await import("../server/matter-policy");
-  const { reviewChat, authorizeChat } = await import("../server/chat-review");
+  const { reviewChat, authorizeChat, prepareChat } =
+    await import("../server/chat-review");
+  const { configureProvider } = await import("../server/credentials");
   const uid = randomUUID(),
     mid = randomUUID(),
     workspaceId = randomUUID(),
@@ -78,13 +81,49 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
         status: 409,
       });
       assert.equal(
-        aiPolicy(mid, "ollama", "http://127.0.0.1:11434")?.client,
+        aiPolicy(mid, "ollama", "http://127.0.0.1:11434", "mistral:latest")
+          ?.client,
         matter.client,
       );
-      assert.throws(() => aiPolicy(mid, "ollama", "https://example.test"), {
-        status: 403,
-      });
+      for (const model of [
+        undefined,
+        "glm:cloud",
+        "gpt-oss:120b-cloud",
+        "example-CLOUD:latest",
+      ]) {
+        assert.throws(
+          () => aiPolicy(mid, "ollama", "http://localhost:11434", model),
+          { status: 403, message: /modèle local/ },
+        );
+      }
+      assert.throws(
+        () => aiPolicy(mid, "ollama", "https://example.test", "mistral"),
+        { status: 403 },
+      );
       assert.throws(() => aiPolicy(mid, "openai"), { status: 403 });
+      configureProvider("ollama", { baseUrl: "http://localhost:11434" });
+      const request = {
+        provider: "ollama",
+        model: "example:cloud",
+        task: "Recherche",
+        guided: false,
+        temporary: true,
+        matterId: mid,
+        pieceIds: [],
+        messages: [{ role: "user", content: "Question fictive" }],
+      };
+      assert.throws(() => prepareChat(request), {
+        status: 403,
+        message: /modèle local/,
+      });
+      assert.equal(
+        prepareChat({ ...request, model: "mistral:latest" }).preview.localOnly,
+        true,
+      );
+      assert.equal(
+        prepareChat({ ...request, matterId: "" }).preview.ollamaCloud,
+        true,
+      );
       assert.throws(
         () => changePolicy(mid, { ...policy, doubleApproval: true }),
         { status: 400 },
@@ -124,6 +163,23 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
       });
       assert.equal(masked.research, false);
       assert.equal(masked.blocks[0].text, "Courrier ⟦X⟧");
+      const original = "Élodie D’Œuvre";
+      const variant = "Elodie  D'Oeuvre";
+      const variantPreview = {
+        ...preview,
+        requiredMask: original,
+        blocks: [{ ...preview.blocks[0], text: original + " et " + variant }],
+      };
+      const aliases = [{ original, alias: "A" }];
+      assert.throws(
+        () => reviewChat(variantPreview, { ...review, aliases }),
+        /variante encore visible/,
+      );
+      const secured = reviewChat(variantPreview, {
+        ...review,
+        aliases: [...aliases, { original: variant, alias: "B" }],
+      });
+      assert.equal(secured.blocks[0].text, "⟦A⟧ et ⟦B⟧");
       const custom = {
         ...collectionPlan,
         id: randomUUID(),

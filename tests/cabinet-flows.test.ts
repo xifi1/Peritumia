@@ -227,9 +227,9 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
 
   await t.test(
     "Un questionnaire du portail ne crée rien sans contrôle et refuse l’accès révoqué",
-    () => {
+    async () => {
       const m = as(() => createMatter(matterFields));
-      const a = as(() =>
+      const a = await as(() =>
         portal.publishPortal(m.id, {
           recipient: "Client fictif",
           confirmed: true,
@@ -552,7 +552,17 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
     "Offre et report préservent les temps, les provisions partielles et les identifiants d’export",
     () => {
       const m = as(() => createMatter(matterFields));
+      db.prepare("INSERT INTO trial_workspaces VALUES(?,?)").run(user, ws);
+      const receipt = {
+        payer: m.client,
+        capacity: "client",
+        mandate: "",
+        basis: "instructions",
+        instructions: "Exemple",
+        accounting: "AC1",
+      };
       const line = (label: string, cents: number, kind = "service") => ({
+        ...(kind === "advance" && { receipt }),
         id: randomUUID(),
         label,
         date: "2025-01-03",
@@ -649,6 +659,7 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
         kind: "payment",
         id,
         reference: "VIR 12",
+        receipt,
         date: "2025-02-02",
         cents: 10000,
       };

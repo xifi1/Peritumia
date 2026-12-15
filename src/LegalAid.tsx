@@ -1,4 +1,5 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { dayInParis } from "../shared/prebilling";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -6,6 +7,8 @@ import type { Matter } from "./types";
 import {
   certificateStates,
   aidStage,
+  aidNeedsFollowUp,
+  aidRecordInvalid,
   weekEnd,
   type AidMission,
   type AidRow,
@@ -57,13 +60,19 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
     };
   }, [path, reload]);
   const until = weekEnd(new Date());
+  const today = dayInParis();
   const due = (row: AidRow) =>
-    !row.paidOn && !!row.followUpOn && row.followUpOn <= until;
+    aidRecordInvalid(row, today) ||
+    (aidNeedsFollowUp(row, today) &&
+      (row.followUpOn
+        ? row.followUpOn <= until
+        : row.certificate === "correction"));
   const shown = rows
     .filter((row) => matterId || filter === "all" || due(row))
     .sort(
       (a, b) =>
-        Number(!!a.paidOn) - Number(!!b.paidOn) ||
+        Number(aidNeedsFollowUp(b, today)) -
+          Number(aidNeedsFollowUp(a, today)) ||
         (a.followUpOn || "9999").localeCompare(b.followUpOn || "9999") ||
         a.title.localeCompare(b.title, "fr"),
     );
@@ -102,6 +111,11 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
           </button>
         )}
       </div>
+      <p className="field-help">
+        Suivi interne de la rétribution. Vérifiez la décision et les
+        justificatifs applicables avec la CARPA. Aucun document ni fonds n’est
+        transmis ici.
+      </p>
       {!matterId && (
         <label className="practice-filter">
           Afficher les missions
@@ -110,7 +124,7 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
             onChange={(e) => setFilter(e.target.value as typeof filter)}
           >
             <option value="due">
-              Relances en retard ou prévues d’ici dimanche
+              Relances jusqu’à dimanche et anomalies à vérifier
             </option>
             <option value="all">Toutes les missions</option>
           </select>
@@ -153,16 +167,16 @@ export function LegalAid({ matters, matterId, readOnly, onMatter }: Props) {
               {row.certificateReference && " · AFM " + row.certificateReference}
             </p>
             {row.certificate === "correction" && <p>{row.correction}</p>}
-            {row.sentOn && (
+            {row.sentOn && row.sentOn <= today && (
               <p>Transmission à la CARPA le {feeDate(row.sentOn)}</p>
             )}
-            {row.paidOn && (
+            {row.paidOn && !aidRecordInvalid(row, today) && (
               <p>
                 Paiement le {feeDate(row.paidOn)}
                 {row.paidCents !== null && " · " + formatFee(row.paidCents)}
               </p>
             )}
-            {!row.paidOn && (
+            {aidNeedsFollowUp(row, today) && (
               <p>
                 {row.followUpOn
                   ? "Relance le " + feeDate(row.followUpOn)
@@ -241,8 +255,15 @@ function AidEditor({
       const content = {
         ...form,
         paidCents: form.paidOn ? feeInCents(amount) : null,
-        followUpOn: form.paidOn ? "" : form.followUpOn,
+        followUpOn:
+          !form.paidOn || form.certificate === "correction"
+            ? form.followUpOn
+            : "",
       };
+      if (content.paidCents === 0)
+        throw new Error(
+          "Indiquez un montant positif ou laissez le montant vide.",
+        );
       if (content.paidOn && content.sentOn && content.paidOn < content.sentOn)
         throw new Error("Le paiement doit suivre la transmission.");
       const updated = await api<AidRow>(
@@ -328,6 +349,7 @@ function AidEditor({
           Transmission à la CARPA
           <input
             type="date"
+            max={dayInParis()}
             value={form.sentOn}
             onChange={(e) => change({ sentOn: e.target.value })}
           />
@@ -337,11 +359,12 @@ function AidEditor({
           <input
             type="date"
             min={form.sentOn || undefined}
+            max={dayInParis()}
             value={form.paidOn}
             onChange={(e) => change({ paidOn: e.target.value })}
           />
         </label>
-        {form.paidOn ? (
+        {form.paidOn && (
           <label>
             Montant reçu en euros (facultatif)
             <input
@@ -351,7 +374,8 @@ function AidEditor({
               onChange={(e) => setAmount(e.target.value)}
             />
           </label>
-        ) : (
+        )}
+        {(!form.paidOn || form.certificate === "correction") && (
           <>
             <label>
               Prochaine relance

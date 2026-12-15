@@ -3,7 +3,8 @@ import type { VersionLink } from "./matter-notes";
 
 export type ClosurePoint = {
   key: string;
-  kind: "deadline" | "request" | "check" | "receipt";
+  kind: "deadline" | "request" | "check" | "receipt" | "thread";
+  reason?: string;
   label: string;
   revision?: number;
   version?: VersionLink;

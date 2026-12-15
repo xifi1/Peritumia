@@ -6,6 +6,7 @@ import { Modal } from "./components";
 import {
   eventLabels,
   type PortalOverview,
+  type PortalInspection,
   type PortalAccess,
 } from "../shared/client-portal";
 import { when, titleOf, FeeLines } from "./PortalShared";
@@ -21,7 +22,12 @@ type Props = {
 export function ClientPortal(props: Props) {
   const [open, setOpen] = useState(false);
   useResumeInput(props.matter.id, (key) => {
-    if ((key === "client-portal" || key.startsWith("questionnaire:")) && !props.readOnly && !open) setOpen(true);
+    if (
+      (key === "client-portal" || key.startsWith("questionnaire:")) &&
+      !props.readOnly &&
+      !open
+    )
+      setOpen(true);
   });
   return (
     <>
@@ -51,6 +57,24 @@ function PortalManager({
   const [creating, setCreating] = useState(false);
   const [copied, setCopied] = useState("");
   const [documents, setDocuments] = useState<Record<string, boolean>>({});
+  const [checks, setChecks] = useState<
+    Record<string, PortalInspection | undefined>
+  >({});
+  const [authorised, setAuthorised] = useState<Record<string, boolean>>({});
+  async function inspect(id: string) {
+    setBusy(true);
+    setError("");
+    setAuthorised((old) => ({ ...old, [id]: false }));
+    try {
+      const result = await api<PortalInspection>(path + "/inspect", { id });
+      setChecks((old) => ({ ...old, [id]: result }));
+    } catch (e) {
+      setChecks((old) => ({ ...old, [id]: undefined }));
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
   const [requests, setRequests] = useState<string[]>([]);
   const [notice, setNotice] = useState("");
   const initialFields = {
@@ -116,6 +140,8 @@ function PortalManager({
     setFields(initialFields);
     setCreating(false);
     setDocuments({});
+    setChecks({});
+    setAuthorised({});
     setRequests([]);
   }
   async function publish(e: FormEvent<HTMLFormElement>) {
@@ -135,6 +161,14 @@ function PortalManager({
         documents: Object.entries(documents).map(([id, final]) => ({
           id,
           final,
+          annotations:
+            !final && authorised[id] && checks[id]?.annotations.length
+              ? {
+                  confirmed: true,
+                  sha256: checks[id]?.sha256,
+                  recipient: fields.recipient,
+                }
+              : undefined,
         })),
         requests: overview.requests
           .filter((r) => requests.includes(r.id))
@@ -282,10 +316,17 @@ function PortalManager({
               <p>Aucun accès créé pour ce dossier.</p>
             )}
             {overview?.publishable && !readOnly && (
-              <p>Pour demander une signature, publiez une version définitive puis vérifiez son PDF dans cet espace.</p>
+              <p>
+                Pour demander une signature, publiez une version définitive puis
+                vérifiez son PDF dans cet espace.
+              </p>
             )}
             {overview && (
-              <SignatureVerifier signatures={overview.history.flatMap((row) => row.signatures ?? [])} />
+              <SignatureVerifier
+                signatures={overview.history.flatMap(
+                  (row) => row.signatures ?? [],
+                )}
+              />
             )}
             {overview?.history.map((row) => {
               const expired = Date.parse(row.expiresAt) <= Date.now();
@@ -329,24 +370,38 @@ function PortalManager({
                       matterId={matter.id}
                       readOnly={readOnly || Boolean(matter.closedAt)}
                       reload={() => {
-                        setNotice("Projet de courrier ajouté aux documents du dossier. Aucun message envoyé.");
+                        setNotice(
+                          "Projet de courrier ajouté aux documents du dossier. Aucun message envoyé.",
+                        );
                         onChange(true);
                         reload();
                       }}
                     />
                   )}
-                  {p.documents.filter((d) => d.final).map((doc) => (
-                    <RequestSignature
-                      key={doc.id}
-                      doc={doc}
-                      active={overview.publishable && !readOnly && !row.revoked && !expired}
-                      disabled={busy || !overview.canExport}
-                      canTrack={overview.publishable && !readOnly}
-                      state={row.signatures?.find((s) => s.version === doc.id)}
-                      path={path + "/" + row.id}
-                      reload={() => { onChange(); reload(); }}
-                    />
-                  ))}
+                  {p.documents
+                    .filter((d) => d.final)
+                    .map((doc) => (
+                      <RequestSignature
+                        key={doc.id}
+                        doc={doc}
+                        active={
+                          overview.publishable &&
+                          !readOnly &&
+                          !row.revoked &&
+                          !expired
+                        }
+                        disabled={busy || !overview.canExport}
+                        canTrack={overview.publishable && !readOnly}
+                        state={row.signatures?.find(
+                          (s) => s.version === doc.id,
+                        )}
+                        path={path + "/" + row.id}
+                        reload={() => {
+                          onChange();
+                          reload();
+                        }}
+                      />
+                    ))}
                   <details open>
                     <summary>Historique · {row.events.length}</summary>
                     <ol className="portal-log">
@@ -384,9 +439,10 @@ function PortalManager({
                       name="recipient"
                       maxLength={130}
                       value={fields.recipient}
-                      onChange={(e) =>
-                        setFields({ ...fields, recipient: e.target.value })
-                      }
+                      onChange={(e) => {
+                        setAuthorised({});
+                        setFields({ ...fields, recipient: e.target.value });
+                      }}
                       required
                     />
                   </label>
@@ -434,48 +490,114 @@ function PortalManager({
                 <ChooseQuestionnaire
                   optional
                   value={fields.questionnaire}
-                  change={(questionnaire) => setFields({ ...fields, questionnaire })}
+                  change={(questionnaire) =>
+                    setFields({ ...fields, questionnaire })
+                  }
                 />
                 <h3>Documents Word à transmettre</h3>
                 <p>
-                  Vérifiez le contenu, les commentaires, les révisions et les
-                  métadonnées de chaque version. Les versions en attente de visa
-                  ou de correction sont indisponibles.
+                  Chaque fichier est contrôlé à la publication. Vérifiez aussi
+                  son contenu et ses métadonnées. Les notes internes sont
+                  exclues. Une version définitive doit être nettoyée puis visée
+                  si nécessaire. Pour partager des annotations Word en relecture
+                  externe, inspectez le projet.
                 </p>
                 {!overview.documents.length && (
                   <small>Aucune version enregistrée au dossier.</small>
                 )}
                 {overview.documents.map((d) => (
-                  <div key={d.id} className="portal-line">
-                    <label className="portal-check">
-                      <input
-                        type="checkbox"
-                        disabled={!d.available}
-                        checked={d.id in documents}
-                        onChange={(e) => {
-                          const next = { ...documents };
-                          if (e.target.checked) next[d.id] = false;
-                          else delete next[d.id];
-                          setDocuments(next);
-                        }}
-                      />
-                      {d.title} · v{d.number} · {when(d.createdAt)}
-                      {!d.available && " · Indisponible"}
-                    </label>
+                  <div key={d.id}>
+                    <div className="portal-line">
+                      <label className="portal-check">
+                        <input
+                          type="checkbox"
+                          disabled={!d.available}
+                          checked={d.id in documents}
+                          onChange={(e) => {
+                            const next = { ...documents };
+                            if (e.target.checked) next[d.id] = false;
+                            else delete next[d.id];
+                            setAuthorised((old) => ({ ...old, [d.id]: false }));
+                            setDocuments(next);
+                          }}
+                        />
+                        {d.title} · v{d.number} · {when(d.createdAt)}
+                        {!d.available && " · Indisponible"}
+                      </label>
+                      {d.id in documents && (
+                        <select
+                          aria-label={"Statut de " + d.title + " v" + d.number}
+                          value={documents[d.id] ? "final" : "project"}
+                          onChange={(e) => {
+                            setAuthorised((old) => ({ ...old, [d.id]: false }));
+                            setDocuments({
+                              ...documents,
+                              [d.id]: e.target.value === "final",
+                            });
+                          }}
+                        >
+                          <option value="project">Projet</option>
+                          <option value="final">Définitif</option>
+                        </select>
+                      )}
+                    </div>
                     {d.id in documents && (
-                      <select
-                        aria-label={"Statut de " + d.title + " v" + d.number}
-                        value={documents[d.id] ? "final" : "project"}
-                        onChange={(e) =>
-                          setDocuments({
-                            ...documents,
-                            [d.id]: e.target.value === "final",
-                          })
-                        }
-                      >
-                        <option value="project">Projet</option>
-                        <option value="final">Définitif</option>
-                      </select>
+                      <div>
+                        <button
+                          className="text-button"
+                          type="button"
+                          onClick={() => void inspect(d.id)}
+                        >
+                          Inspecter le Word · {d.title} v{d.number}
+                        </button>
+                        {checks[d.id] && (
+                          <div role="status">
+                            {checks[d.id]?.hidden ? (
+                              <p>
+                                Texte masqué détecté. Préparez une copie
+                                nettoyée.
+                              </p>
+                            ) : checks[d.id]?.annotations.length ? (
+                              <>
+                                <p>
+                                  Présence de{" "}
+                                  {checks[d.id]?.annotations.join(", ")}.
+                                </p>
+                                {documents[d.id] ? (
+                                  <p>
+                                    Préparez une copie nettoyée et vérifiez ses
+                                    visas.
+                                  </p>
+                                ) : (
+                                  <label className="portal-check">
+                                    <input
+                                      type="checkbox"
+                                      required
+                                      checked={!!authorised[d.id]}
+                                      onChange={(e) =>
+                                        setAuthorised({
+                                          ...authorised,
+                                          [d.id]: e.target.checked,
+                                        })
+                                      }
+                                    />
+                                    J’ai relu ces annotations et autorise leur
+                                    transmission à{" "}
+                                    {fields.recipient || "ce destinataire"} pour
+                                    relecture externe. Cette décision sera
+                                    enregistrée.
+                                  </label>
+                                )}
+                              </>
+                            ) : (
+                              <p>
+                                Aucun commentaire, suivi de modification ou
+                                texte masqué détecté.
+                              </p>
+                            )}
+                          </div>
+                        )}
+                      </div>
                     )}
                   </div>
                 ))}

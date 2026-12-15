@@ -16,6 +16,9 @@ function fixture(t, server = false) {
   const dir = mkdtempSync(join(tmpdir(), "pt-image-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const config = join(dir, "install.env");
+  writeFileSync(join(dir, "lsof"), '#!/bin/sh\n[ -n "$OCCUPIED" ]\n', {
+    mode: 0o700,
+  });
   const kit = join(dir, "kit");
   const backup = join(dir, "backup");
   writeFileSync(join(dir, "logger"), "#!/bin/sh\nexit 0\n", { mode: 0o700 });
@@ -25,6 +28,16 @@ function fixture(t, server = false) {
 set -eu
 printf '%s\\n' "$*" >> "$HOME/calls"
 case "$*" in
+  "info --format {{.OSType}}/{{.Architecture}}") echo "\${PLATFORM:-linux/arm64}" ;;
+  "info --format {{.MemTotal}}") echo 5400000000 ;;
+  "compose version --short") echo "\${COMPOSE_VERSION:-2.25.0}" ;;
+  "volume ls "*) printf '%s' "\${PREVIOUS:-}" ;;
+  "ps -aq "*) printf '%s' "\${IN_USE:-}" ;;
+  "compose "*" ps -a -q app") echo app-container ;;
+  "inspect "*" app-container") echo "running / \${HEALTH:-healthy}" ;;
+  "run "*" --entrypoint /bin/df "*)
+    if [ -n "\${COLD:-}" ] && [ ! -f "$HOME/install.env" ]; then exit 1; fi
+    echo '/dev/fixture 30000000 28000000 2000000 93% /' ;;
   "image inspect "*)
     case "$5" in
       "$REGISTRY") [ -f "$HOME/pulled" ] || exit 1 ;;
@@ -257,4 +270,82 @@ test("Aucun tag, autre dépôt, ID tronqué ou argument arbitraire ne passe à D
     );
   }
   assert.doesNotMatch(calls(), /^image |^run | build /m);
+});
+
+test("Diagnostic local sans téléchargement ni écriture de configuration", (t) => {
+  const { run, calls, config } = fixture(t);
+  const stdout = String(run("doctor"));
+  assert.match(stdout, /Diagnostic technique de disponibilité/);
+  assert.match(stdout, /Contexte Docker actif/);
+  assert.match(stdout, /linux\/arm64/);
+  assert.match(stdout, /6 Go de mémoire/);
+  assert.match(stdout, /Disque local/);
+  assert.match(stdout, /Disque du moteur Docker : 1953/);
+  assert.match(stdout, /15 Go/);
+  assert.match(stdout, /8090 et 8091/);
+  assert.throws(() => readFileSync(config), /ENOENT/);
+  assert.doesNotMatch(calls(), /image pull| build | up |--env-file/);
+  assert.match(calls(), /--pull=never --network none --read-only/);
+  assert.throws(
+    () => run("doctor", { PLATFORM: "windows/amd64" }),
+    /Plateforme/,
+  );
+  assert.throws(
+    () => run("doctor", { COMPOSE_VERSION: "v1.29.2" }),
+    /Compose 2/,
+  );
+  assert.throws(() => run("doctor", { OCCUPIED: "1" }), /Port 8090 déjà/);
+  assert.match(String(run("doctor", { COMPOSE_VERSION: "v2.23.1" })), /2.24.4/);
+  assert.doesNotMatch(
+    String(run("doctor", { COMPOSE_VERSION: "2.24.4" })),
+    /recommandé pour Docker Hub/,
+  );
+});
+
+test("Le premier téléchargement permet de mesurer le disque Docker avant la construction", (t) => {
+  const { run, calls } = fixture(t);
+  const stdout = String(run("install", { COLD: "1" }));
+  assert.match(stdout, /Disque du moteur Docker : espace inconnu/);
+  assert.match(stdout, /Disque du moteur Docker : 1953/);
+  assert.match(
+    calls(),
+    /node -e [\s\S]*--entrypoint \/bin\/df [\s\S]*build app editor/,
+  );
+});
+
+test("Installation en une commande et diagnostic après démarrage", (t) => {
+  const { run, calls, config } = fixture(t);
+  assert.throws(
+    () => run("install", { PREVIOUS: "pt-test_app-data" }),
+    /volumes existent/,
+  );
+  assert.throws(
+    () => run("install", { IN_USE: "pt-test-app" }),
+    /Nom de projet déjà/,
+  );
+  assert.throws(
+    () => run("install", { PERITUMIA_APP_PORT: "8091" }),
+    /distincts/,
+  );
+  assert.throws(() => run("install", {}, "--autre"), /Usage/);
+  assert.doesNotMatch(calls(), / build | up |node -e/);
+  const output = String(run("install"));
+  assert.match(output, /Peritumia est prêt/);
+  assert.doesNotMatch(output, /fakeoffice/);
+  assert.match(calls(), /build app editor/);
+  const before = readFileSync(config, "utf8");
+  assert.throws(() => run("install"), /Installation existante/);
+  assert.match(String(run("doctor")), /app : running \/ healthy/);
+  assert.throws(
+    () => run("doctor", { HEALTH: "unhealthy" }),
+    /Service en échec/,
+  );
+  assert.equal(readFileSync(config, "utf8"), before);
+});
+test("Le raccourci install respecte le choix du profil et de l’image", (t) => {
+  const localSetup = fixture(t);
+  localSetup.run("install", { REGISTRY: published }, "--docker-hub");
+  assert.match(localSetup.calls(), /compose\.docker-hub\.yaml up --no-build/);
+  const serverSetup = fixture(t, true);
+  assert.throws(() => serverSetup.run("install"), /réservé au mode local/);
 });

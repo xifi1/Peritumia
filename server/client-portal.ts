@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { inspectCommunication, requireCleanWord } from "./word-communication";
+import { isInternalDocument } from "./internal-documents";
 import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
@@ -42,15 +45,16 @@ import type {
 } from "../shared/client-portal";
 
 db.exec(`
+CREATE TABLE IF NOT EXISTS client_portal_word_checks (
+  link_id TEXT NOT NULL REFERENCES client_portals(link_id) ON DELETE CASCADE,
+  version_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  sha256 TEXT NOT NULL, generated BLOB, PRIMARY KEY(link_id,version_id)
+);
 CREATE TABLE IF NOT EXISTS client_portal_events (
  id INTEGER PRIMARY KEY, link_id TEXT NOT NULL REFERENCES client_portals(link_id) ON DELETE CASCADE,
  at TEXT NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, document_id TEXT, nonce TEXT, UNIQUE(link_id, nonce)
 );
 CREATE INDEX IF NOT EXISTS client_portal_events_by_link ON client_portal_events(link_id,id);
-CREATE TRIGGER IF NOT EXISTS close_portal_after_closure AFTER UPDATE OF data ON records
-WHEN NEW.kind='matters' AND json_extract(NEW.data,'$.closedAt') IS NOT NULL BEGIN
- UPDATE client_deposit_links SET revoked=1 WHERE matter_id=NEW.id AND id IN (SELECT link_id FROM client_portals);
-END;
 CREATE TRIGGER IF NOT EXISTS record_portal_revocation AFTER UPDATE OF revoked ON client_deposit_links
 WHEN OLD.revoked=0 AND NEW.revoked=1 BEGIN
  INSERT INTO client_portal_events(link_id,at,kind,text) SELECT link_id,strftime('%Y-%m-%dT%H:%M:%fZ','now'),'revoke','' FROM client_portals WHERE link_id=NEW.id;
@@ -60,19 +64,11 @@ WHEN NEW.state='pending' AND OLD.state<>'pending' BEGIN
  INSERT INTO client_portal_events(link_id,at,kind,text) SELECT link_id,strftime('%Y-%m-%dT%H:%M:%fZ','now'),'upload',NEW.label FROM client_portals WHERE link_id=NEW.link_id;
 END;
 `);
-for (const operation of ["INSERT", "UPDATE"]) {
-  db.exec(`CREATE TRIGGER IF NOT EXISTS close_portal_after_policy_${operation} AFTER ${operation} ON matter_policies BEGIN
- UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND matter_id=NEW.matter_id AND id IN (SELECT link_id FROM client_portals);
- END`);
-}
 {
   for (const [operation, condition] of [
     ["DELETE", ""],
     ["UPDATE", "WHEN NEW.role='reader'"],
   ]) {
-    db.exec(`CREATE TRIGGER IF NOT EXISTS close_portal_after_membership_${operation} AFTER ${operation} ON memberships ${condition} BEGIN
- UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND id IN (SELECT link_id FROM client_portals WHERE actor=OLD.user_id AND workspace_id=OLD.workspace_id);
- END`);
     db.exec(`CREATE TRIGGER IF NOT EXISTS close_questionnaire_after_membership_${operation} AFTER ${operation} ON memberships ${condition} BEGIN
  UPDATE client_questionnaires SET revoked=1,sealed=NULL WHERE file_id IN (SELECT id FROM intake_files WHERE owner_id=OLD.user_id AND workspace_id=OLD.workspace_id);
  END`);
@@ -132,7 +128,7 @@ function ready(id: string, version: string) {
 // A public request can project only a specific published snapshot in its original
 // matter. The current head and the author's session are never exposed.
 function versionRow(id: string, version: string, withContent = false) {
-  return db
+  const row = db
     .prepare(
       `SELECT v.id,json_extract(v.data,'$.number') number,
  json_extract(v.data,'$.title') title, json_extract(v.data,'$.createdAt') createdAt, d.id parent
@@ -142,6 +138,7 @@ function versionRow(id: string, version: string, withContent = false) {
  WHERE v.kind='draftVersions' AND v.id=? AND m.id=? AND json_extract(v.data,'$.draft.matterId')=m.id`,
     )
     .get(version, id);
+  return row && !isInternalDocument(String(row.parent)) ? row : undefined;
 }
 function events(id: string, publicOnly = false): PortalEvent[] {
   return db
@@ -173,7 +170,7 @@ export function portalOverview(id: string): PortalOverview {
   const publishable = !matter.closedAt && canExport;
   const documents = publishable
     ? list<Draft>("drafts")
-        .filter((d) => d.matterId === id)
+        .filter((d) => d.matterId === id && !isInternalDocument(d.id))
         .flatMap((d) =>
           draftVersions(d.id).map((v) => ({
             id: v.id,
@@ -216,26 +213,101 @@ const publishSchema = depositSelection
     instruction: z.string().trim().max(1500),
     questionnaire: forms.questionnaireSchema.optional(),
     documents: z
-      .array(z.strictObject({ id: z.uuid(), final: z.boolean() }))
+      .array(
+        z.strictObject({
+          id: z.uuid(),
+          final: z.boolean(),
+          annotations: z
+            .strictObject({
+              sha256: z.string().regex(/^[a-f0-9]{64}$/),
+              recipient: z.string().trim().min(1).max(130),
+              confirmed: z.literal(true),
+            })
+            .optional(),
+        }),
+      )
       .max(25),
     fees: z.number().int().positive().nullable(),
     confirmed: z.literal(true),
   })
   .strict();
-export function publishPortal(id: string, input: unknown): PortalAccess {
+const hash = (bytes: Buffer | string) =>
+  createHash("sha256").update(bytes).digest("hex");
+
+function publishableVersion(id: string, version: string) {
+  if (access(id, true).closedAt) throw stale();
+  if (!mayExport(id))
+    throw fail("Publication réservée au responsable des exports.", 403);
+  const v = versionRow(id, version, true);
+  if (
+    !v ||
+    !canReadDraftVersion(String(v.parent), version) ||
+    !ready(id, version)
+  )
+    throw stale();
+  return v;
+}
+
+async function prepareWord(id: string, version: string) {
+  const v = publishableVersion(id, version);
+  const data = JSON.parse(String(v.content));
+  const content = data.base64
+    ? Buffer.from(data.base64, "base64")
+    : await htmlToWord(data.draft.html);
+  await screenDocument(content);
+  const inspection = await inspectCommunication(content);
+  const source = hash(String(v.content));
+  if (source !== hash(String(publishableVersion(id, version).content)))
+    throw stale();
+  return {
+    inspection,
+    source,
+    generated: data.base64 ? null : content,
+    size: content.length,
+  };
+}
+export async function inspectPortalDocument(id: string, version: string) {
+  return (await prepareWord(id, version)).inspection;
+}
+
+export async function publishPortal(
+  id: string,
+  input: unknown,
+): Promise<PortalAccess> {
   const body = publishSchema.parse(input);
+  if (access(id, true).closedAt) throw stale();
+  if (new Set(body.documents.map((d) => d.id)).size !== body.documents.length)
+    throw stale();
+  const prepared = new Map<string, Awaited<ReturnType<typeof prepareWord>>>();
+  let total = 0;
+  for (const doc of body.documents) {
+    const checked = await prepareWord(id, doc.id);
+    const { inspection } = checked;
+    if (
+      doc.annotations &&
+      (doc.final ||
+        !inspection.annotations.length ||
+        doc.annotations.sha256 !== inspection.sha256 ||
+        doc.annotations.recipient !== body.recipient)
+    )
+      throw stale();
+    if (inspection.hidden || doc.final || !doc.annotations)
+      requireCleanWord(inspection);
+    total += checked.size;
+    if (total > 128 * 1024 * 1024)
+      throw fail(
+        "Répartissez les documents en lots de 128 Mo au maximum.",
+        413,
+      );
+    prepared.set(doc.id, checked);
+  }
   return atomic(() => {
     const a = currentAccess(true);
     if (access(id).closedAt) throw stale();
     requireMatterExport(id);
     const documents = body.documents.map((d) => {
-      const v = versionRow(id, d.id);
-      if (
-        !v ||
-        !canReadDraftVersion(String(v.parent), d.id) ||
-        !ready(id, d.id)
-      )
-        throw stale();
+      const v = publishableVersion(id, d.id);
+      if (hash(String(v.content)) !== prepared.get(d.id)?.source) throw stale();
       requireMatterExport(id, d.id);
       return {
         id: d.id,
@@ -245,8 +317,6 @@ export function publishPortal(id: string, input: unknown): PortalAccess {
         final: d.final,
       };
     });
-    if (new Set(documents.map((d) => d.id)).size !== documents.length)
-      throw stale();
     const statement = body.fees === null ? null : fees(id);
     if (
       statement &&
@@ -293,8 +363,31 @@ export function publishPortal(id: string, input: unknown): PortalAccess {
       JSON.stringify(content),
     );
     tokenLink(link.token);
-    if (body.questionnaire) forms.addPortalQuestionnaire(link, body.questionnaire);
+    if (body.questionnaire)
+      forms.addPortalQuestionnaire(link, body.questionnaire);
     event(link.id, "publish");
+    // Save the exact checked bytes when generating a DOCX from HTML. A native
+    // immutable Word version already contains those bytes. Never regenerate it.
+    for (const [version, { inspection, generated }] of prepared) {
+      db.prepare(
+        "INSERT INTO client_portal_word_checks(link_id,version_id,sha256,generated) VALUES(?,?,?,?)",
+      ).run(link.id, version, inspection.sha256, generated);
+      if (inspection.annotations.length) {
+        event(
+          link.id,
+          "annotations",
+          inspection.annotations.join(", ") + " · SHA-256 " + inspection.sha256,
+          version,
+        );
+        auditMatter(
+          id,
+          "Relecture externe avec annotations autorisée · accès " +
+            link.id +
+            " · version " +
+            version,
+        );
+      }
+    }
     auditMatter(id, "Espace client ouvert · " + link.id);
     // Split a 256-bit capability for delivery via two independent channels.
     // Only the hash of the whole capability is kept by the server.
@@ -360,9 +453,9 @@ export function publicPortal(token: string, recordVisit = true): PublicPortal {
     progress: forms.portalProgress(link.id),
     labels: deposit.items.map((i) => i.label),
     documents,
-    signatures: signatures.states(link.id).filter((s) =>
-      documents.some((d) => d.id === s.version),
-    ),
+    signatures: signatures
+      .states(link.id)
+      .filter((s) => documents.some((d) => d.id === s.version)),
     publishedAt,
     expiresAt: link.expiresAt,
     privacyNotice: deposit.privacyNotice,
@@ -459,11 +552,28 @@ function limitDownloads(linkId: string) {
 export async function portalFile(token: string, id: string) {
   const { link, html, base64 } = fileGrant(token, id);
   limitDownloads(link.id);
+  const saved = db
+    .prepare(
+      "SELECT sha256,generated FROM client_portal_word_checks WHERE link_id=? AND version_id=?",
+    )
+    .get(link.id, id);
   const content = base64
     ? Buffer.from(base64, "base64")
-    : await htmlToWord(html);
+    : saved?.generated
+      ? Buffer.from(saved.generated as Uint8Array)
+      : await htmlToWord(html);
+  if (saved && hash(content) !== saved.sha256) throw unavailable();
   await screenDocument(content, undefined, link.workspaceId);
-  fileGrant(token, id);
+  if (!saved) {
+    // Pre-existing publications have no recorded authorisation for annotations.
+    try {
+      requireCleanWord(await inspectCommunication(content));
+    } catch {
+      throw unavailable();
+    }
+  }
+  const current = fileGrant(token, id);
+  if (current.base64 !== base64 || current.html !== html) throw unavailable();
   event(link.id, "download", "", id);
   return content;
 }
@@ -476,31 +586,65 @@ clientPortalApi.get(contactPath, (req, res) =>
 clientPortalApi.post(contactPath, (req, res) =>
   res.json(atomic(() => forms.publishContact(req.params.file, req.body))),
 );
-clientPortalApi.post("/contacts/:file/questionnaire/:form/revoke", (req, res) => {
-  atomic(() => forms.revokeContact(req.params.file, req.params.form));
-  res.json({ ok: true });
-});
+clientPortalApi.post(
+  "/contacts/:file/questionnaire/:form/revoke",
+  (req, res) => {
+    atomic(() => forms.revokeContact(req.params.file, req.params.form));
+    res.json({ ok: true });
+  },
+);
 clientPortalApi.post("/contacts/:file/questionnaire/:form/check", (req, res) =>
-  res.json(forms.checkQuestionnaire({fileId:req.params.file}, req.params.form, req.body)),
+  res.json(
+    forms.checkQuestionnaire(
+      { fileId: req.params.file },
+      req.params.form,
+      req.body,
+    ),
+  ),
 );
 clientPortalApi.post("/contacts/:file/questionnaire/:form/review", (req, res) =>
-  res.json(atomic(() => forms.reviewQuestionnaire({fileId:req.params.file}, req.params.form, req.body))),
+  res.json(
+    atomic(() =>
+      forms.reviewQuestionnaire(
+        { fileId: req.params.file },
+        req.params.form,
+        req.body,
+      ),
+    ),
+  ),
 );
 clientPortalApi.post("/:id/client/portal/:link/check", (req, res) =>
-  res.json(forms.checkQuestionnaire({matterId:req.params.id}, req.params.link, req.body)),
+  res.json(
+    forms.checkQuestionnaire(
+      { matterId: req.params.id },
+      req.params.link,
+      req.body,
+    ),
+  ),
 );
 clientPortalApi.post("/:id/client/portal/:link/review", (req, res) =>
-  res.json(atomic(() => {
-    const result = forms.reviewQuestionnaire({matterId:req.params.id}, req.params.link, req.body);
-    event(req.params.link, "reviewed");
-    return result;
-  })),
+  res.json(
+    atomic(() => {
+      const result = forms.reviewQuestionnaire(
+        { matterId: req.params.id },
+        req.params.link,
+        req.body,
+      );
+      event(req.params.link, "reviewed");
+      return result;
+    }),
+  ),
 );
 clientPortalApi.get("/:id/client/portal", (req, res) =>
   res.json(portalOverview(req.params.id)),
 );
-clientPortalApi.post("/:id/client/portal", (req, res) =>
-  res.json(publishPortal(req.params.id, req.body)),
+clientPortalApi.post("/:id/client/portal/inspect", async (req, res) =>
+  res.json(
+    await inspectPortalDocument(req.params.id, z.uuid().parse(req.body.id)),
+  ),
+);
+clientPortalApi.post("/:id/client/portal", async (req, res) =>
+  res.json(await publishPortal(req.params.id, req.body)),
 );
 clientPortalApi.post("/:id/client/portal/:link/revoke", (req, res) =>
   res.json(revokePortal(req.params.id, req.params.link)),
@@ -508,18 +652,32 @@ clientPortalApi.post("/:id/client/portal/:link/revoke", (req, res) =>
 const bearer = (value: string | undefined) =>
   value?.match(/^Bearer ([\w-]{43})$/)?.[1] ?? "";
 export const signatures = createPortalSignatures({
-  clientPortalApi, publicClientPortalApi, bearer, grant, publicPortal,
-  access, ready, versionRow, atomic, event, limitDownloads,
+  clientPortalApi,
+  publicClientPortalApi,
+  bearer,
+  grant,
+  publicPortal,
+  access,
+  ready,
+  versionRow,
+  atomic,
+  event,
+  limitDownloads,
 });
 publicClientPortalApi.get("/", (req, res) =>
   res.json(publicPortal(bearer(req.get("authorization")))),
 );
 publicClientPortalApi.post("/questionnaire", (req, res) =>
-  res.json(atomic(() => {
-    const {revision,submittedAt,portalId} = forms.updateQuestionnaire(bearer(req.get("authorization")), req.body);
-    if (submittedAt && portalId) event(portalId, "answered");
-    return {revision, submittedAt};
-  })),
+  res.json(
+    atomic(() => {
+      const { revision, submittedAt, portalId } = forms.updateQuestionnaire(
+        bearer(req.get("authorization")),
+        req.body,
+      );
+      if (submittedAt && portalId) event(portalId, "answered");
+      return { revision, submittedAt };
+    }),
+  ),
 );
 publicClientPortalApi.post("/messages", (req, res) =>
   res.json(sendPortalMessage(bearer(req.get("authorization")), req.body)),

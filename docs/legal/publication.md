@@ -47,3 +47,7 @@ Sources consultées le 1er octobre 2026 :
 - [Vercel — politique de conservation et coordonnées](https://vercel.com/legal/privacy-notice)
 - [Vercel — accord de traitement des données](https://vercel.com/legal/dpa)
 - [AGPLv3 — texte de licence](https://www.gnu.org/licenses/agpl-3.0.en.html)
+
+## Mise à jour des sources du 15 décembre 2026
+
+La [revue globale](revue-globale.md) couvre les 75 fiches, les parcours installés et les traitements de la vitrine. Le catalogue distingue les simulations du suivi comptable réel. Le site compilé définit `no-referrer`. Le consentement ne déclenche la mesure que sur les quatre pages prévues. Le texte du 15 décembre complète la notice du site et distingue les informations à remettre par le cabinet. Le statut de l’éditeur et les durées déclarées ci-dessus restent des hypothèses à revalider en cas de changement. Aucun changement de production n’est impliqué par cette revue locale.

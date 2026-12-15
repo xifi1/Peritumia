@@ -1,5 +1,5 @@
 import { PublicError } from "./public-error";
-import { requireMatterExport } from "./matter-policy";
+import { mayExport, requireMatterExport } from "./matter-policy";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
@@ -186,6 +186,11 @@ export function applyRequestTemplate(matterId: string, templateId: string) {
 }
 export function prepareClientLetter(matterId: string, input: unknown) {
   const { reference } = requireMatter(matterId, true);
+  if (!mayExport(matterId))
+    throw fail(
+      "Les courriers externes sont réservés au responsable des exports de ce dossier.",
+      403,
+    );
   const value = letter.parse(input);
   const data = clientFollowup(matterId);
   const facts = value.facts.map((item) => {
@@ -202,6 +207,8 @@ export function prepareClientLetter(matterId: string, input: unknown) {
     if (!request) throw conflict();
     return request;
   });
+  if (new Set(pending.map((r) => r.provider)).size > 1)
+    throw fail("Choisissez un seul destinataire par courrier.");
   if (
     value.kind === "reminder" &&
     (!pending.length || facts.length || value.actions || value.next)

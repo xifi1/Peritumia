@@ -1,4 +1,9 @@
-import { orderedFees, type FeeEntry } from "./matter-fees";
+import {
+  orderedFees,
+  type FeeEntry,
+  type Receipt,
+  type Correction,
+} from "./matter-fees";
 
 export const treatmentLabels = {
   charge: "Facturer",
@@ -27,10 +32,19 @@ export type Batch = Allocation & {
   date: string;
   note: string;
   invoice?: { reference: string; due: string };
-  payments: { date: string; cents: number; reference: string }[];
+  payments: {
+    date: string;
+    cents: number;
+    reference: string;
+    allocationId?: string;
+    debtorId?: string;
+    receipt?: Receipt;
+    reversal?: Correction;
+  }[];
   reminders: { date: string; balance: number; message: string }[];
 };
 export type Billing = {
+  trialReceipts?: boolean;
   revision: number;
   statementRevision: number;
   batches: Batch[];
@@ -45,13 +59,18 @@ export function dayInParis() {
   );
 }
 export function balance(batch: Batch) {
-  return batch.total - batch.payments.reduce((sum, p) => sum + p.cents, 0);
+  return (
+    batch.total -
+    batch.payments.reduce((sum, p) => sum + (p.reversal ? 0 : p.cents), 0)
+  );
 }
 export function statusOf(batch: Batch, today = dayInParis()) {
   if (!balance(batch)) return "Soldé";
   if (!batch.invoice) return "À facturer";
   if (batch.invoice.due < today) return "En retard";
-  return batch.payments.length ? "Règlement partiel" : "En attente";
+  return batch.payments.some((p) => !p.reversal)
+    ? "Règlement partiel"
+    : "En attente";
 }
 export function lockedLines(batches: Batch[]) {
   const locked = new Map<string, number>();

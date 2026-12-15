@@ -46,6 +46,9 @@
   line-height: 1.45;
   font-weight: 500;
 }
+.lab-pane :is(.visit-action, .visit-link, h2, .lab-result) {
+  scroll-margin-block: 16px;
+}
 .lab-pane .visit-action {
   min-height: 40px;
   line-height: 1.4;
@@ -226,6 +229,7 @@
   }
   .lab-pane .visit-action,
   .lab-pane .visit-link,
+  .lab-options button,
   .lab-check {
     min-height: 42px;
   }

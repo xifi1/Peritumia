@@ -1,4 +1,6 @@
 import { PublicError } from "./public-error";
+import { isTrialWorkspace } from "./trial-status";
+import { createReviewedCopy } from "./internal-documents";
 import { sensitiveValues } from "../shared/sensitive";
 import { securityApi } from "./security-center";
 import { recordSecurity, requireAiEnabled } from "./security-log";
@@ -11,6 +13,9 @@ import { proceduresApi } from "./procedures";
 import { approvalApi } from "./version-approvals";
 import { pendingActions } from "./pending-actions";
 import { documentSharingApi } from "./document-sharing";
+import { documentToolsApi } from "./document-tools";
+import { legalReviewApi } from "./legal-review";
+import { cabinetApi } from "./cabinet";
 import { litigationApi } from "./litigation";
 import { negotiationApi } from "./negotiations";
 import {
@@ -49,6 +54,7 @@ import { assembleContract } from "./contract-assembly";
 import { teamTemplates } from "./team-templates";
 import { teamTemplateApi } from "./team-template-api";
 import { pieceRegister } from "./piece-register";
+import { communicationLabel, safeFilePart } from "../shared/matter-delivery";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
 import { legiStatus, requireLegi } from "./legi-index";
 import { legiWatchApi } from "./legi-watch";
@@ -189,6 +195,16 @@ app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api/client-portal", publicClientPortalApi);
 app.use("/api", requireAuth);
 app.use("/api", (req, res, next) => {
+  const path = req.path.toLowerCase();
+  if (
+    (/^\/(chat|models|keys|openai\/oauth)(\/|$)/.test(path) ||
+      (/^\/connections(\/|$)/.test(path) && req.method !== "GET")) &&
+    isTrialWorkspace(currentAccess().workspaceId)
+  )
+    return void res.status(403).json({ error: "Les connexions à l’IA et à la messagerie sont désactivées pendant l’essai." });
+  next();
+});
+app.use("/api", (req, res, next) => {
   const access = currentAccess();
   const path = req.path.toLowerCase().replace(/\/$/, "");
   const event =
@@ -256,6 +272,9 @@ app.get("/api/pending-actions", (_req, res) => res.json(pendingActions()));
 app.use("/api/account/deposit-notice", depositNoticeApi);
 app.use("/api/office", documentSharingApi);
 app.use("/api/office", approvalApi);
+app.use("/api", documentToolsApi);
+app.use("/api/cabinet", cabinetApi);
+app.use("/api/matters", legalReviewApi);
 app.use("/api/matters", litigationApi);
 app.use("/api", negotiationApi);
 app.use("/api/matters", clientDepositApi);
@@ -319,7 +338,7 @@ app.get("/api/status", (_req, res) => {
     openlegi: openlegiStatus(),
     legi: legiStatus(),
     credentialScope: workspace.kind === "team" ? "team" : "personal",
-    canManageCredentials: access.role === "admin",
+    canManageCredentials: access.role === "admin" && !isTrialWorkspace(access.workspaceId),
     openaiOAuth: openaiOAuthStatus(),
     keys: Object.fromEntries(
       providerIds.map((p) => [
@@ -426,21 +445,27 @@ app.delete("/api/matters/:id", (req, res) => {
 app.post("/api/drafts/assemble", async (req, res) => {
   res.status(201).json(await assembleContract(req.body));
 });
+app.post("/api/drafts/:id/reviewed-copy", (req, res) => {
+  res.status(201).json(createReviewedCopy(uuid.parse(req.params.id), req.body));
+});
 app.post("/api/drafts", (req, res) => {
   currentAccess(true);
   const b = z
     .object({
       id: uuid.optional(),
+      internalOnly: z.literal(true).optional(),
       matterId,
       title: z.string().trim().min(1).max(200),
       html: z.string().max(1000000),
     })
     .parse(req.body);
   requireMatter(b.matterId);
+  if (b.internalOnly && b.id && get("drafts", b.id))
+    throw fail("Créez une note interne distincte.");
   const draft = { ...b, id: b.id || randomUUID(), updatedAt: now() };
   saveDraft(draft);
   invalidateOffice(draft.id);
-  res.json(draft);
+  res.json(get<Draft>("drafts", draft.id));
 });
 app.delete("/api/drafts/:id", (req, res) => {
   remove("drafts", uuid.parse(req.params.id));
@@ -516,6 +541,10 @@ app.patch("/api/pieces/:id", (req, res) => {
   currentAccess(true);
   const metadata = z.object({
     label: z.string().trim().min(1).max(240),
+    communicationLabel: z.string().trim().min(1).max(160).refine(
+      (label) => safeFilePart(label) === label,
+      "Choisissez un intitulé sans caractères réservés ni chemin.",
+    ).nullable().optional(),
     date: z.union([z.iso.date(), z.literal("")]),
     opponentNumber: z.number().int().min(1).max(999999).nullable().optional(),
   });
@@ -529,6 +558,7 @@ app.patch("/api/pieces/:id", (req, res) => {
     if (
       expected.label !== (piece.label || piece.name) ||
       expected.date !== (piece.date || "") ||
+      (changes.communicationLabel !== undefined && expected.communicationLabel !== piece.communicationLabel) ||
       (changes.opponentNumber !== undefined &&
         (expected.opponentNumber ?? null) !== (piece.opponentNumber ?? null))
     )
@@ -548,6 +578,11 @@ app.patch("/api/pieces/:id", (req, res) => {
         "Ce numéro du bordereau adverse est déjà attribué à une autre pièce.",
         409,
       );
+    if (changes.communicationLabel !== undefined && changes.communicationLabel !== piece.communicationLabel) {
+      if (get<Matter>("matters", piece.matterId)?.closedAt)
+        throw fail("Rouvrez le dossier pour modifier la communication.", 409);
+      auditMatter(piece.matterId, (changes.communicationLabel ? "Pièce ouverte à la sélection pour communication · n° " : "Pièce réservée au cabinet · n° ") + piece.number);
+    }
     const updated = { ...piece, ...changes };
     put("pieces", updated);
     db.exec("COMMIT");
@@ -557,14 +592,26 @@ app.patch("/api/pieces/:id", (req, res) => {
     throw e;
   }
 });
-app.get("/api/matters/:id/piece-register.docx", async (req, res) => {
+app.post("/api/matters/:id/piece-register.docx", async (req, res) => {
   const id = uuid.parse(req.params.id);
   const matter = get<Matter>("matters", id);
   if (!matter) throw fail("Dossier introuvable.", 404);
-  const pieces = list<Piece>("pieces").filter((piece) => piece.matterId === id);
-  if (!pieces.length) throw fail("Le dossier ne contient aucune pièce.");
-  const buffer = await pieceRegister(matter, pieces);
+  const chosen = z.array(z.object({
+    id: z.uuid(), label: z.string(), number: z.number().int().positive(), date: z.string(),
+  })).min(1).max(500).parse(req.body.items);
+  if (new Set(chosen.map((item) => item.id)).size !== chosen.length)
+    throw fail("Une pièce est sélectionnée plusieurs fois.");
+  const selection = () => chosen.map((item) => {
+    const piece = get<Piece>("pieces", item.id);
+    if (!piece || piece.matterId !== id || piece.opponentNumber ||
+        communicationLabel(piece) !== item.label || piece.number !== item.number ||
+        (piece.date || "") !== item.date)
+      throw fail("Une pièce est interne, indisponible ou modifiée. Actualisez le dossier.", 409);
+    return piece;
+  });
+  const buffer = await pieceRegister(matter, selection());
   requireMatter(id);
+  selection();
   requireMatterExport(id);
   res.attachment(`bordereau-${matter.reference}.docx`).send(buffer);
 });
@@ -609,11 +656,18 @@ app.post("/api/openlegi/search", async (req, res) => {
     args.page_size = 5;
   }
   if (b.kind === "jorf") args.max_results = 5;
+  const revision = credentialRevision("openlegi");
+  function assertCurrent() {
+    currentAccess();
+    if (credentialRevision("openlegi") !== revision)
+      throw fail("La connexion Openlegi a changé. Relancez la recherche.", 409);
+  }
   const connection = await workspaceOpenlegi();
   if (!connection)
     throw fail("La connexion Openlegi de cet espace n’est pas configurée.");
-  const text = await connection.callTool(names[b.kind], args);
-  currentAccess();
+  assertCurrent();
+  const text = await connection.callTool(names[b.kind], args, assertCurrent);
+  assertCurrent();
   res.json({ text, sources: extractSources(text) });
 });
 

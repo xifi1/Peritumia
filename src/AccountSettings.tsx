@@ -1,3 +1,5 @@
+import InstalledSources from "./InstalledSources";
+import { TrialEntry } from "./TrialWorkspace";
 import { useFlushInputDrafts, useInputDraft } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
@@ -14,10 +16,12 @@ export default function AccountSettings({
   identity,
   onIdentityChange,
   onLogout,
+  blockTrial,
 }: {
   identity: Identity;
   onIdentityChange: (v: Identity) => void;
   onLogout: () => Promise<void>;
+  blockTrial?: boolean;
 }) {
   const [data, setData] = useState<{
     members: Member[];
@@ -75,6 +79,7 @@ export default function AccountSettings({
       {notice && <p role="status">{notice}</p>}
       <section className="settings-panel">
         <h2>Mon compte</h2>
+        <InstalledSources />
         <p>
           <strong>{identity.user.name}</strong> · {identity.user.email}
         </p>
@@ -102,9 +107,11 @@ export default function AccountSettings({
           </select>
         </label>
         <p>
-          {team
-            ? "Les connexions IA et Openlegi sont celles du cabinet. Elles sont administrées pour tous ses membres."
-            : "Cet espace utilise exclusivement vos propres clés API et votre connexion Openlegi."}
+          {identity.workspace.isTrial
+            ? "Espace d’essai partagé. Les connexions à l’IA et à la messagerie sont désactivées. Certains services de recherche et l’éditeur peuvent utiliser le réseau."
+            : team
+              ? "Les connexions IA et Openlegi sont celles du cabinet. Elles sont administrées pour tous ses membres."
+              : "Cet espace utilise exclusivement vos propres clés API et votre connexion Openlegi."}
         </p>
         <p className="field-help" id="account-workspace-help">
           Changer d’espace ferme le document ouvert. Enregistrez vos
@@ -123,6 +130,12 @@ export default function AccountSettings({
           Se déconnecter
         </button>
       </section>
+      <TrialEntry
+        identity={identity}
+        disabled={busy || !!blockTrial}
+        act={act}
+        onIdentityChange={onIdentityChange}
+      />
       {team && (
         <section className="settings-panel">
           <h2>{identity.workspace.name}</h2>
@@ -187,7 +200,7 @@ export default function AccountSettings({
                                 `Abonnements à l’agenda · ${summary.calendars}`,
                                 "",
                                 `Pièces et brouillons conservés dans les dossiers partagés auxquels vous avez accès · ${summary.documents}`,
-                                "Vérifiez aussi les anciens liens sans auteur identifié et les délégations externes.",
+                                "Les questionnaires de premier contact de ce membre seront aussi fermés. Vérifiez séparément ses délégations externes et les copies déjà téléchargées.",
                               ].join("\n"),
                             )
                           )
@@ -325,7 +338,7 @@ export default function AccountSettings({
           )}
         </section>
       )}
-      {team && admin && (
+      {admin && (
         <DepositNoticeSettings
           key={identity.workspace.id}
           workspaceId={identity.workspace.id}

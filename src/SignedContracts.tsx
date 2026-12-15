@@ -479,6 +479,13 @@ function ContractEditor({
             />
           </label>
           {!row.revision && (
+            <p>
+              Vérifiez les signatures, les pouvoirs et la version de l’acte
+              avant de joindre le PDF. L’import conserve le fichier sans
+              authentifier ses signatures.
+            </p>
+          )}
+          {!row.revision && (
             <label>
               Contrat signé (PDF)
               <input

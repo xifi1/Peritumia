@@ -127,23 +127,7 @@ function Action({
       type="button"
       className="visit-action"
       disabled={disabled}
-      onClick={(event) => {
-        const panel = event.currentTarget.closest(".visit-lab");
-        run();
-        // Keep keyboard focus in the current exercise when a step removes its button.
-        requestAnimationFrame(() => {
-          if (!panel?.isConnected || document.activeElement !== document.body)
-            return;
-          const destination =
-            panel.querySelector<HTMLElement>(".lab-result") ??
-            panel
-              .querySelector(".visit-action")
-              ?.closest(".lab-pane")
-              ?.querySelector("h2");
-          destination?.focus({ preventScroll: true });
-          destination?.scrollIntoView({ block: "nearest" });
-        });
-      }}
+      onClick={run}
     >
       {children}
       <ArrowRight size={16} aria-hidden="true" />
@@ -1472,7 +1456,40 @@ const panels: Record<JourneySlug, ComponentType> = {
 export default function Journey({ slug }: { slug: JourneySlug }) {
   const Panel = panels[slug];
   return (
-    <div className="visit-lab">
+    <div
+      className="visit-lab"
+      onClick={(event) => {
+        const trigger = (event.target as Element).closest(
+          "button.visit-action,button.visit-link",
+        );
+        if (!trigger || trigger.hasAttribute("aria-haspopup")) return;
+        const lab = event.currentTarget;
+        // A step can replace its control (including Pause and Refuse), or
+        // insert a long excerpt immediately above a still-focused button.
+        requestAnimationFrame(() => {
+          if (!lab.isConnected) return;
+          const focused = document.activeElement;
+          if (
+            focused !== document.body &&
+            focused !== trigger &&
+            focused !== lab.closest("main")
+          )
+            return;
+          const result = lab.querySelector<HTMLElement>(".lab-result");
+          const destination =
+            result ??
+            (trigger.isConnected
+              ? (trigger as HTMLElement)
+              : lab
+                  .querySelector(".visit-action")
+                  ?.closest(".lab-pane")
+                  ?.querySelector("h2"));
+          if (!destination) return;
+          destination.focus({ preventScroll: true });
+          destination.scrollIntoView({ block: "nearest" });
+        });
+      }}
+    >
       <Panel />
     </div>
   );

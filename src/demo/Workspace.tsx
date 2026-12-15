@@ -241,6 +241,9 @@ export default function DemoWorkspace() {
   const [menu, setMenu] = useState(false);
   const [collapsed, collapse] = useState(false);
   const [finder, search] = useState(false);
+  const shortcut = /Mac|iPhone|iPad/.test(navigator.platform)
+    ? "⌘ K"
+    : "Ctrl K";
   const [reading, open] = useState<Reading>();
   const main = useRef<HTMLElement>(null);
 
@@ -271,6 +274,15 @@ export default function DemoWorkspace() {
     open(undefined);
     const frame = requestAnimationFrame(() => {
       if (!main.current) return;
+      // Changing a filter, question or point of comparison keeps keyboard
+      // focus on that same control when it survives the route change.
+      if (
+        main.current.contains(document.activeElement) &&
+        document.activeElement?.matches(
+          ".visit-prompts select, .visit-prompts a, .visit-issues button[aria-pressed], .segmented button, .visit-lab *",
+        )
+      )
+        return;
       window.scrollTo({ top: 0, behavior: "instant" });
       if (path) main.current.focus({ preventScroll: true });
       main.current
@@ -282,7 +294,7 @@ export default function DemoWorkspace() {
 
   const sidebar = (
     <div className="visit-side">
-      <a className="visit-brand" href="#accueil">
+      <a className="visit-brand" href="#accueil" onClick={() => setMenu(false)}>
         Peritumia<small>Démo</small>
       </a>
       <div className="visit-cabinet">
@@ -394,7 +406,7 @@ export default function DemoWorkspace() {
           >
             <MagnifyingGlass size={17} />
             <span>Tout l’espace</span>
-            <kbd>⌘ K</kbd>
+            <kbd>{shortcut}</kbd>
           </button>
           <span className="visit-mode">
             {page === "parcours" ? (
@@ -418,7 +430,7 @@ export default function DemoWorkspace() {
           <Home open={open} />
         ) : matter && page === "dossiers" ? (
           <MatterPage
-            key={path}
+            key={matter.id + "/" + section}
             matter={matter}
             section={section}
             row={Number(number)}
@@ -447,7 +459,9 @@ export default function DemoWorkspace() {
           </div>
         )}
       </main>
-      {finder && <Finder close={() => search(false)} open={open} />}
+      {finder && (
+        <Finder pages={pages} close={() => search(false)} open={open} />
+      )}
       {reading && (
         <Reader
           key={path}

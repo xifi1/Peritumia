@@ -15,8 +15,15 @@ export const titleOf = (doc: PortalDocument) =>
 export function FeeLines({ fees }: { fees: PortalFees }) {
   return (
     <details className="portal-fees">
-      <summary>Relevé d’honoraires · révision {fees.revision}</summary>
-      <p>Montants TTC. Ce relevé ne vaut pas facture.</p>
+      <summary>
+        Relevé d’activité · honoraires · révision {fees.revision}
+      </summary>
+      <p>
+        Montants TTC. Ce relevé ne vaut ni facture ni compte définitif. Il ne
+        présente pas les règlements de factures ni le solde. Avant tout
+        règlement définitif, consultez le compte détaillé remis séparément par
+        le cabinet.
+      </p>
       {fees.lines.map((l, i) => (
         <div className="portal-line" key={i}>
           <div>

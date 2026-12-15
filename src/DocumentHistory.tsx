@@ -271,17 +271,20 @@ export default function DocumentHistory({
                 <>
                   <h3>{preview.title}</h3>
                   <p className="field-help">
-                    Aperçu du texte. Téléchargez le fichier Word pour consulter
-                    sa mise en page.
+                    {draft.internalOnly
+                      ? "Note interne au cabinet. Préparez une copie relue pour le destinataire."
+                      : "Aperçu du texte. Téléchargez le fichier Word pour consulter sa mise en page."}
                   </p>
                   <pre>{preview.text || "Document vide."}</pre>
-                  <button
-                    className="secondary"
-                    disabled={!!working}
-                    onClick={() => void checkAct()}
-                  >
-                    Contrôler la cohérence de l’acte
-                  </button>
+                  {!draft.internalOnly && (
+                    <button
+                      className="secondary"
+                      disabled={!!working}
+                      onClick={() => void checkAct()}
+                    >
+                      Contrôler la cohérence de l’acte
+                    </button>
+                  )}
                 </>
               ) : (
                 !error && <Busy text="Chargement de l’aperçu…" />
@@ -292,11 +295,13 @@ export default function DocumentHistory({
         {preview && preview.id === selected && (
           <div key={selected}>
             {draft.matterId &&
+              !draft.internalOnly &&
               !readOnly &&
               identity.workspace.role === "admin" && (
                 <PublishExcerpt draft={draft} preview={preview} />
               )}
             <VersionComparison
+              internalOnly={draft.internalOnly}
               matterId={draft.matterId}
               base={base}
               selected={preview}
@@ -402,14 +407,16 @@ export default function DocumentHistory({
         )}
         {working && <Busy text={working} />}
         <div className="modal-footer">
-          <button
-            className="primary"
-            disabled={!!working || preview?.id !== selected}
-            onClick={() => void download()}
-          >
-            <DownloadSimple size={16} />
-            Télécharger cette version
-          </button>
+          {!draft.internalOnly && (
+            <button
+              className="primary"
+              disabled={!!working || preview?.id !== selected}
+              onClick={() => void download()}
+            >
+              <DownloadSimple size={16} />
+              Télécharger cette version
+            </button>
+          )}
           <button
             className="secondary"
             disabled={

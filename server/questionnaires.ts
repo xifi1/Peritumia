@@ -37,6 +37,26 @@ CREATE TABLE IF NOT EXISTS client_questionnaires (
  CHECK((portal_id IS NULL) <> (file_id IS NULL))
 );
 CREATE INDEX IF NOT EXISTS client_questionnaires_file ON client_questionnaires(file_id);
+CREATE INDEX IF NOT EXISTS questionnaire_pending_expiry
+ ON client_questionnaires(expires_at) WHERE sealed IS NOT NULL;
+-- Older private replies have no timestamp. A held or partial clearance
+-- cannot establish permission to continue using a pre-existing link.
+UPDATE client_questionnaires AS q SET revoked=1, sealed=NULL
+WHERE q.file_id IS NOT NULL AND q.revoked=0
+AND NOT EXISTS (SELECT 1 FROM sqlite_schema WHERE type='trigger' AND name='questionnaire_referral_discussion')
+AND NOT EXISTS (
+  SELECT 1 FROM intake_decisions d JOIN intake_files f ON f.id=d.file_id
+  WHERE d.file_id=q.file_id AND d.revision=q.file_revision AND f.owner_id=d.author
+  AND d.outcome='cleared' AND d.source_key=''
+  AND NOT EXISTS (SELECT 1 FROM intake_review_holds h WHERE h.decision_id=d.id)
+  AND d.rowid=(SELECT max(t.rowid) FROM intake_decisions t WHERE t.file_id=d.file_id AND t.author=d.author AND t.revision=d.revision)
+);
+CREATE TRIGGER IF NOT EXISTS questionnaire_referral_discussion
+AFTER UPDATE OF outcome ON intake_referrals
+WHEN NEW.outcome='discuss' AND OLD.outcome<>NEW.outcome BEGIN
+  UPDATE client_questionnaires SET revoked=1,sealed=NULL
+  WHERE file_id=NEW.file_id AND file_revision=NEW.revision;
+END;
 CREATE TRIGGER IF NOT EXISTS questionnaire_file_change AFTER UPDATE OF revision,matter_id ON intake_files
 WHEN NEW.revision<>OLD.revision OR NEW.matter_id IS NOT OLD.matter_id BEGIN
   UPDATE client_questionnaires SET revoked=1,sealed=NULL WHERE file_id=NEW.id;
@@ -49,6 +69,18 @@ CREATE TRIGGER IF NOT EXISTS questionnaire_portal_revoked AFTER UPDATE OF revoke
 WHEN NEW.revoked=1 BEGIN
   UPDATE client_questionnaires SET revoked=1,sealed=NULL WHERE portal_id=NEW.id;
 END;`);
+
+// The link expiry is enforced at read time. Retire only inaccessible drafts,
+// never a submitted answer, its review, or evidence kept by the practice.
+export function expireQuestionnaireDrafts(at = new Date()) {
+  return db
+    .prepare(
+      "UPDATE client_questionnaires SET sealed=NULL WHERE sealed IS NOT NULL AND expires_at<=?",
+    )
+    .run(at.toISOString()).changes;
+}
+expireQuestionnaireDrafts();
+setInterval(() => expireQuestionnaireDrafts(), 60_000).unref();
 
 const text = (max: number) =>
   z

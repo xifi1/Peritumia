@@ -11,7 +11,7 @@ import {
   supportsAssembly,
   type ContractAssemblyRequest,
 } from "../shared/contract-assembly";
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -51,6 +51,7 @@ type Props = {
 };
 export default function WorkflowLibrary(props: Props) {
   const [query, setQuery] = useState("");
+  const searchInput = useRef<HTMLInputElement>(null);
   const [category, setCategory] = useState("Tous");
   const [selected, setSelected] = useState<WorkflowTemplate>();
   const [editing, setEditing] = useState<"create" | "manage" | null>(null);
@@ -185,6 +186,7 @@ export default function WorkflowLibrary(props: Props) {
           <MagnifyingGlass size={18} />
           <input
             aria-label="Rechercher un modèle"
+            ref={searchInput}
             type="search"
             placeholder="Rechercher un modèle…"
             value={query}
@@ -239,6 +241,7 @@ export default function WorkflowLibrary(props: Props) {
               onClick={() => {
                 setQuery("");
                 setCategory("Tous");
+                searchInput.current?.focus();
               }}
             >
               Réinitialiser les filtres

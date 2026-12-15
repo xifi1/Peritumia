@@ -12,11 +12,16 @@ import { workflowTemplates } from "../../shared/workflows";
 export default function Library({ id }: { id: string }) {
   const [query, filter] = useState("");
   const [category, choose] = useState("Tous");
+  const terms = normalize(query).split(" ");
   const selected = workflowTemplates.find((t) => t.id === id);
   const matches = workflowTemplates.filter(
     (t) =>
       (category === "Tous" || t.category === category) &&
-      normalize(t.title + " " + t.description).includes(normalize(query)),
+      terms.every((term) =>
+        normalize([t.title, t.category, t.description].join(" ")).includes(
+          term,
+        ),
+      ),
   );
   if (selected)
     return (

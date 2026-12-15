@@ -15,6 +15,8 @@ export type VersionApproval = {
   requesterName: string;
   reviewerId: string;
   reviewerName: string;
+  delegated?: boolean;
+  originalReviewerName?: string;
   requestedAt: string;
   state: ApprovalState;
   decidedAt: string | null;
@@ -29,6 +31,7 @@ export type ApprovalHistory = {
 };
 
 export type AssignedApproval = {
+  delegatedFor?: string;
   draftId: string;
   versionId: string;
   versionNumber: number;

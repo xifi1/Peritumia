@@ -4,6 +4,7 @@ import { z } from "zod";
 import type { PortalEvent, PortalPublication } from "../shared/client-portal";
 import {
   signedPayload,
+  readSignatureProof,
   type SignatureRequest,
   type SignatureProof,
   type SignatureState,
@@ -91,7 +92,11 @@ export function verifySignature(
 ) {
   try {
     if (expected !== undefined && expected !== proof.payload) return false;
-    if (JSON.parse(proof.payload).pdfHash !== digest(pdf)) return false;
+    if (
+      pdf.subarray(0, 5).toString() !== "%PDF-" ||
+      readSignatureProof(proof).pdfHash !== digest(pdf)
+    )
+      return false;
     const key = createPublicKey({
       type: "spki",
       format: "der",
@@ -113,10 +118,28 @@ export function verifySignature(
 }
 
 export function createPortalSignatures(p: Portal) {
+  function archivedHash(row: Record<string, unknown>) {
+    try {
+      const proof: SignatureProof = JSON.parse(String(row.proof));
+      const data = readSignatureProof(proof);
+      if (
+        row.refused_at ||
+        row.signed_at !== proof.receivedAt ||
+        data.request !== row.id ||
+        data.version !== row.version_id ||
+        signedPayload(JSON.parse(String(row.request)), String(row.signer)) !==
+          proof.payload
+      )
+        return undefined;
+      return digest(JSON.stringify(proof, null, 2));
+    } catch {
+      return undefined;
+    }
+  }
   function states(link: string, cabinet = false): SignatureState[] {
     return db
       .prepare(
-        `SELECT request,signer,signed_at,refused_at,proof,
+        `SELECT id,version_id,request,signer,signed_at,refused_at,proof,
       EXISTS(SELECT 1 FROM signed_contracts sc JOIN client_deposit_links l ON l.matter_id=sc.matter_id
         WHERE l.id=s.link_id AND sc.id=s.id AND sc.signed_bytes=s.pdf) tracked
       FROM portal_signatures s WHERE link_id=?`,
@@ -128,9 +151,7 @@ export function createPortalSignatures(p: Portal) {
           ? {
               signedAt: String(r.signed_at),
               signer: String(r.signer),
-              proofHash: digest(
-                JSON.stringify(JSON.parse(String(r.proof)), null, 2),
-              ),
+              proofHash: archivedHash(r),
             }
           : {}),
         ...(r.refused_at ? { refusedAt: String(r.refused_at) } : {}),
@@ -170,8 +191,22 @@ export function createPortalSignatures(p: Portal) {
     )
       throw unavailable();
     const { draft, base64 } = JSON.parse(String(row.content));
-    const word = base64 ? Buffer.from(base64, "base64") : undefined;
-    const sourceHash = digest(word ?? String(draft.html));
+    const native = base64 ? Buffer.from(base64, "base64") : undefined;
+    const sourceHash = digest(native ?? String(draft.html));
+    const saved = db
+      .prepare(
+        "SELECT sha256,generated FROM client_portal_word_checks WHERE link_id=? AND version_id=?",
+      )
+      .get(link, version);
+    const word =
+      native ??
+      (saved?.generated
+        ? Buffer.from(saved.generated as Uint8Array)
+        : undefined);
+    // Compare the exact Word delivered to the recipient, including documents
+    // generated from HTML. Older signed archives remain recoverable.
+    if (active && (!word || (saved && digest(word) !== saved.sha256)))
+      throw changed();
     return { html: String(draft.html), sourceHash, doc, word };
   }
   async function prepare(
@@ -248,8 +283,11 @@ export function createPortalSignatures(p: Portal) {
       request.version !== version ||
       request.id !== row.id ||
       request.pdfHash !== digest(pdf) ||
+      !!proof !== !!row.signed_at ||
       (row.signed_at &&
         (!proof ||
+          proof.receivedAt !== row.signed_at ||
+          row.refused_at ||
           !verifySignature(
             pdf,
             proof,

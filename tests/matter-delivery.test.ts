@@ -180,11 +180,11 @@ test("Remise figée au destinataire, accusé et dépôt avec originaux du seul d
         .get(form.id)!;
       const zip = await JSZip.loadAsync(stored.archive as Uint8Array);
       assert.deepEqual(
-        await zip.file("Fichiers/001 Reçu.PDF")!.async("nodebuffer"),
+        await zip.file("Fichiers/001 Pièce 1.PDF")!.async("nodebuffer"),
         pdf,
       );
       assert.equal(
-        await zip.file("Fichiers/002 Acte.odt")!.async("string"),
+        await zip.file("Fichiers/002 Pièce 3.odt")!.async("string"),
         "octets acte",
       );
       assert.equal(
@@ -254,11 +254,11 @@ test("Remise figée au destinataire, accusé et dépôt avec originaux du seul d
         await delivery.teleArchive(matterId, filing),
       );
       assert.deepEqual(
-        await batch.file("Fichiers/001 Recu.pdf")!.async("nodebuffer"),
+        await batch.file("Fichiers/001 Piece 1.pdf")!.async("nodebuffer"),
         pdf,
       );
       assert.equal(
-        await batch.file("Fichiers/002 Acte.odt")!.async("string"),
+        await batch.file("Fichiers/002 Piece 3.odt")!.async("string"),
         "octets acte",
       );
       for (const identity of [

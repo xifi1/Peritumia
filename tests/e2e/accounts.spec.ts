@@ -38,9 +38,16 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await expect(
       page.getByRole("heading", { name: "Bienvenue" }),
     ).toBeVisible();
+    await page.getByLabel("Adresse e-mail").fill(email);
+    await page.getByLabel("Mot de passe", { exact: true }).fill("essai local");
     await page
       .getByRole("button", { name: "Créer un compte", exact: true })
       .click();
+    await expect(page.getByLabel("Nom complet")).toBeFocused();
+    await expect(page.getByLabel("Adresse e-mail")).toHaveValue(email);
+    await expect(page.getByLabel("Mot de passe", { exact: true })).toHaveValue(
+      "",
+    );
     await page.getByLabel("Nom complet").fill("Camille Admin");
     await page.getByLabel("Adresse e-mail").fill(email);
     await page.getByLabel("Mot de passe", { exact: true }).fill(password);
@@ -101,6 +108,10 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       .click();
     await member.getByLabel("Nom complet").fill("Alex Lecteur");
     await member.getByLabel("Mot de passe", { exact: true }).fill(password);
+    await expect(member.getByLabel("Nom complet")).toHaveValue("Alex Lecteur");
+    await expect(
+      member.getByLabel("Mot de passe", { exact: true }),
+    ).toHaveValue(password);
     await member.getByRole("button", { name: "Créer mon compte" }).click();
     await member.getByRole("button", { name: "Reprendre plus tard" }).click();
     // The read-only banner is also visible during onboarding. Wait for the

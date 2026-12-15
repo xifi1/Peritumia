@@ -231,7 +231,14 @@ const searchable: Result[] = matters.flatMap((matter) => {
           (kind === "pieces" ? "Pièce n° " + (index + 1) : "Document") +
           " · " +
           title,
-        index: normalize(info + " " + item.title + " " + item.body),
+        index: normalize(
+          [
+            info,
+            kind === "pieces" ? "Pièce n° " + (index + 1) : "Document",
+            item.title,
+            item.body,
+          ].join(" "),
+        ),
         route: id,
         file: { matter, kind, index },
       }),
@@ -257,6 +264,16 @@ const searchable: Result[] = matters.flatMap((matter) => {
         ].join(" "),
       ),
       route: id + "/assistant/" + (i + 1),
+    }),
+  );
+  matter.requests.forEach(({ label, provider, received }, i) =>
+    results.push({
+      title: label,
+      description: "Suivi client · " + title,
+      index: normalize(
+        [info, label, provider, received ? "Reçu" : "En attente"].join(" "),
+      ),
+      route: id + "/client/" + (i + 1),
     }),
   );
   matter.deadlines.forEach((d, i) =>
@@ -286,12 +303,27 @@ for (const item of journeys) {
   });
 }
 
-export function Finder({ open, close }: { open: Open; close: () => void }) {
+export function Finder({
+  open,
+  close,
+  pages,
+}: {
+  open: Open;
+  close: () => void;
+  pages: readonly (readonly [string, string, unknown])[];
+}) {
   const [value, setValue] = useState("");
-  const words = normalize(value).split(" ");
-  const results = searchable.filter((r) =>
+  const query = normalize(value);
+  const words = query.split(" ");
+  const destinations = pages.map(([route, title]) => ({
+    route,
+    title,
+    description: "Navigation",
+    index: normalize(title),
+  }));
+  const results = [...searchable, ...destinations].filter((r) =>
     value.trim()
-      ? words.every((w) => r.index.includes(w))
+      ? !!query && words.every((w) => r.index.includes(w))
       : r.description.startsWith("Dossier ·"),
   );
   function choose(result: Result) {
@@ -308,13 +340,21 @@ export function Finder({ open, close }: { open: Open; close: () => void }) {
       <div
         className="visit-scroll"
         onKeyDown={(event) => {
-          if (!["ArrowDown", "ArrowUp"].includes(event.key)) return;
+          if (
+            event.nativeEvent.isComposing ||
+            event.altKey ||
+            event.metaKey ||
+            event.ctrlKey ||
+            !["ArrowDown", "ArrowUp"].includes(event.key)
+          )
+            return;
           const elements = [
             ...event.currentTarget.querySelectorAll<HTMLElement>(
-              "input,button,a",
+              "input,button.visit-result",
             ),
           ];
           const index = elements.indexOf(event.target as HTMLElement);
+          if (index < 0 || elements.length < 2) return;
           event.preventDefault();
           elements[
             (index + (event.key === "ArrowDown" ? 1 : -1) + elements.length) %
@@ -329,41 +369,52 @@ export function Finder({ open, close }: { open: Open; close: () => void }) {
             autoComplete="off"
             spellCheck={false}
             aria-label="Recherche locale"
-            placeholder="Dossier, pièce, article, parcours…"
+            placeholder="Dossier, pièce, article…"
+            aria-describedby="finder-guide"
             value={value}
             onChange={(event) => setValue(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === "Enter" && results[0]) choose(results[0]);
+              if (
+                !event.nativeEvent.isComposing &&
+                event.key === "Enter" &&
+                results[0]
+              )
+                choose(results[0]);
             }}
           />
         </label>
-        <a
-          className="visit-link visit-search-demo"
-          href={journeyHref("recherche-locale")}
-          onClick={close}
-        >
-          Essayer la recherche sémantique locale <ArrowUpRight size={15} />
-        </a>
-        <p role="status">
-          {!results.length
-            ? "Aucun résultat. Essayez un nom ou une référence."
-            : value.trim()
-              ? results.length + " résultat" + (results.length > 1 ? "s" : "")
-              : "Dossiers du cabinet"}
-        </p>
-        {results.map((r) => (
-          <button
-            key={r.index}
-            className="visit-result"
-            onClick={() => choose(r)}
-          >
-            <span>
-              {r.title}
-              <small>{r.description}</small>
-            </span>
-            <ArrowUpRight size={16} />
-          </button>
-        ))}
+        <div id="finder-guide">↑ ↓ Parcourir · Entrée pour ouvrir</div>
+        <div className="visit-results" key={query}>
+          {!value.trim() && (
+            <a
+              className="visit-link visit-search-demo"
+              href={journeyHref("recherche-locale")}
+              onClick={close}
+            >
+              Essayer la recherche sémantique locale <ArrowUpRight size={15} />
+            </a>
+          )}
+          <p role="status">
+            {!results.length
+              ? "Aucun résultat. Essayez un nom ou une référence."
+              : value.trim()
+                ? results.length + " résultat" + (results.length > 1 ? "s" : "")
+                : "Dossiers du cabinet"}
+          </p>
+          {results.map((r) => (
+            <button
+              key={r.route + r.description + r.title}
+              className="visit-result"
+              onClick={() => choose(r)}
+            >
+              <span>
+                {r.title}
+                <small>{r.description}</small>
+              </span>
+              <ArrowUpRight size={16} />
+            </button>
+          ))}
+        </div>
       </div>
     </Dialog>
   );

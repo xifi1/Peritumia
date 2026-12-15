@@ -1,4 +1,5 @@
 import { PublicError } from "./public-error";
+import { dayInParis } from "../shared/prebilling";
 import { requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { z } from "zod";
@@ -40,13 +41,17 @@ const mission = z
     followUpOn: day,
     contact: plain(180),
     paidOn: day,
-    paidCents: z.number().int().nonnegative().max(99999999999).nullable(),
+    paidCents: z.number().int().positive().max(99999999999).nullable(),
   })
   .refine(
     (data) => !data.paidOn || !data.sentOn || data.sentOn <= data.paidOn,
     { message: "Le paiement précède la transmission." },
   )
-  .refine((data) => (data.paidOn ? !data.followUpOn : data.paidCents === null))
+  .refine((data) =>
+    data.paidOn
+      ? !data.followUpOn || data.certificate === "correction"
+      : data.paidCents === null,
+  )
   .refine((data) => data.certificate !== "correction" || !!data.correction);
 const kind = z.enum(["negotiation", "mediation", "conciliation", "litigation"]);
 const sheet = z
@@ -142,6 +147,12 @@ export function saveAid(matterId: string, input: unknown): AidRow {
   const { id, expected, content } = z
     .object({ id: z.uuid(), expected: version, content: mission })
     .parse(input);
+  const today = dayInParis();
+  if (content.sentOn > today || content.paidOn > today)
+    throw new PublicError(
+      "La transmission et le paiement doivent avoir eu lieu.",
+      400,
+    );
   return {
     ...content,
     id,

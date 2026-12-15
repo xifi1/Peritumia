@@ -1,4 +1,5 @@
 import { PublicError } from "./public-error";
+import { dayInParis } from "../shared/prebilling";
 import { Router } from "express";
 import { z } from "zod";
 import type { Piece } from "../src/types";
@@ -261,6 +262,13 @@ export function saveLitigation(matterId: string, body: unknown) {
         if (input.action === "performance") {
           const item = input.performance;
           if (
+            (item.cents !== null || item.completed) &&
+            item.date > dayInParis()
+          )
+            fail(
+              "Un versement ou une exécution accomplie ne peut pas être daté dans le futur.",
+            );
+          if (
             (old.cents === null) !== (item.cents === null) ||
             (old.cents !== null && item.completed)
           )
@@ -280,7 +288,8 @@ export function saveLitigation(matterId: string, body: unknown) {
         }
         next = { ...old, performances };
       }
-      if ((remainingCents(next) ?? 0) < 0)
+      // Inclure les anciennes lignes à date future dans le plafond de saisie.
+      if ((remainingCents(next, "9999-12-31") ?? 0) < 0)
         fail("Le total des versements dépasse le montant de l’obligation.");
       store(matterId, "obligation", input.expected, old, next);
     }

@@ -11,17 +11,19 @@
   max-width: 100%;
 }
 .deadline-reminders {
-  padding: 10px clamp(16px, 4vw, 56px);
+  padding: 0 clamp(16px, 4vw, 56px);
   border-bottom: 1px solid var(--line);
   background: var(--soft);
   font-size: 14px;
 }
 .deadline-reminders summary {
+  padding-block: 10px;
   cursor: pointer;
   font-weight: 600;
 }
 .deadline-reminders button {
   display: block;
-  margin-top: 6px;
+  min-height: 36px;
+  margin-bottom: 6px;
   text-align: left;
 }

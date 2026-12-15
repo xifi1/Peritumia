@@ -149,11 +149,26 @@ test("Conclusions successives et exécution : sources, isolation, versions, vers
         [],
       );
       assert.equal(post(obligation).obligations[0].revision, 1);
+      const future = { ...entry, date: "2099-01-01" };
+      assert.throws(() => post({ ...payment, performance: future }), {
+        status: 400,
+      });
       assert.throws(
         () => post({ ...payment, performance: { ...entry, proofId: foreign } }),
         { status: 404 },
       );
       const partial = post(payment).obligations[0];
+      const legacy = { ...partial, performances: [future] };
+      assert.equal(remainingCents(legacy), 600000);
+      assert.equal(executionStatus(legacy), "En attente");
+      assert.equal(
+        executionStatus({
+          ...legacy,
+          cents: null,
+          performances: [{ ...future, cents: null, completed: true }],
+        }),
+        "En attente",
+      );
       assert.equal(remainingCents(partial), 400000);
       assert.equal(executionStatus(partial), "Partiellement réglée");
       assert.equal(post(payment).obligations[0].performances.length, 1);

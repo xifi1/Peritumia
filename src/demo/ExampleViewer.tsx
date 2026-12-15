@@ -41,9 +41,17 @@ function excerpt(value: string) {
     .map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part));
 }
 
-function Clause({ panel }: { panel: Extract<Panel, { kind: "clause" }> }) {
-  const [format, setFormat] = useState("CSV");
-  const [delay, setDelay] = useState("dix jours");
+type ClauseValues = { format: string; delay: string };
+function Clause({
+  panel,
+  fields,
+  change,
+}: {
+  panel: Extract<Panel, { kind: "clause" }>;
+  fields: ClauseValues;
+  change: (fields: ClauseValues) => void;
+}) {
+  const { format, delay } = fields;
   const values = new Map(panel.fields);
   values.set("Format", "*" + format + "*");
   values.set("Délai", "*" + delay + "*");
@@ -52,14 +60,20 @@ function Clause({ panel }: { panel: Extract<Panel, { kind: "clause" }> }) {
       <div>
         <label>
           Format
-          <select value={format} onChange={(e) => setFormat(e.target.value)}>
+          <select
+            value={format}
+            onChange={(e) => change({ ...fields, format: e.target.value })}
+          >
             <option>CSV</option>
             <option>JSON</option>
           </select>
         </label>
         <label>
           Délai
-          <select value={delay} onChange={(e) => setDelay(e.target.value)}>
+          <select
+            value={delay}
+            onChange={(e) => change({ ...fields, delay: e.target.value })}
+          >
             <option>dix jours</option>
             <option>cinq jours ouvrés</option>
             <option>quinze jours</option>
@@ -75,10 +89,13 @@ function Clause({ panel }: { panel: Extract<Panel, { kind: "clause" }> }) {
 
 function Relations({
   panel,
+  selected,
+  select,
 }: {
   panel: Extract<Panel, { kind: "relations" }>;
+  selected: number;
+  select: (index: number) => void;
 }) {
-  const [selected, select] = useState(0);
   const node = panel.nodes[selected];
   return (
     <div className="sample-graph">
@@ -110,7 +127,11 @@ function Exhibit({
   panel,
   choice,
   choose,
+  fields,
+  change,
 }: {
+  fields: ClauseValues;
+  change: (fields: ClauseValues) => void;
   panel: Panel;
   choice: number;
   choose: (value: number) => void;
@@ -139,9 +160,9 @@ function Exhibit({
         </div>
       );
     case "relations":
-      return <Relations panel={panel} />;
+      return <Relations panel={panel} selected={choice} select={choose} />;
     case "clause":
-      return <Clause panel={panel} />;
+      return <Clause panel={panel} fields={fields} change={change} />;
     case "stamp":
       return (
         <div className="sample-plan">
@@ -258,6 +279,7 @@ function ExampleBody({
 }) {
   const { context, panels, link } = examples[feature.id];
   const [index, select] = useState(0);
+  const [fields, change] = useState({ format: "CSV", delay: "dix jours" });
   const [choices, setChoices] = useState<Record<number, number>>({});
   const journey = journeys.find(({ slug }) => slug === feature.id);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -278,7 +300,9 @@ function ExampleBody({
   return (
     <>
       <div className="sample-body">
-        <h2 id="sample-name">{feature.title}</h2>
+        <h2 id="sample-name" aria-live="polite">
+          {feature.title}
+        </h2>
         <p className="sample-context">{context}</p>
         <div
           role="tablist"
@@ -316,6 +340,8 @@ function ExampleBody({
             </h3>
             <Exhibit
               panel={panel}
+              fields={fields}
+              change={change}
               choice={choices[index] ?? 0}
               choose={(value) => setChoices({ ...choices, [index]: value })}
             />

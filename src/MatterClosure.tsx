@@ -11,6 +11,7 @@ const kinds: Record<ClosurePoint["kind"], string> = {
   request: "Justificatif demandé",
   check: "Justificatif de passation",
   receipt: "Accusé de remise attendu",
+  thread: "Discussion Word ouverte",
 };
 
 type Props = {
@@ -59,13 +60,17 @@ function ClosureDialog({
   const [error, setError] = useState("");
   const [reload, setReload] = useState(0);
   const [choices, setChoices] = useState<Record<string, string>>({});
+  const [reasons, setReasons] = useState<Record<string, string>>({});
   const autosave = useInputDraft(
     review && !review.closed && !readOnly
       ? "matter-closure-" + review.snapshot
       : null,
     matter.id,
-    { choices },
-    (saved) => setChoices(saved.choices),
+    { choices, reasons },
+    (saved) => {
+      setChoices(saved.choices);
+      setReasons(saved.reasons || {});
+    },
   );
   const url = "/matters/" + matter.id + "/closure";
   useEffect(() => {
@@ -91,6 +96,7 @@ function ClosureDialog({
         action: review.closed ? "reopen" : "close",
         snapshot: review.snapshot,
         assignments,
+        reasons: review.closed ? {} : reasons,
       });
       await autosave.clear();
       onChanged(updated);
@@ -115,14 +121,22 @@ function ClosureDialog({
             <p>
               {review.closed
                 ? "Dossier clos. Les points encore ouverts restent consultables."
-                : "La clôture classe ce dossier dans « Clos ». Les échéances et leurs rappels restent actifs."}
+                : "La clôture classe ce dossier dans « Clos » et révoque les liens de dépôt et les espaces client. Une réouverture ne réactive pas ces liens. Les dépôts reçus restent à vérifier. Les échéances et leurs rappels restent actifs."}
             </p>
             {review.points.length === 0 && (
               <p>
-                Aucune échéance, aucun justificatif ni accusé de remise en
-                attente.
+                Aucune échéance, discussion, demande de justificatif ou remise
+                en attente.
               </p>
             )}
+            {!review.closed &&
+              review.points.some((p) => p.kind === "thread") && (
+                <p>
+                  Résolvez les discussions dans « Commentaires internes » ou
+                  justifiez leur report. Une fois le dossier clos, les fils
+                  passent en lecture seule et les mentions quittent l’accueil.
+                </p>
+              )}
             {review.points.map((point) => {
               const eligible = point.restrictedToCurrentUser
                 ? review.members.filter(
@@ -137,6 +151,25 @@ function ClosureDialog({
                   <div>
                     <small>{kinds[point.kind]}</small>
                     {point.label}
+                    {point.reason && <small>Report · {point.reason}</small>}
+                    {point.kind === "thread" && !review.closed && !readOnly && (
+                      <label>
+                        Motif du report et suites prévues
+                        <textarea
+                          required
+                          maxLength={500}
+                          disabled={busy}
+                          rows={2}
+                          value={reasons[point.key] || ""}
+                          onChange={(e) =>
+                            setReasons({
+                              ...reasons,
+                              [point.key]: e.target.value,
+                            })
+                          }
+                        />
+                      </label>
+                    )}
                     {point.restrictedToCurrentUser &&
                       !readOnly &&
                       !review.closed && (
@@ -208,6 +241,7 @@ function ClosureDialog({
                       <p key={point.key}>
                         {kinds[point.kind]} · {point.label} —{" "}
                         {point.assigneeName}
+                        {point.reason && " · " + point.reason}
                       </p>
                     ))}
                   </div>
@@ -222,7 +256,11 @@ function ClosureDialog({
             <button
               type="button"
               className="text-button"
-              onClick={() => setReload((n) => n + 1)}
+              onClick={() => {
+                setChoices({});
+                setReasons({});
+                setReload((n) => n + 1);
+              }}
             >
               Actualiser le bilan
             </button>

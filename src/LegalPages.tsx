@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { ArrowLeft } from "@phosphor-icons/react";
 import SiteFooter from "./SiteFooter";
+import { SiteShortcuts } from "./SiteHeader";
 import { useInitialAnchor } from "./useInitialAnchor";
 import "./landing.css";
 import "./legal.css";
@@ -93,7 +94,7 @@ export const legalPages: Record<string, LegalPage> = {
     title: "Confidentialité",
     description:
       "Découvrez quelles données le site public Peritumia traite, comment gérer votre choix de mesure d’audience et comment exercer vos droits.",
-    updated: <time dateTime="2026-12-14">14 décembre 2026</time>,
+    updated: <time dateTime="2026-12-15">15 décembre 2026</time>,
     content: (
       <>
         <section>
@@ -182,7 +183,8 @@ export const legalPages: Record<string, LegalPage> = {
             Vercel distingue les visites au moyen d’un identifiant calculé à
             partir de la requête, sans cookie tiers, et l’abandonne après 24
             heures. Le forfait Pro de l’éditeur prévoit un historique standard
-            de 12 mois dans le tableau de bord.{" "}
+            de 12 mois dans le tableau de bord. Cette période de consultation
+            ne garantit pas la suppression de toutes les copies chez l’hébergeur.{" "}
             <a href="https://vercel.com/docs/analytics/privacy-policy">
               Données utilisées par Web Analytics
             </a>
@@ -217,7 +219,8 @@ export const legalPages: Record<string, LegalPage> = {
             leur traitement est automatisé et repose sur votre consentement.
           </p>
           <p>
-            Vous pouvez également{" "}
+            Vous pouvez retirer votre accord pour la mesure d’audience à tout
+            moment. Vous pouvez également{" "}
             <a href="https://www.cnil.fr/fr/plaintes">
               adresser une réclamation à la CNIL
             </a>
@@ -226,6 +229,13 @@ export const legalPages: Record<string, LegalPage> = {
         </section>
         <section id="cabinet">
           <h2>Si votre demande concerne un dossier de cabinet</h2>
+          <p>
+            Cette page décrit le site public. Le cabinet qui exploite une
+            installation fournit sa propre notice, y compris pour les comptes,
+            les questionnaires avant ouverture et les liens de dépôt. Demandez-la
+            avant de saisir des informations. La fin d’un accès ne supprime
+            pas les données déjà reçues, les téléchargements ou les sauvegardes.
+          </p>
           <p>
             Adressez-vous directement au cabinet qui gère le dossier. Il choisit
             où conserver les pièces et les sauvegardes, qui peut y accéder et
@@ -284,8 +294,13 @@ export const legalPages: Record<string, LegalPage> = {
             accessibles au destinataire d’un espace client. Un abonnement à
             l’agenda permet à tout détenteur du lien de lire les dates
             attribuées et leurs repères, sans intitulé de dossier. Si vous
-            utilisez l’assistant IA, le service sélectionné reçoit la demande et
-            les extraits inclus. Ne transmettez à l’IA aucune information
+            utilisez l’assistant IA, le service sélectionné peut recevoir la
+            demande, l’historique, les extraits inclus et les résultats des
+            outils sollicités. Une session temporaire ne limite pas la
+            conservation chez ce prestataire. Une adresse locale d’Ollama ou
+            d’Open WebUI peut relayer des requêtes vers un service distant.
+            Vérifiez la configuration et le modèle effectifs.
+            Ne transmettez à l’IA aucune information
             couverte par le secret professionnel. L’édition d’un document Word
             transmet le document complet à l’instance Euro-Office configurée.{" "}
             <a href="https://github.com/xifi1/Peritumia/blob/main/docs/privacy.md">
@@ -368,6 +383,17 @@ export const legalPages: Record<string, LegalPage> = {
         </section>
         <section>
           <h2>Code et documentation</h2>
+          {import.meta.env.MODE === "production" && (
+            <p>
+              <a href="/peritumia-sources.zip" download>
+                Télécharger les sources de cette installation (ZIP)
+              </a>
+              {" · "}
+              <a href="/peritumia-sources.zip.sha256" download>
+                Empreinte SHA-256
+              </a>
+            </p>
+          )}
           <p>
             Le{" "}
             <a href="https://github.com/xifi1/Peritumia">
@@ -399,9 +425,7 @@ export default function LegalPages({
   useInitialAnchor();
   return (
     <div className="lp lp-legal">
-      <a className="lp-skip" href="#contenu">
-        Aller au contenu
-      </a>
+      <SiteShortcuts />
       <header className="lp-header">
         <a className="lp-wordmark" href="/" aria-label="Peritumia, accueil">
           Peritumia
@@ -411,7 +435,7 @@ export default function LegalPages({
           Retour au site
         </a>
       </header>
-      <main className="lp-legal-main" id="contenu">
+      <main className="lp-legal-main" id="contenu" tabIndex={-1}>
         <p className="lp-eyebrow">Informations sur le projet</p>
         <h1>{page.title}</h1>
         <p className="lp-legal-date">Mise à jour le {page.updated}</p>

@@ -246,6 +246,12 @@ securityApi.post("/respond", (req, res) => {
     } else {
       if (data.revision !== old.revision) throw stale();
       if (data.action === "incident") {
+        // A pre-engagement form has no matter or deposit link yet.
+        db.prepare(
+          `UPDATE client_questionnaires SET revoked=1, sealed=NULL
+           WHERE file_id IN (SELECT id FROM intake_files WHERE workspace_id=?)
+           AND (revoked=0 OR sealed IS NOT NULL)`,
+        ).run(ws);
         db.prepare(
           "UPDATE client_deposit_links SET revoked=1 WHERE revoked=0 AND matter_id IN (SELECT id FROM records WHERE workspace_id=? AND kind='matters')",
         ).run(ws);

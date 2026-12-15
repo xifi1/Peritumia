@@ -1,3 +1,4 @@
+import { isInternalDocument } from "./internal-documents";
 import { PublicError } from "./public-error";
 import {
   auditMatter,
@@ -359,7 +360,7 @@ async function persist(
   s.matterId = draft.matterId;
   s.temporary = false;
   s.revision++;
-  return saved;
+  return get<Draft>("drafts", saved.id)!;
 }
 
 export const officeApi = express.Router();
@@ -476,7 +477,7 @@ officeApi.post("/sessions", async (req, res) => {
   renew(ownedSession(s.id));
   const mid = stored?.matterId ?? s.matterId;
   const allowDownload =
-    !mid || (mayExport(mid) && !policyFor(mid).doubleApproval);
+    !isInternalDocument(s.draftId) && (!mid || (mayExport(mid) && !policyFor(mid).doubleApproval));
   if (mid) auditMatter(mid, "Ouverture du document Word");
   const path = `/office-bridge/${s.id}/${s.capability}`;
   const config = {
@@ -617,7 +618,7 @@ officeApi.post("/sessions/:id/save", async (req, res) => {
     .parse(req.body);
   const before = s.matterId;
   if (
-    !b.url &&
+    !b.url && !isInternalDocument(s.draftId) &&
     (!s.matterId ||
       (mayExport(s.matterId) && !policyFor(s.matterId).doubleApproval))
   )
@@ -635,6 +636,7 @@ officeApi.post("/sessions/:id/export", async (req, res) => {
   const b = z
     .object({ url: z.string().url(), format: z.enum(["docx", "pdf"]) })
     .parse(req.body);
+  if (isInternalDocument(s.draftId)) throw failure("Document interne au cabinet. Préparez une copie revue.", 403);
   const buffer = await download(s, b.url, b.format);
   renew(ownedSession(String(req.params.id)));
   requireMatterExport(

@@ -1,5 +1,13 @@
 import { PublicError } from "./public-error";
-import { requireMatterExport } from "./matter-policy";
+import {
+  checkReceipt,
+  receiptSchema,
+  correctionSchema,
+  trialReceipts,
+  requireTrialReceipts,
+} from "./receipt";
+import { dayInParis } from "../shared/prebilling";
+import { auditMatter, requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { z } from "zod";
@@ -28,6 +36,10 @@ db.exec(`CREATE TABLE IF NOT EXISTS matter_fees (
   matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
   revision INTEGER NOT NULL,
   content TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS advance_corrections (
+ matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+ content TEXT NOT NULL
 )`);
 
 const plain = (max: number) =>
@@ -44,11 +56,14 @@ const entry = z
     date: z.iso.date(),
     cents: z.number().int().min(0).max(99999999999).nullable(),
     approval: plain(400),
+    receipt: receiptSchema.optional(),
   })
+  .refine((e) => !e.receipt || e.kind === "advance")
   .refine((e) => e.kind !== "advance" || (e.cents !== null && e.cents > 0))
   .refine((e) => (e.kind === "agreed" ? !!e.approval : !e.approval));
 
 const update = z.object({
+  correction: correctionSchema.optional(),
   expected: z.number().int().nonnegative(),
   content: z.object({
     scope: plain(4000),
@@ -76,7 +91,7 @@ export function feeStatement(id: string): FeeStatement {
 }
 export function saveFeeStatement(id: string, input: unknown): FeeStatement {
   currentAccess(true);
-  const { expected, content } = update.parse(input);
+  const { expected, content, correction } = update.parse(input);
   db.exec("SAVEPOINT fee_statement");
   try {
     const { revision, ...old } = feeStatement(id);
@@ -93,6 +108,50 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
         "Un autre membre a modifié le relevé. Rechargez-le avant de reprendre la modification.",
         409,
       );
+    const previous = old.entries.filter((e) => e.kind === "advance");
+    const advances = content.entries.filter((e) => e.kind === "advance");
+    const oldById = new Map(previous.map((e) => [e.id, JSON.stringify(e)]));
+    const newById = new Map(advances.map((e) => [e.id, JSON.stringify(e)]));
+    const changed = previous.filter(
+      (e) => newById.get(e.id) !== oldById.get(e.id),
+    );
+    const added = advances.filter(
+      (e) => newById.get(e.id) !== oldById.get(e.id),
+    );
+    if (changed.length || added.length) {
+      requireTrialReceipts();
+      const matter = requireMatter(id);
+      if (matter.closedAt)
+        throw new PublicError("Le dossier est clôturé.", 409);
+      for (const row of added) {
+        checkReceipt(row.receipt, matter.client);
+        if (row.date > dayInParis())
+          throw new PublicError(
+            "Vérifiez la date de réception de la provision.",
+          );
+      }
+      for (const row of changed) {
+        if (!correction)
+          throw new PublicError(
+            "Précisez le motif et la référence comptable de la correction.",
+          );
+        db.prepare("INSERT INTO advance_corrections VALUES(?,?)").run(
+          id,
+          JSON.stringify({
+            ...correction,
+            previous: row,
+            by: currentAccess().userId,
+            at: new Date().toISOString(),
+          }),
+        );
+      }
+      auditMatter(
+        id,
+        changed.length
+          ? "Correction d’une provision fictive"
+          : "Provision fictive enregistrée",
+      );
+    }
     checkLockedLines(id, old.entries, content.entries);
     db.prepare(
       `INSERT INTO matter_fees VALUES (?, ?, ?)
@@ -113,9 +172,12 @@ export function feeStatementWord(matter: Matter, statement: FeeStatement) {
     new Paragraph({ text, heading: HeadingLevel.HEADING_2 });
   const children = [
     new Paragraph({
-      text: "Relevé de diligences et d’honoraires",
+      text: "Relevé d’activité · diligences et honoraires",
       heading: HeadingLevel.TITLE,
     }),
+    new Paragraph(
+      "Ce relevé ne vaut ni facture ni compte définitif. Il ne présente pas les règlements de factures ni le solde. Pour le détail des sommes reçues et de leur affectation, consultez le compte distinct établi par le cabinet avant tout règlement définitif.",
+    ),
     new Paragraph(matter.title),
     new Paragraph(
       [matter.reference, matter.client].filter(Boolean).join(" · "),
@@ -172,9 +234,23 @@ feeApi.get("/:id/fees/prebilling/:batch/export", (req, res) => {
   const csv = prebillCsv(req.params.id, req.params.batch);
   res.attachment("prefacturation.csv").type("text/csv").send(csv);
 });
-feeApi.get("/:id/fees", (req, res) => res.json(feeStatement(req.params.id)));
+function activity(id: string, statement: FeeStatement) {
+  return {
+    ...statement,
+    trialReceipts: trialReceipts(),
+    corrections: db
+      .prepare(
+        "SELECT content FROM advance_corrections WHERE matter_id=? ORDER BY rowid DESC",
+      )
+      .all(id)
+      .map((r) => JSON.parse(String(r.content))),
+  };
+}
+feeApi.get("/:id/fees", (req, res) =>
+  res.json(activity(req.params.id, feeStatement(req.params.id))),
+);
 feeApi.post("/:id/fees", (req, res) =>
-  res.json(saveFeeStatement(req.params.id, req.body)),
+  res.json(activity(req.params.id, saveFeeStatement(req.params.id, req.body))),
 );
 feeApi.get("/:id/fees.docx", async (req, res) => {
   const matter = requireMatter(req.params.id);

@@ -14,7 +14,22 @@ export const feeLabels: Record<FeeKind, string> = {
   agreed: "Travail supplémentaire accepté",
 };
 
+export type Receipt = {
+  payer: string;
+  capacity: "client" | "agent";
+  mandate: string;
+  basis: "instructions" | "default";
+  instructions: string;
+  accounting: string;
+};
+export type Correction = {
+  reason: string;
+  accounting: string;
+  at: string;
+  by: string;
+};
 export type FeeEntry = {
+  receipt?: Receipt;
   id: string;
   kind: FeeKind;
   date: string;
@@ -29,7 +44,11 @@ export type FeeContent = {
   convention: string;
   entries: FeeEntry[];
 };
-export type FeeStatement = FeeContent & { revision: number };
+export type FeeStatement = FeeContent & {
+  revision: number;
+  trialReceipts?: boolean;
+  corrections?: (Correction & { previous: FeeEntry })[];
+};
 
 export function emptyStatement(): FeeStatement {
   return { revision: 0, scope: "", terms: "", convention: "", entries: [] };

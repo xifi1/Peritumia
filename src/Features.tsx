@@ -7,7 +7,7 @@ import {
   X,
 } from "@phosphor-icons/react";
 import SiteFooter from "./SiteFooter";
-import SiteHeader from "./SiteHeader";
+import SiteHeader, { SiteShortcuts } from "./SiteHeader";
 import { normalize } from "./normalizeSearch";
 import { featureCatalog, type Feature } from "./featureCatalog";
 import { journeys } from "./demo/journeys";
@@ -88,6 +88,7 @@ function Contents({
   return (
     <nav
       id="sommaire"
+      tabIndex={-1}
       className="features-contents"
       aria-label="Sommaire des fonctionnalités"
     >
@@ -95,6 +96,7 @@ function Contents({
         <MagnifyingGlass size={18} />
         <input
           ref={input}
+          id="catalogue-recherche"
           type="search"
           autoComplete="off"
           spellCheck={false}
@@ -196,11 +198,9 @@ export default function Features() {
   }
   return (
     <div className="lp features-page">
-      <a className="lp-skip" href="#contenu">
-        Aller au contenu
-      </a>
+      <SiteShortcuts />
       <SiteHeader onFeaturesPage />
-      <main id="contenu" className="features-main">
+      <main id="contenu" className="features-main" tabIndex={-1}>
         <div className="features-intro">
           <div>
             <h1>Les fonctionnalités de Peritumia</h1>
@@ -259,6 +259,7 @@ export default function Features() {
                   onClick={() => {
                     filter("");
                     setRecentOnly(false);
+                    document.getElementById("catalogue-recherche")?.focus();
                   }}
                 >
                   Afficher toutes les fonctionnalités
@@ -300,7 +301,11 @@ export default function Features() {
       <SiteFooter />
       {selected && (
         <Suspense
-          fallback={<p role="status">Ouverture de la démonstration…</p>}
+          fallback={
+            <p className="features-loading" role="status">
+              Ouverture de la démonstration…
+            </p>
+          }
         >
           <Viewer
             feature={selected}

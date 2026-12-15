@@ -45,6 +45,7 @@ function editOf(point: NegotiationPoint): Edit {
 
 export default function NegotiationBoard({
   matterId,
+  internalOnly,
   changeIndex,
   draftId,
   versions,
@@ -54,6 +55,7 @@ export default function NegotiationBoard({
   onClose,
 }: {
   matterId: string;
+  internalOnly?: boolean;
   changeIndex: number;
   draftId: string;
   versions: DraftVersion[];
@@ -345,16 +347,18 @@ export default function NegotiationBoard({
                   Ajouter un point
                 </button>
               )}
-              <button
-                className="secondary"
-                disabled={busy || !points.length}
-                onClick={() => {
-                  setSelection(visible.map((p) => p.id));
-                  setExporting(true);
-                }}
-              >
-                Préparer un export partageable
-              </button>
+              {!internalOnly && (
+                <button
+                  className="secondary"
+                  disabled={busy || !points.length}
+                  onClick={() => {
+                    setSelection(visible.map((p) => p.id));
+                    setExporting(true);
+                  }}
+                >
+                  Préparer un export partageable
+                </button>
+              )}
             </div>
             {!busy && !visible.length && (
               <p>

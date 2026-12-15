@@ -12,13 +12,13 @@ Ne joignez jamais de dossier client, contrat réel, clé API, token, cookie, fic
 
 ## Environnement de développement
 
-Utilisez Node.js 24 LTS, npm et OpenSSL (certificats temporaires des tests SMTP). La CI utilise Linux ; Chrome est utilisé par défaut sur macOS, Chromium de Playwright sur Linux.
+Pour reproduire la CI, utilisez Node.js 24 LTS à partir de la version 24.24.0, npm et OpenSSL (certificats temporaires des tests SMTP). La CI utilise Chromium sous Linux. Sur macOS, Playwright utilise Chrome par défaut.
 
 ```sh
 git clone --filter=blob:none --sparse https://github.com/xifi1/Peritumia.git
 cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
-npm ci
+npm ci --ignore-scripts
 npm run dev
 ```
 
@@ -38,14 +38,17 @@ Avant la pull request :
 
 ```sh
 npm run licenses:check
+node --test scripts/*.test.mjs
 npm run build
+node scripts/verify-source-archive.mjs dist
 npm test
-npm run test:e2e:ci
-npm run test:site
+npm run test:site -- --forbid-only
+# Avec Euro-Office configuré, exécuter les quatre lots sur des bases séparées.
+PERITUMIA_TEST_LEGI=1 PERITUMIA_TEST_LEGI_OFFICE=1 CLAUSE_OFFICE_TEST=1 npm run test:e2e
 git diff --check
 ```
 
-La CI exécute les contrôles à chaque pull request et poussée sur `main`. Les tests complets Docker/Euro-Office/sauvegarde-restauration et HTTPS/SMTP (`npm run test:server`) s’exécutent chaque semaine et sur lancement manuel. Les tests avec services simulés ne valident pas la qualité juridique d’une réponse IA. Voir le [protocole métier](docs/qualification-metier.md).
+La CI contrôle aussi l’installation Docker, la sauvegarde, la restauration et le serveur HTTPS avec SMTP fictif à chaque pull request, sur `main`, sur les tags `v*`, chaque semaine et sur lancement manuel. Le [guide de développement](docs/developpement.md#vérification) détaille les lots et les formats d’écran. Les tests avec services simulés ne valident pas la qualité juridique d’une réponse IA. Voir le [protocole métier](docs/qualification-metier.md).
 
 ## Dépendances, licences et sécurité
 

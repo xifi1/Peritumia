@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
+import { dayInParis } from "../shared/prebilling";
 import { useResumeInput } from "./inputDrafts";
 import type { Piece, Draft } from "./types";
 import CitationAudit from "./CitationAudit";
 import type { JudilibreDecision } from "../shared/judilibre";
 import PleadingProposals from "./PleadingProposals";
 import { CaseExport } from "./CaseExport";
+import Judgment from "./Judgment";
 import PieceViewer from "./PieceViewer";
 import type { PiecePassage } from "../shared/matter-notes";
 import { feeDate, formatFee } from "../shared/matter-fees";
@@ -27,6 +29,7 @@ import "./litigation.css";
 export default function LitigationTools({
   section,
   onAttach,
+  onDraft,
   matterId,
   drafts,
   pieces,
@@ -37,6 +40,7 @@ export default function LitigationTools({
   drafts: Draft[];
   pieces: Piece[];
   readOnly: boolean;
+  onDraft: (text: string, title: string) => Promise<boolean>;
   onAttach?: (decision: JudilibreDecision) => void;
 }) {
   const [state, setState] = useState<LitigationState>();
@@ -392,6 +396,22 @@ export default function LitigationTools({
           )}
         </div>
         {feedback}
+        {section === "execution" && state && (
+          <Judgment
+            onDraft={onDraft}
+            matterId={matterId}
+            state={state}
+            pieces={pieces}
+            readOnly={readOnly}
+            onOpen={(piece, passage) => setViewer({ piece, passage })}
+            onSave={(updated) => {
+              setState(updated);
+              window.dispatchEvent(
+                new CustomEvent("case-litigation-saved", { detail: matterId }),
+              );
+            }}
+          />
+        )}
         {state && state.obligations.length === 0 && (
           <p>Aucune obligation suivie dans ce dossier.</p>
         )}
@@ -427,11 +447,15 @@ export default function LitigationTools({
                       <li key={item.id}>
                         <span>
                           {feeDate(item.date)} · {item.note}
-                          {item.cents !== null
-                            ? " · " + formatFee(item.cents)
-                            : item.completed
-                              ? " · Obligation exécutée"
-                              : ""}
+                          {item.date > dayInParis()
+                            ? item.cents !== null || item.completed
+                              ? " · Date future à vérifier, opération non comptabilisée"
+                              : " · Démarche prévue"
+                            : item.cents !== null
+                              ? " · " + formatFee(item.cents)
+                              : item.completed
+                                ? " · Obligation exécutée"
+                                : ""}
                         </span>
                         {item.proofId && (
                           <span>Justificatif · {sourceLink(item.proofId)}</span>

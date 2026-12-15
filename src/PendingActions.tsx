@@ -56,6 +56,7 @@ function actionDate(action: PendingAction, day: string) {
 }
 
 function priority(action: PendingAction, day: string) {
+  if (action.kind === "approval" && action.uncovered) return 0;
   if (action.kind !== "deadline" && action.kind !== "contract") return 1;
   return action.dueDate <= day ? 0 : 2;
 }
@@ -141,17 +142,22 @@ export default function PendingActions({
       {error && <p role="alert">{error}</p>}
       {visible?.map((row) => {
         const Icon = icons[row.kind];
+        const label =
+          row.kind === "approval" && row.uncovered
+            ? "Visa sans relais · Vérifier Mes absences"
+            : labels[row.kind];
         const date = actionDate(row, day);
         const id = row.kind === "approval" ? row.versionId : row.id;
         return (
           <button
             key={row.kind + row.matterId + id}
             className="pending-row"
-            title={labels[row.kind]}
+            title={label}
             aria-label={[
-              labels[row.kind],
+              label,
               row.title,
               row.matterTitle,
+              row.delegatedFor && "Pour " + row.delegatedFor,
               row.kind === "approval" ? "Version " + row.versionNumber : "",
               date,
             ]
@@ -169,11 +175,12 @@ export default function PendingActions({
           >
             <Icon size={20} />
             <strong>
-              {row.kind !== "deadline" && labels[row.kind] + " · "}
+              {row.kind !== "deadline" && label + " · "}
               {row.title}
             </strong>
             <span className="pending-subject">
               {row.matterTitle}
+              {row.delegatedFor && " · Pour " + row.delegatedFor}
               {row.kind === "approval" && " · Version " + row.versionNumber}
             </span>
             <span
@@ -202,7 +209,7 @@ export default function PendingActions({
         </button>
       )}
       {selected && (
-        <Modal title={labels[selected.kind]} onClose={close}>
+        <Modal workspace title={labels[selected.kind]} onClose={close}>
           <div className="pending-detail">
             <h3>{selected.matterTitle}</h3>
             {selected.kind === "deposit" ? (

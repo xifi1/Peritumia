@@ -12,6 +12,7 @@ import {
   policyFor,
   canReadDraftVersion,
   assertMatterTransfer,
+  isInternalDocument,
 } from "./store";
 
 const fail = (message: string, status = 403) =>
@@ -230,17 +231,22 @@ export function requireMatterExport(id: string, versionId?: string) {
     throw fail(
       "Seul le responsable désigné peut exporter les fichiers de ce dossier.",
     );
-  if (versionId !== undefined && policyFor(id).doubleApproval) {
+  if (versionId !== undefined) {
     const draftId = db
       .prepare(
         "SELECT json_extract(data,'$.draftId') AS id FROM records WHERE kind='draftVersions' AND id=?",
       )
       .get(versionId)?.id;
+    if (draftId && isInternalDocument(String(draftId)))
+      throw fail(
+        "Document interne au cabinet. Préparez une copie revue avant toute communication.",
+      );
     if (
-      !draftId ||
-      get<Draft>("drafts", String(draftId))?.matterId !== id ||
-      !canReadDraftVersion(String(draftId), versionId) ||
-      approvalCount(versionId) < 2
+      policyFor(id).doubleApproval &&
+      (!draftId ||
+        get<Draft>("drafts", String(draftId))?.matterId !== id ||
+        !canReadDraftVersion(String(draftId), versionId) ||
+        approvalCount(versionId) < 2)
     )
       throw fail(
         "Deux visas sont requis. Téléchargez une version approuvée depuis l’historique.",
@@ -255,9 +261,20 @@ export function requireMatterExport(id: string, versionId?: string) {
 export function requireDraftExport(draftId: string, versionId?: string) {
   const draft = get<Draft>("drafts", draftId);
   if (!draft) throw fail("Document introuvable.", 404);
+  if (isInternalDocument(draftId))
+    throw fail("Document interne au cabinet. Préparez une copie revue.");
   requireMatterExport(draft.matterId, versionId);
 }
-export function aiPolicy(id: string, provider: Provider, origin?: string) {
+// The loopback API can still forward a named cloud model to Ollama.
+export function isOllamaCloudModel(model: string) {
+  return /(?:^|[:/@._-])cloud(?:$|[:/@._-])/i.test(model.trim());
+}
+export function aiPolicy(
+  id: string,
+  provider: Provider,
+  origin?: string,
+  model?: string,
+) {
   if (!id) return;
   const m = matter(id);
   const p = policyFor(id);
@@ -275,6 +292,10 @@ export function aiPolicy(id: string, provider: Provider, origin?: string) {
   )
     throw fail(
       "Ce dossier nécessite une connexion Ollama sur la machine du serveur.",
+    );
+  if (p.ai === "local" && (!model?.trim() || isOllamaCloudModel(model)))
+    throw fail(
+      "Ce dossier exige un modèle local. Sélectionnez un modèle Ollama installé sur le serveur, sans mention cloud.",
     );
   return {
     revision: p.revision,

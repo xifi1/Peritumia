@@ -2,6 +2,18 @@
 
 L’assistant s’ouvre lorsque l’utilisateur n’a pas encore différé ou terminé le parcours de l’espace actif. Les installations existantes le verront aussi après cette mise à jour. Les documents et connexions déjà présents sont conservés.
 
+## Découvrir le cabinet fictif
+
+Dans la [bêta 11 locale](beta11.md), choisissez **Essayer avec des dossiers fictifs** dès la première étape ou dans **Paramètres → Compte & équipe**. Vous ouvrez un espace distinct avec deux dossiers de l’Atelier des Brumes. Comparez les dates de livraison, relisez le jugement puis répartissez un versement. Vous pouvez effectuer ces exercices sans connecter l’IA.
+
+Le repère **Essai** est visible aussi par les membres invités. Leurs droits déterminent les dossiers qu’ils voient. La création est réservée aux rédacteurs et administrateurs d’une installation locale. Invitez uniquement des testeurs par lien. Les connexions à la messagerie et à l’IA sont bloquées. L’édition et certaines recherches peuvent encore utiliser le réseau.
+
+Les modifications et imports restent enregistrés et entrent dans les sauvegardes. Utilisez exclusivement des données fictives. Pour sortir, ouvrez **Mon compte → Espace actif**. Le créateur peut choisir **Reprendre l’essai** depuis son espace habituel. Les invités le retrouvent dans la liste des espaces.
+
+Pour supprimer le cabinet fictif, son créateur ouvre **Paramètres → Compte & équipe** dans l’essai, choisit **Effacer l’essai**, saisit `EFFACER` et confirme. Les travaux de tous les membres dans cet espace sont supprimés de la base active, y compris les dossiers privés. Les autres espaces et les comptes sont conservés. Les sauvegardes, journaux de sécurité, caches et fichiers téléchargés restent à gérer séparément.
+
+**⌘ K** sur Mac ou **Ctrl K** ouvre la recherche. Sur mobile, utilisez le bouton de recherche dans l’espace. Le préfixe `>` limite la liste aux commandes disponibles. Une saisie ordinaire d’au moins deux caractères lance aussi une recherche sur le serveur de l’installation. Essayez `>clients`, puis sélectionnez un dossier dans la recherche et essayez `>jugement`. Déplacez-vous avec les flèches et validez avec Entrée.
+
 ## Les cinq étapes
 
 1. **Votre espace** : confirmez votre espace individuel, rejoignez un cabinet dont vous êtes déjà membre ou créez un nouveau cabinet. Une création conserve votre espace personnel. Pour rejoindre un autre cabinet, utilisez le lien d’invitation fourni par son administrateur.

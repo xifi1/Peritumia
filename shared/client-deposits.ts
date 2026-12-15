@@ -10,6 +10,9 @@ export type DepositPrivacyNotice = {
   controllerName: string;
   contact: string;
   retention: string;
+  processing?: string;
+  recipients?: string;
+  rights?: string;
   policyUrl: string;
 };
 export type DepositNoticeSettings = {

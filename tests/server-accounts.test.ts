@@ -536,10 +536,11 @@ test("La migration retire les preuves de provenance inconnue et préserve ensuit
         ?.email_verified_at,
       null,
     );
-    assert.equal(
-      database.prepare("SELECT delivery FROM invitations").get()?.delivery,
-      "unknown",
+    assert.ok(
+      database.prepare("PRAGMA table_info(invitations)").all()
+        .some((column) => column.name === "delivery"),
     );
+    assert.equal(database.prepare("SELECT count(*) n FROM invitations").get()?.n, 0);
     database
       .prepare(
         "UPDATE users SET email_verified_at=456,email_proof='smtp-verification'",

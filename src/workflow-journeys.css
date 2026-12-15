@@ -431,6 +431,7 @@
   .workflow-library .workflow-search input {
     width: 100%;
     min-width: 0;
+    font-size: 16px;
   }
   .workflow-sheet .workflow-form-footer > div:last-child > .text-button {
     margin: 0;
@@ -446,7 +447,7 @@
     gap: 8px;
   }
   .assistant-page .assistant-option {
-    flex: 1 1 125px;
+    flex: 1 1 164px;
   }
   .assistant-page .assistant-option select {
     width: 100%;
@@ -461,5 +462,75 @@
   .assistant-page .assistant-top .secondary {
     min-height: 36px;
     font-size: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .workflow-library .workflow-tabs {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .workflow-library .workflow-tabs button {
+    padding-inline: 3px;
+    font-size: 13px;
+    min-width: 42px;
+  }
+  .assistant-page .assistant-top {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .assistant-page .assistant-top h1 {
+    font-size: 30px;
+  }
+  .assistant-page .composer textarea {
+    font-size: 16px;
+  }
+  .assistant-page .composer-controls :is(select, .temporary-button) {
+    font-size: 12px;
+    padding-inline: 2px;
+    min-height: 36px;
+  }
+  .assistant-page .composer-bottom {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+  .assistant-page .composer-controls:last-child {
+    margin-left: auto;
+  }
+}
+@media (max-width: 370px) {
+  .assistant-page .composer-bottom {
+    padding-inline: 5px;
+    gap: 4px;
+  }
+  .assistant-page .composer-controls {
+    gap: 3px;
+  }
+  .assistant-page .composer-controls .separator {
+    display: none;
+  }
+}
+@media (max-height: 450px) {
+  .assistant-main .topbar {
+    height: 48px;
+  }
+  .assistant-page {
+    padding-top: 8px;
+  }
+  .assistant-page .assistant-top {
+    margin-bottom: 8px;
+  }
+  .assistant-page .assistant-composer {
+    max-height: 65%;
+    padding-block: 4px;
+  }
+  .assistant-page .composer-bottom {
+    padding-block: 2px 6px;
+  }
+  .assistant-page .assistant-composer textarea {
+    min-height: 52px;
+    height: 52px;
+    padding-block: 6px;
+    line-height: 1.4;
   }
 }

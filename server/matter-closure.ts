@@ -9,9 +9,11 @@ import type {
 } from "../shared/matter-closure";
 import type { Matter } from "../src/types";
 import { currentAccess } from "./access";
+import { pendingDeposits } from "./client-deposits";
 import { requestedPieces } from "./client-followup";
 import { deadlineMembers, listDeadlines, saveDeadline } from "./deadlines";
 import { handoverHistory } from "./matter-delivery";
+import "./document-threads";
 import { matterNotes } from "./matter-notes";
 import {
   canReadDraftVersion,
@@ -31,6 +33,7 @@ const change = z.object({
   action: z.enum(["close", "reopen"]),
   snapshot: z.string().regex(/^[a-f0-9]{64}$/),
   assignments: z.record(z.string().max(80), z.uuid()),
+  reasons: z.record(z.string().max(80), z.string().trim().max(500)).default({}),
 });
 const digest = (data: unknown) =>
   createHash("sha256").update(JSON.stringify(data)).digest("hex");
@@ -51,12 +54,22 @@ function review(matterId: string) {
     assigneeId: deadline.assigneeId,
     assigneeName: deadline.assigneeName,
   }));
+  // A file can arrive, or be sent back for replacement, without changing
+  // the request revision. Never close against an outdated collection state.
+  const deposits = pendingDeposits([matterId]).map(
+    ({ requestId, receipt }) => ({ requestId, receipt }),
+  );
+  const received = new Set(deposits.map((d) => d.requestId));
   for (const request of requestedPieces(matterId)) {
     if (!request.received)
       points.push({
         key: "request:" + request.id,
         kind: "request",
-        label: request.label + " · " + request.provider,
+        label:
+          request.label +
+          " · " +
+          request.provider +
+          (received.has(request.id) ? " · dépôt reçu à vérifier" : ""),
         revision: request.revision,
       });
   }
@@ -78,6 +91,33 @@ function review(matterId: string) {
           !draftVersionSharedWithTeam(version.draftId, version.versionId),
       });
     }
+  }
+  // Include all accessible revisions, even if a thread was opened and resolved
+  // since the dialog was loaded. Never project a message into closure history.
+  const threads = db
+    .prepare(
+      `SELECT t.id,t.draft_id,t.version_id,t.revision,t.resolved,
+    json_extract(d.data,'$.title') title, json_extract(v.data,'$.number') number
+    FROM document_threads t JOIN records d ON d.id=t.draft_id
+    JOIN records v ON v.id=t.version_id WHERE t.matter_id=?
+    AND json_extract(d.data,'$.matterId')=t.matter_id ORDER BY t.rowid`,
+    )
+    .all(matterId)
+    .filter((row) =>
+      canReadDraftVersion(String(row.draft_id), String(row.version_id)),
+    );
+  for (const [index, row] of threads.entries()) {
+    if (row.resolved) continue;
+    const draftId = String(row.draft_id),
+      versionId = String(row.version_id);
+    points.push({
+      key: "thread:" + row.id,
+      kind: "thread",
+      label: row.title + " · v" + row.number + " · discussion " + (index + 1),
+      revision: Number(row.revision),
+      version: { kind: "version", draftId, versionId },
+      restrictedToCurrentUser: !draftVersionSharedWithTeam(draftId, versionId),
+    });
   }
   const receipts: string[] = [];
   for (const delivery of handoverHistory(matterId)) {
@@ -117,6 +157,7 @@ function review(matterId: string) {
         (!point.restrictedToCurrentUser ||
           previous.assigneeId === currentUserId)
       ) {
+        point.reason = previous.reason;
         point.assigneeId = previous.assigneeId;
         point.assigneeName = previous.assigneeName;
       }
@@ -130,6 +171,8 @@ function review(matterId: string) {
       history.length,
       closed,
       points,
+      deposits,
+      threads,
       receipts,
     ]),
     currentUserId,
@@ -154,6 +197,7 @@ export function changeClosure(matterId: string, input: unknown) {
     body.action,
     body.snapshot,
     Object.entries(body.assignments).sort(),
+    Object.entries(body.reasons).sort(),
   ]);
   db.exec("BEGIN IMMEDIATE");
   try {
@@ -185,7 +229,13 @@ export function changeClosure(matterId: string, input: unknown) {
       const assigneeName = members.get(assigneeId);
       if (!assigneeName)
         throw fail("Choisissez un responsable pouvant modifier ce dossier.");
-      return { ...point, assigneeId, assigneeName };
+      const reason =
+        point.kind === "thread" ? body.reasons[point.key] : undefined;
+      if (point.kind === "thread" && !reason)
+        throw fail(
+          "Résolvez chaque discussion Word ou justifiez son report et ses suites.",
+        );
+      return { ...point, assigneeId, assigneeName, reason };
     });
     if (closing) {
       for (const deadline of deadlines) {

@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { cabinetTest as test, expect } from "./fixtures";
 import { openMatterSection } from "./matter-navigation";
+import { reviewViewports } from "../helpers/viewports";
 const headers = { "x-peritumia-client": "local" };
 test("Espace client sur mobile · version partagée, commentaire, instruction, justificatif et révocation", async ({
   page,
@@ -58,9 +59,11 @@ test("Espace client sur mobile · version partagée, commentaire, instruction, j
   const url = await dlg.getByLabel("Lien de l’espace client").inputValue();
   const code = await dlg.getByLabel("Code de l’espace client").inputValue();
   expect(url).not.toContain(code);
+  const mobile = { width: 375, height: 812 };
   const client = await browser.newContext({
     storageState: { cookies: [], origins: [] },
-    viewport: { width: 375, height: 812 },
+    viewport: mobile,
+    hasTouch: true,
   });
   try {
     const p = await client.newPage();
@@ -72,7 +75,18 @@ test("Espace client sur mobile · version partagée, commentaire, instruction, j
     await expect(
       p.getByText(/Projet réservé|Espace confidentiel fictif/),
     ).toHaveCount(0);
-    await p.getByRole("button", { name: "Consulter le texte" }).click();
+    const read = p.getByRole("button", { name: "Consulter le texte" });
+    for (const { width, height } of [...reviewViewports, mobile]) {
+      await test.step(`Accès au document à ${width} × ${height}`, async () => {
+        await p.setViewportSize({ width, height });
+        await read.scrollIntoViewIfNeeded();
+        await expect(read).toBeInViewport({ ratio: 0.99 });
+        expect(
+          await p.evaluate(() => document.documentElement.scrollWidth),
+        ).toBeLessThanOrEqual(width);
+      });
+    }
+    await read.tap();
     await expect(p.getByText("Contenu de la lettre de juin")).toBeVisible();
     const downloaded = p.waitForEvent("download");
     await p.getByRole("button", { name: "Télécharger le Word" }).click();

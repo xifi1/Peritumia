@@ -836,7 +836,14 @@ function LetterComposer({
               }}
             />
           </label>
-          {kind === "reminder" && !includedLink && (
+          {kind === "reminder" && !includedLink && !matter.closedAt && (
+            <p>
+              Ce lien donne accès aux intitulés des demandes et au dépôt à toute
+              personne qui le détient. Vérifiez le destinataire. Pour les
+              dossiers confidentiels, utilisez l’espace client avec code séparé.
+            </p>
+          )}
+          {kind === "reminder" && !includedLink && !matter.closedAt && (
             <div className="button-row">
               <label>
                 Validité du lien de dépôt
@@ -871,7 +878,7 @@ function LetterComposer({
                         review.text +
                         "\n\nDéposez vos justificatifs avant le " +
                         new Date(link.expiresAt).toLocaleString("fr-FR") +
-                        " en ouvrant ce lien personnel :\n" +
+                        " en ouvrant ce lien confidentiel à ne pas transférer :\n" +
                         link.url,
                     });
                     setIncludedLink(true);

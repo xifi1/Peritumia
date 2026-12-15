@@ -27,7 +27,7 @@ import type { FollowupData } from "../shared/client-followup";
 import { today, useDeadlines } from "./Deadlines";
 import "./matter-workspace.css";
 
-const sections = {
+export const sections = {
   overview: "Vue d’ensemble",
   pieces: "Pièces",
   travaux: "Travaux",
@@ -91,11 +91,13 @@ const groups: [string, MatterSection[]][] = [
     ],
   ],
 ];
-const synonyms: Partial<Record<MatterSection, string>> = {
-  pieces: "bordereau pièces jointes courriels messages e-barreau mail",
+export const synonyms: Partial<Record<MatterSection, string>> = {
+  pieces:
+    "importer arborescence classement doublons bordereau pièces jointes courriels messages e-barreau mail",
   travaux: "documents word recherches conversations modèles",
   analyse:
-    "stratégie graphe faits contradictions avocat adverse synthèse contre-arguments",
+    "impact contrôle contradictoire mémoire jurisprudence stratégie graphe faits contradictions avocat adverse synthèse contre-arguments",
+  execution: "jugement demandes dispositif décision montants",
   gestion:
     "parties coordonnées conflits confidentialité accès procédures clôture fermer rouvrir suppression supprimer",
   echeances: "agenda calendrier délais rappels",
@@ -135,11 +137,12 @@ function Directory({
     }))
     .filter((g) => g.ids.length);
   const field = useRef<HTMLInputElement>(null);
+  const results = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (window.matchMedia("(pointer:fine)").matches) field.current?.focus();
   }, []);
   return (
-    <Modal title="Rubriques du dossier" wide onClose={close}>
+    <Modal workspace title="Rubriques du dossier" wide onClose={close}>
       <div className="matter-index">
         <label className="search-input">
           <MagnifyingGlass size={18} />
@@ -147,10 +150,15 @@ function Directory({
             ref={field}
             type="search"
             aria-label="Filtrer les rubriques"
-            placeholder="Rechercher une rubrique…"
+            placeholder="Filtrer les rubriques…"
             value={query}
             onChange={(e) => filter(e.target.value)}
             onKeyDown={(e) => {
+              if (e.nativeEvent.isComposing) return;
+              if (e.key === "ArrowDown" && matches.length) {
+                e.preventDefault();
+                results.current?.querySelector("button")?.focus();
+              }
               if (
                 e.key === "Enter" &&
                 matches.length === 1 &&
@@ -160,7 +168,24 @@ function Directory({
             }}
           />
         </label>
-        <div className="matter-index-groups">
+        <div
+          className="matter-index-groups"
+          ref={results}
+          onKeyDown={(event) => {
+            if (event.key !== "ArrowUp" && event.key !== "ArrowDown") return;
+            const buttons = Array.from(
+              event.currentTarget.querySelectorAll("button"),
+            );
+            const index = buttons.findIndex(
+              (button) => button === event.target,
+            );
+            if (index < 0) return;
+            event.preventDefault();
+            const next = index + (event.key === "ArrowUp" ? -1 : 1);
+            if (next < 0) field.current?.focus();
+            else buttons[next]?.focus();
+          }}
+        >
           {matches.map(({ label, ids }) => (
             <div key={label}>
               <h3>{label}</h3>
@@ -386,7 +411,7 @@ function MatterRequest({
         </div>
       </form>
       {editing && (
-        <Modal title="Pièces de la demande" onClose={close}>
+        <Modal workspace title="Pièces de la demande" onClose={close}>
           <form
             className="request-choice"
             onSubmit={(event) => {
@@ -500,7 +525,7 @@ export default function MatterWorkspace(props: Props) {
           className="brief-settings"
           aria-label="Gestion du dossier"
           aria-description={access}
-          title="Coordonnées, accès, procédures et clôture"
+          title={access + " · Coordonnées, accès, procédures et clôture"}
           onClick={() => choose("gestion")}
         >
           {matter.visibility === "private" || matter.restricted ? (
@@ -574,6 +599,7 @@ export default function MatterWorkspace(props: Props) {
           aria-expanded={showIndex}
           onClick={() => show(true)}
           aria-label="Toutes les rubriques du dossier"
+          aria-description={"Rubrique active · " + sections[section]}
           aria-current={!direct.includes(section) ? "page" : undefined}
         >
           <ListBullets size={18} />

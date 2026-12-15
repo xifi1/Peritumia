@@ -21,6 +21,24 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
+## Installation locale de la bêta 11
+
+Dans les [sources de la bêta 11](beta11.md), exécutez `./scripts/peritumia.sh doctor` pour contrôler Docker et Compose, les ressources, les ports et, si la configuration existe, l’état des services. Le diagnostic ne télécharge aucune image. Il distingue le disque de l’ordinateur et celui du moteur Docker. Si le second reste inconnu, vérifiez l’espace dans Docker Desktop ou dans la machine virtuelle.
+
+Pour une **installation locale vierge**, lancez `./scripts/peritumia.sh install`. Ce raccourci enchaîne le diagnostic, `init` et `up`. Si nécessaire, il mesure à nouveau le disque Docker après le premier téléchargement. Utilisez `install --manual` pour choisir le déverrouillage manuel. L’option `--docker-hub` sélectionne l’image publiée de la bêta 10.2. Les étapes de construction peuvent prendre plusieurs minutes. Rangez le kit de secours séparément avant d’ouvrir [l’application](http://127.0.0.1:8090/app).
+
+Si un autre projet occupe les ports ou les volumes, partez d’un nouveau répertoire sans configuration et choisissez un nom et deux ports libres. Par exemple, la commande suivante ouvre l’application sur le port 18090.
+
+```sh
+PERITUMIA_PROJECT=essai11 PERITUMIA_APP_PORT=18090 PERITUMIA_OFFICE_PORT=18091 ./scripts/peritumia.sh install
+```
+
+Si le démarrage échoue après création de la configuration, conservez celle-ci, les volumes et le kit éventuel. Exécutez `doctor`, corrigez le problème puis relancez `up` avec le même mode de déverrouillage. Pour une [restauration](#restaurer-dans-une-installation-neuve), une [mise à niveau](beta11.md#avant-de-changer-de-version) ou un [serveur HTTPS](serveur-cabinet.md), suivez le guide correspondant.
+
+Le diagnostic indique la disponibilité technique. Vérifiez le contexte Docker et l’hôte effectif avant de créer des volumes. Contrôlez les accès, les journaux du proxy et du moteur, le chiffrement des supports, la conservation des sauvegardes et le rétablissement sur une copie. Identifiez les prestataires et les responsables qui peuvent accéder aux données.
+
+La construction de l’application fournit ses sources dans `/peritumia-sources.zip` et leur empreinte dans `/peritumia-sources.zip.sha256`. Dans le navigateur, utilisez **Compte & équipe** ou **Licence open source**. Vérifiez que ces fichiers sont accessibles après chaque mise à jour et que leur contenu correspond à la construction. N’ajoutez aucun secret aux sources. La [procédure de diffusion](legal/licensing.md#sources-de-la-version-diffusée) traite aussi les dépendances et images tierces.
+
 ## Passage à la bêta 10
 
 Lisez la [procédure de mise à jour](beta10.md) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).

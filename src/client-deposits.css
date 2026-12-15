@@ -42,10 +42,11 @@
   line-height: 1.55;
   white-space: pre-line;
 }
-.deposit-privacy a {
+.deposit-privacy > a {
   display: inline-block;
   margin-top: 1rem;
 }
+.deposit-privacy summary,
 .deposit-notice-preview summary {
   cursor: pointer;
   padding: 0.6rem 0;
@@ -65,9 +66,23 @@
   border-top: 1px solid var(--line);
   padding: 1rem 0;
 }
-.deposit-public-items h2 {
+.client-deposit-page .deposit-public-items :is(h2, h3) {
+  font-family: inherit;
+  font-weight: 500;
   font-size: 1.2rem;
   margin: 0;
+}
+.deposit-public-items form {
+  margin-top: 0.9rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+.client-deposit-page [role="alert"] {
+  color: #892a18;
+  margin-top: 0.65rem;
+}
+.client-deposit-page small {
+  font-size: 13px;
+  line-height: 1.5;
 }
 .deposit-public-items form,
 .deposit-public-items label {
@@ -82,6 +97,31 @@
 }
 .deposit-public-items input {
   width: 100%;
+}
+.deposit-public-items input::file-selector-button {
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 6px 9px;
+  background: var(--soft);
+  margin-right: 8px;
+  cursor: pointer;
+}
+.deposit-public-items input[type="file"] {
+  padding: 7px;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .client-deposit-page {
+    padding-block: 1.2rem 2rem;
+  }
+  .client-deposit-page h1 {
+    font-size: clamp(32px, 9.5vw, 40px);
+    margin-block: 1.35rem 1rem;
+  }
+  .client-deposit-page .deposit-public-items button {
+    width: 100%;
+  }
 }
 .deposit-public-items small {
   color: var(--muted);

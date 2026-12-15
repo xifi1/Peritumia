@@ -8,6 +8,12 @@ import type { Matter, Piece } from "./types";
 import BarreauMessages from "./BarreauMessages";
 import PdfImportReview from "./PdfImportReview";
 import ExhibitStamp from "./ExhibitStamp";
+import FolderImport from "./FolderImport";
+import {
+  communicationLabel,
+  communicationName,
+  safeFilePart,
+} from "../shared/matter-delivery";
 
 function normalize(text: string) {
   return text
@@ -29,6 +35,14 @@ function PieceForm({
 }) {
   const [label, setLabel] = useState(piece.label || piece.name);
   const [date, setDate] = useState(piece.date || "");
+  const [mode, setMode] = useState(
+    piece.communicationLabel
+      ? "public"
+      : communicationLabel(piece)
+        ? "auto"
+        : "private",
+  );
+  const [outward, setOutward] = useState(piece.communicationLabel || "");
   const [opponent, setOpponent] = useState(!!piece.opponentNumber);
   const [opponentNumber, setOpponentNumber] = useState(
     String(piece.opponentNumber || piece.number || 1),
@@ -65,10 +79,17 @@ function PieceForm({
                 {
                   label,
                   date,
+                  communicationLabel:
+                    mode === "auto"
+                      ? undefined
+                      : mode === "private"
+                        ? null
+                        : outward,
                   opponentNumber: opponent ? Number(opponentNumber) : null,
                   expected: {
                     label: piece.label || piece.name,
                     date: piece.date || "",
+                    communicationLabel: piece.communicationLabel,
                     opponentNumber: piece.opponentNumber ?? null,
                   },
                 },
@@ -125,6 +146,39 @@ function PieceForm({
             />
           </label>
         )}
+        <label>
+          Communication de la pièce
+          <select value={mode} onChange={(e) => setMode(e.target.value)}>
+            <option value="private">Interne au cabinet</option>
+            {!piece.folderImport && piece.communicationLabel === undefined && (
+              <option value="auto">Sélection possible à chaque sortie</option>
+            )}
+            <option value="public">
+              Autoriser la sélection avec un intitulé vérifié
+            </option>
+          </select>
+        </label>
+        {mode === "public" && (
+          <>
+            <label>
+              Intitulé pour la communication
+              <input
+                required
+                maxLength={160}
+                value={outward}
+                onChange={(e) => setOutward(e.target.value)}
+              />
+            </label>
+            <small>
+              Nom de la copie · {communicationName(outward, piece.name)}
+            </small>
+          </>
+        )}
+        <small>
+          Vérifiez le secret, le contenu de l’original, ses métadonnées et le
+          destinataire. Une mention « officielle » dans le nom ne suffit pas à
+          autoriser une correspondance entre avocats.
+        </small>
         {error && <p role="alert">{error}</p>}
         <div className="modal-footer">
           <button
@@ -135,7 +189,14 @@ function PieceForm({
           >
             Annuler
           </button>
-          <button className="primary" disabled={busy || !label.trim()}>
+          <button
+            className="primary"
+            disabled={
+              busy ||
+              !label.trim() ||
+              (mode === "public" && !safeFilePart(outward))
+            }
+          >
             Enregistrer
           </button>
         </div>
@@ -168,8 +229,14 @@ export default function MatterPieces({
   const [query, setQuery] = useState("");
   const [editing, setEditing] = useState<Piece>();
   const [file, setFile] = useState<File>();
+  const [register, setRegister] = useState<string[]>();
+  const eligible = pieces
+    .filter((p) => !p.opponentNumber && communicationLabel(p))
+    .sort((a, b) => a.number! - b.number!);
   const [exporting, setExporting] = useState(false);
   const [stamping, setStamping] = useState(false);
+  const [importingFolder, setImportingFolder] = useState(false);
+  const [category, setCategory] = useState("");
   useResumeInput(matter.id, (key) => {
     if (readOnly) return;
     if (key === "exhibit-stamp") setStamping(true);
@@ -183,7 +250,17 @@ export default function MatterPieces({
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const needle = normalize(query);
-  const sorted = [...pieces].sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
+  const categories = [
+    ...new Set(
+      pieces.map((p) => p.folderImport?.category || "").filter(Boolean),
+    ),
+  ].sort();
+  const activeCategory = categories.some((c) => c === category) ? category : "";
+  const sorted = pieces
+    .filter(
+      (p) => !activeCategory || p.folderImport?.category === activeCategory,
+    )
+    .sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
   const results = needle
     ? sorted.flatMap((piece) => {
         const matches = piece.pages.flatMap((page) => {
@@ -203,9 +280,15 @@ export default function MatterPieces({
         });
         if (
           !matches.length &&
-          normalize([piece.name, piece.label, piece.number].join(" ")).includes(
-            needle,
-          )
+          normalize(
+            [
+              piece.name,
+              piece.label,
+              piece.number,
+              piece.folderImport?.sourcePath,
+              piece.folderImport?.category,
+            ].join(" "),
+          ).includes(needle)
         )
           return [{ piece, page: 0, excerpt: piece.name }];
         return matches;
@@ -217,7 +300,23 @@ export default function MatterPieces({
     try {
       const response = await fetch(
         `/api/matters/${matter.id}/piece-register.docx`,
-        { headers: { "x-peritumia-client": "local" } },
+        {
+          method: "POST",
+          headers: {
+            "x-peritumia-client": "local",
+            "content-type": "application/json",
+          },
+          body: JSON.stringify({
+            items: eligible
+              .filter((p) => register?.includes(p.id))
+              .map((p) => ({
+                id: p.id,
+                label: communicationLabel(p),
+                number: p.number,
+                date: p.date || "",
+              })),
+          }),
+        },
       );
       if (!response.ok) throw new Error((await response.json()).error);
       const url = URL.createObjectURL(await response.blob());
@@ -225,6 +324,7 @@ export default function MatterPieces({
       a.href = url;
       a.download = `bordereau-${matter.reference}.docx`;
       a.click();
+      setRegister(undefined);
       setTimeout(() => URL.revokeObjectURL(url), 30000);
     } catch (e) {
       setError((e as Error).message);
@@ -252,6 +352,13 @@ export default function MatterPieces({
           </button>
           <button
             className="secondary"
+            disabled={readOnly || uploading || !!matter.closedAt}
+            onClick={() => setImportingFolder(true)}
+          >
+            Importer une arborescence
+          </button>
+          <button
+            className="secondary"
             disabled={readOnly || uploading}
             onClick={() => input.current?.click()}
           >
@@ -259,23 +366,84 @@ export default function MatterPieces({
           </button>
           <button
             className="text-button"
-            disabled={!pieces.some((p) => !p.opponentNumber) || exporting}
-            onClick={() => void download()}
+            disabled={!eligible.length || exporting}
+            onClick={() => {
+              setError("");
+              setRegister([]);
+            }}
           >
             Exporter le bordereau Word
           </button>
-          {pieces.some((p) => !p.opponentNumber && /\.pdf$/i.test(p.name)) && (
+          {eligible.some((p) => /\.pdf$/i.test(p.name)) && (
             <button className="text-button" onClick={() => setStamping(true)}>
               Tamponner les pièces PDF
             </button>
           )}
         </div>
       </div>
+      {register && (
+        <Modal
+          title="Projet de bordereau"
+          onClose={() => !exporting && setRegister(undefined)}
+        >
+          <div className="folder-import">
+            <p>
+              Choisissez les pièces et vérifiez les intitulés qui figureront
+              dans le projet. Les pièces internes et adverses sont exclues.
+            </p>
+            <p className="tools-note">
+              Pour une communication relevant du RIN, vérifiez numérotation et
+              cachet des pièces, date et signature du bordereau.
+            </p>
+            <div className="folder-rows">
+              {eligible.map((p) => (
+                <div key={p.id} className="folder-row">
+                  <label>
+                    <input
+                      type="checkbox"
+                      disabled={exporting}
+                      checked={register.includes(p.id)}
+                      onChange={(e) =>
+                        setRegister(
+                          e.target.checked
+                            ? [...register, p.id]
+                            : register.filter((id) => id !== p.id),
+                        )
+                      }
+                    />
+                    <span>
+                      N° {p.number} · {communicationLabel(p)}
+                      <small>Source interne · {p.name}</small>
+                    </span>
+                  </label>
+                </div>
+              ))}
+            </div>
+            {error && <p role="alert">{error}</p>}
+            <button
+              className="primary"
+              disabled={exporting || !register.length}
+              onClick={() => void download()}
+            >
+              Télécharger le projet ({register.length})
+            </button>
+          </div>
+        </Modal>
+      )}
       {stamping && (
         <ExhibitStamp
           matterId={matter.id}
           readOnly={readOnly}
           onClose={() => setStamping(false)}
+        />
+      )}
+      {importingFolder && !readOnly && !matter.closedAt && (
+        <FolderImport
+          key={matter.id}
+          matter={matter}
+          pieces={pieces}
+          onChange={onChange}
+          onClose={() => setImportingFolder(false)}
         />
       )}
       <input
@@ -289,13 +457,25 @@ export default function MatterPieces({
           e.target.value = "";
         }}
       />
-      {error && <p role="alert">{error}</p>}
+      {!register && error && <p role="alert">{error}</p>}
       {pieces.length > 0 && (
         <div className="work-filters">
+          {!!categories.length && (
+            <select
+              aria-label="Classement des pièces"
+              value={activeCategory}
+              onChange={(e) => setCategory(e.target.value)}
+            >
+              <option value="">Tous les classements</option>
+              {categories.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          )}
           <input
             type="search"
             aria-label="Rechercher dans les pièces"
-            placeholder="Nom, numéro ou texte des pièces…"
+            placeholder="Nom, numéro ou contenu…"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
           />
@@ -338,6 +518,20 @@ export default function MatterPieces({
                 {p.pages.some((page) => page.ocr) && " · OCR"} ·{" "}
                 {(p.size / 1024).toFixed(0)} Ko
               </small>
+              {p.folderImport && (
+                <small className="folder-path">
+                  {p.folderImport.category}
+                  {p.folderImport.sourcePath &&
+                    " · " + p.folderImport.sourcePath}
+                </small>
+              )}
+              {!communicationLabel(p) ? (
+                <small>Interne au cabinet · communication désactivée</small>
+              ) : (
+                p.communicationLabel && (
+                  <small>Intitulé de sortie · {p.communicationLabel}</small>
+                )
+              )}
             </button>
             {p.contentHash && messageHashes.has(p.contentHash) && (
               <button

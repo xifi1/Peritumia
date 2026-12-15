@@ -48,6 +48,21 @@
   color: #63635d;
   font-size: 16px;
 }
+.account-privacy {
+  margin-top: 12px;
+  color: #565650;
+  font-size: 14px;
+}
+.account-privacy summary {
+  padding-block: 9px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.auth-intro .account-privacy p {
+  margin-top: 10px;
+  font-size: 14px;
+}
 .auth-card {
   min-width: 0;
   border-left: 1px solid var(--line);

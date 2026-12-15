@@ -46,7 +46,8 @@ export function filterAnalytics(
     return null;
   url.search = "";
   url.hash = "";
-  return { ...event, url: url.toString() };
+  // Only forward the measured path, even if a future SDK adds extra fields.
+  return { type: "pageview", url: url.toString() };
 }
 
 export default function AnalyticsConsent() {
@@ -54,6 +55,19 @@ export default function AnalyticsConsent() {
   const [open, setOpen] = useState(false);
   const [error, setError] = useState("");
   const title = useRef<HTMLHeadingElement>(null);
+  const banner = useRef<HTMLElement>(null);
+  const opener = useRef<HTMLElement | null>(null);
+  function dismiss() {
+    setOpen(false);
+    const origin = opener.current;
+    opener.current = null;
+    if (origin?.isConnected) {
+      const target = origin.matches(".lp-skip-consent")
+        ? document.querySelector<HTMLElement>(".lp-skip")
+        : origin;
+      target?.focus({ preventScroll: true });
+    }
+  }
   useEffect(() => {
     const saved = readChoice();
     setChoice(saved);
@@ -61,6 +75,10 @@ export default function AnalyticsConsent() {
   }, []);
   useEffect(() => {
     const show = () => {
+      opener.current =
+        document.activeElement instanceof HTMLElement
+          ? document.activeElement
+          : null;
       setOpen(true);
       requestAnimationFrame(() => title.current?.focus());
     };
@@ -72,7 +90,8 @@ export default function AnalyticsConsent() {
         return;
       }
       setChoice(next);
-      if (!next) setOpen(true);
+      if (!next && choice) setOpen(true);
+      if (next && !choice && !opener.current) setOpen(false);
     };
     const storage = (event: StorageEvent) => {
       if (event.key === key || event.key === null) sync();
@@ -88,6 +107,45 @@ export default function AnalyticsConsent() {
       window.removeEventListener("focus", sync);
     };
   }, [choice?.allowed]);
+  useEffect(() => {
+    const panel = banner.current;
+    if (!open || !panel) return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(() => {
+      root.style.setProperty(
+        "--analytics-space",
+        panel.offsetHeight + 24 + "px",
+      );
+    });
+    observer.observe(panel);
+    // Keep keyboard focus visible behind the non-modal banner, including the footer.
+    const reveal = (event: FocusEvent) => {
+      const target = event.target;
+      if (
+        !(target instanceof HTMLElement) ||
+        !target.matches(":focus-visible") ||
+        panel.contains(target) ||
+        target.closest("dialog")
+      )
+        return;
+      const rect = target.getBoundingClientRect();
+      const limit = panel.getBoundingClientRect().top - 10;
+      if (rect.bottom > limit && rect.height < limit)
+        window.scrollBy(0, rect.bottom - limit);
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && panel.contains(document.activeElement))
+        dismiss();
+    };
+    document.addEventListener("focusin", reveal);
+    document.addEventListener("keydown", escape);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--analytics-space");
+      document.removeEventListener("focusin", reveal);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [open]);
   function choose(allowed: boolean) {
     blockedForPage = true;
     const next = { allowed, expires: Date.now() + lifetime };
@@ -102,7 +160,7 @@ export default function AnalyticsConsent() {
     }
     blockedForPage = false;
     setChoice(next);
-    setOpen(false);
+    dismiss();
     setError("");
     // Reload after withdrawal to remove the already-loaded SDK and its listeners.
     if (!allowed && choice?.allowed) location.reload();
@@ -123,6 +181,7 @@ export default function AnalyticsConsent() {
       )}
       {open && (
         <section
+          ref={banner}
           className="analytics-consent"
           aria-label="Choix de mesure d’audience"
         >
@@ -136,12 +195,26 @@ export default function AnalyticsConsent() {
               choix est conservé 180 jours et reste modifiable dans le pied de
               page. <a href="/confidentialite">En savoir plus</a>.
             </p>
+            {choice && (
+              <p>
+                Votre choix actuel est de{" "}
+                {choice.allowed ? "permettre" : "refuser"} cette mesure.
+              </p>
+            )}
           </div>
           <div className="analytics-consent-actions">
             <button onClick={() => choose(false)}>Refuser</button>
             <button onClick={() => choose(true)}>Accepter</button>
           </div>
           {error && <p role="alert">{error}</p>}
+          <button
+            type="button"
+            className="analytics-dismiss"
+            aria-label="Fermer sans modifier mon choix"
+            onClick={dismiss}
+          >
+            <span aria-hidden="true">×</span>
+          </button>
         </section>
       )}
     </>

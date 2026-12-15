@@ -44,6 +44,22 @@ CREATE TABLE IF NOT EXISTS intake_decision_matches (
   decision_id TEXT PRIMARY KEY REFERENCES intake_decisions(id) ON DELETE CASCADE, label TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS intake_referral_recipient ON intake_referrals(recipient, outcome);
+CREATE TABLE IF NOT EXISTS intake_review_holds (
+  decision_id TEXT PRIMARY KEY REFERENCES intake_decisions(id) ON DELETE CASCADE
+);
+-- Les réponses anciennes ne sont pas horodatées. À la seule installation
+-- du déclencheur, reprendre tout contrôle potentiellement antérieur à l’alerte.
+INSERT OR IGNORE INTO intake_review_holds
+SELECT d.id FROM intake_decisions d JOIN intake_referrals r
+ON r.file_id=d.file_id AND r.revision=d.revision AND r.requester=d.author
+WHERE r.outcome='discuss' AND NOT EXISTS
+  (SELECT 1 FROM sqlite_schema WHERE type='trigger' AND name='intake_private_review');
+CREATE TRIGGER IF NOT EXISTS intake_private_review AFTER UPDATE OF outcome ON intake_referrals
+WHEN NEW.outcome='discuss' AND OLD.outcome<>NEW.outcome BEGIN
+  INSERT OR IGNORE INTO intake_review_holds
+  SELECT id FROM intake_decisions WHERE file_id=NEW.file_id
+    AND revision=NEW.revision AND author=NEW.requester;
+END;
 `);
 const name = z.string().trim().min(1).max(200);
 const partiesSchema = z
@@ -102,6 +118,7 @@ function verifiedParties(
   });
 }
 function transaction<T>(work: () => T) {
+  if (db.isTransaction) return work();
   db.exec("BEGIN IMMEDIATE");
   try {
     const result = work();
@@ -462,7 +479,7 @@ function replies(fileId?: string): IntakeRegistry["replies"] {
   const rows = db
     .prepare(
       `SELECT r.*, f.matter_id, f.parties, q.name AS requested_name FROM intake_referrals r JOIN intake_files f ON f.id=r.file_id LEFT JOIN intake_referral_queries q ON q.referral_id=r.id
-    WHERE f.workspace_id=? AND r.requester=? AND r.outcome<>'' AND (? IS NULL OR r.file_id=?) ORDER BY r.rowid DESC`,
+    WHERE f.workspace_id=? AND f.revision=r.revision AND r.requester=? AND r.outcome<>'' AND (? IS NULL OR r.file_id=?) ORDER BY r.rowid DESC`,
     )
     .all(a.workspaceId, a.userId, fileId ?? null, fileId ?? null);
   return rows
@@ -483,9 +500,10 @@ export function intakeDetails(id: string): IntakeDetails {
   currentAccess(true);
   const file = summary(findFile(id));
   const matches = visibleMatches(findMatches(file.parties, ownKey(file)));
-  const decisions = db
+  const visible = new Set(matches.map((m) => m.key));
+  const entries = db
     .prepare(
-      "SELECT d.*, m.label FROM intake_decisions d LEFT JOIN intake_decision_matches m ON m.decision_id=d.id WHERE d.file_id=? AND d.author=? ORDER BY d.rowid DESC",
+      "SELECT d.*, m.label, h.decision_id AS held FROM intake_decisions d LEFT JOIN intake_decision_matches m ON m.decision_id=d.id LEFT JOIN intake_review_holds h ON h.decision_id=d.id WHERE d.file_id=? AND d.author=? ORDER BY d.rowid DESC",
     )
     .all(id, currentAccess().userId)
     .map((r) => ({
@@ -493,10 +511,22 @@ export function intakeDetails(id: string): IntakeDetails {
       at: String(r.at),
       outcome: r.outcome as DecisionKind,
       note: String(r.note),
-      source: String(r.label || ""),
+      source:
+        r.source_key && !visible.has(String(r.source_key))
+          ? "Rapprochement indisponible"
+          : String(r.label || ""),
+      stale: !!r.held || (r.outcome === "cleared" && !!r.source_key),
       revision: Number(r.revision),
     }));
-  return { ...file, matches, decisions, replies: replies(id) };
+  // Ne jamais réactiver un accord plus ancien en écartant la dernière décision.
+  const split = entries.findIndex((entry) => entry.stale);
+  return {
+    ...file,
+    matches,
+    decisions: split < 0 ? entries : entries.slice(0, split),
+    history: split < 0 ? [] : entries.slice(split),
+    replies: replies(id),
+  };
 }
 export function matterIntake(id: string) {
   currentAccess(true);
@@ -546,11 +576,11 @@ export function recordDecisionInTransaction(id: string, input: unknown) {
       )
     : undefined;
   if (b.source && !match) throw fail("Rapprochement introuvable.", 404);
+  if (b.outcome === "cleared" && b.source)
+    throw fail("La levée du doute doit porter sur l’ensemble du contrôle.");
   if (b.outcome === "homonym" && !b.source)
     throw fail("Choisissez le rapprochement concerné.");
-  const old = db
-    .prepare("SELECT * FROM intake_decisions WHERE id=?")
-    .get(b.id);
+  const old = db.prepare("SELECT * FROM intake_decisions WHERE id=?").get(b.id);
   if (old) {
     if (
       old.file_id !== id ||

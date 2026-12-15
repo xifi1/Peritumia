@@ -28,6 +28,8 @@
   <a href="docs/images/dossier-mobile.png">Voir sur mobile</a>
 </p>
 
+> **Bêta 11 depuis les sources** · [Essayer les douze nouveautés](docs/beta11.md) avec deux dossiers fictifs, sans clé IA. Sur un poste vierge avec Docker, lancez `./scripts/peritumia.sh install`. Pour une installation existante, commencez par [vérifier la restauration](docs/beta11.md#avant-de-changer-de-version). L’image publiée sur Docker Hub reste la bêta 10.2. Dans cette révision de la bêta 11, seuls les espaces d’essai acceptent les nouveaux règlements et provisions fictifs. [Revue globale et précautions de mise à jour](docs/legal/revue-globale.md)
+
 ## Du dossier au courrier
 
 **La livraison a-t-elle eu lieu le 16 ou le 20 novembre ?** Le bon du transporteur contredit les conclusions adverses. Comparez les deux extraits, ouvrez les pièces d’origine, puis rédigez dans Euro-Office un courrier demandant au client de confirmer la date.

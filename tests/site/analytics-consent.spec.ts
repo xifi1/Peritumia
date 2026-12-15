@@ -89,6 +89,52 @@ test("Catalogue et démo restent hors mesure même avec un accord valide", async
   expect(leaked).toEqual([]);
 });
 
+test("Mesure d’audience · accès au clavier et fermeture sans enregistrement", async ({
+  page,
+  baseURL,
+}) => {
+  const calls = await observeAnalytics(page, baseURL!, endpoints);
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto("/");
+  const banner = page.getByRole("region", {
+    name: "Choix de mesure d’audience",
+  });
+  await expect(banner).toBeVisible();
+  await page.keyboard.press("Tab");
+  await expect(
+    page.getByRole("link", { name: "Aller au contenu" }),
+  ).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    page.getByRole("button", {
+      name: "Aller aux options de mesure d’audience",
+    }),
+  ).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(banner.getByRole("heading")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(banner).toBeHidden();
+  await page.evaluate(() => window.dispatchEvent(new Event("focus")));
+  await expect(banner).toBeHidden();
+  expect(await page.evaluate((k) => localStorage.getItem(k), key)).toBeNull();
+  const reopen = page.getByRole("button", {
+    name: "Choix de mesure d’audience",
+  });
+  await page.emulateMedia({ colorScheme: "dark" });
+  await reopen.click();
+  await expect(banner.getByRole("heading")).toBeFocused();
+  const pageBackground = await page
+    .locator(".lp")
+    .evaluate((element) => getComputedStyle(element).backgroundColor);
+  await expect(page.locator("body")).toHaveCSS(
+    "background-color",
+    pageBackground,
+  );
+  await page.keyboard.press("Escape");
+  await expect(reopen).toBeFocused();
+  expect(calls).toEqual({ scripts: 0, views: [], events: 0 });
+});
+
 test("Analytics : consentement expiré, mobile et stockage indisponible", async ({
   page,
   baseURL,

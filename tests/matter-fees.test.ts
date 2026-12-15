@@ -43,6 +43,14 @@ test("Le relevé garde les montants en centimes et distingue mission, provisions
       assert.equal(feeInCents("12345,67"), 1234567);
       assert.throws(() => feeInCents("1,234"));
       const item = {
+        receipt: {
+          payer: matter.client,
+          capacity: "client",
+          mandate: "",
+          basis: "instructions",
+          instructions: "Exemple",
+          accounting: "AC1",
+        },
         id: randomUUID(),
         kind: "advance",
         label: "Provision par virement",
@@ -52,6 +60,7 @@ test("Le relevé garde les montants en centimes et distingue mission, provisions
       };
       const extra = {
         ...item,
+        receipt: undefined,
         id: randomUUID(),
         kind: "proposed",
         label: "Expertise complémentaire",
@@ -66,6 +75,21 @@ test("Le relevé garde les montants en centimes et distingue mission, provisions
         entries: [item, extra],
       };
       const payload = { expected: revision, content };
+      assert.throws(() => saveFeeStatement(matter.id, payload), {
+        status: 403,
+      });
+      store.db.exec(
+        "CREATE TABLE trial_workspaces(workspace_id TEXT PRIMARY KEY)",
+      );
+      store.db
+        .prepare("INSERT INTO trial_workspaces VALUES(?)")
+        .run(admin.workspaceId);
+      assert.throws(() =>
+        saveFeeStatement(matter.id, {
+          ...payload,
+          content: { ...content, entries: [{ ...item, receipt: undefined }] },
+        }),
+      );
       assert.equal(saveFeeStatement(matter.id, payload).revision, 1);
       assert.equal(saveFeeStatement(matter.id, payload).revision, 1);
       assert.throws(
@@ -99,6 +123,8 @@ test("Le relevé garde les montants en centimes et distingue mission, provisions
       const word = await feeStatementWord(matter, next);
       const { value } = await mammoth.extractRawText({ buffer: word });
       for (const text of [
+        "Relevé d’activité",
+        "compte définitif",
         "Conseil",
         "H-03",
         "Provision par virement",
@@ -116,6 +142,25 @@ test("Le relevé garde les montants en centimes et distingue mission, provisions
       });
       runWithAccess({ ...admin, workspaceId: randomUUID() }, () =>
         assert.throws(() => feeStatement(matter.id), { status: 404 }),
+      );
+      assert.ok(!value.includes("AC1"));
+      const correction = { reason: "Erreur de saisie", accounting: "AC-COR" };
+      const remove = {
+        expected: 2,
+        content: { ...next, entries: next.entries.slice(1) },
+      };
+      assert.throws(() => saveFeeStatement(matter.id, remove));
+      assert.equal(
+        saveFeeStatement(matter.id, { ...remove, correction }).revision,
+        3,
+      );
+      const audit = store.db
+        .prepare("SELECT content FROM advance_corrections WHERE matter_id=?")
+        .get(matter.id);
+      assert.equal(JSON.parse(String(audit?.content)).previous.cents, 10025);
+      assert.equal(
+        JSON.parse(String(audit?.content)).accounting,
+        correction.accounting,
       );
       store.deleteMatter(matter.id);
       assert.equal(

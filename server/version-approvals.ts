@@ -8,6 +8,8 @@ import type {
 } from "../shared/version-approvals";
 import type { Draft, Matter } from "../src/types";
 import { currentAccess, requireAdmin } from "./access";
+import { activeCoverage, independentReviewer } from "./absences";
+import { auditMatter } from "./matter-policy";
 import {
   policyFor,
   allowedMember,
@@ -30,7 +32,11 @@ DROP INDEX IF EXISTS active_version_approval;
 CREATE UNIQUE INDEX IF NOT EXISTS pending_version_approval ON version_approvals(versionId) WHERE state='pending';
 CREATE UNIQUE INDEX IF NOT EXISTS reviewer_version_approval ON version_approvals(versionId,reviewerId) WHERE state <> 'cancelled';
 CREATE INDEX IF NOT EXISTS approvals_by_draft ON version_approvals(draftId);
-CREATE INDEX IF NOT EXISTS approvals_for_reviewer ON version_approvals(reviewerId,state);`);
+CREATE INDEX IF NOT EXISTS approvals_for_reviewer ON version_approvals(reviewerId,state);
+CREATE TABLE IF NOT EXISTS delegated_approvals (
+  request_id TEXT PRIMARY KEY REFERENCES version_approvals(id) ON DELETE CASCADE,
+  original_id TEXT NOT NULL, original_name TEXT NOT NULL
+);`);
 
 const fail = (status: number, message: string) =>
   new PublicError(message, status);
@@ -72,10 +78,23 @@ function candidates(draftId: string) {
       .all(access.workspaceId, access.userId) as { id: string; name: string }[]
   ).filter((r) => allowedMember(mid, r.id));
 }
+function maySubstitute(
+  covers: ReturnType<typeof activeCoverage>,
+  matterId: string,
+  row: Pick<VersionApproval, "reviewerId" | "requesterId" | "versionId">,
+) {
+  const { userId } = currentAccess();
+  return (
+    covers(matterId, row.reviewerId, "approvals") &&
+    independentReviewer(row.versionId, row.requesterId, userId)
+  );
+}
 export const approvalApi = Router();
 approvalApi.get("/drafts/:id/approvals", (req, res) => {
   const draftId = z.uuid().parse(req.params.id);
   const shared = !!sharedDraft(draftId);
+  const matterId = get<Draft>("drafts", draftId)!.matterId;
+  const covers = activeCoverage();
   const versions = new Set(draftVersions(draftId).map((v) => v.id));
   const result: ApprovalHistory = {
     shared,
@@ -85,41 +104,62 @@ approvalApi.get("/drafts/:id/approvals", (req, res) => {
     requests: (
       db
         .prepare(
-          "SELECT * FROM version_approvals WHERE draftId=? ORDER BY rowid DESC",
+          "SELECT a.*,d.original_name AS originalReviewerName FROM version_approvals a LEFT JOIN delegated_approvals d ON a.id=d.request_id WHERE draftId=? ORDER BY a.rowid DESC",
         )
-        .all(draftId) as VersionApproval[]
-    ).filter((request) => versions.has(request.versionId)),
+        .all(draftId) as Omit<VersionApproval, "delegated">[]
+    )
+      .filter((request) => versions.has(request.versionId))
+      .map((r) => ({
+        ...r,
+        delegated:
+          shared && r.state === "pending" && maySubstitute(covers, matterId, r),
+      })),
   };
   res.json(result);
 });
-export function assignedApprovals(all = false) {
+export function assignedApprovals(all = false): (AssignedApproval & {
+  reviewerId?: string;
+  reviewerName?: string;
+  requestedAt: string;
+  matterId: string;
+})[] {
   const access = all ? requireAdmin() : currentAccess();
   if (access.role === "reader") return [];
+  const covers = activeCoverage();
   const rows = db
     .prepare(
       `SELECT a.draftId,a.versionId,a.requesterName,a.requestedAt,
-      ${all ? "a.reviewerId,a.reviewerName," : ""}
+      a.reviewerId,a.reviewerName,a.requesterId,
       json_extract(d.data,'$.matterId') AS matterId,
       json_extract(v.data,'$.number') AS versionNumber,json_extract(v.data,'$.title') AS title
     FROM version_approvals a JOIN records v ON v.id=a.versionId
     JOIN records d ON d.id=a.draftId
-    WHERE v.workspace_id=? AND (? OR a.reviewerId=?) AND a.state='pending' ORDER BY a.requestedAt`,
+    WHERE v.workspace_id=? AND a.state='pending' ORDER BY a.requestedAt`,
     )
-    .all(
-      access.workspaceId,
-      Number(all),
-      access.userId,
-    ) as (AssignedApproval & {
-    reviewerId?: string;
-    reviewerName?: string;
+    .all(access.workspaceId) as (AssignedApproval & {
+    reviewerId: string;
+    reviewerName: string;
+    requesterId: string;
     requestedAt: string;
     matterId: string;
   })[];
-  return rows.filter(
-    (row) =>
-      canReadDraftVersion(row.draftId, row.versionId) &&
-      sharedDraft(row.draftId),
-  );
+  return rows
+    .filter(
+      (row) =>
+        (all ||
+          row.reviewerId === access.userId ||
+          maySubstitute(covers, row.matterId, row)) &&
+        canReadDraftVersion(row.draftId, row.versionId) &&
+        sharedDraft(row.draftId),
+    )
+    .map(({ requesterId, reviewerId, reviewerName, ...row }) => ({
+      ...row,
+      ...(all
+        ? { reviewerId, reviewerName }
+        : reviewerId !== access.userId
+          ? { delegatedFor: reviewerName }
+          : {}),
+    }));
 }
 approvalApi.get("/assigned-approvals", (_req, res) => {
   res.json(assignedApprovals());
@@ -212,16 +252,62 @@ approvalApi.post(
       .get(requestId, draftId, versionId);
     if (!row) throw fail(404, "Demande de visa introuvable.");
     const access = currentAccess(true);
+    const matterId = get<Draft>("drafts", draftId)!.matterId;
+    const delegated =
+      state !== "cancelled" &&
+      row.state === "pending" &&
+      access.userId !== row.reviewerId &&
+      maySubstitute(activeCoverage(), matterId, {
+        versionId,
+        reviewerId: String(row.reviewerId),
+        requesterId: String(row.requesterId),
+      });
     if (
       state === "cancelled"
         ? access.userId !== row.requesterId && access.role !== "admin"
-        : access.userId !== row.reviewerId
+        : access.userId !== row.reviewerId && !delegated
     )
       throw fail(403, "Vous ne pouvez pas prendre cette décision sur ce visa.");
     if (state === "corrections" && !comment)
       throw fail(400, "Précisez la correction demandée.");
     if (row.state === state && row.comment === comment)
       return void res.json(row);
+    if (delegated) {
+      // The actual signatory counts toward the double approval rule.
+      db.exec("SAVEPOINT delegated_approval");
+      try {
+        const signed = db
+          .prepare(
+            `UPDATE OR IGNORE version_approvals SET state=?,comment=?,decidedAt=?,
+          reviewerId=?,reviewerName=(SELECT name FROM users WHERE id=?)
+          WHERE id=? AND state='pending' RETURNING *`,
+          )
+          .get(
+            state,
+            comment,
+            new Date().toISOString(),
+            access.userId,
+            access.userId,
+            requestId,
+          );
+        if (!signed)
+          throw fail(409, "Ce visa a changé. Actualisez son historique.");
+        db.prepare("INSERT INTO delegated_approvals VALUES(?,?,?)").run(
+          requestId,
+          row.reviewerId,
+          row.reviewerName,
+        );
+        auditMatter(matterId, "Décision sur un visa délégué");
+        db.exec("RELEASE delegated_approval");
+        return void res.json({
+          ...signed,
+          originalReviewerName: row.reviewerName,
+        });
+      } catch (error) {
+        db.exec("ROLLBACK TO delegated_approval; RELEASE delegated_approval");
+        throw error;
+      }
+    }
     const changed = db
       .prepare(
         `UPDATE version_approvals SET state=?,comment=?,decidedAt=?

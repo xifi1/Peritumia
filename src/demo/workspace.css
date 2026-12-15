@@ -188,6 +188,7 @@
   display: none;
 }
 .visit-return {
+  min-height: 36px;
   color: var(--ink);
 }
 .visit-link,
@@ -435,6 +436,10 @@
   border: none;
   background: none;
   outline: 0;
+}
+.visit .visit-field input:focus-visible,
+.visit .search-input input:focus-visible {
+  outline: none;
 }
 .visit-field:focus-within,
 .visit .search-input:focus-within {
@@ -790,14 +795,34 @@ body:has(.visit-dialog[open]) {
   scroll-margin: 32px;
 }
 .visit-finder .visit-scroll {
-  padding: 16px;
+  padding: 16px 16px 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.visit-results {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 8px;
+  padding: 0 8px 12px;
+  margin: 6px -8px 0;
+}
+.visit-results button:focus-visible {
+  outline-offset: -2px;
+  background: var(--soft);
+}
+.visit #finder-guide {
+  margin: 12px 6px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (pointer: coarse) {
+  .visit #finder-guide {
+    display: none;
+  }
 }
 .visit-finder .visit-field {
-  position: sticky;
-  top: 2px;
-  box-shadow:
-    0 -8px 0 white,
-    0 6px 0 white;
+  flex-shrink: 0;
 }
 .visit-finder p {
   font-size: 13px;
@@ -835,7 +860,14 @@ body:has(.visit-dialog[open]) {
   color: var(--paper);
   border-radius: 0;
 }
+.visit-menu {
+  scroll-padding-top: 62px;
+}
 .visit-menu header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--sidebar);
   color: #d9d5c9;
   border-color: #40403c;
 }
@@ -1009,8 +1041,27 @@ body:has(.visit-dialog[open]) {
   .visit-feature-actions > div {
     gap: 0;
   }
+  .visit-meta a,
+  .visit-citations > button,
+  .visit-top .visit-mobile,
+  .visit-sources button,
+  .visit-categories button,
+  .visit-reader-tools a,
+  .visit-dialog header button,
   .visit-feature-actions > div button {
-    width: 30px;
+    min-height: 40px;
+  }
+  .visit-top button,
+  .visit-dialog header button,
+  .visit-reader-tools > div button,
+  .visit-feature-actions > div button {
+    width: 40px;
+    min-width: 40px;
+    justify-content: center;
+  }
+  .visit .home-bottom .section-heading a[aria-label] {
+    min-width: 40px;
+    justify-content: center;
   }
   .visit .home-bottom .section-heading .text-button {
     font-size: 12px;
@@ -1019,8 +1070,11 @@ body:has(.visit-dialog[open]) {
   .visit .home-bottom .section-heading {
     gap: 6px;
   }
+  .visit-top button:focus-visible {
+    outline-offset: -1px;
+  }
   .visit-top button.visit-mobile {
-    margin-left: -5px;
+    margin-left: -8px;
   }
   .visit-mode {
     padding-left: 9px;
@@ -1262,6 +1316,11 @@ body:has(.visit-dialog[open]) {
   }
 }
 @media (max-width: 480px) {
+  .visit .directory-heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
   .visit .directory-heading .visit-link {
     flex: none;
   }

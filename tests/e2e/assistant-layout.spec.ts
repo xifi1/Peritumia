@@ -1,4 +1,5 @@
 import { test, expect, type Page } from "./fixtures";
+import { reviewViewports } from "../helpers/viewports";
 
 async function fitsViewport(page: Page) {
   const layout = await page.evaluate(() => {
@@ -40,36 +41,37 @@ test("Atelier : saisie visible et défilement contenu sur ordinateur et mobile",
   await page
     .getByRole("button", { name: "Assistant juridique", exact: true })
     .click();
-  for (const [width, height] of [
-    [1440, 900],
-    [1221, 608],
-    [1024, 600],
-    [844, 390],
-    [390, 600],
-    [320, 568],
+  for (const { width, height } of [
+    ...reviewViewports,
+    { width: 1221, height: 608 },
+    { width: 1024, height: 600 },
+    { width: 390, height: 600 },
   ]) {
-    await page.setViewportSize({ width, height });
-    await fitsViewport(page);
-    const composer = page.locator(".assistant-composer");
-    const before = (await composer.boundingBox())!;
-    const scroll = page.locator(".assistant-scroll");
-    await scroll.evaluate((el) => {
-      el.scrollTop = 0;
+    await test.step(`Saisie et défilement à ${width} × ${height}`, async () => {
+      await page.setViewportSize({ width, height });
+      await fitsViewport(page);
+      const composer = page.locator(".assistant-composer");
+      const before = (await composer.boundingBox())!;
+      const scroll = page.locator(".assistant-scroll");
+      await scroll.evaluate((el) => {
+        el.scrollTop = 0;
+      });
+      await scroll.hover();
+      await page.mouse.wheel(0, 1000);
+      await expect(
+        page.getByRole("button", {
+          name: "Rechercher une jurisprudence sur une question précise",
+        }),
+      ).toBeInViewport();
+      expect((await composer.boundingBox())!.y).toBeCloseTo(before.y, 0);
+      await page
+        .getByLabel("Votre demande juridique")
+        .fill("Question de test sans envoi");
+      await fitsViewport(page);
+      if (width === 320)
+        await page.screenshot({ path: "test-results/assistant-mobile.png" });
     });
-    await scroll.hover();
-    await page.mouse.wheel(0, 1000);
-    await expect(
-      page.getByRole("button", {
-        name: "Rechercher une jurisprudence sur une question précise",
-      }),
-    ).toBeInViewport();
-    expect((await composer.boundingBox())!.y).toBeCloseTo(before.y, 0);
-    await page
-      .getByLabel("Votre demande juridique")
-      .fill("Question de test sans envoi");
-    await fitsViewport(page);
   }
-  await page.screenshot({ path: "test-results/assistant-mobile.png" });
   await page.setViewportSize({ width: 1221, height: 608 });
   await page.locator(".assistant-scroll").evaluate((el) => {
     el.scrollTop = 0;

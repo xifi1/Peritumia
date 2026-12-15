@@ -17,7 +17,14 @@ PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" PERITUMIA_PROJECT="$PROJECT" PERITUMIA_APP
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" PERITUMIA_PROJECT="$PROJECT-restored" PERITUMIA_APP_PORT=18092 PERITUMIA_OFFICE_PORT=18093 ./scripts/peritumia.sh init "$@"
 printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
-npx playwright test --config playwright.docker.config.ts --output="$TEST_DIR/results"
+# A published image may correspond to a different revision than this checkout.
+if ! grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
+  for file in peritumia-sources.zip peritumia-sources.zip.sha256; do
+    curl --fail --silent --show-error --max-time 30 "$DOCKER_TEST_URL/$file" --output "$TEST_DIR/$file"
+  done
+  node scripts/verify-source-archive.mjs "$TEST_DIR"
+fi
+npx playwright test --config playwright.docker.config.ts --forbid-only --output="$TEST_DIR/results"
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" ./scripts/peritumia.sh stop
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh drill "$DOCKER_TEST_BACKUP" "$PERITUMIA_RECOVERY_FILE"
 if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then

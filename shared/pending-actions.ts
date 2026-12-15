@@ -1,4 +1,5 @@
 export type PendingAction = {
+  delegatedFor?: string;
   matterId: string;
   matterTitle: string;
   title: string;
@@ -9,6 +10,7 @@ export type PendingAction = {
   | { kind: "deposit"; id: string; receipt: string; receivedAt: string | null }
   | {
       kind: "approval";
+      uncovered?: boolean;
       draftId: string;
       versionId: string;
       versionNumber: number;

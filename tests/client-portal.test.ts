@@ -26,7 +26,8 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   } = await import("../server/client-portal");
   const { depositPortal, createDepositLink, receiveDeposit, cabinetDeposits } =
     await import("../server/client-deposits");
-  const { saveRequest } = await import("../server/client-followup");
+  const { saveRequest, prepareClientLetter } =
+    await import("../server/client-followup");
   const { saveFeeStatement } = await import("../server/matter-fees");
   t.after(() => {
     db.close();
@@ -130,26 +131,31 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
     documents: [{ id: version, final: false }],
   };
   const publish = () => publishPortal(id, publication);
-  assert.throws(() => as(publish, { role: "reader" }), { status: 403 });
-  assert.throws(() => as(publish, { userId: "stranger" }), { status: 404 });
-  assert.throws(() => as(publish, { workspaceId: "different" }), {
+  await assert.rejects(as(publish, { role: "reader" }), { status: 403 });
+  await assert.rejects(as(publish, { userId: "stranger" }), { status: 404 });
+  await assert.rejects(as(publish, { workspaceId: "different" }), {
     status: 404,
   });
-  assert.throws(
-    () =>
-      as(() =>
-        publishPortal(id, {
-          ...publication,
-          documents: [{ id: foreign, final: true }],
-        }),
-      ),
+  await assert.rejects(
+    as(() =>
+      publishPortal(id, {
+        ...publication,
+        documents: [{ id: foreign, final: true }],
+      }),
+    ),
     { status: 409 },
   );
-  const plain = as(() =>
-    createDepositLink(id, { days: 2, requests: [secret] }),
+  const simple = () =>
+    as(() => createDepositLink(id, { days: 2, requests: [secret] }));
+  const plain = simple();
+  assert.equal(depositPortal(plain.token).items[0].label, secret.label);
+  const legacy = simple();
+  db.prepare("UPDATE client_deposit_links SET issued_by=NULL WHERE id=?").run(
+    legacy.id,
   );
+  assert.throws(() => depositPortal(legacy.token), { status: 404 });
   assert.throws(() => publicPortal(plain.token), { status: 404 });
-  const key = as(publish),
+  const key = await as(publish),
     token = key.token + key.code;
   assert.throws(() => publicPortal(key.token), { status: 404 });
   assert.throws(() => publicPortal(key.token + "X".repeat(12)), {
@@ -165,7 +171,7 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   assert.ok(!dbInfo.includes(key.token) && !dbInfo.includes(key.code));
   as(() => saveDraft({ ...d, html: "<p>Brouillon privé</p>" }));
   fee(1, "Travail privé");
-  assert.throws(() => as(publish), { status: 409 });
+  await assert.rejects(as(publish), { status: 409 });
   const portal = publicPortal(token);
   assert.deepEqual(portal.labels, ["Justificatif retenu"]);
   assert.equal(portal.documents.length, 1);
@@ -248,7 +254,7 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   assert.throws(() => sendPortalMessage(token, comment), { status: 404 });
   const next = () =>
     as(() => publishPortal(id, { ...publication, fees: null, requests: [] }));
-  const expired = next();
+  const expired = await next();
   db.prepare("UPDATE client_deposit_links SET expires_at=? WHERE id=?").run(
     "2000-01-01",
     expired.id,
@@ -256,7 +262,7 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   assert.throws(() => publicPortal(expired.token + expired.code), {
     status: 404,
   });
-  const changed = next();
+  const changed = await next();
   const policy = policyFor(id);
   const setPolicy = (value: typeof policy) =>
     db
@@ -268,11 +274,30 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   assert.throws(() => publicPortal(changed.token + changed.code), {
     status: 404,
   });
-  assert.throws(next, { status: 403 });
+  await assert.rejects(next(), { status: 403 });
+  assert.throws(simple, { status: 403 });
+  assert.throws(
+    () =>
+      as(() =>
+        prepareClientLetter(id, {
+          kind: "reminder",
+          recipient: "Client",
+          facts: [],
+          requests: [secret],
+          actions: "",
+          next: "",
+          expectedAction: "",
+        }),
+      ),
+    { status: 403 },
+  );
+  assert.throws(() => depositPortal(plain.token), { status: 404 });
   setPolicy({ ...policy, revision: 2, doubleApproval: true });
-  assert.throws(next, { status: 409 });
+  await assert.rejects(next(), { status: 409 });
   approval("b", "approved");
-  const allowed = next();
+  const allowed = await next();
+  assert.throws(() => depositPortal(plain.token), { status: 404 });
+  const demoted = simple();
   assert.equal(publicPortal(allowed.token + allowed.code).documents.length, 1);
   db.prepare("UPDATE memberships SET role='reader'").run();
   assert.throws(() => publicPortal(allowed.token + allowed.code), {
@@ -282,15 +307,19 @@ test("Espace client · partage explicite et droits réévalués à chaque opéra
   assert.throws(() => publicPortal(allowed.token + allowed.code), {
     status: 404,
   });
-  const closing = next();
+  assert.throws(() => depositPortal(demoted.token), { status: 404 });
+  const closing = await next();
+  const closedLink = simple();
   as(() => {
     const closed = { ...m, closedAt: at };
     put("matters", closed);
+    assert.throws(simple, { status: 409 });
     put("matters", m);
   });
   assert.throws(() => publicPortal(closing.token + closing.code), {
     status: 404,
   });
+  assert.throws(() => depositPortal(closedLink.token), { status: 404 });
   as(() => deleteMatter(id));
   assert.equal(
     db.prepare("SELECT count(*) n FROM client_portal_events").get()?.n,

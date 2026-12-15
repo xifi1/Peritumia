@@ -4,6 +4,13 @@ import { api } from "./api";
 import { Modal } from "./components";
 import { TimePanel } from "./TimeTracking";
 import Prebilling from "./Prebilling";
+import {
+  blankReceipt,
+  ReceiptFields,
+  ReceiptDetail,
+  trialNotice,
+} from "./ReceiptFields";
+import { dayInParis } from "../shared/prebilling";
 import { downloadBlob } from "./download";
 import type { Matter } from "./types";
 import {
@@ -22,7 +29,13 @@ import {
 
 type FeeForm = { revision: number } & (
   | { kind: "mission"; scope: string; convention: string; terms: string }
-  | { kind: "entry"; existing: boolean; entry: FeeEntry; amount: string }
+  | {
+      kind: "entry";
+      existing: boolean;
+      entry: FeeEntry;
+      amount: string;
+      correction?: { reason: string; accounting: string };
+    }
 );
 
 export default function MatterFees({
@@ -187,7 +200,27 @@ export default function MatterFees({
     setError("");
     setBusy(true);
     try {
-      const { revision, ...old } = statement;
+      const {
+        revision,
+        scope,
+        convention,
+        terms,
+        entries: currentEntries,
+      } = statement;
+      const old = { scope, convention, terms, entries: currentEntries };
+      const originalAdvance =
+        form.kind === "entry" &&
+        old.entries.some(
+          (row) => row.id === form.entry.id && row.kind === "advance",
+        );
+      if (
+        originalAdvance &&
+        form.kind === "entry" &&
+        (!form.correction?.reason.trim() || !form.correction.accounting.trim())
+      )
+        throw new Error(
+          "Indiquez le motif de correction et sa référence comptable.",
+        );
       let content: FeeContent;
       if (form.kind === "mission") {
         content = {
@@ -207,6 +240,8 @@ export default function MatterFees({
           throw new Error("Indiquez le montant de la provision reçue.");
         const entry = {
           ...form.entry,
+          receipt:
+            form.entry.kind === "advance" ? form.entry.receipt : undefined,
           cents,
           approval: form.entry.kind === "agreed" ? form.entry.approval : "",
         };
@@ -214,7 +249,11 @@ export default function MatterFees({
         content = { ...old, entries: [...entries, entry] };
       }
       setStatement(
-        await api<FeeStatement>(base, { expected: revision, content }),
+        await api<FeeStatement>(base, {
+          expected: revision,
+          content,
+          correction: form.kind === "entry" ? form.correction : undefined,
+        }),
       );
       await autosave.clear();
       setForm(undefined);
@@ -286,6 +325,27 @@ export default function MatterFees({
       {statement && (
         <>
           {!readOnly && <TimePanel matter={matter} statement={statement} />}
+          <p>{trialNotice(statement.trialReceipts)}</p>
+          <p>
+            Le relevé d’activité ne calcule pas le solde. Remettez séparément le
+            compte détaillé établi par le cabinet avant tout règlement
+            définitif.
+          </p>
+          {statement.corrections?.length ? (
+            <details>
+              <summary>
+                Corrections de provisions ({statement.corrections.length})
+              </summary>
+              {statement.corrections.map((c, i) => (
+                <p key={i}>
+                  {new Date(c.at).toLocaleString("fr-FR")} · {c.previous.label}{" "}
+                  · {formatFee(c.previous.cents ?? 0)} avant correction ·{" "}
+                  {c.reason} · Réf. comptable {c.accounting}
+                  <ReceiptDetail receipt={c.previous.receipt} />
+                </p>
+              ))}
+            </details>
+          ) : null}
           {!meaningful && <p>Aucune mission ni diligence renseignée.</p>}
           {statement.scope && (
             <p>
@@ -332,16 +392,20 @@ export default function MatterFees({
               <h3>{item.label}</h3>
               {item.cents !== null && <span>{formatFee(item.cents)} TTC</span>}
               {item.approval && <p>Accord du client · {item.approval}</p>}
-              {!readOnly && !locked.has(item.id) && (
-                <button
-                  className="text-button"
-                  aria-label={"Modifier " + item.label}
-                  disabled={busy}
-                  onClick={() => void open("entry", item)}
-                >
-                  Modifier
-                </button>
-              )}
+              <ReceiptDetail receipt={item.receipt} />
+              {!readOnly &&
+                !locked.has(item.id) &&
+                (item.kind !== "advance" ||
+                  (statement.trialReceipts && !matter.closedAt)) && (
+                  <button
+                    className="text-button"
+                    aria-label={"Modifier " + item.label}
+                    disabled={busy}
+                    onClick={() => void open("entry", item)}
+                  >
+                    Modifier
+                  </button>
+                )}
             </article>
           ))}
           {statement.entries.some((e) => e.kind === "advance") && (
@@ -371,7 +435,15 @@ export default function MatterFees({
               </p>
             )}
             <fieldset
-              disabled={busy || !autosave.ready || readOnly}
+              disabled={
+                busy ||
+                !autosave.ready ||
+                readOnly ||
+                reviewOnly ||
+                (form.kind === "entry" &&
+                  form.entry.kind === "advance" &&
+                  !statement?.trialReceipts)
+              }
               className="workflow-fields"
             >
               {form.kind === "mission" ? (
@@ -418,14 +490,26 @@ export default function MatterFees({
                       disabled={reviewOnly}
                       value={form.entry.kind}
                       onChange={(e) =>
-                        changeEntry({ kind: e.target.value as FeeKind })
+                        changeEntry({
+                          kind: e.target.value as FeeKind,
+                          receipt:
+                            e.target.value === "advance"
+                              ? blankReceipt(matter.client)
+                              : undefined,
+                        })
                       }
                     >
-                      {feeKinds.map((k) => (
-                        <option value={k} key={k}>
-                          {feeLabels[k]}
-                        </option>
-                      ))}
+                      {feeKinds
+                        .filter(
+                          (k) =>
+                            k !== "advance" ||
+                            (statement?.trialReceipts && !matter.closedAt),
+                        )
+                        .map((k) => (
+                          <option value={k} key={k}>
+                            {feeLabels[k]}
+                          </option>
+                        ))}
                     </select>
                   </label>
                   <label>
@@ -434,6 +518,9 @@ export default function MatterFees({
                       readOnly={reviewOnly}
                       type="date"
                       required
+                      max={
+                        form.entry.kind === "advance" ? dayInParis() : undefined
+                      }
                       value={form.entry.date}
                       onChange={(e) => changeEntry({ date: e.target.value })}
                     />
@@ -462,6 +549,56 @@ export default function MatterFees({
                       }
                     />
                   </label>
+                  {form.entry.kind === "advance" &&
+                    statement?.trialReceipts && (
+                      <ReceiptFields
+                        client={matter.client}
+                        receipt={
+                          form.entry.receipt ?? blankReceipt(matter.client)
+                        }
+                        change={(receipt) => changeEntry({ receipt })}
+                      />
+                    )}
+                  {statement?.entries.some(
+                    (row) => row.id === form.entry.id && row.kind === "advance",
+                  ) && (
+                    <>
+                      <label>
+                        Motif de correction
+                        <input
+                          required
+                          maxLength={200}
+                          value={form.correction?.reason ?? ""}
+                          onChange={(e) =>
+                            setForm({
+                              ...form,
+                              correction: {
+                                reason: e.target.value,
+                                accounting: form.correction?.accounting ?? "",
+                              },
+                            })
+                          }
+                        />
+                      </label>
+                      <label>
+                        Référence comptable de correction
+                        <input
+                          required
+                          maxLength={200}
+                          value={form.correction?.accounting ?? ""}
+                          onChange={(e) =>
+                            setForm({
+                              ...form,
+                              correction: {
+                                reason: form.correction?.reason ?? "",
+                                accounting: e.target.value,
+                              },
+                            })
+                          }
+                        />
+                      </label>
+                    </>
+                  )}
                   {form.entry.kind === "agreed" && (
                     <label>
                       Référence de l’accord du client
@@ -517,7 +654,10 @@ export default function MatterFees({
                   reviewOnly ||
                   !autosave.ready ||
                   readOnly ||
-                  !statement
+                  !statement ||
+                  (form.kind === "entry" &&
+                    form.entry.kind === "advance" &&
+                    !statement.trialReceipts)
                 }
               >
                 Enregistrer

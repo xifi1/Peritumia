@@ -18,6 +18,8 @@ export type Matter = {
   updatedAt: string;
 };
 export type Piece = {
+  communicationLabel?: string | null;
+  folderImport?: import("../shared/folder-import").ImportedFolderPiece;
   id: string;
   matterId: string;
   name: string;
@@ -31,6 +33,7 @@ export type Piece = {
   size: number;
 };
 export type Draft = {
+  internalOnly?: boolean;
   id: string;
   matterId: string;
   title: string;
@@ -120,12 +123,15 @@ export type OnboardingProgress = {
   status: "active" | "deferred" | "completed";
 };
 export type Workspace = {
+  isTrial?: boolean;
   id: string;
   name: string;
   kind: "individual" | "team";
   role: Role;
 };
 export type Identity = {
+  localTrial?: boolean;
+  trialWorkspaceId?: string;
   accessEpoch?: number;
   user: { id: string; name: string; email: string };
   workspace: Workspace;

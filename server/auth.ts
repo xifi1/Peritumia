@@ -13,6 +13,7 @@ import { consumeInputDraft, initInputDrafts } from "./input-drafts";
 import { db, dataDir, list } from "./store";
 import { checkAdminTransfer } from "./matter-policy";
 import { serverMode } from "./runtime";
+import { isTrialWorkspace } from "./trial-status";
 import { mailEnabled, sendAccountMail } from "./mail";
 import {
   currentAccess,
@@ -54,6 +55,10 @@ CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY,name TEXT NOT NULL,kin
 CREATE TABLE IF NOT EXISTS memberships(user_id TEXT NOT NULL REFERENCES users(id),workspace_id TEXT NOT NULL REFERENCES workspaces(id),role TEXT NOT NULL,PRIMARY KEY(user_id,workspace_id));
 CREATE TABLE IF NOT EXISTS invitations(id TEXT PRIMARY KEY,workspace_id TEXT NOT NULL REFERENCES workspaces(id),email TEXT NOT NULL,role TEXT NOT NULL,token_hash TEXT UNIQUE NOT NULL,expires INTEGER NOT NULL);`);
 initInputDrafts();
+db.exec(`CREATE TABLE IF NOT EXISTS trial_workspaces(
+  user_id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL UNIQUE,
+  FOREIGN KEY(user_id,workspace_id) REFERENCES memberships(user_id,workspace_id) ON DELETE CASCADE
+)`);
 db.exec(`CREATE TABLE IF NOT EXISTS onboarding(
   user_id TEXT NOT NULL REFERENCES users(id),
   workspace_id TEXT NOT NULL REFERENCES workspaces(id),
@@ -107,6 +112,22 @@ if (
     .some((c) => c.name === "issued_by")
 )
   db.exec("ALTER TABLE invitations ADD COLUMN issued_by TEXT");
+// An invitation delegates the issuing administrator's authority. Losing
+// that authority permanently retires the invitation, even after re-promotion.
+db.exec(`CREATE TRIGGER IF NOT EXISTS retire_admin_invitations
+AFTER UPDATE OF role ON memberships
+WHEN OLD.role='admin' AND NEW.role<>'admin' BEGIN
+  DELETE FROM invitations WHERE workspace_id=OLD.workspace_id AND issued_by=OLD.user_id;
+END;
+CREATE INDEX IF NOT EXISTS invitations_expiry ON invitations(expires);
+DELETE FROM invitations WHERE NOT EXISTS (
+  SELECT 1 FROM memberships m WHERE m.user_id=invitations.issued_by
+  AND m.workspace_id=invitations.workspace_id AND m.role='admin'
+);`);
+function expireInvitations() {
+  db.prepare("DELETE FROM invitations WHERE expires<=?").run(Date.now());
+}
+expireInvitations();
 initPasskeys();
 const firstAccount = () => !db.prepare("SELECT 1 FROM users LIMIT 1").get();
 const legacyClaimRequired = () =>
@@ -259,7 +280,9 @@ function sessionTime(s: LoginSession) {
 function identifyUser(userId: string) {
   const workspace = db
     .prepare(
-      "SELECT w.id FROM workspaces w JOIN memberships m ON m.workspace_id=w.id WHERE m.user_id=? ORDER BY w.kind DESC LIMIT 1",
+      `SELECT w.id FROM workspaces w JOIN memberships m ON m.workspace_id=w.id
+       LEFT JOIN trial_workspaces t ON t.workspace_id=w.id
+       WHERE m.user_id=? ORDER BY (t.workspace_id IS NOT NULL),w.kind DESC LIMIT 1`,
     )
     .get(userId);
   if (workspace) return { userId, workspaceId: String(workspace.id) };
@@ -270,13 +293,22 @@ function identity(access: Access) {
     .get(access.userId)!;
   const workspaces = db
     .prepare(
-      "SELECT w.*,m.role FROM workspaces w JOIN memberships m ON m.workspace_id=w.id WHERE m.user_id=? ORDER BY w.kind,w.name",
+      "SELECT w.*,m.role,t.workspace_id AS trial FROM workspaces w JOIN memberships m ON m.workspace_id=w.id LEFT JOIN trial_workspaces t ON t.workspace_id=w.id WHERE m.user_id=? ORDER BY w.kind,w.name",
     )
-    .all(access.userId);
+    .all(access.userId)
+    .map(({ trial, ...workspace }) => ({
+      ...workspace,
+      id: String(workspace.id),
+      isTrial: !!trial,
+    }));
   return {
     user,
     session: sessionTime(sessions.get(access.sessionId)!),
     accessEpoch: memberEpoch(access.workspaceId, access.userId),
+    localTrial: !serverMode,
+    trialWorkspaceId: db
+      .prepare("SELECT workspace_id FROM trial_workspaces WHERE user_id=?")
+      .get(access.userId)?.workspace_id,
     workspace: workspaces.find((w) => w.id === access.workspaceId),
     workspaces,
   };
@@ -299,7 +331,9 @@ function rateLimit(req: express.Request, address: string) {
 function invitation(token: string) {
   const invite = db
     .prepare(
-      "SELECT i.*,w.name FROM invitations i JOIN workspaces w ON w.id=i.workspace_id WHERE token_hash=? AND expires>?",
+      `SELECT i.*,w.name FROM invitations i JOIN workspaces w ON w.id=i.workspace_id
+       JOIN memberships m ON m.workspace_id=i.workspace_id AND m.user_id=i.issued_by
+       WHERE i.token_hash=? AND i.expires>? AND m.role='admin'`,
     )
     .get(hash(token), Date.now());
   if (!invite) throw error("Invitation expirée, utilisée ou révoquée.", 404);
@@ -316,6 +350,10 @@ function joinInvite(token: string, userId: string, address: string) {
     "INSERT INTO memberships VALUES(?,?,?) ON CONFLICT DO NOTHING",
   ).run(userId, i.workspace_id, i.role);
   db.prepare("DELETE FROM invitations WHERE id=?").run(i.id);
+  if (isTrialWorkspace(String(i.workspace_id)))
+    db.prepare(
+      "INSERT OR IGNORE INTO onboarding VALUES(?,?,4,'completed')",
+    ).run(userId, i.workspace_id);
   if (i.delivery === "smtp")
     db.prepare(
       "UPDATE users SET email_verified_at=?, email_proof='smtp-invitation' WHERE id=?",
@@ -728,6 +766,7 @@ function sensitive(req: express.Request) {
       path,
     ) ||
     /^\/(security|connections)(?:\/|$)/.test(path) ||
+    /^\/cabinet\/(absences|billing|clients)$/.test(path) ||
     [
       "/keys",
       "/openlegi/config",
@@ -885,9 +924,42 @@ accountApi.post("/onboarding", (req, res) => {
   ).run(a.userId, a.workspaceId, b.step, b.status);
   res.json(b);
 });
+accountApi.post("/teams/trial", async (req, res) => {
+  const { workspaceId, confirmed } = z
+    .strictObject({
+      workspaceId: z.uuid(),
+      confirmed: z.literal(true),
+    })
+    .parse(req.body);
+  const { openTrialWorkspace } = await import("./trial-workspace");
+  const access = currentAccess(true);
+  if (!confirmed || workspaceId !== access.workspaceId)
+    throw error("L’espace actif a changé. Actualisez la page.", 409);
+  switchWorkspace(res, access, openTrialWorkspace());
+});
+accountApi.delete("/teams/trial", async (req, res) => {
+  const { workspaceId } = z
+    .strictObject({
+      workspaceId: z.uuid(),
+      confirmation: z.literal("EFFACER"),
+    })
+    .parse(req.body);
+  const { eraseTrialWorkspace } = await import("./trial-workspace");
+  const actor = requireAdmin();
+  const destination = eraseTrialWorkspace(workspaceId);
+  for (const [id, session] of sessions)
+    if (session.workspaceId === workspaceId && id !== actor.sessionId)
+      sessions.delete(id);
+  switchWorkspace(res, actor, destination);
+});
 accountApi.post("/workspace", (req, res) => {
-  const access = currentAccess(),
-    id = z.string().uuid().parse(req.body.workspaceId);
+  switchWorkspace(
+    res,
+    currentAccess(),
+    z.string().uuid().parse(req.body.workspaceId),
+  );
+});
+function switchWorkspace(res: express.Response, access: Access, id: string) {
   if (!member(access.userId, id)) throw error("Espace introuvable.", 404);
   // Replace, rather than mutate, to invalidate work and editor capabilities bound to the old context.
   sessions.set(access.sessionId, {
@@ -896,7 +968,7 @@ accountApi.post("/workspace", (req, res) => {
     seen: Date.now(),
   });
   res.json(identity(accessFor(access.sessionId)!));
-});
+}
 accountApi.post("/teams", async (req, res) => {
   const access = currentAccess(),
     name = z.string().trim().min(1).max(120).parse(req.body.name),
@@ -973,11 +1045,16 @@ accountApi.get("/members", (_req, res) => {
           )
           .all(a.workspaceId, Date.now())
       : [];
-  res.json({ members, invitations: invites, mailEnabled });
+  res.json({
+    members,
+    invitations: invites,
+    mailEnabled: mailEnabled && !isTrialWorkspace(a.workspaceId),
+  });
 });
 accountApi.post("/invitations", async (req, res) => {
   const a = requireAdmin(),
-    b = z.object({ email, role: roleSchema }).parse(req.body);
+    b = z.object({ email, role: roleSchema }).parse(req.body),
+    sendMail = mailEnabled && !isTrialWorkspace(a.workspaceId);
   if (
     db.prepare("SELECT kind FROM workspaces WHERE id=?").get(a.workspaceId)!
       .kind !== "team"
@@ -992,7 +1069,7 @@ accountApi.post("/invitations", async (req, res) => {
   )
     throw error("Cette personne est déjà membre.");
   if (
-    mailEnabled &&
+    sendMail &&
     (limited(`invitation-user:${a.userId}`, 20) ||
       limited(`invitation:${a.workspaceId}`, 20))
   )
@@ -1013,10 +1090,10 @@ accountApi.post("/invitations", async (req, res) => {
     b.role,
     hash(token),
     expires,
-    mailEnabled ? "smtp" : "manual",
+    sendMail ? "smtp" : "manual",
     a.userId,
   );
-  if (mailEnabled) {
+  if (sendMail) {
     try {
       const workspace = db
         .prepare("SELECT name FROM workspaces WHERE id=?")
@@ -1090,6 +1167,20 @@ accountApi.get("/members/:id/departure", (req, res) => {
 });
 function changeMember(userId: string, role?: Role) {
   const a = requireAdmin();
+  // The trial marker is tied to this membership. Do not turn a demo into an
+  // ordinary workspace or orphan its cleanup by deleting/demoting the creator.
+  if (
+    role !== "admin" &&
+    db
+      .prepare(
+        "SELECT 1 FROM trial_workspaces WHERE user_id=? AND workspace_id=?",
+      )
+      .get(userId, a.workspaceId)
+  )
+    throw error(
+      "Le créateur reste administrateur jusqu’à la suppression du cabinet d’essai.",
+      409,
+    );
   const current = member(userId, a.workspaceId);
   if (!current) throw error("Membre introuvable.", 404);
   if (
@@ -1188,6 +1279,7 @@ accountApi.post("/password", async (req, res) => {
 });
 setInterval(() => {
   pruneChallenges();
+  expireInvitations();
   db.prepare("DELETE FROM account_tokens WHERE expires<=?").run(Date.now());
   db.prepare("DELETE FROM auth_limits WHERE until<=?").run(Date.now());
   for (const [id, s] of sessions)

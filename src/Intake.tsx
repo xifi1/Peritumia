@@ -192,7 +192,9 @@ export function IntakeEditor({
     }));
   }
   const reconfirmParties = !!(
-    opening && file && questionnaireId &&
+    opening &&
+    file &&
+    questionnaireId &&
     (values.length !== file.parties.length ||
       parties().some((party, i) => {
         const old = file.parties[i];
@@ -254,7 +256,8 @@ export function IntakeEditor({
             contactId: file?.id,
             questionnaireId: questionnaireId || undefined,
             questionnaireStamp: fields.get("questionnaireStamp") || undefined,
-            confirmedParties: reconfirmParties && fields.has("confirmedParties"),
+            confirmedParties:
+              reconfirmParties && fields.has("confirmedParties"),
             expected: file?.revision,
             reviewed: reviewed?.map((m) => m.key),
           },
@@ -640,7 +643,11 @@ export function IntakeEditor({
           )}
         </fieldset>
         {opening && file && !file.matterId && (
-          <TransferQuestionnaire fileId={file.id} value={questionnaireId} choose={setQuestionnaireId} />
+          <TransferQuestionnaire
+            fileId={file.id}
+            value={questionnaireId}
+            choose={setQuestionnaireId}
+          />
         )}
         {opening && (
           <div className="form-grid">
@@ -685,8 +692,8 @@ export function IntakeEditor({
             {matches ? (
               <label className="portal-check" key={questionnaireId}>
                 <input type="checkbox" name="confirmedParties" required />
-                J’ai revérifié les parties modifiées et les rapprochements.
-                Je confirme l’intervention et la reprise du questionnaire.
+                J’ai revérifié les parties modifiées et les rapprochements. Je
+                confirme l’intervention et la reprise du questionnaire.
               </label>
             ) : (
               <p className="field-help">
@@ -870,12 +877,20 @@ export function Review({
             ))}
             <form className="modal-form" onSubmit={decide}>
               <h3>Consigner ma décision</h3>
+              <p className="field-help">
+                Vérifiez aussi les anciens clients, les intérêts en présence et
+                les risques de conflit à l’échelle du cabinet. Avant d’agir,
+                contrôlez le mandat et les pouvoirs spéciaux nécessaires.
+              </p>
               {draft.status}
               <label>
                 Décision
                 <select
                   value={outcome}
-                  onChange={(e) => setOutcome(e.target.value as DecisionKind)}
+                  onChange={(e) => {
+                    if (e.target.value === "cleared") setSource("");
+                    setOutcome(e.target.value as DecisionKind);
+                  }}
                 >
                   {Object.entries(decisionLabels).map(([v, label]) => (
                     <option
@@ -888,7 +903,7 @@ export function Review({
                   ))}
                 </select>
               </label>
-              {file.matches.length > 0 && (
+              {file.matches.length > 0 && outcome !== "cleared" && (
                 <label>
                   Rapprochement concerné
                   <select
@@ -919,12 +934,19 @@ export function Review({
               </button>
             </form>
             {saved && <p role="status">Décision enregistrée.</p>}
-            {file.decisions.length > 0 && (
+            {(file.decisions.length > 0 || !!file.history?.length) && (
               <>
                 <h3>Mes décisions</h3>
                 <ul>
-                  {file.decisions.map((d) => (
+                  {[...file.decisions, ...(file.history ?? [])].map((d) => (
                     <li key={d.id}>
+                      {(d.revision !== file.revision ||
+                        file.history?.includes(d)) && (
+                        <strong>
+                          Décision antérieure, sans effet sur le contrôle actuel
+                          ·{" "}
+                        </strong>
+                      )}
                       {new Date(d.at).toLocaleDateString("fr-FR")} ·{" "}
                       {decisionLabels[d.outcome]}
                       {d.source ? " · " + d.source : ""}

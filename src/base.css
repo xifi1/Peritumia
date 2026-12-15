@@ -55,7 +55,9 @@ button:disabled {
   opacity: 0.45;
 }
 button:focus-visible,
-a:focus-visible {
+a:focus-visible,
+summary:focus-visible,
+[tabindex="0"]:focus-visible {
   outline: 2px solid #8b7854;
   outline-offset: 4px;
 }
@@ -81,7 +83,7 @@ textarea {
 }
 input::placeholder,
 textarea::placeholder {
-  color: #8a8982;
+  color: var(--muted);
   opacity: 1;
 }
 textarea {
@@ -114,6 +116,14 @@ small {
 }
 svg {
   flex-shrink: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
 ::selection {
   background: #e0dacb;

@@ -4,7 +4,7 @@ import { Router } from "express";
 import multer from "multer";
 import { z } from "zod";
 import { currentAccess } from "./access";
-import { db, get } from "./store";
+import { db, get, canReadDraftVersion } from "./store";
 import { deadlineMembers } from "./deadlines";
 import { extractDocument, pdfPageCount, previewPdfPage } from "./documents";
 import { screenDocument } from "./document-security";
@@ -25,6 +25,46 @@ import type { Matter } from "../src/types";
 
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
+// A signed PDF attached from a portal keeps its original export controls
+// across both download routes, including after a change of policy.
+export function requireContractExport(mid: string, id: string, source: string) {
+  if (
+    source !== "signed" ||
+    !db
+      .prepare(
+        "SELECT 1 FROM sqlite_master WHERE name='portal_signatures' AND type='table'",
+      )
+      .get()
+  )
+    return requireMatterExport(mid);
+  const archived = db
+    .prepare(
+      `SELECT s.version_id, json_extract(v.data,'$.draftId') draft, s.pdf=c.signed_bytes matches
+    FROM portal_signatures s JOIN client_deposit_links l ON l.id=s.link_id
+    JOIN signed_contracts c ON c.matter_id=l.matter_id AND c.id=s.id
+    LEFT JOIN records v ON v.id=s.version_id AND v.kind='draftVersions'
+    WHERE l.matter_id=? AND s.id=? AND s.signed_at IS NOT NULL`,
+    )
+    .get(mid, id);
+  if (!archived) return requireMatterExport(mid);
+  const version = String(archived.version_id);
+  currentAccess(true);
+  if (
+    !archived.matches ||
+    !archived.draft ||
+    !canReadDraftVersion(String(archived.draft), version) ||
+    db
+      .prepare(
+        "SELECT 1 FROM version_approvals WHERE versionId=? AND state IN ('pending','corrections')",
+      )
+      .get(version)
+  )
+    throw fail(
+      "Vérifiez la version signée et ses visas dans l’espace client.",
+      403,
+    );
+  requireMatterExport(mid, version);
+}
 const docId = z.union([z.literal("signed"), z.uuid()]);
 const date = z.iso.date().refine((value) => value >= "1000-01-01");
 const text = (limit: number) => z.string().trim().min(1).max(limit);
@@ -590,10 +630,9 @@ r.get("/sources/:source/preview/:page", async (req, res) => {
 r.get("/sources/:source/file", async (req, res) => {
   const { mid, id, source } = req.params as Record<string, string>;
   const file = findDocument(mid, id, source);
-  requireMatterExport(mid);
   await screenDocument(file.bytes, documentRequestSignal(res));
   requireContract(mid, id);
-  requireMatterExport(mid);
+  requireContractExport(mid, id, source);
   res.attachment(file.name).type("application/pdf").send(file.bytes);
 });
 r.get("/proofs/:proof", async (req, res) => {

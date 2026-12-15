@@ -4,6 +4,8 @@ import { createHash } from "node:crypto";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
+import { activeCoverage } from "./absences";
+import { auditMatter } from "./matter-policy";
 import { consumeInputDraft } from "./input-drafts";
 import { allowedMember, canReadDraftVersion, db, get, list } from "./store";
 import type { Matter, Piece } from "../src/types";
@@ -129,18 +131,23 @@ export function listDeadlines(
       `SELECT * FROM matter_deadlines
     WHERE matter_id IN (SELECT value FROM json_each(?))
     AND (? OR json_extract(content, '$.completed') = 0)
-    AND (? IS NULL OR (json_extract(content, '$.assigneeId') = ? AND remind_on <= ?))
+    AND (? IS NULL OR remind_on <= ?)
     ORDER BY json_extract(content, '$.dueDate'), id`,
     )
     .all(
       JSON.stringify([...titles.keys()]),
       matterId ? 1 : 0,
       mineDueBy ?? null,
-      userId,
       mineDueBy ?? null,
     );
-  return rows.map((row) =>
+  const deadlines = rows.map((row) =>
     visibleDeadline(unpack(row, titles.get(String(row.matter_id))!)),
+  );
+  if (!mineDueBy) return deadlines;
+  const covers = activeCoverage();
+  return deadlines.filter(
+    (d) =>
+      d.assigneeId === userId || covers(d.matterId, d.assigneeId, "deadlines"),
   );
 }
 
@@ -284,6 +291,13 @@ export function saveDeadline(
       assigneeName!,
       remindOn,
     );
+    if (
+      old &&
+      !old.completed &&
+      content.completed &&
+      activeCoverage()(matterId, old.assigneeId, "deadlines")
+    )
+      auditMatter(matterId, "Échéance traitée par délégation");
     if (!old && outlookCalendar) linkOutlook(matterId, outlookCalendar, id, id);
     finishDraft();
     db.exec("RELEASE save_deadline");
@@ -316,8 +330,13 @@ deadlineApi.get("/matters/:id/deadlines", (req, res) => {
   if (req.query.assigned === undefined) return void res.json(rows);
   const id = z.uuid().parse(req.query.assigned);
   const { userId, role } = currentAccess();
+  const covers = activeCoverage();
   const selected = rows.find(
-    (row) => row.id === id && !row.completed && row.assigneeId === userId,
+    (row) =>
+      row.id === id &&
+      !row.completed &&
+      (row.assigneeId === userId ||
+        covers(row.matterId, row.assigneeId, "deadlines")),
   );
   if (!selected || role === "reader") return void res.json([]);
   // The source may have been added or removed by a colleague since sign-in.

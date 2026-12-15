@@ -1,3 +1,9 @@
+html:has(.analytics-consent) {
+  scroll-padding-bottom: var(--analytics-space, 0px);
+}
+body:has(.analytics-consent) {
+  padding-bottom: var(--analytics-space, 0px);
+}
 .analytics-consent {
   position: fixed;
   z-index: 100;
@@ -6,7 +12,10 @@
   right: 16px;
   max-width: 960px;
   margin: auto;
-  padding: 22px;
+  padding: 22px 50px 22px 22px;
+  max-height: 65dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--paper, #faf9f6);
@@ -19,13 +28,31 @@
 }
 .analytics-consent > div:first-child {
   flex: 1;
-  min-width: 220px;
+  min-width: min(220px, 100%);
+}
+.analytics-dismiss {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 40px;
+  height: 40px;
+  color: inherit;
+  background: transparent;
+  font-size: 24px;
+}
+.analytics-dismiss:hover,
+.analytics-consent-actions button:hover {
+  background: color-mix(in srgb, currentColor 8%, transparent);
 }
 .analytics-consent h2 {
   margin: 0 0 8px;
   font:
     500 18px/1.4 "DM Sans",
     sans-serif;
+}
+.analytics-consent h2:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 .analytics-consent p {
   font:
@@ -50,6 +77,9 @@
   cursor: pointer;
 }
 @media (prefers-color-scheme: dark) {
+  body:has(.analytics-consent) {
+    background-color: #1b1c1a;
+  }
   .analytics-consent {
     --paper: #252722;
     --ink: #f0efe9;
@@ -80,8 +110,10 @@
     left: 8px;
     right: 8px;
     gap: 12px;
-    max-height: 65dvh;
-    overflow-y: auto;
+  }
+  .analytics-consent h2 {
+    margin-right: 28px;
+    font-size: 16px;
   }
   .analytics-consent-actions {
     width: 100%;

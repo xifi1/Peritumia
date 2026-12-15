@@ -478,7 +478,7 @@ export default function SecurityCenter({ server }: { server: boolean }) {
         resume:
           "Rétablir les transmissions IA dans le respect des autorisations de chaque dossier ?",
         incident:
-          "Révoquer définitivement les liens clients, les abonnements aux agendas et les invitations de cet espace, puis suspendre les transmissions IA ?",
+          "Révoquer définitivement les liens clients, y compris les questionnaires avant ouverture, les abonnements aux agendas et les invitations de cet espace, puis suspendre les transmissions IA ?",
       }[action];
       if (!window.confirm(message)) return;
       set(
@@ -702,7 +702,7 @@ export default function SecurityCenter({ server }: { server: boolean }) {
             <p>
               Prévenez le responsable, conservez les traces et retirez les accès
               des membres concernés. Une mesure d’urgence permet d’invalider
-              tous les liens clients, agendas et invitations de cet espace et de
+              tous les liens clients, y compris les questionnaires avant ouverture, les agendas et les invitations de cet espace et de
               suspendre l’IA.
             </p>
             <p>

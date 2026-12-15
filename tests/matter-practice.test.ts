@@ -88,6 +88,34 @@ test("Suivi des missions et fiche de rendez-vous en espace individuel ou partag�
         },
       });
       assert.equal(aidStage(settled), "Paiement reçu");
+      assert.equal(
+        aidStage({ ...settled, paidOn: "2099-01-01" }),
+        "Transmission ou paiement à vérifier",
+      );
+      for (const invalid of [
+        { paidOn: "2099-01-01" },
+        { sentOn: "2099-01-01" },
+        { paidOn: "2026-03-12", paidCents: 0 },
+      ]) {
+        assert.throws(() =>
+          saveAid(shared.id, {
+            id,
+            expected: 2,
+            content: { ...content, ...invalid },
+          }),
+        );
+      }
+      const correction = saveAid(shared.id, {
+        id,
+        expected: 2,
+        content: {
+          ...content,
+          paidOn: settled.paidOn,
+          paidCents: settled.paidCents,
+        },
+      });
+      assert.equal(aidStage(correction), "Attestation à corriger");
+      assert.equal(correction.followUpOn, content.followUpOn);
       assert.equal(getResolution(shared.id).revision, 0);
       const sheet = {
         objective: "Préserver la relation commerciale",

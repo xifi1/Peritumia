@@ -9,12 +9,14 @@ import NegotiationBoard, { type NegotiationOrigin } from "./NegotiationBoard";
 
 export default function VersionComparison({
   matterId,
+  internalOnly,
   base,
   selected,
   versions,
   readOnly,
 }: {
   matterId: string;
+  internalOnly?: boolean;
   base: string;
   selected: VersionPreview;
   versions: DraftVersion[];
@@ -77,6 +79,7 @@ export default function VersionComparison({
       </button>
       {origin && (
         <NegotiationBoard
+          internalOnly={internalOnly}
           matterId={matterId}
           changeIndex={origin.referenceId ? changeIndex : 0}
           draftId={target.draftId}

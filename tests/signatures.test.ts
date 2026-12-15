@@ -25,6 +25,8 @@ test("Signature détachée du PDF publié, vérification hors session et suivi",
   } = await import("../server/client-portal");
   const { verifySignature } = await import("../server/portal-signatures");
   const { htmlToWord } = await import("../server/office");
+  const { requireContractExport } =
+    await import("../server/contract-obligations");
   const { contractPortfolio } = await import("../server/signed-contracts");
   t.after(() => {
     db.close();
@@ -87,9 +89,9 @@ test("Signature détachée du PDF publié, vérification hors session et suivi",
         documents: [{ id: version, final }],
       }),
     );
-  const link = publish(),
+  const link = await publish(),
     token = link.token + link.code,
-    project = publish(false);
+    project = await publish(false);
   await assert.rejects(
     as(() => signatures.prepare(id, project.id, version)),
     { status: 404 },
@@ -176,6 +178,36 @@ test("Signature détachée du PDF publié, vérification hors session et suivi",
     proofFile,
   );
   assert.equal(verifySignature(pdf, proof), true);
+  const incomplete = JSON.stringify({ pdfHash });
+  const incompleteSignature = Buffer.from(
+    await crypto.subtle.sign(
+      { name: "ECDSA", hash: "SHA-256" },
+      pair.privateKey,
+      new TextEncoder().encode(incomplete),
+    ),
+  ).toString("base64");
+  assert.equal(
+    verifySignature(pdf, {
+      ...proof,
+      payload: incomplete,
+      signature: incompleteSignature,
+    }),
+    false,
+  );
+  db.exec("SAVEPOINT inconsistent_receipt");
+  db.prepare("UPDATE portal_signatures SET signed_at=? WHERE id=?").run(
+    "2020-01-01T00:00:00.000Z",
+    request.id,
+  );
+  assert.equal(publicPortal(token).signatures![0].proofHash, undefined);
+  await assert.rejects(signatures.publicFile(token, version, "proof"), {
+    status: 409,
+  });
+  await assert.rejects(
+    as(() => signatures.cabinetFile(id, link.id, version, "proof")),
+    { status: 409 },
+  );
+  db.exec("ROLLBACK TO inconsistent_receipt; RELEASE inconsistent_receipt");
   assert.equal(
     verifySignature(Buffer.concat([pdf, Buffer.from("x")]), proof),
     false,
@@ -200,7 +232,17 @@ test("Signature détachée du PDF publié, vérification hors session et suivi",
   await as(() => signatures.track(id, link.id, version));
   await as(() => signatures.track(id, link.id, version));
   assert.equal(as(() => contractPortfolio(id)).length, 1);
-  const refused = publish(),
+  const exportCopy = (overrides: Partial<Access> = {}) =>
+    as(() => requireContractExport(id, request.id, "signed"), overrides);
+  exportCopy();
+  assert.throws(() => exportCopy({ role: "reader" }), { status: 403 });
+  db.exec("SAVEPOINT visas");
+  db.prepare(
+    "INSERT INTO matter_policies VALUES (?,?) ON CONFLICT(matter_id) DO UPDATE SET policy=excluded.policy",
+  ).run(id, JSON.stringify({ ...policyFor(id), doubleApproval: true }));
+  assert.throws(() => exportCopy(), { status: 403 });
+  db.exec("ROLLBACK TO visas; RELEASE visas");
+  const refused = await publish(),
     refusalToken = refused.token + refused.code;
   await as(() =>
     signatures.prepare(id, refused.id, version, { pdfHash, confirmed: true }),
