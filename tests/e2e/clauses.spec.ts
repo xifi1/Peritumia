@@ -55,10 +55,32 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   await expect(
     dialog.getByText("Brouillon enregistré pour relecture."),
   ).toBeVisible();
-  await dialog.getByRole("button", { name: "Publier la version 1" }).click();
+  // Hold the response so closing during publication is tested even on fast hosts.
+  let release!: () => void;
+  const pending = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route(
+    "**/api/clauses/publish",
+    async (route) => {
+      await pending;
+      await route.continue();
+    },
+    { times: 1 },
+  );
+  const close = dialog.getByRole("button", { name: "Fermer", exact: true });
+  try {
+    await dialog.getByRole("button", { name: "Publier la version 1" }).click();
+    await expect(close).toBeDisabled();
+    await page.keyboard.press("Escape");
+    await expect(dialog).toBeVisible();
+  } finally {
+    release();
+  }
   await expect(
     dialog.getByText("Version publiée dans cet espace."),
   ).toBeVisible();
+  await expect(close).toBeEnabled();
   await dialog.getByLabel("Rechercher une clause").fill("reversibilite");
   await dialog.getByLabel("Partie représentée").selectOption("Client");
   await expect(
@@ -114,7 +136,11 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
     .getByRole("button", { name: "Enregistrer le brouillon" })
     .click();
   await dialog.getByRole("button", { name: "Publier la version 1" }).click();
+  await expect(
+    dialog.getByText("Version publiée dans cet espace."),
+  ).toBeVisible();
   await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+  await expect(dialog).toHaveCount(0);
   // Inserting after a selected passage must preserve the passage.
   await open();
   await dialog.getByRole("button", { name: "Préparer l’insertion" }).click();
@@ -122,6 +148,7 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
   await expect(insert).toBeDisabled();
   await dialog.getByLabel("Format", { exact: true }).fill("CSV");
   await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+  await expect(dialog).toHaveCount(0);
   await open();
   await expect(dialog.getByLabel("Format", { exact: true })).toHaveValue("CSV");
   await insert.click();
@@ -148,6 +175,9 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
     .getByRole("button", { name: "Enregistrer le brouillon" })
     .click();
   await dialog.getByRole("button", { name: "Publier la version 2" }).click();
+  await expect(
+    dialog.getByText("Version publiée dans cet espace."),
+  ).toBeVisible();
   await dialog.getByRole("button", { name: "Dans ce document" }).click();
   await dialog.getByText("Comparer avec la version 2").click();
   await expect(dialog.getByText("Formulation publiée en v1")).toBeVisible();

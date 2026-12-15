@@ -70,7 +70,9 @@ export default function ClauseLibrary({
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState({ family: "", contract: "", party: "" });
   const [values, setValues] = useState(new Map<string, string>());
-  const [busy, setBusy] = useState(true);
+  const [loading, setLoading] = useState(true);
+  const [running, setRunning] = useState(false);
+  const busy = loading || running;
   const lock = useRef(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
@@ -95,7 +97,7 @@ export default function ClauseLibrary({
         if (active) setError(e.message);
       })
       .finally(() => {
-        if (active) setBusy(false);
+        if (active) setLoading(false);
       });
     return () => {
       active = false;
@@ -104,7 +106,7 @@ export default function ClauseLibrary({
   async function run(action: () => Promise<void>) {
     if (lock.current) return;
     lock.current = true;
-    setBusy(true);
+    setRunning(true);
     setError("");
     setNotice("");
     try {
@@ -113,7 +115,7 @@ export default function ClauseLibrary({
       setError((e as Error).message);
     } finally {
       lock.current = false;
-      setBusy(false);
+      setRunning(false);
     }
   }
   async function browse(next: Tab) {
@@ -207,6 +209,7 @@ export default function ClauseLibrary({
     <Modal
       wide
       title="Clausier"
+      closeDisabled={running}
       onClose={async () => {
         if (!lock.current && (await autosave.flush())) onClose();
       }}

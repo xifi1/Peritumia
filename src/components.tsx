@@ -21,12 +21,14 @@ export function Modal({
   title,
   children,
   onClose,
+  closeDisabled = false,
   wide = false,
   workspace = false,
 }: {
   title: string;
   children: ReactNode;
   onClose: () => void;
+  closeDisabled?: boolean;
   wide?: boolean;
   workspace?: boolean;
 }) {
@@ -61,7 +63,7 @@ export function Modal({
       className={`modal${wide ? " wide" : ""}${workspace ? " workspace-modal" : ""}`}
       onCancel={(event) => {
         event.preventDefault();
-        onClose();
+        if (!closeDisabled) onClose();
       }}
       onPointerDown={(e) => {
         backdrop.current =
@@ -69,6 +71,7 @@ export function Modal({
       }}
       onClick={(e) => {
         if (
+          !closeDisabled &&
           backdrop.current &&
           e.target === e.currentTarget &&
           outside(e.clientX, e.clientY)
@@ -83,6 +86,7 @@ export function Modal({
           type="button"
           className="icon-button"
           aria-label="Fermer"
+          disabled={closeDisabled}
           onClick={onClose}
         >
           <X size={21} />
