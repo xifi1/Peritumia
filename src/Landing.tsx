@@ -22,7 +22,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.10.2";
+const releaseTag = "v0.1.0-beta.11";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -554,15 +554,16 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Onze nouveaux parcours pour le cabinet</h3>
+              <h3>Douze nouveautés à essayer au cabinet</h3>
               <p>
-                Avant l’installation,{" "}
-                <a href="/demo#parcours">explorez les simulations</a> de
-                questionnaire client, de négociation ou de suivi d’un règlement fictif.
-                Dans les sources de la bêta 11, la saisie des versements est réservée au cabinet d’essai.
-                Avant la mise à jour, vérifiez votre sauvegarde. Le dépôt public
-                contient les sources de Peritumia. Le code original est sous
-                licence AGPL-3.0-only.
+                Après installation, essayez l’import de dossiers et la
+                relecture Word à plusieurs sur des données fictives. La saisie
+                des versements reste réservée au cabinet d’essai. Sans
+                installation,{" "}
+                <a href="/demo#parcours">explorez les onze simulations</a>.
+                Avant une mise à jour, testez la restauration de votre
+                sauvegarde. Le dépôt public contient les sources de Peritumia.
+                Le code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
@@ -581,7 +582,7 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/beta10.md`}
+                  href={`${repositoryUrl}/blob/main/docs/beta11.md#avant-de-changer-de-version`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />
@@ -620,13 +621,13 @@ export default function Landing() {
             <div className="lp-install-options">
               <p>
                 Pour une installation neuve, préparez Git et Docker avec Compose
-                (2.24.4 ou plus récent recommandé). Suivez les étapes du{" "}
+                (2.24.4 ou plus récent recommandé). Effectuez le{" "}
                 <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
                   clonage léger
                 </a>{" "}
-                de la branche <code>main</code> sur GitHub. Lancez les commandes
-                à la racine du dépôt pour utiliser l’image publiée sur Docker
-                Hub.
+                de la branche <code>main</code> sur GitHub. À la racine du dépôt,
+                exécutez une seule fois les commandes du profil choisi pour
+                utiliser l’image publiée sur Docker Hub.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
@@ -637,8 +638,7 @@ export default function Landing() {
                     utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>{`./scripts/peritumia.sh init --docker-hub
-./scripts/peritumia.sh up`}</code>
+                    <code>{`./scripts/peritumia.sh install --docker-hub`}</code>
                   </pre>
                   <p className="lp-install-address">
                     Conservez le kit de secours hors ligne, séparément des

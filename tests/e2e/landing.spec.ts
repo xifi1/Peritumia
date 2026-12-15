@@ -57,7 +57,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     "https://github.com/xifi1/Peritumia/blob/main/docs/installation.md",
   );
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh init --docker-hub\n./scripts/peritumia.sh up",
+    "./scripts/peritumia.sh install --docker-hub",
   );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(

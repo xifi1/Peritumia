@@ -20,8 +20,12 @@ Utilisez de préférence Compose 2.24.4 ou plus. À la racine des sources, lance
 
 Le lanceur vérifie le poste puis construit Peritumia et Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
-L'option --docker-hub sélectionne la bêta 10.2 déjà publiée.
-Pour un déverrouillage manuel, utilisez « install --manual » dès le départ.
+Pour utiliser l’image de la bêta 11 sur un poste vierge, lancez à la place
+« ./scripts/peritumia.sh install --docker-hub » depuis la branche main ou
+le kit Compose de la bêta 11. Dans les sources du tag v0.1.0-beta.11,
+--docker-hub reste fixé à la bêta 10.2.
+Pour un déverrouillage manuel, ajoutez --manual à la fin de la commande
+d’installation dès le premier lancement.
 Gardez le kit de secours hors ligne, séparément des archives.
 
 Ouvrez http://127.0.0.1:8090/app et créez votre compte. Choisissez

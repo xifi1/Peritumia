@@ -20,7 +20,7 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 
 La [revue transversale de la bêta 11](legal/revue-globale.md) relie les parcours à leurs contrôles et aux décisions de l’exploitant. Les données d’un cabinet auto-hébergé et les visites de la vitrine n’ont pas nécessairement le même responsable.
 
-**Version installée.** Ce guide décrit les fonctions de la **bêta 10.2** et les ajouts de la [bêta 11 depuis les sources](beta11.md). La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette ancienne version. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
+**Version installée.** Ce guide décrit la [bêta 11](beta11.md). Pour une installation de la bêta 10.2, consultez la [documentation de cette révision](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.10.2/docs/privacy.md). La [bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) chiffre les identifiants des services externes. Le contenu des dossiers et les sauvegardes restent en clair dans cette ancienne version. Les protections de stockage introduites dans la bêta 6 concernent les installations initialisées ou migrées avec le [nouveau format de stockage](security/chiffrement.md). Elles ne s’appliquent pas rétroactivement aux copies existantes.
 
 | Données | Destination et usage | Conservation et limites |
 | --- | --- | --- |

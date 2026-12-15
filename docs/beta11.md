@@ -1,6 +1,8 @@
 # Bêta 11 · Derniers essais avant la RC
 
-Cette version de travail se construit depuis les sources **0.1.0-beta.11**. Utilisez des données fictives. L’image sélectionnée avec `--docker-hub` reste celle de la [bêta 10.2](beta10.md).
+[Sources et empreinte de la version v0.1.0-beta.11](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11) · [Image Docker Hub et kit Compose](docker-hub.md)
+
+Utilisez cette préversion avec des données fictives. L’image Docker Hub est disponible pour Linux AMD64 et ARM64.
 
 Avant la mise à jour, consultez la [revue globale et les conséquences sur les liens existants](legal/revue-globale.md). La [revue juridique](legal/revue-beta11.md) décrit les constats du premier lot. Consultez le [suivi des douze corrections](legal/suivi-beta11.md) pour cette révision. La saisie des versements d’honoraires et provisions est réservée à l’espace fictif. Pour les autres dossiers, les soldes ne tiennent pas compte des encaissements suivis à l’extérieur.
 
@@ -8,13 +10,15 @@ La [revue des interfaces de la bêta 11](design/revue-ui-ux-beta11.md) détaille
 
 ## Essayer la bêta sur un poste vierge
 
-Avec Docker démarré et les [prérequis](installation.md#prérequis) réunis, ouvrez un terminal à la racine des sources. Lancez une seule commande.
+Avec Docker démarré et les [prérequis](installation.md#prérequis) réunis, ouvrez un terminal à la racine de la [branche `main`](../README.md#lancer) ou du [kit Compose de la bêta 11](docker-hub.md#installation-sans-git). Lancez cette commande une seule fois.
 
 ```sh
-./scripts/peritumia.sh install
+./scripts/peritumia.sh install --docker-hub
 ```
 
-Le lanceur vérifie Docker, prépare une configuration locale et construit les services. Le premier démarrage nécessite une connexion pour télécharger les dépendances. Conservez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [Peritumia](http://127.0.0.1:8090/app), créez un compte puis choisissez **Essayer avec des dossiers fictifs**. Cette option est aussi disponible dans **Paramètres → Compte & équipe** pour les membres autorisés à écrire sur une installation locale.
+Le lanceur vérifie Docker, prépare une configuration locale, charge l’image de Peritumia et construit Euro-Office. Pour compiler l’archive source du tag `v0.1.0-beta.11`, utilisez `./scripts/peritumia.sh install` sans option. Dans cette archive, `--docker-hub` sélectionne encore la [bêta 10.2](beta10.md).
+
+Le premier démarrage nécessite une connexion pour télécharger les dépendances. Conservez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [Peritumia](http://127.0.0.1:8090/app), créez un compte puis choisissez **Essayer avec des dossiers fictifs**. Cette option est aussi disponible dans **Paramètres → Compte & équipe** pour les membres autorisés à écrire sur une installation locale.
 
 Le **Cabinet des Alizés** est un espace distinct. Les modifications restent enregistrées sur l’installation. Le parcours fonctionne sans clé IA. Dans **Mon compte → Espace actif**, retrouvez votre espace habituel. **Reprendre l’essai** rouvre les mêmes dossiers sans les recréer. Consultez le [guide de l’essai partagé et de sa suppression](premiers-pas.md#découvrir-le-cabinet-fictif). Pour arrêter les services et garder les données, lancez `./scripts/peritumia.sh stop`. Pour les redémarrer, utilisez `./scripts/peritumia.sh up`.
 
@@ -47,6 +51,11 @@ Les rapprochements de texte sont locaux et partiels. Une ressemblance peut être
 
 ## Avant de changer de version
 
-Sur une installation existante, fermez les documents et suspendez les modifications. Depuis l’ancienne version, [sauvegardez et vérifiez la restauration](beta10.md#avant-de-changer-de-version). Conservez les sources et la configuration privée de la version précédente pour pouvoir y revenir. Gardez le kit de secours séparément. Pour une base de la bêta 5, commencez par la [migration](installation.md#migrer-depuis-la-bêta-5).
+Pour passer à la bêta 11, notamment **depuis la bêta 10.2**, enregistrez et fermez les documents, suspendez les modifications et recensez les accès externes à conserver. Avec le lanceur de la version installée, [sauvegardez les données, arrêtez les services et testez la restauration](beta10.md#avant-de-changer-de-version). Conservez les sources et la configuration privée de la version précédente pour pouvoir y revenir. Gardez le kit de secours séparément. Pour une base de la bêta 5, commencez par la [migration](installation.md#migrer-depuis-la-bêta-5).
 
-Pour évaluer cette bêta sur une copie, utilisez un répertoire, un projet Compose et des ports distincts. Suivez la [restauration dans une installation neuve](installation.md#restaurer-dans-une-installation-neuve) avec `init` sans option, puis `restore` **avant le premier démarrage**. La commande `install` démarre immédiatement une installation vierge. Elle ne convient ni à une restauration ni à une mise à niveau. Pour le serveur HTTPS, conservez la [procédure du cabinet](serveur-cabinet.md).
+1. Après cet essai, récupérez le lanceur de la bêta 11. Conservez le nom du projet Compose, les volumes, les clés, les domaines et le fichier privé existant. Ne relancez ni `install` ni `init` sur l’installation.
+2. En mode Docker Hub, [remplacez l’empreinte enregistrée](docker-hub.md#configuration-et-mises-à-jour) dans `.env.docker` ou `.env.server`. Changer les sources ne modifie pas cette empreinte. Suivez la [mise à jour locale](installation.md#mettre-à-jour) ou la [procédure serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes) correspondant à votre mode d’installation.
+3. Vérifiez la connexion, les pièces, la dernière version Word et son export. [Contrôlez les dépôts, les invitations et les accords de premier contact](legal/revue-globale.md#ce-qui-change-pour-un-cabinet-existant). Certains accès sont révoqués si leur émetteur ne dispose plus des droits requis. Ne recréez que les accès justifiés. Vérifiez la notice de chaque espace avant toute collecte.
+4. Si vous devez revenir à la version précédente, préservez les travaux récents et restaurez la sauvegarde avec l’ancienne version dans un projet isolé sur des volumes vides. Ne redémarrez pas l’ancienne image sur une base migrée. Réappliquez les retraits d’accès avant toute remise en ligne.
+
+Pour évaluer cette bêta sur une copie, utilisez un répertoire, un projet Compose et des ports distincts. Suivez la [restauration dans une installation neuve](installation.md#restaurer-dans-une-installation-neuve) avec `init --docker-hub` depuis `main` ou le kit Compose de la bêta 11, ou `init` pour une construction depuis les sources, puis `restore` **avant le premier démarrage**. La commande `install` démarre immédiatement une installation vierge. Elle ne convient ni à une restauration ni à une mise à niveau. Pour le serveur HTTPS, conservez la [procédure du cabinet](serveur-cabinet.md).

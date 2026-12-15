@@ -1,6 +1,6 @@
 # Shared by compose.yaml and compose.server.yaml. init --docker-hub saves
 # this release in the private configuration. Never upgrade existing projects here.
-x-peritumia-release: docker.io/xifi1/peritumia@sha256:5e786b903f9d863f4534844db8268061ffe3bb413b0fa536be6b42e429ed3158
+x-peritumia-release: docker.io/xifi1/peritumia@sha256:6181224025447c99d72a525eeb5a3c5fa99686d3c41ce81bf07e955523455e6a
 
 # The launcher verifies and fetches the saved digest before invoking Compose.
 x-peritumia-image: &peritumia-image

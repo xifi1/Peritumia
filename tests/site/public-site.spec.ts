@@ -27,8 +27,14 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.10.2");
-  await expect(release).toContainText("Onze nouveaux parcours pour le cabinet");
+  await expect(release).toContainText("Préversion · v0.1.0-beta.11");
+  await expect(release).toContainText("Douze nouveautés à essayer au cabinet");
+  await expect(release).toContainText(
+    "La saisie des versements reste réservée au cabinet d’essai",
+  );
+  await expect(
+    release.getByRole("link", { name: "explorez les onze simulations" }),
+  ).toHaveAttribute("href", "/demo#parcours");
   await expect(
     release.getByRole("link", { name: "Image Docker Hub" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
@@ -36,13 +42,13 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/beta10.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/beta11.md#avant-de-changer-de-version",
   );
   await expect(
     release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.10.2",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -380,7 +386,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
   ).toBe(true);
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh init --docker-hub\n./scripts/peritumia.sh up",
+    "./scripts/peritumia.sh install --docker-hub",
   );
   expect(
     await page.evaluate(

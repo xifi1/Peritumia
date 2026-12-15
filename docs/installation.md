@@ -1,6 +1,6 @@
 # Installation avec Docker Compose
 
-Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un premier essai sur données fictives, utilisez [l’image de la bêta 10.2 sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia). Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
+Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un premier essai sur données fictives, utilisez [l’image de la bêta 11 sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia). Les ports restent liés à `127.0.0.1`. Pour un domaine avec HTTPS et invitations par e-mail, suivez le [guide du serveur de cabinet](serveur-cabinet.md).
 
 **Choisissez le parcours correspondant à votre version.**
 
@@ -8,7 +8,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Pour un 
 - **Bêta 6.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.6/docs/installation.md).
 - **Bêta 7.** Voir le [guide correspondant à l’archive publiée](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.7/docs/installation.md).
 - **Bêta 8.** Retrouvez le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.8/docs/installation.md).
-- **Bêtas 9 à 10.2.** Pour une installation existante, consultez la [procédure de mise à jour](beta10.md#avant-de-changer-de-version). Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
+- **Bêtas 9 à 10.2.** Pour une installation existante, consultez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version). Pour une base ou une sauvegarde de la bêta 5, commencez par la [migration](#migrer-depuis-la-bêta-5). Pour une archive `data.ptbackup`, passez directement à la [restauration](#restaurer-dans-une-installation-neuve), avant tout premier démarrage.
 
 Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arrêtez la procédure avant toute tentative de démarrage.
 
@@ -25,12 +25,12 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 
 Dans les [sources de la bêta 11](beta11.md), exécutez `./scripts/peritumia.sh doctor` pour contrôler Docker et Compose, les ressources, les ports et, si la configuration existe, l’état des services. Le diagnostic ne télécharge aucune image. Il distingue le disque de l’ordinateur et celui du moteur Docker. Si le second reste inconnu, vérifiez l’espace dans Docker Desktop ou dans la machine virtuelle.
 
-Pour une **installation locale vierge**, lancez `./scripts/peritumia.sh install`. Ce raccourci enchaîne le diagnostic, `init` et `up`. Si nécessaire, il mesure à nouveau le disque Docker après le premier téléchargement. Utilisez `install --manual` pour choisir le déverrouillage manuel. L’option `--docker-hub` sélectionne l’image publiée de la bêta 10.2. Les étapes de construction peuvent prendre plusieurs minutes. Rangez le kit de secours séparément avant d’ouvrir [l’application](http://127.0.0.1:8090/app).
+Pour une **installation locale vierge**, lancez `./scripts/peritumia.sh install --docker-hub` depuis la branche `main` ou le kit Compose de la bêta 11. Ce raccourci enchaîne le diagnostic, `init` et `up`. Si nécessaire, il mesure à nouveau le disque Docker après le premier téléchargement. Utilisez `install --docker-hub --manual` pour choisir le déverrouillage manuel. Dans l’archive source du tag `v0.1.0-beta.11`, lancez `./scripts/peritumia.sh install` pour compiler la bêta 11. Dans cette archive, `--docker-hub` sélectionne encore la bêta 10.2. Les étapes de construction peuvent prendre plusieurs minutes. Rangez le kit de secours séparément avant d’ouvrir [l’application](http://127.0.0.1:8090/app).
 
-Si un autre projet occupe les ports ou les volumes, partez d’un nouveau répertoire sans configuration et choisissez un nom et deux ports libres. Par exemple, la commande suivante ouvre l’application sur le port 18090.
+Si un autre projet occupe les ports ou les volumes, partez d’un nouveau répertoire sans configuration et choisissez un nom et deux ports libres. Par exemple, depuis `main` ou le kit Compose, cette commande ouvre l’application sur le port 18090.
 
 ```sh
-PERITUMIA_PROJECT=essai11 PERITUMIA_APP_PORT=18090 PERITUMIA_OFFICE_PORT=18091 ./scripts/peritumia.sh install
+PERITUMIA_PROJECT=essai11 PERITUMIA_APP_PORT=18090 PERITUMIA_OFFICE_PORT=18091 ./scripts/peritumia.sh install --docker-hub
 ```
 
 Si le démarrage échoue après création de la configuration, conservez celle-ci, les volumes et le kit éventuel. Exécutez `doctor`, corrigez le problème puis relancez `up` avec le même mode de déverrouillage. Pour une [restauration](#restaurer-dans-une-installation-neuve), une [mise à niveau](beta11.md#avant-de-changer-de-version) ou un [serveur HTTPS](serveur-cabinet.md), suivez le guide correspondant.
@@ -39,13 +39,13 @@ Le diagnostic indique la disponibilité technique. Vérifiez le contexte Docker 
 
 La construction de l’application fournit ses sources dans `/peritumia-sources.zip` et leur empreinte dans `/peritumia-sources.zip.sha256`. Dans le navigateur, utilisez **Compte & équipe** ou **Licence open source**. Vérifiez que ces fichiers sont accessibles après chaque mise à jour et que leur contenu correspond à la construction. N’ajoutez aucun secret aux sources. La [procédure de diffusion](legal/licensing.md#sources-de-la-version-diffusée) traite aussi les dépendances et images tierces.
 
-## Passage à la bêta 10
+## Passage à la bêta 11
 
-Lisez la [procédure de mise à jour](beta10.md) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
+Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) avant de démarrer une nouvelle version sur une installation existante. Si vous venez de la bêta 6, préparez aussi le [passage aux clés d’accès sur le serveur](beta7.md#avant-de-changer-de-version).
 
 ## Première installation
 
-Depuis la racine du [dépôt sur la branche `main`](../README.md#lancer), préparez une **installation neuve** avec l’image publiée.
+Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes depuis le [dépôt sur la branche `main`](../README.md#lancer), initialisez la configuration avec l’image publiée.
 
 ```sh
 ./scripts/peritumia.sh init --docker-hub
@@ -53,7 +53,7 @@ Depuis la racine du [dépôt sur la branche `main`](../README.md#lancer), prépa
 
 Le lanceur enregistre la référence de l’image avec son empreinte SHA-256 dans `.env.docker` et génère un secret partagé avec Euro-Office. Ce fichier privé a les permissions `0600`. Le lanceur applique ensuite automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Pour changer de version sur une installation existante, suivez la [mise à jour](#mettre-à-jour).
 
-Le kit Compose de la bêta 10.2 accepte également `init --docker-hub`. Pour compiler Peritumia depuis les sources, utilisez `./scripts/peritumia.sh init` sans option. Dans l’archive source du tag, suivez le [guide de cette version](beta10.md#première-installation).
+Le kit Compose de la bêta 11 accepte également `init --docker-hub`. Pour compiler Peritumia depuis les sources, utilisez `./scripts/peritumia.sh init` sans option. Dans l’archive source du tag, suivez le [guide de cette version](beta11.md#essayer-la-bêta-sur-un-poste-vierge).
 
 Choisissez ensuite **une seule** des commandes suivantes.
 
