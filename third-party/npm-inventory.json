@@ -1,5 +1,5 @@
 {
-  "lockSha256": "f5024ec562b0416a1ce47d47b739477873c9dae48ba923643566a3d198ef8778",
+  "lockSha256": "10ccfb785c1e6846d4662d8996b9fd6d2679b703bc1adfa6744a319afb4e4517",
   "packages": [
     {
       "path": "node_modules/@esbuild/aix-ppc64",
@@ -4204,12 +4204,12 @@
     {
       "path": "node_modules/semver",
       "name": "semver",
-      "version": "7.8.5",
+      "version": "7.8.6",
       "declaredLicense": "ISC",
       "reviewedLicense": "ISC",
       "dev": false,
       "optional": false,
-      "integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA=="
+      "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
     },
     {
       "path": "node_modules/send",

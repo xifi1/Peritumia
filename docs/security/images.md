@@ -1,6 +1,6 @@
 # Vérifier les images Docker
 
-Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia), suivez le [guide de la bêta 11](../docker-hub.md). Les commandes de construction ci-dessous s’adressent aux personnes qui préparent ou contrôlent les images. Les archives déjà publiées conservent leur procédure d’origine.
+Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi1/peritumia), suivez le [guide Docker Hub](../docker-hub.md). Les commandes de construction ci-dessous s’adressent aux personnes qui préparent ou contrôlent les images. Les archives déjà publiées conservent leur procédure d’origine.
 
 ## Préparer une image Docker Hub en local
 
@@ -35,8 +35,8 @@ Avant diffusion, vérifiez que les digests des deux manifestes du dernier build 
 | Image locale | Construction | Vérifications |
 | --- | --- | --- |
 | Peritumia | [Node.js 24 et Debian 13](../../Dockerfile) | Le conteneur final reçoit Node, sa licence et les dépendances d’exécution. Le contrôle vérifie la version chargée de SQLCipher, la présence de Node et l’absence de npm, npx, Yarn et Corepack. |
-| Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mises à jour de sécurité des paquets Ubuntu déjà installés de nginx, D-Bus et glibc. Les profils local et serveur utilisent la même recette. |
-| ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | Mise à jour de la bibliothèque système. Le moteur et FreshClam utilisent la même image. La commande `clamd --version` complète l’inventaire des paquets Debian. |
+| Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mises à jour de sécurité des paquets Ubuntu déjà installés de nginx, D-Bus, glibc et shadow. Les profils local et serveur utilisent la même recette. |
+| ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | Mise à jour de glibc et des paquets de gestion des comptes (shadow). Le moteur et FreshClam utilisent la même image. La commande `clamd --version` complète l’inventaire des paquets Debian. |
 | Caddy | [Image du proxy et compilateur Go](../../deploy/images/caddy/Dockerfile) | Le proxy est recompilé à partir du module officiel avec des dépendances Go actualisées. La construction compare la version, la somme du module source et la liste des modules à celles du binaire officiel et actualise Alpine. |
 
 Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Les paquets système peuvent évoluer entre deux constructions. Conserver les identifiants des images finales et les inventaires de la construction examinée. Les vérifications GitHub s’exécutent sur Linux AMD64. Pour une installation ARM64, contrôler séparément les images construites sur cette architecture.
@@ -44,6 +44,8 @@ Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Le
 ## Lire le rapport
 
 La [CI de publication](../../.github/workflows/ci.yml) teste l’installation, la reprise et le serveur HTTPS avant de scanner les images locales. Le [contrôle quotidien](../../.github/workflows/image-audit.yml) reconstruit les quatre images sans cache à 04 h 17 UTC sur la branche par défaut. Il peut aussi être lancé manuellement depuis GitHub Actions. Il ne modifie aucun déploiement.
+
+La CI relève l’identifiant du conteneur applicatif dès le premier démarrage et conserve son image avec l’étiquette locale `:tested`. Les commandes de maintenance peuvent reconstruire `:local` pendant les essais. L’identifiant analysé doit rester celui de l’installation vérifiée. Avant de conserver les fichiers de livraison, `npm run release:verify -- evidence image-audit` compare l’archive à la révision Git, contrôle les empreintes des inventaires et recalcule les résultats des quatre rapports.
 
 L’artefact `image-audit` de chaque analyse contient les éléments suivants.
 

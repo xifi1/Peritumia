@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { register } from "./fixtures";
+import { trialReceipts, verifyReceipt } from "./trial-receipts";
 const headers = { "x-peritumia-client": "local" };
 
 test("Cabinet fictif · reprise, commandes du dossier, filtres et clavier sur mobile", async ({
@@ -111,6 +112,9 @@ test("Cabinet fictif · reprise, commandes du dossier, filtres et clavier sur mo
   ).json();
   expect(restored.matters).toHaveLength(2);
   expect(restored.pieces).toHaveLength(5);
+  await button("Assistant juridique").click();
+  await expect(prompt).toHaveValue("Préparation fictive sans transmission");
+  expect(forbidden).toEqual([]);
   expect(
     (
       await post("teams/trial", {
@@ -125,6 +129,111 @@ test("Cabinet fictif · reprise, commandes du dossier, filtres et clavier sur mo
   });
   expect(login.ok()).toBe(true);
   expect((await login.json()).workspace.id).toBe(identity.workspace.id);
+});
+
+test("Cabinet des Alizés · règlement ventilé, reprise et suppression de l’essai", async ({
+  page,
+  context,
+  request,
+}) => {
+  const { identity, email, password } = await register(context.request);
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const prompt = page.getByLabel("Votre demande juridique");
+  await page.goto("/app");
+  await prompt.fill("Brouillon de mon espace personnel");
+  await button("Mon compte").click();
+  await button("Essayer avec des dossiers fictifs").click();
+  await expect(
+    page.getByRole("region", { name: "Parcours d’essai" }),
+  ).toBeVisible();
+  await button("Assistant juridique").click();
+  await expect(prompt).toBeEnabled();
+  await expect(prompt).toHaveValue("");
+  await button("Clients et cabinet").click();
+  await page
+    .getByRole("button", { name: /Atelier des Brumes.*ESSAI-01/ })
+    .click();
+  await button("Rapprocher ou séparer des dossiers").click();
+  const verify = page.getByRole("dialog", {
+    name: "Vérifier l’identité du client",
+  });
+  const target = await verify
+    .locator("option")
+    .filter({ hasText: "ESSAI-02" })
+    .getAttribute("value");
+  await verify.getByLabel("Dossier à vérifier").selectOption(target!);
+  await verify.getByRole("checkbox").check();
+  await button("Rattacher le dossier").click();
+  await expect(
+    page.getByRole("heading", { name: /Atelier des Brumes · Maintenance/ }),
+  ).toBeVisible();
+  await button("Facturation").click();
+  await button("Ventiler un règlement").click();
+  const dialog = page.getByRole("dialog", { name: "Ventiler un règlement" });
+  await dialog.getByLabel("Référence du règlement").fill("ESSAI-500");
+  await dialog.getByLabel("Montant reçu").fill("500");
+  await dialog.getByLabel(/Montant pour FAC-ESSAI-01/).fill("360");
+  await dialog.getByLabel(/Montant pour FAC-ESSAI-02/).fill("140");
+  await verifyReceipt(dialog);
+  await dialog.getByRole("checkbox").check();
+  const sent = page.waitForRequest(
+    (r) => r.method() === "POST" && r.url().endsWith("/api/cabinet/billing"),
+  );
+  await button("Enregistrer le règlement").click();
+  const data = (await sent).postDataJSON();
+  await expect(
+    page.getByText("Règlement ESSAI-500 enregistré sur 2 facture(s)."),
+  ).toBeVisible();
+
+  // Replay the accepted request after the switch, as a stale tab could do.
+  await button("Mon compte").click();
+  await page.getByLabel("Espace actif").selectOption(identity.workspace.id);
+  await expect(prompt).toHaveValue("Brouillon de mon espace personnel");
+  await button("Clients et cabinet").click();
+  await button("Facturation").click();
+  await expect(
+    page.getByText(/Les règlements et provisions se saisissent/),
+  ).toBeVisible();
+  await expect(button("Ventiler un règlement")).toHaveCount(0);
+  const blocked = await context.request.post("/api/cabinet/billing", {
+    headers,
+    data,
+  });
+  expect(blocked.status()).toBe(403);
+  expect((await blocked.json()).error).toMatch(/réservés à l’espace d’essai/);
+
+  await button("Mon compte").click();
+  await button("Reprendre l’essai").click();
+  await button("Répartir un règlement").click();
+  const bill = (id: string) =>
+    page.locator(".hub-row").filter({ hasText: "FAC-ESSAI-" + id });
+  await expect(bill("01")).toContainText("Soldé");
+  await expect(bill("02")).toContainText("100,00");
+  await bill("02").getByText("Règlements (1)").click();
+  await expect(bill("02").getByText(/ESSAI-500/)).toBeVisible();
+
+  const login = await request.post("/api/auth/login", {
+    headers,
+    data: { email, password },
+  });
+  expect(login.ok(), await login.text()).toBe(true);
+  await trialReceipts(request);
+  expect((await request.get("/api/state", { headers })).status()).toBe(200);
+  await button("Mon compte").click();
+  await button("Effacer l’essai").click();
+  await expect(button("Confirmer l’effacement")).toBeDisabled();
+  await page.getByLabel("Saisissez EFFACER pour confirmer").fill("EFFACER");
+  await button("Confirmer l’effacement").click();
+  await expect(prompt).toHaveValue("Brouillon de mon espace personnel");
+  expect((await request.get("/api/state", { headers })).status()).toBe(401);
+
+  await button("Mon compte").click();
+  await button("Essayer avec des dossiers fictifs").click();
+  await button("Répartir un règlement").click();
+  await expect(bill("01")).toContainText("360,00");
+  await expect(bill("02")).toContainText("240,00");
+  await expect(page.getByText("Règlements (1)")).toHaveCount(0);
 });
 
 test("Essai partagé · lecteur identifié, révocation après recherche et effacement limité à l’essai", async ({

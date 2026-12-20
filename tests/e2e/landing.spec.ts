@@ -37,14 +37,18 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
   ).toBeInViewport();
+  const release = page.getByRole("complementary", {
+    name: "Disponibilité du code",
+  });
+  await expect(release).toContainText("Préversion · v0.1.0-rc.1");
+  await expect(release).toContainText(
+    "Le code original est sous licence AGPL-3.0-only",
+  );
   await expect(
-    page.getByRole("complementary", { name: "Disponibilité du code" }),
-  ).toContainText("Le dépôt public contient les sources de Peritumia");
-  await expect(
-    page.getByRole("link", { name: "Dépôt GitHub" }),
+    release.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
   await expect(
-    page.getByRole("link", { name: "Image Docker Hub" }),
+    release.getByRole("link", { name: "Image Docker Hub · bêta 11" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(
@@ -57,7 +61,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     "https://github.com/xifi1/Peritumia/blob/main/docs/installation.md",
   );
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install --docker-hub",
+    "./scripts/peritumia.sh install",
   );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(

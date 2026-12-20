@@ -92,51 +92,9 @@ export function inspectRuntime(image, sbom) {
   return { dockerId, native };
 }
 
-// Only called after every scan has completed and the release gate has passed.
-export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
-  assert.match(image, /^peritumia-test-[0-9]+-[0-9]+-app:local$/);
-  const commit = exec("git", "rev-parse", "HEAD");
-  if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
-  if (process.env.GITHUB_REF_TYPE === "tag") {
-    assert.equal(process.env.GITHUB_REF_NAME, "v" + version);
-  }
-  assert.equal(audit.eligible, true);
-  assert.equal(audit.images.runtime.id, dockerId);
-  assert.equal(
-    exec("docker", "image", "inspect", "--format", "{{.Id}}", image),
-    dockerId,
-  );
-  const images = [
-    ...new Set(
-      [
-        "Dockerfile",
-        ...["clamav", "caddy", "euro-office"].map(
-          (n) => "deploy/images/" + n + "/Dockerfile",
-        ),
-      ].flatMap(
-        (file) => read(file).match(/[a-z0-9.\/:-]+@sha256:[a-f0-9]{64}/g) ?? [],
-      ),
-    ),
-  ];
-  assert.ok(images.length >= 6);
-  for (const name of ["caddy", "clamav", "euro-office"]) {
-    assert.ok(images.includes(audit.images[name].reference));
-  }
-  mkdirSync(out, { mode: 0o700 });
-  const write = (name, data) =>
-    writeFileSync(join(out, name), data, { flag: "wx", mode: 0o600 });
-  write("runtime.spdx.json", sbom);
-  write(
-    "build.json",
-    JSON.stringify(
-      { commit, version, dockerId, images, native, audit },
-      null,
-      2,
-    ) + "\n",
-  );
-  // An explicit selection avoids loading the multi-gigabyte XML reference corpus.
-  const root = "peritumia-" + version;
-  const archive = root + "-source.tar.gz";
+// Assemble the same scoped tree for packaging and independent comparison.
+// --worktree-attributes avoids loading millions of omitted LEGI blobs.
+export function archiveArgs(commit, version) {
   const files = [
     ".dockerignore",
     ".env.docker.example",
@@ -183,18 +141,72 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "vercel.json",
     "vite.config.ts",
   ];
-  exec(
-    "git",
+  return [
     "archive",
-    // Default attribute lookup unpacks the entire tree, including millions of
-    // omitted LEGI blobs on a partial checkout. Only read attributes locally.
     "--worktree-attributes",
-    "--format=tar.gz",
-    "--prefix=" + root + "/",
-    "--output=" + join(out, archive),
+    "--prefix=peritumia-" + version + "/",
     commit,
     "--",
     ...files,
+  ];
+}
+
+// Only called after every scan has completed and the release gate has passed.
+export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
+  assert.match(image, /^peritumia-test-[0-9]+-[0-9]+-app:tested$/);
+  assert.equal(
+    dockerId,
+    process.env.PERITUMIA_TESTED_IMAGE_ID,
+    "L’image analysée diffère de celle du test d’installation",
+  );
+  const commit = exec("git", "rev-parse", "HEAD");
+  if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
+  if (process.env.GITHUB_REF_TYPE === "tag") {
+    assert.equal(process.env.GITHUB_REF_NAME, "v" + version);
+  }
+  assert.equal(audit.eligible, true);
+  assert.equal(audit.images.runtime.id, dockerId);
+  assert.equal(
+    exec("docker", "image", "inspect", "--format", "{{.Id}}", image),
+    dockerId,
+  );
+  const images = [
+    ...new Set(
+      [
+        "Dockerfile",
+        ...["clamav", "caddy", "euro-office"].map(
+          (n) => "deploy/images/" + n + "/Dockerfile",
+        ),
+      ].flatMap(
+        (file) => read(file).match(/[a-z0-9.\/:-]+@sha256:[a-f0-9]{64}/g) ?? [],
+      ),
+    ),
+  ];
+  assert.ok(images.length >= 6);
+  for (const name of ["caddy", "clamav", "euro-office"]) {
+    assert.ok(images.includes(audit.images[name].reference));
+  }
+  mkdirSync(out, { mode: 0o700 });
+  const write = (name, data) =>
+    writeFileSync(join(out, name), data, { flag: "wx", mode: 0o600 });
+  write("runtime.spdx.json", sbom);
+  write(
+    "build.json",
+    JSON.stringify(
+      { commit, version, dockerId, images, native, audit },
+      null,
+      2,
+    ) + "\n",
+  );
+  const root = "peritumia-" + version;
+  const archive = root + "-source.tar.gz";
+  const [command, ...args] = archiveArgs(commit, version);
+  exec(
+    "git",
+    command,
+    "--format=tar.gz",
+    "--output=" + join(out, archive),
+    ...args,
   );
   const inventory = exec("tar", "tzf", join(out, archive)).split("\n");
   for (const file of [
@@ -204,6 +216,8 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "docs/beta9.md",
     "docs/beta10.md",
     "docs/beta11.md",
+    "docs/rc1.md",
+    "docs/recette-rc1.md",
     "docs/cabinet.md",
     "docs/import-et-commentaires.md",
     "docs/analyse-dossier.md",
@@ -220,6 +234,9 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "scripts/peritumia.sh",
     "scripts/backup-cabinet.mjs",
     "scripts/release-evidence.mjs",
+    "scripts/verify-release.mjs",
+    "scripts/test-upgrade.mjs",
+    "tests/helpers/upgrade-offline.mjs",
     "scripts/audit-images.mjs",
     "scripts/image-sources.mjs",
     "scripts/validate-vex.mjs",
@@ -228,6 +245,7 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "deploy/clamd.conf",
     "deploy/images/caddy/Dockerfile",
     "deploy/images/clamav/Dockerfile",
+    "deploy/images/clamav/check-signatures.sh",
     "deploy/images/euro-office/Dockerfile",
     "legi/README.md",
   ])

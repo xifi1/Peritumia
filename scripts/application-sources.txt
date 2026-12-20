@@ -17,10 +17,13 @@ deploy/clamd.conf
 deploy/freshclam.conf
 deploy/images/caddy/Dockerfile
 deploy/images/clamav/Dockerfile
+deploy/images/clamav/check-signatures.sh
 deploy/images/euro-office/Dockerfile
 docs/beta11.md
 docs/docker-hub.md
 docs/installation.md
+docs/rc1.md
+docs/recette-rc1.md
 docs/serveur-cabinet.md
 index.html
 package-lock.json

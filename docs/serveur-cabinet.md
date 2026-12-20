@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-La [bêta 11](beta11.md), disponible sur [Docker Hub](https://hub.docker.com/r/xifi1/peritumia), est destinée aux essais sur données fictives. Pour une [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée. Sauvegardez et testez la restauration avant tout changement.
+Réservez la [RC1](rc1.md) aux essais sur données fictives. Pour passer de la [bêta 11](beta11.md) à la RC1, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
@@ -20,13 +20,15 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 ## Configurer l’installation
 
-Pour un **nouveau serveur**, placez-vous à la racine du [dépôt sur la branche `main`](../README.md#lancer) et sélectionnez l’image publiée.
+Avec la RC1, le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
+
+Pour un **nouveau serveur**, placez-vous à la racine des sources de la RC1. Vérifiez que `package.json` indique `0.1.0-rc.1` et que la variable `PERITUMIA_APP_IMAGE` est absente de votre environnement. Initialisez la configuration pour construire l’application depuis les sources.
 
 ```sh
-./scripts/peritumia-server.sh init --docker-hub
+./scripts/peritumia-server.sh init
 ```
 
-Le lanceur enregistre l’empreinte de l’image dans `.env.server` et applique automatiquement [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Le kit Compose de la bêta 11 utilise la même commande. Dans l’archive source du tag `v0.1.0-beta.11`, `--docker-hub` sélectionne encore la bêta 10.2. Pour y compiler la bêta 11, lancez `./scripts/peritumia-server.sh init` sans option.
+Dans l’archive source du tag `v0.1.0-rc.1`, **omettez `--docker-hub`**. Cette option y sélectionne la bêta 11. Pour [retrouver la bêta 11](docker-hub.md#retrouver-la-bêta-11), utilisez `./scripts/peritumia-server.sh init --docker-hub` dans son kit Compose ou `./scripts/peritumia-server.sh init` sans option dans les sources du tag `v0.1.0-beta.11`.
 
 La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 

@@ -123,7 +123,7 @@ function Contents({
           checked={recentOnly}
           onChange={(e) => updateSearch(query, e.target.checked)}
         />
-        Les {journeys.length} nouveautés de la bêta 10
+        Les {journeys.length} parcours du cabinet
       </label>
       <p role="status">
         {count} {count === 1 ? "démonstration" : "démonstrations"}

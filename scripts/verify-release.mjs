@@ -1,0 +1,139 @@
+// Recheck the files that will be uploaded. Never extract a submitted tarball,
+// run its code or follow paths from a checksum manifest.
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { lstatSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+import { gunzipSync } from "node:zlib";
+import { archiveArgs } from "./release-evidence.mjs";
+import { eligible, summarize } from "./audit-images.mjs";
+
+const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
+function read(dir, name) {
+  const file = join(dir, name);
+  assert.ok(lstatSync(file).isFile(), "Fichier irrégulier " + name);
+  return readFileSync(file);
+}
+
+export function verifyAudit(dir, build, now = Date.now()) {
+  const audit = JSON.parse(read(dir, "audit.json"));
+  assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
+  const { images } = audit;
+  assert.equal(audit.eligible, true);
+  assert.equal(eligible(images), true, "Analyse incomplète ou bloquante");
+  assert.equal(images.runtime.id, build.dockerId);
+  assert.match(build.native.sha256, /^[a-f0-9]{64}$/);
+  assert.equal(build.native.platform, "linux");
+  assert.ok(["arm64", "x64"].includes(build.native.arch));
+  for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
+    const item = images[name];
+    assert.match(item.id, /^sha256:[a-f0-9]{64}$/);
+    const inventory = read(dir, name + ".spdx.json");
+    const results = read(dir, name + ".grype.json");
+    assert.equal(sha(inventory), item.inventorySha256, "Inventaire " + name);
+    assert.equal(sha(results), item.reportSha256, "Rapport " + name);
+    const sbom = JSON.parse(inventory);
+    assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
+    assert.ok(sbom.packages.length > 1);
+    assert.equal(sbom.packages.length, item.packages);
+    if (name === "runtime") {
+      for (const [component, version] of [
+        ["node", build.native.node.slice(1)],
+        ["sqlcipher", build.native.version],
+      ]) {
+        assert.ok(
+          sbom.packages.some(
+            (p) => p.name === component && p.versionInfo === version,
+          ),
+          "Version incohérente de " + component,
+        );
+      }
+    } else {
+      assert.ok(
+        build.images.includes(item.reference),
+        "Image absente de la compilation " + name,
+      );
+    }
+    const report = JSON.parse(results);
+    assert.equal(
+      report.source.target.userInput,
+      item.image,
+      "Image analysée " + name,
+    );
+    for (const [key, value] of Object.entries(summarize(report, now))) {
+      assert.deepEqual(
+        item[key],
+        value,
+        "Analyse incohérente " + name + " · " + key,
+      );
+    }
+  }
+}
+
+export function verifyPackage(dir, commit, version, expectedTar) {
+  assert.match(version, /^\d+\.\d+\.\d+(?:-[a-zA-Z0-9.]+)?$/);
+  const archive = "peritumia-" + version + "-source.tar.gz";
+  const bytes = read(dir, archive);
+  const metadata = read(dir, "build.json");
+  const build = JSON.parse(metadata);
+  assert.equal(build.commit, commit, "Révision différente");
+  assert.equal(build.version, version, "Version différente");
+  const sbom = read(dir, "runtime.spdx.json");
+  assert.equal(sha(sbom), build.audit.images.runtime.inventorySha256);
+  const checksum = sha(bytes) + "  " + archive + "\n";
+  assert.equal(read(dir, archive + ".sha256").toString(), checksum);
+  assert.equal(
+    read(dir, "SHA256SUMS").toString(),
+    checksum +
+      sha(sbom) +
+      "  runtime.spdx.json\n" +
+      sha(metadata) +
+      "  build.json\n",
+    "Manifeste SHA-256 incohérent",
+  );
+  // Comparing the uncompressed Git archive includes file modes, the commit
+  // header and every source byte, independently of the gzip implementation.
+  const actual = gunzipSync(bytes, { maxOutputLength: expectedTar.length });
+  assert.ok(
+    actual.equals(expectedTar),
+    "Archive différente de la révision Git",
+  );
+  return build;
+}
+
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  const [dir, reports, ref = "HEAD"] = process.argv.slice(2);
+  assert.ok(
+    dir && reports && process.argv.length <= 5,
+    "npm run release:verify -- DOSSIER_LIVRAISON DOSSIER_ANALYSES [RÉVISION]",
+  );
+  const git = (...args) =>
+    execFileSync("git", args, { maxBuffer: 64 * 1024 * 1024 });
+  const commit = git(
+    "rev-parse",
+    "--verify",
+    "--end-of-options",
+    ref + "^{commit}",
+  )
+    .toString()
+    .trim();
+  if (process.env.GITHUB_SHA) assert.equal(commit, process.env.GITHUB_SHA);
+  const { version } = JSON.parse(git("show", commit + ":package.json"));
+  const build = verifyPackage(
+    dir,
+    commit,
+    version,
+    git(...archiveArgs(commit, version)),
+  );
+  verifyAudit(reports, build);
+  console.log(
+    version,
+    commit,
+    "· archive, empreintes et quatre analyses vérifiées",
+  );
+}

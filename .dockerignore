@@ -32,12 +32,24 @@ public/third-party-notices.txt
 !.dockerignore
 !.env.server.example
 !Dockerfile
-!compose*.yaml
+# A wildcard in a root exception makes BuildKit walk even legi/global.
+!compose.docker-hub.yaml
+!compose.euro-office.yaml
+!compose.isolation.yaml
+!compose.secret.yaml
+!compose.server.yaml
+!compose.syslog.yaml
+!compose.yaml
 !LISEZ-MOI.txt
 !deploy/
+deploy/*
 !deploy/Caddyfile
-!deploy/*.conf
-!deploy/images/*/Dockerfile
+!deploy/clamd.conf
+!deploy/freshclam.conf
+!deploy/images/caddy/Dockerfile
+!deploy/images/clamav/Dockerfile
+!deploy/images/clamav/check-signatures.sh
+!deploy/images/euro-office/Dockerfile
 !scripts/application-sources.txt
 !scripts/bundle-sources.mjs
 !scripts/peritumia.sh
@@ -49,4 +61,6 @@ public/third-party-notices.txt
 !docs/beta11.md
 !docs/docker-hub.md
 !docs/installation.md
+!docs/rc1.md
+!docs/recette-rc1.md
 !docs/serveur-cabinet.md

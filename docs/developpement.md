@@ -8,7 +8,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent aux sources de la **bêta 11**. Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la [RC1](rc1.md) (`0.1.0-rc.1`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 La CI utilise Node.js 24 à partir de la version 24.24.0. Un arrêt du module natif SQLCipher a été reproduit sous Node 24.19.0 sur macOS ARM64. Pour les essais locaux, utilisez la même branche que la CI ou Node 26 à partir de la version 26.7. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
@@ -59,6 +59,9 @@ node --test scripts/*.test.mjs
 npm run build
 node scripts/verify-source-archive.mjs dist
 npm test
+# Indiquer le chemin de l’archive source publiée, vérifiée avant extraction.
+npm cache add semver@7.8.5 --ignore-scripts
+npm run test:upgrade -- /chemin/peritumia-0.1.0-beta.11-source.tar.gz
 npm run test:site -- --forbid-only
 # Quatre lots sur les ports 3411 et 5175. Euro-Office doit être prêt.
 PERITUMIA_TEST_LEGI=1 PERITUMIA_TEST_LEGI_OFFICE=1 CLAUSE_OFFICE_TEST=1 npm run test:e2e
@@ -74,7 +77,7 @@ npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
 
-Pour la [bêta 11](beta11.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
+Pour la [RC1](rc1.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 
@@ -83,6 +86,8 @@ GitHub Actions découvre les tests de `scripts/*.test.mjs`, `tests/*.test.ts`, `
 Les contrôles de l’assistant, du portail client et du parcours de la vitrine à la démo partagent [six formats](../tests/helpers/viewports.ts), de 320 × 568 à 1 440 × 900. Le parcours public utilise les interactions tactiles sur les formats mobile et tablette. En cas d’échec, les captures et le contexte Playwright sont conservés trois jours.
 
 Après compilation, la CI vérifie l’empreinte SHA-256 du ZIP et compare chaque entrée aux fichiers de la [liste de diffusion](../scripts/application-sources.txt). Le test Docker répète ce contrôle sur les fichiers téléchargés depuis l’installation construite localement. Une image préconstruite peut provenir d’une autre révision et reste hors de cette comparaison. La vitrine doit répondre HTTP 404 pour le ZIP et son empreinte.
+
+Avant de conserver la livraison, la CI lance `npm run release:verify -- evidence image-audit`. Le contrôle compare le contenu de l’archive décompressée à la révision Git, vérifie les empreintes des fichiers et recalcule les résultats des quatre rapports Grype. Les deux répertoires doivent provenir de la même exécution. Le troisième argument facultatif indique la révision Git attendue (par défaut `HEAD`). La base des rapports doit encore respecter la limite de 48 heures. Ce contrôle de cohérence précède l’attestation de la version.
 
 Le [guide de qualification métier](qualification-metier.md) fournit quatre dossiers fictifs (recherche, analyse, comparaison, acte), sept pièces et des grilles de relecture. Le kit est généré dans `test-results/qualification-kit/` ; le copier ailleurs avant de l’annoter. Les essais réels OpenAI, Anthropic et Mistral sont différés ; les résultats techniques ne valident pas la qualité juridique des réponses.
 

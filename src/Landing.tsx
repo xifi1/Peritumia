@@ -22,7 +22,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-beta.11";
+const releaseTag = "v0.1.0-rc.1";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -554,35 +554,34 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Douze nouveautés à essayer au cabinet</h3>
+              <h3>Testez la RC1 sur deux dossiers fictifs</h3>
               <p>
-                Après installation, essayez l’import de dossiers et la
-                relecture Word à plusieurs sur des données fictives. La saisie
-                des versements reste réservée au cabinet d’essai. Sans
-                installation,{" "}
-                <a href="/demo#parcours">explorez les onze simulations</a>.
-                Avant une mise à jour, testez la restauration de votre
-                sauvegarde. Le dépôt public contient les sources de Peritumia.
-                Le code original est sous licence AGPL-3.0-only.
+                Importez des pièces, relisez un contrat à plusieurs et vérifiez
+                les droits d’accès après une restauration. La saisie des
+                versements reste réservée au cabinet d’essai. Sans installation,{" "}
+                <a href="/demo#parcours">explorez les onze simulations</a>. La
+                RC1 se construit depuis les sources. L’image Docker Hub reste
+                celle de la bêta 11. Le code original est sous licence
+                AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
                   className="lp-text-link"
                   href="https://hub.docker.com/r/xifi1/peritumia"
                 >
-                  Image Docker Hub
+                  Image Docker Hub · bêta 11
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
+                  href={`${repositoryUrl}/blob/main/docs/recette-rc1.md`}
                 >
-                  Sources et empreinte SHA-256
+                  Les douze parcours de test
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/beta11.md#avant-de-changer-de-version`}
+                  href={`${repositoryUrl}/blob/main/docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />
@@ -625,9 +624,9 @@ export default function Landing() {
                 <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
                   clonage léger
                 </a>{" "}
-                de la branche <code>main</code> sur GitHub. À la racine du dépôt,
-                exécutez une seule fois les commandes du profil choisi pour
-                utiliser l’image publiée sur Docker Hub.
+                de la branche <code>main</code> sur GitHub. À la racine du
+                dépôt, exécutez une seule fois les commandes du profil choisi
+                pour construire la RC1 sur votre machine.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
@@ -638,7 +637,7 @@ export default function Landing() {
                     utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>{`./scripts/peritumia.sh install --docker-hub`}</code>
+                    <code>{`./scripts/peritumia.sh install`}</code>
                   </pre>
                   <p className="lp-install-address">
                     Conservez le kit de secours hors ligne, séparément des
@@ -661,7 +660,7 @@ export default function Landing() {
                     pour ce premier essai avec l’antivirus.
                   </p>
                   <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
+                    <code>./scripts/peritumia-server.sh init</code>
                   </pre>
                   <p>
                     Renseignez vos domaines et les paramètres SMTP dans le
@@ -733,10 +732,10 @@ export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
             </li>
           </ol>
           <p className="lp-install-limit">
-            Bêta réservée aux essais sur données fictives. Les guides couvrent
-            aussi les mises à jour, les sauvegardes et leur restauration. Sur un
-            serveur, vérifiez les certificats HTTPS et la réception des e-mails
-            avant d’inviter votre équipe.
+            Préversion réservée aux essais sur données fictives. Les guides
+            couvrent aussi les mises à jour, les sauvegardes et leur
+            restauration. Sur un serveur, vérifiez les certificats HTTPS et la
+            réception des e-mails avant d’inviter votre équipe.
           </p>
         </section>
 

@@ -3,7 +3,7 @@ import { featureCatalog, type Feature } from "../../src/featureCatalog";
 import { examples } from "../../src/demo/examples";
 import { journeys, journeyHref } from "../../src/demo/journeys";
 
-test("Catalogue · filtrer les nouveautés, changer les réponses et poursuivre dans le cabinet", async ({
+test("Catalogue · filtrer les parcours, changer les réponses et poursuivre dans le cabinet", async ({
   page,
 }) => {
   const requests: string[] = [];
@@ -17,7 +17,7 @@ test("Catalogue · filtrer les nouveautés, changer les réponses et poursuivre 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/fonctionnalites");
   await page.getByRole("button", { name: "Refuser", exact: true }).click();
-  await page.getByRole("checkbox", { name: /11 nouveautés/ }).check();
+  await page.getByRole("checkbox", { name: /11 parcours du cabinet/ }).check();
   await expect(page.locator(".feature-demo")).toHaveCount(journeys.length);
   const dialog = page.getByRole("dialog");
   for (const { slug } of journeys) {

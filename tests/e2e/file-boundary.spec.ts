@@ -8,10 +8,13 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
   const id = randomUUID(),
     name = `access-audit-${id}.json`,
     file = resolve(".data", name),
+    release = resolve("releases", name),
     sentinel = `PRIVATE-FIXTURE-${id}`;
   mkdirSync(resolve(".data"), { recursive: true, mode: 0o700 });
   writeFileSync(file, sentinel, { mode: 0o600 });
   try {
+    mkdirSync(resolve("releases"), { recursive: true, mode: 0o700 });
+    writeFileSync(release, sentinel, { mode: 0o600, flag: "wx" });
     await expect
       .poll(async () =>
         (
@@ -38,6 +41,8 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
       `/.data/${name}`,
       `/@fs${file}`,
       `/%2edata/${name}`,
+      `/releases/${name}`,
+      `/@fs${release}`,
     ]) {
       for (const query of [
         "",
@@ -76,5 +81,6 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
     expect((await request.get("/app")).status()).toBe(200);
   } finally {
     rmSync(file, { force: true });
+    rmSync(release, { force: true });
   }
 });

@@ -110,14 +110,9 @@ services:
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777
     healthcheck:
-      # FreshClam can keep the downloaded .cvd or a locally updated .cld.
-      # Clamd separately checks the age of the signatures it actually loads.
-      test:
-        - CMD-SHELL
-        - >-
-          cd /var/lib/clamav && test -w . &&
-          (test -s main.cvd || test -s main.cld) &&
-          (test -s daily.cvd || test -s daily.cld)
+      # Wait for usable signatures even when the image ships an old database.
+      # Clamd independently checks the signatures it actually loads.
+      test: ["CMD", "sh", "/usr/local/bin/check-signatures.sh", "/var/lib/clamav"]
       interval: 15s
       timeout: 5s
       retries: 8

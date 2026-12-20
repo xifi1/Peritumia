@@ -46,6 +46,13 @@ jobs:
         run: node scripts/verify-source-archive.mjs dist
       - name: Run unit, integration, migration and compliance tests
         run: npm test
+      - name: Test upgrade from beta 11, encrypted restore and rollback
+        run: |
+          file=peritumia-0.1.0-beta.11-source.tar.gz
+          curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 120 \
+            "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.11/$file" -o "$RUNNER_TEMP/$file"
+          npm cache add semver@7.8.5 --ignore-scripts
+          npm run test:upgrade -- "$RUNNER_TEMP/$file"
       - run: npx playwright install --with-deps chromium
       - name: Test the public site, consent, catalogue and demo across six viewports
         run: npm run test:site -- --forbid-only --output=test-results/site
@@ -170,10 +177,17 @@ jobs:
       - name: Check tested images and prepare eligible releases
         id: audit
         uses: ./.github/actions/image-audit
+        env:
+          PERITUMIA_TESTED_IMAGE_ID: ${{ steps.installation.outputs.dockerId }}
         with:
           image: ${{ steps.installation.outputs.image }}
           project: ${{ steps.https.outputs.project }}
           package: "true"
+      - name: Verify the release archive and the four image reports
+        if: steps.audit.outputs.eligible == 'true'
+        env:
+          GIT_NO_LAZY_FETCH: "1"
+        run: npm run release:verify -- evidence image-audit
       - name: Retain the tested source package and inventory
         if: steps.audit.outputs.eligible == 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
