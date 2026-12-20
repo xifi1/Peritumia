@@ -22,13 +22,15 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 Avec la RC1, le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
 
-Pour un **nouveau serveur**, placez-vous à la racine des sources de la RC1. Vérifiez que `package.json` indique `0.1.0-rc.1` et que la variable `PERITUMIA_APP_IMAGE` est absente de votre environnement. Initialisez la configuration pour construire l’application depuis les sources.
+Pour un **nouveau serveur**, placez-vous à la racine du [dépôt sur la branche `main`](../README.md#lancer) ou du [kit Compose de la RC1](docker-hub.md#installation-sans-git). Vérifiez que [l’empreinte de l’image](docker-hub.md) correspond à celle de `compose.docker-hub.yaml` et que la variable `PERITUMIA_APP_IMAGE` est absente de votre environnement.
 
 ```sh
-./scripts/peritumia-server.sh init
+./scripts/peritumia-server.sh init --docker-hub
 ```
 
-Dans l’archive source du tag `v0.1.0-rc.1`, **omettez `--docker-hub`**. Cette option y sélectionne la bêta 11. Pour [retrouver la bêta 11](docker-hub.md#retrouver-la-bêta-11), utilisez `./scripts/peritumia-server.sh init --docker-hub` dans son kit Compose ou `./scripts/peritumia-server.sh init` sans option dans les sources du tag `v0.1.0-beta.11`.
+Le lanceur enregistre l’empreinte de l’image dans `.env.server` et applique [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance.
+
+Dans l’archive source du tag `v0.1.0-rc.1`, lancez **`./scripts/peritumia-server.sh init` sans option** pour compiler la RC1. L’option `--docker-hub` y sélectionne la bêta 11. Pour [retrouver la bêta 11](docker-hub.md#retrouver-la-bêta-11), utilisez `./scripts/peritumia-server.sh init --docker-hub` dans son kit Compose ou `./scripts/peritumia-server.sh init` sans option dans les sources du tag `v0.1.0-beta.11`.
 
 La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 

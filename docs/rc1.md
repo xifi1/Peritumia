@@ -4,7 +4,11 @@ La RC1 reprend les fonctionnalités de la [bêta 11](beta11.md). Elle renforce l
 
 ## Essayer la révision candidate
 
-Sur un poste de test vierge, vérifiez les [prérequis Docker](installation.md#prérequis). À la racine des sources, vérifiez que `package.json` indique `0.1.0-rc.1` et que la variable `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez les commandes suivantes une à une.
+Sur un poste de test vierge, vérifiez les [prérequis Docker](installation.md#prérequis). Choisissez une seule méthode.
+
+**Image Docker Hub** · Depuis la branche `main` ou le [kit Compose de la RC1](docker-hub.md#installation-sans-git), lancez `./scripts/peritumia.sh install --docker-hub`. Comparez au préalable l’empreinte dans `compose.docker-hub.yaml` avec celle de [l’image RC1](docker-hub.md).
+
+**Construction locale** · À la racine des sources, vérifiez que `package.json` indique `0.1.0-rc.1` et que la variable `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez les commandes suivantes une à une.
 
 ```sh
 ./scripts/peritumia.sh doctor

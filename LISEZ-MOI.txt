@@ -18,12 +18,19 @@ les accès.
 Nouvelle installation locale avec Docker Compose v2
 --------------------------------------------------
 Prévoyez 6 Go de mémoire pour Docker, 15 Go libres et une connexion Internet.
-Utilisez de préférence Compose 2.24.4 ou plus. À la racine des sources,
+Utilisez de préférence Compose 2.24.4 ou plus. Choisissez une seule méthode.
+
+Pour installer l’image RC1 depuis la branche main ou le kit Compose RC1,
+vérifiez l’empreinte dans docs/docker-hub.md puis lancez
+
+    ./scripts/peritumia.sh install --docker-hub
+
+Pour construire la RC1 depuis les sources du tag GitHub v0.1.0-rc.1,
 sans définir PERITUMIA_APP_IMAGE, lancez
 
     ./scripts/peritumia.sh install
 
-Le lanceur vérifie le poste puis construit Peritumia et Euro-Office.
+Le lanceur vérifie le poste, installe Peritumia puis construit Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
 Dans l’archive du tag GitHub v0.1.0-rc.1, omettez --docker-hub. Cette option
 installe la bêta 11 car l’empreinte de l’image RC1 est calculée après le tag.

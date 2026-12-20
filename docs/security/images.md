@@ -6,13 +6,13 @@ Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi
 
 Le [kit Compose](../docker-hub.md) permet d’essayer l’image de l’application. Les images auxiliaires gardent leur propre cycle de construction. Les commandes suivantes nécessitent le dépôt avec le tag de version, Buildx avec le [stockage multiarchitecture](https://docs.docker.com/build/building/multi-platform/), une machine capable d’exécuter les deux architectures, Node.js et les [outils d’analyse du projet](../../scripts/install-image-tools.sh) dans le `PATH`. Utilisez un contexte Docker de test. Chaque construction remplace son tag local dans ce contexte.
 
-Exemple pour la bêta 11, depuis la racine du dépôt. Vérifiez le tag et l’empreinte de l’archive à partir de la [version publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11). Placez l’archive vérifiée dans `releases/v0.1.0-beta.11/publication/`. La construction utilise uniquement cette archive. Le kit Compose contient le lanceur et la nouvelle empreinte de l’image.
+Exemple pour la RC1, depuis la racine du dépôt. Vérifiez le tag et l’empreinte de l’archive à partir de la [version publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1). Placez l’archive vérifiée dans `releases/v0.1.0-rc.1/publication/`. La construction utilise uniquement cette archive. Le kit Compose contient le lanceur et la nouvelle empreinte de l’image.
 
 ```sh
 set -eu
-src=releases/v0.1.0-beta.11/publication/peritumia-0.1.0-beta.11-source.tar.gz
-sha=a12e6121dab0a8e88e4f4fe681c8247b5d936c7779dd674d18e1d19863a4bf01
-out=releases/dockerhub-0.1.0-beta.11
+src=releases/v0.1.0-rc.1/publication/peritumia-0.1.0-rc.1-source.tar.gz
+sha=3f01e5d14b901696d8f0cac4a367f652090c657b09b1d2d133598c2e2df131f8
+out=releases/dockerhub-0.1.0-rc.1
 mkdir -p "$out"
 grype db update
 for arch in arm64 amd64; do
@@ -20,9 +20,9 @@ for arch in arm64 amd64; do
   SYFT_PLATFORM="linux/$arch" node scripts/audit-dockerhub.mjs "$arch" "$out/$arch"
 done
 sh scripts/build-dockerhub.sh "$src" "$sha" multi
-tag=xifi1/peritumia:0.1.0-beta.11
-docker image save -o "$out/peritumia-0.1.0-beta.11-linux.tar" "$tag"
-gzip -n -2 "$out/peritumia-0.1.0-beta.11-linux.tar"
+tag=xifi1/peritumia:0.1.0-rc.1
+docker image save -o "$out/peritumia-0.1.0-rc.1-linux.tar" "$tag"
+gzip -n -2 "$out/peritumia-0.1.0-rc.1-linux.tar"
 PERITUMIA_APP_IMAGE="$(docker image inspect --format '{{.Id}}' "$tag")" npm run test:docker
 ```
 

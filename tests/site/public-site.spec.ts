@@ -38,7 +38,7 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "explorez les onze simulations" }),
   ).toHaveAttribute("href", "/demo#parcours");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · bêta 11" }),
+    release.getByRole("link", { name: "Image Docker Hub · RC1" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
   await expect(
     release.getByRole("link", { name: "Guide de migration" }),
@@ -47,10 +47,10 @@ test("Site public : installation sans compte ni appel API", async ({
     "https://github.com/xifi1/Peritumia/blob/main/docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
   );
   await expect(
-    release.getByRole("link", { name: "Les douze parcours de test" }),
+    release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc1.md",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -368,7 +368,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   await expect(page.getByLabel("Initialisation du serveur")).toHaveText(
-    "./scripts/peritumia-server.sh init",
+    "./scripts/peritumia-server.sh init --docker-hub",
   );
   await expect(
     page.getByLabel("Vérification et démarrage du serveur"),
@@ -388,7 +388,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
   ).toBe(true);
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install",
+    "./scripts/peritumia.sh install --docker-hub",
   );
   expect(
     await page.evaluate(

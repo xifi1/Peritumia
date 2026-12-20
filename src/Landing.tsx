@@ -560,23 +560,22 @@ export default function Landing() {
                 les droits d’accès après une restauration. La saisie des
                 versements reste réservée au cabinet d’essai. Sans installation,{" "}
                 <a href="/demo#parcours">explorez les onze simulations</a>. La
-                RC1 se construit depuis les sources. L’image Docker Hub reste
-                celle de la bêta 11. Le code original est sous licence
-                AGPL-3.0-only.
+                RC1 est disponible sur Docker Hub pour Linux AMD64 et ARM64. Le
+                code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
                 <a
                   className="lp-text-link"
                   href="https://hub.docker.com/r/xifi1/peritumia"
                 >
-                  Image Docker Hub · bêta 11
+                  Image Docker Hub · RC1
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/recette-rc1.md`}
+                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
                 >
-                  Les douze parcours de test
+                  Sources et empreinte SHA-256
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
@@ -626,7 +625,7 @@ export default function Landing() {
                 </a>{" "}
                 de la branche <code>main</code> sur GitHub. À la racine du
                 dépôt, exécutez une seule fois les commandes du profil choisi
-                pour construire la RC1 sur votre machine.
+                pour installer la RC1 depuis Docker Hub.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
@@ -637,7 +636,7 @@ export default function Landing() {
                     utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>{`./scripts/peritumia.sh install`}</code>
+                    <code>{`./scripts/peritumia.sh install --docker-hub`}</code>
                   </pre>
                   <p className="lp-install-address">
                     Conservez le kit de secours hors ligne, séparément des
@@ -660,7 +659,7 @@ export default function Landing() {
                     pour ce premier essai avec l’antivirus.
                   </p>
                   <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init</code>
+                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
                   </pre>
                   <p>
                     Renseignez vos domaines et les paramètres SMTP dans le

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases"><img src="https://img.shields.io/badge/v0.1.0--rc.1-645544" alt="Préversion 0.1.0 RC1"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1"><img src="https://img.shields.io/badge/v0.1.0--rc.1-645544" alt="Préversion 0.1.0 RC1"></a>
   <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
@@ -71,20 +71,22 @@
 > [!IMPORTANT]
 > Réservez la [RC1](docs/rc1.md) aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
-Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
+L’image [**xifi1/peritumia:0.1.0-rc.1**](https://hub.docker.com/r/xifi1/peritumia) est disponible pour **Linux AMD64 et ARM64**. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-Pour une **installation neuve**, récupérez le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur prépare les volumes et les secrets, puis construit la RC1 et Euro-Office.
+Pour une **installation neuve**, récupérez le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur télécharge la RC1 par son empreinte SHA-256, prépare les volumes et les secrets, puis construit Euro-Office.
 
 ```sh
 git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
 cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
-./scripts/peritumia.sh install
+./scripts/peritumia.sh install --docker-hub
 ```
 
-**Depuis les sources du tag `v0.1.0-rc.1`**, utilisez aussi la commande sans option. Dans cette archive, `--docker-hub` sélectionne la [bêta 11](docs/docker-hub.md#retrouver-la-bêta-11). L’empreinte de l’image RC1 est calculée après la création du tag.
+**Sans Git**, récupérez le [kit Compose de la RC1](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1) ou [extrayez-le depuis Docker Hub](docs/docker-hub.md#installation-sans-git). Dans le kit, utilisez la même commande `install --docker-hub`. La RC1 ne reçoit pas de tag `latest`.
 
-**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, utilisez dès le départ `./scripts/peritumia.sh install --manual` à la place de la commande ci-dessus.
+**Pour construire la RC1 depuis les sources du tag `v0.1.0-rc.1`**, utilisez `./scripts/peritumia.sh install` sans option. Dans cette archive, `--docker-hub` sélectionne la [bêta 11](docs/docker-hub.md#retrouver-la-bêta-11). L’empreinte de l’image RC1 est calculée après la création du tag.
+
+**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, utilisez dès le départ `./scripts/peritumia.sh install --docker-hub --manual` à la place de la commande ci-dessus.
 
 Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votre compte. Le [parcours de prise en main](docs/premiers-pas.md) permet de créer un premier document sans clé IA ni connexion Openlegi.
 
@@ -93,7 +95,7 @@ Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votr
 <details>
 <summary>Contrôler une archive source de la RC1</summary>
 
-Dans les [préversions GitHub](https://github.com/xifi1/Peritumia/releases), choisissez `v0.1.0-rc.1` et téléchargez `peritumia-0.1.0-rc.1-source.tar.gz` et son fichier `.sha256`. Dans le dossier qui contient les deux fichiers, lancez `shasum -a 256 -c peritumia-0.1.0-rc.1-source.tar.gz.sha256`. Si le contrôle réussit, décompressez l’archive et suivez `LISEZ-MOI.txt`.
+Dans les [fichiers de la RC1](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1), téléchargez `peritumia-0.1.0-rc.1-source.tar.gz` et son fichier `.sha256`. Dans le dossier qui contient les deux fichiers, lancez `shasum -a 256 -c peritumia-0.1.0-rc.1-source.tar.gz.sha256`. Si le contrôle réussit, décompressez l’archive et suivez `LISEZ-MOI.txt`.
 
 </details>
 
