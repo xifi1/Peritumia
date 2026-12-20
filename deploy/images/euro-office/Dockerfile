@@ -1,6 +1,6 @@
 FROM ghcr.io/euro-office/documentserver:v9.3.8@sha256:0f19cb676d48f85b826e199ac9e773ea12130f7d32bfc9a45e86aea320441b8a
 
-# USN-9728-1, USN-9730-1 and USN-9159-1. Include the modules already shipped
+# Update D-Bus, glibc, nginx and shadow. Include the modules already shipped
 # with the editor, without adding packages or replacing its configuration.
 RUN set -eu; \
     . /etc/os-release; test "$VERSION_CODENAME" = noble; \
@@ -9,8 +9,8 @@ RUN set -eu; \
     apt-get -o APT::Update::Error-Mode=any update; \
     DEBIAN_FRONTEND=noninteractive apt-get install -y \
       --only-upgrade --no-install-recommends --no-remove -o Dpkg::Options::=--force-confold \
-      $(packages dbus) $(packages glibc) $(packages nginx); \
-    for spec in dbus:1.14.10-4ubuntu4.2 glibc:2.39-0ubuntu8.13 nginx:1.24.0-2ubuntu7.20; do \
+      $(packages dbus) $(packages glibc) $(packages nginx) $(packages shadow); \
+    for spec in dbus:1.14.10-4ubuntu4.2 glibc:2.39-0ubuntu8.13 nginx:1.24.0-2ubuntu7.20 shadow:1:4.13+dfsg1-4ubuntu3.4; do \
       family="$(packages "${spec%%:*}")"; test -n "$family"; \
       for package in $family; do \
         dpkg --compare-versions "$(dpkg-query -W -f='${Version}' "$package")" ge "${spec#*:}"; \

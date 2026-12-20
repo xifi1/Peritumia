@@ -278,7 +278,9 @@ La [bêta 5](docs/beta5.md) conserve les dossiers et les sauvegardes en clair. L
 - [x] Ouvrir les commandes depuis la recherche avec ⌘ K ou Ctrl K.
 - [x] Simplifier la première installation locale et diagnostiquer Docker.
 
-## 13. Préparation de la [RC1](docs/rc1.md) · 0.1.0-rc.1
+## 13. Première version candidate · [RC1](docs/rc1.md) · 0.1.0-rc.1
+
+La RC1 est réservée aux essais sur données fictives. Les [retours des pilotes et l’avis d’un praticien](docs/recette-rc1.md) restent à recueillir pour compléter les résultats des tests automatisés.
 
 - [x] Vérifier les fonctions historiques et les flux de la vitrine dans la [revue globale de conformité](docs/legal/revue-globale.md).
 - [x] Intégrer les [corrections de la revue juridique](docs/legal/suivi-beta11.md) aux douze parcours de la bêta.

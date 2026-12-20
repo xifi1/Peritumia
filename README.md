@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11"><img src="https://img.shields.io/badge/v0.1.0--beta.11-645544" alt="Version 0.1.0 bêta 11"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases"><img src="https://img.shields.io/badge/v0.1.0--rc.1-645544" alt="Préversion 0.1.0 RC1"></a>
   <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
@@ -28,9 +28,7 @@
   <a href="docs/images/dossier-mobile.png">Voir sur mobile</a>
 </p>
 
-> **Bêta 11** · [Essayer les douze nouveautés](docs/beta11.md) avec deux dossiers fictifs, sans clé IA. Sur un poste vierge avec Docker, [installez l’image publiée](#lancer). Pour une installation existante, commencez par [vérifier la restauration](docs/beta11.md#avant-de-changer-de-version). La saisie de règlements et de provisions fictifs reste réservée au cabinet d’essai. [Revue globale et précautions de mise à jour](docs/legal/revue-globale.md)
-
-**RC1 en préparation** · Pour tester les sources candidates sur un poste vierge, suivez le [guide de préparation](docs/rc1.md) et la [recette des pilotes](docs/recette-rc1.md). La dernière image publiée reste la bêta 11.
+> **RC1 · Première version candidate** — [Installez la RC1](#lancer) et [essayez douze parcours](docs/recette-rc1.md) sur deux dossiers fictifs, sans clé IA. Les règlements et provisions restent réservés au cabinet d’essai. Pour évaluer une mise à jour, [testez la restauration sur une copie isolée](docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 
 ## Du dossier au courrier
 
@@ -60,44 +58,42 @@
 - **[Préparer un acte](docs/modeles-word.md)** — Partez de l’un des 45 modèles, insérez les clauses du cabinet et exportez en DOCX ou PDF.
 - **[Échanger avec le client](docs/espace-client.md)** — Partagez une version précise, demandez les pièces manquantes et recueillez les instructions du client.
 
-## Nouveautés de la bêta 11
+## Ce que vous pouvez vérifier dans la RC1
 
-[Explorez les douze nouveautés](docs/beta11.md#les-douze-nouveautés) dans le cabinet d’essai. Importez une arborescence, vérifiez les effets d’une pièce sur vos écritures et relisez un projet Word à plusieurs. Comparez les demandes au dispositif du jugement avant de préparer le courrier au client.
+- **Travailler à plusieurs.** Importez les pièces d’un dossier, vérifiez l’effet d’une nouvelle pièce sur vos écritures et relisez un contrat dans Word. La [fiche d’essai](docs/recette-rc1.md) précise les résultats attendus à chaque étape.
+- **Contrôler l’antivirus du serveur.** Vérifiez la fraîcheur des signatures et le refus des fichiers lorsque la protection est indisponible. [Configurer le serveur](docs/serveur-cabinet.md)
+- **Répéter une mise à jour depuis la bêta 11.** Restaurez une sauvegarde chiffrée, testez les accès révoqués et préparez un retour arrière sur des volumes vides. [Suivre le guide RC1](docs/rc1.md)
 
-### Parcours de la bêta 10
-
-[Découvrez les onze parcours](docs/parcours-cabinet.md). Recueillez les réponses du client, négociez une clause dans Word et comparez les avenants. Organisez le suivi des pièces, des échéances et des règlements depuis le dossier. Les agents programmés s’exécutent localement.
-
-[Guide de la bêta 10.2](docs/beta10.md) · [Sources et preuves de compilation de la bêta 11](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11)
+[Onze simulations sans installation](https://peritumia.fr/demo#parcours) · [Nouveautés de la bêta 11](docs/beta11.md) · [Revue des parcours et précautions](docs/legal/revue-globale.md)
 
 ## Lancer
 
 > [!IMPORTANT]
-> La [bêta 11](docs/beta11.md) est destinée aux essais sur données fictives. Avant de mettre à jour une installation existante, [sauvegardez vos données et testez la restauration](docs/beta11.md#avant-de-changer-de-version). **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+> Réservez la [RC1](docs/rc1.md) aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
-L’image [**xifi1/peritumia:0.1.0-beta.11**](https://hub.docker.com/r/xifi1/peritumia) est disponible pour **Linux AMD64 et ARM64**. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
+Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-Pour une **installation neuve**, récupérez le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur récupère l’image par son empreinte SHA-256, prépare les volumes et les secrets, puis construit Euro-Office.
+Pour une **installation neuve**, récupérez le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur prépare les volumes et les secrets, puis construit la RC1 et Euro-Office.
 
 ```sh
 git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
 cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
-./scripts/peritumia.sh install --docker-hub
+./scripts/peritumia.sh install
 ```
 
-**Sans Git**, [récupérez le kit Compose sur Docker Hub](docs/docker-hub.md#installation-sans-git). Le kit de la bêta 11 et la branche `main` acceptent la même commande `install --docker-hub`. La bêta n’a pas de tag `latest`.
+**Depuis les sources du tag `v0.1.0-rc.1`**, utilisez aussi la commande sans option. Dans cette archive, `--docker-hub` sélectionne la [bêta 11](docs/docker-hub.md#retrouver-la-bêta-11). L’empreinte de l’image RC1 est calculée après la création du tag.
 
-**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, utilisez dès le départ `./scripts/peritumia.sh install --docker-hub --manual` à la place de la commande ci-dessus.
+**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, utilisez dès le départ `./scripts/peritumia.sh install --manual` à la place de la commande ci-dessus.
 
 Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votre compte. Le [parcours de prise en main](docs/premiers-pas.md) permet de créer un premier document sans clé IA ni connexion Openlegi.
 
 [Image, sources et empreintes](docs/docker-hub.md) · [Installation et dépannage](docs/installation.md) · [Serveur de cabinet avec HTTPS](docs/serveur-cabinet.md) · [Développement avec Node.js](docs/developpement.md)
 
 <details>
-<summary>Construire Peritumia depuis les sources</summary>
+<summary>Contrôler une archive source de la RC1</summary>
 
-Dans un nouveau dossier du dépôt, lancez `./scripts/peritumia.sh init` sans option puis `./scripts/peritumia.sh up` pour construire le code de votre révision. Vous pouvez aussi télécharger [l’archive source légère de la bêta 11](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.11/peritumia-0.1.0-beta.11-source.tar.gz), vérifier [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.11/peritumia-0.1.0-beta.11-source.tar.gz.sha256) avec `shasum -a 256 -c peritumia-0.1.0-beta.11-source.tar.gz.sha256` dans le dossier contenant ces deux fichiers, puis suivre son fichier `LISEZ-MOI.txt`. Dans cette archive, `--docker-hub` sélectionne la bêta 10.2. Pour installer l’image de la bêta 11, utilisez le kit Compose de la bêta 11 ou la branche `main`.
+Dans les [préversions GitHub](https://github.com/xifi1/Peritumia/releases), choisissez `v0.1.0-rc.1` et téléchargez `peritumia-0.1.0-rc.1-source.tar.gz` et son fichier `.sha256`. Dans le dossier qui contient les deux fichiers, lancez `shasum -a 256 -c peritumia-0.1.0-rc.1-source.tar.gz.sha256`. Si le contrôle réussit, décompressez l’archive et suivez `LISEZ-MOI.txt`.
 
 </details>
 
@@ -107,7 +103,7 @@ La [bêta 8](docs/beta8.md) a mis à jour les images Docker de Peritumia, Euro-O
 
 La [bêta 7](docs/beta7.md) a introduit les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
 
-Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/beta11.md#avant-de-changer-de-version) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
+Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
 
 ## Données et intelligence artificielle
 

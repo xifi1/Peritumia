@@ -2,6 +2,8 @@
 
 [**xifi1/peritumia**](https://hub.docker.com/r/xifi1/peritumia) propose la bêta 11 pour Linux AMD64 et ARM64. Utilisez des données fictives. Pour une installation existante, consultez la [procédure de mise à jour](#configuration-et-mises-à-jour) avant tout démarrage.
 
+Pour essayer **la RC1** depuis les sources du tag GitHub `v0.1.0-rc.1`, suivez le [guide de la version candidate](rc1.md#essayer-la-révision-candidate). L’empreinte de son image est calculée après la création du tag. L’option `--docker-hub` de cette archive sélectionne donc la bêta 11.
+
 | [Tags Docker Hub](https://hub.docker.com/r/xifi1/peritumia/tags) | Contenu | Empreinte de l’index multiarchitecture |
 | --- | --- | --- |
 | `0.1.0-beta.11` | Application, traitement des documents et maintenance | `sha256:6181224025447c99d72a525eeb5a3c5fa99686d3c41ce81bf07e955523455e6a` |
@@ -13,7 +15,7 @@ Pour un [essai local](installation.md), prévoyez Docker avec Compose récent (2
 
 ## Installation depuis le dépôt GitHub
 
-Depuis le [clonage léger de la branche `main`](../README.md#lancer), lancez cette commande une seule fois pour une installation locale neuve. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
+Pour une installation locale neuve de la bêta 11, vérifiez que [compose.docker-hub.yaml](../compose.docker-hub.yaml) indique bien l’empreinte de la bêta 11 ci-dessus, puis lancez cette commande une seule fois. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
 
 ```sh
 ./scripts/peritumia.sh install --docker-hub
@@ -21,7 +23,7 @@ Depuis le [clonage léger de la branche `main`](../README.md#lancer), lancez cet
 
 Le lanceur lit l’empreinte dans [compose.docker-hub.yaml](../compose.docker-hub.yaml) et l’enregistre dans `.env.docker`. Il applique automatiquement cette configuration aux trois services Peritumia. Pour un serveur, commencez par `./scripts/peritumia-server.sh init --docker-hub`, puis suivez le [guide du cabinet](serveur-cabinet.md#configurer-linstallation) pour les domaines, la messagerie et le déverrouillage.
 
-Pour compiler la révision du dépôt, omettez `--docker-hub` à l’initialisation. Dans l’[archive source GitHub du tag](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11), l’option `--docker-hub` reste fixée à la bêta 10.2. Pour obtenir la bêta 11 depuis cette archive, construisez-la localement ou indiquez explicitement la nouvelle empreinte avec `PERITUMIA_APP_IMAGE` comme ci-dessous. Le kit Compose de la bêta 11 et la branche `main` intègrent la nouvelle empreinte.
+Pour compiler la révision du dépôt, omettez `--docker-hub` à l’initialisation. Dans l’archive source GitHub de la bêta 11, cette option reste fixée à la bêta 10.2. Suivez la [procédure de la bêta 11](#retrouver-la-bêta-11).
 
 ## Installation sans Git
 
@@ -96,3 +98,9 @@ image=$(docker image inspect --format '{{.Id}}' xifi1/peritumia:0.1.0-beta.11)
 PERITUMIA_APP_IMAGE="$image" PERITUMIA_PROJECT=peritumia-essai-11 ./scripts/peritumia.sh init
 ./scripts/peritumia.sh up
 ```
+
+## Retrouver la bêta 11
+
+Pour réinstaller cette version, récupérez le [kit Compose de la bêta 11 et ses empreintes](https://github.com/xifi1/Peritumia/blob/8f95b098242fe67819a0784059aeeff247b774e3/docs/docker-hub.md#installation-sans-git). Dans l’[archive source GitHub de la bêta 11](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11), `--docker-hub` sélectionne la bêta 10.2. Pour compiler la bêta 11 depuis cette archive, utilisez `./scripts/peritumia.sh init` sans option.
+
+En cas de retour arrière, [restaurez la sauvegarde initiale sur des volumes vides](installation.md#restaurer-dans-une-installation-neuve) avant le premier démarrage. Réappliquez ensuite les révocations postérieures à la sauvegarde et vérifiez les refus après redémarrage.

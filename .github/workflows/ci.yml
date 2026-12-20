@@ -51,6 +51,7 @@ jobs:
           file=peritumia-0.1.0-beta.11-source.tar.gz
           curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 120 \
             "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-beta.11/$file" -o "$RUNNER_TEMP/$file"
+          npm cache add semver@7.8.5 --ignore-scripts
           npm run test:upgrade -- "$RUNNER_TEMP/$file"
       - run: npx playwright install --with-deps chromium
       - name: Test the public site, consent, catalogue and demo across six viewports

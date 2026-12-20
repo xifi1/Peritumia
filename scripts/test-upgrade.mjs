@@ -10,15 +10,14 @@ import {
   mkdtempSync,
   readFileSync,
   rmSync,
-  symlinkSync,
   writeFileSync,
 } from "node:fs";
 import { createServer } from "node:net";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
-import { isDeepStrictEqual } from "node:util";
 import { sourceFile } from "./bundle-sources.mjs";
+import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 const source = resolve(import.meta.dirname, "..");
 const baseline = "0.1.0-beta.11";
@@ -87,40 +86,10 @@ function prepare() {
     mkdirSync(dirname(join(target, name)), { recursive: true });
     copyFileSync(input, join(target, name));
   }
-  // The SQLCipher binding is already built for this Node ABI. Share dependencies
-  // only while the two complete lock graphs (apart from the version) agree.
-  function dependencies(cwd) {
-    const lock = JSON.parse(
-      readFileSync(join(cwd, "package-lock.json"), "utf8"),
-    );
-    const pkg = JSON.parse(readFileSync(join(cwd, "package.json"), "utf8"));
-    check(
-      pkg.version === lock.version && pkg.version === lock.packages[""].version,
-      "Version incohérente dans le verrou npm.",
-    );
-    for (const field of ["dependencies", "devDependencies"])
-      check(
-        isDeepStrictEqual(pkg[field], lock.packages[""][field]),
-        "Dépendances absentes du verrou npm.",
-      );
-    if (cwd === beta)
-      check(pkg.version === baseline, "Version source inattendue.");
-    else
-      check(
-        pkg.version !== baseline,
-        "La cible doit être distincte de la bêta 11.",
-      );
-    delete lock.version;
-    delete lock.packages[""].version;
-    return lock;
-  }
-  check(
-    isDeepStrictEqual(dependencies(beta), dependencies(target)),
-    "Dépendances différentes de la bêta 11. Prévoir des installations npm séparées.",
+  prepareUpgradeDependencies({ source, beta, target, baseline, check });
+  console.log(
+    "Bêta 11 authentifiée par SHA-256, dépendances installées séparément hors ligne.",
   );
-  for (const cwd of [beta, target])
-    symlinkSync(join(source, "node_modules"), join(cwd, "node_modules"), "dir");
-  console.log("Bêta 11 authentifiée par SHA-256, dépendances identiques.");
 }
 
 function volume(name) {

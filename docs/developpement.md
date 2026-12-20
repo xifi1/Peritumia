@@ -8,7 +8,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent aux sources de la [RC1 en préparation](rc1.md). Pour la [bêta 6 publiée](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6), utilisez les sources de cette version. Pour maintenir une installation de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5), utilisez les sources de cette version. Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la [RC1](rc1.md) (`0.1.0-rc.1`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 La CI utilise Node.js 24 à partir de la version 24.24.0. Un arrêt du module natif SQLCipher a été reproduit sous Node 24.19.0 sur macOS ARM64. Pour les essais locaux, utilisez la même branche que la CI ou Node 26 à partir de la version 26.7. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
@@ -60,6 +60,7 @@ npm run build
 node scripts/verify-source-archive.mjs dist
 npm test
 # Indiquer le chemin de l’archive source publiée, vérifiée avant extraction.
+npm cache add semver@7.8.5 --ignore-scripts
 npm run test:upgrade -- /chemin/peritumia-0.1.0-beta.11-source.tar.gz
 npm run test:site -- --forbid-only
 # Quatre lots sur les ports 3411 et 5175. Euro-Office doit être prêt.

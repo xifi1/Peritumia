@@ -56,7 +56,7 @@ Dossiers, pièces extraites, conversations conservées et documents dans une bas
 
 Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confirmez la date, désignez le responsable et programmez son rappel. **Mes dossiers → Échéancier** rassemble les dates des dossiers accessibles. Le responsable voit son rappel dans l’application à partir du jour choisi et jusqu’au traitement de l’échéance.
 
-Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences et les travaux supplémentaires proposés. En bêta 11, les nouvelles provisions et les règlements d’honoraires se saisissent uniquement dans le [cabinet d’essai fictif](cabinet.md). Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit un relevé d’activité qui ne présente ni l’ensemble des versements ni le solde. Établissez et remettez séparément le compte détaillé définitif.
+Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences et les travaux supplémentaires proposés. La saisie de nouvelles provisions et de règlements d’honoraires reste réservée au [cabinet d’essai fictif](premiers-pas.md#découvrir-le-cabinet-fictif). Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit un relevé d’activité qui ne présente ni l’ensemble des versements ni le solde. Établissez et remettez séparément le compte détaillé définitif.
 
 ## Pièces et échanges
 

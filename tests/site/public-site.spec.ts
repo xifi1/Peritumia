@@ -27,8 +27,10 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-beta.11");
-  await expect(release).toContainText("Douze nouveautés à essayer au cabinet");
+  await expect(release).toContainText("Préversion · v0.1.0-rc.1");
+  await expect(release).toContainText(
+    "Testez la RC1 sur deux dossiers fictifs",
+  );
   await expect(release).toContainText(
     "La saisie des versements reste réservée au cabinet d’essai",
   );
@@ -36,19 +38,19 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "explorez les onze simulations" }),
   ).toHaveAttribute("href", "/demo#parcours");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub" }),
+    release.getByRole("link", { name: "Image Docker Hub · bêta 11" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
   await expect(
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/beta11.md#avant-de-changer-de-version",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
   );
   await expect(
-    release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
+    release.getByRole("link", { name: "Les douze parcours de test" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.11",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc1.md",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -366,7 +368,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   await expect(page.getByLabel("Initialisation du serveur")).toHaveText(
-    "./scripts/peritumia-server.sh init --docker-hub",
+    "./scripts/peritumia-server.sh init",
   );
   await expect(
     page.getByLabel("Vérification et démarrage du serveur"),
@@ -386,7 +388,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
   ).toBe(true);
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install --docker-hub",
+    "./scripts/peritumia.sh install",
   );
   expect(
     await page.evaluate(

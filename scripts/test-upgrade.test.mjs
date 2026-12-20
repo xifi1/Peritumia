@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
-import { spawnSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import {
+  mkdirSync,
   mkdtempSync,
   readFileSync,
   readdirSync,
@@ -10,12 +12,114 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 function sandbox(t) {
   const dir = mkdtempSync(join(tmpdir(), "upgrade-check-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   return dir;
 }
+
+test("La migration isole les verrous npm et refuse de partager un pilote incompatible", (t) => {
+  const dir = sandbox(t);
+  const source = join(dir, "source");
+  const beta = join(dir, "beta");
+  const target = join(dir, "target");
+  const baseline = "0.1.0-beta.11";
+  const driver = "node_modules/better-sqlite3";
+  const binding = join(
+    driver,
+    "build/Release",
+    "peritumia-sqlcipher-" + process.versions.modules + ".node",
+  );
+  const write = (cwd, file, value) =>
+    writeFileSync(join(cwd, file), JSON.stringify(value));
+  const prepare = () =>
+    prepareUpgradeDependencies({
+      source,
+      beta,
+      target,
+      baseline,
+      check: assert.ok,
+      cache: join(dir, "cache"),
+    });
+  // Tiny local packages exercise npm's actual integrity checks, with no
+  // registry access and no installed dependency from the checkout.
+  mkdirSync(join(dir, "package"));
+  function pack(name, version) {
+    write(dir, "package/package.json", {
+      name,
+      version,
+      scripts: { postinstall: "exit 1" },
+    });
+    const file = name + "-" + version + ".tgz";
+    execFileSync("tar", ["-czf", file, "package"], { cwd: dir });
+    const hash = createHash("sha512")
+      .update(readFileSync(join(dir, file)))
+      .digest("base64");
+    return {
+      version,
+      resolved: "file:../" + file,
+      integrity: "sha512-" + hash,
+    };
+  }
+  const native = pack("better-sqlite3", "1.0.0");
+  for (const cwd of [source, beta]) {
+    mkdirSync(join(cwd, "scripts"), { recursive: true });
+    write(cwd, "scripts/build-sqlcipher.mjs", "identique");
+  }
+  mkdirSync(join(source, driver, "build/Release"), { recursive: true });
+  write(source, driver + "/package.json", { version: native.version });
+  write(source, binding, "pilote");
+  function project(cwd, version, dependency) {
+    const pkg = {
+      name: "test",
+      version,
+      dependencies: {
+        "better-sqlite3": native.resolved,
+        semver: dependency.resolved,
+      },
+    };
+    mkdirSync(cwd, { recursive: true });
+    write(cwd, "package.json", pkg);
+    write(cwd, "package-lock.json", {
+      name: pkg.name,
+      version,
+      lockfileVersion: 3,
+      packages: {
+        "": pkg,
+        [driver]: native,
+        "node_modules/semver": dependency,
+      },
+    });
+  }
+  const old = pack("semver", "7.8.5");
+  const current = pack("semver", "7.8.6");
+  project(beta, baseline, old);
+  project(target, "0.1.0-rc.1", current);
+  prepare();
+  for (const [cwd, expected] of [
+    [beta, old],
+    [target, current],
+  ]) {
+    assert.equal(
+      JSON.parse(readFileSync(join(cwd, "node_modules/semver/package.json")))
+        .version,
+      expected.version,
+    );
+    assert.deepEqual(
+      readFileSync(join(cwd, binding)),
+      readFileSync(join(source, binding)),
+    );
+  }
+  project(beta, baseline, {
+    ...old,
+    integrity: "sha512-" + Buffer.alloc(64).toString("base64"),
+  });
+  assert.throws(prepare, /Installation npm hors ligne impossible/);
+  write(source, "scripts/build-sqlcipher.mjs", "modifié");
+  assert.throws(prepare, /SQLCipher différents/);
+});
 
 test("Une archive source inconnue est refusée avant extraction et sans fuite dans les journaux", (t) => {
   const dir = sandbox(t);
