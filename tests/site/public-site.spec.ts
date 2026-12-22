@@ -27,10 +27,8 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-rc.1");
-  await expect(release).toContainText(
-    "Testez la RC1 sur deux dossiers fictifs",
-  );
+  await expect(release).toContainText("Préversion · v0.1.0-rc.2");
+  await expect(release).toContainText("Testez la RC2 sur un dossier fictif");
   await expect(release).toContainText(
     "La saisie des versements reste réservée au cabinet d’essai",
   );
@@ -38,19 +36,25 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "explorez les onze simulations" }),
   ).toHaveAttribute("href", "/demo#parcours");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · RC1" }),
+    release.getByRole("link", { name: "Images sur Docker Hub" }),
   ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
+  await expect(
+    release.getByRole("link", { name: "Fiche d’essai RC2" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc2.md",
+  );
   await expect(
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
   );
   await expect(
     release.getByRole("link", { name: "Sources et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -68,6 +72,17 @@ test("Site public : installation sans compte ni appel API", async ({
   await expect(page.locator(".lp-providers")).toContainText(
     "secret professionnel",
   );
+  await expect(page.locator(".lp-providers")).toContainText(
+    "Aucun modèle n’est présélectionné",
+  );
+  await page
+    .getByText("Faut-il un abonnement à une IA ?", { exact: true })
+    .click();
+  await expect(
+    page.getByText(
+      "Peritumia ne passe jamais automatiquement d’un mode à l’autre",
+    ),
+  ).toBeVisible();
   await page
     .getByRole("link", { name: "Données et services externes" })
     .click();
@@ -368,7 +383,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   await expect(page.getByLabel("Initialisation du serveur")).toHaveText(
-    "./scripts/peritumia-server.sh init --docker-hub",
+    "./scripts/peritumia-server.sh init",
   );
   await expect(
     page.getByLabel("Vérification et démarrage du serveur"),
@@ -388,7 +403,7 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
   ).toBe(true);
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install --docker-hub",
+    "./scripts/peritumia.sh install",
   );
   expect(
     await page.evaluate(

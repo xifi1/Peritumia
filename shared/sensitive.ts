@@ -26,13 +26,20 @@ const detectors: [string, RegExp, boolean][] = [
     false,
   ],
 ];
-export function sensitiveValues(blocks: Pick<ChatBlock, "text" | "fixed">[]) {
+export function sensitiveValues(
+  blocks: (Pick<ChatBlock, "text" | "fixed"> &
+    Partial<Pick<ChatBlock, "role" | "label">>)[],
+) {
   const seen = new Set<string>(),
     results: Detection[] = [];
   for (const [kind, pattern, block] of detectors)
     for (const item of blocks) {
-      if (item.fixed) continue;
-      const text = item.text.normalize("NFC");
+      if (item.fixed || !item.text.trim()) continue;
+      const text = (
+        item.role === "context"
+          ? (item.label ?? "") + "\n" + item.text
+          : item.text
+      ).normalize("NFC");
       for (const [value] of text.matchAll(pattern)) {
         if (seen.has(value)) continue;
         seen.add(value);

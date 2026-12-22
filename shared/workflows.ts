@@ -323,7 +323,7 @@ export const workflowTemplates: WorkflowTemplate[] = [
       ),
       section(
         "Responsabilité, confidentialité et droits",
-        "Proposer les clauses adaptées au contexte et signaler les arbitrages à valider.",
+        "Reprendre uniquement les engagements établis. Laisser à confirmer tout point sans accord explicite.",
       ),
       section(
         "Fin du contrat et différends",

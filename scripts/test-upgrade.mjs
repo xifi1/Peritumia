@@ -20,20 +20,25 @@ import { sourceFile } from "./bundle-sources.mjs";
 import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 const source = resolve(import.meta.dirname, "..");
-const baseline = "0.1.0-beta.11";
+const defaultVersion = "0.1.0-rc.1";
 const archive =
   process.argv[2] ??
   join(
     source,
     "releases",
-    "v" + baseline,
+    "v" + defaultVersion,
     "publication",
-    "peritumia-" + baseline + "-source.tar.gz",
+    "peritumia-" + defaultVersion + "-source.tar.gz",
   );
-// Published checksum for peritumia-0.1.0-beta.11-source.tar.gz. Do not trust a
-// checksum supplied alongside an unverified archive.
-const digest =
-  "a12e6121dab0a8e88e4f4fe681c8247b5d936c7779dd674d18e1d19863a4bf01";
+// Pin each published archive before extraction. CI also passes the expected
+// version to prevent two copies of one release from satisfying both runs.
+const expectedVersion = process.argv[2] ? process.argv[3] : defaultVersion;
+const digests = {
+  "0.1.0-rc.1":
+    "3f01e5d14b901696d8f0cac4a367f652090c657b09b1d2d133598c2e2df131f8",
+  "0.1.0-beta.11":
+    "a12e6121dab0a8e88e4f4fe681c8247b5d936c7779dd674d18e1d19863a4bf01",
+};
 const sha256 = (data) => createHash("sha256").update(data).digest("hex");
 const offline = [
   "--import",
@@ -42,7 +47,7 @@ const offline = [
 process.umask(0o077);
 const work = mkdtempSync(join(tmpdir(), "peritumia-upgrade-"));
 const at = (name) => join(work, name);
-const beta = at("beta"),
+const previous = at("previous"),
   target = at("target"),
   kit = at("recovery"),
   audit = at("network");
@@ -54,17 +59,21 @@ function check(ok, message) {
 }
 function prepare() {
   check(
-    process.argv.length <= 3 && existsSync(archive),
-    "Indiquez le chemin de l’archive source de la bêta 11.",
+    process.argv.length <= 4 && existsSync(archive),
+    "Indiquez le chemin de l’archive source de la RC1 ou de la bêta 11.",
   );
   const bytes = readFileSync(archive);
-  check(
-    sha256(bytes) === digest,
-    "Empreinte SHA-256 de la bêta 11 incorrecte.",
+  const digest = sha256(bytes);
+  const baseline = Object.keys(digests).find(
+    (version) => digests[version] === digest,
   );
-  mkdirSync(beta);
+  check(
+    baseline && (expectedVersion === undefined || expectedVersion === baseline),
+    "Empreinte SHA-256 de l’archive source incorrecte pour la version attendue.",
+  );
+  mkdirSync(previous);
   execFileSync("tar", ["-xzf", "-", "--strip-components=1"], {
-    cwd: beta,
+    cwd: previous,
     input: bytes,
     env: { PATH: process.env.PATH },
     stdio: ["pipe", "ignore", "pipe"],
@@ -86,10 +95,11 @@ function prepare() {
     mkdirSync(dirname(join(target, name)), { recursive: true });
     copyFileSync(input, join(target, name));
   }
-  prepareUpgradeDependencies({ source, beta, target, baseline, check });
+  prepareUpgradeDependencies({ source, previous, target, baseline, check });
   console.log(
-    "Bêta 11 authentifiée par SHA-256, dépendances installées séparément hors ligne.",
+    `Archive ${baseline} authentifiée par SHA-256, dépendances installées séparément hors ligne.`,
   );
+  return baseline;
 }
 
 function volume(name) {
@@ -464,7 +474,7 @@ async function verify(request, f, { login = true, links = true, note } = {}) {
 }
 
 async function run() {
-  prepare();
+  const baseline = prepare();
   const live = volume("live"),
     control = volume("control"),
     recovered = volume("recovered"),
@@ -472,24 +482,24 @@ async function run() {
   const before = at("before"),
     after = at("after"),
     corrupt = at("corrupt");
-  cli(beta, live, ["init", "--automatic"]);
+  cli(previous, live, ["init", "--automatic"]);
   let f, note;
-  await withAPI(beta, live, async (request) => {
+  await withAPI(previous, live, async (request) => {
     f = await seed(request);
     await verify(request, f, { login: false });
   });
-  const salt = storage(beta, live);
-  const damaged = backup(beta, live, before);
+  const salt = storage(previous, live);
+  const damaged = backup(previous, live, before);
   console.log(
-    "Bêta 11 · deux comptes, dossier privé, pièce, projet et dépôt en attente sauvegardés.",
+    `${baseline} · deux comptes, dossier privé, pièce, projet et dépôt en attente sauvegardés.`,
   );
   cli(
-    beta,
+    previous,
     live,
     ["restore", before, kit, "--automatic"],
     "destination doit être vide",
   );
-  cli(beta, live, ["verify"], "Déverrouillage impossible", control);
+  cli(previous, live, ["verify"], "Déverrouillage impossible", control);
   damaged[damaged.length - 7] ^= 1;
   mkdirSync(corrupt);
   writeFileSync(join(corrupt, "data.ptbackup"), damaged);
@@ -506,7 +516,7 @@ async function run() {
   restore(target, control, before, live, salt);
   await withAPI(target, control, (request) => verify(request, f));
   console.log(
-    "Restauration indépendante du cliché bêta sur la cible vérifiée.",
+    `Restauration indépendante du cliché ${baseline} sur la cible vérifiée.`,
   );
   await withAPI(target, live, async (request) => {
     await verify(request, f);
@@ -537,23 +547,23 @@ async function run() {
   // A rollback uses only the old snapshot on a fresh volume, never the upgraded
   // volume. Its two live links must be revoked again before any reopening.
   const upgraded = sha256(database(live));
-  restore(beta, rollback, before, live, salt);
-  await withAPI(beta, rollback, async (request) => {
+  restore(previous, rollback, before, live, salt);
+  await withAPI(previous, rollback, async (request) => {
     await verify(request, f);
     await revoke(request, f);
     await verify(request, f, { login: false, links: false });
   });
-  await withAPI(beta, rollback, (request) =>
+  await withAPI(previous, rollback, (request) =>
     verify(request, f, { links: false }),
   );
-  storage(beta, rollback);
+  storage(previous, rollback);
   check(
     sha256(database(live)) === upgraded,
     "Le retour arrière a modifié la base mise à niveau.",
   );
   check(!existsSync(audit), "Tentative de connexion sortante.");
   console.log(
-    "Retour bêta 11 isolé · portail et dépôt réactivés par le cliché, révocations rejouées puis vérifiées après redémarrage.",
+    `Retour isolé à ${baseline} · portail et dépôt réactivés par le cliché, révocations rejouées puis vérifiées après redémarrage.`,
   );
 }
 try {

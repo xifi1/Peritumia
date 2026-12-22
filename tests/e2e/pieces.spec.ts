@@ -60,6 +60,7 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   const first = await (await upload()).json();
   expect(first.number).toBe(1);
   expect(first.pages[1].text).not.toContain("4250");
+  expect(first.pages[1].mixedPdf).toBe(true);
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Assignation en paiement/ }).click();
@@ -70,11 +71,19 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   });
   await review.getByLabel("Page du PDF").selectOption("2");
   await expect(review.locator("pre")).toContainText("F-2026-003");
+  await expect(review.getByRole("alert")).toContainText(
+    "Page 2 · image non lue",
+  );
   await expect(review.locator("img")).toHaveJSProperty("complete", true);
   await review
     .getByRole("button", { name: "Relancer l’OCR sur cette page" })
     .click();
   await expect(review.locator("pre")).toContainText("4250", { timeout: 90000 });
+  await expect(review.locator("pre")).toContainText("F-2026-003");
+  await expect(review.getByRole("alert")).toHaveCount(0);
+  await expect(
+    review.getByText(/Version OCR 2 de la pièce n° 1/),
+  ).toBeVisible();
   await review.getByRole("button", { name: "Importer le PDF" }).click();
   await expect(review).toHaveCount(0, { timeout: 20000 });
   await page.getByRole("button", { name: "Modifier la pièce n° 2" }).click();
@@ -120,6 +129,17 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   expect(value).toContain("Projet à finaliser");
   const state = await (await request.get("/api/state", { headers })).json();
   const second = state.pieces.find((p: { number: number }) => p.number === 2);
+  expect(
+    state.pieces.find((p: { id: string }) => p.id === first.id).pages,
+  ).toEqual(first.pages);
+  expect(second.ocrRevision).toEqual({
+    sourceId: first.id,
+    sourceNumber: 1,
+    version: 2,
+    pages: [2],
+  });
+  expect(second.contentHash).toBe(first.contentHash);
+  expect(second.pages[1].mixedPdf).toBeUndefined();
   expect(second.name).toBe("facture.pdf");
   expect(second.pages.map((p: { ocr: boolean }) => p.ocr)).toEqual([
     false,
@@ -134,9 +154,17 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
       title: "Relecture de la facture",
       matterId: matter.id,
       task: "Recherche juridique",
-      pieceIds: [second.id],
+      pieceIds: [first.id, second.id],
       updatedAt: second.createdAt,
       messages: [
+        { role: "user", content: "Contrôler la pièce d’origine" },
+        {
+          role: "assistant",
+          content: "[facture.pdf, p. 2]",
+          pieceReferences: [
+            { id: first.id, name: "facture.pdf", pages: [1, 2] },
+          ],
+        },
         { role: "user", content: "Retrouver le montant" },
         {
           role: "assistant",
@@ -158,9 +186,20 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
     .getByRole("group", { name: "Travaux", exact: true })
     .getByRole("button", { name: /Relecture de la facture/ })
     .click();
-  await page
-    .getByRole("button", { name: "[facture.pdf, p. 2]", exact: true })
-    .click();
+  const references = page.getByRole("button", {
+    name: "[facture.pdf, p. 2]",
+    exact: true,
+  });
+  await expect(references).toHaveCount(2);
+  await references.first().click();
+  const original = page.getByRole("dialog", { name: "facture.pdf" });
+  await expect(original.getByLabel("Page ou bloc de la pièce")).toHaveValue(
+    "2",
+  );
+  await expect(original.getByRole("alert")).toContainText("n’a pas été lue");
+  await expect(original.locator("pre")).not.toContainText("4250");
+  await original.getByRole("button", { name: "Fermer" }).click();
+  await references.last().click();
   const citation = page.getByRole("dialog", { name: "Facture acquittée" });
   await expect(citation.getByLabel("Page ou bloc de la pièce")).toHaveValue(
     "2",

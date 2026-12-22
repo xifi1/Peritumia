@@ -67,7 +67,7 @@ export const practiceDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Invitation à l’assemblée",
-        "{{Société convoquante}}\nÀ l’attention de {{Destinataire de la convocation}}\n{{Date et mode de convocation}}\n\nNous vous convoquons à l’assemblée suivante.\n{{Nature et objet de l’assemblée}}\n{{Date, heure et lieu de réunion}}",
+        "{{Société convoquante}}\nDestinataire — {{Destinataire de la convocation}}\n{{Date et mode de convocation}}\n\nNous vous convoquons à l’assemblée suivante.\n{{Nature et objet de l’assemblée}}\n{{Date, heure et lieu de réunion}}",
         "Vérifier la forme sociale, les statuts à jour, les destinataires, la qualité de l’auteur, le mode d’envoi et le délai applicable à cette séance.",
       ),
       documentSection(
@@ -281,7 +281,7 @@ export const practiceDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Exercice du droit d’accès",
-        "Personne concernée — {{Personne concernée}}\nÀ l’attention de {{Organisme destinataire}}\nLe {{Date de la demande}}\n\nJe souhaite exercer le droit d’accès prévu à l’article 15 du règlement général sur la protection des données. Les références utiles à votre recherche sont les suivantes.\n{{Éléments d’identification du dossier}}",
+        "Personne concernée — {{Personne concernée}}\nDestinataire — {{Organisme destinataire}}\nLe {{Date de la demande}}\n\nJe souhaite exercer le droit d’accès prévu à l’article 15 du règlement général sur la protection des données. Les références utiles à votre recherche sont les suivantes.\n{{Éléments d’identification du dossier}}",
         "En cas de représentation, vérifier le mandat et la qualité du signataire. Limiter les identifiants transmis à ceux nécessaires à la recherche.",
       ),
       documentSection(
@@ -445,7 +445,7 @@ export const practiceDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Objet de la réclamation",
-        "{{Réclamant et qualité}}\nÀ l’attention de {{Service réclamations destinataire}}\n{{Date et références du contrat ou du sinistre}}\n\nJe vous adresse une réclamation concernant le dossier identifié ci-dessus.\n{{Historique des démarches}}",
+        "{{Réclamant et qualité}}\nDestinataire — {{Service réclamations destinataire}}\n{{Date et références du contrat ou du sinistre}}\n\nJe vous adresse une réclamation concernant le dossier identifié ci-dessus.\n{{Historique des démarches}}",
         "Identifier le professionnel responsable, la qualité du réclamant et, le cas échéant, le pouvoir du signataire.",
       ),
       documentSection(

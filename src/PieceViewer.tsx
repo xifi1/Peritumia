@@ -86,6 +86,14 @@ export default function PieceViewer({
         {piece.label && piece.label !== piece.name && (
           <p>Fichier source · {piece.name}</p>
         )}
+        {piece.ocrRevision && (
+          <p>
+            Version OCR {piece.ocrRevision.version} de la pièce n°{" "}
+            {piece.ocrRevision.sourceNumber} · OCR relancé sur{" "}
+            {piece.ocrRevision.pages.length === 1 ? "la page" : "les pages"}{" "}
+            {piece.ocrRevision.pages.join(", ")}.
+          </p>
+        )}
         <p className="field-help">
           {isPdf
             ? "Le texte est présenté page par page. Vérifiez les passages reconnus par OCR sur le PDF original."
@@ -111,6 +119,7 @@ export default function PieceViewer({
                 <option key={p.number} value={p.number}>
                   {p.number}
                   {p.ocr ? " · OCR" : ""}
+                  {p.mixedPdf ? " · image non lue" : ""}
                 </option>
               ))}
             </select>
@@ -131,6 +140,13 @@ export default function PieceViewer({
               {unit} {page.number}
               {page.ocr && <span>OCR</span>}
             </h3>
+            {page.mixedPdf && (
+              <p role="alert">
+                Une image de cette page n’a pas été lue. Dans « Vérifier un PDF
+                », choisissez le fichier original et relancez l’OCR sur la page{" "}
+                {page.number}.
+              </p>
+            )}
             <pre ref={passage} tabIndex={0} aria-label="Texte du passage">
               {shown ? (
                 <>

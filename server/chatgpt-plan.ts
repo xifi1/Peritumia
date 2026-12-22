@@ -1,6 +1,7 @@
 import { PublicError } from "./public-error";
 import { EventSourceParserStream } from "eventsource-parser/stream";
 import { limitedResponse, UpstreamResponseTooLarge } from "./response-limits";
+import { type CallMeter, receipt } from "./ai-meter";
 
 const quotaMessage =
   "Une limite d’usage ChatGPT est atteinte. Consultez la rubrique Utilisation de votre compte ChatGPT avant de réessayer.";
@@ -59,6 +60,7 @@ const planLimits = {
 export async function readChatGPTPlanStream(
   response: Response,
   limits = planLimits,
+  meter?: CallMeter,
 ) {
   const interrupted = () =>
     new PublicError("ChatGPT a interrompu la réponse avant sa confirmation.");
@@ -100,6 +102,15 @@ export async function readChatGPTPlanStream(
       } catch {
         throw interrupted();
       }
+      if (
+        event?.response?.usage &&
+        [
+          "response.completed",
+          "response.failed",
+          "response.incomplete",
+        ].includes(event.type)
+      )
+        meter?.receive(receipt("openai", event.response));
       switch (event?.type) {
         case "response.output_text.delta":
           if (typeof event.delta === "string") {

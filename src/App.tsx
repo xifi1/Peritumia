@@ -59,6 +59,7 @@ import MatterWorkspace, {
   isLitigationSection,
   type MatterSection,
 } from "./MatterWorkspace";
+import { samePieces, type PreparedMatterRequest } from "./matterRequest";
 import MatterDirectory, { type DirectoryView } from "./MatterDirectory";
 import MatterWorkList from "./MatterWorkList";
 import type { ContractAssemblyRequest } from "../shared/contract-assembly";
@@ -134,6 +135,10 @@ import type {
 } from "./types";
 import { Busy, Empty, Markdown, Modal, Sources } from "./components";
 import ChatReviewDialog from "./ChatReviewDialog";
+import AIUsage from "./AIUsage";
+import AssistantSources from "./AssistantSources";
+import FileCheckSelect from "./FileCheckSelect";
+import type { FileCheck } from "../shared/assistant-checks";
 import {
   useInputDraft,
   useDraftNavigation,
@@ -150,7 +155,7 @@ import {
   type ChatReview,
   type PassageEdit,
 } from "../shared/chat-review";
-import { markdownHtml } from "./markdown";
+import { markdownForWord, markdownHtml, workflowForWord } from "./markdown";
 const MatterCompanies = lazy(() => import("./MatterCompanies"));
 const InpiSettings = lazy(() => import("./InpiSettings"));
 const SecurityCenter = lazy(() => import("./SecurityCenter"));
@@ -374,7 +379,12 @@ export default function App({
   const [tempPieces, setTempPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(false);
+  const [fileCheck, setFileCheck] = useState<FileCheck>();
+  const allowCheck = !workflow && !guided && !legiArticles.length &&
+    !decisions.length && !!(pieceIds.length || tempPieces.length);
+  useEffect(() => { setFileCheck(undefined); }, [allowCheck, matterId, task.id]);
   const [requestOrigin, setRequestOrigin] = useState("new");
+  const [matterRequest, setMatterRequest] = useState<PreparedMatterRequest>();
   const requestDraft = useInputDraft(
     readOnly || temporary
       ? null
@@ -384,12 +394,18 @@ export default function App({
     { prompt },
     (saved) => setPrompt(saved.prompt),
   );
-  const [provider, setProvider] = useState<Provider>(
-    providerIds.includes(getPreference("pt.provider", "openai") as Provider)
-      ? (getPreference("pt.provider", "openai") as Provider)
-      : "openai",
-  );
   const accountPreference = `${identity.user.id}.${identity.workspace.id}`;
+  const expectedMember = {
+    userId: identity.user.id,
+    workspaceId: identity.workspace.id,
+  };
+  // Les anciennes préférences globales ne permettent pas d'identifier le
+  // membre ou le cabinet qui a choisi le modèle sur un poste partagé.
+  const providerKey = `pt.provider.${accountPreference}`;
+  const [provider, setProvider] = useState<Provider>(() => {
+    const saved = getPreference(providerKey, "") as Provider;
+    return providerIds.includes(saved) ? saved : "openai";
+  });
   const authModeKey = `pt.auth.openai.${accountPreference}`;
   const [openaiAuthMode, setOpenaiAuthMode] = useState<OpenAIAuthMode>(() =>
     getPreference(authModeKey, "apiKey") === "oauth" ? "oauth" : "apiKey",
@@ -406,8 +422,12 @@ export default function App({
       : {};
   const modelKey = usesChatGPT
     ? `pt.model.openai.oauth.${accountPreference}.${status?.openaiOAuth?.accountId || "disconnected"}`
-    : `pt.model.${provider}`;
-  const [model, setModel] = useState(() => getPreference(modelKey, ""));
+    : `pt.model.${provider}.${accountPreference}`;
+  // Résoudre le choix dès le rendu, y compris au changement de compte OAuth.
+  const savedModel = useMemo(() => getPreference(modelKey, ""), [modelKey]);
+  const [modelEdits, setModelEdits] = useState<Record<string, string>>({});
+  const modelInput = modelEdits[modelKey] ?? savedModel;
+  const model = modelInput.trim();
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
   const connectionConfigured = usesChatGPT
     ? !!status?.openaiOAuth?.available &&
@@ -495,9 +515,11 @@ export default function App({
     if (temporaryWord.current?.draftId !== draft?.id)
       temporaryWord.current = null;
   }, [draft?.id]);
-  const [editorAnswer, setEditorAnswer] = useState("");
+  const [editorAnswer, setEditorAnswer] =
+    useState<Pick<Message, "content" | "notices">>();
   const [editorAliases, setEditorAliases] = useState<Alias[]>([]);
   const [editorEdits, setEditorEdits] = useState<PassageEdit[]>([]);
+  const [editorSession, setEditorSession] = useState<AbortSignal>();
   const [chatReview, setChatReview] = useState<{
     draftMatterId: string | null;
     preview: ChatPreview;
@@ -555,14 +577,41 @@ export default function App({
           : ""),
     );
   }, [provider, savedBaseUrl]);
-  const [models, setModels] = useState<{ id: string; name: string }[]>([]);
+  const [catalog, setCatalog] = useState<{
+    key: string;
+    models: { id: string; name: string }[];
+  }>();
+  const models = catalog?.key === modelKey ? catalog.models : undefined;
+  const unlistedModel = !!model && models && !models.some((m) => m.id === model);
   const [settingsBusy, setSettingsBusy] = useState(false);
   const [sourceResult, setSourceResult] = useState<any>();
   const [searching, setSearching] = useState(false);
   useEffect(() => setSourceResult(undefined), [matterId, temporary]);
   const fileInput = useRef<HTMLInputElement>(null);
   const bottom = useRef<HTMLDivElement>(null);
-  const abort = useRef<AbortController | undefined>(undefined);
+  const requestInFlight = useRef<{
+    controller: AbortController;
+    editorSession?: AbortSignal;
+  } | undefined>(undefined);
+  // The editor stays mounted while hidden. Reopening the same document must
+  // start a new writing session too, without discarding unsaved Word edits.
+  const startWritingSession = useCallback(() => {
+    const session = new AbortController();
+    setEditorSession(session.signal);
+    return () => {
+      session.abort();
+      if (requestInFlight.current?.editorSession === session.signal) {
+        requestInFlight.current.controller.abort();
+        requestInFlight.current = undefined;
+        setChatReview(undefined);
+        setBusy("");
+      }
+      setEditorSession(undefined);
+      setEditorAnswer(undefined);
+      setEditorAliases([]);
+      setEditorEdits([]);
+    };
+  }, []);
   const uploadTarget = useRef({
     matterId: "",
     temporary: false,
@@ -608,7 +657,7 @@ export default function App({
     Promise.all([refresh(), refreshStatus()]).catch((e) => setError(e.message));
     return () => {
       alive = false;
-      abort.current?.abort();
+      requestInFlight.current?.controller.abort();
     };
   }, []);
   useEffect(() => {
@@ -628,13 +677,22 @@ export default function App({
     bottom.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, busy]);
   useEffect(() => {
-    setModel(getPreference(modelKey, ""));
-    setModels([]);
+    setCatalog(undefined);
     setKeyInput("");
+  }, [modelKey]);
+  function chooseProvider(value: Provider) {
+    setProvider(value);
     try {
-      localStorage.setItem("pt.provider", provider);
+      localStorage.setItem(providerKey, value);
     } catch {}
-  }, [provider, modelKey]);
+  }
+  function chooseModel(value: string) {
+    setModelEdits((edits) => ({ ...edits, [modelKey]: value }));
+    try {
+      if (value.trim()) localStorage.setItem(modelKey, value.trim());
+      else localStorage.removeItem(modelKey);
+    } catch {}
+  }
   function chooseOpenAIAuthMode(value: OpenAIAuthMode) {
     setOpenaiAuthMode(value);
     setError("");
@@ -682,7 +740,7 @@ export default function App({
   function newSession(
     t = tasks[0],
     mid = "",
-    preparation?: { text: string; pieces: string[] },
+    preparation?: PreparedMatterRequest,
     origin = preparation ? "matter" : "new",
   ) {
     if (readOnly) {
@@ -696,6 +754,7 @@ export default function App({
       return;
     }
     setWorkflow(undefined);
+    setFileCheck(undefined);
     setTask(t);
     setMessages([]);
     setConversationId(undefined);
@@ -703,6 +762,7 @@ export default function App({
     setLegiArticles([]);
     setDecisions([]);
     setRequestOrigin(origin);
+    setMatterRequest(preparation);
     if (
       preparation ||
       conversationId ||
@@ -728,6 +788,7 @@ export default function App({
   }
   function switchTemporary() {
     if (busy || uploading) return;
+    setMatterRequest(undefined);
     setRequestOrigin("new");
     setWorkflow(undefined);
     setTemporary(!temporary);
@@ -747,7 +808,9 @@ export default function App({
   }
   function loadConversation(c: Conversation) {
     if (busy) return;
+    setMatterRequest(undefined);
     setTemporary(false);
+    setFileCheck(undefined);
     setWorkflow(c.workflow);
     setGuided(c.guided ?? false);
     setPrompt("");
@@ -792,6 +855,7 @@ export default function App({
     navigate("assistant");
   }
   function prepareWork(value: PreparedWorkflow) {
+    setMatterRequest(undefined);
     const template = findWorkflow(
       value.workflow.templateId,
       state.teamTemplates,
@@ -824,7 +888,16 @@ export default function App({
     override?: WorkflowRun,
     onSuccess?: () => void,
   ) {
-    if (readOnly || !text.trim() || busy || abort.current) return;
+    if (readOnly || !text.trim() || busy || requestInFlight.current) return;
+    if (editorText !== undefined) {
+      if (!editorSession || editorSession.aborted) return;
+      setEditorAnswer(undefined);
+    }
+    const check = allowCheck && !fresh && editorText === undefined ? fileCheck : undefined;
+    if (check?.kind === "contract" && (!check.start || !check.end || check.start > check.end)) {
+      setError("Choisissez le premier et le dernier mois de la période, dans cet ordre.");
+      return;
+    }
     if (trial) {
       setNotice("L’envoi à l’IA est désactivé dans le cabinet d’essai.");
       return;
@@ -840,7 +913,11 @@ export default function App({
     setError("");
     setBusy("Préparation de votre demande…");
     const controller = new AbortController();
-    abort.current = controller;
+    requestInFlight.current = {
+      controller,
+      editorSession: editorText !== undefined ? editorSession : undefined,
+    };
+    const current = () => requestInFlight.current?.controller === controller;
     const history: Message[] =
       editorText !== undefined || fresh
         ? [{ role: "user", content: text }]
@@ -867,11 +944,13 @@ export default function App({
         }
       : undefined;
     const request = {
+      expectedMember,
       provider,
       ...openaiRequest,
       model,
       scope,
       messages: history.map(({ role, content }) => ({ role, content })),
+      fileCheck: check,
       task:
         editorText !== undefined
           ? "Amélioration d’un document juridique"
@@ -904,7 +983,7 @@ export default function App({
         "POST",
         controller.signal,
       );
-      if (controller.signal.aborted) return;
+      if (!current() || controller.signal.aborted) return;
       const previous = fresh
         ? undefined
         : [...messages].reverse().find((m) => m.role === "assistant");
@@ -941,6 +1020,7 @@ export default function App({
           },
         });
       });
+      if (!current()) return;
       setChatReview(undefined);
       if (!review || controller.signal.aborted) return;
       if (fresh) {
@@ -954,12 +1034,17 @@ export default function App({
       await chat(
         { ...request, review },
         (event) => {
+          if (!current() || controller.signal.aborted) return;
           if (event.type === "status") setBusy(event.text);
           if (event.type === "done") {
+            if (check) setFileCheck(undefined);
             void clearReview?.();
             onSuccess?.();
             if (editorText !== undefined) {
-              setEditorAnswer(event.message.content);
+              setEditorAnswer({
+                content: event.message.content,
+                notices: event.message.notices,
+              });
               setEditorAliases(review.aliases);
               setEditorEdits(event.message.privateEdits || []);
             } else {
@@ -973,6 +1058,28 @@ export default function App({
                 ),
               );
               if (!override) {
+                if (
+                  !temporary &&
+                  matterRequest?.clearSubmitted &&
+                  matterRequest.text === text &&
+                  samePieces(matterRequest.pieces, request.pieceIds)
+                ) {
+                  void matterRequest.clearSubmitted().then((cleared) => {
+                    if (!cleared)
+                      setNotice(
+                        "Réponse enregistrée. Le brouillon du dossier a changé ou n’a pas pu être effacé.",
+                      );
+                  });
+                }
+                setMatterRequest(undefined);
+                void requestDraft.clear();
+                setPrompt("");
+              } else if (
+                override.planApproved &&
+                previous?.documentStage === "plan" &&
+                prompt === previous.documentRetry
+              ) {
+                // Approval supersedes an unedited shortening request only.
                 void requestDraft.clear();
                 setPrompt("");
               }
@@ -984,6 +1091,7 @@ export default function App({
         controller.signal,
       );
     } catch (e) {
+      if (!current()) return;
       if (e instanceof Error && e.name === "AbortError")
         setNotice("Demande arrêtée.");
       else {
@@ -991,8 +1099,10 @@ export default function App({
         if (usesChatGPT) void refreshStatus().catch(() => {});
       }
     } finally {
-      setBusy("");
-      abort.current = undefined;
+      if (current()) {
+        setBusy("");
+        requestInFlight.current = undefined;
+      }
     }
   }
   function importFiles(mid: string, temp: boolean, attach: boolean) {
@@ -1005,14 +1115,20 @@ export default function App({
     setError("");
     const target = { ...uploadTarget.current };
     try {
+      let unread = 0;
       for (const file of Array.from(files)) {
         setNotice(`Import de ${file.name}…`);
         const p = await uploadPiece(file, target.matterId, target.temporary);
+        unread += p.pages.filter((page) => page.mixedPdf).length;
         if (target.temporary) setTempPieces((prev) => [...prev, p]);
         else if (target.attach) setPieceIds((prev) => [...prev, p.id]);
       }
       if (!target.temporary) await refresh();
-      setNotice("Pièces importées. Le texte est prêt à être analysé.");
+      setNotice(
+        unread
+          ? `Pièces importées. Image non lue sur ${unread} page${unread > 1 ? "s" : ""}. Vérifiez le PDF et relancez l’OCR avant l’analyse.`
+          : "Pièces importées. Vérifiez le texte extrait avant l’analyse.",
+      );
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -1029,7 +1145,7 @@ export default function App({
     );
   }
   async function createDraft(
-    content = "",
+    content: string | { html: string } = "",
     title = "Nouveau document",
     mid = "",
     temporaryDraft = temporary,
@@ -1048,18 +1164,21 @@ export default function App({
         return false;
       }
     }
+    const html =
+      typeof content === "string"
+        ? content
+          ? markdownHtml(content)
+          : ""
+        : content.html;
     if (temporaryDraft && content) {
       setDraft({
         id: crypto.randomUUID(),
         title,
-        html: markdownHtml(content),
+        html,
         matterId: mid,
         updatedAt: new Date().toISOString(),
       });
       setDirty(true);
-      setEditorAnswer("");
-      setEditorAliases([]);
-      setEditorEdits([]);
       navigate("editor");
       return true;
     }
@@ -1067,14 +1186,11 @@ export default function App({
       const d = await api<Draft>("/drafts", {
         title,
         ...(internalOnly && { internalOnly: true }),
-        html: content ? markdownHtml(content) : "",
+        html,
         matterId: mid,
       });
       setDraft(d);
       setDirty(false);
-      setEditorAnswer("");
-      setEditorAliases([]);
-      setEditorEdits([]);
       await refresh();
       navigate("editor");
       return true;
@@ -1138,7 +1254,34 @@ export default function App({
       setNotice("Le document Word est disponible dans Mes documents.");
   }
 
-  async function openAssistantResponse(content: string) {
+  async function openAssistantResponse(
+    message: Message,
+    content = message.content,
+  ) {
+    if (message.documentStage && message.documentStage !== "draft") return;
+    if (
+      !message.documentStage &&
+      workflowTemplate?.kind === "draft" &&
+      !window.confirm(
+        "Cette ancienne réponse peut inclure le plan et des commentaires de relecture. Ouvrir la réponse entière dans l’éditeur ?",
+      )
+    )
+      return;
+    const transfer = markdownForWord(
+      content,
+      referencesFor(message),
+      availablePieceIds,
+    );
+    if (
+      transfer.unavailable.length &&
+      !window.confirm(
+        "Certaines références sont indisponibles. Elles seront signalées dans le document.\n\n" +
+          transfer.unavailable.slice(0, 5).join("\n") +
+          (transfer.unavailable.length > 5 ? "\n…" : "") +
+          "\n\nOuvrir quand même dans l’éditeur ?",
+      )
+    )
+      return;
     if (workflow && workflowTemplate?.wordFile) {
       try {
         await openTemplateWord(
@@ -1146,14 +1289,14 @@ export default function App({
           workflow.answers,
           matterId,
           temporary,
-          markdownHtml(content),
+          transfer.html,
         );
       } catch (e) {
         setError((e as Error).message);
       }
     } else
       await createDraft(
-        content,
+        transfer,
         workflowTemplate?.title || task.title,
         matterId,
       );
@@ -1190,9 +1333,6 @@ export default function App({
       temporaryWord.current = native ?? null;
       setDraft(d);
       setDirty(Boolean(native));
-      setEditorAnswer("");
-      setEditorAliases([]);
-      setEditorEdits([]);
     }
     navigate("editor");
     return true;
@@ -1447,11 +1587,13 @@ export default function App({
     setError("");
     try {
       await api("/keys", {
+        expectedMember,
         provider,
         key: isCustomProvider ? keyInput.trim() || undefined : keyInput,
         ...(isCustomProvider ? { baseUrl: baseUrlInput.trim() } : {}),
       });
       setKeyInput("");
+      setCatalog(undefined);
       await refreshStatus();
       setNotice(
         isCustomProvider
@@ -1469,13 +1611,16 @@ export default function App({
     setError("");
     try {
       const r = await api("/models", {
+        expectedMember,
         provider,
         scope,
         ...openaiRequest,
       });
-      setModels(r.models);
+      setCatalog({ key: modelKey, models: r.models });
       setNotice(
-        "Connexion validée. Choisissez un modèle de texte dans la liste.",
+        model
+          ? "Connexion validée. Votre choix de modèle est conservé."
+          : "Connexion validée. Choisissez un modèle de texte dans la liste.",
       );
     } catch (e) {
       setError((e as Error).message);
@@ -1527,6 +1672,24 @@ export default function App({
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
     ...tempPieces,
   ];
+  const availablePieces = new Map(
+    [...state.pieces, ...tempPieces].map((p) => [p.id, p]),
+  );
+  const availablePieceIds = [...availablePieces.keys()];
+  function referencesFor(message: Message) {
+    return (
+      message.pieceReferences?.map((ref) => ({
+        ...ref,
+        number: ref.number ?? availablePieces.get(ref.id)?.number,
+      })) ??
+      attached.map((p) => ({
+        id: p.id,
+        name: p.name,
+        number: p.number,
+        pages: p.pages.map((page) => page.number),
+      }))
+    );
+  }
   const workflowTemplate =
     workflow && findWorkflow(workflow.templateId, state.teamTemplates);
   const pageTitles: Record<Page, string> = {
@@ -1566,8 +1729,8 @@ export default function App({
           <button
             className={`provider-card ${provider === p ? "selected" : ""}`}
             key={p}
-            disabled={settingsBusy}
-            onClick={() => setProvider(p)}
+            disabled={settingsBusy || !!busy}
+            onClick={() => chooseProvider(p)}
           >
             <span className={`provider-monogram ${p}`}>
               {p === "openai" ? (
@@ -1742,10 +1905,10 @@ export default function App({
               disabled={settingsBusy}
               onClick={() => {
                 setSettingsBusy(true);
-                api("/keys", { provider, remove: true })
+                api("/keys", { expectedMember, provider, remove: true })
                   .then(async () => {
                     setKeyInput("");
-                    setModels([]);
+                    setCatalog(undefined);
                     await refreshStatus();
                   })
                   .catch((e) => setError(e.message))
@@ -1761,31 +1924,39 @@ export default function App({
           Modèle de texte
           <input
             list="available-models"
+            autoComplete="off"
+            maxLength={150}
+            aria-describedby={
+              unlistedModel ? "model-help model-unlisted" : "model-help"
+            }
             placeholder="Choisissez ou saisissez l’identifiant du modèle"
-            value={model}
-            disabled={usesChatGPT && !connectionConfigured}
-            onChange={(e) => {
-              setModel(e.target.value);
-              try {
-                localStorage.setItem(modelKey, e.target.value);
-              } catch {}
-            }}
+            value={modelInput}
+            disabled={!!busy || (usesChatGPT && !connectionConfigured)}
+            onChange={(e) => chooseModel(e.target.value)}
           />
           <datalist id="available-models">
-            {models.map((m) => (
+            {models?.map((m) => (
               <option value={m.id} key={m.id}>
                 {m.name}
               </option>
             ))}
           </datalist>
         </label>
-        <p className="field-help">
-          Choisissez un modèle de texte. Les recherches IA avec Openlegi
-          nécessitent aussi la prise en charge des appels d’outils. Le test de
-          connexion liste les modèles sans lancer de génération.
+        {unlistedModel && (
+          <p className="field-help" id="model-unlisted" role="status">
+            Ce modèle ne figure pas dans la liste du fournisseur. Vérifiez son
+            identifiant ou choisissez un autre modèle.
+          </p>
+        )}
+        <p className="field-help" id="model-help">
+          Aucun modèle n’est présélectionné. Votre choix est mémorisé sur ce
+          navigateur pour votre compte et cet espace. Le test de connexion
+          liste les modèles sans lancer de génération. Pour les recherches
+          avec Openlegi, choisissez un modèle qui accepte les appels d’outils.
         </p>
         {settingsBusy && <Busy text="Vérification de la connexion…" />}
       </section>
+      {canManage && <AIUsage key={identity.workspace.id} workspaceId={identity.workspace.id} />}
     </>
   );
   const decisionChips = decisions.length > 0 && (
@@ -1908,7 +2079,7 @@ export default function App({
                   <select
                     aria-label="Fournisseur IA"
                     value={provider}
-                    onChange={(e) => setProvider(e.target.value as Provider)}
+                    onChange={(e) => chooseProvider(e.target.value as Provider)}
                     disabled={!!busy || settingsBusy}
                   >
                     {providerIds.map((p) => (
@@ -1945,7 +2116,7 @@ export default function App({
                   type="button"
                   aria-label="Arrêter la réponse"
                   className="send-button"
-                  onClick={() => abort.current?.abort()}
+                  onClick={() => requestInFlight.current?.controller.abort()}
                 >
                   <Stop size={18} />
                 </button>
@@ -2336,9 +2507,6 @@ export default function App({
               setDraft(document);
               setDirty(false);
               setTemporary(false);
-              setEditorAnswer("");
-              setEditorAliases([]);
-              setEditorEdits([]);
               void refresh().catch((e) => setError(e.message));
               navigate("editor");
             }}
@@ -2445,17 +2613,18 @@ export default function App({
                           ? "Choisissez un modèle IA pour envoyer votre demande."
                           : "Une connexion IA est nécessaire pour envoyer votre demande."}
                   </span>
-                  {(!connectionConfigured || !model) && (
-                    <button
-                      onClick={() => {
-                        setSettingsTab("ai");
-                        navigate("settings");
-                      }}
-                    >
-                      {canManage ? "Configurer mon IA" : "Voir la connexion IA"}
-                      <ArrowRight size={14} />
-                    </button>
-                  )}
+                  <button
+                    disabled={!!busy}
+                    onClick={() => {
+                      setSettingsTab("ai");
+                      navigate("settings");
+                    }}
+                  >
+                    {connectionConfigured
+                      ? model ? "Changer de modèle" : "Choisir un modèle"
+                      : canManage ? "Configurer mon IA" : "Voir la connexion IA"}
+                    <ArrowRight size={14} />
+                  </button>
                 </div>
               </div>
             )}
@@ -2673,7 +2842,9 @@ export default function App({
                 }
                 if (
                   !(await createDraft(
-                    workflowOutline(value.workflow, state.teamTemplates),
+                    workflowForWord(
+                      workflowOutline(value.workflow, state.teamTemplates),
+                    ),
                     `${template.title} — trame`,
                     value.matterId,
                     value.temporary,
@@ -2735,6 +2906,7 @@ export default function App({
                     disabled={!!busy || messages.length > 0}
                     value={matterId}
                     onChange={(e) => {
+                      setMatterRequest(undefined);
                       setMatterId(e.target.value);
                       setPrompt("");
                       setPieceIds(
@@ -2786,6 +2958,13 @@ export default function App({
                   Pièces ({attached.length})
                 </button>
               </div>
+              {allowCheck && (
+                <FileCheckSelect
+                  value={fileCheck}
+                  disabled={!!busy}
+                  onChange={setFileCheck}
+                />
+              )}
               {workflow && workflowTemplate && (
                 <div className="workflow-context">
                   <div>
@@ -2907,25 +3086,43 @@ export default function App({
                       </span>
                       <Markdown
                         text={m.content}
-                        pieceReferences={
-                          m.pieceReferences ??
-                          attached.map((p) => ({
-                            id: p.id,
-                            name: p.name,
-                            pages: p.pages.map((page) => page.number),
-                          }))
-                        }
-                        availablePieceIds={[...state.pieces, ...tempPieces].map(
-                          (p) => p.id,
-                        )}
+                        pieceReferences={referencesFor(m)}
+                        availablePieceIds={availablePieceIds}
                         onCitation={(id, page) => {
-                          const piece = [...state.pieces, ...tempPieces].find(
-                            (p) => p.id === id,
-                          );
+                          const piece = availablePieces.get(id);
                           if (piece) openPiece(piece, page);
                         }}
                       />
-                      {m.sources && <Sources sources={m.sources} />}{" "}
+                      {m.sources && (
+                        <AssistantSources
+                          text={m.content}
+                          sources={m.sources}
+                        />
+                      )}
+                      {m.notices && (
+                        <aside
+                          className="document-notices"
+                          role="note"
+                          aria-labelledby={`message-notices-${i}`}
+                        >
+                          <strong id={`message-notices-${i}`}>
+                            {m.documentStage === "invalid"
+                              ? "Projet à reprendre avant l’ouverture dans Word"
+                              : m.documentStage
+                                ? "Points à vérifier · hors document"
+                                : "Points à vérifier · exclus de la copie et de Word"}
+                          </strong>
+                          <Markdown
+                            text={m.notices}
+                            pieceReferences={referencesFor(m)}
+                            availablePieceIds={availablePieceIds}
+                            onCitation={(id, page) => {
+                              const piece = availablePieces.get(id);
+                              if (piece) openPiece(piece, page);
+                            }}
+                          />
+                        </aside>
+                      )}
                       {m.role === "assistant" && (
                         <div className="message-actions">
                           <button
@@ -2941,29 +3138,54 @@ export default function App({
                             }
                           >
                             <Files size={14} />
-                            Copier
+                            {m.notices && !m.documentStage
+                              ? "Copier la réponse"
+                              : "Copier"}
                           </button>
-                          <button
-                            onClick={() =>
-                              void openAssistantResponse(m.content)
-                            }
-                          >
-                            <PenNib size={14} />
-                            Ouvrir dans l’éditeur
-                          </button>
-                          {!!m.privateAliases?.length && (
-                            <button
-                              onClick={() =>
-                                void openAssistantResponse(
-                                  nameSubstitution(
-                                    m.privateAliases!,
-                                    true,
-                                  )(m.content),
-                                )
-                              }
-                            >
-                              <PenNib size={14} /> Ouvrir avec les noms rétablis
-                            </button>
+                          {(m.documentStage === "invalid" ||
+                            (m.documentStage === "plan" &&
+                              guided && workflow && !workflow.planApproved)) &&
+                            m.documentRetry &&
+                            i === messages.length - 1 && !prompt.trim() && (
+                              <button
+                                disabled={readOnly || !!busy || !requestDraft.ready}
+                                onClick={() => {
+                                  setPrompt(m.documentRetry!);
+                                  document.getElementById("assistant-request")?.focus();
+                                }}
+                              >
+                                <PenNib size={14} />{" "}
+                                {m.documentStage === "plan"
+                                  ? "Raccourcir le plan"
+                                  : "Préparer une correction"}
+                              </button>
+                            )}
+                          {(!m.documentStage ||
+                            m.documentStage === "draft") && (
+                            <>
+                              <button
+                                onClick={() => void openAssistantResponse(m)}
+                              >
+                                <PenNib size={14} />
+                                Ouvrir dans l’éditeur
+                              </button>
+                              {!!m.privateAliases?.length && (
+                                <button
+                                  onClick={() =>
+                                    void openAssistantResponse(
+                                      m,
+                                      nameSubstitution(
+                                        m.privateAliases!,
+                                        true,
+                                      )(m.content),
+                                    )
+                                  }
+                                >
+                                  <PenNib size={14} /> Ouvrir avec les noms
+                                  rétablis
+                                </button>
+                              )}
+                            </>
                           )}
                         </div>
                       )}
@@ -3008,17 +3230,19 @@ export default function App({
                     Envoi à l’IA désactivé dans le cabinet d’essai.
                   </span>
                 ) : (
-                  status &&
-                  (!connectionConfigured || !model) && (
+                  status && (
                     <button
                       type="button"
                       className="text-button"
+                      disabled={!!busy}
                       onClick={() => {
                         setSettingsTab("ai");
                         navigate("settings");
                       }}
                     >
-                      Configurer l’IA pour envoyer
+                      {connectionConfigured && model
+                        ? "Changer de modèle"
+                        : "Configurer l’IA pour envoyer"}
                     </button>
                   )
                 )}
@@ -3604,18 +3828,29 @@ export default function App({
                   setDirty(true);
                 }}
                 onSaved={(d, automatic) => void officeDraftSaved(d, automatic)}
-                onAsk={(q, t, onSuccess) => {
-                  setEditorAnswer("");
-                  void send(q, t, false, undefined, onSuccess);
-                }}
+                startWritingSession={
+                  page === "editor" ? startWritingSession : undefined
+                }
+                writingSession={editorSession}
+                onAsk={(q, t, onSuccess) =>
+                  void send(q, t, false, undefined, onSuccess)
+                }
                 busy={busy}
-                answer={editorAnswer}
+                answer={editorAnswer?.content ?? ""}
+                notices={editorAnswer?.notices}
+                aliases={editorAliases}
                 onRestoreNames={
-                  editorAliases.length
-                    ? () =>
-                        setEditorAnswer(
-                          nameSubstitution(editorAliases, true)(editorAnswer),
-                        )
+                  editorAnswer && editorAliases.length && editorSession
+                    ? () => {
+                        if (editorSession.aborted) return;
+                        setEditorAnswer({
+                          ...editorAnswer,
+                          content: nameSubstitution(
+                            editorAliases,
+                            true,
+                          )(editorAnswer.content),
+                        });
+                      }
                     : undefined
                 }
               />
@@ -4266,9 +4501,6 @@ export default function App({
           onRestored={(restored) => {
             setDraft(restored);
             setDirty(false);
-            setEditorAnswer("");
-            setEditorAliases([]);
-            setEditorEdits([]);
             setEditorRevision((n) => n + 1);
             setNotice(
               "Version restaurée. L’état précédent reste disponible dans l’historique.",

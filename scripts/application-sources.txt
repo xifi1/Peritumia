@@ -20,10 +20,14 @@ deploy/images/clamav/Dockerfile
 deploy/images/clamav/check-signatures.sh
 deploy/images/euro-office/Dockerfile
 docs/beta11.md
+docs/connexions-ia.md
 docs/docker-hub.md
 docs/installation.md
 docs/rc1.md
+docs/rc2.md
+docs/recette-prompt-cabinet.md
 docs/recette-rc1.md
+docs/recette-rc2.md
 docs/serveur-cabinet.md
 index.html
 package-lock.json
@@ -74,12 +78,16 @@ server/access.ts
 server/account-password.ts
 server/agents.ts
 server/ai-connection.ts
+server/ai-meter.ts
+server/ai-usage.ts
+server/assistant-checks.ts
 server/auth.ts
 server/beta-litigation.ts
 server/beta-review.ts
 server/beta-workshop.ts
 server/bodacc.ts
 server/cabinet-memory.ts
+server/cabinet-prompt.md
 server/cabinet.ts
 server/calendar.ts
 server/case-analysis.ts
@@ -96,6 +104,7 @@ server/company-api.ts
 server/company-search.ts
 server/connections.ts
 server/contract-assembly.ts
+server/contract-commitments.ts
 server/contract-obligations.ts
 server/credentials.ts
 server/database.d.mts
@@ -103,6 +112,7 @@ server/database.mjs
 server/deadlines.ts
 server/document-archive.ts
 server/document-child.ts
+server/document-length.ts
 server/document-process.ts
 server/document-processing.ts
 server/document-protocol.ts
@@ -118,6 +128,7 @@ server/documents.ts
 server/eml.ts
 server/exhibit-api.ts
 server/exhibit-stamp.ts
+server/fact-review.ts
 server/hearing-bundle.ts
 server/hearing-pdf.ts
 server/hearing-report.ts
@@ -178,15 +189,18 @@ server/provider-endpoints.ts
 server/providers.ts
 server/public-error.ts
 server/questionnaires.ts
+server/quote-review.ts
 server/receipt.ts
 server/research-citations.ts
 server/research-watch.ts
 server/research.ts
 server/resolution-pdf.ts
 server/response-limits.ts
+server/response-review.ts
 server/review-export.ts
 server/review-extraction.ts
 server/runtime.ts
+server/search-failures.ts
 server/security-center.ts
 server/security-http.ts
 server/security-log.ts
@@ -214,6 +228,8 @@ shared/act-consistency.ts
 shared/act-quality.ts
 shared/advisory-document-templates.ts
 shared/agents.ts
+shared/ai-usage.ts
+shared/assistant-checks.ts
 shared/bodacc.ts
 shared/cabinet-memory.ts
 shared/cabinet.ts
@@ -280,6 +296,7 @@ shared/procedures.ts
 shared/providers.ts
 shared/questionnaires.ts
 shared/research.ts
+shared/response-review.ts
 shared/review-patterns.ts
 shared/security-center.ts
 shared/security.ts
@@ -291,6 +308,7 @@ shared/time-tracking.ts
 shared/version-approvals.ts
 shared/workflows.ts
 shared/workspace-search.ts
+src/AIUsage.tsx
 src/AccountLayout.tsx
 src/AccountRecovery.tsx
 src/AccountSecurity.tsx
@@ -298,6 +316,7 @@ src/AccountSettings.tsx
 src/ActConsistency.tsx
 src/AnalyticsConsent.tsx
 src/App.tsx
+src/AssistantSources.tsx
 src/Auth.tsx
 src/BarreauMessages.tsx
 src/Bodacc.tsx
@@ -340,6 +359,7 @@ src/Editor.tsx
 src/ExhibitCheck.tsx
 src/ExhibitStamp.tsx
 src/Features.tsx
+src/FileCheckSelect.tsx
 src/FolderImport.tsx
 src/HearingBundle.tsx
 src/HearingReport.tsx
@@ -418,9 +438,11 @@ src/WorkflowLibrary.tsx
 src/WorkspaceSearch.tsx
 src/account-security.css
 src/accounts.css
+src/ai-usage.css
 src/analytics-consent.css
 src/api.ts
 src/assets/chatgpt-logo-white.svg
+src/assistant-checks.css
 src/base.css
 src/beta4.css
 src/bodacc.css
@@ -486,6 +508,7 @@ src/matter-delivery.css
 src/matter-directory.css
 src/matter-document-journeys.css
 src/matter-workspace.css
+src/matterRequest.ts
 src/normalizeSearch.ts
 src/onboarding.css
 src/pending-actions.css

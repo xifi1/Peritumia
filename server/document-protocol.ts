@@ -93,6 +93,7 @@ const page = z.object({
   number: z.int().positive(),
   text: z.string().max(2_000_000),
   ocr: z.boolean().optional(),
+  mixedPdf: z.boolean().optional(),
 });
 function decodeReply(
   job: DocumentJob,

@@ -42,6 +42,7 @@ test("OpenAI: Responses sans stockage et cycle appel/resultat", async () => {
       [tool],
     );
     assert.equal(sent.store, false);
+    assert.equal(sent.model, "test-model");
     assert.equal(sent.tools[0].strict, false);
     assert.equal(turn.calls[0].arguments.search, "contrat");
     const history: any[] = [];
@@ -53,6 +54,56 @@ test("OpenAI: Responses sans stockage et cycle appel/resultat", async () => {
   } finally {
     globalThis.fetch = original;
   }
+});
+test("Sol par clé API utilise un effort moyen et conserve le raisonnement chiffré pendant l’appel d’outil", async (t) => {
+  const sent: any[] = [];
+  const reasoning = { type: "reasoning", encrypted_content: "opaque-fictif" };
+  const call = {
+    type: "function_call",
+    call_id: "call_1",
+    name: tool.name,
+    arguments: '{"search":"contrat"}',
+  };
+  t.mock.method(
+    globalThis,
+    "fetch",
+    async (_url: string, opts: RequestInit) => {
+      sent.push(JSON.parse(opts.body as string));
+      return Response.json({
+        output: sent.length === 1 ? [reasoning, call] : [],
+        status: "completed",
+      });
+    },
+  );
+  const question = { role: "user", content: "Question fictive" };
+  const history: any[] = [question];
+  const send = (model: string) =>
+    generateTurn("openai", "test-only", model, "Consignes", history, [tool]);
+  const first = await send("gpt-6.2-sol");
+  appendResults("openai", history, first, [
+    { id: call.call_id, name: tool.name, text: "Résultat fictif" },
+  ]);
+  await send("gpt-6.2-sol");
+  for (const body of sent) {
+    assert.equal(body.model, "gpt-6.2-sol");
+    assert.equal(body.store, false);
+    assert.equal(body.max_output_tokens, 7000);
+    assert.deepEqual(body.reasoning, { effort: "medium" });
+    assert.deepEqual(body.prompt_cache_options, {
+      mode: "explicit",
+      ttl: "30m",
+    });
+    assert.deepEqual(body.include, ["reasoning.encrypted_content"]);
+    assert.equal(body.instructions, "Consignes");
+  }
+  assert.deepEqual(sent[0].input, [question]);
+  assert.deepEqual(sent[1].input.slice(0, 3), [question, reasoning, call]);
+  assert.equal(sent[1].input[3].call_id, call.call_id);
+  await send("gpt-5.4");
+  assert.equal(sent[2].model, "gpt-5.4");
+  assert.equal(sent[2].reasoning, undefined);
+  assert.equal(sent[2].prompt_cache_options, undefined);
+  assert.equal(sent[2].include, undefined);
 });
 test("Anthropic: format tool_result et message system séparé", async () => {
   const original = globalThis.fetch;

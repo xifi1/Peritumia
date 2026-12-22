@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 
-export async function mockCustomAI() {
+export async function mockCustomAI(content = "Réponse IA simulée.") {
   const requests: { path: string; authorization?: string; body: any }[] = [];
   const server = createServer(async (req, res) => {
     let raw = "";
@@ -22,7 +22,7 @@ export async function mockCustomAI() {
         JSON.stringify({
           choices: [
             {
-              message: { role: "assistant", content: "Réponse IA simulée." },
+              message: { role: "assistant", content },
               finish_reason: "stop",
             },
           ],

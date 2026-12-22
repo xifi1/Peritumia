@@ -1,9 +1,12 @@
 import { useLayoutEffect, useRef, useId, type ReactNode } from "react";
 import { X, ArrowUpRight, SpinnerGap, FileText } from "@phosphor-icons/react";
 import ReactMarkdown from "react-markdown";
-import { markdownImageText } from "./markdown";
+import {
+  citationPlugin,
+  markdownImageText,
+  type CitationTarget,
+} from "./markdown";
 import remarkGfm from "remark-gfm";
-import { splitPieceCitations } from "../shared/citations";
 import type { PieceReference } from "./types";
 import type { Source } from "./types";
 // A destination can arrive after the section heading or an asynchronous list.
@@ -107,57 +110,26 @@ export function Markdown({
   availablePieceIds?: string[];
   onCitation?: (id: string, page: number) => void;
 }) {
-  const targets: { id?: string; page: number; reason?: string }[] = [];
-  function citationPlugin() {
-    return (tree: any) => {
-      function visit(node: any) {
-        if (
-          !node.children ||
-          ["link", "linkReference", "code", "inlineCode", "html"].includes(
-            node.type,
-          )
-        )
-          return;
-        node.children = node.children.flatMap((child: any) => {
-          if (child.type !== "text") {
-            visit(child);
-            return [child];
-          }
-          return splitPieceCitations(child.value, pieceReferences).map(
-            (part) => {
-              if (!part.citation) return { type: "text", value: part.text };
-              const { reference, page, reason } = part.citation;
-              const index =
-                targets.push({
-                  id: reference?.id,
-                  page,
-                  reason:
-                    reason ||
-                    (!availablePieceIds.includes(reference?.id || "")
-                      ? "Cette pièce a été supprimée ou n’est plus disponible dans cette session."
-                      : undefined),
-                }) - 1;
-              return {
-                type: "link",
-                url: `#peritumia-citation-${index}`,
-                children: [{ type: "text", value: part.text }],
-              };
-            },
-          );
-        });
-      }
-      visit(tree);
-    };
-  }
+  const targets: CitationTarget[] = [];
+  const citations = citationPlugin(
+    pieceReferences,
+    availablePieceIds,
+    (text, target) => ({
+      type: "link",
+      url: "#",
+      data: { hProperties: { dataPieceIndex: targets.push(target) - 1 } },
+      children: [{ type: "text", value: text }],
+    }),
+  );
   return (
     <div className="markdown">
       <ReactMarkdown
-        remarkPlugins={onCitation ? [remarkGfm, citationPlugin] : [remarkGfm]}
+        remarkPlugins={onCitation ? [remarkGfm, citations] : [remarkGfm]}
         components={{
           img: markdownImageText,
           a: ({ node, ...props }) => {
-            const match = props.href?.match(/^#peritumia-citation-(\d+)$/);
-            const target = match && targets[Number(match[1])];
+            const index = node?.properties.dataPieceIndex;
+            const target = typeof index === "number" && targets[index];
             if (target)
               return (
                 <button
@@ -166,7 +138,9 @@ export function Markdown({
                   aria-disabled={!!target.reason}
                   title={
                     target.reason ||
-                    `Ouvrir la pièce à la page / bloc ${target.page}`
+                    (target.endPage && target.endPage !== target.page
+                      ? `Ouvrir la pièce au début de la plage ${target.page} à ${target.endPage}`
+                      : `Ouvrir la pièce à la page / bloc ${target.page}`)
                   }
                   onClick={() => {
                     if (!target.reason && target.id)

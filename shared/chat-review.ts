@@ -1,17 +1,24 @@
+import { documentWordLimit } from "./response-review";
+
 export const judilibreExcerptLimit = 40_000;
 export const judilibreSelectionLimit = 3;
 
 export type ChatBlock = {
+  fileName?: string;
+  mixedPdf?: boolean;
   id: string;
   label: string;
   role: "context" | "system" | "user" | "assistant";
   text: string;
   fixed?: boolean;
+  drafting?: boolean;
+  wordLimit?: number;
   fingerprint?: string;
 };
 export type PassageEdit = { fingerprint: string; text: string };
 export type Alias = { original: string; alias: string };
 export type ChatPreview = {
+  fileCheck?: string;
   localOnly?: boolean;
   ollamaCloud?: boolean;
   requiredMask?: string;
@@ -29,7 +36,7 @@ export type ChatReview = {
   sensitiveConfirmed?: boolean;
 };
 export const noResearchInstruction =
-  "Les recherches complémentaires sont désactivées. Travaille uniquement avec les éléments fournis. Signale les références restant à vérifier.";
+  "Les recherches complémentaires sont désactivées. Travaille uniquement avec les éléments fournis. Dans une analyse juridique, signale les références restant à vérifier.";
 
 export function aliasError(aliases: Alias[]) {
   const sources = new Set<string>();
@@ -86,19 +93,57 @@ export function nameSubstitution(aliases: Alias[], restore = false) {
       );
 }
 
+// Older saved edits can still contain the generated inventory. Filenames
+// belong only to the excerpts that survive the review, never to the form.
+export function workflowSheetText(text: string) {
+  return text
+    .split("\n")
+    .filter((line) => !line.startsWith("Documents dans l’ordre de travail : ["))
+    .join("\n");
+}
+
 export function reviewedBlocks(
   blocks: ChatBlock[],
   review: Pick<ChatReview, "edits" | "aliases">,
 ): ChatBlock[] {
   const mask = nameSubstitution(review.aliases);
-  return blocks.map((block) => ({
-    ...block,
-    label:
-      block.id.startsWith("judilibre-") && Object.hasOwn(review.edits, block.id)
-        ? block.label.replace(/(texte intégral|extrait)$/, "passage modifié")
-        : block.label,
-    text: block.fixed ? block.text : mask(review.edits[block.id] ?? block.text),
-  }));
+  const reviewed = blocks.map((block) => {
+    if (block.fixed) return block;
+    const source = review.edits[block.id] ?? block.text;
+    const text = mask(block.id === "workflow" ? workflowSheetText(source) : source);
+    // The label also travels in documents_et_contexte. Never reintroduce a name
+    // removed by an edit to the excerpt, even when no alias was used.
+    let label = block.label;
+    const edited = Object.hasOwn(review.edits, block.id);
+    if (block.id.startsWith("judilibre-") && edited)
+      label = label.replace(/(texte intégral|extrait)$/, "passage modifié");
+    if (block.fileName && edited)
+      label = label.replace(block.fileName, "extrait modifié");
+    return {
+      ...block,
+      text,
+      label: mask(label),
+      ...(block.fileName && { fileName: mask(block.fileName) }),
+    };
+  });
+  // Compute this after review so an edited or withdrawn request cannot
+  // silently constrain the draft. The preview and the provider see the same text.
+  const system = reviewed.findIndex((b) => b.fixed && b.drafting);
+  if (system !== -1) {
+    const wordLimit = documentWordLimit(
+      reviewed.filter((b) => b.role === "user").map((b) => b.text),
+    );
+    if (wordLimit !== undefined) {
+      const target = Math.max(1, Math.floor(wordLimit * 0.7));
+      reviewed[system] = {
+        ...reviewed[system],
+        wordLimit,
+        text: reviewed[system].text +
+          `\nLe projet entier doit tenir en ${wordLimit} mots maximum, titres, nombres et renvois compris. Vise ${target} mots. Raccourcis les formulations, conserve les renvois utiles et les réserves. Ne répète ni le plan ni les calculs. Vérifie la longueur avant de répondre.`,
+      };
+    }
+  }
+  return reviewed;
 }
 
 // Fold only for detection. A variant may refer to a different person, so the
@@ -126,8 +171,10 @@ export function requiredMaskIssue(
   const escaped = JSON.stringify(client).slice(1, -1);
   const target = fold(client);
   for (const block of blocks) {
-    if (block.fixed) continue;
-    const text = norm(block.text);
+    if (block.fixed || !block.text.trim()) continue;
+    const text = norm(
+      block.role === "context" ? block.label + "\n" + block.text : block.text,
+    );
     if (
       text.includes(client) ||
       text.includes(escaped) ||
@@ -159,7 +206,11 @@ export function providerContent(blocks: ChatBlock[], research: boolean) {
   const instructions = populated
     .filter((b) => b.role === "system")
     .map((b) => b.text);
-  if (populated.some((b) => /⟦[^⟦⟧\n]+⟧/u.test(b.text)))
+  if (
+    populated.some((b) =>
+      /⟦[^⟦⟧\n]+⟧/u.test(b.text + (b.role === "context" ? b.label : "")),
+    )
+  )
     instructions.push(
       "Reprends chaque pseudonyme à l’identique, avec ses délimiteurs ⟦ et ⟧. Ne cherche pas à identifier les personnes.",
     );

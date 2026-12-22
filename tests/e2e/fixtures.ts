@@ -1,5 +1,27 @@
-import { test as base, expect, type APIRequestContext } from "@playwright/test";
+import {
+  test as base,
+  expect,
+  type APIRequestContext,
+  type Page,
+} from "@playwright/test";
 import { randomUUID } from "node:crypto";
+import type { Provider } from "../../shared/providers";
+
+export async function seedModel(page: Page, provider: Provider, model: string) {
+  const identity = await page.request.get("/api/auth/me", {
+    headers: { "x-peritumia-client": "local" },
+  });
+  expect(identity.ok(), await identity.text()).toBe(true);
+  const { user, workspace } = await identity.json();
+  await page.addInitScript(
+    ({ scope, provider, model }) => {
+      localStorage.setItem(`pt.provider.${scope}`, provider);
+      localStorage.setItem(`pt.model.${provider}.${scope}`, model);
+    },
+    { scope: `${user.id}.${workspace.id}`, provider, model },
+  );
+}
+
 export async function register(
   request: APIRequestContext,
   options: Record<string, unknown> = {},

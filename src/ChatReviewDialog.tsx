@@ -9,6 +9,7 @@ import {
   allowsResearch,
   providerContent,
   reviewedBlocks,
+  workflowSheetText,
   requiredMaskIssue,
   type Alias,
   type PassageEdit,
@@ -70,11 +71,11 @@ export default function ChatReviewDialog({
       initialPassages.map((p) => [p.fingerprint, p.text]),
     );
     return Object.fromEntries(
-      preview.blocks.flatMap((b) =>
-        b.fingerprint && previous.has(b.fingerprint)
-          ? [[b.id, previous.get(b.fingerprint)!]]
-          : [],
-      ),
+      preview.blocks.flatMap((b) => {
+        const text = b.fingerprint ? previous.get(b.fingerprint) : undefined;
+        if (text === undefined) return [];
+        return [[b.id, b.id === "workflow" ? workflowSheetText(text) : text]];
+      }),
     );
   });
   const [research, setResearch] = useState(false);
@@ -147,6 +148,17 @@ export default function ChatReviewDialog({
     allowsResearch(preview.hasTools, review),
   );
   const last = effective.at(-1)!;
+  const editedEvidence =
+    !!preview.fileCheck &&
+    Object.keys(edits).some((key) => key.startsWith("piece-"));
+  const fileNames = [
+    ...new Set(
+      preview.blocks.flatMap((b, i) =>
+        b.fileName && effective[i].text.trim() ? [b.fileName] : [],
+      ),
+    ),
+  ];
+  const mask = nameSubstitution(aliases);
   // Put the current question first while preserving turn order in the full payload.
   const sorted = [
     last,
@@ -162,11 +174,8 @@ export default function ChatReviewDialog({
       return next;
     });
   }
-  function addAlias() {
-    const next = [
-      ...aliases,
-      { original: original.trim(), alias: alias.trim() },
-    ];
+  function addAlias(source = original.trim(), replacement = alias.trim()) {
+    const next = [...aliases, { original: source, alias: replacement }];
     const problem = aliasError(next);
     if (problem || next.length > 100) {
       setError(problem || "La limite est de 100 pseudonymes.");
@@ -174,7 +183,14 @@ export default function ChatReviewDialog({
     }
     const substitute = nameSubstitution([next[next.length - 1]]);
     if (
-      !effective.some((b) => substitute(b.text) !== b.text.normalize("NFC"))
+      !preview.blocks.some(
+        (b) =>
+          !b.fixed &&
+          (substitute(edits[b.id] ?? b.text) !==
+            (edits[b.id] ?? b.text).normalize("NFC") ||
+            (b.role === "context" &&
+              substitute(b.label) !== b.label.normalize("NFC"))),
+      )
     ) {
       setError(
         "Aucune occurrence de ce texte dans le contenu à envoyer. Vérifiez son orthographe.",
@@ -194,6 +210,34 @@ export default function ChatReviewDialog({
           Destinataire <strong>{destination}</strong>. Vérifiez la demande et
           les extraits retenus pour cet envoi.
         </p>
+        {preview.fileCheck && (
+          <p>
+            <strong>{preview.fileCheck}</strong> · L’IA relève les données et
+            les citations. Peritumia les compare aux extraits avant de présenter
+            le résultat.
+          </p>
+        )}
+        {editedEvidence && (
+          <p role="alert">
+            Ce contrôle exige des pièces intactes. Rétablissez les extraits
+            modifiés ou revenez à la sélection. Vous pouvez conserver vos
+            pseudonymes.
+          </p>
+        )}
+        {effective.some((b) => b.mixedPdf && b.text.trim()) && (
+          <div role="alert">
+            <strong>Texte incomplet dans les extraits sélectionnés</strong>
+            <ul>
+              {effective
+                .filter((b) => b.mixedPdf && b.text.trim())
+                .map((b) => (
+                  <li key={b.id}>{b.label}</li>
+                ))}
+            </ul>
+            Seul le texte affiché sera envoyé. Pour lire les images, revenez au
+            dossier et relancez l’OCR dans « Vérifier un PDF ».
+          </div>
+        )}
         {preview.ollamaCloud && (
           <p role="alert">
             Ce modèle Ollama porte la mention cloud. Les données peuvent être
@@ -266,7 +310,7 @@ export default function ChatReviewDialog({
               type="button"
               className="secondary"
               disabled={!original.trim() || !alias.trim()}
-              onClick={addAlias}
+              onClick={() => addAlias()}
             >
               Appliquer partout
             </button>
@@ -315,6 +359,50 @@ export default function ChatReviewDialog({
           )}
           {error && <p role="alert">{error}</p>}
         </fieldset>
+        {!!fileNames.length && (
+          <fieldset>
+            <legend>Noms de fichiers dans les extraits</legend>
+            <p className="field-help">
+              Vérifiez aussi les initiales et noms abrégés. Le remplacement
+              s’applique à toutes les occurrences du nom, sans renommer la
+              pièce.
+            </p>
+            {fileNames.map((file, i) => {
+              const label = mask(file);
+              const shown = effective.some(
+                (b) =>
+                  b.text.trim() &&
+                  (b.text.includes(label) ||
+                    (b.role === "context" && b.label.includes(label))),
+              );
+              const hidden = aliases.some((a) => a.original === file);
+              return (
+                <div className="review-alias" key={file}>
+                  <span>{shown ? label : "Nom retiré de l’extrait"}</span>
+                  {shown && !hidden && (
+                    <button
+                      type="button"
+                      className="text-button"
+                      disabled={
+                        !!(original.trim() || alias.trim()) || file.length > 250
+                      }
+                      onClick={() => {
+                        let number = i + 1;
+                        while (
+                          aliases.some((a) => a.alias === "Document " + number)
+                        )
+                          number++;
+                        addAlias(file, "Document " + number);
+                      }}
+                    >
+                      Masquer ce nom
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+          </fieldset>
+        )}
         {sorted.map((block) => (
           <details key={block.id} open={block.id === last.id || undefined}>
             <summary>
@@ -419,6 +507,7 @@ export default function ChatReviewDialog({
             type="button"
             className="primary"
             disabled={
+              editedEvidence ||
               !!maskIssue ||
               !!warning ||
               !last.text.trim() ||

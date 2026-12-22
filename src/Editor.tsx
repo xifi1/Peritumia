@@ -2,7 +2,8 @@ import { downloadBlob } from "./download";
 import DocumentThreads from "./DocumentThreads";
 import ExhibitCheck, { useExhibitCheck, wordAnalysis } from "./ExhibitCheck";
 import ActConsistency from "./ActConsistency";
-import PassageReview from "./PassageReview";
+import PassageReview, { WritingNotices } from "./PassageReview";
+import type { Alias } from "../shared/chat-review";
 import WordNegotiation from "./WordNegotiation";
 import { CabinetMemory } from "./CabinetMemory";
 import {
@@ -18,7 +19,7 @@ import LegiBrowser from "./LegiBrowser";
 import CompanyUse from "./CompanyUse";
 import WordCaseSearch from "./WordCaseSearch";
 import { legiCitation } from "../shared/legi";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import {
   FloppyDisk,
@@ -84,9 +85,13 @@ export default function Editor({
   matters,
   onChange,
   onSaved,
+  startWritingSession,
+  writingSession,
   onAsk,
   busy,
   answer,
+  notices,
+  aliases,
   onRestoreNames,
   onHistory,
   historyAvailable,
@@ -101,9 +106,13 @@ export default function Editor({
   matters: Matter[];
   onChange: (d: Draft) => void;
   onSaved: (d: Draft, automatic?: boolean) => void;
+  startWritingSession?: () => () => void;
+  writingSession?: AbortSignal;
   onAsk: (question: string, text: string, onSuccess?: () => void) => void;
   busy: string;
   answer: string;
+  notices?: string;
+  aliases: Alias[];
   onRestoreNames?: () => void;
   onHistory: () => void;
   historyAvailable: boolean;
@@ -227,6 +236,10 @@ export default function Editor({
     options: SharingOptions;
   }>();
   const [retry, setRetry] = useState(0);
+  useLayoutEffect(
+    () => startWritingSession?.(),
+    [startWritingSession, draft.id, draft.matterId, retry],
+  );
   const holder = useRef<HTMLDivElement>(null);
   const editor = useRef<DocEditor | null>(null);
   const office = useRef<Office | null>(null);
@@ -282,7 +295,13 @@ export default function Editor({
       if (p) {
         clearTimeout(p.timer);
         pending.current.delete(e.data.id);
-        p.resolve(e.data.value);
+        if (e.data.value?.reviewRequired)
+          p.reject(
+            new Error(
+              "Word ne permet pas de distinguer toutes les modifications suivies dans ce texte. Acceptez-les ou refusez-les dans Word, ou choisissez un passage sans révision.",
+            ),
+          );
+        else p.resolve(e.data.value);
       }
     }
     window.addEventListener("message", message);
@@ -574,9 +593,18 @@ export default function Editor({
     draft,
   ]);
   async function replacePassage(edit: Replacement) {
-    if ((await call("replacePassage", undefined, undefined, edit)) !== true)
+    if (edit.tracked)
       throw new Error(
-        "Le passage a changé ou Word ne peut pas le sélectionner avec certitude. Relisez le document et sélectionnez-le à nouveau.",
+        "Acceptez ou refusez les modifications de ce passage dans Word, puis vérifiez à nouveau le texte.",
+      );
+    const result = await call("replacePassage", undefined, undefined, edit);
+    if (result === "changed")
+      throw new Error(
+        "Le passage a changé. Vérifiez les passages dans Word et sélectionnez à nouveau le texte à réviser.",
+      );
+    if (result !== true)
+      throw new Error(
+        "Word ne peut pas identifier précisément le passage. Sélectionnez à nouveau le texte dans Word ou choisissez le paragraphe entier.",
       );
     onChange(live.current.draft);
   }
@@ -617,17 +645,18 @@ export default function Editor({
     }
   }
   async function ask() {
-    if (trial || readOnly) return;
+    if (trial || readOnly || !writingSession || writingSession.aborted) return;
     setError("");
     try {
       const context = await call("read");
+      if (writingSession.aborted) return;
+      const passage = context.selection
+        ? selectedPassage(await call("revisionSnapshot"), context.selection)
+        : undefined;
+      if (writingSession.aborted) return;
       setBatch(false);
       setQuestionId((id) => id + 1);
-      setTarget(
-        context.selection
-          ? selectedPassage(await call("revisionSnapshot"), context.selection)
-          : undefined,
-      );
+      setTarget(passage);
       setSelection(context.selection);
       live.current.onAsk(
         instruction,
@@ -636,7 +665,7 @@ export default function Editor({
           setInstruction((current) => (current === instruction ? "" : current)),
       );
     } catch (e) {
-      setError((e as Error).message);
+      if (!writingSession.aborted) setError((e as Error).message);
     }
   }
   async function chooseMatter(matterId: string) {
@@ -1094,13 +1123,19 @@ export default function Editor({
             selection={target}
             read={() => call("revisionSnapshot")}
             ask={(q, t) => {
+              if (!writingSession || writingSession.aborted) return;
               setBatch(true);
               setTarget(undefined);
               setSelection("");
               live.current.onAsk(q, t);
             }}
-            replace={replacePassage}
-            restore={batch ? onRestoreNames : undefined}
+            replace={async (edit) => {
+              if (!writingSession || writingSession.aborted)
+                throw new Error("Rouvrez le document et vérifiez le passage.");
+              await replacePassage(edit);
+            }}
+            notices={notices}
+            aliases={batch ? aliases : undefined}
             canSave={ready && !!draft.title.trim()}
             save={() => requestDownload("save")}
           />
@@ -1175,6 +1210,7 @@ export default function Editor({
         {answer && !batch && (
           <div className="writing-answer">
             <Markdown text={answer} />
+            <WritingNotices notices={notices} />
             {selection && !target && (
               <p className="field-help">
                 La sélection est ambiguë ou couvre plusieurs lignes. Choisissez
@@ -1195,13 +1231,15 @@ export default function Editor({
               className="secondary"
               disabled={readOnly || !bridgeReady || !!working}
               onClick={async () => {
+                if (!writingSession || writingSession.aborted) return;
                 try {
                   setError("");
                   setWorking("Insertion de la proposition…");
-                  await call("append", markdownHtml(answer));
-                  onChange(live.current.draft);
+                  if ((await call("append", markdownHtml(answer))) !== true)
+                    throw new Error("Euro-Office n’a pas confirmé l’insertion.");
+                  if (!writingSession.aborted) onChange(live.current.draft);
                 } catch (e) {
-                  setError((e as Error).message);
+                  if (!writingSession.aborted) setError((e as Error).message);
                 } finally {
                   setWorking("");
                 }

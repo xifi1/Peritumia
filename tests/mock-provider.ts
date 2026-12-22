@@ -156,6 +156,8 @@ globalThis.fetch = async (input, init) => {
         ],
       });
     }
+    let reply =
+      "Réponse simulée pour vérifier la conservation. Aucune analyse juridique.";
     if (body.model === "workflow-test") {
       const context = body.input[0];
       assert.equal(context.role, "user");
@@ -181,8 +183,104 @@ globalThis.fetch = async (input, init) => {
             : "Faits de test conservés",
         ),
       );
+      if (body.input.length > 2)
+        reply = `<<<DOCUMENT>>>\n${reply}\n<<<FIN_DOCUMENT>>>`;
     }
-    if (body.model === "personal-openlegi-test") {
+    if (body.model === "service-draft-test") {
+      assert.match(body.instructions, /confidentialité et les interventions/);
+      assert.match(body.instructions, /349 mots maximum/);
+      reply = [
+        "<<<DOCUMENT>>>",
+        "Les parties conviennent d’une obligation de confidentialité.",
+        "Toute prestation supplémentaire fera l’objet d’un accord écrit [Offre.pdf, p. 1].",
+        "<<<FIN_DOCUMENT>>>",
+      ].join("\n");
+    }
+    if (body.model === "word-limit-test") {
+      assert.match(body.instructions, /349 mots maximum/);
+      reply = "<<<DOCUMENT>>>\n" + "mot ".repeat(350) + "\n<<<FIN_DOCUMENT>>>";
+    }
+    if (body.model?.startsWith("letter-")) {
+      const context = body.input[0];
+      assert.equal(context.role, "user");
+      const sections = JSON.parse(context.content).documents_et_contexte;
+      const section = (name: string) =>
+        sections.find((item: { rubrique: string }) =>
+          item.rubrique.startsWith(name),
+        ).contenu;
+      assert.equal(
+        section("Mission"),
+        "Mission : Projet de lettre de mission au client",
+      );
+      const workflow = section("Fiche du modèle");
+      assert.match(workflow, /PARCOURS MÉTIER : Lettre de mission/);
+      assert.match(workflow, /Société Azur fictive/);
+      assert.doesNotMatch(
+        body.instructions,
+        /PARCOURS MÉTIER|Société Azur fictive|Bail des locaux|Me Exemple/,
+      );
+      if (body.model === "letter-plan") {
+        assert.match(workflow, /ÉTAPE PRÉPARATION/);
+        assert.doesNotMatch(body.instructions, /<<<(?:FIN_)?DOCUMENT>>>/);
+        reply = "Plan proposé — Mission, honoraires et calendrier.";
+      } else {
+        assert.match(workflow, /ÉTAPE PRODUCTION/);
+        assert.match(
+          body.instructions,
+          /^<<<DOCUMENT>>>$[\s\S]*^<<<FIN_DOCUMENT>>>$/m,
+        );
+        const document = "# Lettre de mission\n\nNous examinerons votre bail.";
+        const reference =
+          body.model === "letter-reference" ? " [contexte, bloc 1]" : "";
+        reply =
+          body.model === "letter-unmarked"
+            ? document
+            : [
+                "Vérifier la date.",
+                "<<<DOCUMENT>>>",
+                document + reference,
+                "<<<FIN_DOCUMENT>>>",
+                "Confirmer les honoraires.",
+              ].join("\n");
+      }
+    }
+    if (body.model === "diagnostic-openlegi-test") {
+      const results = body.input.filter(
+        (item: any) => item.type === "function_call_output",
+      );
+      if (!results.length)
+        return Response.json({
+          status: "completed",
+          output: [
+            { search: "coordonnees@example.test" },
+            { search: "information-privee", page_size: 999 },
+            { search: "information-privee", page_size: -1 },
+            { search: "preuve" },
+          ].map((args, index) => ({
+            type: "function_call",
+            call_id: "diagnostic-" + index,
+            name: "rechercher_code",
+            arguments: JSON.stringify(args),
+          })),
+        });
+      assert.equal(results.length, 4);
+      for (const result of results.slice(0, 3))
+        assert.equal(
+          result.output,
+          "Échec de la recherche. Source indisponible : ne pas inventer de référence.",
+        );
+      reply = results[3].output;
+    }
+    if (
+      body.model === "personal-openlegi-test" ||
+      body.model === "fallback-openlegi-test"
+    ) {
+      const local = body.model === "fallback-openlegi-test";
+      if (local)
+        assert.deepEqual(
+          body.tools.map((tool: any) => tool.name),
+          ["rechercher_legi_local", "lire_article_legi_local"],
+        );
       const serialized = JSON.stringify(body);
       for (const secret of [
         "owner-credential-test",
@@ -203,8 +301,10 @@ globalThis.fetch = async (input, init) => {
             {
               type: "function_call",
               call_id: "personal-search",
-              name: "rechercher_code",
-              arguments: JSON.stringify({ search: "preuve" }),
+              name: local ? "lire_article_legi_local" : "rechercher_code",
+              arguments: JSON.stringify(
+                local ? { id: "LEGIARTI000000000002" } : { search: "preuve" },
+              ),
             },
           ],
         });
@@ -238,7 +338,7 @@ globalThis.fetch = async (input, init) => {
           content: [
             {
               type: "output_text",
-              text: "Réponse simulée pour vérifier la conservation. Aucune analyse juridique.",
+              text: reply,
             },
           ],
         },

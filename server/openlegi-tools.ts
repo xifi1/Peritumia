@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { OpenlegiError } from "./search-failures";
 import type { Tool } from "@modelcontextprotocol/sdk/types.js";
 
 const term = z.string().trim().min(1).max(1000);
@@ -105,9 +106,8 @@ export function approvedOpenlegiTools(
 
 export function checkedOpenlegiArguments(name: string, args: unknown) {
   const schema = schemaFor(name);
-  if (!schema) throw new Error("Outil non autorisé.");
+  if (!schema) throw new OpenlegiError("removed", 400);
   const result = schema.safeParse(args);
-  if (!result.success)
-    throw new Error("Arguments de recherche Openlegi invalides.");
+  if (!result.success) throw new OpenlegiError("invalid", 400);
   return result.data;
 }

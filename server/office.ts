@@ -270,8 +270,20 @@ export async function htmlToWord(
           h3: HeadingLevel.HEADING_3,
         } as Record<string, (typeof HeadingLevel)[keyof typeof HeadingLevel]>
       )[el.name];
+      // Markdown leaves whitespace between blocks. Link only the introduction
+      // to the first list item so longer lists can still break across pages.
+      const next = DomUtils.nextElementSibling(el);
+      const introducesList =
+        (el.name === "p" || heading) &&
+        (next?.name === "ul" || next?.name === "ol") &&
+        DomUtils.getElementsByTagName("li", next.children, false, 1).length > 0;
       paragraphs.push(
-        new Paragraph({ children: runs(el), heading, spacing: { after: 160 } }),
+        new Paragraph({
+          children: runs(el),
+          heading,
+          keepNext: introducesList || undefined,
+          spacing: { after: 160 },
+        }),
       );
     }
   }

@@ -1,4 +1,4 @@
-import { test, expect, register } from "./fixtures";
+import { test, expect, seedModel, register } from "./fixtures";
 import type { APIRequestContext, Page } from "@playwright/test";
 import mammoth from "mammoth";
 import { createCanvas } from "@napi-rs/canvas";
@@ -57,9 +57,7 @@ async function checkLetterhead(
   pen.font = "42px serif";
   pen.fillText("CA", 26, 55);
   const png = logo.toBuffer("image/png");
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const json = await response.json();
@@ -74,6 +72,8 @@ async function checkLetterhead(
           type: "done",
           message: {
             role: "assistant",
+            documentStage: "draft",
+            notices: "Commentaires de relecture du cabinet",
             content: "**Mission acceptée.**\n\nLa réunion est prévue mardi.",
           },
         }) + "\n",
@@ -239,6 +239,7 @@ async function checkLetterhead(
   await library.click();
   await published.click();
   await modal.getByLabel("Destinataire").fill("Bureau des Pins");
+  await modal.getByLabel("Produire un premier projet").check();
   await modal.getByRole("button", { name: "Préparer avec l’IA" }).click();
   await page
     .getByRole("button", { name: "Envoyer la demande", exact: true })
@@ -255,6 +256,7 @@ async function checkLetterhead(
     /Bureau des Pins[\s\S]*Mission acceptée[\s\S]*Pour le cabinet/,
   );
   expect(responseText).not.toContain("Objet de la mission");
+  expect(responseText).not.toContain("Commentaires de relecture du cabinet");
   const saved = await state();
   const model = saved.teamTemplates.find(
     (t: { title: string }) => t.title === "Lettre du cabinet",

@@ -620,6 +620,9 @@ label select {
 .composer-caption > button:hover {
   text-decoration: underline;
 }
+.composer-caption > span {
+  overflow-wrap: anywhere;
+}
 .section-heading {
   display: flex;
   align-items: center;
@@ -1389,6 +1392,18 @@ label select {
 }
 .markdown a {
   color: #826439;
+}
+.document-notices {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #f1ecdf;
+  border-left: 3px solid #aa8d55;
+  color: #534124;
+  font-size: 13px;
+}
+.document-notices > strong {
+  display: block;
+  margin-bottom: 6px;
 }
 .message-actions {
   display: flex;

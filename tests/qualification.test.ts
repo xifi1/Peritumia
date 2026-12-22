@@ -17,7 +17,7 @@ import mammoth from "mammoth";
 import { prepareWorkflow, selectWorkflowContext } from "../server/workflows";
 import { workflowOutline, type WorkflowRun } from "../shared/workflows";
 import { splitPieceCitations } from "../shared/citations";
-import { markdownHtml } from "../src/markdown";
+import { workflowForWord } from "../src/markdown";
 import type { Piece, Draft } from "../src/types";
 
 type Scenario = {
@@ -216,7 +216,7 @@ test(
           assert.match(pieces[0].pages[0].text, /export CSV/);
           assert.doesNotMatch(pieces[1].pages[0].text, /export CSV/);
         }
-        const html = markdownHtml(workflowOutline(workflow));
+        const { html } = workflowForWord(workflowOutline(workflow));
         assert.match(
           html,
           /aucune recherche juridique ni génération IA effectuée/,

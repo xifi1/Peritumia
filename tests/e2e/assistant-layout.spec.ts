@@ -1,4 +1,4 @@
-import { test, expect, type Page } from "./fixtures";
+import { test, expect, seedModel, type Page } from "./fixtures";
 import { reviewViewports } from "../helpers/viewports";
 
 async function fitsViewport(page: Page) {
@@ -112,9 +112,7 @@ test("Fiche longue, pièces et erreur : aucune commande repoussée sous l’écr
     ],
     updatedAt: new Date().toISOString(),
   };
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/state", (route) =>
     route.fulfill({
       json: { matters: [], drafts: [], pieces, conversations: [c] },

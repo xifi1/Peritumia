@@ -158,3 +158,27 @@ test("Comparaison longue : extraits des deux versions et signalement partiel", (
   assert.match(context.text, /REFERENCE/);
   assert.match(context.text, /NOUVEAU/);
 });
+
+test("Fiche partielle : les extraits retenus gardent leur ordre sans révéler la pièce hors budget", () => {
+  const prepared = prepareWorkflow(
+    {
+      templateId: "note-juridique",
+      answers: { question: "Prix", facts: "Chronologie" },
+      documentIds: [a.id, other.id, b.id],
+      planApproved: false,
+    },
+    [
+      { ...other, pages: [{ number: 1, text: "Hors périmètre ".repeat(100) }] },
+      { ...b, pages: [{ number: 1, text: "Prix promotionnel." }] },
+      a,
+    ],
+    [],
+    false,
+  );
+  const context = selectWorkflowContext(prepared, "Prix promotionnel", 300);
+  assert.ok(context.partial);
+  assert.deepEqual(context.excerpts.map((e) => e.id), [a.id, b.id]);
+  assert.ok(context.text.indexOf(a.name) < context.text.indexOf(b.name));
+  assert.ok(!context.text.includes(other.name));
+  assert.ok(!prepared.instructions.includes(other.name));
+});

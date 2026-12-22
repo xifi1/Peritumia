@@ -4,9 +4,8 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import mammoth from "mammoth";
-import { markdownHtml } from "../src/markdown";
+import { workflowForWord } from "../src/markdown";
 import {
-  findWorkflow,
   missingFields,
   workflowOutline,
   workflowSectionError,
@@ -36,7 +35,7 @@ test("Les modèles de documents produisent un Word rempli sans consignes interne
       documentIds: [],
       planApproved: false,
     });
-    const buffer = await htmlToWord(markdownHtml(outline));
+    const buffer = await htmlToWord(workflowForWord(outline).html);
     return (await mammoth.extractRawText({ buffer })).value;
   }
   const documents = workflowTemplates.filter(
@@ -53,7 +52,7 @@ test("Les modèles de documents produisent un Word rempli sans consignes interne
       const body = model.sections.map((s) => s.body).join("\n");
       const entries = model.fields.map((field, i) => [
         field.id,
-        `RÉPONSE(${i}) $& · <Atelier> &copy; · **littéral**`,
+        `RÉPONSE(${i}) $& · <Atelier> &copy; · [Bon.pdf, p. 2] · **littéral** · l'atelier "du Sud"`,
       ]);
       const full = Object.fromEntries(entries);
       assert.deepEqual(missingFields(model, full), []);
@@ -107,16 +106,16 @@ test("Les modèles de documents produisent un Word rempli sans consignes interne
       assert.doesNotMatch(partialWord, /Fiche de préparation|\{\{/u);
     });
   }
-  await t.test(
-    "L’ancienne trame d’assignation conserve sa fiche et ses consignes",
-    async () => {
-      const existing = findWorkflow("assignation")!;
-      const sample = "Cabinet Martin pour le client fictif";
-      const text = await wordText(existing.id, { parties: sample });
+  for (const model of workflowTemplates.filter(
+    (m) => m.kind === "draft" && m.wordLayout !== "document",
+  )) {
+    await t.test(model.id + " conserve sa fiche et ses consignes", async () => {
+      const sample = `L'atelier "du Sud" · [Bon.pdf, p. 2] et **annexe**`;
+      const text = await wordText(model.id, { [model.fields[0].id]: sample });
       assert.match(text, /Fiche de préparation/);
       assert.ok(text.includes(sample));
-      assert.ok(text.includes(existing.sections[0].instruction));
+      assert.ok(text.includes(model.sections[0].instruction));
       assert.ok(text.includes("[À COMPLÉTER]"));
-    },
-  );
+    });
+  }
 });

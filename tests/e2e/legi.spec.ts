@@ -228,7 +228,9 @@ test("LEGI : outils IA locaux sans Openlegi, sources retenues et contexte sélec
       "rechercher_legi_local",
       "lire_article_legi_local",
     ]);
-    expect(done.message.content).toContain("export du 13 juillet 2025");
+    const warning = "export du 13 juillet 2025";
+    expect(done.message.notices).toContain(warning);
+    expect(done.message.content).not.toContain(warning);
     const messages = bodies[0].messages as { role: string; content: string }[];
     const article = "Deuxième paragraphe conservé.";
     expect(messages.find((m) => m.role === "system")?.content).not.toContain(
@@ -241,10 +243,12 @@ test("LEGI : outils IA locaux sans Openlegi, sources retenues et contexte sélec
       "lire_article_legi_local",
     );
     const state = await (await request.get("/api/state", { headers })).json();
-    expect(
-      state.conversations.find((c: any) => c.id === done.conversationId)
-        .legiIds,
-    ).toEqual(["LEGIARTI000000000002"]);
+    const saved = state.conversations.find(
+      (c: any) => c.id === done.conversationId,
+    );
+    expect(saved.legiIds).toEqual(["LEGIARTI000000000002"]);
+    expect(saved.messages.at(-1).notices).toContain(warning);
+    expect(saved.messages.at(-1).content).toBe(done.message.content);
   } finally {
     await new Promise<void>((r) => mock.close(() => r()));
   }

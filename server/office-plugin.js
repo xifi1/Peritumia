@@ -16,17 +16,99 @@
     const { id, command, html } = event.data;
     if (typeof id !== "string") return;
     const reply = (value) => send({ type: "result", id, value });
-    if (command === "revisionSnapshot") {
+    if (command === "revisionSnapshot" || command === "read") {
+      window.Asc.scope.readContext = command === "read";
       window.Asc.plugin.callCommand(
         function () {
           const doc = Api.GetDocument();
-          return doc.GetAllParagraphs().map(function (p, index) {
-            return {
-              index: index,
-              key: p.GetInternalId(),
-              text: p.GetText({ Numbering: false }).replace(/[\r\n]+$/, ""),
-            };
-          });
+          const blocked = { reviewRequired: true };
+          // GetText includes both removed and inserted runs. Inspect the live
+          // report, even when tracking has since been switched off.
+          try {
+            const report = doc.GetReviewReport();
+            const changed = new Map();
+            for (const author of Object.keys(report)) {
+              const changes = report[author];
+              if (typeof changes === "function") continue;
+              for (const change of changes) {
+                if (change.Type === "TextPr" || change.Type === "ParaPr")
+                  continue;
+                if (change.Type !== "TextAdd" && change.Type !== "TextRem")
+                  return blocked;
+                const key = change.ReviewedElement.GetInternalId();
+                if (!key) return blocked;
+                if (!changed.has(key)) changed.set(key, new Set());
+                changed
+                  .get(key)
+                  .add(change.Type === "TextAdd" ? "add" : "remove");
+              }
+            }
+            if (Asc.scope.readContext) {
+              const range = doc.GetRangeBySelect();
+              const selection = range
+                ? range.GetText({ ParaSeparator: "\n" })
+                : "";
+              if (typeof selection !== "string") return blocked;
+              if (changed.size) {
+                // A flat range cannot locate deletions reliably. Only a
+                // selection entirely outside the changes can be read as is.
+                const selected = selection && range.GetAllParagraphs();
+                if (
+                  !selected ||
+                  !selected.length ||
+                  selected.some(function (p) {
+                    return changed.has(p.GetInternalId());
+                  })
+                )
+                  return blocked;
+              }
+              return {
+                selection,
+                text: selection ? "" : doc.GetRange().GetText(),
+              };
+            }
+            const rows = [];
+            for (const p of doc.GetAllParagraphs()) {
+              const key = p.GetInternalId();
+              const text = p
+                .GetText({ Numbering: false })
+                .replace(/[\r\n]+$/, "");
+              const row = { index: rows.length, key, text };
+              const expected = changed.get(key);
+              if (expected) {
+                // Only project plain text when all runs account for the exact
+                // Word text. Never remove a substring by value (duplicates).
+                const runs = JSON.parse(p.ToJSON()).content;
+                let raw = "",
+                  current = "";
+                const seen = new Set();
+                for (const run of runs) {
+                  if (
+                    (run.type !== "run" && run.type !== "endRun") ||
+                    !["common", "add", "remove"].includes(run.reviewType) ||
+                    !run.content.every(function (s) {
+                      return typeof s === "string";
+                    })
+                  )
+                    return blocked;
+                  const part = run.content.join("");
+                  raw += part;
+                  if (run.reviewType !== "remove") current += part;
+                  if (run.reviewType !== "common") seen.add(run.reviewType);
+                }
+                if (raw !== text || expected.size !== seen.size) return blocked;
+                for (const type of expected)
+                  if (!seen.has(type)) return blocked;
+                changed.delete(key);
+                row.text = current;
+                row.tracked = true;
+              }
+              rows.push(row);
+            }
+            return changed.size ? blocked : rows;
+          } catch {
+            return blocked;
+          }
         },
         false,
         false,
@@ -43,6 +125,7 @@
         !Number.isInteger(edit.offset) ||
         !edit.key ||
         edit.offset < 0 ||
+        !edit.text.startsWith(edit.before, edit.offset) ||
         typeof edit.after !== "string" ||
         !edit.after.trim() ||
         edit.after.length > 8000 ||
@@ -63,20 +146,47 @@
             p.GetText({ Numbering: false }).replace(/[\r\n]+$/, "") !==
               edit.text
           )
-            return false;
-          const range = p.GetRange(
-            edit.offset,
-            edit.offset + edit.before.length,
-          );
-          if (!range || range.GetText() !== edit.before) return false;
+            return "changed";
+          let range = p.GetRange(edit.offset, edit.offset + edit.before.length);
+          if (!range || range.GetText() !== edit.before) {
+            // Pasting can leave empty runs. Word counts run boundaries in
+            // GetRange offsets even though GetText omits them. Never search
+            // another paragraph or guess which duplicate was intended.
+            if (
+              edit.text.indexOf(edit.before) !== edit.offset ||
+              edit.text.lastIndexOf(edit.before) !== edit.offset
+            )
+              return false;
+            const matches = p.Search(edit.before, true);
+            if (!matches || matches.length !== 1) return false;
+            range = matches[0];
+            if (range.GetText() !== edit.before) return false;
+          }
           const track = edit.track && !doc.IsTrackRevisions();
           try {
             if (track) doc.SetTrackRevisions(true);
             if (track && !doc.IsTrackRevisions()) return false;
+            // The new runs must be created with tracking already active.
+            // Otherwise Word only records the removal, not the new text.
+            // Use an inline paste to avoid EnterText's smart punctuation.
+            const literal = Api.CreateParagraph();
+            literal.AddText(edit.after);
+            if (
+              literal.GetText({ Numbering: false }).replace(/[\r\n]+$/, "") !==
+              edit.after
+            )
+              return false;
             range.Select();
             const selection = doc.GetRangeBySelect();
             if (!selection || selection.GetText() !== edit.before) return false;
-            return doc.EnterText(edit.after);
+            const selected = selection.GetAllParagraphs();
+            if (
+              !selected ||
+              selected.length !== 1 ||
+              selected[0].GetInternalId() !== edit.key
+            )
+              return false;
+            return doc.InsertContent([literal], true, { KeepTextOnly: true });
           } finally {
             if (track) doc.SetTrackRevisions(false);
           }
@@ -248,30 +358,6 @@
         false,
         true,
         reply,
-      );
-    } else if (command === "read") {
-      window.Asc.plugin.executeMethod(
-        "GetSelectedText",
-        [
-          {
-            Numbering: true,
-            Math: true,
-            ParaSeparator: "\n",
-            TableCellSeparator: "\t",
-          },
-        ],
-        function (selection) {
-          window.Asc.plugin.callCommand(
-            function () {
-              return Api.GetDocument().GetRange().GetText();
-            },
-            false,
-            false,
-            function (text) {
-              reply({ selection: selection || "", text: text || "" });
-            },
-          );
-        },
       );
     } else if (
       command === "append" &&
