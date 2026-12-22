@@ -23,6 +23,7 @@ import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const releaseTag = "v0.1.0-rc.2";
+const composeKit = `${repositoryUrl}/releases/download/${releaseTag}/peritumia-${releaseTag.slice(1)}-compose.tar.gz`;
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -565,6 +566,13 @@ export default function Landing() {
               <div className="lp-release-links">
                 <a
                   className="lp-text-link"
+                  href="https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2"
+                >
+                  Image Docker Hub · RC2
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a
+                  className="lp-text-link"
                   href={`${repositoryUrl}/releases/tag/${releaseTag}`}
                 >
                   Sources et empreinte SHA-256
@@ -582,13 +590,6 @@ export default function Landing() {
                   href={`${repositoryUrl}/blob/main/docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
                 >
                   Guide de migration
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a
-                  className="lp-text-link"
-                  href="https://hub.docker.com/r/xifi1/peritumia"
-                >
-                  Images sur Docker Hub
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a className="lp-text-link" href={repositoryUrl}>
@@ -624,13 +625,26 @@ export default function Landing() {
           {installation && (
             <div className="lp-install-options">
               <p>
-                Pour une installation neuve, préparez Git et Docker avec Compose
-                (2.24.4 ou plus récent recommandé). Effectuez le{" "}
+                Pour une installation neuve, préparez Docker avec Compose
+                (2.24.4 ou plus récent recommandé). Téléchargez le{" "}
+                <a className="lp-text-link" href={composeKit}>
+                  kit Compose RC2
+                </a>
+                , vérifiez son{" "}
+                <a className="lp-text-link" href={`${composeKit}.sha256`}>
+                  empreinte SHA-256
+                </a>{" "}
+                puis décompressez-le. Vous pouvez aussi effectuer le{" "}
                 <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
                   clonage léger
                 </a>{" "}
-                des sources de la RC2 sur GitHub. À la racine du dépôt, exécutez
-                une seule fois les commandes du profil choisi.
+                de la branche <code>main</code>. À la racine du kit ou du dépôt,
+                exécutez une seule fois les commandes du profil choisi.
+              </p>
+              <p>
+                Dans l’archive source du tag <code>{releaseTag}</code>, omettez{" "}
+                <code>--docker-hub</code> pour construire la RC2. Cette option y
+                sélectionne encore la RC1.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
@@ -641,7 +655,7 @@ export default function Landing() {
                     utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>./scripts/peritumia.sh install</code>
+                    <code>./scripts/peritumia.sh install --docker-hub</code>
                   </pre>
                   <p className="lp-install-address">
                     Conservez le kit de secours hors ligne, séparément des
@@ -664,7 +678,7 @@ export default function Landing() {
                     pour ce premier essai avec l’antivirus.
                   </p>
                   <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init</code>
+                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
                   </pre>
                   <p>
                     Renseignez vos domaines et les paramètres SMTP dans le

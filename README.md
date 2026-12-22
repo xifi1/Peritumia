@@ -72,22 +72,31 @@
 > [!IMPORTANT]
 > Réservez la [RC2](docs/rc2.md) aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
-Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
+L’image [**xifi1/peritumia:0.1.0-rc.2**](https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2) est disponible pour Linux AMD64 et ARM64. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-Pour une **installation neuve**, récupérez les sources de la RC2 sans télécharger les 9,51 Go du corpus LEGI facultatif. Le lanceur prépare les volumes et les secrets, puis construit Peritumia et Euro-Office.
+**Sans Git**, téléchargez le [kit Compose RC2](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz) et [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz.sha256) dans un dossier vide. Pour une installation locale neuve, exécutez chaque commande uniquement si la précédente a réussi.
 
 ```sh
-git clone --branch v0.1.0-rc.2 --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
-cd Peritumia
-git sparse-checkout set --no-cone '/*' '!/legi/global/'
-./scripts/peritumia.sh install
+shasum -a 256 -c peritumia-0.1.0-rc.2-compose.tar.gz.sha256
+tar xzf peritumia-0.1.0-rc.2-compose.tar.gz
+cd peritumia-0.1.0-rc.2-compose
+./scripts/peritumia.sh install --docker-hub
 ```
 
-**Sans Git**, téléchargez l’[archive source de la RC2](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2), contrôlez son empreinte comme indiqué ci-dessous puis exécutez `./scripts/peritumia.sh install` à la racine du dossier extrait.
+**Avec Git**, vous pouvez aussi récupérer le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Vérifiez que [l’empreinte de la RC2](docs/docker-hub.md) figure bien dans `compose.docker-hub.yaml` avant la dernière commande.
 
-**Docker Hub.** Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionne encore l’image de la **RC1**. Consultez le [guide des images et des empreintes](docs/docker-hub.md) pour identifier la version du lanceur à utiliser avec chaque image.
+```sh
+git clone --branch main --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
+cd Peritumia
+git sparse-checkout set --no-cone '/*' '!/legi/global/'
+./scripts/peritumia.sh install --docker-hub
+```
 
-**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Le démarrage est automatique par défaut. Pour exiger une phrase secrète, utilisez dès le départ `./scripts/peritumia.sh install --manual` à la place de la commande ci-dessus.
+Le lanceur télécharge l’image par son empreinte, prépare les volumes et les secrets, puis construit Euro-Office. Le [kit est aussi disponible depuis Docker Hub](docs/docker-hub.md#installation-sans-git) sous le tag `0.1.0-rc.2-sources`. La RC2 ne reçoit pas de tag `latest`.
+
+**Conservez le kit de secours hors ligne**, séparément des sauvegardes. Pour exiger une phrase secrète, remplacez dès le premier lancement la commande du kit Compose ou de `main` par `./scripts/peritumia.sh install --docker-hub --manual`.
+
+**Depuis l’archive source** du [tag GitHub `v0.1.0-rc.2`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2), exécutez `./scripts/peritumia.sh install` pour construire la RC2. Dans cette archive, `--docker-hub` sélectionne encore l’image de la **RC1**.
 
 Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votre compte. Le [parcours de prise en main](docs/premiers-pas.md) permet de créer un premier document sans clé IA ni connexion Openlegi.
 

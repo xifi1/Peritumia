@@ -12,6 +12,10 @@ La RC2 porte sur la rédaction en cabinet, le contrôle des pièces et la repris
 
 ## Essayer la révision candidate
 
+**Kit Compose RC2.** Sur un poste vierge, vérifiez [l’empreinte de la RC2](docker-hub.md) et lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit.
+
+**Construction depuis l’archive source GitHub.**
+
 Sur un poste vierge, vérifiez les [prérequis Docker](installation.md#prérequis). À la racine des sources, contrôlez que `package.json` indique `0.1.0-rc.2` et que `PERITUMIA_APP_IMAGE` est absente de l’environnement. Lancez les commandes suivantes séparément.
 
 ```sh
@@ -19,7 +23,7 @@ Sur un poste vierge, vérifiez les [prérequis Docker](installation.md#prérequi
 ./scripts/peritumia.sh install
 ```
 
-Dans les sources du tag `v0.1.0-rc.2`, **omettez `--docker-hub`**. L’empreinte incluse correspond à la [RC1](docker-hub.md). La construction de l’image RC2 à partir de l’archive vérifiée précède sa diffusion et la mise à jour de l’empreinte dans le kit Compose.
+Dans les sources du tag `v0.1.0-rc.2`, **omettez `--docker-hub`**. L’empreinte incluse correspond à la [RC1](docker-hub.md#retrouver-la-rc1). La construction de l’image RC2 à partir de l’archive vérifiée précède sa diffusion et la mise à jour de l’empreinte dans le kit Compose.
 
 Conservez le kit de secours séparément. Ouvrez [l’application locale](http://127.0.0.1:8090/app), choisissez **Essayer avec des dossiers fictifs** et suivez la [fiche de recette](recette-rc2.md). La [démo publique](https://peritumia.fr/demo) fonctionne sans compte. L’adresse `/app` appartient à votre installation.
 

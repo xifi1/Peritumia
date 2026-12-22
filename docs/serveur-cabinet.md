@@ -22,13 +22,15 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
 
-Pour un **nouveau serveur RC2**, placez-vous à la racine des [sources RC2](rc2.md). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante pour préparer la construction depuis les sources.
+Avec le [kit Compose RC2](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
+
+Pour **construire la RC2** sur un serveur neuf, placez-vous à la racine des [sources RC2](rc2.md). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante pour préparer la construction depuis les sources.
 
 ```sh
 ./scripts/peritumia-server.sh init
 ```
 
-Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionne la **RC1**. Pour réinstaller celle-ci, utilisez le [kit Compose RC1](docker-hub.md#installation-sans-git) et son empreinte.
+Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionne la **RC1**. Pour réinstaller celle-ci, utilisez le [kit Compose RC1](docker-hub.md#retrouver-la-rc1) et son empreinte.
 
 La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 

@@ -4,7 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
-- **RC2 · `0.1.0-rc.2`.** [Construisez la RC2 depuis les sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
+- **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
 - **RC1 · `0.1.0-rc.1`.** Sur un poste vierge, [installez l’image depuis Docker Hub ou construisez la version candidate depuis les sources](rc1.md#essayer-la-révision-candidate). Pour une installation existante, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie.
 - **Bêta 11.** Suivez la [procédure locale](#installation-locale-de-la-bêta-11) ou récupérez le [kit Compose de la bêta 11](docker-hub.md#retrouver-la-bêta-11).
 - **Bêta 5.** L’[archive de la bêta 5](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-beta.5) utilise le [guide de cette version](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Les dossiers et sauvegardes y restent en clair.
@@ -26,13 +26,17 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 
 ## Installation locale de la RC2
 
+Sur un poste vierge, [vérifiez l’empreinte de la RC2](docker-hub.md), puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC2. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
+
+**Autre méthode avec les sources du tag GitHub**
+
 Sur un poste vierge, placez-vous à la racine des [sources RC2](rc2.md#essayer-la-révision-candidate). Vérifiez que `PERITUMIA_APP_IMAGE` est absente. Lancez `./scripts/peritumia.sh doctor`, puis `./scripts/peritumia.sh install`. Ajoutez `--manual` à cette dernière commande pour choisir une phrase secrète. Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionnerait encore la RC1.
 
 Conservez le kit de secours séparément. Ouvrez [votre installation](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC2](recette-rc2.md).
 
 ## Installation locale de la RC1
 
-Depuis le [kit Compose de la RC1](docker-hub.md#installation-sans-git), exécutez `./scripts/peritumia.sh install --docker-hub` sur un poste vierge. Ajoutez `--manual` dès le premier lancement pour choisir une phrase secrète. Conservez le kit de secours hors ligne et ouvrez [votre installation](http://127.0.0.1:8090/app). Suivez la [fiche de recette](recette-rc1.md).
+Depuis le [kit Compose de la RC1](docker-hub.md#retrouver-la-rc1), exécutez `./scripts/peritumia.sh install --docker-hub` sur un poste vierge. Ajoutez `--manual` dès le premier lancement pour choisir une phrase secrète. Conservez le kit de secours hors ligne et ouvrez [votre installation](http://127.0.0.1:8090/app). Suivez la [fiche de recette](recette-rc1.md).
 
 Dans les [sources du tag GitHub `v0.1.0-rc.1`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1), utilisez `./scripts/peritumia.sh install` pour construire la RC1. L’option `--docker-hub` y sélectionne la bêta 11.
 
@@ -63,6 +67,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
 - **Sources de la RC2 ou de la RC1** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la version candidate.
+- **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
 - **Image de la RC1** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose de la RC1.
 
 Le lanceur génère un secret partagé avec Euro-Office dans `.env.docker`. Ce fichier privé a les permissions `0600`. Avec `--docker-hub`, le lanceur y enregistre aussi la référence de l’image avec son empreinte SHA-256 et applique [la configuration Docker Hub](../compose.docker-hub.yaml) à l’application, au traitement des documents et à la maintenance. Pour changer de version sur une installation existante, suivez la [mise à jour](#mettre-à-jour).

@@ -51,12 +51,26 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     release.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
   await expect(
-    release.getByRole("link", { name: "Images sur Docker Hub" }),
-  ).toHaveAttribute("href", "https://hub.docker.com/r/xifi1/peritumia");
+    release.getByRole("link", { name: "Image Docker Hub · RC2" }),
+  ).toHaveAttribute(
+    "href",
+    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2",
+  );
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
+  const kit =
+    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz";
+  await expect(
+    page.getByRole("link", { name: "kit Compose RC2", exact: true }),
+  ).toHaveAttribute("href", kit);
+  await expect(
+    page.getByRole("link", { name: "empreinte SHA-256", exact: true }),
+  ).toHaveAttribute("href", kit + ".sha256");
+  await expect(page.locator(".lp-install-options")).toContainText(
+    "Dans l’archive source du tag v0.1.0-rc.2, omettez --docker-hub pour construire la RC2. Cette option y sélectionne encore la RC1.",
+  );
   await expect(
     page.getByRole("link", { name: "Guide d’installation locale" }),
   ).toHaveAttribute(
@@ -64,7 +78,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     "https://github.com/xifi1/Peritumia/blob/main/docs/installation.md",
   );
   await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install",
+    "./scripts/peritumia.sh install --docker-hub",
   );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(
