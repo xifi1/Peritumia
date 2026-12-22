@@ -16,6 +16,14 @@ Après réouverture, retrouvez le classement sous le libellé et filtrez par cat
 
 Le traitement est limité à 20 Mo par fichier et 150 pages par PDF. Les fichiers cachés, temporaires, vides, sans texte exploitable ou de format incompatible sont signalés ou écartés. Les répertoires vides ne sont pas repris. Pour vérifier manuellement un scan avant de l’ajouter, décochez-le et utilisez **Vérifier un PDF**. La détection des doublons exige des octets identiques et une empreinte disponible. Une nouvelle numérisation ou une ancienne pièce sans empreinte nécessite un contrôle manuel.
 
+## Vérifier un PDF mixte
+
+Une page peut contenir un en-tête lisible et un scan dont le texte manque. L’alerte **Image non lue** indique une couverture incertaine. Le repérage utilise la surface cumulée des images, avec un seuil de 5 % de la page. Une image décorative peut déclencher l’alerte. Un petit scan peut passer inaperçu.
+
+1. Dans **Vérifier un PDF**, reprenez le fichier original et comparez la page à son texte extrait. Pour un import antérieur à la RC2, cette étape permet de refaire le contrôle sur le fichier.
+2. Cliquez sur **Relancer l’OCR sur cette page**. Comparez les dates, les noms et les montants à l’image. Une reconnaissance peut ajouter des erreurs ou répéter une partie de l’en-tête.
+3. Vérifiez le numéro de la pièce d’origine avant d’importer une version OCR. Les anciens renvois conservent leur cible. Pour une nouvelle analyse, sélectionnez uniquement la version pertinente afin d’éviter de compter deux fois une même opération.
+
 ## Choisir les pièces à communiquer
 
 Une pièce importée par arborescence est **interne au cabinet**, y compris une reprise plus ancienne sans décision de communication. Son classement et son numéro servent au suivi interne. Ils ne l’autorisent pas à sortir. Une mention « officielle » dans un nom de fichier ne permet pas à elle seule de qualifier une correspondance entre avocats.

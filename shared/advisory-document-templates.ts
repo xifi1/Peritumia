@@ -78,7 +78,7 @@ export const advisoryDocumentTemplates: WorkflowTemplate[] = [
         title: "Objet de notre intervention",
         instruction:
           "Vérifier l’identité du destinataire et la formulation de la mission demandée.",
-        body: "À l’attention de {{Destinataire}}\nLe {{Date de la lettre}}\nObjet de la mission — {{Objet de la mission}}\nNous vous précisons ci-dessous le cadre de notre intervention.",
+        body: "Destinataire — {{Destinataire}}\nLe {{Date de la lettre}}\nObjet de la mission — {{Objet de la mission}}\nNous vous précisons ci-dessous le cadre de notre intervention.",
       },
       {
         title: "Périmètre et travaux prévus",
@@ -177,7 +177,7 @@ export const advisoryDocumentTemplates: WorkflowTemplate[] = [
         title: "Notre rendez-vous",
         instruction:
           "Vérifier la date, les participants et le destinataire de cette synthèse.",
-        body: "À l’attention de {{Destinataire du compte rendu}}\nRendez-vous du {{Date du rendez-vous}}\nParticipants — {{Participants à l’entretien}}\nObjet — {{Objet de l’entretien}}",
+        body: "Destinataire — {{Destinataire du compte rendu}}\nRendez-vous du {{Date du rendez-vous}}\nParticipants — {{Participants à l’entretien}}\nObjet — {{Objet de l’entretien}}",
       },
       {
         title: "Questions abordées",
@@ -403,7 +403,7 @@ export const advisoryDocumentTemplates: WorkflowTemplate[] = [
         title: "Fin de notre intervention",
         instruction:
           "Vérifier la date d’effet et le périmètre précis. Distinguer la fin de la mission de l’état de la procédure et des éventuels recours.",
-        body: "À l’attention de {{Destinataire de la lettre}}\nLe {{Date du courrier}}\nObjet — Fin de mission · {{Référence de la mission}}\n\nNous vous confirmons que notre intervention prend fin le {{Date de fin de l’intervention}} pour le périmètre suivant.\n{{Périmètre de la mission terminée}}",
+        body: "Destinataire — {{Destinataire de la lettre}}\nLe {{Date du courrier}}\nObjet — Fin de mission · {{Référence de la mission}}\n\nNous vous confirmons que notre intervention prend fin le {{Date de fin de l’intervention}} pour le périmètre suivant.\n{{Périmètre de la mission terminée}}",
       },
       {
         title: "Travaux et pièces du dossier",

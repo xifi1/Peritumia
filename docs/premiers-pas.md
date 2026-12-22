@@ -4,7 +4,7 @@ L’assistant s’ouvre si vous n’avez pas encore différé ou terminé le par
 
 ## Découvrir le cabinet fictif
 
-Sur votre [installation locale](installation.md), choisissez **Essayer avec des dossiers fictifs** dès la première étape ou dans **Paramètres → Compte & équipe**. Vous ouvrez un espace distinct avec deux dossiers de l’Atelier des Brumes. Comparez les dates de livraison, relisez le jugement puis répartissez un versement fictif. Vous pouvez suivre les [douze parcours d’essai de la RC1](recette-rc1.md) sans connecter l’IA.
+Sur votre [installation locale](installation.md), choisissez **Essayer avec des dossiers fictifs** dès la première étape ou dans **Paramètres → Compte & équipe**. Vous ouvrez un espace distinct avec deux dossiers de l’Atelier des Brumes. Comparez les dates de livraison, relisez le jugement puis répartissez un versement fictif. Vous pouvez suivre les [douze parcours d’essai](recette-rc1.md) sans connecter l’IA. Les [contrôles complémentaires de la RC2](recette-rc2.md) couvrent aussi la rédaction assistée et le choix du modèle.
 
 Le repère **Essai** est visible aussi par les membres invités. Leurs droits déterminent les dossiers qu’ils voient. La création est réservée aux rédacteurs et administrateurs d’une installation locale. Invitez uniquement des testeurs par lien. Les connexions à la messagerie et à l’IA sont bloquées. L’édition et certaines recherches peuvent encore utiliser le réseau.
 

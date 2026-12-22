@@ -67,19 +67,23 @@ export function uploadPiece(
   matterId: string,
   temporary: boolean,
   ocrPages: number[] = [],
+  ocrSourceId?: string,
 ) {
   return uploadForm<Piece>("/api/import", file, {
     matterId,
-    temporary: String(temporary),
+    ...(temporary && { temporary: "true" }),
     ocrPages: ocrPages.join(","),
+    ...(ocrSourceId && { ocrSourceId }),
   });
 }
 export type PdfPagePreview = {
+  contentHash: string;
   number: number;
   total: number;
   image: string;
   text: string;
   ocr: boolean;
+  mixedPdf?: boolean;
 };
 export function previewPdfPage(
   file: File,

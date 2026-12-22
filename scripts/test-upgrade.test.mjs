@@ -23,9 +23,9 @@ function sandbox(t) {
 test("La migration isole les verrous npm et refuse de partager un pilote incompatible", (t) => {
   const dir = sandbox(t);
   const source = join(dir, "source");
-  const beta = join(dir, "beta");
+  const previous = join(dir, "previous");
   const target = join(dir, "target");
-  const baseline = "0.1.0-beta.11";
+  const baseline = "0.1.0-rc.1";
   const driver = "node_modules/better-sqlite3";
   const binding = join(
     driver,
@@ -37,7 +37,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   const prepare = () =>
     prepareUpgradeDependencies({
       source,
-      beta,
+      previous,
       target,
       baseline,
       check: assert.ok,
@@ -64,7 +64,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
     };
   }
   const native = pack("better-sqlite3", "1.0.0");
-  for (const cwd of [source, beta]) {
+  for (const cwd of [source, previous]) {
     mkdirSync(join(cwd, "scripts"), { recursive: true });
     write(cwd, "scripts/build-sqlcipher.mjs", "identique");
   }
@@ -95,11 +95,13 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   }
   const old = pack("semver", "7.8.5");
   const current = pack("semver", "7.8.6");
-  project(beta, baseline, old);
-  project(target, "0.1.0-rc.1", current);
+  project(previous, baseline, old);
+  project(target, baseline, current);
+  assert.throws(prepare, /distincte de la version de départ/);
+  project(target, "0.1.0-rc.2", current);
   prepare();
   for (const [cwd, expected] of [
-    [beta, old],
+    [previous, old],
     [target, current],
   ]) {
     assert.equal(
@@ -112,7 +114,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
       readFileSync(join(source, binding)),
     );
   }
-  project(beta, baseline, {
+  project(previous, baseline, {
     ...old,
     integrity: "sha512-" + Buffer.alloc(64).toString("base64"),
   });

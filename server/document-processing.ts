@@ -3,6 +3,7 @@ import type { PDFPageProxy } from "pdfjs-dist/types/src/display/api";
 import mammoth from "mammoth";
 import { createWorker } from "tesseract.js";
 import { createCanvas } from "@napi-rs/canvas";
+import { access } from "node:fs/promises";
 import { resolve } from "node:path";
 import { checkWordInflation, documentError } from "./document-zip";
 import { validateDepositedWord } from "./word-template-file";
@@ -70,28 +71,101 @@ async function nativeText(page: PDFPageProxy, remaining = maxText) {
   return parts.join("");
 }
 
-// A short native clause may be the entire page, or just a footer on a scan.
-// Only replace it automatically if there is also graphical content to read.
-async function needsOcr(page: PDFPageProxy, text: string, force: boolean) {
-  const length = text.trim().length;
-  if (force || !length) return true;
-  if (length >= 30) return false;
+// PDF images occupy the transformed unit square. Count their displayed area
+// (including tiled scans), not their resolution: a small logo may be high DPI.
+const areaScale = ([a, b, c, d]: number[]) => Math.abs(a * d - b * c);
+async function pageGraphics(page: PDFPageProxy) {
   const { OPS } = await import("pdfjs-dist/legacy/build/pdf.mjs");
-  const graphics = new Set([
-    OPS.paintImageXObject,
-    OPS.paintImageXObjectRepeat,
-    OPS.paintInlineImageXObject,
-    OPS.paintInlineImageXObjectGroup,
-    OPS.paintImageMaskXObject,
-    OPS.paintImageMaskXObjectGroup,
-    OPS.paintImageMaskXObjectRepeat,
-    OPS.paintSolidColorImageMask,
-    OPS.constructPath,
-    OPS.rawFillPath,
-    OPS.shadingFill,
-  ]);
-  const { fnArray } = await page.getOperatorList();
-  return fnArray.some((op) => graphics.has(op));
+  const [x0, y0, x1, y1] = page.view;
+  const threshold = Math.abs((x1 - x0) * (y1 - y0)) * 0.05;
+  const { fnArray, argsArray } = await page.getOperatorList();
+  const stack: number[] = [];
+  let scale = 1;
+  let area = 0;
+  let paths = false;
+  for (let i = 0; i < fnArray.length; i++) {
+    const op = fnArray[i];
+    const args = argsArray[i];
+    switch (op) {
+      case OPS.save:
+      case OPS.paintFormXObjectBegin:
+        stack.push(scale);
+        if (op === OPS.paintFormXObjectBegin && args[0])
+          scale *= areaScale(args[0]);
+        break;
+      case OPS.restore:
+      case OPS.paintFormXObjectEnd:
+        scale = stack.pop() ?? 1;
+        break;
+      case OPS.transform:
+        scale *= areaScale(args);
+        break;
+      case OPS.paintImageXObject:
+      case OPS.paintInlineImageXObject:
+      case OPS.paintImageMaskXObject:
+        area += scale;
+        break;
+      case OPS.paintImageXObjectRepeat:
+        area += scale * Math.abs(args[1] * args[2]) * (args[3].length / 2);
+        break;
+      case OPS.paintImageMaskXObjectRepeat:
+        area += scale * areaScale(args.slice(1, 5)) * (args[5].length / 2);
+        break;
+      case OPS.paintInlineImageXObjectGroup:
+      case OPS.paintImageMaskXObjectGroup:
+        for (const tile of args[
+          op === OPS.paintInlineImageXObjectGroup ? 1 : 0
+        ])
+          area += scale * areaScale(tile.transform);
+        break;
+      case OPS.constructPath:
+      case OPS.rawFillPath:
+      case OPS.shadingFill:
+        paths = true;
+        break;
+    }
+    if (area >= threshold) return { image: true, paths };
+  }
+  return { image: false, paths };
+}
+
+async function extractionPlan(
+  page: PDFPageProxy,
+  text: string,
+  force: boolean,
+) {
+  const length = text.trim().length;
+  const { image, paths } = await pageGraphics(page);
+  // Keep automatic OCR for a scan with a short footer. With substantial
+  // native text, flag the unread image and let the user compare both layers.
+  return {
+    ocr: force || !length || (length < 30 && (image || paths)),
+    image,
+    canKeepNative: !force && !!length && image,
+  };
+}
+
+export function pdfText(
+  native: string,
+  recognized: string | undefined,
+  image: boolean,
+) {
+  const normalize = (s: string) => s.trim().replace(/\s+/gu, " ");
+  const original = normalize(native);
+  const read = normalize(textBudget(recognized || ""));
+  const mixedPdf = image && (!read || original.includes(read));
+  // Never discard an exact reference just because the recognizer misread it.
+  const text =
+    !read || original.includes(read)
+      ? native
+      : !original || read.includes(original)
+        ? recognized!
+        : native.trimEnd() + "\n\n[Lecture OCR de la page]\n" + recognized;
+  return {
+    text: textBudget(text),
+    ocr: recognized !== undefined,
+    ...(mixedPdf && { mixedPdf: true }),
+  };
 }
 
 // A short native-text preview lets the cabinet identify an attachment before
@@ -156,14 +230,32 @@ async function renderPage(page: PDFPageProxy, budget: { pixels: number }) {
 
 // The isolated worker has no network and no mount of the database volume.
 // Explicit model paths prevent any CDN fallback or cache writes.
-const startOcr = () =>
-  createWorker(
+async function startOcr(canKeepNative: boolean) {
+  if (models) {
+    try {
+      await Promise.all(
+        ["fra", "eng"].map((lang) =>
+          access(resolve(models, lang + ".traineddata")),
+        ),
+      );
+    } catch {
+      // The mixed-page warning is still necessary when the short native
+      // header is all we can recover without a configured OCR language pack.
+      if (canKeepNative) return;
+      throw new PublicError(
+        "L’OCR local est indisponible. Vérifiez les modèles français et anglais avant de réessayer.",
+        503,
+      );
+    }
+  }
+  return createWorker(
     "fra+eng",
     1,
     models
       ? { langPath: resolve(models), gzip: false, cacheMethod: "none" }
       : { cachePath: cacheDir },
   );
+}
 
 export async function previewPdfPage(
   buffer: Buffer,
@@ -180,17 +272,14 @@ export async function previewPdfPage(
       throw documentError(
         "L’image d’aperçu dépasse la taille maximale admise.",
       );
-    let text = await nativeText(page);
-    const ocr = await needsOcr(page, text, forceOcr);
-    if (ocr) {
-      worker = await startOcr();
-      text = textBudget((await worker.recognize(image)).data.text);
-    }
+    const native = await nativeText(page);
+    const plan = await extractionPlan(page, native, forceOcr);
+    if (plan.ocr) worker = await startOcr(plan.canKeepNative);
+    const recognized = worker && (await worker.recognize(image)).data.text;
     return {
       number,
       total: pdf.numPages,
-      text,
-      ocr,
+      ...pdfText(native, recognized, plan.image),
       image: image.toString("base64"),
     };
   } finally {
@@ -234,7 +323,12 @@ export async function extractDocument(
   if (extension !== "pdf")
     throw new PublicError("Formats acceptés : PDF, DOCX, TXT et MD.");
   const { pdf, loading } = await openPdf(buffer);
-  const pages: { number: number; text: string; ocr?: boolean }[] = [];
+  const pages: {
+    number: number;
+    text: string;
+    ocr?: boolean;
+    mixedPdf?: boolean;
+  }[] = [];
   let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
   try {
     if (ocrPages.some((number) => number > pdf.numPages))
@@ -243,15 +337,17 @@ export async function extractDocument(
     let remaining = maxText;
     for (let i = 1; i <= pdf.numPages; i++) {
       const page = await pdf.getPage(i);
-      let text = await nativeText(page, remaining);
-      const ocr = await needsOcr(page, text, ocrPages.includes(i));
-      if (ocr) {
+      const native = await nativeText(page, remaining);
+      const plan = await extractionPlan(page, native, ocrPages.includes(i));
+      let recognized: string | undefined;
+      if (plan.ocr) {
         const image = await renderPage(page, budget);
-        worker ||= await startOcr();
-        text = (await worker.recognize(image)).data.text;
+        worker ||= await startOcr(plan.canKeepNative);
+        if (worker) recognized = (await worker.recognize(image)).data.text;
       }
-      remaining -= textBudget(text, remaining).length;
-      pages.push({ number: i, text, ocr });
+      const result = pdfText(native, recognized, plan.image);
+      remaining -= textBudget(result.text, remaining).length;
+      pages.push({ number: i, ...result });
       page.cleanup();
     }
     return pages;

@@ -22,7 +22,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-rc.1";
+const releaseTag = "v0.1.0-rc.2";
 const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
@@ -127,7 +127,7 @@ const questions = [
   ],
   [
     "Faut-il un abonnement à une IA ?",
-    "Avec une clé API OpenAI, le projet associé est facturé selon les tokens consommés. Sur une installation locale, vous pouvez aussi connecter votre compte ChatGPT par OAuth pour utiliser le quota ou les crédits de votre forfait éligible. Dans un cabinet, un administrateur configure les clés partagées. Peritumia prend aussi en charge Anthropic, Mistral, Ollama et Open WebUI. Ollama local peut fonctionner sans clé API. La recherche Openlegi nécessite votre propre connexion MCP. Vous pouvez créer des trames Word sans connexion IA.",
+    "Vous pouvez créer des trames Word sans IA. Avec OpenAI, une clé API engage le budget du projet associé. En local, vous pouvez aussi connecter votre compte ChatGPT pour utiliser le quota ou les crédits de votre forfait éligible. Peritumia ne passe jamais automatiquement d’un mode à l’autre. Dans un cabinet, un administrateur configure les clés partagées. Ollama local peut fonctionner sans clé API. La recherche Openlegi nécessite votre propre connexion MCP.",
   ],
   [
     "Comment sont traités les documents ?",
@@ -150,7 +150,7 @@ const questions = [
   ],
   [
     "Comment maintenir mon installation ?",
-    "Les guides décrivent les mises à jour, les sauvegardes et leur restauration, ainsi que le passage du mode local au serveur. L’exploitant garde la responsabilité de ces opérations, de la protection du serveur et des sauvegardes. Le projet dispose de tests automatiques ; la validation métier avec des appels réels aux services IA reste à réaliser.",
+    "Les guides décrivent les mises à jour, les sauvegardes et leur restauration, ainsi que le passage du mode local au serveur. L’exploitant garde la responsabilité de ces opérations, de la protection du serveur et des sauvegardes.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -512,9 +512,9 @@ export default function Landing() {
         >
           <h2 id="providers-title">Votre IA. Votre choix.</h2>
           <p className="lp-intro">
-            Utilisez les clés de votre espace individuel ou de votre cabinet.
-            Sur une installation locale, vous pouvez aussi connecter votre
-            compte ChatGPT pour utiliser votre forfait éligible.
+            Vous ou l’administrateur du cabinet choisissez le modèle à utiliser.
+            Aucun modèle n’est présélectionné. En local, vous pouvez aussi
+            connecter votre compte ChatGPT pour utiliser votre forfait éligible.
           </p>
           <ul aria-label="Fournisseurs IA compatibles">
             <li>OpenAI</li>
@@ -554,23 +554,15 @@ export default function Landing() {
               aria-label="Disponibilité du code"
             >
               <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Testez la RC1 sur deux dossiers fictifs</h3>
+              <h3>Testez la RC2 sur un dossier fictif</h3>
               <p>
-                Importez des pièces, relisez un contrat à plusieurs et vérifiez
-                les droits d’accès après une restauration. La saisie des
+                Préparez un plan avec l’assistant, vérifiez les renvois aux
+                pièces et relisez le projet dans Euro-Office. La saisie des
                 versements reste réservée au cabinet d’essai. Sans installation,{" "}
-                <a href="/demo#parcours">explorez les onze simulations</a>. La
-                RC1 est disponible sur Docker Hub pour Linux AMD64 et ARM64. Le
+                <a href="/demo#parcours">explorez les onze simulations</a>. Le
                 code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
-                <a
-                  className="lp-text-link"
-                  href="https://hub.docker.com/r/xifi1/peritumia"
-                >
-                  Image Docker Hub · RC1
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
                 <a
                   className="lp-text-link"
                   href={`${repositoryUrl}/releases/tag/${releaseTag}`}
@@ -580,9 +572,23 @@ export default function Landing() {
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
+                  href={`${repositoryUrl}/blob/main/docs/recette-rc2.md`}
+                >
+                  Fiche d’essai RC2
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a
+                  className="lp-text-link"
+                  href={`${repositoryUrl}/blob/main/docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
                 >
                   Guide de migration
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
+                <a
+                  className="lp-text-link"
+                  href="https://hub.docker.com/r/xifi1/peritumia"
+                >
+                  Images sur Docker Hub
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a className="lp-text-link" href={repositoryUrl}>
@@ -623,9 +629,8 @@ export default function Landing() {
                 <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
                   clonage léger
                 </a>{" "}
-                de la branche <code>main</code> sur GitHub. À la racine du
-                dépôt, exécutez une seule fois les commandes du profil choisi
-                pour installer la RC1 depuis Docker Hub.
+                des sources de la RC2 sur GitHub. À la racine du dépôt, exécutez
+                une seule fois les commandes du profil choisi.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">
@@ -636,7 +641,7 @@ export default function Landing() {
                     utilisez WSL2.
                   </p>
                   <pre aria-label="Commandes d’installation">
-                    <code>{`./scripts/peritumia.sh install --docker-hub`}</code>
+                    <code>./scripts/peritumia.sh install</code>
                   </pre>
                   <p className="lp-install-address">
                     Conservez le kit de secours hors ligne, séparément des
@@ -659,7 +664,7 @@ export default function Landing() {
                     pour ce premier essai avec l’antivirus.
                   </p>
                   <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
+                    <code>./scripts/peritumia-server.sh init</code>
                   </pre>
                   <p>
                     Renseignez vos domaines et les paramètres SMTP dans le

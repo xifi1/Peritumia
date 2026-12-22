@@ -89,7 +89,7 @@ test("Les dossiers trop grands sont signalés comme partiels avec références",
     700,
   );
   assert.equal(r.partial, true);
-  assert.match(r.text, /page 2/);
+  assert.match(r.text, /bloc 2/);
   assert.equal(r.pagesTotal, 2);
   assert.ok(r.text.length < 850);
 });

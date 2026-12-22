@@ -6,6 +6,7 @@ export async function mockOpenlegi() {
   const held: (() => void)[] = [];
   let hold = false;
   let holdCall = false;
+  const expired = new Map<string, 403 | 429>();
   let initialized = 0;
   const server = createServer(async (req, res) => {
     const token = String(
@@ -13,6 +14,13 @@ export async function mockOpenlegi() {
     ).replace(/^Bearer /, "");
     const path = new URL(req.url!, "http://localhost").pathname;
     requests.push({ token, method: req.method!, path });
+    const refusal = expired.get(token);
+    if (refusal) {
+      res
+        .writeHead(req.headers["mcp-session-id"] ? 404 : refusal)
+        .end("diagnostic-privé");
+      return;
+    }
     if (path === "/redirect") {
       res.writeHead(307, { location: "/unexpected" }).end();
       return;
@@ -84,6 +92,7 @@ export async function mockOpenlegi() {
     url: `http://127.0.0.1:${(server.address() as { port: number }).port}/mcp`,
     requests,
     labels,
+    expired,
     holdNextCall() {
       holdCall = true;
     },

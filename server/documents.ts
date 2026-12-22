@@ -7,6 +7,8 @@ import { documentError } from "./document-zip";
 import type { DocumentJob } from "./document-child";
 import type * as processing from "./document-processing";
 import type { RedactionArea } from "../shared/pdf-redaction";
+import type { Piece } from "../src/types";
+import { PublicError } from "./public-error";
 
 const queue = new DocumentQueue();
 function processDocument<T>(
@@ -173,11 +175,67 @@ export const inspectUploadedTemplate = (buffer: Buffer, signal?: AbortSignal) =>
     signal,
   );
 
+// A correction is a new piece. A file name alone must never link two
+// unrelated PDFs, nor may a new OCR pass discard an earlier corrected page.
+export function ocrRevision(
+  piece: Piece,
+  source: Piece | undefined,
+  ocrPages: number[],
+): Piece {
+  const pages = [...new Set(ocrPages)].sort((a, b) => a - b);
+  if (
+    !source?.number ||
+    !piece.matterId ||
+    piece.matterId !== source.matterId ||
+    !piece.contentHash ||
+    source.contentHash !== piece.contentHash ||
+    !/\.pdf$/i.test(piece.name) ||
+    !/\.pdf$/i.test(source.name) ||
+    piece.pages.length !== source.pages.length ||
+    !pages.length ||
+    pages.some((n) => !piece.pages[n - 1]?.ocr)
+  )
+    throw new PublicError(
+      "Impossible d’associer cette correction à l’original. Vérifiez le dossier et le PDF choisi.",
+      409,
+    );
+  let remaining = 2_000_000;
+  const corrected = piece.pages.map((page, index) => {
+    const previous = source.pages[index];
+    const result =
+      !pages.includes(page.number) &&
+      previous.ocr &&
+      previous.number === page.number
+        ? previous
+        : page;
+    remaining -= result.text.length;
+    if (remaining < 0)
+      throw documentError(
+        "Le texte extrait dépasse la taille maximale admise.",
+      );
+    return result;
+  });
+  return {
+    ...piece,
+    pages: corrected,
+    ocrRevision: {
+      sourceId: source.id,
+      sourceNumber: source.number,
+      version: (source.ocrRevision?.version ?? 1) + 1,
+      pages,
+    },
+  };
+}
+
 export function selectContext(
   pieces: {
     id?: string;
     name: string;
-    pages: { number: number; text: string }[];
+    fileName?: string;
+    number?: number;
+    temporary?: boolean;
+    ocrRevision?: Piece["ocrRevision"];
+    pages: Piece["pages"];
   }[],
   question: string,
   budget = 90000,
@@ -188,6 +246,10 @@ export function selectContext(
     p.pages.map((page) => ({
       id: p.id,
       name: p.name,
+      fileName: p.fileName ?? p.name,
+      pieceNumber: p.number,
+      temporary: p.temporary,
+      version: p.ocrRevision?.version,
       ...page,
       score: words.reduce(
         (n, w) => n + (page.text.toLocaleLowerCase("fr").includes(w) ? 1 : 0),
@@ -204,16 +266,34 @@ export function selectContext(
     if (remaining < 200) break;
     const text = p.text.slice(0, remaining);
     remaining -= text.length + 80;
+    const unit = /\.pdf$/i.test(p.fileName) ? "page" : "bloc";
+    const title = p.pieceNumber
+      ? `Pièce n° ${p.pieceNumber}`
+      : p.temporary
+        ? "Pièce temporaire"
+        : "Pièce sans numéro";
+    const version = p.version ? ` · version OCR ${p.version}` : "";
+    const warning = p.mixedPdf ? " · image non lue" : "";
     selected.push({
       id: p.id,
       page: p.number,
-      text: `[Pièce : ${p.name} — page ${p.number}]\n${text}`,
+      fileName: p.fileName,
+      label: `${title} · ${p.name} · ${unit} ${p.number}${version}${warning}`,
+      mixedPdf: p.mixedPdf,
+      text: `[Pièce : ${p.name} — ${unit} ${p.number}]\n${text}`,
+      // Reapply saved passage edits even when RC1 called a text block a page.
+      ...(unit === "bloc" && {
+        fingerprintText: `[Pièce : ${p.name} — page ${p.number}]\n${text}`,
+      }),
     });
   }
   return {
     text: selected.map((item) => item.text).join("\n\n"),
     excerpts: selected,
-    partial: total > budget,
+    partial:
+      total > budget ||
+      selected.length < all.length ||
+      selected.some((item) => item.mixedPdf),
     pagesIncluded: selected.length,
     pagesTotal: all.length,
   };

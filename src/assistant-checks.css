@@ -1,0 +1,49 @@
+.assistant-page .file-check {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  margin: 0.6rem 0 1rem;
+}
+.file-check label {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+  max-width: 100%;
+  font-size: 0.86rem;
+}
+.file-check select,
+.file-check input {
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0.45rem 0.6rem;
+}
+.file-check p,
+.assistant-sources {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.file-check p {
+  flex-basis: 100%;
+}
+.assistant-sources {
+  margin: 0.8rem 0;
+}
+.assistant-sources summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.assistant-sources .source-links {
+  margin-top: 0.4rem;
+}
+@media (max-width: 470px) {
+  .file-check label {
+    flex: 1 1 8rem;
+  }
+  .file-check label:first-child {
+    flex-basis: 100%;
+  }
+}

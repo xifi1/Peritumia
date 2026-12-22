@@ -518,6 +518,15 @@ export default function MatterPieces({
                 {p.pages.some((page) => page.ocr) && " · OCR"} ·{" "}
                 {(p.size / 1024).toFixed(0)} Ko
               </small>
+              {p.ocrRevision && (
+                <small>
+                  Version OCR {p.ocrRevision.version} de la pièce n°{" "}
+                  {p.ocrRevision.sourceNumber}
+                </small>
+              )}
+              {p.pages.some((page) => page.mixedPdf) && (
+                <small>Image non lue · vérifier le PDF</small>
+              )}
               {p.folderImport && (
                 <small className="folder-path">
                   {p.folderImport.category}
@@ -593,6 +602,7 @@ export default function MatterPieces({
         <PdfImportReview
           file={file}
           matterId={matter.id}
+          pieces={pieces}
           onClose={() => setFile(undefined)}
           onImported={(piece) => {
             onChange(piece);

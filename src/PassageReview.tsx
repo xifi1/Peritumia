@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { PencilLine } from "@phosphor-icons/react";
-import { Modal } from "./components";
+import { Markdown, Modal } from "./components";
+import type { Alias } from "../shared/chat-review";
 import { documentText } from "./DocumentText";
 import { markdownHtml } from "./markdown";
 import {
@@ -14,6 +15,22 @@ import "./workshop.css";
 
 type Proposal = Passage & { after: string; verdict?: "accepted" | "refused" };
 
+function binding(
+  rows: ParagraphSnapshot[],
+  item: Pick<ParagraphSnapshot, "index" | "text">,
+) {
+  const row = rows.find((p) => p.index === item.index && p.text === item.text);
+  return { key: row?.key ?? "", tracked: row?.tracked };
+}
+
+export function WritingNotices({ notices }: { notices?: string }) {
+  return notices ? (
+    <div role="note" aria-label="Points à vérifier avant insertion">
+      <Markdown text={notices} />
+    </div>
+  ) : null;
+}
+
 export default function PassageReview({
   draftId,
   matterId,
@@ -24,7 +41,8 @@ export default function PassageReview({
   ask,
   replace,
   save,
-  restore,
+  notices,
+  aliases,
   canSave,
 }: {
   draftId?: string;
@@ -37,7 +55,8 @@ export default function PassageReview({
   replace: (replacement: Replacement) => Promise<void>;
   save: () => void;
   canSave: boolean;
-  restore?: () => void;
+  notices?: string;
+  aliases?: Alias[];
 }) {
   const [paragraphs, setParagraphs] = useState<ParagraphSnapshot[]>([]);
   const [chosen, setChosen] = useState<Passage[]>([]);
@@ -47,6 +66,8 @@ export default function PassageReview({
   const [open, setOpen] = useState(false);
   const [review, setReview] = useState<Proposal[]>();
   const [invalidReply, setInvalidReply] = useState(false);
+  const [restore, setRestore] = useState(false);
+  const [reviewNotices, setReviewNotices] = useState<string>();
   const [track, setTrack] = useState(true);
   const [working, setWorking] = useState(false);
   const [error, setError] = useState("");
@@ -72,20 +93,20 @@ export default function PassageReview({
       })),
     },
     (saved) => {
-      const current = (p: { index: number; text: string }) =>
-        paragraphs.find((row) => row.index === p.index && row.text === p.text);
       setInstruction(saved.instruction);
       setChosen(
-        saved.selection.map((p) => {
-          const row = current(p);
-          return { ...p, key: row?.key ?? "", offset: 0, before: p.text };
-        }),
+        saved.selection.map((p) => ({
+          ...p,
+          ...binding(paragraphs, p),
+          offset: 0,
+          before: p.text,
+        })),
       );
       // Rebind only exact matches. A changed source stays visible for copying,
       // but cannot be sent to Word for replacement.
       if (!review || saved.pending)
         setReview(
-          saved.pending?.map((p) => ({ ...p, key: current(p)?.key ?? "" })),
+          saved.pending?.map((p) => ({ ...p, ...binding(paragraphs, p) })),
         );
     },
   );
@@ -108,9 +129,7 @@ export default function PassageReview({
         const current = rows.filter((p) => p.text.trim());
         const bind = <T extends Passage>(p: T) => ({
           ...p,
-          key:
-            current.find((row) => row.index === p.index && row.text === p.text)
-              ?.key ?? "",
+          ...binding(current, p),
         });
         setParagraphs(current);
         setChosen((old) => old.map(bind));
@@ -133,6 +152,7 @@ export default function PassageReview({
     setWorking(true);
     setError("");
     setReview(undefined);
+    setReviewNotices(undefined);
     setChosen([]);
     setFilter("");
     setLimit(50);
@@ -160,6 +180,7 @@ export default function PassageReview({
     chosen.map((p) => ({ id: p.index + 1, text: p.before })),
   );
   function request() {
+    setRestore(false);
     setSource(chosen);
     ask(
       instruction.trim() +
@@ -213,10 +234,12 @@ export default function PassageReview({
       </button>
       {!open && !busy && answer && (selection || source) && (
         <>
+          {source && <WritingNotices notices={notices} />}
           <button
             type="button"
             className="primary"
             onClick={() => {
+              setReviewNotices(notices);
               if (selection)
                 return prepare(
                   [selection],
@@ -230,16 +253,26 @@ export default function PassageReview({
                   ]),
                 );
               if (!source) return;
-              const suggestions = parseSuggestions(answer, source);
+              const suggestions = parseSuggestions(
+                answer,
+                source,
+                restore ? aliases : undefined,
+              );
               prepare(source, suggestions);
               if (!suggestions) setInvalidReply(true);
             }}
           >
             Comparer avant et après
           </button>
-          {restore && (
-            <button className="text-button" type="button" onClick={restore}>
-              Rétablir les noms avant de comparer
+          {!!aliases?.length && (
+            <button
+              className="text-button"
+              type="button"
+              onClick={() => setRestore(!restore)}
+            >
+              {restore
+                ? "Conserver les pseudonymes"
+                : "Rétablir les noms avant de comparer"}
             </button>
           )}
         </>
@@ -260,7 +293,9 @@ export default function PassageReview({
               </p>
             )}
             {!checkSnapshot &&
-              (unbound.length > 0 || review?.some((p) => !p.key) || error) && (
+              (unbound.length > 0 ||
+                review?.some((p) => !p.key || p.tracked) ||
+                error) && (
                 <button
                   className="secondary"
                   disabled={busy || working}
@@ -331,6 +366,12 @@ export default function PassageReview({
                         />
                         <span>
                           <strong>§ {p.index + 1}</strong> · {p.text}{" "}
+                          {p.tracked && (
+                            <small>
+                              Modifications en attente. Seul le texte proposé,
+                              sans les suppressions, sera envoyé.
+                            </small>
+                          )}
                           {invalid && (
                             <small>
                               Passage trop long ou complexe. Choisissez un
@@ -390,6 +431,7 @@ export default function PassageReview({
               </>
             ) : (
               <>
+                <WritingNotices notices={reviewNotices} />
                 {invalidReply && (
                   <>
                     <p role="alert">
@@ -421,6 +463,12 @@ export default function PassageReview({
                   <section className="workshop-entry" key={item.index}>
                     <strong>§ {item.index + 1} · Avant</strong>
                     <p className="workshop-text">{item.before}</p>
+                    {item.tracked && (
+                      <p role="status">
+                        Acceptez ou refusez les modifications dans Word, puis
+                        vérifiez à nouveau ce passage avant de le remplacer.
+                      </p>
+                    )}
                     {!item.key && (
                       <p role="alert">
                         Le texte source reste à vérifier dans Word. Vous pouvez
@@ -459,6 +507,7 @@ export default function PassageReview({
                             working ||
                             !draft.ready ||
                             !item.key ||
+                            !!item.tracked ||
                             busy ||
                             !item.after.trim() ||
                             item.before === item.after ||

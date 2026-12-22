@@ -1,0 +1,70 @@
+.ai-usage {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 24px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ai-usage summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--ink);
+  padding: 8px 0;
+}
+.ai-usage-content,
+.ai-usage-limit,
+.ai-usage-total {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.ai-usage-content {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+.ai-usage-total,
+.ai-usage-limit {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--soft);
+  padding: 16px;
+  gap: 6px;
+}
+.ai-usage-row,
+.ai-usage-toolbar {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ai-usage-row {
+  justify-content: space-between;
+}
+.ai-usage-content .ai-usage-toolbar label {
+  flex: 1 1 14rem;
+  margin: 0;
+  min-width: 0;
+}
+.ai-usage-toolbar :is(input, select, button) {
+  max-width: 100%;
+}
+.ai-usage-content p,
+.ai-usage-counts {
+  margin: 0;
+  display: block;
+  color: #57574f;
+}
+.ai-usage-content .account-error {
+  color: #932e24;
+}
+.ai-usage-request {
+  border-top: 1px solid var(--line);
+}
+.ai-usage-request ol {
+  margin: 10px 0 0;
+  padding-left: 22px;
+}
+.ai-usage-request li + li {
+  margin-top: 8px;
+}

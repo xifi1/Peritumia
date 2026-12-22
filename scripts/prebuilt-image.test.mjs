@@ -8,9 +8,14 @@ import { join } from "node:path";
 // The registry manifest digest and the local image ID are independent.
 const local = "sha256:" + "a".repeat(64);
 const remote = "docker.io/xifi1/peritumia@sha256:" + "b".repeat(64);
-const published = readFileSync("compose.docker-hub.yaml", "utf8").match(
+const hubProfile = readFileSync("compose.docker-hub.yaml", "utf8");
+const published = hubProfile.match(
   /^x-peritumia-release: (docker\.io\/xifi1\/peritumia@sha256:[a-f0-9]{64})$/m,
 )[1];
+const hubVersion = hubProfile.match(
+  /^x-peritumia-version: ([\d.]+(?:-[\w.]+)?)$/m,
+)[1];
+const { version } = JSON.parse(readFileSync("package.json", "utf8"));
 
 function fixture(t, server = false) {
   const dir = mkdtempSync(join(tmpdir(), "pt-image-"));
@@ -105,7 +110,13 @@ for (const server of [false, true]) {
   test(`init --docker-hub épingle l’image publiée en mode ${server ? "serveur" : "local"}`, (t) => {
     const { config, run, calls } = fixture(t, server);
     const env = { REGISTRY: published };
-    run("init", env, "--docker-hub");
+    const output = String(run("init", env, "--docker-hub"));
+    if (hubVersion !== version) {
+      assert.ok(
+        output.includes("--docker-hub sélectionne l’image " + hubVersion),
+      );
+      assert.ok(output.includes("construire la version " + version));
+    } else assert.doesNotMatch(output, /Attention, --docker-hub/);
     const settings = readFileSync(config, "utf8");
     assert.deepEqual(settings.match(/^PERITUMIA_APP_IMAGE=.*$/gm), [
       "PERITUMIA_APP_IMAGE=" + published,

@@ -5,6 +5,7 @@ import { customProvider, type OpenAIAuthMode } from "../shared/providers";
 import { validateProviderUrl } from "./provider-endpoints";
 import { chatGPTPlanError, readChatGPTPlanStream } from "./chatgpt-plan";
 import { limitedResponse, UpstreamResponseTooLarge } from "./response-limits";
+import { type CallMeter, openAIOutputLimit, receipt } from "./ai-meter";
 export type ToolDef = { name: string; description?: string; inputSchema: any };
 export type Turn = {
   text: string;
@@ -24,6 +25,7 @@ export async function providerRequest(
   body?: unknown,
   baseUrl?: string,
   authMode?: OpenAIAuthMode,
+  meter?: CallMeter,
 ) {
   if (authMode === "oauth" && provider !== "openai")
     throw new PublicError("La connexion ChatGPT est réservée à OpenAI.");
@@ -39,12 +41,14 @@ export async function providerRequest(
     headers["x-api-key"] = key;
     headers["anthropic-version"] = "2023-06-01";
   } else if (key) headers.Authorization = `Bearer ${key}`;
+  const payload = body ? JSON.stringify(body) : undefined;
   let response: Response;
+  meter?.start(Buffer.byteLength(payload ?? ""));
   try {
     response = await fetch(`${base}${path}`, {
       method: body ? "POST" : "GET",
       headers,
-      body: body ? JSON.stringify(body) : undefined,
+      body: payload,
       signal: AbortSignal.timeout(150000),
       redirect: "error",
     });
@@ -54,13 +58,14 @@ export async function providerRequest(
     );
   }
   if (!response.ok) {
-    if (authMode === "oauth") {
+    if (authMode === "oauth" || meter) {
       const problem = await limitedResponse(response)
         .json()
         .catch(() => undefined);
-      throw chatGPTPlanError(problem?.error?.code, response.status);
-    }
-    await response.body?.cancel().catch(() => {});
+      if (problem?.usage) meter?.receive(receipt(provider, problem));
+      if (authMode === "oauth")
+        throw chatGPTPlanError(problem?.error?.code, response.status);
+    } else await response.body?.cancel().catch(() => {});
     const messages: Record<number, string> = {
       401: "Clé API invalide.",
       403: "Ce compte n’a pas accès au modèle demandé.",
@@ -74,9 +79,11 @@ export async function providerRequest(
     );
   }
   if (authMode === "oauth" && path === "/responses")
-    return readChatGPTPlanStream(response);
+    return readChatGPTPlanStream(response, undefined, meter);
   try {
-    return await limitedResponse(response).json();
+    const data = await limitedResponse(response).json();
+    meter?.receive(receipt(provider, data));
+    return data;
   } catch (error) {
     if (error instanceof UpstreamResponseTooLarge) throw error;
     if (authMode === "oauth")
@@ -137,6 +144,7 @@ export async function generateTurn(
   tools: ToolDef[],
   baseUrl?: string,
   authMode?: OpenAIAuthMode,
+  meter?: CallMeter,
 ): Promise<Turn> {
   if (authMode === "oauth" && provider !== "openai")
     throw new PublicError("La connexion ChatGPT est réservée à OpenAI.");
@@ -158,7 +166,15 @@ export async function generateTurn(
         instructions: system,
         input: history,
         store: false,
-        ...(plan ? { stream: true } : { max_output_tokens: 7000 }),
+        ...(plan ? { stream: true } : { max_output_tokens: openAIOutputLimit }),
+        ...(!plan &&
+          model === "gpt-6.2-sol" && {
+            reasoning: { effort: "medium" },
+            // No cache breakpoints on case content. Only replay encrypted
+            // reasoning in memory when the same request needs a tool result.
+            prompt_cache_options: { mode: "explicit", ttl: "30m" },
+            ...(tools.length && { include: ["reasoning.encrypted_content"] }),
+          }),
         ...(tools.length
           ? {
               tools: plan
@@ -177,6 +193,7 @@ export async function generateTurn(
       },
       undefined,
       authMode,
+      meter,
     );
     return {
       text: (r.output || [])
@@ -211,21 +228,29 @@ export async function generateTurn(
     };
   }
   if (provider === "anthropic") {
-    const r = await providerRequest(provider, key, "/messages", {
-      model,
-      system,
-      messages: history,
-      max_tokens: 7000,
-      ...(tools.length
-        ? {
-            tools: tools.map((t) => ({
-              name: t.name,
-              description: t.description,
-              input_schema: t.inputSchema,
-            })),
-          }
-        : {}),
-    });
+    const r = await providerRequest(
+      provider,
+      key,
+      "/messages",
+      {
+        model,
+        system,
+        messages: history,
+        max_tokens: 7000,
+        ...(tools.length
+          ? {
+              tools: tools.map((t) => ({
+                name: t.name,
+                description: t.description,
+                input_schema: t.inputSchema,
+              })),
+            }
+          : {}),
+      },
+      undefined,
+      authMode,
+      meter,
+    );
     return {
       text: r.content
         .filter((p: any) => p.type === "text")
@@ -261,6 +286,8 @@ export async function generateTurn(
         : {}),
     },
     baseUrl,
+    authMode,
+    meter,
   );
   const message = r?.choices?.[0]?.message;
   if (!message || typeof message !== "object")

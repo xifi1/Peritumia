@@ -10,7 +10,11 @@ type Mode =
   | "concurrent"
   | "rpc"
   | "auth"
+  | "reconnect-denied"
   | "validation"
+  | "params"
+  | "limited"
+  | "unavailable"
   | "bounded"
   | "tool-error"
   | "removed";
@@ -47,6 +51,10 @@ async function fixture(
       send(response, 200, { jsonrpc: "2.0", id: message.id, result: value });
     if (message.method === "initialize") {
       counts.initializes++;
+      if (mode === "reconnect-denied" && counts.initializes > 1) {
+        response.writeHead(403).end("diagnostic-privé");
+        return;
+      }
       initialHeaders.push(request.headers["mcp-session-id"]);
       response.setHeader("mcp-session-id", `session-${counts.initializes}`);
       result({
@@ -65,7 +73,17 @@ async function fixture(
       });
     } else if (message.method === "tools/call") {
       counts.calls++;
-      if (mode === "auth" || mode === "validation") {
+      if (mode === "limited" || mode === "unavailable") {
+        response
+          .writeHead(mode === "limited" ? 429 : 503)
+          .end("diagnostic-privé");
+      } else if (mode === "params") {
+        send(response, 200, {
+          jsonrpc: "2.0",
+          id: message.id,
+          error: { code: -32602, message: "diagnostic-privé" },
+        });
+      } else if (mode === "auth" || mode === "validation") {
         send(response, mode === "auth" ? 401 : 400, {
           jsonrpc: "2.0",
           id: "server-error",
@@ -198,16 +216,48 @@ test("Openlegi : deux expirations HTTP 404, arrêt sans boucle ni erreur techniq
     assert.equal(connection.status().tools, 0);
   });
 });
-test("Openlegi : pas de nouvelle tentative pour authentification, filtre invalide ou erreur métier", async () => {
-  for (const mode of ["auth", "validation", "tool-error"] as const)
+test("Openlegi distingue les refus, limites et indisponibilités sans nouvelle tentative ni diagnostic distant", async () => {
+  for (const [mode, pattern] of [
+    ["auth", /Accès Openlegi refusé/],
+    ["validation", /Openlegi a refusé la requête/],
+    ["params", /Openlegi a refusé la requête/],
+    ["limited", /Openlegi limite/],
+    ["unavailable", /Openlegi est indisponible/],
+    ["tool-error", /Openlegi a signalé un échec/],
+  ] as const)
     await fixture(mode, async ({ connection, counts }) => {
       await assert.rejects(
         connection.callTool("rechercher_code", { search: "preuve" }),
-        /Openlegi/,
+        (error: Error) => {
+          assert.match(error.message, pattern);
+          assert.doesNotMatch(
+            error.message,
+            /diagnostic-privé|Invalid filter|Session not found/,
+          );
+          return true;
+        },
       );
       assert.equal(counts.initializes, 1);
       assert.equal(counts.calls, 1);
     });
+});
+test("Un refus d’accès lors de la reconnexion garde sa catégorie sans le texte du serveur", async () => {
+  await fixture("reconnect-denied", async ({ connection, counts }) => {
+    await assert.rejects(
+      connection.callTool("rechercher_code", { search: "preuve" }),
+      (error: Error & { reason?: string }) => {
+        assert.equal(error.reason, "denied");
+        assert.match(
+          error.message,
+          /Connexion Openlegi impossible.*Accès Openlegi refusé/,
+        );
+        assert.doesNotMatch(error.message, /diagnostic-privé/);
+        return true;
+      },
+    );
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.calls, 1);
+  });
 });
 test("Openlegi : autorisations des outils revérifiées après reconnexion", async () => {
   await fixture("removed", async ({ connection, counts }) => {

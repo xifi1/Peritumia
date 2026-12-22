@@ -254,6 +254,25 @@ function createStore({ user, workspace }: Identity) {
     void flush();
   }
   const identity = { userId: user.id, workspaceId: workspace.id };
+  // The originating form may have unmounted while another screen submitted
+  // its contents. Never resolve a newer revision by looking the form up again.
+  async function clearSubmitted(entry: InputDraft, values: object) {
+    const id = JSON.stringify([entry.scope.matterId, entry.key]);
+    if (!(await entry.flush())) return false;
+    if (
+      entry.values !== values ||
+      entry.phase !== "saved" ||
+      (entries.has(id) && entries.get(id) !== entry)
+    )
+      return false;
+    // Keep an immediate reopen ordered behind this write. A changed revision
+    // in another tab is rejected by the server, leaving that draft intact.
+    entries.set(id, entry);
+    entry.change(null);
+    const saved = await entry.flush();
+    if (!entry.listeners.size && entries.get(id) === entry) entries.delete(id);
+    return saved;
+  }
   async function index(signal: AbortSignal) {
     const { drafts: rows, accessible } = await api<{
       drafts: DraftRow[];
@@ -308,7 +327,7 @@ function createStore({ user, workspace }: Identity) {
       );
     return data.values;
   }
-  return { get, flush, beforeUnload, index, inspect, identity };
+  return { get, flush, beforeUnload, index, inspect, identity, clearSubmitted };
 }
 
 const DraftContext = createContext<ReturnType<typeof createStore> | null>(null);
@@ -475,6 +494,7 @@ export function useInputDraft<T extends object>(
     form.restore(form.initial);
   }
   const flush = () => entry?.flush() ?? Promise.resolve(true);
+  const submittedValues = entry?.values;
   let status: ReactNode = null;
   if (entry && entry.phase !== "loading" && entry.phase !== "empty") {
     status = (
@@ -536,6 +556,10 @@ export function useInputDraft<T extends object>(
     ready: !entry || entry.phase !== "loading",
     status,
     clear,
+    clearSubmitted:
+      store && entry && submittedValues
+        ? () => store.clearSubmitted(entry, submittedValues)
+        : undefined,
     consumed: (revision: number | undefined) => entry?.consumed(revision),
     flush,
     revision: () => entry?.revision,

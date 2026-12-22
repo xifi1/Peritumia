@@ -6,11 +6,13 @@ import type { Piece } from "./types";
 export default function PdfImportReview({
   file,
   matterId,
+  pieces,
   onImported,
   onClose,
 }: {
   file: File;
   matterId: string;
+  pieces: Piece[];
   onImported: (piece: Piece) => void;
   onClose: () => void;
 }) {
@@ -21,6 +23,25 @@ export default function PdfImportReview({
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const request = useRef<AbortController | null>(null);
+  const [sourceId, setSourceId] = useState("");
+  const originals = pieces
+    .filter(
+      (p) =>
+        p.matterId === matterId &&
+        p.number &&
+        p.contentHash &&
+        p.contentHash === preview?.contentHash &&
+        /\.pdf$/i.test(p.name) &&
+        p.pages.length === preview.total,
+    )
+    .sort((a, b) => b.number! - a.number!);
+  const source = forced.length
+    ? (originals.find((p) => p.id === sourceId) ?? originals[0])
+    : undefined;
+  const previous = source?.pages.find(
+    (p) => p.number === preview?.number && p.ocr && !forced.includes(p.number),
+  );
+  const shown = previous ?? preview;
 
   async function load(page: number, ocr: boolean) {
     request.current?.abort();
@@ -64,7 +85,7 @@ export default function PdfImportReview({
     setSaving(true);
     setError("");
     try {
-      onImported(await uploadPiece(file, matterId, false, forced));
+      onImported(await uploadPiece(file, matterId, false, forced, source?.id));
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -119,12 +140,47 @@ export default function PdfImportReview({
                 </button>
               )}
             </div>
+            {shown?.mixedPdf && (
+              <p className="pdf-ocr-status" role="alert">
+                Page {preview.number} · image non lue. Le texte extrait peut
+                être incomplet.{" "}
+                {preview.ocr
+                  ? "Vérifiez le PDF original avant toute analyse."
+                  : "Relancez l’OCR sur cette page et comparez le résultat à l’original."}
+              </p>
+            )}
             {forced.length > 0 && (
               <p className="pdf-ocr-status">
                 OCR retenu à l’import pour{" "}
                 {forced.length === 1 ? "la page" : "les pages"}{" "}
                 {[...forced].sort((a, b) => a - b).join(", ")}.
               </p>
+            )}
+            {source && (
+              <>
+                {originals.length > 1 && (
+                  <label>
+                    Pièce à corriger
+                    <select
+                      disabled={busy}
+                      value={source.id}
+                      onChange={(event) => setSourceId(event.target.value)}
+                    >
+                      {originals.map((p) => (
+                        <option key={p.id} value={p.id}>
+                          N° {p.number} · {p.label || p.name}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                )}
+                <p className="pdf-ocr-status" role="status">
+                  Version OCR {(source.ocrRevision?.version ?? 1) + 1} de la
+                  pièce n° {source.number} · {source.name}. L’import créera une
+                  nouvelle pièce. L’ancienne version et ses renvois resteront
+                  accessibles.
+                </p>
+              </>
             )}
             <div
               className="pdf-comparison-switch"
@@ -156,9 +212,13 @@ export default function PdfImportReview({
               </section>
               <section>
                 <h3>
-                  {preview.ocr ? "Texte reconnu par OCR" : "Texte extrait"}
+                  {previous
+                    ? "Texte OCR conservé de la version précédente"
+                    : preview.ocr
+                      ? "Texte reconnu par OCR"
+                      : "Texte extrait"}
                 </h3>
-                <pre>{preview.text || "Aucun texte détecté."}</pre>
+                <pre>{shown?.text || "Aucun texte détecté."}</pre>
               </section>
             </div>
           </>

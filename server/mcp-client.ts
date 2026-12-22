@@ -1,4 +1,5 @@
 import { PublicError } from "./public-error";
+import { OpenlegiError } from "./search-failures";
 import { z } from "zod";
 import {
   approvedOpenlegiTools,
@@ -79,10 +80,14 @@ export function createMcpConnection(
       throw unavailable(
         "Le serveur MCP a proposé une adresse externe non autorisée.",
       );
-    return limitedResponse(
-      await fetchOpenlegi(input, { ...init, redirect: "error" }),
-      options.maxResponseBytes,
-    );
+    const response = await fetchOpenlegi(input, { ...init, redirect: "error" });
+    // Both transports use this fetch. SSE can lose the HTTP status when
+    // reporting a failed POST. Do not retain or interpret the remote body.
+    if ([401, 403, 429].includes(response.status)) {
+      await response.body?.cancel().catch(() => {});
+      throw new OpenlegiError(response.status === 429 ? "limited" : "denied");
+    }
+    return limitedResponse(response, options.maxResponseBytes);
   };
   let connection: Connection | undefined;
   let pending: Promise<Connection> | undefined;
@@ -107,6 +112,7 @@ export function createMcpConnection(
         "Ajoutez votre connexion Openlegi dans les paramètres.",
       );
     pending = (async () => {
+      let refusal: OpenlegiError | undefined;
       for (const mode of ["http", "sse"]) {
         assertActive();
         const next = new Client(
@@ -164,13 +170,15 @@ export function createMcpConnection(
           assertActive();
           connection = current;
           return current;
-        } catch {
+        } catch (error) {
+          if (error instanceof OpenlegiError) refusal = error;
           clients.delete(next);
           await next.close().catch(() => {});
         } finally {
           clearTimeout(deadline);
         }
       }
+      if (refusal) throw new OpenlegiError(refusal.reason, 503, "connect");
       throw unavailable(
         "Connexion Openlegi impossible. Vérifiez l’adresse et les identifiants du serveur.",
       );
@@ -191,7 +199,7 @@ export function createMcpConnection(
       const current = await connect();
       // Recheck the newly advertised tools after every reconnection.
       if (!current.tools.some((t) => t.name === name))
-        throw new PublicError("Outil non autorisé.");
+        throw new OpenlegiError("removed", 400);
       const validated = checkedOpenlegiArguments(name, args);
       beforeSend?.();
       let result;
@@ -209,26 +217,19 @@ export function createMcpConnection(
           current.expired = true;
           await discard(current);
           if (attempt === 0) continue; // Retry only read-only tools, once, with a new initialized session.
-          throw unavailable(
-            "La session Openlegi reste indisponible après reconnexion. Réessayez dans un instant.",
-          );
+          throw new OpenlegiError("session");
         }
+        if (error instanceof OpenlegiError) throw error;
         if (
-          error instanceof StreamableHTTPError &&
-          [401, 403].includes(error.code ?? 0)
+          (error instanceof StreamableHTTPError &&
+            [400, 422].includes(error.code ?? 0)) ||
+          (error instanceof McpError && error.code === ErrorCode.InvalidParams)
         )
-          throw unavailable(
-            "Accès Openlegi refusé. Vérifiez les identifiants du serveur.",
-          );
-        throw unavailable(
-          "La recherche Openlegi est indisponible. Réessayez dans un instant ou vérifiez les filtres.",
-        );
+          throw new OpenlegiError("rejected", 400);
+        throw new OpenlegiError("unavailable");
       }
       assertActive();
-      if (result.isError)
-        throw new PublicError(
-          "La recherche Openlegi a échoué. Essayez d’autres termes ou vérifiez les filtres.",
-        );
+      if (result.isError) throw new OpenlegiError("tool", 400);
       let text = "";
       let first = true;
       for (const part of result.content) {

@@ -1,8 +1,11 @@
 import { randomUUID } from "node:crypto";
+import { readFile } from "node:fs/promises";
 import mammoth from "mammoth";
-import { cabinetTest as test, expect } from "./fixtures";
+import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
+import { cabinetTest as test, expect, seedModel } from "./fixtures";
 import { openMatterSection } from "./matter-navigation";
 import { litigationDocumentTemplates } from "../../shared/litigation-document-templates";
+import { mockCustomAI } from "../helpers/mock-custom-ai";
 
 test("Le catalogue permet de retrouver les nouvelles trames par métier", async ({
   page,
@@ -54,6 +57,280 @@ test("Le catalogue permet de retrouver les nouvelles trames par métier", async 
     ).toBeVisible();
     await form.getByRole("button", { name: "Fermer", exact: true }).click();
   }
+});
+
+test("Lettre de mission avec IA simulée, seul le projet sans remarques passe dans l’éditeur", async ({
+  page,
+}) => {
+  const recipient = "Anne Saule";
+  const plan = "Plan proposé pour ⟦Client A⟧.";
+  const body = "Bonjour ⟦Client A⟧, nous examinerons votre bail.";
+  const notices = "Vérifier la référence des honoraires avant signature.";
+  const invalid = "La réponse ne distingue pas le projet des commentaires.";
+  const retry = "Rédige une nouvelle version complète du document en 150 mots maximum.";
+  let attempts = 0;
+  await seedModel(page, "openai", "modele-fictif");
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    const json = await response.json();
+    json.keys.openai.team = true;
+    await route.fulfill({ response, json });
+  });
+  await page.route("**/api/chat", async (route) => {
+    expect(route.request().method()).toBe("POST");
+    const { workflow, review } = route.request().postDataJSON();
+    expect(workflow.templateId).toBe("lettre-mission");
+    expect(review.aliases).toEqual([
+      { original: recipient, alias: "Client A" },
+    ]);
+    const stage = !workflow.planApproved
+      ? "plan"
+      : ++attempts === 1
+        ? "invalid"
+        : "draft";
+    await route.fulfill({
+      contentType: "application/x-ndjson",
+      body:
+        JSON.stringify({
+          type: "done",
+          message: {
+            role: "assistant",
+            content: { plan, invalid: "Réponse incomplète.", draft: body }[
+              stage
+            ],
+            documentStage: stage,
+            documentRetry: stage === "invalid" ? retry : undefined,
+            notices:
+              stage === "invalid"
+                ? invalid
+                : stage === "draft"
+                  ? notices
+                  : undefined,
+            privateAliases: review.aliases,
+          },
+        }) + "\n",
+    });
+  });
+
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  await page.goto("/app");
+  await button("Modèles juridiques").click();
+  await page
+    .getByRole("button", { name: /Conseil · Rédaction Lettre de mission/ })
+    .click();
+  const form = page.getByRole("dialog", { name: "Lettre de mission" });
+  const answers = {
+    Destinataire: recipient,
+    "Date de la lettre": "17 juin 2027",
+    "Objet de la mission": "Examen du bail",
+    "Périmètre de l’intervention": "Clauses de renouvellement",
+    "Travaux et livrables prévus": "Note de synthèse",
+    "Référence et conditions d’honoraires": "Forfait selon accord B-42",
+    "Prochaine démarche": "Transmettre le bail",
+    "Avocat signataire": "Me Érable",
+  };
+  for (const [label, value] of Object.entries(answers))
+    await form.getByLabel(label).fill(value);
+  await form.getByLabel("Valider le plan d’abord").check();
+  await button("Préparer avec l’IA").click();
+  await button("Envoyer la demande").click();
+  const review = page.getByRole("dialog", {
+    name: "Relire avant l’envoi à l’IA",
+  });
+  await expect(review).toBeVisible();
+  await review.getByLabel("Texte à masquer").fill(recipient);
+  await review.getByLabel("Pseudonyme", { exact: true }).fill("Client A");
+  await button("Appliquer partout").click();
+  await button("Confirmer l’envoi").click();
+
+  const open = button("Ouvrir dans l’éditeur");
+  const restore = button("Ouvrir avec les noms rétablis");
+  await expect(page.getByText(plan, { exact: true })).toBeVisible();
+  await expect(open).toHaveCount(0);
+  await expect(restore).toHaveCount(0);
+  await button("Valider le plan et rédiger").click();
+  await button("Confirmer l’envoi").click();
+  await expect(page.getByText(invalid, { exact: true })).toBeVisible();
+  await expect(open).toHaveCount(0);
+  await expect(restore).toHaveCount(0);
+  await button("Préparer une correction").click();
+  await expect(page.getByLabel("Votre demande juridique")).toHaveValue(retry);
+  await expect(page.getByLabel("Votre demande juridique")).toBeFocused();
+  expect(attempts).toBe(1);
+  await button("Envoyer la demande").click();
+  await expect(review).toContainText(retry);
+  expect(attempts).toBe(1);
+  await button("Confirmer l’envoi").click();
+  await expect(page.getByText(body, { exact: true })).toBeVisible();
+  await expect(page.getByText(notices)).toBeVisible();
+  await expect(open).toBeVisible();
+  const draft = page.waitForRequest("**/api/drafts");
+  await restore.click();
+  expect((await draft).postDataJSON().html).toBe(
+    "<p>Bonjour Anne Saule, nous examinerons votre bail.</p>",
+  );
+  await expect(page.getByLabel("Titre du document")).toHaveValue(
+    "Lettre de mission",
+  );
+});
+
+for (const edit of [false, true])
+  test(`Raccourcir un plan de 124 mots puis valider l’original · ${edit ? "demande modifiée conservée" : "préremplissage effacé"}`, async ({
+    page,
+  }) => {
+    const plan = "Préciser les travaux prévus. ".repeat(31).trim();
+    const mock = await mockCustomAI(plan);
+    try {
+      const configured = await page.request.post("/api/keys", {
+        headers: { "x-peritumia-client": "local" },
+        data: { provider: "ollama", baseUrl: mock.url },
+      });
+      expect(configured.ok()).toBeTruthy();
+      await seedModel(page, "ollama", "local-test-model");
+      const button = (name: string) =>
+        page.getByRole("button", { name, exact: true });
+      await page.goto("/app");
+      await button("Modèles juridiques").click();
+      await page
+        .getByRole("button", { name: /Conseil · Rédaction Lettre de mission/ })
+        .click();
+      const form = page.getByRole("dialog", { name: "Lettre de mission" });
+      await expect(form).toBeVisible();
+      for (const field of await form
+        .locator(".workflow-fields :required")
+        .all())
+        await field.fill("Examen du bail fictif");
+      await form.getByLabel("Valider le plan d’abord").check();
+      await button("Préparer avec l’IA").click();
+      await button("Envoyer la demande").click();
+      await button("Confirmer l’envoi").click();
+
+      await page.setViewportSize({ width: 390, height: 844 });
+      const answer = page.locator(".message.assistant");
+      await expect(answer.getByRole("note")).toContainText(/124 mots.*120/s);
+      await button("Raccourcir le plan").click();
+      const prompt = page.getByLabel("Votre demande juridique");
+      await expect(prompt).toHaveValue(/Limite le plan à 120 mots/);
+      await expect(prompt).toBeFocused();
+      expect(mock.requests).toHaveLength(1);
+
+      const preview = page.waitForRequest("**/api/chat/preview");
+      await button("Envoyer la demande").click();
+      expect((await preview).postDataJSON().workflow.planApproved).toBe(false);
+      const review = page.getByRole("dialog", {
+        name: "Relire avant l’envoi à l’IA",
+      });
+      await expect(review).toContainText("Limite le plan à 120 mots");
+      await button("Revenir sans envoyer").click();
+      await expect(review).toHaveCount(0);
+      await expect(answer.getByText(plan, { exact: true })).toBeVisible();
+      await expect(button("Valider le plan et rédiger")).toBeEnabled();
+      expect(mock.requests).toHaveLength(1);
+      const next = edit
+        ? (await prompt.inputValue()) + " Autre point à contrôler."
+        : "";
+      if (edit) await prompt.fill(next);
+      await button("Valider le plan et rédiger").click();
+      await expect(review).not.toContainText("Limite le plan à 120 mots");
+      await button("Confirmer l’envoi").click();
+      await expect(page.locator(".message.assistant")).toHaveCount(2);
+      await expect(prompt).toHaveValue(next);
+      expect(mock.requests).toHaveLength(2);
+    } finally {
+      await mock.close();
+    }
+  });
+
+test("Enregistrer une lettre de mission temporaire, la rouvrir et vérifier les réponses dans Word et le PDF", async ({
+  page,
+}, info) => {
+  test.skip(process.env.CLAUSE_OFFICE_TEST !== "1", "Euro-Office requis.");
+  test.setTimeout(180000);
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const title = "Mission Atelier – lot 42";
+  const calls: string[] = [];
+  await page.route(/\/api\/chat(?:\/preview)?$/, (route) => {
+    calls.push(route.request().url());
+    return route.abort();
+  });
+  const answers = {
+    Destinataire: 'Atelier "du Sud" & associés',
+    "Date de la lettre": "17 juin 2027",
+    "Objet de la mission": "Vérifier le lot <B> et les plans annexés",
+    "Périmètre de l’intervention": "Contrôle de la référence [Bon.pdf, p. 2].",
+    "Travaux et livrables prévus": "Note **interne** et tableau des écarts",
+    "Référence et conditions d’honoraires": "Accord F-$&-12 pour 1 240,50 €",
+    "Prochaine démarche": "Obtenir le plan définitif",
+    "Avocat signataire": "Me Élodie d'Orme",
+  };
+  await page.goto("/app");
+  await button("Modèles juridiques").click();
+  await page
+    .getByRole("button", { name: /Conseil · Rédaction Lettre de mission/ })
+    .click();
+  const form = page.getByRole("dialog", { name: "Lettre de mission" });
+  await form.getByLabel("Session temporaire").check();
+  for (const [label, value] of Object.entries(answers))
+    await form.getByLabel(label).fill(value);
+  await button("Créer une trame Word").click();
+  await expect(page.getByLabel("Titre du document")).toHaveValue(
+    "Lettre de mission — trame",
+  );
+  await expect(button("Enregistrer")).toBeEnabled({ timeout: 90000 });
+  await expect(button("Historique du document")).toBeDisabled();
+  const state = await page.request.get("/api/state", {
+    headers: { "x-peritumia-client": "local" },
+  });
+  expect((await state.json()).drafts).toEqual([]);
+  await page.getByLabel("Titre du document").fill(title);
+  await button("Enregistrer").click();
+  await expect(button("Historique du document")).toBeEnabled({
+    timeout: 30000,
+  });
+
+  // A fresh page rules out exporting a copy that exists only in the open editor.
+  await page.reload();
+  await button("Mes documents").click();
+  await button("Ouvrir " + title).click();
+  const exportWord = button("Exporter en Word");
+  await expect(exportWord).toBeEnabled({ timeout: 90000 });
+  const download = page.waitForEvent("download");
+  await exportWord.click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe(title + ".docx");
+  const path = info.outputPath("mission.docx");
+  await file.saveAs(path);
+  const { value: text } = await mammoth.extractRawText({ path });
+  expect(text).toContain("Destinataire — " + answers.Destinataire);
+  for (const value of Object.values(answers))
+    expect(text.split(value)).toHaveLength(2);
+  expect(text).not.toMatch(/référence indisponible|\[À COMPLÉTER\]|\{\{/u);
+
+  const pdfDownload = page.waitForEvent("download");
+  await button("Exporter en PDF").click();
+  const pdfFile = await pdfDownload;
+  expect(pdfFile.suggestedFilename()).toBe(title + ".pdf");
+  const pdfPath = info.outputPath("mission.pdf");
+  await pdfFile.saveAs(pdfPath);
+  const task = getDocument({
+    data: new Uint8Array(await readFile(pdfPath)),
+    useSystemFonts: true,
+  });
+  try {
+    const pdf = await task.promise;
+    let content = "";
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const { items } = await (await pdf.getPage(i)).getTextContent();
+      content += items.map((item) => ("str" in item ? item.str : "")).join("");
+    }
+    // PDF layout may split words or add line breaks.
+    expect(content.replace(/\s/gu, "")).toBe(text.replace(/\s/gu, ""));
+  } finally {
+    await task.destroy();
+  }
+  expect(calls).toEqual([]);
 });
 
 test("Exporter une déclaration de créance avec son solde et ses justificatifs", async ({

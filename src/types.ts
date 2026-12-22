@@ -28,7 +28,18 @@ export type Piece = {
   contentHash?: string;
   label?: string;
   date?: string;
-  pages: { number: number; text: string; ocr?: boolean }[];
+  pages: {
+    number: number;
+    text: string;
+    ocr?: boolean;
+    mixedPdf?: boolean;
+  }[];
+  ocrRevision?: {
+    sourceId: string;
+    sourceNumber: number;
+    version: number;
+    pages: number[];
+  };
   createdAt: string;
   size: number;
 };
@@ -58,6 +69,7 @@ export type DraftVersion = {
 export type PieceReference = {
   id: string;
   name: string;
+  number?: number;
   originalName?: string;
   pages: number[];
 };
@@ -69,6 +81,11 @@ export type Source = {
 export type Message = {
   role: "user" | "assistant";
   content: string;
+  /** Reviewer information kept outside the proposed text. */
+  notices?: string;
+  documentStage?: "plan" | "draft" | "invalid";
+  /** Locally prepared follow-up. Never submitted without another review. */
+  documentRetry?: string;
   sources?: Source[];
   pieceReferences?: PieceReference[];
   privateEdits?: import("../shared/chat-review").PassageEdit[];

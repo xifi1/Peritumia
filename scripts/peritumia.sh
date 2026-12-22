@@ -399,6 +399,11 @@ case "$ACTION" in
         docker.io/xifi1/peritumia@sha256:*) ;;
         *) die "Référence Docker Hub absente ou invalide dans $HUB_PROFILE." ;;
       esac
+      hub_version=$(sed -n 's/^x-peritumia-version: \([0-9][0-9A-Za-z.-]*\)$/\1/p' "$HUB_PROFILE")
+      source_version=$(sed -n 's/^  "version": "\([0-9][0-9A-Za-z.-]*\)",$/\1/p' "$ROOT/package.json")
+      if [ -n "$hub_version" ] && [ -n "$source_version" ] && [ "$hub_version" != "$source_version" ]; then
+        printf '%s\n' "Attention, --docker-hub sélectionne l’image $hub_version. Pour construire la version $source_version depuis les sources, omettez --docker-hub lors d’une installation neuve."
+      fi
     fi ;;
 esac
 STARTED=$(date +%s)

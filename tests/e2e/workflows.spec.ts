@@ -1,4 +1,4 @@
-import { test, expect } from "./fixtures";
+import { test, expect, seedModel } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 
 test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", async ({
@@ -75,9 +75,7 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
   const requests: any[] = [];
   const filenameA = `reference-${Date.now()}.txt`;
   const filenameB = `nouveau-${Date.now()}.txt`;
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const data = await response.json();
@@ -150,6 +148,23 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
   await page
     .getByRole("button", { name: "Envoyer la demande", exact: true })
     .click();
+  const payload = modal.locator("details").filter({
+    has: page.getByText("Voir le contenu complet du premier envoi", { exact: true }),
+  });
+  await payload.locator("summary").click();
+  await expect(payload).toContainText(filenameA);
+  const excerpt = modal.locator("details").filter({
+    has: page.locator("summary", { hasText: filenameA }),
+  });
+  await excerpt.locator("summary").click();
+  await excerpt.getByRole("button", { name: "Retirer de l’envoi" }).click();
+  await expect(payload).not.toContainText(filenameA);
+  await expect(payload).not.toContainText("100 euros");
+  await expect(payload).toContainText(filenameB);
+  await expect(payload).toContainText("200 euros");
+  await modal.getByRole("button", { name: "Rétablir le passage initial" }).click();
+  await expect(payload).toContainText(filenameA);
+  await expect(payload).toContainText("100 euros");
   await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   await expect(
     page.getByRole("button", { name: "Valider le plan et lancer l’analyse" }),
@@ -184,9 +199,7 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
 test("Relire une demande, masquer un nom et le rétablir dans le brouillon", async ({
   page,
 }) => {
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const json = await response.json();
@@ -258,9 +271,7 @@ test("Relire une demande, masquer un nom et le rétablir dans le brouillon", asy
 test("Le masquage obligatoire signale le passage qui contient une variante du nom", async ({
   page,
 }) => {
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const json = await response.json();

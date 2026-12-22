@@ -1,5 +1,9 @@
 # Installer Peritumia depuis Docker Hub
 
+**Pour tester la RC2**, [construisez l’application depuis ses sources](rc2.md#essayer-la-révision-candidate). Le fichier `compose.docker-hub.yaml` du tag `v0.1.0-rc.2` contient encore l’empreinte RC1. Attendez l’empreinte vérifiée de la RC2 et son kit Compose pour utiliser cette version depuis Docker Hub.
+
+## Image de la RC1
+
 [**xifi1/peritumia**](https://hub.docker.com/r/xifi1/peritumia) propose la RC1 pour Linux AMD64 et ARM64. Utilisez des données fictives. Pour une installation existante, consultez la [procédure de mise à jour](#configuration-et-mises-à-jour) avant tout démarrage.
 
 Dans les [sources du tag GitHub `v0.1.0-rc.1`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.1), l’option `--docker-hub` sélectionne la bêta 11. L’empreinte de l’image RC1 est calculée après la création du tag. Pour [construire la RC1 depuis ces sources](rc1.md#essayer-la-révision-candidate), omettez cette option.
@@ -15,7 +19,7 @@ Pour un [essai local](installation.md), prévoyez Docker avec Compose récent (2
 
 ## Installation depuis le dépôt GitHub
 
-Depuis le [clonage léger de la branche `main`](../README.md#lancer), vérifiez que [compose.docker-hub.yaml](../compose.docker-hub.yaml) indique bien l’empreinte de la RC1 ci-dessus, puis lancez cette commande une seule fois pour une installation locale neuve. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
+Depuis un [clonage de la révision de distribution RC1](https://github.com/xifi1/Peritumia/tree/a4176d9b85d1fc7819699264a499929455421c94), vérifiez que [compose.docker-hub.yaml](../compose.docker-hub.yaml) indique bien l’empreinte de la RC1 ci-dessus, puis lancez cette commande une seule fois pour une installation locale neuve. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
 
 ```sh
 ./scripts/peritumia.sh install --docker-hub
@@ -23,7 +27,7 @@ Depuis le [clonage léger de la branche `main`](../README.md#lancer), vérifiez 
 
 Le lanceur lit l’empreinte dans [compose.docker-hub.yaml](../compose.docker-hub.yaml) et l’enregistre dans `.env.docker`. Il applique automatiquement cette configuration aux trois services Peritumia. Pour un serveur, commencez par `./scripts/peritumia-server.sh init --docker-hub`, puis suivez le [guide du cabinet](serveur-cabinet.md#configurer-linstallation) pour les domaines, la messagerie et le déverrouillage.
 
-Pour installer l’image RC1 depuis l’archive source GitHub du tag, indiquez explicitement son empreinte avec `PERITUMIA_APP_IMAGE` comme ci-dessous. Le kit Compose de la RC1 et la branche `main` intègrent cette empreinte.
+Pour installer l’image RC1 depuis l’archive source GitHub du tag, indiquez explicitement son empreinte avec `PERITUMIA_APP_IMAGE` comme ci-dessous. Le kit Compose de la RC1 intègre cette empreinte.
 
 ## Installation sans Git
 

@@ -1,8 +1,12 @@
 import { PublicError } from "./public-error";
+import { checkedAnswer } from "./assistant-checks";
+import { answerText, reviewNotices } from "./response-review";
+import { OpenlegiError, type SearchFailure } from "./search-failures";
 import { isTrialWorkspace } from "./trial-status";
 import { createReviewedCopy } from "./internal-documents";
 import { sensitiveValues } from "../shared/sensitive";
 import { securityApi } from "./security-center";
+import { aiUsageApi, chatUsage } from "./ai-usage";
 import { recordSecurity, requireAiEnabled } from "./security-log";
 import { appHeaders, clientError } from "./security-http";
 import { officeBrowserUrl } from "./office";
@@ -104,7 +108,7 @@ import {
   resolveConnection,
   checkConnectionAfterRequest,
 } from "./ai-connection";
-import { extractDocument, previewPdfPage } from "./documents";
+import { extractDocument, ocrRevision, previewPdfPage } from "./documents";
 import {
   admitDocumentUpload,
   documentRequestSignal,
@@ -241,6 +245,7 @@ app.use("/api", (req, res, next) => {
   next();
 });
 app.use("/api/security", securityApi);
+app.use("/api/security/ai-usage", aiUsageApi);
 app.use("/api/input-drafts", inputDraftApi);
 app.use("/api/matters", preflightApi);
 app.use("/api/clause-guides", clauseGuideApi);
@@ -363,6 +368,29 @@ app.get("/api/status", (_req, res) => {
         : {},
   });
 });
+// A second tab can change the session cookie before the first tab refreshes
+// its identity. Never apply the first tab's settings to the new member.
+// The authenticated session alone grants access. This optional precondition
+// is discarded by the route schemas and never passed to a provider.
+const memberAtSelection = z.object({ userId: uuid, workspaceId: uuid });
+app.post(
+  ["/api/keys", "/api/models", "/api/chat/preview", "/api/chat"],
+  (req, _res, next) => {
+    if (req.body?.expectedMember !== undefined) {
+      const expected = memberAtSelection.parse(req.body.expectedMember);
+      const active = currentAccess();
+      if (
+        expected.userId !== active.userId ||
+        expected.workspaceId !== active.workspaceId
+      )
+        throw fail(
+          "Le compte ou l’espace actif a changé. Actualisez cet onglet et vérifiez le modèle choisi.",
+          409,
+        );
+    }
+    next();
+  },
+);
 app.post("/api/keys", (req, res) => {
   requireAdmin();
   const b = z
@@ -492,6 +520,7 @@ app.post(
     const temporary = req.body.temporary === "true";
     const signal = documentRequestSignal(res);
     const name = Buffer.from(req.file.originalname, "latin1").toString("utf8");
+    const contentHash = createHash("sha256").update(req.file.buffer).digest("hex");
     if (req.path.endsWith("/page")) {
       if (!name.toLowerCase().endsWith(".pdf"))
         throw fail("Choisissez un PDF.");
@@ -509,12 +538,15 @@ app.post(
       );
       currentAccess(true);
       requireMatter(mid);
-      return void res.json(preview);
+      return void res.json({ ...preview, contentHash });
     }
     const ocrPages = z
       .array(z.coerce.number().int().min(1).max(150))
       .max(150)
       .parse(req.body.ocrPages ? String(req.body.ocrPages).split(",") : []);
+    const sourceId = uuid.optional().parse(req.body.ocrSourceId);
+    if (sourceId && (temporary || !mid || !ocrPages.length))
+      throw fail("Choisissez une pièce du dossier et les pages à corriger.");
     const pages = await extractDocument(
       req.file.buffer,
       name,
@@ -529,12 +561,15 @@ app.post(
       name,
       pages,
       size: req.file.size,
-      contentHash: createHash("sha256").update(req.file.buffer).digest("hex"),
+      contentHash,
       createdAt: now(),
     };
     currentAccess(true);
     requireMatter(mid);
-    res.json(temporary ? piece : saveImportedPiece(piece));
+    const imported = sourceId
+      ? ocrRevision(piece, get<Piece>("pieces", sourceId), ocrPages)
+      : piece;
+    res.json(temporary ? imported : saveImportedPiece(imported));
   },
 );
 app.patch("/api/pieces/:id", (req, res) => {
@@ -695,6 +730,8 @@ app.post("/api/chat", async (req, res) => {
     b,
     stored,
     workflow,
+    documentStage,
+    serviceContract,
     selectedLegi,
     selectedJudilibre,
     decisionRevision,
@@ -751,18 +788,23 @@ app.post("/api/chat", async (req, res) => {
   assertCurrent();
   if (b.matterId)
     auditMatter(b.matterId, "Demande IA confirmée · " + b.provider);
-  const openlegi =
-    research && openlegiConfigured ? await workspaceOpenlegi() : undefined;
+  const searchFailures = new Set<SearchFailure>();
+  let openlegi: Awaited<ReturnType<typeof workspaceOpenlegi>>;
   let onlineUnavailable = false;
   let onlineTools: Awaited<
     ReturnType<NonNullable<typeof openlegi>["getTools"]>
   > = [];
   try {
-    assertCurrent();
-    onlineTools = openlegi ? await openlegi.getTools() : [];
+    if (research && openlegiConfigured) {
+      openlegi = await workspaceOpenlegi();
+      assertCurrent();
+      if (openlegi) onlineTools = await openlegi.getTools();
+    }
   } catch (error) {
     if (!localAvailable) throw error;
-    onlineUnavailable = true;
+    if (error instanceof OpenlegiError) searchFailures.add(error.reason);
+    else if (openlegi) onlineUnavailable = true;
+    else throw error; // Never bypass workspace access and destination checks.
   }
   assertCurrent();
   const tools = [
@@ -802,10 +844,8 @@ app.post("/api/chat", async (req, res) => {
         ? `Analyse ciblée : ${context.pagesIncluded}/${context.pagesTotal} pages sélectionnées.`
         : "Analyse de votre demande…",
     });
-    for (let step = 0; step < 7; step++) {
-      if (res.destroyed) return;
-      const { key, baseUrl } = await resolveConnection(connection);
-      assertCurrent();
+    const trackCall = chatUsage(b.provider, b.model, connection.authMode);
+    const logTransmission = () =>
       recordSecurity("ai", currentAccess(), "success", {
         reference: b.matterId || undefined,
         transmission: {
@@ -828,15 +868,22 @@ app.post("/api/chat", async (req, res) => {
           ],
         },
       });
-      const turn = await generateTurn(
-        b.provider,
-        key,
-        b.model,
-        system,
-        history,
-        step < 6 ? tools : [],
-        baseUrl,
-        connection.authMode,
+    for (let step = 0; step < 7; step++) {
+      if (res.destroyed) return;
+      const { key, baseUrl } = await resolveConnection(connection);
+      assertCurrent();
+      const turn = await trackCall(logTransmission, (meter) =>
+        generateTurn(
+          b.provider,
+          key,
+          b.model,
+          system,
+          history,
+          step < 6 ? tools : [],
+          baseUrl,
+          connection.authMode,
+          meter,
+        ),
       );
       assertCurrent();
       if (!turn.calls.length) {
@@ -844,16 +891,18 @@ app.post("/api/chat", async (req, res) => {
           throw fail(
             "Le modèle n’a pas produit de réponse textuelle. Essayez un autre modèle.",
           );
-        let content = turn.text;
-        if (turn.truncated)
-          content +=
-            "\n\n**Réponse interrompue par la limite du modèle. Demandez une continuation avant de l’utiliser.**";
-        if (onlineUnavailable)
-          content += "\n\n*Openlegi était indisponible pour cette demande.*";
-        if (context.partial)
-          content =
-            "> Analyse partielle : les extraits les plus pertinents du dossier ont été sélectionnés.\n\n" +
-            content;
+        const excerpts = blocks.filter((block) => block.id.startsWith("piece-"));
+        const evidence = context.excerpts.map((item, index) => ({
+          id: item.id,
+          page: item.page,
+          number: stored.find((p) => p.id === item.id)?.number,
+          block: !/\.pdf$/i.test(item.fileName),
+          fileName: excerpts[index].fileName,
+          text: excerpts[index].text.replace(/^\[Pièce : [^\n]*\]\n/, ""),
+        }));
+        const content = b.fileCheck
+          ? checkedAnswer(b.fileCheck, turn.text, evidence, context.partial || turn.truncated)
+          : turn.text;
         const sources = [
           ...localSources.values(),
           ...selectedJudilibre
@@ -863,32 +912,63 @@ app.post("/api/chat", async (req, res) => {
             (s) => ![...localSources.values()].some((l) => l.url === s.url),
           ),
         ];
-        if (!sources.length)
-          content +=
-            "\n\n*Aucune source juridique consultable n’a été obtenue pour cette réponse. Les références restent à vérifier.*";
-        if (localSources.size)
-          content += `\n\n*${legiWarning(legiStatus().exportDate)}*`;
+        const pieceReferences = (
+          workflow?.documents ?? [...stored, ...b.temporaryPieces]
+        )
+          .filter((p) => p.id && pages.has(p.id))
+          .map((p) => {
+            const originalName = [...stored, ...b.temporaryPieces].find(
+              (original) => original.id === p.id,
+            )?.name;
+            return {
+              id: p.id!,
+              number: stored.find((original) => original.id === p.id)?.number,
+              name: maskedName(p.name),
+              pages: pages.get(p.id!)!,
+              ...(originalName && originalName !== maskedName(p.name)
+                ? { originalName }
+                : {}),
+            };
+          });
         const answer: Message = {
           role: "assistant",
-          content,
+          ...answerText(content, {
+            editor: b.temporary && b.editorText !== undefined,
+            reviewed: b.fileCheck ? undefined : blocks,
+            document: documentStage
+              ? {
+                  stage: documentStage,
+                  references: pieceReferences,
+                  wordLimit: blocks.find((block) => block.drafting)?.wordLimit,
+                  serviceContract: serviceContract
+                    ? {
+                        sheet: blocks.find((block) => block.id === "workflow")?.text ?? "",
+                        pages: evidence,
+                      }
+                    : undefined,
+                }
+              : undefined,
+            partial: context.partial && excerpts.some((e) => e.text.trim()),
+            unreadImage: excerpts.some((e) => e.mixedPdf && e.text.trim()),
+            truncated: turn.truncated,
+            onlineUnavailable,
+            localWarning: localSources.size
+              ? legiWarning(legiStatus().exportDate)
+              : undefined,
+            review: b.fileCheck
+              ? undefined
+              : (body) =>
+                  reviewNotices(turn.text, pieceReferences, evidence, sources, {
+                    documentBody: body,
+                    question: blocks.at(-1)?.text,
+                    research,
+                    failed: searchFailures,
+                    attempted: toolNames.length > 0,
+                    legal: b.task === "Recherche juridique",
+                  }),
+          }),
           sources,
-          pieceReferences: (
-            workflow?.documents ?? [...stored, ...b.temporaryPieces]
-          )
-            .filter((p) => p.id && pages.has(p.id))
-            .map((p) => {
-              const originalName = [...stored, ...b.temporaryPieces].find(
-                (original) => original.id === p.id,
-              )?.name;
-              return {
-                id: p.id!,
-                name: maskedName(p.name),
-                pages: pages.get(p.id!)!,
-                ...(originalName && originalName !== maskedName(p.name)
-                  ? { originalName }
-                  : {}),
-              };
-            }),
+          pieceReferences,
           ...(review.aliases.length ? { privateAliases: review.aliases } : {}),
           ...(Object.keys(review.edits).length
             ? {
@@ -960,13 +1040,15 @@ app.post("/api/chat", async (req, res) => {
           throw fail(
             "Le modèle a demandé un outil hors du périmètre approuvé.",
           );
+        const local =
+          localAvailable && legiTools.some((t) => t.name === call.name);
         send({
           type: "status",
-          text: `Recherche ${call.name.endsWith("_legi_local") ? "LEGI local" : "Openlegi"} : ${call.name.replaceAll("_", " ")}…`,
+          text: `Recherche ${local ? "LEGI local" : "Openlegi"} : ${call.name.replaceAll("_", " ")}…`,
         });
         let text: string;
         try {
-          if (legiTools.some((t) => t.name === call.name) && localAvailable) {
+          if (local) {
             text = callLegiTool(call.name, call.arguments);
             if (call.name === "lire_article_legi_local") {
               const a = requireLegi().article(String(call.arguments.id));
@@ -981,25 +1063,28 @@ app.post("/api/chat", async (req, res) => {
             if (
               sensitiveValues([{ text: JSON.stringify(call.arguments) }]).length
             )
-              throw fail(
-                "Recherche suspendue pour protéger les coordonnées.",
-                403,
-              );
+              throw new OpenlegiError("blockedQuery", 403);
             text = await openlegi.callTool(
               call.name,
               call.arguments,
               assertCurrent,
             );
             if (sensitiveValues([{ text }]).length)
-              throw fail(
-                "Résultat non transmis pour protéger les données sensibles.",
-                403,
-              );
+              throw new OpenlegiError("blockedResult", 403);
             sourceText += "\n" + text;
           }
           toolNames.push(call.name);
-        } catch {
+        } catch (error) {
           assertCurrent();
+          searchFailures.add(
+            local
+              ? "local"
+              : error instanceof OpenlegiError
+                ? error.reason
+                : "unavailable",
+          );
+          // Neither the remote diagnostic nor the local cause belongs in the
+          // model history. Keep the instruction to abstain for every failure.
           text =
             "Échec de la recherche. Source indisponible : ne pas inventer de référence.";
         }

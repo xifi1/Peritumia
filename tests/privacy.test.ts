@@ -6,13 +6,15 @@ import {
   type ChatPreview,
 } from "../shared/chat-review";
 import { spawn } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import type { State } from "../src/types";
 test(
   "Conversation complète: sauvegarde normale, aucune sauvegarde temporaire, clé absente en clair du disque",
   { timeout: 30000 },
-  async () => {
+  async (t) => {
     const dir = mkdtempSync(join(tmpdir(), "peritumia-privacy-"));
     const port = 3399;
     const child = spawn(
@@ -127,7 +129,7 @@ test(
             pages: [{ number: 1, text: "Dossier de Louis Dupuis." }],
           },
         ],
-        editorText: "Courrier pour Louis Dupuis",
+        editorText: "Courrier pour Louis Dupuis, article 1353 du Code civil.",
       };
       reviewBody.workflow.documentIds.push(reviewBody.temporaryPieces[0].id);
       const reviewResponse = await request("/chat/preview", reviewBody);
@@ -158,6 +160,12 @@ test(
         expected.system,
         /Fiche \(JSON\)|⟦Client A⟧|preuve\.txt|Courrier pour/,
       );
+      assert.ok(
+        expected.system.startsWith(readFileSync("server/cabinet-prompt.md", "utf8").trim()),
+      );
+      assert.match(expected.system, /tableau JSON/);
+      assert.match(expected.system, /chaque pseudonyme à l’identique/);
+      assert.match(expected.system, /recherches complémentaires sont désactivées/);
       const contextMessage = JSON.parse(expected.history[0].content);
       assert.equal(expected.history[0].role, "user");
       assert.ok(
@@ -197,10 +205,11 @@ test(
         .at(-1);
       assert.equal(reply.type, "done");
       assert.deepEqual(reply.message.privateAliases, review.aliases);
-      assert.deepEqual(
-        JSON.parse(reply.message.content.split("\n\n")[0]),
-        expected,
+      assert.match(
+        reply.message.notices,
+        /Recherche complémentaire désactivée/,
       );
+      assert.deepEqual(JSON.parse(reply.message.content), expected);
       assert.equal(
         (await (await request("/state")).json()).conversations.length,
         0,
@@ -282,6 +291,8 @@ test(
       assert.equal(resumed.workflow.planApproved, true);
       assert.equal(resumed.guided, true);
       assert.equal(resumed.messages.length, 4);
+      assert.equal(resumed.messages[1].documentStage, "plan");
+      assert.equal(resumed.messages[3].documentStage, "draft");
       assert.deepEqual(
         resumed.messages[1].pieceReferences,
         references,
@@ -315,6 +326,225 @@ test(
       assert.ok(!disk.includes(Buffer.from(fakeKey)));
       assert.ok(!disk.includes(Buffer.from("SECRET TEMPORAIRE")));
       assert.ok(!disk.includes(Buffer.from("FICHE TEMPORAIRE")));
+      await t.test("Après validation du plan, le projet respecte la relecture des sources et la limite d’origine", async () => {
+        const pdf = {
+          id: crypto.randomUUID(),
+          name: "Offre.pdf",
+          pages: [{number: 1, text: "Toute prestation supplémentaire fera l’objet d’un accord écrit."}],
+        };
+        const data = {
+          ...body, model: "service-draft-test", temporary: true,
+          messages: [
+            {role: "user", content: "Après validation, rédige en moins de 350 mots."},
+            {role: "assistant", content: "Les parties conviennent d’une obligation de confidentialité."},
+            {role: "user", content: "Je valide le plan."},
+          ],
+          pieceIds: [], temporaryPieces: [pdf],
+          workflow: {
+            templateId: "contrat-prestation", planApproved: true, documentIds: [pdf.id],
+            answers: {
+              parties: "Maison Pin et Studio Boréal", position: "Maison Pin",
+              services: "Relevé de quatre locaux", commercial: "Forfait sur devis",
+              constraints: "Les parties conviennent d’une obligation de confidentialité.",
+            },
+          },
+        };
+        async function send(model: string, edits: Record<string, string>) {
+          const input = { ...data, model };
+          const response = await request("/chat/preview", input);
+          assert.equal(response.status, 200);
+          const preview: ChatPreview = await response.json();
+          const sheet = preview.blocks.find((block) => block.id === "workflow")!;
+          assert.match(sheet.text, /Reprendre uniquement les engagements établis/);
+          assert.doesNotMatch(sheet.text, /Proposer les clauses adaptées/);
+          const sent = await request("/chat", {
+            ...input, review: { digest: preview.digest, edits, aliases: [], research: false },
+          });
+          const stream = await sent.text();
+          const done = JSON.parse(stream.trim().split("\n").at(-1)!);
+          assert.equal(done.type, "done", stream);
+          return done.message;
+        }
+        assert.equal((await send(data.model, {})).documentStage, "draft");
+        const redacted = await send(data.model, { workflow: "", "piece-0": "La réception doit être écrite." });
+        assert.equal(redacted.documentStage, "invalid");
+        assert.match(redacted.notices, /confidentialité/);
+        assert.match(redacted.notices, /accord écrit/);
+        const long = await send("word-limit-test", {});
+        assert.equal(long.documentStage, "invalid");
+        assert.match(long.notices, /350 mots.*349/);
+        assert.equal(long.content.split(" ").length, 350);
+        assert.match(long.documentRetry, /349 mots/);
+      });
+      await t.test(
+        "Lettre de mission en mode direct et après validation du plan",
+        async () => {
+          const letter = {
+            ...body,
+            model: "letter-draft",
+            task: "Recherche juridique",
+            guided: false,
+            pieceIds: [],
+            messages: [
+              { role: "user", content: "Préparez la lettre de mission." },
+            ],
+            workflow: {
+              templateId: "lettre-mission",
+              answers: {
+                recipient: "Société Azur fictive",
+                date: "15 décembre 2026",
+                subject: "Bail des locaux",
+                scope: "Examen du projet de bail",
+                deliverables: "Note de synthèse",
+                fees: "À convenir",
+                nextStep: "Transmettre le projet",
+                signatory: "Me Exemple",
+              },
+              documentIds: [],
+              planApproved: false,
+            },
+          };
+          async function sendAndReload(input: object) {
+            const response = await sendReviewed(input);
+            const stream = await response.text();
+            assert.equal(response.status, 200, stream);
+            const done = JSON.parse(stream.trim().split("\n").at(-1)!);
+            assert.equal(done.type, "done", stream);
+            const state: State = await (await request("/state")).json();
+            const saved = state.conversations.find(
+              (c) => c.id === done.conversationId,
+            );
+            assert.ok(saved);
+            assert.equal(saved.workflow?.templateId, "lettre-mission");
+            assert.deepEqual(saved.messages.at(-1), done.message);
+            return saved;
+          }
+          const document =
+            "# Lettre de mission\n\nNous examinerons votre bail.";
+          const direct = await sendAndReload(letter);
+          const plan = await sendAndReload({
+            ...letter,
+            model: "letter-plan",
+            guided: true,
+          });
+          assert.equal(plan.messages[1].documentStage, "plan");
+          assert.equal(
+            plan.messages[1].content,
+            "Plan proposé — Mission, honoraires et calendrier.",
+          );
+          const guided = await sendAndReload({
+            ...letter,
+            guided: true,
+            conversationId: plan.id,
+            messages: [
+              ...plan.messages,
+              { role: "user", content: "Plan validé, rédigez la lettre." },
+            ],
+            workflow: { ...letter.workflow, planApproved: true },
+          });
+          assert.equal(guided.id, plan.id);
+          assert.equal(guided.workflow?.planApproved, true);
+          assert.deepEqual(guided.messages.slice(0, 2), plan.messages);
+          for (const conversation of [direct, guided]) {
+            const message = conversation.messages.at(-1)!;
+            assert.equal(message.documentStage, "draft");
+            assert.equal(message.content, document);
+            assert.match(message.notices ?? "", /Vérifier la date\./);
+            assert.match(message.notices ?? "", /Confirmer les honoraires\./);
+          }
+          for (const model of ["letter-unmarked", "letter-reference"]) {
+            const invalid = await sendAndReload({ ...letter, model });
+            const message = invalid.messages.at(-1)!;
+            assert.equal(message.documentStage, "invalid");
+            if (model === "letter-reference") {
+              assert.equal(
+                message.content,
+                [
+                  "Vérifier la date.",
+                  "<<<DOCUMENT>>>",
+                  document + " [contexte, bloc 1]",
+                  "<<<FIN_DOCUMENT>>>",
+                  "Confirmer les honoraires.",
+                ].join("\n"),
+              );
+              assert.match(message.notices ?? "", /introuvable/);
+            } else {
+              assert.equal(message.content, document);
+              assert.match(message.notices ?? "", /distinguer le projet/);
+            }
+          }
+        },
+      );
+      await t.test(
+        "Retirer le seul extrait d’une pièce exclut aussi son nom de l’envoi du modèle",
+        async () => {
+          const removed = {
+            id: crypto.randomUUID(),
+            name: "Annexe confidentielle.docx",
+            pages: [{ number: 1, text: "Contenu réservé de l’annexe." }],
+          };
+          const input = {
+            ...body,
+            model: "privacy-review-test",
+            temporary: true,
+            temporaryPieces: [removed],
+            workflow: {
+              ...body.workflow,
+              documentIds: [piece.id, removed.id],
+            },
+          };
+          const response = await request("/chat/preview", input);
+          assert.equal(response.status, 200);
+          const preview: ChatPreview = await response.json();
+          const excerpt = preview.blocks.find(
+            (b) => b.fileName === removed.name,
+          );
+          const sheet = preview.blocks.find((b) => b.id === "workflow");
+          assert.ok(excerpt && sheet);
+          assert.ok(excerpt.text.includes(removed.pages[0].text));
+          assert.ok(!sheet.text.includes(removed.name));
+          const legacy = sheet.text.replace(
+            "\nNe pas supposer",
+            `\nDocuments dans l’ordre de travail : ${JSON.stringify([piece.name, removed.name])}.\nNe pas supposer`,
+          );
+          assert.equal(sheet.fingerprint, createHash("sha256")
+            .update(JSON.stringify(["system", legacy])).digest("hex"));
+          for (const masked of [false, true]) {
+            const edits: Record<string, string> = { [excerpt.id]: "" };
+            if (masked)
+              edits.workflow = legacy.replace(
+                body.workflow.answers.facts,
+                "Chronologie rectifiée",
+              );
+            const review = {
+              digest: preview.digest,
+              edits,
+              aliases: masked
+                ? [{ original: removed.name, alias: "Annexe masquée" }]
+                : [],
+              research: false,
+            };
+            const sent = await request("/chat", { ...input, review });
+            const stream = await sent.text();
+            assert.equal(sent.status, 200, stream);
+            const done = JSON.parse(stream.trim().split("\n").at(-1)!);
+            assert.equal(done.type, "done", stream);
+            const payload = JSON.parse(done.message.content);
+            assert.deepEqual(
+              payload,
+              providerContent(reviewedBlocks(preview.blocks, review), false),
+            );
+            const actual = JSON.stringify(payload);
+            assert.ok(!actual.includes(removed.name));
+            assert.ok(!actual.includes(removed.pages[0].text));
+            assert.doesNotMatch(actual, /Annexe masquée/);
+            if (masked) assert.match(actual, /Chronologie rectifiée/);
+            assert.ok(actual.includes(piece.name));
+            assert.ok(actual.includes(piece.pages[0].text));
+            assert.deepEqual(done.message.pieceReferences, references);
+          }
+        },
+      );
     } finally {
       child.kill("SIGTERM");
       await new Promise<void>((r) => {

@@ -59,8 +59,12 @@ deploy/*
 !scripts/backup-cabinet.mjs
 !scripts/setup-euro-office.mjs
 !docs/beta11.md
+!docs/connexions-ia.md
 !docs/docker-hub.md
 !docs/installation.md
 !docs/rc1.md
+!docs/rc2.md
+!docs/recette-prompt-cabinet.md
 !docs/recette-rc1.md
+!docs/recette-rc2.md
 !docs/serveur-cabinet.md

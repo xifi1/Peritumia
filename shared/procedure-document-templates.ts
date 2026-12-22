@@ -58,7 +58,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Objet de la demande",
-        "À l’attention de {{Destinataire de la demande}}\n{{Affaire et date du courrier}}\nJ’interviens pour {{Partie pour laquelle vous intervenez}} et souhaite éclaircir le point suivant.\n{{Point à éclaircir}}",
+        "Destinataire — {{Destinataire de la demande}}\n{{Affaire et date du courrier}}\nJ’interviens pour {{Partie pour laquelle vous intervenez}} et souhaite éclaircir le point suivant.\n{{Point à éclaircir}}",
         "Vérifier le destinataire approprié et limiter le contexte aux informations nécessaires à la demande.",
       ),
       documentSection(
@@ -259,7 +259,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Référence de la décision",
-        "À l’attention de {{Greffe ou service destinataire}}\nJe sollicite une copie de la décision identifiée par les éléments suivants.\n{{Éléments d’identification de la décision}}",
+        "Destinataire — {{Greffe ou service destinataire}}\nJe sollicite une copie de la décision identifiée par les éléments suivants.\n{{Éléments d’identification de la décision}}",
         "Vérifier la juridiction, les références du dossier et, s’il en existe, le formulaire ou le canal propre au service.",
       ),
       documentSection(
@@ -326,7 +326,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Demande de médiation",
-        "À l’attention de {{Médiateur ou organisme sollicité}}\nJe sollicite votre intervention dans le différend entre les interlocuteurs suivants.\nDemandeur\n{{Demandeur et coordonnées}}\nAutre partie\n{{Autre partie concernée}}",
+        "Destinataire — {{Médiateur ou organisme sollicité}}\nJe sollicite votre intervention dans le différend entre les interlocuteurs suivants.\nDemandeur\n{{Demandeur et coordonnées}}\nAutre partie\n{{Autre partie concernée}}",
         "Vérifier la compétence du médiateur, ses modalités de saisine et les démarches préalables propres au dispositif.",
       ),
       documentSection(
@@ -398,7 +398,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Décision dont le réexamen est demandé",
-        "À l’attention de {{Autorité auteure de la décision}}\n{{Personne concernée et coordonnées}}\nJe vous adresse un recours gracieux concernant la décision suivante.\n{{Décision contestée}}\n{{Éléments de notification ou de réception}}",
+        "Destinataire — {{Autorité auteure de la décision}}\n{{Personne concernée et coordonnées}}\nJe vous adresse un recours gracieux concernant la décision suivante.\n{{Décision contestée}}\n{{Éléments de notification ou de réception}}",
         "Vérifier la nature du recours, son destinataire, les voies indiquées dans la décision et l’existence éventuelle d’une procédure spéciale.",
       ),
       documentSection(
@@ -490,7 +490,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Destinataire et procédure",
-        "À l’attention de {{Mandataire ou liquidateur destinataire}}\nProcédure concernée\n{{Débiteur et jugement d’ouverture}}\nCréancier déclarant\n{{Créancier et représentant}}",
+        "Destinataire — {{Mandataire ou liquidateur destinataire}}\nProcédure concernée\n{{Débiteur et jugement d’ouverture}}\nCréancier déclarant\n{{Créancier et représentant}}",
         "Vérifier le jugement, l’avis publié ou l’avertissement reçu, le pouvoir du déclarant, la procédure et le régime applicable à la nature et à la date de naissance de la créance. Déterminer le délai et le destinataire pour ce dossier.",
       ),
       documentSection(
@@ -577,7 +577,7 @@ export const procedureDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Dossier et intervention sollicitée",
-        "À l’attention de {{Étude destinataire}}\n{{Client et référence du dossier}}\nJe vous remercie de me confirmer que votre étude peut se charger de l’intervention suivante.\n{{Acte ou intervention demandé}}",
+        "Destinataire — {{Étude destinataire}}\n{{Client et référence du dossier}}\nJe vous remercie de me confirmer que votre étude peut se charger de l’intervention suivante.\n{{Acte ou intervention demandé}}",
         "Vérifier l’étendue des instructions du client et la compétence de l’étude pour l’acte envisagé.",
       ),
       documentSection(

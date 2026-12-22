@@ -113,6 +113,12 @@ Dans une conversation, une image citée en Markdown est représentée par sa lé
 
 Le mode temporaire évite la sauvegarde de la conversation et des nouveaux imports dans Peritumia ; il ne supprime ni les documents déjà enregistrés, ni les copies détenues par un fournisseur ou l’éditeur. Enregistrer un document issu de cette session est une action persistante.
 
+### Suivi de la consommation IA
+
+Chaque tentative d’envoi au modèle, y compris en session temporaire, laisse une trace dans la base chiffrée de l’installation. Le [suivi de la consommation](connexions-ia.md#consommation-et-plafond-ia) regroupe les appels par espace et par identifiant aléatoire de demande. Il conserve l’ordre et l’heure des appels, le fournisseur, le mode de connexion, le modèle reconnu, l’état de l’appel, les compteurs de jetons et les montants estimés ou réservés. Il ne contient aucun texte de conversation, résultat d’outil, nom de fichier, secret, identifiant de membre ou de dossier. L’heure d’un appel peut permettre de le rapprocher d’une activité connue.
+
+Seuls les administrateurs de l’espace peuvent consulter ces compteurs. Le mois en cours et le mois précédent sont disponibles en UTC. Le serveur supprime les appels plus anciens au démarrage puis toutes les 24 heures de fonctionnement. La suppression d’une conversation ne supprime pas ses compteurs. Le réglage du plafond et son numéro de révision persistent entre les mois. La suppression de l’espace efface ces données de la base active. Les sauvegardes et les données détenues par les fournisseurs suivent leurs propres règles de conservation.
+
 ## E-mails du serveur de cabinet
 
 L’exploitant configure son SMTP. Ce prestataire reçoit l’adresse du destinataire, l’objet, le nom du cabinet pour une invitation et un lien personnel ; aucun dossier, pièce ou contenu juridique n’est inclus. La conservation chez le prestataire dépend de son contrat, distinct de la conservation d’un an des e-mails reçus par l’éditeur du site public.

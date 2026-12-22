@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Revue du 15 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
+Revue du 22 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -31,7 +31,8 @@ Revue du 15 décembre 2026. Les priorités exprimées sont les fonctions métier
 - [x] Travaux du dossier regroupés, recherchables et filtrables.
 - [x] Quatre dossiers fictifs et sept pièces pour qualifier recherche, analyse, comparaison et acte ; contrôles techniques sans IA et grilles de relecture (`docs/qualification-metier.md`).
 - Contrôle du 9 décembre 2026. Les quatre dossiers sont passés avec `npm run test:metier`, ainsi que le contrôle d’absence de sortie réseau. La qualité des productions IA reste à qualifier.
-- [ ] Campagne réelle OpenAI, Anthropic et Mistral : différée à la demande de l’utilisateur, sans appel ni dépense IA pour le moment.
+- [x] Essayer l’assistant avec OpenAI sur des dossiers fictifs pendant la préparation de la RC2.
+- [ ] Étendre l’évaluation métier à Anthropic et Mistral.
 - [ ] Essais représentatifs relus par un professionnel du droit français.
 
 Les modèles sont des supports de rédaction ; les références applicables sont recherchées et vérifiées au moment du travail.
@@ -290,3 +291,15 @@ La RC1 est réservée aux essais sur données fictives. Les [retours des pilotes
 - [x] Répéter sur des données fictives la mise à niveau depuis la bêta 11 publiée, la restauration chiffrée et le retour arrière avec réapplication des révocations.
 - [x] Ajouter à la CI les contrôles de reprise, de concordance avec Git et de cohérence des inventaires et rapports des quatre images.
 - [ ] Vérifier les images des architectures cibles, les parcours du serveur HTTPS et les preuves de compilation avant publication.
+
+## 14. Deuxième version candidate · [RC2](docs/rc2.md) · 0.1.0-rc.2
+
+La [fiche de recette RC2](docs/recette-rc2.md) complète les parcours de la RC1. Les essais portent sur des dossiers fictifs et demandent une relecture des pièces et des projets.
+
+- [x] Laisser l’utilisateur ou l’administrateur choisir le modèle d’IA, sans présélection ni changement automatique de mode de facturation.
+- [x] Appliquer les [consignes du cabinet](docs/recette-prompt-cabinet.md) à la conversation, à la rédaction guidée et à l’assistant Word.
+- [x] Vérifier le retrait des pièces avant l’envoi et distinguer les avertissements de l’application du texte à transférer dans Word.
+- [x] Contrôler les citations, ouvrir les plages de pages citées et proposer de raccourcir un plan sur demande.
+- [ ] Faire relire les projets et leurs renvois par les pilotes et un praticien.
+- [x] Tester les migrations directes depuis la RC1 et la bêta 11 sur des bases chiffrées temporaires, puis restaurer les sauvegardes et réappliquer les révocations.
+- [ ] Vérifier les images de distribution sur les architectures cibles et répéter la restauration Docker sur la révision retenue.

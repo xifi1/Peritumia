@@ -500,7 +500,7 @@ export const commercialDocumentTemplates: WorkflowTemplate[] = [
     sections: [
       documentSection(
         "Correspondance",
-        "{{Expéditeur de la notification}}\nÀ l’attention de\n{{Destinataire de la notification}}\n{{Date et mode d’envoi prévus}}",
+        "{{Expéditeur de la notification}}\nDestinataire — {{Destinataire de la notification}}\n{{Date et mode d’envoi prévus}}",
         "Vérifier les coordonnées, le mode de notification, le préavis applicable et la date pertinente pour l’envoi ou la réception.",
       ),
       documentSection(

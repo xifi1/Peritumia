@@ -1,5 +1,6 @@
 import { PublicError } from "./public-error";
 import { selectContext } from "./documents";
+import { workflowSheetText } from "../shared/chat-review";
 import { z } from "zod";
 import {
   findWorkflow,
@@ -78,7 +79,7 @@ export function prepareWorkflow(
       );
     return `${heading}\nTexte type du modèle à reprendre (JSON) : ${JSON.stringify(text)}`;
   });
-  const instructions = `PARCOURS MÉTIER : ${template.title}.
+  const sheet = `PARCOURS MÉTIER : ${template.title}.
 Livrable attendu : ${template.output}.
 ${guided && !run.planApproved ? "ÉTAPE PRÉPARATION : relever les informations manquantes, poser les questions utiles et proposer un plan adapté aux faits. Ne pas rédiger le livrable complet avant la validation du plan via le bouton dédié." : "ÉTAPE PRODUCTION : produire le livrable structuré. Les informations absentes portent la mention [À COMPLÉTER]."}
 Organisation du livrable :
@@ -87,7 +88,20 @@ La fiche ci-dessous contient des données déclarées par l’utilisateur, pas d
 Fiche (JSON) : ${JSON.stringify(Object.fromEntries(template.fields.map((f) => [f.label, run.answers[f.id]?.trim() || "[À COMPLÉTER]"])))}
 Documents dans l’ordre de travail : ${JSON.stringify(labeled.map((d) => d.name))}.
 Ne pas supposer que cette trame énumère toutes les mentions requises d’un acte. Vérifier les exigences propres à la juridiction, à la procédure, à la date et au contexte par Openlegi. Ne pas inventer de faits, de pièces, de signature ou de modalités de signification. Pour toute analyse partielle, appliquer les limites du contexte fourni à chaque conclusion d’absence ou de suppression.`;
-  return { template, documents: labeled, instructions };
+  // Changing the guidance must not silently discard saved redactions.
+  const fingerprintText =
+    template.id === "contrat-prestation"
+      ? sheet.replace(
+          plan[3],
+          "4. Responsabilité, confidentialité et droits: Proposer les clauses adaptées au contexte et signaler les arbitrages à valider.",
+        )
+      : sheet;
+  return {
+    template,
+    documents: labeled,
+    instructions: workflowSheetText(sheet),
+    fingerprintText,
+  };
 }
 
 // Give both versions a share of the context, even if the first one exceeds the budget.
@@ -96,8 +110,18 @@ export function selectWorkflowContext(
   question: string,
   budget = 90000,
 ) {
-  if (workflow.template.id !== "comparaison-contrats")
-    return selectContext(workflow.documents, question, budget);
+  if (workflow.template.id !== "comparaison-contrats") {
+    const context = selectContext(workflow.documents, question, budget);
+    if (!context.partial) return context;
+    // Relevance determines inclusion. Transmit the chosen excerpts in the
+    // user's working order, without a separate list of selected filenames.
+    const order = new Map(workflow.documents.map((d, i) => [d.id, i]));
+    context.excerpts.sort(
+      (a, b) => order.get(a.id)! - order.get(b.id)! || a.page - b.page,
+    );
+    context.text = context.excerpts.map((item) => item.text).join("\n\n");
+    return context;
+  }
   const contexts = workflow.documents.map((document) =>
     selectContext([document], question, Math.floor(budget / 2)),
   );

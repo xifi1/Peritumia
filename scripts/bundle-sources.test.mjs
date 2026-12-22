@@ -37,10 +37,14 @@ test("Les sources distribuées incluent les éléments de reconstruction et éca
     "compose.yaml",
     "compose.server.yaml",
     "docs/beta11.md",
+    "docs/connexions-ia.md",
     "docs/docker-hub.md",
     "docs/installation.md",
     "docs/rc1.md",
+    "docs/rc2.md",
+    "docs/recette-prompt-cabinet.md",
     "docs/recette-rc1.md",
+    "docs/recette-rc2.md",
     "deploy/images/euro-office/Dockerfile",
     "LICENSE",
     "NOTICE",
@@ -52,15 +56,17 @@ test("Les sources distribuées incluent les éléments de reconstruction et éca
     assert.ok(names.has(name), name);
 });
 
-test("Docker sélectionne les fichiers Compose et de déploiement sans parcourir le corpus LEGI", () => {
+test("Docker sélectionne les guides, les fichiers Compose et de déploiement sans parcourir le corpus LEGI", () => {
   const rules = readFileSync(".dockerignore", "utf8").split(/\r?\n/);
   for (const rule of rules.filter((line) => line.startsWith("!")))
     assert.doesNotMatch(rule.split("/")[0], /[*?\[]/, rule);
   const files = readFileSync("scripts/application-sources.txt", "utf8")
     .split(/\r?\n/)
-    .filter((name) => /^(compose[.]|deploy\/)/.test(name));
+    .filter((name) => /^(compose[.]|deploy\/|docs\/)/.test(name));
   assert.deepEqual(
-    rules.filter((line) => /^!(compose[.]|deploy\/.+)/.test(line)).sort(),
+    rules
+      .filter((line) => /^!(compose[.]|deploy\/.+|docs\/.+)/.test(line))
+      .sort(),
     files.map((name) => "!" + name).sort(),
   );
 });

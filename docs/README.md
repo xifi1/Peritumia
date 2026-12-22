@@ -1,16 +1,18 @@
 # Documentation de Peritumia
 
-[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [Bêta 11](beta11.md) · [Version précédente 10.2](beta10.md)
+[Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [RC1](rc1.md) · [Bêta 11](beta11.md) · [Bêta 10.2](beta10.md)
 
-**0.1.0-rc.1 · Première version candidate** · [Tester la RC1 et la reprise](rc1.md) · [Consigner les essais des pilotes et du praticien](recette-rc1.md)
+**0.1.0-rc.2 · Deuxième version candidate** · [Tester la RC2 et la reprise](rc2.md) · [Consigner les essais des pilotes et du praticien](recette-rc2.md)
 
 ## Pour commencer
 
-Cette documentation couvre la **RC1 et les bêtas 10 et 11**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+Cette documentation couvre la **RC2, la RC1 et les bêtas 10 et 11**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
-1. Vérifiez les [prérequis du poste](installation.md#prérequis), puis essayez la RC1 sur des données fictives avec [l’image Docker Hub](docker-hub.md) ou [les sources du tag GitHub](rc1.md#essayer-la-révision-candidate). Vérifiez et mettez à l’abri le kit de secours.
+1. Vérifiez les [prérequis du poste](installation.md#prérequis), puis essayez la RC2 sur des données fictives depuis [les sources du tag GitHub](rc2.md#essayer-la-révision-candidate). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
 3. [Explorez les rubriques d’un dossier](beta5.md) avec des pièces fictives, puis [vérifiez les dates et les montants](analyse-dossier.md) dans les passages d’origine.
+
+**RC2** · [Choisir son modèle et suivre les appels](connexions-ia.md) · [Vérifier les réponses de l’assistant](recette-prompt-cabinet.md) · [Essayer la rédaction et Euro-Office](recette-rc2.md#rédaction-et-euro-office)
 
 **Bêta 11** · [Revue globale des 75 fonctionnalités](legal/revue-globale.md) · [Corrections de la revue juridique](legal/suivi-beta11.md) · [Importer une arborescence et relire dans Word](import-et-commentaires.md) · [Contrôler des écritures et analyser un jugement](analyse-dossier.md) · [Fiches clients, facturation et absences](cabinet.md)
 
@@ -37,6 +39,7 @@ Cette documentation couvre la **RC1 et les bêtas 10 et 11**. Pour une installat
 ## Administrer une installation
 
 - [Dépôt Docker Hub](https://hub.docker.com/r/xifi1/peritumia) · [Image publiée, kit Compose et empreintes](docker-hub.md)
+- [Passage de la RC1 à la RC2 et retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
 - [Passage de la bêta 11 à la RC1 et retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
 - [Passage à la bêta 11](beta11.md#avant-de-changer-de-version) · [Contrôle des images Docker](security/images.md) · [Clés d’accès et sessions](security/comptes.md) · [Centre de sécurité](security/centre.md)
 - [Contrôles du cabinet](security/cabinet.md) · [Vérification des pièces](security/pieces.md) · [Sauvegardes et isolation](security/exploitation.md)

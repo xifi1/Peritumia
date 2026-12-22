@@ -1,5 +1,5 @@
 import { openMatterSection } from "./matter-navigation";
-import { test, expect } from "./fixtures";
+import { test, expect, seedModel } from "./fixtures";
 import mammoth from "mammoth";
 import { readFile } from "node:fs/promises";
 const headers = { "x-peritumia-client": "local" };
@@ -8,9 +8,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
   request,
 }) => {
   test.setTimeout(120000);
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "test-model"),
-  );
+  await seedModel(page, "openai", "test-model");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const data = await response.json();
@@ -18,6 +16,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
     await route.fulfill({ response, json: data });
   });
   let editorContext = "";
+  const notice = "Recherche complémentaire désactivée pour cet envoi.";
   await page.route("**/api/chat", async (route) => {
     editorContext = route.request().postDataJSON().editorText;
     await route.fulfill({
@@ -28,6 +27,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
           message: {
             role: "assistant",
             content: "Proposition simulée pour vérifier l’insertion.",
+            notices: "> " + notice,
           },
         }) + "\n",
     });
@@ -125,6 +125,9 @@ test("Dossier, import, éditeur, export et persistance", async ({
       }),
     ).toBeVisible();
     expect(editorContext).toContain("Premier paragraphe de démonstration.");
+    await expect(
+      page.getByRole("note", { name: /Points à vérifier/ }),
+    ).toContainText(notice);
     await page
       .getByRole("button", { name: "Ajouter à la fin du document" })
       .click();
@@ -154,6 +157,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
     ).value;
     expect(content).toContain("Premier paragraphe de démonstration.");
     expect(content).toContain("Proposition simulée pour vérifier l’insertion.");
+    expect(content).not.toContain(notice);
     const pdfDownload = page.waitForEvent("download");
     await page.getByRole("button", { name: "Exporter en PDF" }).click();
     const pdf = await pdfDownload;
@@ -210,7 +214,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       () =>
         new Promise((resolve) => {
           (window as any).Asc.plugin.callCommand(
-            new Function("Api.GetDocument().GetRange(0, 7).Select();"),
+            new Function("Api.GetDocument().GetRange(8, 18).Select();"),
             false,
             false,
             resolve,
@@ -223,7 +227,35 @@ test("Dossier, import, éditeur, export et persistance", async ({
     const selectionRequest = page.waitForRequest("**/api/chat");
     await page.getByRole("button", { name: "Envoyer", exact: true }).click();
     await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
-    expect((await selectionRequest).postDataJSON().editorText).toBe("Premier");
+    expect((await selectionRequest).postDataJSON().editorText).toBe(
+      "paragraphe",
+    );
+    await page.getByRole("button", { name: "Comparer avant et après" }).click();
+    const comparison = page.getByRole("dialog", {
+      name: "Vérifier les modifications",
+    });
+    await expect(comparison.getByRole("note")).toContainText(notice);
+    await expect(comparison.getByLabel(/Après · §/)).toHaveValue(
+      "Proposition simulée pour vérifier l’insertion.",
+    );
+    // Replace a single word inline. The paragraph on both sides must survive.
+    const literal = `texte de l'atelier "du Sud"`;
+    await comparison.getByLabel(/Après · §/).fill(literal);
+    await comparison.getByLabel(/suivi des modifications/).uncheck();
+    await comparison.getByRole("button", { name: "Accepter" }).click();
+    await expect(
+      comparison.getByText("Remplacement transmis à Word."),
+    ).toBeVisible();
+    await comparison
+      .getByRole("button", { name: "Retour au document" })
+      .click();
+    const replacement = page.waitForEvent("download");
+    await page.getByRole("button", { name: "Exporter en Word" }).click();
+    const revised = await mammoth.extractRawText({
+      path: (await (await replacement).path())!,
+    });
+    expect(revised.value).toContain(`Premier ${literal} de démonstration.`);
+    expect(revised.value).not.toContain(notice);
     await page.setViewportSize({ width: 390, height: 844 });
     await expect(
       page.getByText("Euro-Office connecté", { exact: true }),

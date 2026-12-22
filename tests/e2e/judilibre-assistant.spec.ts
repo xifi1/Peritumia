@@ -1,4 +1,4 @@
-import { test, expect } from "./fixtures";
+import { test, expect, seedModel } from "./fixtures";
 import { mockCustomAI } from "../helpers/mock-custom-ai";
 import type { ChatPreview } from "../../shared/chat-review";
 import type { JudilibreDecision } from "../../shared/judilibre";
@@ -35,10 +35,7 @@ test("Judilibre et assistant · lecture, extrait authentifié, masquage, source 
         })
       ).ok(),
     ).toBe(true);
-    await page.addInitScript(() => {
-      localStorage.setItem("pt.provider", "ollama");
-      localStorage.setItem("pt.model.ollama", "local-test-model");
-    });
+    await seedModel(page, "ollama", "local-test-model");
     await page.goto("/app");
     const button = (name: string) =>
       page.getByRole("button", { name, exact: true });
@@ -113,6 +110,10 @@ test("Judilibre et assistant · lecture, extrait authentifié, masquage, source 
     await dialog.getByLabel("Pseudonyme", { exact: true }).fill("Partie A");
     await button("Appliquer partout").click();
     await button("Confirmer l’envoi").click();
+    // The mock answer does not cite the attached decision.
+    await page
+      .getByText("Autres résultats et sources jointes (1)", { exact: true })
+      .click();
     const link = page.getByRole("link", { name: /Judilibre.*24-19.876/ });
     await expect(link).toHaveAttribute("href", url);
     await expect(chips).toHaveCount(0);

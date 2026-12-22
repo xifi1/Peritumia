@@ -21,6 +21,12 @@ import {
 import { Modal } from "./components";
 import { MatterBrief } from "./MatterBrief";
 import { useInputDraft } from "./inputDrafts";
+import {
+  requestSelection,
+  samePieces,
+  type MatterRequestValues,
+  type PreparedMatterRequest,
+} from "./matterRequest";
 import { api } from "./api";
 import type { Draft, Matter, Piece, Conversation } from "./types";
 import type { FollowupData } from "../shared/client-followup";
@@ -338,7 +344,7 @@ type Props = SummaryProps & {
   temporary: boolean;
   section: MatterSection;
   onBack: () => void;
-  onStart: (preparation: { text: string; pieces: string[] }) => void;
+  onStart: (preparation: PreparedMatterRequest) => void;
   preparingDisabled: boolean;
   panels: Record<Exclude<Panel, "overview">, ReactNode>;
 };
@@ -352,19 +358,16 @@ function MatterRequest({
   Props,
   "matter" | "pieces" | "onStart" | "preparingDisabled" | "temporary"
 >) {
-  const [text, setText] = useState("");
-  const [selection, setSelection] = useState<string[]>();
+  const [request, setRequest] = useState<MatterRequestValues>({ text: "" });
   const [editing, edit] = useState<string[]>();
   const opener = useRef<HTMLButtonElement>(null);
-  const selected = pieces.filter((p) => !selection || selection.includes(p.id));
+  const availableIds = pieces.map((p) => p.id);
+  const { pieces: selected, changed } = requestSelection(request, availableIds);
   const draft = useInputDraft(
     temporary ? null : "matter-request",
     matter.id,
-    { text, selection },
-    (saved) => {
-      setText(saved.text);
-      setSelection(saved.selection);
-    },
+    request,
+    setRequest,
   );
   function close() {
     edit(undefined);
@@ -377,18 +380,46 @@ function MatterRequest({
         className="composer matter-request"
         onSubmit={(event) => {
           event.preventDefault();
-          if (!preparingDisabled)
-            onStart({ text, pieces: selected.map((p) => p.id) });
+          if (!preparingDisabled && draft.ready)
+            onStart({
+              text: request.text,
+              pieces: selected,
+              clearSubmitted: draft.clearSubmitted,
+            });
         }}
       >
         <textarea
           aria-label="Préparer une demande sur ce dossier"
           placeholder="Que souhaitez-vous vérifier ?"
           rows={2}
-          value={text}
-          onChange={(event) => setText(event.target.value)}
+          value={request.text}
+          disabled={!draft.ready}
+          onChange={(event) => {
+            const text = event.target.value;
+            if (!text && samePieces(selected, availableIds))
+              setRequest({ text });
+            else if (request.selection || request.text)
+              setRequest({ ...request, text });
+            else setRequest({ text, selection: selected, availableIds });
+          }}
         />
         {draft.status}
+        {changed && (
+          <span className="input-draft" role="status">
+            {request.selection
+              ? "Les pièces du dossier ont changé. Aucune nouvelle pièce n’a été jointe à votre demande."
+              : "La sélection d’origine est inconnue. Choisissez les pièces à joindre à votre demande."}
+            {pieces.length > 0 && (
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => edit(selected)}
+              >
+                Vérifier la sélection
+              </button>
+            )}
+          </span>
+        )}
         <div className="composer-bottom">
           {pieces.length > 0 && (
             <button
@@ -397,14 +428,18 @@ function MatterRequest({
               ref={opener}
               aria-haspopup="dialog"
               title="Choisir les pièces de la demande"
-              onClick={() => edit(selected.map((p) => p.id))}
+              disabled={!draft.ready}
+              onClick={() => edit(selected)}
             >
               <Paperclip size={17} />
               {selected.length} pièce{selected.length > 1 ? "s" : ""}
               {selected.length !== pieces.length && " sur " + pieces.length}
             </button>
           )}
-          <button className="primary" disabled={preparingDisabled}>
+          <button
+            className="primary"
+            disabled={preparingDisabled || !draft.ready}
+          >
             Ouvrir l’assistant
             <ArrowUpRight size={16} />
           </button>
@@ -416,7 +451,11 @@ function MatterRequest({
             className="request-choice"
             onSubmit={(event) => {
               event.preventDefault();
-              setSelection(editing);
+              setRequest({
+                text: request.text,
+                selection: editing,
+                availableIds,
+              });
               close();
             }}
           >

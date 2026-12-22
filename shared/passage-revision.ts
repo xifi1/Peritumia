@@ -1,4 +1,12 @@
-export type ParagraphSnapshot = { index: number; key: string; text: string };
+import { nameSubstitution, type Alias } from "./chat-review";
+
+export type ParagraphSnapshot = {
+  index: number;
+  key: string;
+  text: string;
+  /** Current text excludes tracked deletions. Its offsets are not Word offsets. */
+  tracked?: boolean;
+};
 export type Passage = ParagraphSnapshot & { offset: number; before: string };
 export type Replacement = Passage & { after: string; track: boolean };
 
@@ -18,7 +26,20 @@ export function selectedPassage(
   return found;
 }
 
-export function parseSuggestions(answer: string, passages: Passage[]) {
+function validSuggestion(text: unknown): text is string {
+  return (
+    typeof text === "string" &&
+    text.length <= 8000 &&
+    !!text.trim() &&
+    !/[\r\n\t]/.test(text)
+  );
+}
+
+export function parseSuggestions(
+  answer: string,
+  passages: Passage[],
+  restoreAliases?: Alias[],
+) {
   // The host, never the model, chooses where an edit is allowed.
   const result = new Map<number, string>();
   try {
@@ -28,18 +49,22 @@ export function parseSuggestions(answer: string, passages: Passage[]) {
     if (!Array.isArray(items)) return;
     const allowed = new Set(passages.map((p) => p.index + 1));
     for (const item of items) {
-      if (
-        !item ||
-        !allowed.delete(item.id) ||
-        typeof item.text !== "string" ||
-        !item.text.trim() ||
-        item.text.length > 8000 ||
-        /[\r\n\t]/.test(item.text)
-      )
+      if (!item || !allowed.delete(item.id) || !validSuggestion(item.text))
         return;
       result.set(item.id - 1, item.text);
     }
-    if (!allowed.size) return result;
+    if (allowed.size) return;
+    // Restore only the decoded fields. Quotes and backslashes in a name must
+    // never change the JSON structure or give the model a new destination.
+    if (restoreAliases?.length) {
+      const restore = nameSubstitution(restoreAliases, true);
+      for (const [index, text] of result) {
+        const restored = restore(text);
+        if (!validSuggestion(restored)) return;
+        result.set(index, restored);
+      }
+    }
+    return result;
   } catch {
     return;
   }

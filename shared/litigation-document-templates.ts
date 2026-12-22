@@ -200,7 +200,7 @@ export const litigationDocumentTemplates: WorkflowTemplate[] = [
         title: "Destinataire et objet",
         instruction:
           "Vérifier l’identité de l’expert, les références de la mission et celles de la partie représentée.",
-        body: "À l’attention de {{Expert destinataire}}\n{{Affaire et référence de l’expertise}}\n{{Avocat et partie représentée}}\n{{Date du dire}}\nObjet du dire · {{Objet du dire}}",
+        body: "Destinataire — {{Expert destinataire}}\n{{Affaire et référence de l’expertise}}\n{{Avocat et partie représentée}}\n{{Date du dire}}\nObjet du dire · {{Objet du dire}}",
       },
       {
         title: "Point de mission et éléments discutés",
@@ -319,7 +319,7 @@ export const litigationDocumentTemplates: WorkflowTemplate[] = [
         title: "Audience concernée",
         instruction:
           "Vérifier la juridiction, le numéro de rôle et la date de l’audience sur l’avis le plus récent.",
-        body: "À l’attention de {{Juridiction destinataire}}\nLe {{Date de la demande}}\nAffaire · {{Affaire et référence}}\nAudience · {{Audience concernée}}",
+        body: "Destinataire — {{Juridiction destinataire}}\nLe {{Date de la demande}}\nAffaire · {{Affaire et référence}}\nAudience · {{Audience concernée}}",
       },
       {
         title: "Demande de renvoi",
@@ -431,7 +431,7 @@ export const litigationDocumentTemplates: WorkflowTemplate[] = [
         title: "Transmission de la décision",
         instruction:
           "Vérifier l’identité du destinataire et joindre la copie correspondant exactement à la décision annoncée.",
-        body: "À l’attention de {{Destinataire du courrier}}\nLe {{Date de la lettre}}\nDossier · {{Affaire et référence du cabinet}}\nJe vous adresse ci-joint une copie de la décision rendue dans votre dossier.\n{{Décision transmise}}",
+        body: "Destinataire — {{Destinataire du courrier}}\nLe {{Date de la lettre}}\nDossier · {{Affaire et référence du cabinet}}\nJe vous adresse ci-joint une copie de la décision rendue dans votre dossier.\n{{Décision transmise}}",
       },
       {
         title: "Décision et conséquences pour vous",

@@ -299,7 +299,12 @@ export const legalPages: Record<string, LegalPage> = {
             outils sollicités. Une session temporaire ne limite pas la
             conservation chez ce prestataire. Une adresse locale d’Ollama ou
             d’Open WebUI peut relayer des requêtes vers un service distant.
-            Vérifiez la configuration et le modèle effectifs.
+            Vérifiez la configuration et le modèle effectifs. Même en session
+            temporaire, l’installation conserve des compteurs d’utilisation
+            par demande pour le mois UTC en cours et le précédent. Les
+            administrateurs de l’espace peuvent consulter ces compteurs et
+            les estimations de coût. Ils ne contiennent ni le texte des
+            échanges ni les clés d’accès.
             Ne transmettez à l’IA aucune information
             couverte par le secret professionnel. L’édition d’un document Word
             transmet le document complet à l’instance Euro-Office configurée.{" "}

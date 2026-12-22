@@ -10,7 +10,7 @@ const json = (cwd, file) => JSON.parse(readFileSync(join(cwd, file), "utf8"));
 
 export function prepareUpgradeDependencies({
   source,
-  beta,
+  previous,
   target,
   baseline,
   check,
@@ -28,34 +28,34 @@ export function prepareUpgradeDependencies({
         isDeepStrictEqual(pkg[field], lock.packages[""][field]),
         "Dépendances absentes du verrou npm.",
       );
-    if (cwd === beta)
+    if (cwd === previous)
       check(pkg.version === baseline, "Version source inattendue.");
     else
       check(
         pkg.version !== baseline,
-        "La cible doit être distincte de la bêta 11.",
+        "La cible doit être distincte de la version de départ.",
       );
     return lock.packages;
   }
 
   // Only the native module built by pretest:upgrade can be reused. Its driver
   // and SQLCipher source, build options and checks must match the verified
-  // beta archive. Never share a node_modules tree across different locks.
-  const original = lock(beta);
+  // previous archive. Never share a node_modules tree across different locks.
+  const original = lock(previous);
   const candidate = lock(target);
   check(
     original[driver]?.integrity &&
       isDeepStrictEqual(original[driver], candidate[driver]) &&
       json(source, driver + "/package.json").version ===
         original[driver].version &&
-      readFileSync(join(beta, builder)).equals(
+      readFileSync(join(previous, builder)).equals(
         readFileSync(join(source, builder)),
       ),
     "Pilote ou compilation SQLCipher différents. Reconstruisez chaque version séparément.",
   );
   const binding = "peritumia-sqlcipher-" + process.versions.modules + ".node";
   const release = join(driver, "build/Release");
-  for (const cwd of [beta, target]) {
+  for (const cwd of [previous, target]) {
     const result = spawnSync(
       "npm",
       [

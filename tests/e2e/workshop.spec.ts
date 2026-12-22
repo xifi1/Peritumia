@@ -1,5 +1,6 @@
 import { openMatterSection } from "./matter-navigation";
-import { cabinetTest as test, expect } from "./fixtures";
+import { cabinetTest as test, expect, seedModel } from "./fixtures";
+import { DOMParser } from "@xmldom/xmldom";
 import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
 import mammoth from "mammoth";
@@ -14,16 +15,14 @@ test("Réviser les bons paragraphes dans Word et enregistrer les marques de suiv
   );
   test.setTimeout(180000);
   const title = "Révision de deux passages";
-  const response = await page
-    .context()
-    .request.post("/api/drafts", {
-      headers,
-      data: {
-        title,
-        matterId: "",
-        html: "<p>Premier passage</p><p>Délai commun</p><p>Délai commun</p><p>Fin du contrat</p>",
-      },
-    });
+  const response = await page.context().request.post("/api/drafts", {
+    headers,
+    data: {
+      title,
+      matterId: "",
+      html: "<p>Premier passage</p><p>Délai commun</p><p>Délai commun</p><p>Fin du contrat</p>",
+    },
+  });
   expect(response.ok()).toBe(true);
   await page.goto("/app");
   await page
@@ -231,9 +230,9 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
   );
   test.setTimeout(180000);
   const title = "Correction ciblée";
-  await page.addInitScript(() =>
-    localStorage.setItem("pt.model.openai", "modele-fictif"),
-  );
+  const client = 'Atelier "du Sud"';
+  const notice = "Vérifiez les références juridiques.";
+  await seedModel(page, "openai", "modele-fictif");
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const data = await response.json();
@@ -247,28 +246,31 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
       text: string;
     }[];
     selected = passages.map((p) => p.text);
-    const answer = [...passages]
-      .reverse()
-      .map((p) => ({ ...p, text: p.text + " modifié" }));
+    const answer = [...passages].reverse().map((p) => ({
+      ...p,
+      text: p.text.replace(client, "⟦CLIENT_07⟧") + " modifié",
+    }));
     await route.fulfill({
       contentType: "application/x-ndjson",
       body:
         JSON.stringify({
           type: "done",
-          message: { role: "assistant", content: JSON.stringify(answer) },
+          message: {
+            role: "assistant",
+            content: JSON.stringify(answer),
+            notices: "> " + notice,
+          },
         }) + "\n",
     });
   });
-  const response = await page
-    .context()
-    .request.post("/api/drafts", {
-      headers,
-      data: {
-        title,
-        matterId: "",
-        html: "<p>Premier article</p><p>Secret hors sélection</p><p>Second article</p>",
-      },
-    });
+  const response = await page.context().request.post("/api/drafts", {
+    headers,
+    data: {
+      title,
+      matterId: "",
+      html: `<p>Premier article</p><p>Secret hors sélection</p><p>Second article · ${client}</p>`,
+    },
+  });
   expect(response.ok()).toBe(true);
   await page.goto("/app");
   await page
@@ -288,10 +290,20 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
   await dialog
     .getByRole("button", { name: "Demander une proposition" })
     .click();
+  await dialog.getByLabel("Texte à masquer").fill(client);
+  await dialog.getByLabel("Pseudonyme", { exact: true }).fill("CLIENT_07");
+  await dialog.getByRole("button", { name: "Appliquer partout" }).click();
+  await expect(dialog).toContainText("Second article · ⟦CLIENT_07⟧");
   await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   const compare = page.getByRole("button", { name: "Comparer avant et après" });
   await expect(compare).toBeEnabled();
-  expect(selected).toEqual(["Premier article", "Second article"]);
+  expect(selected).toEqual(["Premier article", "Second article · " + client]);
+  await expect(
+    page.getByRole("note", { name: /Points à vérifier/ }),
+  ).toContainText(notice);
+  await page
+    .getByRole("button", { name: "Rétablir les noms avant de comparer" })
+    .click();
   // A user edits the source while the model's revision is waiting for review.
   const bridge = page
     .frames()
@@ -310,6 +322,7 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
       ),
   );
   await compare.click();
+  await expect(dialog.getByRole("note")).toContainText(notice);
   const first = dialog.locator(".workshop-entry").first();
   await expect(first.getByRole("textbox")).toHaveValue(
     "Premier article modifié",
@@ -318,7 +331,7 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
   await expect(dialog.getByRole("alert")).toContainText("Le passage a changé");
   const second = dialog.locator(".workshop-entry").last();
   await expect(second.getByRole("textbox")).toHaveValue(
-    "Second article modifié",
+    "Second article · " + client + " modifié",
   );
   await second.getByRole("button", { name: "Accepter" }).click();
   await expect(second.getByRole("status")).toBeVisible();
@@ -326,4 +339,32 @@ test("IA simulée · contrôler les destinations et refuser un remplacement apr�
   await expect(
     page.getByText("Document enregistré", { exact: true }),
   ).toBeVisible({ timeout: 60000 });
+  // Check the saved Word text, not just the proposal shown before insertion.
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Exporter en Word" }).click();
+  const path = (await (await download).path())!;
+  const { value } = await mammoth.extractRawText({ path });
+  const original = "Second article · " + client;
+  expect(value.trim().split(/\n+/)).toEqual([
+    "Premier article corrigé",
+    "Secret hors sélection",
+    original + " modifié",
+  ]);
+  // An empty insertion tag and untracked new text would look the same
+  // in the current document, but rejecting the changes could not restore it.
+  const archive = await JSZip.loadAsync(await readFile(path));
+  const xml = new DOMParser().parseFromString(
+    await archive.file("word/document.xml")!.async("string"),
+    "application/xml",
+  );
+  const marked = (tag: string) =>
+    Array.from(
+      xml.getElementsByTagNameNS(
+        "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+        tag,
+      ),
+      (element) => element.textContent,
+    ).join("");
+  expect(marked("del")).toBe(original);
+  expect(marked("ins")).toBe(original + " modifié");
 });

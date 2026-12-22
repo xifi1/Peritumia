@@ -13,7 +13,7 @@ import {
   workflowOutline,
   workflowTemplates,
 } from "../shared/workflows";
-import { markdownHtml } from "../src/markdown";
+import { workflowForWord } from "../src/markdown";
 
 test("Créateur de modèles du cabinet", async (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-templates-"));
@@ -110,7 +110,7 @@ test("Créateur de modèles du cabinet", async (t) => {
       assert.equal(original.minDocuments, 0);
       assert.deepEqual(publish(model), original);
       const outline = workflowOutline(run, [original]);
-      const html = markdownHtml(outline);
+      const { html } = workflowForWord(outline);
       assert.doesNotMatch(html, /<ol>|<strong>A<\/strong>/);
       const word = await htmlToWord(html);
       const expected = "1. Pour **A** <B> &copy; {{Contact}}.";
@@ -243,7 +243,7 @@ test("Créateur de modèles du cabinet", async (t) => {
           renderTemplateWordBuffer(persisted.id, answers),
         );
         const { value } = await mammoth.extractRawText({ buffer: bytes });
-        assert.match(value, /À l’attention de Madame Rivière/);
+        assert.match(value, /Destinataire — Madame Rivière/);
         assert.ok(
           value.includes(
             "Pour toute précision, vous pouvez vous adresser à Me Morel.",
