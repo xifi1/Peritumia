@@ -99,6 +99,19 @@ function run(cmd, args, options = {}) {
 const sha256 = (file) =>
   createHash("sha256").update(readFileSync(file)).digest("hex");
 
+// The upstream image digest alone cannot distinguish the patched scanner.
+// Require the rebuilt Debian package and reject mixed inventories.
+export function checkScannerXml(sbom) {
+  const versions = sbom.packages
+    .filter((p) => p.name === "libxml2")
+    .map((p) => p.versionInfo);
+  assert.deepEqual(
+    versions,
+    ["2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1"],
+    "Inventaire ClamAV : correctif libxml2 de CVE-2026-6653 absent ou ambigu",
+  );
+}
+
 // Upstream installs the ClamAV binaries outside the Debian package database.
 // Include the executable's version even when Syft only found OS packages.
 export function includeClamAV(sbom, reference, output) {
@@ -165,6 +178,7 @@ export function scan(name, image, reference, dir) {
       ),
     );
   } else if (name === "clamav") {
+    checkScannerXml(sbom);
     const output = run("docker", [
       "run",
       "--rm",

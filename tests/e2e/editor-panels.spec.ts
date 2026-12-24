@@ -202,6 +202,13 @@ test("Euro-Office : masquer l’assistant agrandit le document sans réinitialis
       "Clarifier la formulation",
     );
   } finally {
-    await request.delete(`/api/drafts/${created.id}`, { headers });
+    // The setup connection may have closed while Word was open. Retry only
+    // a connection reset during cleanup, never an editor action or HTTP error.
+    const cleanup = await request.delete(`/api/drafts/${created.id}`, {
+      headers,
+      maxRetries: 1,
+    });
+    // The first DELETE may have succeeded before its response was lost.
+    expect([200, 404]).toContain(cleanup.status());
   }
 });

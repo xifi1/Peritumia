@@ -727,7 +727,7 @@ export default function App({
     }
     window.addEventListener("blur", guardEditorFocus, true);
     return () => window.removeEventListener("blur", guardEditorFocus, true);
-  }, [draft?.id, editorHidden]);
+  }, [draft?.id]);
   useEffect(() => {
     if (!menuOpen) return;
     closeMenuButton.current?.focus();
@@ -936,9 +936,7 @@ export default function App({
       document.activeElement?.closest("#workspace-menu") ||
       (page === "editor" && p === "documents")
     )
-      requestAnimationFrame(() =>
-        mainContent.current?.focus({ preventScroll: true }),
-      );
+      requestCommandFocus({ target: "page" });
     setError("");
   }
   function openDirectory(closed = false) {

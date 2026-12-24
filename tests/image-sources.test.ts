@@ -93,6 +93,10 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     /clamav:1\.\d+\.\d+/,
     "clamav:latest",
   );
+  const clamav = "deploy/images/clamav/Dockerfile";
+  rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
+  rejected(clamav, /FROM upstream AS runtime/, "FROM build AS runtime");
+  rejected(clamav, /ADD --checksum=sha256:[a-f0-9]{64}/, "ADD");
   rejected(
     "deploy/images/caddy/Dockerfile",
     /(caddy:\S+?)@sha256:[a-f0-9]{64}/,

@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { gunzipSync } from "node:zlib";
 import { archiveArgs } from "./release-evidence.mjs";
-import { eligible, summarize } from "./audit-images.mjs";
+import { checkScannerXml, eligible, summarize } from "./audit-images.mjs";
 
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 function read(dir, name) {
@@ -38,6 +38,7 @@ export function verifyAudit(dir, build, now = Date.now()) {
     assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
     assert.ok(sbom.packages.length > 1);
     assert.equal(sbom.packages.length, item.packages);
+    if (name === "clamav") checkScannerXml(sbom);
     if (name === "runtime") {
       for (const [component, version] of [
         ["node", build.native.node.slice(1)],

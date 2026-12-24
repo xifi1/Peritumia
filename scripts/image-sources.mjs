@@ -22,7 +22,13 @@ function reference(service, pattern) {
     .split("\n")
     .filter((line) => /^\s*FROM\s/i.test(line));
   const caddy = service === "caddy";
-  assert.equal(stages.length, caddy ? 3 : 1, file);
+  const clamav = service === "clamav";
+  assert.equal(stages.length, caddy || clamav ? 3 : 1, file);
+  if (clamav) {
+    assert.equal(stages[1], "FROM upstream AS build");
+    assert.equal(stages[2], "FROM upstream AS runtime");
+    assert.match(read(file), /^ADD --checksum=sha256:[a-f0-9]{64} /m);
+  }
   if (caddy) {
     assert.match(
       stages[1],
@@ -38,7 +44,7 @@ function reference(service, pattern) {
     file + " doit épingler une image par son empreinte SHA-256.",
   );
   assert.match(match[1], pattern);
-  assert.equal(Boolean(match[3]), caddy);
+  assert.equal(Boolean(match[3]), caddy || clamav);
   return match[1] + "@" + match[2];
 }
 

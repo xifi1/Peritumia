@@ -41,11 +41,17 @@ Copyright Ascensio System SIA. **AGPL version 3 avec les mentions additionnelles
 
 La version minifiée utilisée précédemment a été remplacée par cette source le 1er octobre 2026. Son empreinte SHA-256 est `76f9d537f949db461c3ed7275f6fd23f21fe503da3a5337a538ce83d4390583f`. Les obligations de l’AGPL doivent être examinées pour l’ensemble de toute adaptation ou redistribution de cette intégration ; le choix AGPL-3.0-only pour les fichiers originaux ne remplace pas leurs mentions additionnelles ni les obligations de fourniture des sources.
 
+Le 24 décembre 2026, Peritumia a adapté la copie servie au navigateur sous le nom `sdk.js`. [Le serveur](server/office-sdk.ts) remplace le gestionnaire `unload` par `pagehide` et garde le canal de messages si le navigateur conserve la page dans son cache de navigation. Le fichier amont sur disque et son en-tête restent intacts.
+
 ## Euro-Office et environnement système
 
 Compose [construit localement l’image de l’éditeur](deploy/images/euro-office/Dockerfile) à partir de celle du [projet Euro-Office](https://github.com/Euro-Office/DocumentServer). Euro-Office est issu d’ONLYOFFICE DocumentServer, développé par Ascensio System SIA ([attribution](https://github.com/Euro-Office/DocumentServer/blob/97b6f07887597602553b40d33b3c7914fbde897f/ATTRIBUTION)). La [licence AGPL-3.0](https://github.com/Euro-Office/DocumentServer/blob/97b6f07887597602553b40d33b3c7914fbde897f/LICENSE) et les licences des composants restent applicables. Le Dockerfile met à jour les paquets Ubuntu déjà installés et conserve la version de l’éditeur, ses marques, ses logos et ses notices.
 
 Le 24 décembre 2026, Peritumia a adapté la gestion de la molette dans [`web-apps/apps/api/documents/api.js`](https://github.com/Euro-Office/web-apps/blob/b5346953a64173ba9236f44457c2e4e4a4c3e67c/apps/api/documents/api.js#L1290) et son modèle `api.js.tpl`. Le Dockerfile remplace l’attribut vide `onmousewheel` par un écouteur passif compatible avec la politique de sécurité de la page hôte.
+
+Le 24 décembre 2026, Peritumia a aussi adapté la fermeture de l’éditeur de texte dans `web-apps/apps/documenteditor/main/app.js`. Le [Dockerfile](deploy/images/euro-office/Dockerfile) déclenche le nettoyage du minuteur de reprise sur `pagehide` quand la page quitte définitivement le navigateur. Le gestionnaire `beforeunload` qui avertit en cas de modifications en cours reste en place.
+
+Le 25 décembre 2026, Peritumia a adapté dans ce même fichier le retour du clavier au champ de saisie de Word. Lorsque la destination du clavier est inconnue, l’éditeur attend que le navigateur ait terminé le changement de focus et vérifie que l’utilisateur est toujours dans Word avant de le reprendre.
 
 L’image amont examinée est `ghcr.io/euro-office/documentserver:v9.3.10@sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486`. Les attestations OCI des variantes AMD64 et ARM64 désignent le commit `97b6f07887597602553b40d33b3c7914fbde897f` et les mêmes onze révisions de sous-modules.
 
@@ -66,3 +72,5 @@ Le bouton « Continuer avec ChatGPT » utilise le logo ChatGPT fourni par OpenAI
 Le mode serveur utilise Caddy 2.11.9, sous Apache-2.0, recompilé localement à partir du module officiel avec des dépendances Go actualisées dans le [Dockerfile du proxy](deploy/images/caddy/Dockerfile) ([source](https://github.com/caddyserver/caddy/tree/v2.11.9), [licence](https://github.com/caddyserver/caddy/blob/v2.11.9/LICENSE)). Nodemailer est sous licence MIT-0. Son texte est inclus dans les notices npm générées. Les licences des composants inclus dans l’image Caddy restent applicables.
 
 Le serveur emploie également l’[image officielle ClamAV](https://docs.clamav.net/manual/Installing/Docker.html) comme base du [service antivirus](deploy/images/clamav/Dockerfile). La construction locale met à jour glibc, les paquets de gestion des comptes de shadow et la bibliothèque de compression libzstd1. Le moteur et son outil de mise à jour proviennent du [projet ClamAV](https://github.com/Cisco-Talos/clamav) sous [licence GPL](https://www.clamav.net/about). Les licences des autres composants de cette image restent applicables.
+
+Le 24 décembre 2026, Peritumia a adapté le [paquet Debian libxml2](https://packages.debian.org/trixie/libxml2) pour l’image ClamAV. La révision `2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1` intègre le [correctif de GNOME](https://gitlab.gnome.org/GNOME/libxml2/-/commit/463bbeeca1805b5c4828f50d0fefc4eebaf620df) rétroporté par [Canonical](https://ubuntu.com/security/notices/USN-8456-1). Le Dockerfile indique les sources et leurs empreintes. Le paquet conserve les mentions de licence dans `/usr/share/doc/libxml2/copyright` et décrit le changement dans `/usr/share/doc/libxml2/changelog.Debian.gz`.

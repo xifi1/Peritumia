@@ -29,3 +29,20 @@ RUN set -eu; \
       sed -i 's|iframe\.setAttribute("onmousewheel","");|iframe.addEventListener("mousewheel", function () {}, { passive: true }); /* Peritumia 2026-12-24 */|' "$api"; \
       test "$(grep -Fc 'iframe.addEventListener("mousewheel",' "$api")" = 1; \
     done
+
+# Preserve Word's beforeunload save prompt. Cancel its resume-saving timer
+# only when the editor is discarded, never on a trip to the navigation cache.
+RUN set -eu; \
+    cd /var/www/euro-office/documentserver/web-apps/apps/documenteditor/main; \
+    test "$(grep -oF 'window.onunload=_.bind(me.onUnload,me)' app.js | wc -l)" -eq 1; \
+    sed -i 's|window\.onunload=_\.bind(me\.onUnload,me)|window.onpagehide=function(e){if(!e.persisted)me.onUnload()} /* Peritumia 2026-12-24 */|' app.js; \
+    test "$(grep -oF 'window.onpagehide=' app.js | wc -l)" -eq 1
+
+# Chromium may still report hasFocus() during a cross-frame blur. Defer the
+# editor's automatic refocus until it can distinguish a click on its canvas
+# from a move to the host. Leave all other input transitions unchanged.
+RUN set -eu; \
+    cd /var/www/euro-office/documentserver/web-apps/apps/documenteditor/main; \
+    test "$(grep -oF ':me.api.asc_enableKeyEvents(!0),me.dontCloseDummyComment' app.js | wc -l)" -eq 1; \
+    sed -i 's|:me\.api\.asc_enableKeyEvents(!0),me\.dontCloseDummyComment|:"area_id"===e.target.id\&\&!e.relatedTarget?setTimeout(function(){if(document.hasFocus()\&\&document.activeElement===document.body)me.api.asc_enableKeyEvents(!0)},0)/* Peritumia 2026-12-25 */:me.api.asc_enableKeyEvents(!0),me.dontCloseDummyComment|' app.js; \
+    test "$(grep -oF 'if(document.hasFocus()&&document.activeElement===document.body)me.api.asc_enableKeyEvents(!0)' app.js | wc -l)" -eq 1

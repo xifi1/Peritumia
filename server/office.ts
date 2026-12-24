@@ -50,6 +50,7 @@ import {
 import type { Draft } from "../src/types";
 import { allowedOrigins } from "./runtime";
 import { workflowSchema } from "./workflows";
+import { officePluginSdk } from "./office-sdk";
 import { officeDownloadUrl } from "./office-urls";
 export { officeDownloadUrl } from "./office-urls";
 
@@ -918,7 +919,7 @@ officeBridge.get("/:id/:capability/plugin.js", (_req, res) =>
   res.sendFile(resolve("server/office-plugin.js")),
 );
 officeBridge.get("/:id/:capability/sdk.js", (_req, res) =>
-  res.sendFile(resolve("server/vendor/office-plugins.js")),
+  res.type("js").send(officePluginSdk),
 );
 for (const [file, content] of Object.entries(pluginTranslations)) {
   officeBridge.get(`/:id/:capability/${file}`, (_req, res) =>

@@ -38,10 +38,18 @@ Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumi
 | --- | --- | --- |
 | Peritumia | [Node.js 24 et Debian 13](../../Dockerfile) | Le conteneur final reçoit Node, sa licence et les dépendances d’exécution. Le contrôle vérifie la version chargée de SQLCipher, la présence de Node et l’absence de npm, npx, Yarn et Corepack. |
 | Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mise à niveau des paquets Ubuntu déjà installés, sans ajout ni retrait. La construction vérifie que la version de l’éditeur est conservée et contrôle les versions minimales de D-Bus, glibc, nginx et shadow. Les profils local et serveur utilisent la même recette. |
-| ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | La construction vérifie les versions minimales de glibc, de shadow et de [libzstd1](https://security-tracker.debian.org/tracker/CVE-2026-124851). Le moteur et FreshClam utilisent la même image. Le contrôle des signatures reste lisible par l’utilisateur `clamav`. La commande `clamd --version` complète l’inventaire des paquets Debian. |
+| ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | La construction vérifie les versions minimales de glibc, de shadow et de [libzstd1](https://security-tracker.debian.org/tracker/CVE-2026-124851). Le moteur et FreshClam utilisent la même image et chargent le paquet libxml2 reconstruit. Le contrôle des signatures reste lisible par l’utilisateur `clamav`. La commande `clamd --version` complète l’inventaire des paquets Debian. |
 | Caddy | [Image du proxy et compilateur Go](../../deploy/images/caddy/Dockerfile) | La construction actualise Alpine et recompile le proxy avec les dépendances Go épinglées. Elle vérifie la version, la somme du module source et la liste des modules par comparaison avec le binaire officiel. Elle échoue si le nouveau binaire contient encore [go-jose v3](https://github.com/go-jose/go-jose/security/advisories/GHSA-mgcc-cww5-fp2q). |
 
 Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Les paquets système peuvent évoluer entre deux constructions. Conserver les identifiants des images finales et les inventaires de la construction examinée. Les vérifications GitHub s’exécutent sur Linux AMD64. Pour une installation ARM64, contrôler séparément les images construites sur cette architecture.
+
+### Correctif XML de l’antivirus
+
+L’image de ClamAV utilise la branche 2.9.14 de libxml2 fournie par Debian 13. Pour [CVE-2026-6653](https://security-tracker.debian.org/tracker/CVE-2026-6653), la construction applique aux sources Debian le [correctif rétroporté par Canonical](https://ubuntu.com/security/notices/USN-8456-1). Elle vérifie les empreintes des archives et du correctif, contrôle son application sans tolérance de contexte puis reconstruit le paquet Debian hors réseau pour l’architecture native. Seul le paquet d’exécution rejoint l’image finale. Aucun dépôt Ubuntu n’est ajouté au système.
+
+L’audit et la vérification des livrables exigent une seule entrée `libxml2` de version `2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1` dans l’inventaire SPDX du scanner. Grype peut encore signaler la version Debian d’origine. Conservez les résultats bruts et les traces de compilation. Cette révision locale traite uniquement cet avis.
+
+Si Debian remplace le paquet source ou change la version candidate, la construction s’arrête. Vérifiez le suivi Debian. Quand le correctif est intégré au paquet officiel, retirez le rétroportage et adaptez ensemble le contrôle de version, l’inventaire attendu et ses tests. Si la mise à jour reste vulnérable, réexaminez la compatibilité du correctif avant de mettre à jour les empreintes. Dans les deux cas, revalidez le moteur et FreshClam sur AMD64 et ARM64.
 
 ## Lire le rapport
 

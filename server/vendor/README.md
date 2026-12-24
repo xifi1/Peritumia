@@ -6,9 +6,13 @@ https://raw.githubusercontent.com/ONLYOFFICE/onlyoffice.github.io/c2d42ebc6ef4b4
 AGPL and additional notices are retained in the file. Peritumia’s own license notice does not replace these upstream terms.
 The complete AGPL text is in `third-party/licenses/AGPL-3.0.txt`, and the
 distribution notice is in `THIRD_PARTY_NOTICES.md`. Its SHA-256 is checked by
-`npm run licenses:check`.
-It loads the plugin API supplied by the self-hosted Euro-Office editor at runtime.
-It is served locally, so opening a document does not contact a third-party CDN.
+`npm run licenses:check`. The plugin loads the API supplied by the self-hosted
+Euro-Office editor at runtime without contacting a third-party CDN.
+
+On 2026-12-24 Peritumia adapted the copy served as `sdk.js` in
+[`server/office-sdk.ts`](../office-sdk.ts). It removes the message listener
+on a non-persisted `pagehide` instead of `unload`. The upstream file on disk
+and its license header remain intact.
 
 The scoped plugin iframe requires `unsafe-eval` for this bootstrap protocol;
 that permission does not apply to the Peritumia application page.

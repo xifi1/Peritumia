@@ -24,8 +24,16 @@ async function openWord(page: Page) {
   // replacement of the iframe during startup.
   const realOffice = process.env.CLAUSE_OFFICE_TEST === "1";
   const translations: Record<string, number> = {};
+  let unloadWarnings = 0;
   if (realOffice) {
     // Keep the session capability out of assertion failures and CI logs.
+    page.on("console", (message) => {
+      if (
+        /permissions policy/i.test(message.text()) &&
+        /\bunload\b/i.test(message.text())
+      )
+        unloadWarnings++;
+    });
     page.on("response", (response) => {
       const file = new URL(response.url()).pathname.match(
         /^\/office-bridge\/[^/]+\/[^/]+\/translations\/(langs|fr-FR)\.json$/,
@@ -104,6 +112,30 @@ async function openWord(page: Page) {
     await expect
       .poll(() => translations, { timeout: 15000 })
       .toEqual({ langs: 200, "fr-FR": 200 });
+    // Also cover browsers where the obsolete unload handler is still allowed.
+    await expect
+      .poll(async () => {
+        const plugin = page.frame({
+          url: /^https?:\/\/[^/]+\/office-bridge\/[^/]+\/[^/]+\/index\.html(?:[?#].*)?$/,
+        });
+        const editor = await frame
+          .contentFrame()
+          .locator("body")
+          .evaluate(
+            () =>
+              !!window.onpagehide &&
+              !window.onunload &&
+              !!window.onbeforeunload,
+          );
+        return (
+          editor &&
+          (await plugin?.evaluate(
+            () => !!window.onpagehide && !window.onunload,
+          ))
+        );
+      })
+      .toBe(true);
+    expect(unloadWarnings).toBe(0);
   } else {
     await expect(frame).toHaveAccessibleName("Éditeur Word Euro-Office");
     // Let the editor request focus from its own browsing context, as Word does.
@@ -133,6 +165,41 @@ async function openWord(page: Page) {
 
 const exhibits = "Vérifier les pièces citées";
 const consistency = "Contrôler la cohérence de l’acte";
+
+test("Word ne redemande pas le clavier pendant le retour à l’application", async ({
+  page,
+}) => {
+  test.skip(process.env.CLAUSE_OFFICE_TEST !== "1", "Éditeur réel requis");
+  const { frame } = await openWord(page);
+  const area = frame.contentFrame().locator("#area_id");
+  const back = page.getByRole("button", { name: "← Mes documents" });
+  await area.evaluate((field) => {
+    window.focus();
+    field.focus();
+  });
+  await expect(frame).toBeFocused();
+  // An immediate focus() in the blur handler can take the *next* keystroke
+  // even when the host subsequently restores its own activeElement.
+  await area.evaluate((field) => {
+    const focus = field.focus;
+    field.focus = function (options) {
+      field.dataset.refocused = "yes";
+      focus.call(this, options);
+    };
+  });
+  await back.focus();
+  await expect(back).toBeFocused();
+  expect(
+    await area.evaluate((field) => {
+      delete (field as Partial<HTMLElement>).focus;
+      return field.dataset.refocused;
+    }),
+  ).toBeUndefined();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("main", { name: "Mes documents" })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(page.locator("main .workspace-menu-trigger")).toBeFocused();
+});
 
 for (const label of [
   "Jurisprudence sur la sélection",
