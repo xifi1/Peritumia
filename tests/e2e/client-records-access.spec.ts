@@ -1,6 +1,29 @@
+import type { Locator } from "@playwright/test";
 import { cabinetTest as test, expect, type Page } from "./fixtures";
 
 const headers = { "x-peritumia-client": "local" };
+
+// Move focus as soon as the next control mounts. Waiting a frame before
+// checking it catches a delayed focus that would redirect Enter or Space.
+async function openAndMove(trigger: Locator, selector: string, next: Locator) {
+  await trigger.evaluate((button, selector) => {
+    const directory = button.closest(".matter-directory")!;
+    const observer = new MutationObserver(() => {
+      const target = directory.querySelector<HTMLElement>(selector);
+      if (!target) return;
+      observer.disconnect();
+      target.focus();
+    });
+    observer.observe(directory, { childList: true, subtree: true });
+  }, selector);
+  await trigger.press("Enter");
+  await trigger
+    .page()
+    .evaluate(
+      () => new Promise<void>((done) => requestAnimationFrame(() => done())),
+    );
+  await expect(next).toBeFocused();
+}
 
 async function openDirectory(page: Page) {
   const create = async (title: string) => {
@@ -226,9 +249,15 @@ test("Fiche client · un rapprochement concurrent suspend la confirmation et la 
     .press("Enter");
   await expect(open).toBeFocused();
   await expect(page.getByRole("article")).toHaveCount(2);
-  await open.press("Enter");
+  await openAndMove(
+    open,
+    'dialog[open] [aria-label="Fermer"]',
+    dialog.getByRole("button", { name: "Fermer" }),
+  );
+  await expect(check).toBeDisabled();
   await select.selectOption(third);
   await check.press("Space");
+  await expect(check).toBeChecked();
   await attach.press("Enter");
   await expect(page.getByRole("article")).toHaveCount(3);
   await back.press("Enter");
@@ -241,7 +270,7 @@ test("Fiche client · un rapprochement concurrent suspend la confirmation et la 
   expect(hidden).toHaveLength(1);
   await search.fill(hidden[0]);
   await expect(record).toContainText(hidden[0]);
-  await record.press("Enter");
-  await open.press("Enter");
+  await openAndMove(record, ".hub-actions > button", open);
+  await page.keyboard.press("Enter");
   await expect(dialog.getByText(/^Fiche ouverte/)).toContainText(hidden[0]);
 });

@@ -24,7 +24,7 @@ import { eventLabels } from "../shared/client-portal";
 import { feeDate, formatFee } from "../shared/matter-fees";
 import type { MatterSection } from "./MatterWorkspace";
 import { api } from "./api";
-import { focusRow, Modal } from "./components";
+import { Modal } from "./components";
 import { DeskSearch, normalizeSearch } from "./DeskSearch";
 import CabinetBilling from "./CabinetBilling";
 import CabinetAbsences from "./CabinetAbsences";
@@ -246,7 +246,7 @@ function Clients({
     return (
       <>
         <button
-          ref={focusRow}
+          autoFocus
           className="text-button hub-back"
           onClick={() => {
             setReturnTo(id);
@@ -412,6 +412,8 @@ function IdentityControls({
   const [conflict, setConflict] = useState(false);
   const [busy, save] = useState(false);
   const [confirmed, confirm] = useState(false);
+  const choice = useRef<HTMLSelectElement>(null);
+  const warning = useRef<HTMLParagraphElement>(null);
   const matches = matters
     .filter((m) => m.id !== source.id && m.client && !m.clientId)
     .sort(
@@ -429,6 +431,14 @@ function IdentityControls({
     conflict ||
     (dialog && !sameIdentity(dialog, source)) ||
     (target && !sameIdentity(target, candidate));
+  // The dialog has opened by the time the parent layout effect runs.
+  // Moving focus a frame later could redirect the user's next keystroke.
+  useLayoutEffect(() => {
+    if (dialog) choice.current?.focus();
+  }, [dialog]);
+  useLayoutEffect(() => {
+    if (error || changed) warning.current?.focus();
+  }, [error, changed]);
   useEffect(() => {
     if (changed) confirm(false);
   }, [changed]);
@@ -508,7 +518,7 @@ function IdentityControls({
             <label>
               Dossier à vérifier
               <select
-                ref={focusRow}
+                ref={choice}
                 required
                 disabled={busy || changed}
                 value={target?.id ?? ""}
@@ -557,7 +567,7 @@ function IdentityControls({
               chaque dossier restent inchangés.
             </p>
             {(error || changed) && (
-              <p role="alert" ref={focusRow} tabIndex={-1}>
+              <p role="alert" ref={warning} tabIndex={-1}>
                 {error ||
                   "La fiche a changé. Vérifiez à nouveau les deux dossiers."}
               </p>
