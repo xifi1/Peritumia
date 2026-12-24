@@ -17,3 +17,13 @@ RUN set -eu; \
       done; \
     done; \
     rm -rf /var/lib/apt/lists/*
+
+# The empty Safari wheel handler is blocked by script-src-attr 'none' in the
+# host page. Keep the listener passive and patch the startup template as well.
+RUN set -eu; \
+    cd /var/www/euro-office/documentserver/web-apps/apps/api/documents; \
+    for api in api.js.tpl api.js; do \
+      test "$(grep -Fc 'iframe.setAttribute("onmousewheel","");' "$api")" = 1; \
+      sed -i 's|iframe\.setAttribute("onmousewheel","");|iframe.addEventListener("mousewheel", function () {}, { passive: true }); /* Peritumia 2026-12-24 */|' "$api"; \
+      test "$(grep -Fc 'iframe.addEventListener("mousewheel",' "$api")" = 1; \
+    done
