@@ -137,7 +137,17 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
   await openDocument(baseURL!);
   await page.frameLocator(".office-frame iframe").locator("#area_id").focus();
   await page.keyboard.insertText("Texte saisi dans Docker. ");
-  await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
+  const [save] = await Promise.all([
+    page.waitForResponse(
+      (r) =>
+        r.request().method() === "POST" &&
+        /^\/api\/office\/sessions\/[^/]+\/save$/.test(new URL(r.url()).pathname),
+      { timeout: 60000 },
+    ),
+    page.getByRole("button", { name: "Enregistrer", exact: true }).click(),
+  ]);
+  expect(save.status(), "Enregistrement Word sur le serveur").toBe(200);
+  expect((await save.json()).html).toContain("Texte saisi dans Docker.");
   await expect(
     page.getByText("Document enregistré", { exact: true }),
   ).toBeVisible({ timeout: 60000 });

@@ -187,13 +187,20 @@ test(
       });
       assert.equal(bad.status, 400);
       assert.equal(downloads, 0);
+      const saveFolder = opened.config.document.key + "_" + "19af".repeat(16);
       const saved = await (
         await request(`/office/sessions/${opened.sessionId}/save`, {
           draft: { ...draft, title: "Document Word" },
-          url: `http://127.0.0.1:3410/cache/files/data/${opened.config.document.key}_1/test.docx`,
+          url: `http://127.0.0.1:3410/cache/files/data/${saveFolder}/test.docx`,
         })
       ).json();
       assert.match(saved.html, /Texte réellement enregistré/);
+      const exported = await request(`/office/sessions/${opened.sessionId}/export`, {
+        url: `http://127.0.0.1:3419/cache/files/data/${saveFolder}/test.docx`,
+        format: "docx",
+      });
+      assert.equal(exported.status, 200);
+      assert.deepEqual(Buffer.from(await exported.arrayBuffer()), buffer);
       await request(`/office/sessions/${opened.sessionId}/save`, {
         draft: saved,
         url: `http://127.0.0.1:3419/cache/files/data/${opened.config.document.key}_1/test.docx`,
