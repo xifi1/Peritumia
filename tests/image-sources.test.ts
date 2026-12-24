@@ -113,5 +113,23 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     /"path": "core"/,
     '"path": "server"',
   );
+  // The upstream build checks out two repositories separately from the tag.
+  // Reject a substituted build commit, a changed Git reference or an extra override.
+  const ledger = "third-party/euro-office-source.json";
+  rejected(
+    ledger,
+    /("path": "dictionaries",\s*"commit": ")[a-f0-9]{40}/,
+    "$1" + "f".repeat(40),
+  );
+  rejected(
+    ledger,
+    /("tagSubmoduleDifferences": \{\s*"dictionaries": ")[a-f0-9]{40}/,
+    "$1" + "f".repeat(40),
+  );
+  rejected(
+    ledger,
+    /"tagSubmoduleDifferences": \{/,
+    '"tagSubmoduleDifferences": {"core": "' + "f".repeat(40) + '",',
+  );
   rejected("THIRD_PARTY_NOTICES.md", /Caddy 2\.\d+\.\d+/, "Caddy 2.0.0");
 });

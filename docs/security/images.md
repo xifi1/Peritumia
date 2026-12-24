@@ -37,7 +37,7 @@ Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumi
 | Image locale | Construction | Vérifications |
 | --- | --- | --- |
 | Peritumia | [Node.js 24 et Debian 13](../../Dockerfile) | Le conteneur final reçoit Node, sa licence et les dépendances d’exécution. Le contrôle vérifie la version chargée de SQLCipher, la présence de Node et l’absence de npm, npx, Yarn et Corepack. |
-| Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mises à jour de sécurité des paquets Ubuntu déjà installés de nginx, D-Bus, glibc et shadow. Les profils local et serveur utilisent la même recette. |
+| Euro-Office | [Image de l’éditeur](../../deploy/images/euro-office/Dockerfile) | Mise à niveau des paquets Ubuntu déjà installés, sans ajout ni retrait. La construction vérifie que la version de l’éditeur est conservée et contrôle les versions minimales de D-Bus, glibc, nginx et shadow. Les profils local et serveur utilisent la même recette. |
 | ClamAV | [Image de l’antivirus](../../deploy/images/clamav/Dockerfile) | Mise à jour de glibc et des paquets de gestion des comptes (shadow). Le moteur et FreshClam utilisent la même image. La commande `clamd --version` complète l’inventaire des paquets Debian. |
 | Caddy | [Image du proxy et compilateur Go](../../deploy/images/caddy/Dockerfile) | Le proxy est recompilé à partir du module officiel avec des dépendances Go actualisées. La construction compare la version, la somme du module source et la liste des modules à celles du binaire officiel et actualise Alpine. |
 

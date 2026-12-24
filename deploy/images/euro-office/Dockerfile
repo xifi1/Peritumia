@@ -1,15 +1,17 @@
-FROM ghcr.io/euro-office/documentserver:v9.3.8@sha256:0f19cb676d48f85b826e199ac9e773ea12130f7d32bfc9a45e86aea320441b8a
+FROM ghcr.io/euro-office/documentserver:v9.3.10@sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486
 
-# Update D-Bus, glibc, nginx and shadow. Include the modules already shipped
-# with the editor, without adding packages or replacing its configuration.
+# Apply available Ubuntu upgrades without adding or removing packages.
+# Keep the editor from the pinned image and its configuration.
 RUN set -eu; \
     . /etc/os-release; test "$VERSION_CODENAME" = noble; \
+    editor_version() { dpkg-query -W -f='${Version}' euro-office-documentserver; }; \
+    editor="$(editor_version)"; test -n "$editor"; \
+    apt-get -o APT::Update::Error-Mode=any update; \
+    DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --no-install-recommends \
+      --no-remove -o Dpkg::Options::=--force-confold; \
+    test "$(editor_version)" = "$editor"; \
     installed="$(dpkg-query -W -f='${db:Status-Status} ${source:Package} ${binary:Package}\n')"; \
     packages() { printf '%s\n' "$installed" | awk -v source="$1" '$1=="installed" && $2==source {print $3}'; }; \
-    apt-get -o APT::Update::Error-Mode=any update; \
-    DEBIAN_FRONTEND=noninteractive apt-get install -y \
-      --only-upgrade --no-install-recommends --no-remove -o Dpkg::Options::=--force-confold \
-      $(packages dbus) $(packages glibc) $(packages nginx) $(packages shadow); \
     for spec in dbus:1.14.10-4ubuntu4.2 glibc:2.39-0ubuntu8.13 nginx:1.24.0-2ubuntu7.20 shadow:1:4.13+dfsg1-4ubuntu3.4; do \
       family="$(packages "${spec%%:*}")"; test -n "$family"; \
       for package in $family; do \
