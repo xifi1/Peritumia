@@ -68,7 +68,7 @@ npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.2-source.tar.gz 0.1.0-rc.2
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.1-source.tar.gz 0.1.0-rc.1
 npm run test:upgrade -- /chemin/peritumia-0.1.0-beta.11-source.tar.gz 0.1.0-beta.11
 npm run test:site -- --forbid-only
-# Quatre lots sur les ports 3411 et 5175. Euro-Office doit être prêt.
+# Huit lots sur les ports 3411 et 5175. Euro-Office doit être prêt.
 PERITUMIA_TEST_LEGI=1 PERITUMIA_TEST_LEGI_OFFICE=1 CLAUSE_OFFICE_TEST=1 npm run test:e2e
 # Installation complète et restauration dans des projets Docker temporaires :
 npm run test:docker
@@ -86,7 +86,7 @@ Pour la [RC3](rc3.md), contrôlez le comportement des deux profils sur des donn�
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 
-GitHub Actions découvre les tests de `scripts/*.test.mjs`, `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. La première tâche Playwright de l’application exécute les lots 1 et 3, la seconde les lots 2 et 4. Chaque lot démarre une API et une base temporaires, avec Euro-Office et le petit corpus LEGI de test. Un lot en échec laisse le suivant s’exécuter et bloque la validation. Pour afficher les parcours d’un lot, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/4`. Le corpus LEGI complet reste optionnel. Les redirections Vercel nécessitent un déploiement.
+GitHub Actions découvre les tests de `scripts/*.test.mjs`, `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les parcours de l’application sont répartis en huit lots pour respecter la limite d’inscriptions par adresse. La première tâche Playwright exécute les lots impairs, la seconde les lots pairs. Chaque lot démarre une API et une base temporaires, avec Euro-Office et le petit corpus LEGI de test. En CI, un échec laisse les autres lots s’exécuter et bloque la validation. Pour afficher les parcours d’un lot, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/8`. Le corpus LEGI complet reste optionnel. Les redirections Vercel nécessitent un déploiement.
 
 Les contrôles de l’assistant, du portail client et du parcours de la vitrine à la démo partagent [six formats](../tests/helpers/viewports.ts), de 320 × 568 à 1 440 × 900. Le parcours public utilise les interactions tactiles sur les formats mobile et tablette. En cas d’échec, les captures et le contexte Playwright sont conservés trois jours.
 
