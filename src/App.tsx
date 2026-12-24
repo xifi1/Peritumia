@@ -59,10 +59,18 @@ import MatterWorkspace, {
   isLitigationSection,
   type MatterSection,
 } from "./MatterWorkspace";
-import { samePieces, type PreparedMatterRequest } from "./matterRequest";
+import {
+  samePieces,
+  type PreparedMatterRequest,
+  type MatterRequestValues,
+} from "./matterRequest";
+import { matterLabel, pieceOrigin, useContextChange } from "./ContextChange";
 import MatterDirectory, { type DirectoryView } from "./MatterDirectory";
 import MatterWorkList from "./MatterWorkList";
-import type { ContractAssemblyRequest } from "../shared/contract-assembly";
+import type {
+  ContractAssemblyRequest,
+  PreparationRevision,
+} from "../shared/contract-assembly";
 import {
   findWorkflow,
   workflowBrief,
@@ -73,6 +81,7 @@ import {
 } from "../shared/workflows";
 import {
   useEffect,
+  useLayoutEffect,
   useMemo,
   useCallback,
   useRef,
@@ -121,6 +130,7 @@ import {
 } from "@phosphor-icons/react";
 import type { Icon } from "@phosphor-icons/react";
 import { api, chat, uploadPiece } from "./api";
+import RemovalButton from "./RemovalButton";
 import type {
   Conversation,
   Draft,
@@ -128,12 +138,21 @@ import type {
   Message,
   Piece,
   Provider,
+  Source,
   State,
   Status,
   OpenAIOAuthStatus,
   TemporaryTemplateWord,
 } from "./types";
-import { Busy, Empty, Markdown, Modal, Sources } from "./components";
+import {
+  Busy,
+  Empty,
+  Markdown,
+  Modal,
+  Sources,
+  focusRow,
+  useFocusReturn,
+} from "./components";
 import ChatReviewDialog from "./ChatReviewDialog";
 import AIUsage from "./AIUsage";
 import AssistantSources from "./AssistantSources";
@@ -330,7 +349,7 @@ export default function App({
         return;
       newSession(tasks[0], fromMatter);
       // Joining public case law must never silently select the matter's files.
-      setPieceIds([]);
+      setPieceIds([], fromMatter);
     }
     const others = switchMatter
       ? []
@@ -357,11 +376,21 @@ export default function App({
   const [prompt, setPrompt] = useState("");
   const [messages, setMessages] = useState<Message[]>([]);
   const [conversationId, setConversationId] = useState<string>();
-  const [matterId, setMatterId] = useState("");
+  const [matterId, setConversationMatter] = useState("");
+  // Browsing another file must not move a conversation. Only the next
+  // preparation follows the most recent choice, including an explicit "".
+  const [workMatter, setWorkMatter] = useState("");
+  const contextChange = useContextChange();
+  function setMatterId(id: string) {
+    setConversationMatter(id);
+    setWorkMatter(id);
+  }
   const [selectedMatter, selectMatter] = useState("");
   const [matterSection, changeSection] = useState<MatterSection>("overview");
   const [focusRowId, setFocusRowId] = useState<string>();
+  const searchDestination = useRef<AbortController | null>(null);
   function setMatterSection(section: MatterSection, rowId?: string) {
+    searchDestination.current?.abort();
     changeSection(section);
     setFocusRowId(rowId);
   }
@@ -372,17 +401,56 @@ export default function App({
     rowId?: string,
   ) {
     selectMatter(id);
+    if (id) setWorkMatter(id);
     setMatterSection(section, rowId);
     if (!id) setDirectoryView("list");
   }
-  const [pieceIds, setPieceIds] = useState<string[]>([]);
+  // Keep the original snapshot separate from the files still accessible.
+  // A refresh must neither expand the selection nor rewrite a restored draft.
+  const [pieceSelection, setPieceSelection] = useState<
+    Pick<MatterRequestValues, "selection" | "availableIds">
+  >({ selection: [] });
+  const eligibleIds = useMemo(
+    () =>
+      new Set(
+        state.pieces
+          .filter((p) => !matterId || p.matterId === matterId)
+          .map((p) => p.id),
+      ),
+    [state.pieces, matterId],
+  );
+  const pieceIds = (pieceSelection.selection ?? []).filter((id) =>
+    eligibleIds.has(id),
+  );
+  const piecesChanged =
+    pieceIds.length !== pieceSelection.selection?.length ||
+    (pieceSelection.availableIds &&
+      !samePieces(pieceSelection.availableIds, [...eligibleIds]));
+  function setPieceIds(
+    selection: string[],
+    mid = matterId,
+    pieces = state.pieces,
+  ) {
+    setPieceSelection({
+      selection,
+      availableIds: mid
+        ? pieces.filter((p) => p.matterId === mid).map((p) => p.id)
+        : undefined,
+    });
+  }
   const [tempPieces, setTempPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(false);
   const [fileCheck, setFileCheck] = useState<FileCheck>();
-  const allowCheck = !workflow && !guided && !legiArticles.length &&
-    !decisions.length && !!(pieceIds.length || tempPieces.length);
-  useEffect(() => { setFileCheck(undefined); }, [allowCheck, matterId, task.id]);
+  const allowCheck =
+    !workflow &&
+    !guided &&
+    !legiArticles.length &&
+    !decisions.length &&
+    !!(pieceIds.length || tempPieces.length);
+  useEffect(() => {
+    setFileCheck(undefined);
+  }, [allowCheck, matterId, task.id]);
   const [requestOrigin, setRequestOrigin] = useState("new");
   const [matterRequest, setMatterRequest] = useState<PreparedMatterRequest>();
   const requestDraft = useInputDraft(
@@ -391,8 +459,23 @@ export default function App({
       : "assistant:" +
           (conversationId ?? workflow?.templateId ?? requestOrigin),
     matterId,
-    { prompt },
-    (saved) => setPrompt(saved.prompt),
+    { prompt, ...(prompt ? pieceSelection : {}) },
+    ({ prompt, selection, availableIds }) => {
+      setPrompt(prompt);
+      setPieceSelection({
+        selection: !prompt
+          ? []
+          : Array.isArray(selection)
+            ? selection
+            : undefined,
+        availableIds: Array.isArray(availableIds) ? availableIds : undefined,
+      });
+    },
+    {
+      // The matter form can supply a selection before any text is entered.
+      preferInitial: !conversationId && (!!prompt || !!matterRequest),
+      requireLoaded: true,
+    },
   );
   const accountPreference = `${identity.user.id}.${identity.workspace.id}`;
   const expectedMember = {
@@ -429,18 +512,46 @@ export default function App({
   const modelInput = modelEdits[modelKey] ?? savedModel;
   const model = modelInput.trim();
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
+  const localInstallation = status?.localOnly ?? identity.localTrial;
+  const storageLocation = localInstallation
+    ? "sur cette machine"
+    : scope === "team"
+      ? "sur le serveur du cabinet"
+      : "sur le serveur Peritumia";
+  const chatGPTAvailable =
+    !!localInstallation && !!status?.openaiOAuth?.available && !readOnly;
+  const chatGPTHelp = readOnly
+    ? "Indisponible avec le rôle de lecteur."
+    : !status
+      ? "Vérification de la disponibilité…"
+      : !localInstallation
+        ? "Indisponible sur le serveur. Le forfait nécessite une installation locale de Peritumia."
+        : status.openaiOAuth?.unavailableReason ||
+          "Indisponible sur cette installation.";
+  // Une ancienne préférence OAuth indisponible ne doit jamais provoquer
+  // un envoi sur la clé API du cabinet sans choix explicite.
   const connectionConfigured = usesChatGPT
-    ? !!status?.openaiOAuth?.available &&
-      !!status.openaiOAuth.connected &&
-      !readOnly
+    ? chatGPTAvailable && !!status?.openaiOAuth?.connected
     : !!status?.keys[provider]?.[scope];
+  const aiSettingsAction = connectionConfigured
+    ? model
+      ? "Changer de modèle"
+      : "Choisir un modèle"
+    : canManage
+      ? "Configurer mon IA"
+      : "Voir la connexion IA";
+  const aiStatus = !connectionConfigured
+    ? "Une connexion IA est nécessaire pour envoyer votre demande."
+    : model
+      ? `IA sélectionnée · ${names[provider]} · ${model}`
+      : "Choisissez un modèle IA pour envoyer votre demande.";
   const [showPlanWelcome, setShowPlanWelcome] = useState(false);
   const planWelcomeKey = `pt.chatgpt.welcome.${identity.user.id}`;
   useEffect(() => {
     if (
       usesChatGPT &&
+      chatGPTAvailable &&
       status?.openaiOAuth?.connected &&
-      !readOnly &&
       !getPreference(planWelcomeKey, "")
     ) {
       setShowPlanWelcome(true);
@@ -448,7 +559,12 @@ export default function App({
         localStorage.setItem(planWelcomeKey, "1");
       } catch {}
     }
-  }, [usesChatGPT, status?.openaiOAuth?.connected, planWelcomeKey, readOnly]);
+  }, [
+    usesChatGPT,
+    status?.openaiOAuth?.connected,
+    planWelcomeKey,
+    chatGPTAvailable,
+  ]);
   const updateOpenAIOAuth = useCallback((openaiOAuth: OpenAIOAuthStatus) => {
     setStatus((previous) =>
       previous ? { ...previous, openaiOAuth } : previous,
@@ -464,6 +580,10 @@ export default function App({
     boolean | { matterId: string; fileId: string }
   >(false);
   const [finder, showFinder] = useState(false);
+  function openFinder() {
+    searchDestination.current?.abort();
+    showFinder(true);
+  }
   useEffect(() => {
     function shortcut(e: KeyboardEvent) {
       if (
@@ -475,10 +595,13 @@ export default function App({
         return;
       e.preventDefault();
       setMenuOpen(false);
-      showFinder(true);
+      openFinder();
     }
     window.addEventListener("keydown", shortcut);
-    return () => window.removeEventListener("keydown", shortcut);
+    return () => {
+      window.removeEventListener("keydown", shortcut);
+      searchDestination.current?.abort();
+    };
   }, []);
   const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
   const [openingContact, setOpeningContact] = useState<IntakeSummary>();
@@ -531,11 +654,9 @@ export default function App({
   }>();
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const desk =
-    page === "home" ||
-    page === "matters" ||
-    page === "pilotage" ||
-    page === "cabinet";
+  // Keep the user's navigation width across the workspace. The editor and
+  // initial setup need the full working surface.
+  const desk = page !== "editor" && page !== "setup";
   const [railOnly, setRailOnly] = useState(false);
   const [wideDesk, setWideDesk] = useState(
     () => matchMedia("(min-width: 1152px)").matches,
@@ -551,6 +672,62 @@ export default function App({
   const closeMenuButton = useRef<HTMLButtonElement>(null);
   const mainContent = useRef<HTMLElement>(null);
   const matterSearchRef = useRef<HTMLInputElement>(null);
+  const editorHidden = !!draft && page !== "editor";
+  const previousPage = useRef(page);
+  const [commandFocus, requestCommandFocus] = useState<{
+    target: "page" | "section";
+  }>();
+  useLayoutEffect(() => {
+    const changed = previousPage.current !== page;
+    previousPage.current = page;
+    if (changed && document.activeElement === document.body) {
+      mainContent.current?.focus({ preventScroll: true });
+    }
+  }, [page]);
+  // Keep the focus request in the same commit as its destination. A command
+  // can reopen the current section without changing the page or its title.
+  useLayoutEffect(() => {
+    if (!commandFocus || document.querySelector("dialog[open]")) return;
+    if (commandFocus.target === "section")
+      mainContent.current
+        ?.querySelector<HTMLElement>("[data-current-section]")
+        ?.focus();
+    else mainContent.current?.focus({ preventScroll: true });
+  }, [commandFocus]);
+  useEffect(() => {
+    if (!draft) return;
+    // Word can request focus while hidden or behind an open modal.
+    let previous: HTMLElement | null = null;
+    function guardEditorFocus(event: FocusEvent) {
+      if (event.target instanceof HTMLElement) {
+        previous = event.target;
+        return;
+      }
+      const frame = document.activeElement;
+      if (event.target !== window || !frame?.matches(".office-frame iframe"))
+        return;
+      // Let Chrome finish switching frames before restoring keyboard input.
+      // A microtask can restore activeElement but leave the first Tab in Word.
+      requestAnimationFrame(() => {
+        if (document.activeElement !== frame || !document.hasFocus()) return;
+        const modal =
+          document.querySelectorAll<HTMLDialogElement>("dialog:modal");
+        if (modal.length) {
+          if (previous?.closest("dialog:modal"))
+            previous.focus({ preventScroll: true });
+          if (document.activeElement === frame)
+            modal[modal.length - 1].focus({ preventScroll: true });
+          return;
+        }
+        if (!frame.closest("[hidden]")) return;
+        previous?.focus({ preventScroll: true });
+        if (document.activeElement === frame)
+          mainContent.current?.focus({ preventScroll: true });
+      });
+    }
+    window.addEventListener("blur", guardEditorFocus, true);
+    return () => window.removeEventListener("blur", guardEditorFocus, true);
+  }, [draft?.id, editorHidden]);
   useEffect(() => {
     if (!menuOpen) return;
     closeMenuButton.current?.focus();
@@ -565,6 +742,17 @@ export default function App({
     requestAnimationFrame(() => menuButton.current?.focus());
   }
   const [settingsTab, setSettingsTab] = useState("ai");
+  const [aiReturn, setAiReturn] = useState<"home" | "assistant" | "editor">();
+  const promptRef = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    if (page !== "settings") setAiReturn(undefined);
+  }, [page]);
+  function openAISettings() {
+    if (page === "home" || page === "assistant" || page === "editor")
+      setAiReturn(page);
+    setSettingsTab("ai");
+    navigate("settings");
+  }
   const [keyInput, setKeyInput] = useState("");
   const [baseUrlInput, setBaseUrlInput] = useState("");
   const isCustomProvider = customProvider(provider);
@@ -582,17 +770,22 @@ export default function App({
     models: { id: string; name: string }[];
   }>();
   const models = catalog?.key === modelKey ? catalog.models : undefined;
-  const unlistedModel = !!model && models && !models.some((m) => m.id === model);
+  const unlistedModel =
+    !!model && models && !models.some((m) => m.id === model);
   const [settingsBusy, setSettingsBusy] = useState(false);
-  const [sourceResult, setSourceResult] = useState<any>();
-  const [searching, setSearching] = useState(false);
-  useEffect(() => setSourceResult(undefined), [matterId, temporary]);
+  const settingsTarget = useFocusReturn(settingsBusy);
+  const connectionField = useRef<HTMLInputElement>(null);
+  const checkModels = useRef<HTMLButtonElement>(null);
+  const modelField = useRef<HTMLInputElement>(null);
   const fileInput = useRef<HTMLInputElement>(null);
   const bottom = useRef<HTMLDivElement>(null);
-  const requestInFlight = useRef<{
-    controller: AbortController;
-    editorSession?: AbortSignal;
-  } | undefined>(undefined);
+  const requestInFlight = useRef<
+    | {
+        controller: AbortController;
+        editorSession?: AbortSignal;
+      }
+    | undefined
+  >(undefined);
   // The editor stays mounted while hidden. Reopening the same document must
   // start a new writing session too, without discarding unsaved Word edits.
   const startWritingSession = useCallback(() => {
@@ -694,6 +887,7 @@ export default function App({
     } catch {}
   }
   function chooseOpenAIAuthMode(value: OpenAIAuthMode) {
+    if (value === "oauth" && !chatGPTAvailable) return;
     setOpenaiAuthMode(value);
     setError("");
     try {
@@ -720,7 +914,8 @@ export default function App({
       setError((e as Error).message);
     }
   }
-  function navigate(p: Page) {
+  function navigate(p: Page, destinationMatter?: string) {
+    searchDestination.current?.abort();
     requestResume();
     setContractTarget(undefined);
     if (readOnly && (p === "assistant" || p === "templates")) {
@@ -731,11 +926,76 @@ export default function App({
     }
     setPage(p);
     setMenuOpen(false);
-    if (menuOpen)
+    if (finder) {
+      // On entry into a different matter its own heading takes focus.
+      if (!destinationMatter) requestCommandFocus({ target: "page" });
+      else if (page === "matters" && destinationMatter === selectedMatter)
+        requestCommandFocus({ target: "section" });
+    } else if (
+      menuOpen ||
+      document.activeElement?.closest("#workspace-menu") ||
+      (page === "editor" && p === "documents")
+    )
       requestAnimationFrame(() =>
         mainContent.current?.focus({ preventScroll: true }),
       );
     setError("");
+  }
+  function openDirectory(closed = false) {
+    setSelectedMatter("");
+    setFilter("");
+    setShowClosed(closed);
+    navigate("matters");
+  }
+  function resetRequest(nextPrompt = "") {
+    setMatterRequest(undefined);
+    setRequestOrigin("new");
+    setWorkflow(undefined);
+    setFileCheck(undefined);
+    setMessages([]);
+    setConversationId(undefined);
+    legiLoad.current++;
+    setLegiArticles([]);
+    setDecisions([]);
+    setTempPieces([]);
+    setPieceSelection({ selection: [] });
+    setPrompt(nextPrompt);
+    setError("");
+  }
+  const hasRequest = !!(
+    prompt ||
+    workflow ||
+    tempPieces.length ||
+    pieceIds.length ||
+    legiArticles.length ||
+    decisions.length ||
+    fileCheck ||
+    messages.length
+  );
+  function changeConversationMatter(next: string) {
+    if (busy || uploading || readOnly || next === matterId) return;
+    const apply = () => {
+      resetRequest();
+      setMatterId(next);
+      if (workflow) {
+        setTask(tasks[0]);
+        setGuided(false);
+      }
+      // Only a clean first selection may start with the target file's pieces.
+      if (next && !hasRequest)
+        setPieceIds(
+          state.pieces.filter((p) => p.matterId === next).map((p) => p.id),
+          next,
+        );
+    };
+    if (!hasRequest) return apply();
+    const destination = matterLabel(state.matters.find((m) => m.id === next));
+    contextChange.ask({
+      title: "Changer de dossier ?",
+      detail: `Vous allez passer à « ${destination} ». La fiche, la demande, les pièces sélectionnées et les sources seront retirées de cette session. ${temporary ? "Les saisies temporaires seront perdues." : "Les brouillons déjà enregistrés restent dans leur dossier."}`,
+      action: "Changer de dossier",
+      apply,
+    });
   }
   function newSession(
     t = tasks[0],
@@ -749,65 +1009,58 @@ export default function App({
       );
       return;
     }
-    if (busy) {
-      setNotice("Terminez ou arrêtez la demande en cours.");
+    if (busy || uploading) {
+      setNotice("Terminez la demande ou l’import en cours.");
       return;
     }
-    setWorkflow(undefined);
-    setFileCheck(undefined);
+    const keepPrompt =
+      !preparation &&
+      !conversationId &&
+      !workflow &&
+      matterId === mid &&
+      requestOrigin === origin;
+    resetRequest(keepPrompt ? prompt : preparation?.text);
     setTask(t);
-    setMessages([]);
-    setConversationId(undefined);
-    legiLoad.current++;
-    setLegiArticles([]);
-    setDecisions([]);
     setRequestOrigin(origin);
     setMatterRequest(preparation);
-    if (
-      preparation ||
-      conversationId ||
-      workflow ||
-      matterId !== mid ||
-      requestOrigin !== origin
-    )
-      setPrompt(preparation?.text ?? "");
     setMatterId(mid);
-    setPieceIds(
-      state.pieces
-        .filter(
-          (p) =>
-            mid &&
-            p.matterId === mid &&
-            (!preparation || preparation.pieces.includes(p.id)),
-        )
-        .map((p) => p.id),
-    );
-    setTempPieces([]);
-    setError("");
+    if (keepPrompt) {
+      setPieceSelection(pieceSelection);
+      setTempPieces(tempPieces);
+    } else if (preparation) {
+      setPieceIds(preparation.pieces, mid);
+    }
     navigate("assistant");
   }
-  function switchTemporary() {
-    if (busy || uploading) return;
-    setMatterRequest(undefined);
-    setRequestOrigin("new");
-    setWorkflow(undefined);
+  function applyStorageChange() {
+    resetRequest();
     setTemporary(!temporary);
-    setMessages([]);
-    setConversationId(undefined);
-    legiLoad.current++;
-    setLegiArticles([]);
-    setDecisions([]);
-    setTempPieces([]);
-    setPieceIds([]);
-    setPrompt("");
+    if (workflow) setTask(tasks[0]);
+    setGuided(false);
     setNotice(
       temporary
         ? "Nouvelle session avec conservation."
         : "Nouvelle session temporaire : aucun nouvel échange ni import ne sera conservé.",
     );
   }
-  function loadConversation(c: Conversation) {
-    if (busy) return;
+  function switchTemporary() {
+    if (busy || uploading) return;
+    if (!hasRequest) return applyStorageChange();
+    contextChange.ask({
+      title: temporary
+        ? "Quitter la session temporaire ?"
+        : "Passer en session temporaire ?",
+      detail: temporary
+        ? "La demande, la fiche, les pièces sélectionnées et les échanges temporaires seront effacés sans être enregistrés. Les brouillons déjà enregistrés pourront réapparaître."
+        : "Une nouvelle session remplacera la demande et les pièces sélectionnées. Les saisies non enregistrées seront perdues. Les échanges et brouillons déjà enregistrés resteront conservés.",
+      action: temporary
+        ? "Effacer et changer"
+        : "Ouvrir une session temporaire",
+      apply: applyStorageChange,
+    });
+  }
+  function loadConversation(c: Conversation, pieces = state.pieces) {
+    if (readOnly || busy || uploading) return;
     setMatterRequest(undefined);
     setTemporary(false);
     setFileCheck(undefined);
@@ -833,23 +1086,16 @@ export default function App({
         );
     });
     setMatterId(c.matterId);
-    const storedIds =
-      c.pieceIds ??
-      state.pieces
-        .filter((p) => p.matterId === c.matterId && c.matterId)
-        .map((p) => p.id);
-    const shared = state.matters.some(
-      (m) => m.id === c.matterId && m.visibility === "team",
+    const storedIds = c.pieceIds ?? [];
+    const allowedIds = storedIds.filter((id) =>
+      pieces.some(
+        (p) => p.id === id && (!c.matterId || p.matterId === c.matterId),
+      ),
     );
-    const allowedIds = shared
-      ? storedIds.filter((id) =>
-          state.pieces.some((p) => p.id === id && p.matterId === c.matterId),
-        )
-      : storedIds;
-    setPieceIds(allowedIds);
+    setPieceIds(allowedIds, c.matterId, pieces);
     if (allowedIds.length < storedIds.length)
       setNotice(
-        "Les pièces absentes de ce dossier partagé ont été retirées de la sélection pour le prochain envoi.",
+        "Les pièces indisponibles ou extérieures au dossier ont été retirées de la sélection pour le prochain envoi.",
       );
     setTempPieces([]);
     navigate("assistant");
@@ -875,6 +1121,7 @@ export default function App({
       value.workflow.documentIds.filter(
         (id) => !value.temporaryPieces.some((p) => p.id === id),
       ),
+      value.matterId,
     );
     setPrompt(
       `${value.guided ? "Propose un plan de travail pour" : "Prépare"} : ${template.title}. Appuie-toi sur ma fiche de préparation et les pièces sélectionnées.`,
@@ -889,13 +1136,20 @@ export default function App({
     onSuccess?: () => void,
   ) {
     if (readOnly || !text.trim() || busy || requestInFlight.current) return;
+    if (editorText === undefined && !requestDraft.ready) return;
     if (editorText !== undefined) {
       if (!editorSession || editorSession.aborted) return;
       setEditorAnswer(undefined);
     }
-    const check = allowCheck && !fresh && editorText === undefined ? fileCheck : undefined;
-    if (check?.kind === "contract" && (!check.start || !check.end || check.start > check.end)) {
-      setError("Choisissez le premier et le dernier mois de la période, dans cet ordre.");
+    const check =
+      allowCheck && !fresh && editorText === undefined ? fileCheck : undefined;
+    if (
+      check?.kind === "contract" &&
+      (!check.start || !check.end || check.start > check.end)
+    ) {
+      setError(
+        "Choisissez le premier et le dernier mois de la période, dans cet ordre.",
+      );
       return;
     }
     if (trial) {
@@ -903,11 +1157,8 @@ export default function App({
       return;
     }
     if (!connectionConfigured || !model) {
-      setNotice(
-        "Configurez votre connexion IA et choisissez un modèle pour commencer.",
-      );
-      setSettingsTab("ai");
-      navigate("settings");
+      setNotice(aiStatus);
+      openAISettings();
       return;
     }
     setError("");
@@ -1114,14 +1365,27 @@ export default function App({
     setUploading(true);
     setError("");
     const target = { ...uploadTarget.current };
+    const batch = Array.from(files);
+    const imported: Piece[] = [];
     try {
       let unread = 0;
-      for (const file of Array.from(files)) {
+      for (const file of batch) {
         setNotice(`Import de ${file.name}…`);
         const p = await uploadPiece(file, target.matterId, target.temporary);
+        imported.push(p);
         unread += p.pages.filter((page) => page.mixedPdf).length;
         if (target.temporary) setTempPieces((prev) => [...prev, p]);
-        else if (target.attach) setPieceIds((prev) => [...prev, p.id]);
+        else {
+          // Each successful import is already stored, even if a subsequent
+          // file or the final refresh fails. Keep the explicit selection.
+          updatePiece(p);
+          if (target.attach)
+            setPieceIds(
+              [...pieceIds, ...imported.map((piece) => piece.id)],
+              target.matterId,
+              [...state.pieces, ...imported],
+            );
+        }
       }
       if (!target.temporary) await refresh();
       setNotice(
@@ -1130,7 +1394,12 @@ export default function App({
           : "Pièces importées. Vérifiez le texte extrait avant l’analyse.",
       );
     } catch (e) {
-      setError((e as Error).message);
+      setNotice("");
+      const failed = batch[imported.length];
+      const problem = failed
+        ? `Import interrompu sur « ${failed.name} » après ${imported.length} fichier${imported.length > 1 ? "s" : ""} sur ${batch.length}.`
+        : "Pièces importées. L’actualisation de l’espace a échoué.";
+      setError(`${problem} ${(e as Error).message}`);
     } finally {
       setUploading(false);
       if (fileInput.current) fileInput.current.value = "";
@@ -1150,6 +1419,7 @@ export default function App({
     mid = "",
     temporaryDraft = temporary,
     internalOnly = false,
+    workflowDraft?: PreparationRevision & { templateId: string },
   ) {
     if (readOnly) {
       setNotice("Votre rôle ne permet pas de créer un document.");
@@ -1186,15 +1456,25 @@ export default function App({
       const d = await api<Draft>("/drafts", {
         title,
         ...(internalOnly && { internalOnly: true }),
+        workflowDraft,
         html,
         matterId: mid,
       });
       setDraft(d);
       setDirty(false);
-      await refresh();
+      try {
+        await refresh();
+      } catch (e) {
+        setError((e as Error).message);
+        setState((old) => ({
+          ...old,
+          drafts: [d, ...old.drafts.filter((row) => row.id !== d.id)],
+        }));
+      }
       navigate("editor");
       return true;
     } catch (e) {
+      if (workflowDraft) throw e;
       setError((e as Error).message);
       return false;
     }
@@ -1204,7 +1484,7 @@ export default function App({
     setDraft(d);
     setDirty(false);
     if (!automatic)
-      setNotice("Document Euro-Office enregistré sur cette machine.");
+      setNotice(`Document Euro-Office enregistré ${storageLocation}.`);
     try {
       await refresh();
     } catch (e) {
@@ -1217,6 +1497,7 @@ export default function App({
     mid: string,
     isTemporary: boolean,
     contentHtml?: string,
+    inputDraft?: PreparationRevision,
   ) {
     if (!confirmDraftReplacement()) throw new Error("Création annulée.");
     const path = `/team-templates/${template.id}/render`;
@@ -1224,6 +1505,7 @@ export default function App({
       answers,
       matterId: mid,
       temporary: isTemporary,
+      inputDraft,
       contentHtml,
     };
     if (isTemporary) {
@@ -1346,7 +1628,7 @@ export default function App({
     setDirectoryView("list");
     setSelectedMatter(id, section, rowId);
     setShowClosed(!!state.matters.find((m) => m.id === id)?.closedAt);
-    navigate("matters");
+    navigate("matters", id);
   }
   function visitContract(
     mid: string,
@@ -1368,21 +1650,27 @@ export default function App({
       setSelectedMatter(mid);
       navigate("templates");
     } else if (key.startsWith("intake:matter:")) {
+      if (readOnly) return showUnavailable(row);
       const fileId = key.split(":")[2];
       const contact = fileId
         ? await api<IntakeSummary>(
             "/intake/files/" + encodeURIComponent(fileId),
           )
         : undefined;
-      if (contact && String(contact.revision) !== key.split(":")[3])
+      if (
+        contact &&
+        (contact.matterId || String(contact.revision) !== key.split(":")[3])
+      )
         return showUnavailable(row);
       setOpeningContact(contact);
       setModal("matter");
     } else if (
       key.startsWith("intake:") ||
-      key.startsWith("intake-decision:")
+      key.startsWith("intake-decision:") ||
+      key.startsWith("intake-questionnaire:")
     ) {
-      visitMatter(mid);
+      if (readOnly) return showUnavailable(row);
+      visitMatter(mid, mid ? section : undefined);
     } else if (key.startsWith("review-rules:") && canManage) {
       const active = state.matters.find((m) => !m.closedAt);
       if (!active) return showUnavailable(row);
@@ -1441,27 +1729,24 @@ export default function App({
       const current =
         "assistant:" +
         (conversationId ?? workflow?.templateId ?? requestOrigin);
-      if (temporary) switchTemporary();
       if (assistant && !temporary && current === key && mid === matterId) {
         navigate("assistant");
       } else if (conversation) {
         loadConversation(conversation);
-        setPieceIds([]);
-        setNotice(
-          "Demande reprise. Vérifiez les sources et sélectionnez les pièces à joindre avant l’envoi.",
-        );
       } else if (assistant || mid !== matterId || temporary) {
-        newSession(
-          tasks[0],
-          mid,
-          { text: "", pieces: [] },
-          assistant ? key.slice(10) : "new",
-        );
-        if (assistant)
-          setNotice(
-            "Texte repris seul. Vérifiez les sources, la fiche de préparation et les pièces à joindre avant l’envoi.",
-          );
+        // Explicit resume must never preserve the outgoing temporary session.
+        resetRequest();
+        setTemporary(false);
+        setGuided(false);
+        setTask(tasks[0]);
+        setMatterId(mid);
+        if (assistant) setRequestOrigin(key.slice("assistant:".length));
+        navigate("assistant");
       }
+      if (assistant)
+        setNotice(
+          "Demande reprise. Vérifiez les sources, la fiche et les pièces avant l’envoi.",
+        );
       if (!assistant) {
         setSourceMode(
           key === "openlegi-search"
@@ -1487,19 +1772,39 @@ export default function App({
     } else return showUnavailable(row);
     requestResume(row);
   }
-  async function openHit(hit: WorkspaceHit) {
+  async function openHit(
+    hit:
+      WorkspaceHit | { kind: "section"; mid: string; section: MatterSection },
+  ) {
     showFinder(false);
+    searchDestination.current?.abort();
+    const controller = new AbortController();
+    searchDestination.current = controller;
+    const { signal } = controller;
     try {
       if (hit.kind === "conversation" && busy) {
         setNotice("Terminez ou arrêtez la demande en cours.");
         return;
       }
-      const fresh = await api<State>("/state");
+      const fresh = await api<State>("/state", undefined, undefined, signal);
+      if (signal.aborted) return;
       setState(fresh);
+      if (hit.kind === "section") {
+        if (fresh.matters.some((m) => m.id === hit.mid))
+          visitMatter(hit.mid, hit.section);
+        else setNotice("Ce dossier n’est plus disponible dans cet espace.");
+        return;
+      }
       if (hit.kind === "memory" && hit.version) {
         const doc = fresh.drafts.find((d) => d.id === hit.id);
         if (doc) {
-          await api(`/office/drafts/${doc.id}/versions/${hit.version}`);
+          await api(
+            `/office/drafts/${doc.id}/versions/${hit.version}`,
+            undefined,
+            undefined,
+            signal,
+          );
+          if (signal.aborted) return;
           setHistoryVersion(hit.version);
           setHistoryDraft(doc);
           return;
@@ -1519,7 +1824,7 @@ export default function App({
       } else if (hit.kind === "conversation") {
         const c = fresh.conversations.find((x) => x.id === hit.id);
         if (c) {
-          loadConversation(c);
+          loadConversation(c, fresh.pieces);
           return;
         }
       } else if (hit.mid && fresh.matters.some((m) => m.id === hit.mid)) {
@@ -1556,7 +1861,10 @@ export default function App({
       }
       setNotice("Cet élément n’est plus disponible dans cet espace.");
     } catch (e) {
-      setError((e as Error).message);
+      if (!signal.aborted) setError((e as Error).message);
+    } finally {
+      if (searchDestination.current === controller)
+        searchDestination.current = null;
     }
   }
   async function afterMatterCreation(m: Matter) {
@@ -1583,6 +1891,7 @@ export default function App({
     window.dispatchEvent(new Event(deadlinesChanged));
   }
   async function saveKey() {
+    settingsTarget.current = connectionField.current;
     setSettingsBusy(true);
     setError("");
     try {
@@ -1595,6 +1904,7 @@ export default function App({
       setKeyInput("");
       setCatalog(undefined);
       await refreshStatus();
+      settingsTarget.current = checkModels.current;
       setNotice(
         isCustomProvider
           ? "Connexion enregistrée pour cet espace."
@@ -1607,6 +1917,7 @@ export default function App({
     }
   }
   async function fetchModels() {
+    settingsTarget.current = checkModels.current;
     setSettingsBusy(true);
     setError("");
     try {
@@ -1617,6 +1928,7 @@ export default function App({
         ...openaiRequest,
       });
       setCatalog({ key: modelKey, models: r.models });
+      settingsTarget.current = modelField.current;
       setNotice(
         model
           ? "Connexion validée. Votre choix de modèle est conservé."
@@ -1629,33 +1941,17 @@ export default function App({
       setSettingsBusy(false);
     }
   }
-  async function searchSources(
-    sourceQuery: string,
-    sourceKind: string,
-    sourceCode: string,
-  ) {
-    if (!sourceQuery.trim() || !status?.openlegi.configured) return;
-    setSearching(true);
-    setError("");
-    try {
-      setSourceResult(
-        await api("/openlegi/search", {
-          query: sourceQuery,
-          kind: sourceKind,
-          code: sourceCode,
-        }),
-      );
-      await refreshStatus();
-    } catch (e) {
-      setError((e as Error).message);
-    } finally {
-      setSearching(false);
-      await refreshStatus().catch(() => {});
+  const conversationMatter = state.matters.find((m) => m.id === matterId);
+  const conversationShared = conversationMatter?.visibility === "team";
+  const pieceGroups = new Map<string, Piece[]>();
+  if (modal === "pieces") {
+    for (const piece of state.pieces) {
+      if (matterId && piece.matterId !== matterId) continue;
+      const group = pieceGroups.get(piece.matterId) ?? [];
+      group.push(piece);
+      pieceGroups.set(piece.matterId, group);
     }
   }
-  const conversationShared = state.matters.some(
-    (m) => m.id === matterId && m.visibility === "team",
-  );
   const currentMatter = state.matters.find((m) => m.id === selectedMatter);
   const activeMatters = state.matters.filter((m) => !m.closedAt);
   const matterPieces = useMemo(
@@ -1665,9 +1961,9 @@ export default function App({
   const matterDrafts = state.drafts.filter(
     (d) => d.matterId === selectedMatter,
   );
-  const matterConversations = state.conversations.filter(
-    (c) => c.matterId === selectedMatter,
-  );
+  const matterConversations = readOnly
+    ? []
+    : state.conversations.filter((c) => c.matterId === selectedMatter);
   const attached = [
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
     ...tempPieces,
@@ -1729,10 +2025,11 @@ export default function App({
           <button
             className={`provider-card ${provider === p ? "selected" : ""}`}
             key={p}
+            aria-pressed={provider === p}
             disabled={settingsBusy || !!busy}
             onClick={() => chooseProvider(p)}
           >
-            <span className={`provider-monogram ${p}`}>
+            <span className={`provider-monogram ${p}`} aria-hidden="true">
               {p === "openai" ? (
                 <Sparkle size={24} />
               ) : p === "anthropic" ? (
@@ -1748,9 +2045,11 @@ export default function App({
             <strong>{names[p]}</strong>
             <span>
               {p === "openai" && openaiAuthMode === "oauth"
-                ? status?.openaiOAuth?.available && status.openaiOAuth.connected
-                  ? "Compte ChatGPT connecté"
-                  : "À connecter"
+                ? !chatGPTAvailable
+                  ? "Mode à choisir"
+                  : status?.openaiOAuth?.connected
+                    ? "Compte ChatGPT connecté"
+                    : "À connecter"
                 : status?.keys[p]?.[scope]
                   ? "Connexion configurée"
                   : "À connecter"}
@@ -1772,23 +2071,40 @@ export default function App({
                 <input
                   type="radio"
                   name="openai-method"
+                  aria-labelledby="api-key-method"
+                  aria-describedby="api-key-method-help"
                   checked={openaiAuthMode === "apiKey"}
                   onChange={() => chooseOpenAIAuthMode("apiKey")}
                 />
-                <strong>Clé API OpenAI</strong>
-                <span>Facturation des tokens sur le projet API.</span>
+                <strong id="api-key-method">Clé API OpenAI</strong>
+                <span id="api-key-method-help">
+                  Facturation des tokens sur le projet API.
+                </span>
               </label>
               <label>
                 <input
                   type="radio"
                   name="openai-method"
-                  checked={openaiAuthMode === "oauth"}
+                  aria-labelledby="chatgpt-method"
+                  aria-describedby="chatgpt-method-help"
+                  disabled={!chatGPTAvailable}
+                  checked={chatGPTAvailable && openaiAuthMode === "oauth"}
                   onChange={() => chooseOpenAIAuthMode("oauth")}
                 />
-                <strong>Forfait ChatGPT (OAuth)</strong>
-                <span>Utilisation du quota de votre compte personnel.</span>
+                <strong id="chatgpt-method">Forfait ChatGPT (OAuth)</strong>
+                <span id="chatgpt-method-help">
+                  {chatGPTAvailable
+                    ? "Utilisation du quota de votre compte personnel."
+                    : chatGPTHelp}
+                </span>
               </label>
             </div>
+            {status && usesChatGPT && !chatGPTAvailable && !readOnly && (
+              <p className="field-help" role="status">
+                Le forfait mémorisé est indisponible. Pour utiliser la clé API
+                et sa facturation, sélectionnez « Clé API OpenAI ».
+              </p>
+            )}
           </fieldset>
         )}
         {usesChatGPT ? (
@@ -1838,6 +2154,7 @@ export default function App({
                     ? "Clé API (facultative en local)"
                     : "Clé API"}
                   <input
+                    ref={connectionField}
                     autoComplete="off"
                     type="password"
                     disabled={settingsBusy}
@@ -1847,7 +2164,7 @@ export default function App({
                           ? status?.connections?.[provider]?.hasKey
                           : keyConfigured
                       )
-                        ? "Une clé est configurée · saisir pour remplacer"
+                        ? "Clé déjà enregistrée"
                         : "Saisissez votre clé API"
                     }
                     value={keyInput}
@@ -1855,16 +2172,18 @@ export default function App({
                   />
                 </label>
                 <p className="field-help">
-                  <LockSimple size={14} /> La clé est chiffrée sur le serveur.
-                  Elle n’est jamais renvoyée au navigateur.
+                  <LockSimple size={14} /> La clé est chiffrée {storageLocation}
+                  . Elle n’est jamais renvoyée au navigateur.
                 </p>
-                {isCustomProvider && keyConfigured && (
-                  <p className="field-help">
-                    Laissez la clé vide pour conserver celle enregistrée à cette
-                    adresse. Pour utiliser Ollama sans clé après une connexion
-                    authentifiée, retirez la connexion puis recréez-la.
-                  </p>
-                )}
+                {isCustomProvider &&
+                  status?.connections?.[provider]?.hasKey && (
+                    <p className="field-help">
+                      Laissez la clé vide pour conserver celle enregistrée à
+                      cette adresse.
+                      {provider === "ollama" &&
+                        " Pour utiliser Ollama sans clé après une connexion authentifiée, retirez la connexion puis recréez-la."}
+                    </p>
+                  )}
               </>
             ) : (
               <p className="field-help">
@@ -1889,6 +2208,7 @@ export default function App({
             </button>
           )}
           <button
+            ref={checkModels}
             className="secondary"
             disabled={
               !connectionConfigured ||
@@ -1900,36 +2220,54 @@ export default function App({
             Tester et lister les modèles
           </button>
           {!usesChatGPT && canManage && keyConfigured && (
-            <button
-              className="danger-text"
+            <RemovalButton
+              key={provider}
+              title={
+                isCustomProvider
+                  ? `Retirer la connexion ${names[provider]} ?`
+                  : `Retirer la clé ${names[provider]} ?`
+              }
+              detail={
+                scope === "team"
+                  ? "Les membres du cabinet ne pourront plus utiliser cet accès partagé. Pour le rétablir, un administrateur devra le configurer de nouveau."
+                  : "Cet accès sera supprimé de votre espace personnel. Pour le rétablir, vous devrez le configurer de nouveau."
+              }
               disabled={settingsBusy}
-              onClick={() => {
+              onConfirm={() => {
+                settingsTarget.current = connectionField.current;
                 setSettingsBusy(true);
+                setError("");
                 api("/keys", { expectedMember, provider, remove: true })
                   .then(async () => {
                     setKeyInput("");
                     setCatalog(undefined);
                     await refreshStatus();
+                    setNotice(
+                      isCustomProvider
+                        ? "Connexion retirée de cet espace."
+                        : "Clé retirée de cet espace.",
+                    );
                   })
                   .catch((e) => setError(e.message))
                   .finally(() => setSettingsBusy(false));
               }}
             >
               {isCustomProvider ? "Retirer la connexion" : "Retirer la clé"}
-            </button>
+            </RemovalButton>
           )}
         </div>
         <hr />
         <label>
           Modèle de texte
           <input
+            ref={modelField}
             list="available-models"
             autoComplete="off"
             maxLength={150}
             aria-describedby={
               unlistedModel ? "model-help model-unlisted" : "model-help"
             }
-            placeholder="Choisissez ou saisissez l’identifiant du modèle"
+            placeholder="Identifiant du modèle"
             value={modelInput}
             disabled={!!busy || (usesChatGPT && !connectionConfigured)}
             onChange={(e) => chooseModel(e.target.value)}
@@ -1950,13 +2288,34 @@ export default function App({
         )}
         <p className="field-help" id="model-help">
           Aucun modèle n’est présélectionné. Votre choix est mémorisé sur ce
-          navigateur pour votre compte et cet espace. Le test de connexion
-          liste les modèles sans lancer de génération. Pour les recherches
-          avec Openlegi, choisissez un modèle qui accepte les appels d’outils.
+          navigateur pour votre compte et cet espace. Le test de connexion liste
+          les modèles sans lancer de génération. Pour les recherches avec
+          Openlegi, choisissez un modèle qui accepte les appels d’outils.
         </p>
+        {page === "settings" && aiReturn && (
+          <button
+            type="button"
+            className="secondary"
+            disabled={settingsBusy}
+            onClick={() => {
+              navigate(aiReturn);
+              if (aiReturn !== "editor")
+                requestAnimationFrame(() => promptRef.current?.focus());
+            }}
+          >
+            {aiReturn === "editor"
+              ? "Revenir à l’éditeur"
+              : "Revenir à la demande"}
+          </button>
+        )}
         {settingsBusy && <Busy text="Vérification de la connexion…" />}
       </section>
-      {canManage && <AIUsage key={identity.workspace.id} workspaceId={identity.workspace.id} />}
+      {canManage && (
+        <AIUsage
+          key={identity.workspace.id}
+          workspaceId={identity.workspace.id}
+        />
+      )}
     </>
   );
   const decisionChips = decisions.length > 0 && (
@@ -1986,9 +2345,35 @@ export default function App({
       ))}
     </div>
   );
+  function attachmentLabel(piece: Piece) {
+    return !matterId && piece.matterId
+      ? `${piece.name} · ${pieceOrigin(state.matters, piece.matterId)}`
+      : piece.name;
+  }
   function composer(home = false) {
     return (
       <div className={`composer ${home ? "home-composer" : ""}`}>
+        {home && (matterId || attached.length > 0) && (
+          <div className="request-context">
+            <span>
+              {matterId
+                ? `Dossier · ${pieceOrigin(state.matters, matterId)}`
+                : "Travail sans dossier"}
+            </span>
+            <button
+              type="button"
+              className="text-button"
+              disabled={readOnly || !!busy || uploading || !requestDraft.ready}
+              onClick={() => {
+                if (matterId) return changeConversationMatter("");
+                setPieceIds([]);
+                setTempPieces([]);
+              }}
+            >
+              {matterId ? "Repartir sans dossier" : "Retirer les pièces"}
+            </button>
+          </div>
+        )}
         {decisionChips}
         {legiArticles.length > 0 && (
           <div
@@ -2016,6 +2401,7 @@ export default function App({
           }}
         >
           <textarea
+            ref={promptRef}
             id={home ? undefined : "assistant-request"}
             aria-label="Votre demande juridique"
             aria-describedby={trial ? "trial-assistant-hint" : undefined}
@@ -2039,17 +2425,34 @@ export default function App({
             }}
           />
           {requestDraft.status}
-          {attached.length > 0 && (
+          {prompt && piecesChanged && requestDraft.ready && (
+            <div className="selection-warning" role="status">
+              {pieceSelection.selection
+                ? "Les pièces du dossier ont changé. Vérifiez la sélection avant l’envoi."
+                : "La sélection d’origine est inconnue. Aucune pièce n’a été jointe."}
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => setModal("pieces")}
+              >
+                Vérifier la sélection
+              </button>
+            </div>
+          )}
+          {requestDraft.ready && attached.length > 0 && (
             <div className="attachment-chips">
-              {attached.map((p) => (
+              {attached.slice(0, 4).map((p) => (
                 <span key={p.id}>
                   <FileText size={14} />
-                  {p.name}
+                  <span className="attachment-name" title={attachmentLabel(p)}>
+                    {attachmentLabel(p)}
+                  </span>
                   <button
                     type="button"
-                    aria-label={`Retirer ${p.name}`}
+                    aria-label={`Retirer ${attachmentLabel(p)}`}
+                    disabled={uploading || !requestDraft.ready}
                     onClick={() => {
-                      setPieceIds((prev) => prev.filter((id) => id !== p.id));
+                      setPieceIds(pieceIds.filter((id) => id !== p.id));
                       setTempPieces((prev) =>
                         prev.filter((x) => x.id !== p.id),
                       );
@@ -2061,6 +2464,33 @@ export default function App({
               ))}
             </div>
           )}
+          {requestDraft.ready &&
+            (attached.length > 2 ||
+              attached.some((p) => attachmentLabel(p).length > 24)) && (
+              <button
+                type="button"
+                className="text-button attachment-summary"
+                disabled={!!busy || uploading}
+                aria-haspopup="dialog"
+                onClick={() => setModal("pieces")}
+              >
+                {attached.length === 1
+                  ? "Voir la pièce jointe"
+                  : `Voir les ${attached.length} pièces jointes`}
+                {attached.length > 4 && (
+                  <span className="attachment-extra" aria-hidden="true">
+                    {" "}
+                    (+{attached.length - 4})
+                  </span>
+                )}
+                {attached.length > 2 && (
+                  <span className="attachment-extra-compact" aria-hidden="true">
+                    {" "}
+                    (+{attached.length - 2})
+                  </span>
+                )}
+              </button>
+            )}
           <div className="composer-bottom">
             <div className="composer-controls">
               <button
@@ -2068,7 +2498,9 @@ export default function App({
                 title="Joindre des pièces"
                 aria-label="Joindre des pièces"
                 className="icon-button"
-                disabled={readOnly || uploading || !!busy}
+                disabled={
+                  readOnly || uploading || !!busy || !requestDraft.ready
+                }
                 onClick={() => importFiles(matterId, temporary, true)}
               >
                 <Paperclip size={21} />
@@ -2124,7 +2556,13 @@ export default function App({
                 <button
                   className="send-button"
                   aria-label="Envoyer la demande"
-                  disabled={trial || readOnly || !prompt.trim() || uploading}
+                  disabled={
+                    trial ||
+                    readOnly ||
+                    !requestDraft.ready ||
+                    !prompt.trim() ||
+                    uploading
+                  }
                 >
                   <ArrowUp size={21} />
                 </button>
@@ -2151,6 +2589,7 @@ export default function App({
     <div
       className={`app-shell${desk ? " desk" : ""}${pinned ? " desk-pinned" : ""}`}
     >
+      {contextChange.dialog}
       {showPlanWelcome && (
         <Modal
           title="Votre forfait ChatGPT est connecté"
@@ -2206,7 +2645,10 @@ export default function App({
       <div
         id="workspace-menu"
         onClick={(event) => {
-          if (event.detail > 0 && (event.target as Element).closest("button"))
+          if (
+            (event.detail > 0 || event.currentTarget.matches(":hover")) &&
+            (event.target as Element).closest("button")
+          )
             event.currentTarget.dataset.dismissed = "true";
         }}
         onPointerLeave={(event) => {
@@ -2217,11 +2659,12 @@ export default function App({
         aria-label="Navigation de l’espace de travail"
         className={`sidebar ${menuOpen ? "open" : pinned ? "pinned" : ""}`}
         onKeyDown={(event) => {
-          if (!menuOpen) return;
-          if (event.key === "Escape") {
+          if (event.key === "Escape" && !pinned) {
             event.preventDefault();
+            if (event.currentTarget.matches(":hover"))
+              event.currentTarget.dataset.dismissed = "true";
             closeMenu();
-          } else if (event.key === "Tab") {
+          } else if (menuOpen && event.key === "Tab") {
             const buttons = event.currentTarget.querySelectorAll<HTMLElement>(
               "button:not(:disabled), a[href]",
             );
@@ -2249,7 +2692,8 @@ export default function App({
         )}
         <button
           className="brand"
-          aria-label="Peritumia"
+          aria-label={pinned ? undefined : "Peritumia"}
+          title="Revenir à l’accueil"
           onClick={() => navigate("home")}
         >
           <span className="brand-mark" aria-hidden="true">
@@ -2304,7 +2748,11 @@ export default function App({
           ).map((n) => (
             <button
               key={n.id}
-              aria-label={n.label}
+              aria-description={
+                n.id === "matters" && activeMatters.length > 0
+                  ? `${activeMatters.length} dossier${activeMatters.length > 1 ? "s actifs" : " actif"}`
+                  : undefined
+              }
               title={n.label}
               className={page === n.id ? "active" : ""}
               aria-current={page === n.id ? "page" : undefined}
@@ -2312,7 +2760,7 @@ export default function App({
                 readOnly && (n.id === "assistant" || n.id === "templates")
               }
               onClick={() => {
-                if (n.id === "matters") setSelectedMatter("");
+                if (n.id === "matters") return openDirectory();
                 if (n.id === "cabinet") setCabinetView("clients");
                 navigate(n.id);
               }}
@@ -2320,12 +2768,14 @@ export default function App({
               <n.icon size={19} weight="regular" />
               <span className="nav-text">{n.label}</span>
               {n.id === "matters" && activeMatters.length > 0 && (
-                <span className="nav-count">{activeMatters.length}</span>
+                <span className="nav-count" aria-hidden="true">
+                  {activeMatters.length}
+                </span>
               )}
             </button>
           ))}
         </nav>
-        {state.conversations.length > 0 && (
+        {!readOnly && state.conversations.length > 0 && (
           <div className="sidebar-history">
             <span className="nav-label">CONVERSATIONS RÉCENTES</span>
             {state.conversations.slice(0, 4).map((c) => (
@@ -2360,16 +2810,17 @@ export default function App({
           </a>
           <button
             className="profile account-profile"
-            aria-label="Mon compte"
+            aria-describedby="account-identity"
             onClick={() => {
               setSettingsTab("team");
               navigate("settings");
             }}
           >
+            <span className="workspace-sr">Mon compte</span>
             <div className="profile-avatar" aria-hidden="true">
               {identity.user.name.trim().slice(0, 1)}
             </div>
-            <div>
+            <div id="account-identity" aria-hidden="true">
               {identity.user.name}
               <small>{identity.user.email}</small>
             </div>
@@ -2378,6 +2829,7 @@ export default function App({
       </div>
       <main
         id="workspace-main"
+        aria-label={pageTitles[page]}
         ref={mainContent}
         tabIndex={-1}
         inert={menuOpen}
@@ -2409,14 +2861,14 @@ export default function App({
           <div className="topbar-actions">
             <button
               className="workspace-finder"
-              aria-label="Recherche dans tout l’espace"
+              aria-description="Recherche dans tout l’espace · Ctrl K ou ⌘ K"
               title="Rechercher ou lancer une commande · Ctrl K ou ⌘ K"
               aria-keyshortcuts="Control+k Meta+k"
-              onClick={() => showFinder(true)}
+              onClick={openFinder}
             >
               <MagnifyingGlass size={17} />
               <span>Recherche et commandes</span>
-              <kbd>
+              <kbd aria-hidden="true">
                 {/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K"}
               </kbd>
             </button>
@@ -2425,9 +2877,7 @@ export default function App({
               aria-label="Rechercher un dossier"
               title="Rechercher un dossier"
               onClick={() => {
-                setSelectedMatter("");
-                setFilter("");
-                navigate("matters");
+                openDirectory();
                 requestAnimationFrame(() => matterSearchRef.current?.focus());
               }}
             >
@@ -2438,7 +2888,7 @@ export default function App({
             <span className="top-divider" />
             <button
               className="workspace-wordmark"
-              aria-label="Peritumia, revenir à l’accueil"
+              title="Revenir à l’accueil"
               onClick={() => navigate("home")}
             >
               Peritumia <small>{trial ? "Essai" : "Pilote"}</small>
@@ -2498,6 +2948,8 @@ export default function App({
             onIdentityChange={onIdentityChange}
             status={status}
             aiPanel={aiSettings}
+            aiStatus={aiStatus}
+            storageLocation={storageLocation}
             connectionBusy={settingsBusy}
             onOpenlegiChange={(openlegi) =>
               setStatus((old) => (old ? { ...old, openlegi } : old))
@@ -2506,7 +2958,6 @@ export default function App({
             onDocument={(document) => {
               setDraft(document);
               setDirty(false);
-              setTemporary(false);
               void refresh().catch((e) => setError(e.message));
               navigate("editor");
             }}
@@ -2604,25 +3055,9 @@ export default function App({
               <div className="home-question">
                 {composer(true)}
                 <div className="composer-caption">
-                  <span>
-                    {temporary
-                      ? "Session temporaire"
-                      : connectionConfigured && model
-                        ? `IA sélectionnée · ${names[provider]} · ${model}`
-                        : connectionConfigured
-                          ? "Choisissez un modèle IA pour envoyer votre demande."
-                          : "Une connexion IA est nécessaire pour envoyer votre demande."}
-                  </span>
-                  <button
-                    disabled={!!busy}
-                    onClick={() => {
-                      setSettingsTab("ai");
-                      navigate("settings");
-                    }}
-                  >
-                    {connectionConfigured
-                      ? model ? "Changer de modèle" : "Choisir un modèle"
-                      : canManage ? "Configurer mon IA" : "Voir la connexion IA"}
+                  <span>{temporary ? "Session temporaire" : aiStatus}</span>
+                  <button disabled={!!busy} onClick={openAISettings}>
+                    {aiSettingsAction}
                     <ArrowRight size={14} />
                   </button>
                 </div>
@@ -2653,12 +3088,7 @@ export default function App({
                   <h2>Vos dossiers récents</h2>
                   <button
                     className="text-button"
-                    onClick={() => {
-                      setSelectedMatter("");
-                      setFilter("");
-                      setShowClosed(false);
-                      navigate("matters");
-                    }}
+                    onClick={() => openDirectory()}
                   >
                     Voir les dossiers
                     <ArrowRight size={14} />
@@ -2691,12 +3121,7 @@ export default function App({
                     <strong>Aucun dossier actif</strong>
                     <button
                       className="secondary"
-                      onClick={() => {
-                        setSelectedMatter("");
-                        setFilter("");
-                        setShowClosed(true);
-                        navigate("matters");
-                      }}
+                      onClick={() => openDirectory(true)}
                     >
                       Voir les dossiers clos
                     </button>
@@ -2815,8 +3240,13 @@ export default function App({
               }}
               matters={state.matters}
               pieces={state.pieces}
+              storageLocation={storageLocation}
+              onMatterChoice={setWorkMatter}
               defaultMatterId={
-                resumeRequest?.matterId ?? (selectedMatter || matterId)
+                resumeRequest?.matterId ??
+                (state.matters.some((m) => m.id === workMatter)
+                  ? workMatter
+                  : "")
               }
               disabled={!!busy || uploading}
               onPrepare={prepareWork}
@@ -2826,7 +3256,7 @@ export default function App({
                 if (!temp) await refresh();
                 return piece;
               }}
-              onOutline={async (value) => {
+              onOutline={async (value, inputDraft) => {
                 const template = findWorkflow(
                   value.workflow.templateId,
                   state.teamTemplates,
@@ -2837,6 +3267,8 @@ export default function App({
                     value.workflow.answers,
                     value.matterId,
                     value.temporary,
+                    undefined,
+                    inputDraft,
                   );
                   return;
                 }
@@ -2848,6 +3280,8 @@ export default function App({
                     `${template.title} — trame`,
                     value.matterId,
                     value.temporary,
+                    false,
+                    inputDraft && { ...inputDraft, templateId: template.id },
                   ))
                 )
                   throw new Error(
@@ -2903,26 +3337,19 @@ export default function App({
                   <span>Dossier</span>
                   <select
                     aria-label="Dossier de la conversation"
-                    disabled={!!busy || messages.length > 0}
+                    disabled={
+                      !!busy ||
+                      uploading ||
+                      messages.length > 0 ||
+                      !requestDraft.ready
+                    }
                     value={matterId}
-                    onChange={(e) => {
-                      setMatterRequest(undefined);
-                      setMatterId(e.target.value);
-                      setPrompt("");
-                      setPieceIds(
-                        state.pieces
-                          .filter(
-                            (p) =>
-                              p.matterId === e.target.value && e.target.value,
-                          )
-                          .map((p) => p.id),
-                      );
-                    }}
+                    onChange={(e) => changeConversationMatter(e.target.value)}
                   >
                     <option value="">Travail sans dossier</option>
                     {state.matters.map((m) => (
                       <option key={m.id} value={m.id}>
-                        {m.title}
+                        {matterLabel(m)}
                       </option>
                     ))}
                   </select>
@@ -2951,7 +3378,7 @@ export default function App({
                 </div>
                 <button
                   className="text-button"
-                  disabled={!!busy}
+                  disabled={!!busy || !requestDraft.ready}
                   onClick={() => setModal("pieces")}
                 >
                   <Paperclip size={15} />
@@ -3144,14 +3571,21 @@ export default function App({
                           </button>
                           {(m.documentStage === "invalid" ||
                             (m.documentStage === "plan" &&
-                              guided && workflow && !workflow.planApproved)) &&
+                              guided &&
+                              workflow &&
+                              !workflow.planApproved)) &&
                             m.documentRetry &&
-                            i === messages.length - 1 && !prompt.trim() && (
+                            i === messages.length - 1 &&
+                            !prompt.trim() && (
                               <button
-                                disabled={readOnly || !!busy || !requestDraft.ready}
+                                disabled={
+                                  readOnly || !!busy || !requestDraft.ready
+                                }
                                 onClick={() => {
                                   setPrompt(m.documentRetry!);
-                                  document.getElementById("assistant-request")?.focus();
+                                  document
+                                    .getElementById("assistant-request")
+                                    ?.focus();
                                 }}
                               >
                                 <PenNib size={14} />{" "}
@@ -3224,7 +3658,7 @@ export default function App({
                 {temporary
                   ? "Session temporaire · les échanges et nouveaux imports ne sont pas enregistrés."
                   : !trial &&
-                    "Les échanges sont enregistrés après chaque réponse."}{" "}
+                    "La demande reste en brouillon jusqu’à l’envoi. La conversation est enregistrée après chaque réponse."}{" "}
                 {trial ? (
                   <span id="trial-assistant-hint">
                     Envoi à l’IA désactivé dans le cabinet d’essai.
@@ -3235,14 +3669,9 @@ export default function App({
                       type="button"
                       className="text-button"
                       disabled={!!busy}
-                      onClick={() => {
-                        setSettingsTab("ai");
-                        navigate("settings");
-                      }}
+                      onClick={openAISettings}
                     >
-                      {connectionConfigured && model
-                        ? "Changer de modèle"
-                        : "Configurer l’IA pour envoyer"}
+                      {aiSettingsAction}
                     </button>
                   )
                 )}
@@ -3264,6 +3693,7 @@ export default function App({
               section={matterSection}
               onSelect={setMatterSection}
               onBack={() => {
+                searchDestination.current?.abort();
                 setShowClosed(!!currentMatter.closedAt);
                 selectMatter("");
                 requestAnimationFrame(() => {
@@ -3333,7 +3763,7 @@ export default function App({
                                   "analysis",
                                 );
                                 setPrompt(text);
-                                setPieceIds([]);
+                                setPieceIds([], currentMatter.id);
                               }
                         }
                         matter={currentMatter}
@@ -3420,7 +3850,7 @@ export default function App({
                                 "analysis",
                               );
                               setPrompt(prompt);
-                              setPieceIds(ids);
+                              setPieceIds(ids, currentMatter.id);
                             }
                       }
                     />
@@ -3652,7 +4082,10 @@ export default function App({
                 onVersion={openVersion}
                 onMatter={setSelectedMatter}
                 view={directoryView}
-                onView={setDirectoryView}
+                onView={(view) => {
+                  searchDestination.current?.abort();
+                  setDirectoryView(view);
+                }}
               />
             </div>
           ))}
@@ -3694,21 +4127,26 @@ export default function App({
                   <div className="document-card" key={d.id}>
                     <button
                       className="document-preview"
-                      aria-label={`Ouvrir ${d.title}`}
+                      aria-describedby={`excerpt-${d.id}`}
                       onClick={() => {
                         openDraft(d);
                       }}
                     >
                       <FileText size={24} weight="light" aria-hidden="true" />
                       <div>
+                        <span className="workspace-sr">Ouvrir </span>
                         <h2>{d.title}</h2>
-                        {d.internalOnly && (
-                          <small>Note interne · diffusion bloquée</small>
-                        )}
-                        <p className="document-excerpt">
-                          {documentText(d.html.slice(0, 2500)).slice(0, 180) ||
-                            "Document vide"}
-                        </p>
+                        <div id={`excerpt-${d.id}`} aria-hidden="true">
+                          {d.internalOnly && (
+                            <small>Note interne · diffusion bloquée</small>
+                          )}
+                          <p className="document-excerpt">
+                            {documentText(d.html.slice(0, 2500)).slice(
+                              0,
+                              180,
+                            ) || "Document vide"}
+                          </p>
+                        </div>
                       </div>
                     </button>
                     <div className="document-card-footer">
@@ -3764,7 +4202,7 @@ export default function App({
           </div>
         )}
         {draft && (
-          <div hidden={page !== "editor"}>
+          <div hidden={editorHidden}>
             <div className="draft-banner">
               <button
                 className="text-button editor-back"
@@ -3788,7 +4226,9 @@ export default function App({
                   : "Document enregistré"}
               </span>
               {dirty && !state.drafts.some((item) => item.id === draft.id) && (
-                <span>Enregistrer conservera ce document localement.</span>
+                <span>
+                  Enregistrer conservera ce document {storageLocation}.
+                </span>
               )}
             </div>
             {draft.internalOnly && (
@@ -3929,6 +4369,10 @@ export default function App({
                   key={matterId + ":" + temporary}
                   temporary={temporary}
                   matterId={matterId}
+                  canManage={canManage && !trial}
+                  onOpenlegi={
+                    trial ? undefined : () => setSourceMode("openlegi")
+                  }
                   onOpenVersion={(id, version) => {
                     const doc = state.drafts.find((d) => d.id === id);
                     if (doc) {
@@ -4014,31 +4458,9 @@ export default function App({
                   key={matterId + ":" + temporary}
                   temporary={temporary}
                   matterId={matterId}
-                  searching={searching}
                   configured={!!status?.openlegi.configured}
-                  onSearch={searchSources}
+                  refreshStatus={refreshStatus}
                 />
-                {searching ? (
-                  <Busy text="Consultation des sources officielles via Openlegi…" />
-                ) : sourceResult ? (
-                  <section className="source-results">
-                    <div className="section-heading">
-                      <h2>Résultats Openlegi</h2>
-                      <span className="subtle-label">
-                        Réponse originale d’Openlegi
-                      </span>
-                    </div>
-                    <Sources sources={sourceResult.sources} />
-                    <pre>{sourceResult.text}</pre>
-                  </section>
-                ) : (
-                  status?.openlegi.configured && (
-                    <p className="source-search-help">
-                      Choisissez un fonds documentaire et recherchez un terme
-                      pour consulter les textes et leurs références.
-                    </p>
-                  )
-                )}
               </>
             )}
           </div>
@@ -4113,6 +4535,7 @@ export default function App({
             {settingsTab === "data" && (
               <>
                 <OpenlegiSettings
+                  storageLocation={storageLocation}
                   onSources={() => {
                     setSourceMode("openlegi");
                     navigate("sources");
@@ -4124,7 +4547,6 @@ export default function App({
                     setStatus((current) =>
                       current ? { ...current, openlegi } : current,
                     );
-                    setSourceResult(undefined);
                   }}
                 />
                 <section className="settings-panel">
@@ -4132,10 +4554,14 @@ export default function App({
                   <div className="data-facts">
                     <div>
                       <Buildings size={23} />
-                      <strong>Sur cette machine</strong>
+                      <strong>
+                        {storageLocation[0].toUpperCase() +
+                          storageLocation.slice(1)}
+                      </strong>
                       <p>
-                        Le pilote fonctionne sur votre machine. Vous choisissez
-                        l’infrastructure de votre installation.
+                        Les dossiers, pièces et documents enregistrés sont
+                        conservés {storageLocation}. Ce navigateur mémorise vos
+                        préférences, dont le modèle IA choisi.
                       </p>
                     </div>
                     <div>
@@ -4143,17 +4569,18 @@ export default function App({
                       <strong>Sessions temporaires</strong>
                       <p>
                         Les nouveaux échanges et imports temporaires restent en
-                        mémoire. Un enregistrement explicite dans l’éditeur les
-                        conserve.
+                        mémoire pendant la session. Si vous enregistrez un
+                        document dans l’éditeur, il sera conservé{" "}
+                        {storageLocation}.
                       </p>
                     </div>
                     <div>
                       <Globe size={23} />
                       <strong>Fournisseurs externes</strong>
                       <p>
-                        Les demandes et extraits joints sont transmis au
-                        fournisseur IA sélectionné. Ses conditions de traitement
-                        s’appliquent séparément.
+                        Quand vous confirmez l’envoi, le fournisseur IA choisi
+                        reçoit la demande et les extraits joints. Ses règles de
+                        conservation s’appliquent aussi en session temporaire.
                       </p>
                     </div>
                   </div>
@@ -4164,7 +4591,10 @@ export default function App({
                     courriels .eml classés, leurs pièces jointes, les fichiers
                     des échanges e-Barreau et l’original de chaque justificatif
                     accepté depuis un lien de dépôt. L’OCR s’exécute sur votre
-                    installation.
+                    installation. Euro-Office reçoit le document complet à
+                    l’ouverture. Les compteurs d’utilisation de l’IA restent
+                    enregistrés même en session temporaire, sans le texte des
+                    échanges.
                   </p>
                 </section>
               </>
@@ -4203,7 +4633,7 @@ export default function App({
                     showTriage(false);
                     newSession(tasks[0], mid, undefined, "mail");
                     setPrompt(task);
-                    setPieceIds(ids);
+                    setPieceIds(ids, mid);
                   }
             }
           />
@@ -4219,6 +4649,7 @@ export default function App({
       {finder && (
         <Suspense fallback={null}>
           <WorkspaceSearch
+            readOnly={readOnly}
             matters={state.matters}
             onClose={() => showFinder(false)}
             onOpen={openHit}
@@ -4231,20 +4662,9 @@ export default function App({
                     ? matterId
                     : undefined
             }
-            onMatter={async (id, section) => {
-              try {
-                const fresh = await api<State>("/state");
-                setState(fresh);
-                if (fresh.matters.some((m) => m.id === id))
-                  visitMatter(id, section);
-                else
-                  setNotice(
-                    "Ce dossier n’est plus disponible dans cet espace.",
-                  );
-              } catch (e) {
-                setError((e as Error).message);
-              }
-            }}
+            onMatter={(mid, section) =>
+              void openHit({ kind: "section", mid, section })
+            }
             commands={[
               ...(!readOnly
                 ? [
@@ -4301,10 +4721,7 @@ export default function App({
               {
                 label: "Mes dossiers",
                 terms: "affaires",
-                run: () => {
-                  setSelectedMatter("");
-                  navigate("matters");
-                },
+                run: () => openDirectory(),
               },
               {
                 label: "Échéancier",
@@ -4376,7 +4793,7 @@ export default function App({
       )}
       {modal === "pieces" && (
         <Modal title="Pièces de la conversation" onClose={() => setModal(null)}>
-          <div className="modal-form">
+          <div className="modal-form piece-picker">
             <p>
               Sélectionnez les pièces à transmettre à votre fournisseur IA avec
               la demande.
@@ -4387,30 +4804,32 @@ export default function App({
                 dossier.
               </p>
             )}
-            {state.pieces
-              .filter(
-                (piece) => !conversationShared || piece.matterId === matterId,
-              )
-              .map((p) => (
-                <label className="piece-checkbox" key={p.id}>
-                  <input
-                    type="checkbox"
-                    checked={pieceIds.includes(p.id)}
-                    onChange={(e) =>
-                      setPieceIds((prev) =>
-                        e.target.checked
-                          ? [...prev, p.id]
-                          : prev.filter((id) => id !== p.id),
-                      )
-                    }
-                  />
-                  <FileText size={18} />
-                  <span>
-                    {p.name}
-                    <small>{p.pages.length} page(s)</small>
-                  </span>
-                </label>
-              ))}
+            {[...pieceGroups].map(([id, pieces]) => (
+              <fieldset key={id}>
+                <legend>{pieceOrigin(state.matters, id)}</legend>
+                {pieces.map((p) => (
+                  <label className="piece-checkbox" key={p.id}>
+                    <input
+                      type="checkbox"
+                      checked={pieceIds.includes(p.id)}
+                      disabled={uploading}
+                      onChange={(e) =>
+                        setPieceIds(
+                          e.target.checked
+                            ? [...pieceIds, p.id]
+                            : pieceIds.filter((id) => id !== p.id),
+                        )
+                      }
+                    />
+                    <FileText size={18} />
+                    <span>
+                      {p.name}
+                      <small>{p.pages.length} page(s)</small>
+                    </span>
+                  </label>
+                ))}
+              </fieldset>
+            ))}
             {tempPieces.map((p) => (
               <div className="piece-checkbox" key={p.id}>
                 <Check size={18} />
@@ -4418,10 +4837,27 @@ export default function App({
                   {p.name}
                   <small>Import temporaire</small>
                 </span>
+                <button
+                  type="button"
+                  className="text-button"
+                  disabled={uploading}
+                  aria-label={`Retirer l’import temporaire ${p.name}`}
+                  onClick={() =>
+                    setTempPieces((prev) =>
+                      prev.filter((file) => file.id !== p.id),
+                    )
+                  }
+                >
+                  Retirer
+                </button>
               </div>
             ))}
-            {!state.pieces.length && !tempPieces.length && (
-              <p className="muted">Aucune pièce importée.</p>
+            {!pieceGroups.size && !tempPieces.length && (
+              <p className="muted">
+                {matterId
+                  ? `Aucune pièce dans « ${pieceOrigin(state.matters, matterId)} ». Importez une pièce pour ce dossier.`
+                  : "Aucune pièce importée."}
+              </p>
             )}
             <button
               className="secondary"
@@ -4432,7 +4868,14 @@ export default function App({
               Importer des pièces
             </button>
             <div className="modal-footer">
-              <button className="primary" onClick={() => setModal(null)}>
+              <button
+                className="primary"
+                disabled={uploading}
+                onClick={() => {
+                  if (piecesChanged) setPieceIds(pieceIds);
+                  setModal(null);
+                }}
+              >
                 Terminer
               </button>
             </div>
@@ -4535,9 +4978,7 @@ export default function App({
           onClose={() => setDeleting(undefined)}
         >
           <div className="modal-form">
-            <p>
-              Supprimer définitivement {deleting.label} de cet espace local ?
-            </p>
+            <p>Supprimer définitivement {deleting.label} de cet espace ?</p>
             <div className="modal-footer">
               <button
                 className="secondary"
@@ -4551,9 +4992,15 @@ export default function App({
                   api(`/${deleting.kind}/${deleting.id}`, undefined, "DELETE")
                     .then(() => {
                       if (deleting.kind === "matters") setSelectedMatter("");
-                      setPieceIds((prev) =>
-                        prev.filter((id) => id !== deleting.id),
-                      );
+                      if (
+                        deleting.kind === "pieces" &&
+                        pieceIds.includes(deleting.id)
+                      )
+                        setPieceIds(
+                          pieceIds.filter((id) => id !== deleting.id),
+                          matterId,
+                          state.pieces.filter((p) => p.id !== deleting.id),
+                        );
                       setDeleting(undefined);
                       return refresh();
                     })
@@ -4573,104 +5020,203 @@ export default function App({
 function OpenlegiSearch({
   matterId,
   temporary,
-  searching,
   configured,
-  onSearch,
+  refreshStatus,
 }: {
   matterId: string;
   temporary: boolean;
-  searching: boolean;
   configured: boolean;
-  onSearch: (query: string, kind: string, code: string) => Promise<void>;
+  refreshStatus: () => Promise<void>;
 }) {
   const [sourceQuery, setSourceQuery] = useState("");
   const [sourceKind, setSourceKind] = useState("code");
   const [sourceCode, setSourceCode] = useState("Code civil");
+  type Result = { text: string; sources: Source[] };
+  const [sourceResult, setSourceResult] = useState<Result>();
+  const [error, setError] = useState("");
+  const [searching, setSearching] = useState(false);
+  const request = useRef<AbortController | null>(null);
+  const query = useRef<HTMLInputElement>(null);
+  useEffect(() => () => request.current?.abort(), []);
+  function clearSearch() {
+    request.current?.abort();
+    request.current = null;
+    setSearching(false);
+    setSourceResult(undefined);
+    setError("");
+  }
   const draft = useInputDraft(
     temporary ? null : "openlegi-search",
     matterId,
     { sourceQuery, sourceKind, sourceCode },
     (saved) => {
+      clearSearch();
       setSourceQuery(saved.sourceQuery);
       setSourceKind(saved.sourceKind);
       setSourceCode(saved.sourceCode);
     },
   );
+  const canSearch =
+    configured &&
+    draft.ready &&
+    !searching &&
+    sourceQuery.trim() &&
+    (sourceKind !== "code" || sourceCode.trim());
+  async function search() {
+    if (!canSearch || request.current) return;
+    const controller = new AbortController();
+    request.current = controller;
+    setSourceResult(undefined);
+    setError("");
+    setSearching(true);
+    try {
+      const result = await api<Result>(
+        "/openlegi/search",
+        {
+          query: sourceQuery.trim(),
+          kind: sourceKind,
+          ...(sourceKind === "code" ? { code: sourceCode.trim() } : {}),
+        },
+        "POST",
+        controller.signal,
+      );
+      if (!controller.signal.aborted) setSourceResult(result);
+    } catch (e) {
+      if (!controller.signal.aborted) setError((e as Error).message);
+    } finally {
+      if (request.current === controller) {
+        request.current = null;
+        setSearching(false);
+        void refreshStatus().catch(() => {});
+      }
+    }
+  }
   return (
-    <form
-      className="source-search"
-      onSubmit={(event) => {
-        event.preventDefault();
-        if (draft.ready) void onSearch(sourceQuery, sourceKind, sourceCode);
-      }}
-    >
-      <div className="source-filters">
-        <label>
-          Fonds documentaire
-          <select
-            value={sourceKind}
-            onChange={(e) => setSourceKind(e.target.value)}
-          >
-            <option value="code">Codes juridiques</option>
-            <option value="judicial">Jurisprudence judiciaire</option>
-            <option value="administrative">Jurisprudence administrative</option>
-            <option value="collective">Conventions collectives</option>
-            <option value="jorf">Journal officiel</option>
-          </select>
-        </label>
-        {sourceKind === "code" && (
+    <>
+      <form
+        className="source-search"
+        onSubmit={(event) => {
+          event.preventDefault();
+          void search();
+        }}
+      >
+        <div className="source-filters">
           <label>
-            Code
-            <input
-              aria-label="Nom du code"
-              value={sourceCode}
-              onChange={(e) => setSourceCode(e.target.value)}
-              list="codes"
-            />
-            <datalist id="codes">
-              {[
-                "Code civil",
-                "Code du travail",
-                "Code de procédure civile",
-                "Code pénal",
-                "Code de commerce",
-                "Code de justice administrative",
-              ].map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </datalist>
+            Fonds documentaire
+            <select
+              value={sourceKind}
+              onChange={(e) => {
+                clearSearch();
+                setSourceKind(e.target.value);
+              }}
+            >
+              <option value="code">Codes juridiques</option>
+              <option value="judicial">Jurisprudence judiciaire</option>
+              <option value="administrative">
+                Jurisprudence administrative
+              </option>
+              <option value="collective">Conventions collectives</option>
+              <option value="jorf">Journal officiel</option>
+            </select>
           </label>
+          {sourceKind === "code" && (
+            <label>
+              Code
+              <input
+                aria-label="Nom du code"
+                required
+                maxLength={100}
+                value={sourceCode}
+                onChange={(e) => {
+                  clearSearch();
+                  setSourceCode(e.target.value);
+                }}
+                list="codes"
+              />
+              <datalist id="codes">
+                {[
+                  "Code civil",
+                  "Code du travail",
+                  "Code de procédure civile",
+                  "Code pénal",
+                  "Code de commerce",
+                  "Code de justice administrative",
+                ].map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </datalist>
+            </label>
+          )}
+        </div>
+        <div className="source-query">
+          <MagnifyingGlass size={21} />
+          <input
+            aria-label="Recherche Openlegi"
+            ref={query}
+            autoFocus={configured}
+            required
+            maxLength={1000}
+            aria-describedby="openlegi-transmission"
+            spellCheck={false}
+            placeholder="Une notion juridique, une expression, des mots-clés…"
+            value={sourceQuery}
+            onChange={(e) => {
+              clearSearch();
+              setSourceQuery(e.target.value);
+            }}
+          />
+          <button className="primary" disabled={!canSearch}>
+            Rechercher
+            <ArrowRight size={16} />
+          </button>
+        </div>
+        <p className="field-help" id="openlegi-transmission">
+          La requête
+          {sourceKind === "code"
+            ? " et le nom du code sont transmis"
+            : " est transmise"}{" "}
+          au serveur Openlegi configuré. Retirez les noms des parties et toute
+          information confidentielle.
+        </p>
+        {draft.status}
+        {searching && (
+          <button
+            className="secondary"
+            type="button"
+            onClick={() => {
+              clearSearch();
+              query.current?.focus();
+            }}
+          >
+            Annuler
+          </button>
         )}
-      </div>
-      <div className="source-query">
-        <MagnifyingGlass size={21} />
-        <input
-          aria-label="Recherche Openlegi"
-          aria-describedby="openlegi-transmission"
-          spellCheck={false}
-          placeholder="Une notion juridique, une expression, des mots-clés…"
-          value={sourceQuery}
-          onChange={(e) => setSourceQuery(e.target.value)}
-        />
-        <button
-          className="primary"
-          disabled={
-            searching || !sourceQuery.trim() || !configured || !draft.ready
-          }
-        >
-          Rechercher
-          <ArrowRight size={16} />
-        </button>
-      </div>
-      <p className="field-help" id="openlegi-transmission">
-        La requête
-        {sourceKind === "code"
-          ? " et le nom du code sont transmis"
-          : " est transmise"}{" "}
-        au serveur Openlegi configuré. Retirez les noms des parties et toute
-        information confidentielle.
-      </p>
-      {draft.status}
-    </form>
+      </form>
+      {searching ? (
+        <Busy text="Consultation des sources officielles via Openlegi…" />
+      ) : error ? (
+        <p className="workflow-error" role="alert" tabIndex={-1} ref={focusRow}>
+          {error}
+        </p>
+      ) : sourceResult ? (
+        <section className="source-results">
+          <div className="section-heading">
+            <h2 tabIndex={-1} ref={focusRow}>
+              Résultats Openlegi
+            </h2>
+            <span className="subtle-label">Réponse originale d’Openlegi</span>
+          </div>
+          <Sources sources={sourceResult.sources} />
+          <pre>{sourceResult.text}</pre>
+        </section>
+      ) : (
+        configured && (
+          <p className="source-search-help">
+            Choisissez un fonds documentaire et recherchez un terme pour
+            consulter les textes et leurs références.
+          </p>
+        )
+      )}
+    </>
   );
 }

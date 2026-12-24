@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api } from "./api";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { focusRow } from "./components";
+import { focusRow, useFocusReturn } from "./components";
 import { JudilibreReader } from "./JudilibreSearch";
 import type {
   JudilibreHit,
@@ -53,8 +53,16 @@ export function AddPrecedent({
       >
         Ajouter au tableau de jurisprudence
       </button>
-      {state && <span role="status">{state}</span>}
-      {error && <span role="alert">{error}</span>}
+      {state && (
+        <span role="status" tabIndex={-1} ref={focusRow}>
+          {state}
+        </span>
+      )}
+      {error && (
+        <span role="alert" tabIndex={-1} ref={focusRow}>
+          {error}
+        </span>
+      )}
     </>
   );
 }
@@ -77,6 +85,9 @@ function Correction({
   const [value, setValue] = useState(cell.value),
     [quote, setQuote] = useState(cell.quote);
   const [source, setSource] = useState<JudilibreDecision>();
+  const searchButton = useRef<HTMLButtonElement>(null);
+  const official = useRef<HTMLTextAreaElement>(null);
+  const initial = useRef(true);
   const draft = useInputDraft(
     `precedent:${row.hit.environment}:${row.hit.id}:${column.id}:${cell.at || row.at}`,
     mid,
@@ -88,6 +99,14 @@ function Correction({
   );
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
+  useLayoutEffect(() => {
+    if (!draft.ready || busy || error) return;
+    if (initial.current) {
+      initial.current = false;
+      searchButton.current?.focus();
+    } else if (document.activeElement === document.body && source)
+      official.current?.focus();
+  }, [busy, draft.ready, error, source]);
   async function open() {
     setBusy(true);
     setError("");
@@ -115,13 +134,19 @@ function Correction({
       {draft.status}
       <strong>{row.hit.title}</strong>
       <small>Expressions recherchées · {column.terms}</small>
-      <button type="button" className="text-button" onClick={() => void open()}>
+      <button
+        ref={searchButton}
+        type="button"
+        className="text-button"
+        onClick={() => void open()}
+      >
         Rechercher l’extrait dans Judilibre
       </button>
       {source && (
         <label>
           Texte officiel · sélectionnez le passage utile
           <textarea
+            ref={official}
             readOnly
             rows={8}
             value={source.text}
@@ -151,7 +176,11 @@ function Correction({
           onChange={(e) => setValue(e.target.value)}
         />
       </label>
-      {error && <p role="alert">{error}</p>}
+      {error && (
+        <p role="alert" ref={focusRow} tabIndex={-1}>
+          {error}
+        </p>
+      )}
       <div className="research-line">
         <button
           type="button"
@@ -164,6 +193,12 @@ function Correction({
           }
           onClick={async () => {
             setBusy(true);
+            setError("");
+            if (!(await draft.flush())) {
+              setBusy(false);
+              setError("Vérifiez votre brouillon avant de valider la case.");
+              return;
+            }
             const ok = await update({
               action: "edit",
               id: row.hit.id,
@@ -173,11 +208,10 @@ function Correction({
               quote,
               token: source?.sourceToken,
             });
-            setBusy(false);
             if (ok) {
               await draft.clear();
               cancel();
-            }
+            } else setBusy(false);
           }}
         >
           Valider la case
@@ -207,6 +241,15 @@ export function Precedents({ mid }: { mid: string }) {
     [refresh, setRefresh] = useState(0);
   const panel = useRef<HTMLDetailsElement>(null);
   const criterion = useRef<HTMLDetailsElement>(null);
+  const titleField = useRef<HTMLInputElement>(null);
+  const searchField = useRef<HTMLInputElement>(null);
+  const resultSummary = useRef<HTMLElement>(null);
+  // Closing a cell mounts the search form again. Only new results should
+  // take focus, otherwise the keyboard must return to the cell.
+  useLayoutEffect(() => {
+    if (results) return focusRow(resultSummary.current);
+  }, [results]);
+  const returnTo = useFocusReturn(busy || !!edit);
   useResumeInput(mid, (key) => {
     if (
       (!key.startsWith("precedent:") && key !== "precedent-criterion") ||
@@ -267,12 +310,20 @@ export function Precedents({ mid }: { mid: string }) {
       window.removeEventListener(changed, listener);
     };
   }, [mid, open, refresh]);
-  async function mutate(command: unknown) {
+  async function mutate(command: object) {
     setBusy(true);
     setError("");
     try {
+      const adding = "action" in command && command.action === "column";
+      if (adding && !(await draft.flush()))
+        throw new Error("Vérifiez votre brouillon avant d’ajouter le critère.");
       const response = await api<ResearchSheet>(path(mid), command);
       setData(response);
+      if (adding) {
+        await draft.clear();
+        setTitle("");
+        setTerms("");
+      }
       return true;
     } catch (e) {
       setError((e as Error).message);
@@ -311,7 +362,8 @@ export function Precedents({ mid }: { mid: string }) {
     );
   }
   const rows = (data?.rows || []).filter((r) => visible(r.hit));
-  async function download(format: string) {
+  async function download(format: string, button: HTMLButtonElement) {
+    returnTo.current = button;
     setBusy(true);
     setError("");
     try {
@@ -354,6 +406,7 @@ export function Precedents({ mid }: { mid: string }) {
       <button
         className="text-button"
         type="button"
+        disabled={busy || !!edit}
         onClick={() => {
           setError("");
           setRefresh((n) => n + 1);
@@ -361,7 +414,11 @@ export function Precedents({ mid }: { mid: string }) {
       >
         Actualiser le tableau
       </button>
-      {error && <p role="alert">{error}</p>}
+      {error && (
+        <p role="alert" ref={focusRow} tabIndex={-1}>
+          {error}
+        </p>
+      )}
       {data && (
         <>
           {data.writable && !edit && (
@@ -371,9 +428,13 @@ export function Precedents({ mid }: { mid: string }) {
                 <label>
                   Recherche transmise à Judilibre sans données du client
                   <input
+                    ref={searchField}
                     value={query}
                     maxLength={500}
-                    onChange={(e) => setQuery(e.target.value)}
+                    onChange={(e) => {
+                      setResults(undefined);
+                      setQuery(e.target.value);
+                    }}
                     placeholder="Mots-clés ou pourvoi"
                   />
                 </label>
@@ -386,7 +447,7 @@ export function Precedents({ mid }: { mid: string }) {
                   Rechercher pour le tableau
                 </button>
                 {results && (
-                  <small>
+                  <small role="status" ref={resultSummary} tabIndex={-1}>
                     {results.results.length} résultat(s) sur {results.total} ·
                     affinez la recherche au besoin
                   </small>
@@ -404,7 +465,7 @@ export function Precedents({ mid }: { mid: string }) {
               </fieldset>
               <details ref={criterion}>
                 <summary>Personnaliser les critères</summary>
-                {draft.status}
+                {draft.status && <div inert={busy}>{draft.status}</div>}
                 <p>
                   Les nouveaux critères sont repérés lors de l’ajout d’une
                   décision. Pour les anciennes lignes, ouvrez la case et
@@ -417,8 +478,10 @@ export function Precedents({ mid }: { mid: string }) {
                     className="text-button"
                     disabled={busy}
                     onClick={() => {
-                      if (confirm("Enlever ce critère et ses réponses ?"))
+                      if (confirm("Enlever ce critère et ses réponses ?")) {
+                        returnTo.current = titleField.current;
                         void revise({ action: "drop", column: c.id });
+                      }
                     }}
                   >
                     Supprimer · {c.title}
@@ -428,6 +491,8 @@ export function Precedents({ mid }: { mid: string }) {
                   <label>
                     Nom du critère
                     <input
+                      ref={titleField}
+                      disabled={busy || !draft.ready}
                       value={title}
                       maxLength={80}
                       onChange={(e) => setTitle(e.target.value)}
@@ -436,6 +501,7 @@ export function Precedents({ mid }: { mid: string }) {
                   <label>
                     Expressions séparées par une virgule
                     <input
+                      disabled={busy || !draft.ready}
                       placeholder="préavis, rupture"
                       value={terms}
                       maxLength={150}
@@ -448,12 +514,9 @@ export function Precedents({ mid }: { mid: string }) {
                     disabled={
                       busy || !draft.ready || !terms.trim() || !title.trim()
                     }
-                    onClick={async () => {
-                      if (await revise({ action: "column", title, terms })) {
-                        await draft.clear();
-                        setTitle("");
-                        setTerms("");
-                      }
+                    onClick={() => {
+                      returnTo.current = titleField.current;
+                      void revise({ action: "column", title, terms });
                     }}
                   >
                     Ajouter un critère
@@ -515,7 +578,7 @@ export function Precedents({ mid }: { mid: string }) {
                       type="button"
                       className="secondary"
                       disabled={busy}
-                      onClick={() => void download(f)}
+                      onClick={(event) => void download(f, event.currentTarget)}
                     >
                       Exporter la sélection {f === "xlsx" ? "Excel" : "Word"}
                     </button>
@@ -530,7 +593,12 @@ export function Precedents({ mid }: { mid: string }) {
                   cancel={() => setEdit(undefined)}
                 />
               )}
-              <div className="research-scroll" tabIndex={0}>
+              <div
+                className="research-scroll"
+                role="region"
+                aria-label="Tableau de jurisprudence"
+                tabIndex={0}
+              >
                 <table>
                   <thead>
                     <tr>
@@ -568,12 +636,14 @@ export function Precedents({ mid }: { mid: string }) {
                                   confirm(
                                     "Retirer la décision et ses réponses du tableau ?",
                                   )
-                                )
+                                ) {
+                                  returnTo.current = searchField.current;
                                   void revise({
                                     action: "remove",
                                     id: row.hit.id,
                                     environment: row.hit.environment,
                                   });
+                                }
                               }}
                             >
                               Retirer du tableau
@@ -604,16 +674,8 @@ export function Precedents({ mid }: { mid: string }) {
                                   className="text-button"
                                   disabled={busy || !!edit}
                                   onClick={(e) => {
+                                    returnTo.current = e.currentTarget;
                                     setEdit({ row, column });
-                                    const target =
-                                      e.currentTarget.closest(
-                                        ".research-scroll",
-                                      );
-                                    requestAnimationFrame(() =>
-                                      target?.previousElementSibling?.scrollIntoView(
-                                        { block: "center" },
-                                      ),
-                                    );
                                   }}
                                 >
                                   Relire la case
@@ -643,7 +705,7 @@ export function Precedents({ mid }: { mid: string }) {
                 ) ? (
                   <AddPrecedent mid={mid} decision={d} />
                 ) : (
-                  <p role="status">
+                  <p role="status" ref={focusRow} tabIndex={-1}>
                     Décision enregistrée dans le tableau du dossier.
                   </p>
                 )

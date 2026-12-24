@@ -2,7 +2,8 @@ import { PublicError } from "./public-error";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { currentAccess, requireAdmin } from "./access";
-import { db } from "./store";
+import { db, get } from "./store";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import {
   validClauseFields,
   negotiationPositions,
@@ -60,7 +61,17 @@ const content = z.object({
     "Vérifiez les champs entre doubles accolades.",
   ),
 });
-const edit = z.object({ id: z.uuid(), expected: z.uuid().nullable(), content });
+const edit = z.object({
+  id: z.uuid(),
+  expected: z.uuid().nullable(),
+  content,
+  inputDraft: inputDraftRevision
+    .extend({
+      documentId: z.uuid(),
+      matterId: z.union([z.uuid(), z.literal("")]),
+    })
+    .optional(),
+});
 const publish = z.object({ id: z.uuid(), expected: z.uuid() });
 
 export function changeClause(input: unknown, publishing: boolean): Clause {
@@ -81,6 +92,21 @@ export function changeClause(input: unknown, publishing: boolean): Clause {
         "Cette clause a changé. Rechargez le clausier avant de poursuivre.",
         409,
       );
+    if ("inputDraft" in request && request.inputDraft) {
+      const draft = request.inputDraft;
+      const document = get<{ matterId: string }>("drafts", draft.documentId);
+      if (!document || (document.matterId ?? "") !== draft.matterId)
+        throw new PublicError(
+          "Le document de cette préparation n’est plus disponible.",
+          409,
+        );
+      consumeInputDraft(
+        "clausier:" + draft.documentId,
+        draft.matterId,
+        draft.revision,
+        draft,
+      );
+    }
     const data: ClauseText =
       "content" in request
         ? (request.content as ClauseText)

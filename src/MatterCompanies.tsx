@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { ArrowUpRight, Buildings } from "@phosphor-icons/react";
 import { api } from "./api";
 import { useResumeInput } from "./inputDrafts";
-import { Busy, Markdown, Modal } from "./components";
+import { Busy, Markdown, Modal, focusRow, useFocusReturn } from "./components";
 import type { Matter, Piece } from "./types";
 import { IntakeEditor, Review } from "./Intake";
 import { partyRoleLabels, type IntakeSummary } from "../shared/intake";
@@ -50,6 +50,8 @@ export default function MatterCompanies({
   const [active, setActive] = useState<Active>();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState("");
+  const opener = useFocusReturn(!!busy || !!active);
+  const create = useFocusReturn(!!busy);
   const [update, reload] = useState(0);
   const path = "/matters/" + matter.id + "/companies";
   useEffect(() => {
@@ -120,7 +122,10 @@ export default function MatterCompanies({
             type="button"
             className="secondary"
             disabled={!!busy}
-            onClick={() => void edit()}
+            onClick={(event) => {
+              opener.current = event.currentTarget;
+              void edit();
+            }}
           >
             <Buildings size={16} />{" "}
             {data?.length
@@ -130,7 +135,7 @@ export default function MatterCompanies({
         )}
       </div>
       {error && (
-        <p role="alert" className="workflow-error">
+        <p role="alert" className="workflow-error" ref={focusRow} tabIndex={-1}>
           {error}{" "}
           <button
             type="button"
@@ -177,7 +182,10 @@ export default function MatterCompanies({
               type="button"
               className="secondary"
               disabled={!!busy}
-              onClick={() => void brief(company)}
+              onClick={(event) => {
+                opener.current = event.currentTarget;
+                void brief(company);
+              }}
             >
               Préparer la synthèse
             </button>
@@ -255,6 +263,7 @@ export default function MatterCompanies({
         <Modal
           title="Synthèse juridique et financière"
           wide
+          closeDisabled={!!busy}
           onClose={() => {
             if (!busy) setActive(undefined);
           }}
@@ -273,7 +282,8 @@ export default function MatterCompanies({
                 <button
                   className="primary"
                   disabled={!!busy}
-                  onClick={async () => {
+                  onClick={async (event) => {
+                    create.current = event.currentTarget;
                     setBusy("Création du document…");
                     try {
                       if (

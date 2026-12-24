@@ -4,6 +4,7 @@ import { Router } from "express";
 import { z } from "zod";
 import { db, get, put } from "./store";
 import { currentAccess } from "./access";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import { protectedCompanyName } from "../shared/matter-companies";
 import { syncMatterCompanies } from "./matter-companies";
 import { resolveCompanyHit } from "./company-search";
@@ -79,6 +80,7 @@ const partiesSchema = z
   .min(1)
   .max(30);
 const changes = z.object({
+  inputDraft: inputDraftRevision.optional(),
   removedCompanies: z
     .array(z.string().regex(/^\d{9}$/))
     .max(30)
@@ -89,6 +91,15 @@ const changes = z.object({
 const fail = (message: string, status = 400) =>
   new PublicError(message, status);
 const missing = () => fail("Fiche introuvable.", 404);
+
+type DraftRevision = z.infer<typeof inputDraftRevision>;
+function consumeDraft(
+  draft: DraftRevision | undefined,
+  key: string,
+  matterId?: string | null,
+) {
+  if (draft) consumeInputDraft(key, matterId ?? "", draft.revision, draft);
+}
 
 function verifiedParties(
   input: z.infer<typeof partiesSchema>,
@@ -225,7 +236,11 @@ function partyNames(p: IntakeParty) {
     .map(normalized)
     .filter(Boolean);
 }
-function findMatches(parties: IntakeParty[], exclude?: string) {
+function findMatches(
+  parties: IntakeParty[],
+  exclude?: string,
+  candidates: Source[] = sources(),
+) {
   const queries = parties.map((p) => ({
     p,
     keys: new Set(partyNames(p)),
@@ -236,7 +251,7 @@ function findMatches(parties: IntakeParty[], exclude?: string) {
     query: IntakeParty;
     key: string;
   }[] = [];
-  for (const source of sources()) {
+  for (const source of candidates) {
     if (source.key === exclude) continue;
     for (const party of source.parties) {
       const names = partyNames(party);
@@ -310,6 +325,7 @@ function createFile(
   id: string,
   parties: IntakeParty[],
   matterId: string | null,
+  contactDraft?: DraftRevision,
 ) {
   const a = currentAccess(true);
   // Avoid duplicate contacts on a retry with the same client-generated ID.
@@ -324,6 +340,7 @@ function createFile(
       throw fail("La fiche a déjà été enregistrée.", 409);
     return summary(existing);
   }
+  consumeDraft(contactDraft, "intake:contact::");
   db.prepare("INSERT INTO intake_files VALUES(?,?,?,?,?,1,?)").run(
     id,
     a.workspaceId,
@@ -353,6 +370,7 @@ export function saveOpening(
       contactId: z.uuid().optional(),
       reviewed: z.array(z.string().max(150)).optional(),
       expected: z.number().int().positive().optional(),
+      inputDraft: inputDraftRevision.optional(),
     })
     .parse(intake ?? {});
   return transaction(() => {
@@ -384,6 +402,10 @@ export function saveOpening(
           409,
         );
     }
+    consumeDraft(
+      options.inputDraft,
+      `intake:matter:${options.contactId ?? ""}:${options.expected ?? ""}`,
+    );
     if (options.contactId) {
       const old = findFile(options.contactId);
       if (
@@ -424,8 +446,16 @@ export function saveOpening(
   });
 }
 export function newContact(input: unknown) {
-  const b = z.object({ id: z.uuid(), parties: partiesSchema }).parse(input);
-  return transaction(() => createFile(b.id, verifiedParties(b.parties), null));
+  const b = z
+    .object({
+      id: z.uuid(),
+      parties: partiesSchema,
+      inputDraft: inputDraftRevision.optional(),
+    })
+    .parse(input);
+  return transaction(() =>
+    createFile(b.id, verifiedParties(b.parties), null, b.inputDraft),
+  );
 }
 export function previewIntake(input: unknown) {
   currentAccess(true);
@@ -453,6 +483,11 @@ export function saveParties(id: string, input: unknown) {
     if (old.matterId) ensureClient(parties, matterRow(old.matterId).client);
     if (b.expected !== old.revision)
       throw fail("La fiche a changé. Rechargez-la.", 409);
+    consumeDraft(
+      b.inputDraft,
+      `intake:parties:${id}:${b.expected}`,
+      old.matterId,
+    );
     if (JSON.stringify(old.parties) !== JSON.stringify(parties))
       db.prepare(
         "UPDATE intake_files SET parties=?, revision=revision+1 WHERE id=?",
@@ -497,7 +532,7 @@ function replies(fileId?: string): IntakeRegistry["replies"] {
     }));
 }
 export function intakeDetails(id: string): IntakeDetails {
-  currentAccess(true);
+  const actor = currentAccess(true);
   const file = summary(findFile(id));
   const matches = visibleMatches(findMatches(file.parties, ownKey(file)));
   const visible = new Set(matches.map((m) => m.key));
@@ -505,7 +540,7 @@ export function intakeDetails(id: string): IntakeDetails {
     .prepare(
       "SELECT d.*, m.label, h.decision_id AS held FROM intake_decisions d LEFT JOIN intake_decision_matches m ON m.decision_id=d.id LEFT JOIN intake_review_holds h ON h.decision_id=d.id WHERE d.file_id=? AND d.author=? ORDER BY d.rowid DESC",
     )
-    .all(id, currentAccess().userId)
+    .all(id, actor.userId)
     .map((r) => ({
       id: String(r.id),
       at: String(r.at),
@@ -520,12 +555,28 @@ export function intakeDetails(id: string): IntakeDetails {
     }));
   // Ne jamais réactiver un accord plus ancien en écartant la dernière décision.
   const split = entries.findIndex((entry) => entry.stale);
+  // Les réponses et rapprochements visibles peuvent changer sans révision des parties.
+  const answers = replies(id);
+  const reviewStamp = createHash("sha256")
+    .update(
+      JSON.stringify([
+        actor.userId,
+        file.id,
+        file.revision,
+        file.matterId,
+        [...matches].sort((a, b) => a.key.localeCompare(b.key)),
+        answers,
+        entries.map(({ id, stale }) => [id, stale]),
+      ]),
+    )
+    .digest("hex");
   return {
     ...file,
+    reviewStamp,
     matches,
     decisions: split < 0 ? entries : entries.slice(0, split),
     history: split < 0 ? [] : entries.slice(split),
-    replies: replies(id),
+    replies: answers,
   };
 }
 export function matterIntake(id: string) {
@@ -546,11 +597,9 @@ export function reviewLegacy(id: string, input: unknown) {
       db.prepare("SELECT id FROM intake_files WHERE matter_id=?").get(id)
     )
       throw fail("Cette fiche existe déjà. Rechargez-la.", 409);
-    return createFile(
-      randomUUID(),
-      ensureClient(verifiedParties(b.parties), m.client),
-      id,
-    );
+    const parties = ensureClient(verifiedParties(b.parties), m.client);
+    consumeDraft(b.inputDraft, "intake:parties::", id);
+    return createFile(randomUUID(), parties, id);
   });
 }
 export function recordDecision(id: string, input: unknown) {
@@ -564,77 +613,104 @@ export function recordDecisionInTransaction(id: string, input: unknown) {
       outcome: z.enum(["homonym", "cleared", "discuss", "declined"]),
       source: z.string().max(150).default(""),
       note: z.string().trim().max(1200),
+      reviewStamp: z.string().max(128).optional(),
+      inputDraft: inputDraftRevision.optional(),
     })
     .parse(input);
   const a = currentAccess(true);
   const file = summary(findFile(id));
   if (file.revision !== b.expected)
     throw fail("Les parties ont changé. Reprenez le contrôle.", 409);
+  if (b.inputDraft && !b.reviewStamp)
+    throw fail("Rouvrez le contrôle avant de confirmer la décision.", 409);
+  const old = db.prepare("SELECT * FROM intake_decisions WHERE id=?").get(b.id);
+  if (
+    old &&
+    old.file_id === id &&
+    old.author === a.userId &&
+    old.revision === file.revision &&
+    old.outcome === b.outcome &&
+    old.source_key === b.source &&
+    old.note === b.note
+  )
+    return intakeDetails(id);
+  const review =
+    b.reviewStamp !== undefined || b.source ? intakeDetails(id) : undefined;
+  if (b.reviewStamp !== undefined && b.reviewStamp !== review?.reviewStamp)
+    throw fail(
+      "Le contrôle a changé. Rouvrez-le et vérifiez les rapprochements, les réponses et les décisions.",
+      409,
+    );
   const match = b.source
-    ? visibleMatches(findMatches(file.parties, ownKey(file))).find(
-        (m) => m.key === b.source,
-      )
+    ? review?.matches.find((m) => m.key === b.source)
     : undefined;
   if (b.source && !match) throw fail("Rapprochement introuvable.", 404);
   if (b.outcome === "cleared" && b.source)
     throw fail("La levée du doute doit porter sur l’ensemble du contrôle.");
   if (b.outcome === "homonym" && !b.source)
     throw fail("Choisissez le rapprochement concerné.");
-  const old = db.prepare("SELECT * FROM intake_decisions WHERE id=?").get(b.id);
-  if (old) {
-    if (
-      old.file_id !== id ||
-      old.author !== a.userId ||
-      old.revision !== file.revision ||
-      old.outcome !== b.outcome ||
-      old.source_key !== b.source ||
-      old.note !== b.note
-    )
-      throw fail("Cette décision a déjà été enregistrée.", 409);
-  } else {
-    db.prepare("INSERT INTO intake_decisions VALUES(?,?,?,?,?,?,?,?)").run(
+  if (old) throw fail("Cette décision a déjà été enregistrée.", 409);
+  consumeDraft(
+    b.inputDraft,
+    `intake-decision:${id}:${file.revision}`,
+    file.matterId,
+  );
+  db.prepare("INSERT INTO intake_decisions VALUES(?,?,?,?,?,?,?,?)").run(
+    b.id,
+    id,
+    a.userId,
+    file.revision,
+    b.outcome,
+    b.note,
+    b.source,
+    new Date().toISOString(),
+  );
+  if (match)
+    db.prepare("INSERT INTO intake_decision_matches VALUES(?,?)").run(
       b.id,
-      id,
-      a.userId,
-      file.revision,
-      b.outcome,
-      b.note,
-      b.source,
-      new Date().toISOString(),
+      match.query + " / " + match.party + " · " + match.source,
     );
-    if (match)
-      db.prepare("INSERT INTO intake_decision_matches VALUES(?,?)").run(
-        b.id,
-        match.query + " / " + match.party + " · " + match.source,
-      );
-  }
   return intakeDetails(id);
 }
 function pendingRequests() {
   const a = currentAccess(true);
-  const owned = new Map(
-    sources()
-      .filter((s) => !s.shared && s.owner === a.userId)
-      .map((s) => [s.key, s]),
-  );
   const rows = db
     .prepare(
-      `SELECT r.* FROM intake_referrals r JOIN intake_files f ON f.id=r.file_id AND f.revision=r.revision
+      `SELECT r.*, f.matter_id FROM intake_referrals r JOIN intake_files f ON f.id=r.file_id AND f.revision=r.revision
     WHERE f.workspace_id=? AND r.recipient=? AND r.outcome='' ORDER BY r.rowid DESC`,
     )
     .all(a.workspaceId, a.userId);
+  if (!rows.length) return [];
+  const byKey = new Map(sources().map((s) => [s.key, s]));
+  const matches = new Map<string, Map<string, string>>();
   return rows.flatMap((r) => {
-    const source = owned.get(String(r.source_key).split("#")[0]);
-    return source && source.parties.some((p) => p.name === r.name)
-      ? [
-          {
-            id: String(r.id),
-            source: source.title,
-            name: String(r.name),
-            requester: displayName(String(r.requester)),
-          },
-        ]
-      : [];
+    const source = byKey.get(String(r.source_key).split("#")[0]);
+    if (!source || source.shared || source.owner !== a.userId) return [];
+    const query = byKey.get(
+      r.matter_id ? "matter/" + r.matter_id : "contact/" + r.file_id,
+    );
+    if (!query || query === source) return [];
+    // Un alias peut disparaître chez le destinataire sans modifier la fiche demandeuse.
+    const pair = query.key + ":" + source.key;
+    let names = matches.get(pair);
+    if (!names) {
+      names = new Map(
+        findMatches(query.parties, undefined, [source]).map((m) => [
+          m.key,
+          m.party.name,
+        ]),
+      );
+      matches.set(pair, names);
+    }
+    if (names.get(String(r.source_key)) !== r.name) return [];
+    return [
+      {
+        id: String(r.id),
+        source: source.title,
+        name: String(r.name),
+        requester: displayName(String(r.requester)),
+      },
+    ];
   });
 }
 export function intakeRegistry(): IntakeRegistry {

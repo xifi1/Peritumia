@@ -18,6 +18,8 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
     await import("../server/procedures");
   const { requestedPieces, saveRequest } =
     await import("../server/client-followup");
+  const { readInputDrafts, saveInputDraft } =
+    await import("../server/input-drafts");
   const { changePolicy, aiPolicy, checkAdminTransfer } =
     await import("../server/matter-policy");
   const { reviewChat, authorizeChat, prepareChat } =
@@ -185,6 +187,11 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
         id: randomUUID(),
         title: "Procédure test",
         revision: 0,
+        steps: collectionPlan.steps.map((step) =>
+          step.kind === "piece"
+            ? { ...step, title: "Facture impayée · {{reference}}" }
+            : step,
+        ),
       };
       assert.throws(
         () =>
@@ -230,7 +237,75 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
       act("prepare");
       assert.throws(() => act(), { status: 409 });
       const req = requestedPieces(mid)[0];
-      saveRequest(mid, { ...req, received: true, expected: req.revision });
+      assert.equal(req.label, "Facture impayée · DOS-001");
+      assert.throws(() => act("prepare"), { status: 409 });
+
+      // Removing a client request must leave the step recoverable, without
+      // implicitly treating a new request as approved or received.
+      const removeRequest = db.prepare(
+        "DELETE FROM client_piece_requests WHERE matter_id=? AND id=?",
+      );
+      removeRequest.run(mid, req.id);
+      assert.equal(active().requestId, undefined);
+      assert.equal(active().received, undefined);
+      assert.throws(() => act(), { status: 409 });
+      act("prepare");
+      const replacement = requestedPieces(mid)[0];
+      assert.notEqual(replacement.id, req.id);
+      assert.equal(active().requestId, replacement.id);
+      assert.equal(active().received, false);
+      assert.equal(active().point, 1);
+      saveRequest(mid, {
+        ...replacement,
+        received: true,
+        expected: replacement.revision,
+      });
+      assert.equal(active().received, true);
+      removeRequest.run(mid, replacement.id);
+      const recreated = saveRequest(mid, {
+        ...req,
+        id: randomUUID(),
+        label: req.label.toUpperCase().normalize("NFD"),
+        received: true,
+        expected: 0,
+      });
+      assert.equal(active().requestId, undefined);
+      assert.throws(() => act(), { status: 409 });
+      act("prepare");
+      assert.deepEqual(requestedPieces(mid), [recreated]);
+      assert.equal(active().requestId, recreated.id);
+      assert.equal(active().received, true);
+
+      // Editing a received request keeps its id. A different document must
+      // neither validate the step nor be overwritten when preparing it again.
+      const beforeRename = active();
+      const contract = saveRequest(mid, {
+        ...recreated,
+        expected: recreated.revision,
+        label: "Contrat signé",
+        pieceId: piece,
+      });
+      assert.throws(() => act(), { status: 409 });
+      assert.equal(active().requestId, undefined);
+      assert.equal(active().received, undefined);
+      assert.equal(active().revision, beforeRename.revision);
+      act("prepare");
+      const requests = requestedPieces(mid);
+      assert.equal(requests.length, 2);
+      assert.deepEqual(requests[0], contract);
+      const invoice = requests[1];
+      assert.equal(invoice.label, req.label);
+      assert.equal(active().requestId, invoice.id);
+      assert.equal(active().received, false);
+      assert.deepEqual(active().assignments, beforeRename.assignments);
+      assert.throws(() => act(), { status: 409 });
+      saveRequest(mid, {
+        ...invoice,
+        expected: invoice.revision,
+        label: recreated.label,
+        received: true,
+      });
+      assert.equal(active().received, true);
       act();
       act();
       const draft = active().draftId!;
@@ -248,13 +323,164 @@ test("Procédures, accès, pseudonymes imposés et isolation des pièces", async
       });
       assert.throws(() => act("validate", { version: first }), { status: 409 });
       act("validate", { version: active().version!.id });
-      act();
-      assert.throws(() => act(), { status: 400 });
+      const identity = { userId: uid, workspaceId };
+      const noteScope = () => ({
+        ...identity,
+        matterId: mid,
+        key: `procedure-note-${active().id}-${active().revision}`,
+      });
+      // Validation wins the race against the first autosave in another tab.
+      const empty = { ...identity, revision: 0 };
+      const finished = noteScope();
+      act("validate", { inputDraft: empty });
+      assert.throws(
+        () =>
+          saveInputDraft({
+            ...finished,
+            revision: 0,
+            values: { note: "Note retardée" },
+          }),
+        { status: 409 },
+      );
+      assert.deepEqual(readInputDrafts(finished), {
+        revision: 1,
+        values: null,
+      });
+
+      // If the first autosave wins, a tab opened on an empty note cannot
+      // advance or stop the procedure behind the writer's back.
+      const choice = active();
+      const scope = noteScope();
+      const saved = saveInputDraft({
+        ...scope,
+        revision: 0,
+        values: { note: "En attente" },
+      });
+      assert.throws(
+        () => act("validate", { answer: true, inputDraft: empty }),
+        {
+          status: 409,
+        },
+      );
+      assert.throws(() => act("cancel", { inputDraft: empty }), {
+        status: 409,
+      });
+      assert.deepEqual(active(), choice);
+      assert.deepEqual(readInputDrafts(scope), saved);
+      const updated = saveInputDraft({
+        ...scope,
+        revision: 1,
+        values: { note: "Reçu" },
+      });
+      const inputDraft = { ...identity, revision: updated.revision };
+      assert.throws(
+        () =>
+          act("validate", {
+            answer: true,
+            note: "En attente",
+            inputDraft: { ...identity, revision: 1 },
+          }),
+        { status: 409 },
+      );
+      // Missing choice rolls back the note consumption in the same transaction.
+      assert.throws(() => act("validate", { inputDraft }), { status: 400 });
+      assert.deepEqual(active(), choice);
+      assert.deepEqual(readInputDrafts(scope), updated);
       assert.equal(nextStep(active().plan, active().point, false), 6);
-      act("validate", { answer: true, note: "Reçu" });
+      act("validate", { answer: true, note: "Reçu", inputDraft });
+      assert.deepEqual(readInputDrafts(scope), { revision: 3, values: null });
       assert.equal(active().point, custom.steps.length);
+      assert.equal(active().cancelled, false);
       assert.equal(active().log.at(-1)?.note, "Reçu");
       assert.throws(() => act(), { status: 409 });
+
+      const stopped = randomUUID();
+      applyProcedure(mid, {
+        action: "start",
+        id: stopped,
+        template: collectionPlan.id,
+        revision: collectionPlan.revision,
+        assignments: collectionPlan.steps.map(() => uid),
+      });
+      const pending = active();
+      const stopScope = noteScope();
+      const unsent = saveInputDraft({
+        ...stopScope,
+        revision: 0,
+        values: { note: "Note privée" },
+      });
+      const cancel = {
+        action: "cancel",
+        id: stopped,
+        revision: pending.revision,
+      };
+      const personal = { ...identity, revision: unsent.revision };
+      for (const mismatch of [
+        { userId: randomUUID() },
+        { workspaceId: randomUUID() },
+      ]) {
+        assert.throws(
+          () =>
+            applyProcedure(mid, {
+              ...cancel,
+              inputDraft: { ...personal, ...mismatch },
+            }),
+          { status: 403 },
+        );
+      }
+      assert.throws(() => applyProcedure(mid, { ...cancel, inputDraft }), {
+        status: 409,
+      });
+      // An administrator can stop an unassigned step without consuming a note.
+      db.exec("SAVEPOINT other_assignee");
+      try {
+        db.prepare(
+          "UPDATE matter_runs SET run=json_set(run,'$.assignments[0]',?) WHERE matter_id=? AND id=?",
+        ).run(randomUUID(), mid, stopped);
+        assert.throws(
+          () => applyProcedure(mid, { ...cancel, inputDraft: personal }),
+          { status: 403 },
+        );
+        applyProcedure(mid, cancel);
+        assert.equal(active().cancelled, true);
+        assert.deepEqual(readInputDrafts(stopScope), unsent);
+      } finally {
+        db.exec("ROLLBACK TO other_assignee; RELEASE other_assignee");
+      }
+      assert.deepEqual(active(), pending);
+      assert.deepEqual(readInputDrafts(stopScope), unsent);
+      applyProcedure(mid, { ...cancel, inputDraft: personal });
+      assert.deepEqual(readInputDrafts(stopScope), {
+        revision: 2,
+        values: null,
+      });
+      assert.equal(active().log.at(-1)?.note, undefined);
+      assert.equal(active().cancelled, true);
+      assert.equal(active().point, collectionPlan.steps.length);
+      assert.equal(active().log.at(-1)?.action, "Arrêt de la procédure");
+      assert.equal(
+        db
+          .prepare(
+            "SELECT json_extract(run,'$.cancelled') AS stopped FROM matter_runs WHERE matter_id=? AND id=?",
+          )
+          .get(mid, stopped)?.stopped,
+        1,
+      );
+      // Existing records stored only the terminal point and the log.
+      db.prepare(
+        "UPDATE matter_runs SET run=json_remove(run,'$.cancelled') WHERE matter_id=?",
+      ).run(mid);
+      const legacy = procedureView(mid).runs;
+      assert.equal(legacy.find((r) => r.id === stopped)?.cancelled, true);
+      assert.equal(legacy.find((r) => r.id === id)?.cancelled, false);
+      // A legacy task with the same title still carries its validation note.
+      db.prepare(
+        "UPDATE matter_runs SET run=json_set(run,'$.log[#-1].action',?,'$.log[#-1].note','') WHERE matter_id=? AND id=?",
+      ).run("Arrêt de la procédure", mid, id);
+      assert.equal(
+        procedureView(mid).runs.find((r) => r.id === id)?.cancelled,
+        false,
+      );
     });
   } finally {
     db.close();

@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, focusRow, Modal } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import {
   legiCitation,
@@ -14,11 +14,32 @@ import "./legi.css";
 import LegiWatch from "./LegiWatch";
 type TextItem = { id: string; title: string; nature: string; state: string };
 type Results<T> = { items: T[]; hasMore: boolean; offset: number };
+type ResultPage<T> = Results<T> & { focus?: typeof focusRow };
+
+// Neither a background refresh nor a slow response should interrupt typing.
+function resultFocus(explicit: boolean) {
+  if (!explicit) return;
+  const control = document.activeElement;
+  return (row: HTMLElement | null) => {
+    if (
+      document.activeElement === control ||
+      document.activeElement === document.body
+    )
+      return focusRow(row);
+  };
+}
+
+function normalizedTitle(title: string) {
+  return title.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+}
+
 export default function LegiBrowser({
   onSelect,
   onOpenVersion,
   onCreate,
   onInsert,
+  onOpenlegi,
+  canManage = false,
   editorDocumentId,
   matterId = "",
   temporary = false,
@@ -29,6 +50,8 @@ export default function LegiBrowser({
   onOpenVersion?: (draftId: string, versionId: string) => void;
   onCreate?: (a: LegiArticle) => void;
   onInsert?: (a: LegiArticle) => Promise<void>;
+  onOpenlegi?: () => void;
+  canManage?: boolean;
   editorDocumentId?: string;
   matterId?: string;
   temporary?: boolean;
@@ -36,18 +59,32 @@ export default function LegiBrowser({
   selectedIds?: string[];
 }) {
   const [status, setStatus] = useState<LegiStatus>();
+  const [statusError, setStatusError] = useState("");
   const [error, setError] = useState("");
+  const [catalogError, setCatalogError] = useState("");
   const [notice, setNotice] = useState("");
   const [query, setQuery] = useState("");
   const [textQuery, setTextQuery] = useState("");
-  const [texts, setTexts] = useState<Results<TextItem>>();
+  const [texts, setTexts] = useState<
+    ResultPage<TextItem> & { query: string }
+  >();
   const [catalogOpen, setCatalogOpen] = useState(false);
   const catalogPanelId = useId();
+  const catalogField = useRef<HTMLInputElement>(null);
+  const catalogToggle = useRef<HTMLButtonElement>(null);
+  const catalogEdited = texts && texts.query !== textQuery;
+  const titleFilter = normalizedTitle(textQuery);
+  const visibleTexts = catalogEdited
+    ? texts.items.filter(
+        (item) =>
+          titleFilter && normalizedTitle(item.title).includes(titleFilter),
+      )
+    : texts?.items;
   const [selectedText, setSelectedText] = useState<TextItem>();
   const [nature, setNature] = useState("all");
   const [state, setState] = useState("all");
   const [at, setAt] = useState("");
-  const [results, setResults] = useState<Results<LegiSummary>>();
+  const [results, setResults] = useState<ResultPage<LegiSummary>>();
   const [article, setArticle] = useState<LegiArticle>();
   const [busy, setBusy] = useState(false);
   const [opening, setOpening] = useState(false);
@@ -74,13 +111,9 @@ export default function LegiBrowser({
       setState(saved.state);
       setAt(saved.at);
       // Restoring criteria is not a request to run the article search.
-      lastSearch.current = undefined;
-      requestId.current++;
-      setBusy(false);
-      setResults(undefined);
-      if (status?.ready) setError("");
+      clearSearch();
       if (texts && textQuery !== saved.textQuery)
-        void catalog(saved.textQuery, 0);
+        void catalog(saved.textQuery, 0, false);
     },
   );
   useEffect(() => {
@@ -88,10 +121,13 @@ export default function LegiBrowser({
     const refresh = () =>
       api<LegiStatus>("/legi/status")
         .then((s) => {
-          if (active) setStatus(s);
+          if (active) {
+            setStatus(s);
+            setStatusError("");
+          }
         })
         .catch((e) => {
-          if (active) setError(e.message);
+          if (active) setStatusError(e.message);
         });
     void refresh();
     const timer = setInterval(() => void refresh(), 10000);
@@ -105,24 +141,43 @@ export default function LegiBrowser({
   }, []);
   useEffect(() => {
     if (status?.ready && draft.ready) {
-      void catalog(textQuery, 0);
-      if (lastSearch.current) void search(0, lastSearch.current);
+      void catalog(textQuery, 0, false);
+      if (lastSearch.current) void search(0, lastSearch.current, false);
       if (article) void open(article.id);
     }
   }, [status?.ready, status?.indexedAt, draft.ready]);
-  async function catalog(q: string, offset: number) {
+  function clearSearch() {
+    requestId.current++;
+    lastSearch.current = undefined;
+    setResults(undefined);
+    setBusy(false);
+    setError("");
+    if (!article) {
+      detailId.current++;
+      setOpening(false);
+    }
+  }
+  async function catalog(q: string, offset: number, explicit = true) {
     const id = ++catalogId.current;
+    const focus = resultFocus(explicit);
+    setCatalogError("");
     try {
       const data = await api<Results<TextItem>>(
         `/legi/texts?query=${encodeURIComponent(q)}&offset=${offset}`,
       );
-      if (id === catalogId.current) setTexts(data);
+      if (id === catalogId.current) setTexts({ ...data, query: q, focus });
     } catch (e) {
-      if (id === catalogId.current) setError((e as Error).message);
+      if (id === catalogId.current) setCatalogError((e as Error).message);
     }
   }
-  async function search(offset = 0, overrides?: Record<string, unknown>) {
-    const id = ++requestId.current;
+  async function search(
+    offset = 0,
+    overrides?: Record<string, unknown>,
+    explicit = true,
+  ) {
+    clearSearch();
+    const id = requestId.current;
+    const focus = resultFocus(explicit);
     const filters = overrides ?? {
       query,
       textId: selectedText?.id,
@@ -132,19 +187,15 @@ export default function LegiBrowser({
     };
     lastSearch.current = filters;
     setBusy(true);
-    setError("");
     try {
       const data = await api<Results<LegiSummary>>("/legi/search", {
         ...filters,
         offset,
         limit: 20,
       });
-      if (id === requestId.current) setResults(data);
+      if (id === requestId.current) setResults({ ...data, focus });
     } catch (e) {
-      if (id === requestId.current) {
-        setError((e as Error).message);
-        setResults(undefined);
-      }
+      if (id === requestId.current) setError((e as Error).message);
     } finally {
       if (id === requestId.current) setBusy(false);
     }
@@ -158,22 +209,26 @@ export default function LegiBrowser({
       const a = await api<LegiArticle>(`/legi/articles/${id}`);
       if (request === detailId.current) setArticle(a);
     } catch (e) {
-      if (request === detailId.current) setError((e as Error).message);
+      if (request === detailId.current)
+        setError(
+          article
+            ? `${(e as Error).message} La version précédente reste affichée.`
+            : (e as Error).message,
+        );
     } finally {
       if (request === detailId.current) setOpening(false);
     }
   }
   return (
     <section className="legi-browser" aria-label="Bibliothèque LEGI locale">
-      <p className="legi-warning">{legiWarning(status?.exportDate)}</p>
-      {!status ? (
-        <Busy text="Lecture de l’index LEGI…" />
-      ) : (
-        <p className="legi-stats">
-          {status.ready
-            ? `${status.articles?.toLocaleString("fr-FR")} article${(status.articles ?? 0) > 1 ? "s" : ""} · ${status.texts?.toLocaleString("fr-FR")} texte${(status.texts ?? 0) > 1 ? "s" : ""} · Index créé le ${new Date(status.indexedAt!).toLocaleString("fr-FR")}`
-            : "Corpus en attente d’indexation."}
-        </p>
+      {!status && !statusError && <Busy text="Lecture de l’index LEGI…" />}
+      {status?.ready && (
+        <>
+          <p className="legi-warning">{legiWarning(status.exportDate)}</p>
+          <p className="legi-stats">
+            {`${status.articles?.toLocaleString("fr-FR")} article${(status.articles ?? 0) > 1 ? "s" : ""} · ${status.texts?.toLocaleString("fr-FR")} texte${(status.texts ?? 0) > 1 ? "s" : ""} · Index créé le ${new Date(status.indexedAt!).toLocaleString("fr-FR")}`}
+          </p>
+        </>
       )}
       {status?.progress && (
         <p role="status">
@@ -182,19 +237,53 @@ export default function LegiBrowser({
           {status.progress.errors ? ` · ${status.progress.errors} erreurs` : ""}
         </p>
       )}
-      {error && (
+      {statusError && (
         <p role="alert" className="error">
-          {error}
+          {statusError}
         </p>
       )}
       {status && !status.ready && (
         <div className="legi-import-help">
-          <h2>Préparer la bibliothèque locale</h2>
+          <h2>La bibliothèque LEGI locale est indisponible</h2>
           <p>
-            Exécutez <code>npm run legi:import</code> sur le serveur contenant
-            le répertoire <code>legi</code>. Cette page se mettra à jour
-            automatiquement.
+            {status.progress
+              ? "La préparation des textes est en cours. Cette page se mettra à jour automatiquement."
+              : "Les textes n’ont pas encore été indexés sur cette installation."}
           </p>
+          {onOpenlegi && (
+            <>
+              <p>
+                Vous pouvez consulter les textes en ligne. Openlegi reçoit vos
+                termes et vos filtres uniquement lorsque vous lancez la
+                recherche.
+              </p>
+              <button type="button" className="secondary" onClick={onOpenlegi}>
+                Ouvrir la recherche Openlegi
+              </button>
+            </>
+          )}
+          <a
+            href="https://www.legifrance.gouv.fr/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Consulter Légifrance dans un nouvel onglet ↗
+          </a>
+          {canManage && !status.progress && (
+            <details>
+              <summary>Administration de la bibliothèque LEGI</summary>
+              <p>
+                Depuis le dépôt contenant le corpus <code>legi/</code>, lancez{" "}
+                <code>npm run legi:import</code> pour créer l’index{" "}
+                <code>.data/legi.sqlite</code>.
+              </p>
+              <p>
+                Avec Docker, créez l’index sur l’hôte. Montez son dossier en
+                lecture seule et indiquez son chemin dans le conteneur avec{" "}
+                <code>LEGI_INDEX_PATH</code>.
+              </p>
+            </details>
+          )}
         </div>
       )}
       {status?.ready && !draft.ready && (
@@ -211,11 +300,16 @@ export default function LegiBrowser({
           )}
           <div className="legi-layout">
             <button
+              ref={catalogToggle}
               type="button"
               className="secondary legi-catalog-toggle"
               aria-expanded={catalogOpen}
               aria-controls={catalogPanelId}
-              onClick={() => setCatalogOpen(!catalogOpen)}
+              onClick={() => {
+                setCatalogOpen(!catalogOpen);
+                if (!catalogOpen)
+                  requestAnimationFrame(() => catalogField.current?.focus());
+              }}
             >
               {catalogOpen
                 ? "Fermer le catalogue des textes"
@@ -226,6 +320,18 @@ export default function LegiBrowser({
               data-open={catalogOpen}
               id={catalogPanelId}
               aria-label="Catalogue des textes"
+              onKeyDown={(event) => {
+                if (
+                  event.key !== "Escape" ||
+                  !catalogOpen ||
+                  !catalogToggle.current?.getClientRects().length
+                )
+                  return;
+                event.preventDefault();
+                event.stopPropagation();
+                setCatalogOpen(false);
+                catalogToggle.current.focus();
+              }}
             >
               <h2>Parcourir les textes</h2>
               <form
@@ -237,13 +343,34 @@ export default function LegiBrowser({
                 <label>
                   Nom du texte
                   <input
+                    ref={catalogField}
                     value={textQuery}
-                    onChange={(e) => setTextQuery(e.target.value)}
+                    onChange={(e) => {
+                      // Keep the initial catalogue usable while it loads, but
+                      // invalidate any explicit pagination or filter request.
+                      if (texts) {
+                        catalogId.current++;
+                        if (texts.focus)
+                          setTexts({ ...texts, focus: undefined });
+                      }
+                      setCatalogError("");
+                      setTextQuery(e.target.value);
+                    }}
                     placeholder="Code civil, décret…"
                   />
                 </label>
                 <button className="secondary">Filtrer les textes</button>
               </form>
+              {catalogError && (
+                <p className="error" role="alert" tabIndex={-1} ref={focusRow}>
+                  {catalogError}
+                </p>
+              )}
+              {catalogEdited && (
+                <p className="legi-meta">
+                  Filtrez les textes pour mettre à jour le catalogue complet.
+                </p>
+              )}
               <button
                 className={!selectedText ? "legi-active" : ""}
                 aria-pressed={!selectedText}
@@ -255,8 +382,9 @@ export default function LegiBrowser({
               >
                 Tous les textes
               </button>
-              {texts?.items.map((t) => (
+              {visibleTexts?.map((t, i) => (
                 <button
+                  ref={i === 0 && !catalogEdited ? texts?.focus : undefined}
                   className={selectedText?.id === t.id ? "legi-active" : ""}
                   aria-pressed={selectedText?.id === t.id}
                   key={t.id}
@@ -278,8 +406,12 @@ export default function LegiBrowser({
                   </small>
                 </button>
               ))}
-              {texts?.items.length === 0 && <p>Aucun texte trouvé.</p>}
-              {texts && (
+              {!catalogEdited && texts?.items.length === 0 && (
+                <p role="status" tabIndex={-1} ref={texts.focus}>
+                  Aucun texte trouvé.
+                </p>
+              )}
+              {texts && !catalogEdited && (
                 <div className="legi-pagination">
                   <button
                     disabled={!texts.offset}
@@ -302,6 +434,7 @@ export default function LegiBrowser({
               <h2>{selectedText?.title || "Recherche dans les articles"}</h2>
               <form
                 className="legi-search"
+                onChange={clearSearch}
                 onSubmit={(e) => {
                   e.preventDefault();
                   void search();
@@ -355,19 +488,25 @@ export default function LegiBrowser({
                 </button>
                 {draft.status}
               </form>
+              {error && !article && (
+                <p className="error" role="alert" tabIndex={-1} ref={focusRow}>
+                  {error}
+                </p>
+              )}
               {busy ? (
                 <Busy text="Recherche dans le corpus local…" />
               ) : (
                 <>
                   {results?.items.length === 0 && (
-                    <p>
+                    <p role="status" tabIndex={-1} ref={results.focus}>
                       Aucun article ne correspond à ces critères. Essayez moins
                       de mots ou tous les états.
                     </p>
                   )}
-                  {results?.items.map((a) => (
+                  {results?.items.map((a, i) => (
                     <article key={a.id} className="legi-result">
                       <button
+                        ref={i === 0 ? results.focus : undefined}
                         className="legi-title"
                         onClick={() => void open(a.id)}
                       >
@@ -423,17 +562,34 @@ export default function LegiBrowser({
           {article && (
             <Modal
               wide
+              closeDisabled={inserting}
               title={`${article.title} — Article ${article.num}`}
               onClose={() => {
                 detailId.current++;
                 setOpening(false);
+                setError("");
                 setArticle(undefined);
               }}
             >
-              <div className="legi-detail">
-                {error && <p role="alert">{error}</p>}
-                {opening && <Busy text="Lecture de la version…" />}
-                <p className="legi-meta">{legiReference(article)}</p>
+              {opening && (
+                <div tabIndex={-1} ref={focusRow}>
+                  <Busy text="Lecture de la version…" />
+                </div>
+              )}
+              <div key={article.id} className="legi-detail" hidden={opening}>
+                {error && (
+                  <p
+                    className="error"
+                    role="alert"
+                    tabIndex={-1}
+                    ref={focusRow}
+                  >
+                    {error}
+                  </p>
+                )}
+                <p className="legi-meta" tabIndex={-1} ref={focusRow}>
+                  {legiReference(article)}
+                </p>
                 <p>{article.path.join(" › ")}</p>
                 <div className="legi-body">
                   {article.content ||
@@ -454,20 +610,23 @@ export default function LegiBrowser({
                 <div className="legi-actions">
                   <button
                     className="secondary"
-                    onClick={() =>
-                      void navigator.clipboard
-                        .writeText(legiCitation(article))
-                        .then(() =>
+                    onClick={async () => {
+                      const request = detailId.current;
+                      try {
+                        await navigator.clipboard.writeText(
+                          legiCitation(article),
+                        );
+                        if (request === detailId.current)
                           setNotice(
                             "Citation copiée avec sa référence et ses dates.",
-                          ),
-                        )
-                        .catch(() =>
+                          );
+                      } catch {
+                        if (request === detailId.current)
                           setNotice(
-                            "Copie indisponible : sélectionnez la citation ci-dessous.",
-                          ),
-                        )
-                    }
+                            "Copie indisponible. Sélectionnez la citation ci-dessous.",
+                          );
+                      }
+                    }}
                   >
                     Copier la citation
                   </button>
@@ -516,7 +675,11 @@ export default function LegiBrowser({
                     </button>
                   )}
                 </div>
-                {notice && <p role="status">{notice}</p>}
+                {notice && (
+                  <p key={notice} role="status" tabIndex={-1} ref={focusRow}>
+                    {notice}
+                  </p>
+                )}
                 <details>
                   <summary>Citation complète à copier</summary>
                   <textarea
@@ -531,7 +694,7 @@ export default function LegiBrowser({
                   {article.versions.map((v) => (
                     <button
                       key={`${v.id}:${v.start}`}
-                      disabled={v.id === article.id || opening}
+                      disabled={v.id === article.id || inserting}
                       onClick={() => void open(v.id)}
                     >
                       Article {v.num} · {v.start} →{" "}
@@ -553,7 +716,10 @@ export default function LegiBrowser({
                       <p key={i}>
                         {l.type} ·{" "}
                         {/^(LEGIARTI)\d{12}$/.test(l.id) ? (
-                          <button onClick={() => void open(l.id)}>
+                          <button
+                            disabled={inserting}
+                            onClick={() => void open(l.id)}
+                          >
                             {l.title || l.id}
                           </button>
                         ) : (

@@ -386,6 +386,13 @@
   padding: 16px;
   margin: 0;
 }
+.openai-methods .setup-choices label:has(input[disabled]) {
+  border-style: dashed;
+  cursor: not-allowed;
+}
+.openai-methods .setup-choices label:has(input[disabled]) span {
+  color: #585851;
+}
 .openai-methods input[type="radio"] {
   width: 16px;
   height: 16px;

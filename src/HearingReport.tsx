@@ -118,6 +118,7 @@ export default function HearingReport({
     <Modal
       title="Retour d’audience"
       wide
+      workspace
       onClose={() => {
         if (!busy) onClose();
       }}
@@ -149,7 +150,7 @@ export default function HearingReport({
         <form className="piece-form delivery-form" onSubmit={submit}>
           {autosave.status}
           <fieldset
-            className="workflow-fields hearing-report"
+            className="workflow-fields hearing-fields"
             disabled={busy || !assignment.loaded || !autosave.ready}
           >
             <p>

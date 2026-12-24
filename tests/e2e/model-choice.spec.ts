@@ -74,6 +74,85 @@ test("Un seul modèle disponible reste facultatif et le choix explicite survit a
   expect(previews).toEqual([offered]);
 });
 
+test("L’assistant distingue la connexion du modèle et conserve la demande au retour des réglages", async ({
+  page,
+}) => {
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const prompt = page.getByLabel("Votre demande juridique");
+  await page.goto("/app");
+  await button("Assistant juridique").click();
+  await prompt.fill("Texte à conserver pendant le choix du modèle");
+  await button("Choisir un modèle").click();
+  const cards = page.locator(".provider-card");
+  await expect(cards.and(page.locator('[aria-pressed="false"]'))).toHaveCount(4);
+  const active = page.locator('.provider-card[aria-pressed="true"]');
+  await expect(active).toContainText("OpenAI");
+  await page.getByRole("button", { name: /^Mistral/ }).click();
+  await expect(active).toContainText("Mistral");
+  await button("Revenir à la demande").click();
+  await button("Configurer mon IA").click();
+  await page.getByRole("button", { name: /^OpenAI/ }).click();
+  const model = page.getByLabel("Modèle de texte");
+  await expect(model).toHaveValue("");
+  await model.fill("modele-choisi");
+  await button("Revenir à la demande").click();
+  await expect(prompt).toHaveValue("Texte à conserver pendant le choix du modèle");
+  await expect(prompt).toBeFocused();
+  await expect(button("Changer de modèle")).toBeVisible();
+});
+
+test("Sur serveur, un ancien choix ChatGPT n’active jamais la clé API sans action du membre", async ({
+  page,
+}) => {
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const api = page.getByRole("radio", { name: /Clé API OpenAI/ });
+  const plan = page.getByRole("radio", { name: /Forfait ChatGPT/ });
+  const model = page.getByLabel("Modèle de texte");
+  const list = button("Tester et lister les modèles");
+  await page.goto("/app");
+  await button("Choisir un modèle").click();
+  await model.fill("modele-api");
+  await plan.check();
+  await expect(model).toHaveValue("");
+  await button("Données & Openlegi").click();
+  await expect(page.getByText("Sur cette machine", { exact: true })).toBeVisible();
+
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({
+      json: {
+        ...(await response.json()),
+        localOnly: false,
+        openaiOAuth: { available: false, connected: false, pending: false },
+      },
+    });
+  });
+  await page.reload();
+  await page.getByLabel("Votre demande juridique").fill("Demande fictive");
+  await button("Envoyer la demande").click();
+  await expect(plan).toBeDisabled();
+  await expect(plan).toHaveAccessibleDescription(/installation locale/);
+  await expect(plan).not.toBeChecked();
+  await expect(api).not.toBeChecked();
+  await expect(list).toBeDisabled();
+  await expect(model).toBeDisabled();
+  await expect(page.getByText(/Le forfait mémorisé est indisponible/)).toBeVisible();
+  await api.check();
+  await expect(list).toBeEnabled();
+  await expect(model).toHaveValue("modele-api");
+  await api.press("ArrowRight");
+  await expect(api).toBeChecked();
+  await page.reload();
+  await button("Changer de modèle").click();
+  await expect(api).toBeChecked();
+  await expect(plan).toBeDisabled();
+  await button("Données & Openlegi").click();
+  await expect(page.getByText("Sur le serveur du cabinet", { exact: true })).toBeVisible();
+  await expect(page.locator(".settings-page")).not.toContainText("cette machine");
+});
+
 test("Un membre choisit son modèle sur le même navigateur que l’administrateur, indépendamment des autres cabinets", async ({
   page,
 }) => {

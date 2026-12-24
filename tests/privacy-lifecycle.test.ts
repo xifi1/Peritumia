@@ -70,6 +70,7 @@ test("Conservation et révocation des accès hors dossier", async (t) => {
     const issue = () => {
       const link = as(() =>
         q.publishContact(file.id, {
+          expected: file.revision,
           template: { kind: "unpaid" },
           days: 2,
           confirmed: true,

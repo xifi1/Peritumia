@@ -4,6 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
+- **RC3 · `0.1.0-rc.3` en préparation.** [Construisez la RC3 depuis les sources](rc3.md#essayer-la-révision-candidate) sans `--docker-hub`. Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
 - **RC1 · `0.1.0-rc.1`.** Sur un poste vierge, [installez l’image depuis Docker Hub ou construisez la version candidate depuis les sources](rc1.md#essayer-la-révision-candidate). Pour une installation existante, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie.
 - **Bêta 11.** Suivez la [procédure locale](#installation-locale-de-la-bêta-11) ou récupérez le [kit Compose de la bêta 11](docker-hub.md#retrouver-la-bêta-11).
@@ -66,7 +67,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
-- **Sources de la RC2 ou de la RC1** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la version candidate.
+- **Sources de la RC3, de la RC2 ou de la RC1** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la version candidate.
 - **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
 - **Image de la RC1** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose de la RC1.
 
@@ -282,7 +283,7 @@ Dans les deux cas, redémarrez puis contrôlez les services.
 
 Vérifiez la connexion, l’ouverture d’un document et son export. Les volumes, le nom du projet et `.env.docker` sont conservés.
 
-Pour un [retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
+Pour un [retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
 
 N’utilisez pas `docker compose down -v` pour une mise à jour. L’option `-v` supprime définitivement les volumes. `stop` conserve les données.
 

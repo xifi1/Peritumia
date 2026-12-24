@@ -1,5 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api } from "./api";
+import { useFocusReturn } from "./components";
+import RemovalButton from "./RemovalButton";
 import type { AICall, AITotals, AIUsageReport } from "../shared/ai-usage";
 import { providerNames } from "../shared/providers";
 import "./ai-usage.css";
@@ -55,12 +57,36 @@ function costText(estimated: number | null, unknown: number) {
 type Props = { workspaceId: string };
 function UsageDetails({ workspaceId }: Props) {
   const [report, setReport] = useState<AIUsageReport>();
-  const [amount, setAmount] = useState("");
+  const [edit, setEdit] = useState<{ amount: string; revision: number }>();
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const active = useRef<AbortController | null>(null);
-  async function load(month?: string, page = 0, change?: number | null) {
+  const returnTo = useFocusReturn(busy);
+  const amountField = useRef<HTMLInputElement>(null);
+  const firstRequest = useRef<HTMLElement>(null);
+  const notice = useRef<HTMLParagraphElement>(null);
+  const paging = useRef(false);
+  const current = report?.month === report?.currentMonth;
+  const limit = report?.limitCents ?? null;
+  const saved =
+    limit === null ? "" : (limit / 100).toFixed(2).replace(".", ",");
+  const amount = edit?.amount ?? saved;
+  const conflict = !!edit && !!report && edit.revision !== report.revision;
+  useLayoutEffect(() => {
+    if (busy) return;
+    const pageChanged = paging.current;
+    paging.current = false;
+    if (document.activeElement !== document.body) return;
+    if (notice.current) notice.current.focus();
+    else if (pageChanged) firstRequest.current?.focus();
+  }, [busy]);
+  async function load(
+    month?: string,
+    page = 0,
+    change?: number | null,
+    refresh = false,
+  ) {
     active.current?.abort();
     const controller = new AbortController();
     active.current = controller;
@@ -82,27 +108,25 @@ function UsageDetails({ workspaceId }: Props) {
       );
       if (controller.signal.aborted) return;
       if (result.workspaceId !== workspaceId) {
+        setEdit(undefined);
         setReport(undefined);
         setError("L’espace actif a changé. Rechargez la page.");
         return;
       }
       setReport(result);
-      setAmount(
-        result.limitCents === null
-          ? ""
-          : (result.limitCents / 100).toFixed(2).replace(".", ","),
-      );
-      if (change !== undefined)
+      if (change !== undefined) {
+        setEdit(undefined);
         setMessage(
           change === null ? "Plafond retiré." : "Plafond mensuel enregistré.",
         );
+      } else if (refresh) setMessage("Consommation actualisée.");
     } catch (e) {
       if (!controller.signal.aborted) {
+        returnTo.current = null;
+        const status = (e as { status?: number }).status;
+        if (status === 401 || status === 403) setEdit(undefined);
         setError((e as Error).message);
-        if (
-          change === undefined ||
-          [401, 403, 409].includes((e as { status?: number }).status ?? 0)
-        )
+        if (change === undefined || [401, 403, 409].includes(status ?? 0))
           setReport(undefined);
       }
     } finally {
@@ -116,11 +140,10 @@ function UsageDetails({ workspaceId }: Props) {
   const openai = report?.totals.find(
     (t) => t.mode === "apiKey" && t.provider === "openai",
   );
-  const current = report?.month === report?.currentMonth;
-  const limit = report?.limitCents ?? null;
   const reserved = openai?.heldNano ?? 0;
   const estimated = openai?.estimatedNano ?? 0;
   function save() {
+    if (busy || conflict || !current) return;
     const raw = amount.trim();
     if (
       !/^\d{1,7}([.,]\d{1,2})?$/.test(raw) ||
@@ -129,6 +152,7 @@ function UsageDetails({ workspaceId }: Props) {
       setError(
         "Saisissez un montant de 0 à 1 000 000 USD avec deux décimales au maximum.",
       );
+      amountField.current?.focus();
       return;
     }
     void load(undefined, 0, Math.round(Number(raw.replace(",", ".")) * 100));
@@ -142,7 +166,10 @@ function UsageDetails({ workspaceId }: Props) {
             <select
               value={report.month}
               disabled={busy}
-              onChange={(e) => void load(e.target.value)}
+              onChange={(e) => {
+                returnTo.current = e.currentTarget;
+                void load(e.target.value);
+              }}
             >
               {[report.currentMonth, report.previousMonth].map((m) => (
                 <option key={m} value={m}>
@@ -156,17 +183,24 @@ function UsageDetails({ workspaceId }: Props) {
           type="button"
           className="secondary"
           disabled={busy}
-          onClick={() => void load(report?.month, report?.page)}
+          onClick={(event) => {
+            returnTo.current = event.currentTarget;
+            void load(report?.month, report?.page, undefined, true);
+          }}
         >
           {busy ? "Chargement…" : "Actualiser"}
         </button>
       </div>
       {error && (
-        <p role="alert" className="account-error">
+        <p role="alert" className="account-error" ref={notice} tabIndex={-1}>
           {error}
         </p>
       )}
-      {message && <p role="status">{message}</p>}
+      {message && !conflict && (
+        <p role="status" ref={notice} tabIndex={-1}>
+          {message}
+        </p>
+      )}
       {report && (
         <>
           {!report.totals.length && (
@@ -250,33 +284,84 @@ function UsageDetails({ workspaceId }: Props) {
                 <label>
                   Montant mensuel en USD
                   <input
+                    ref={amountField}
                     inputMode="decimal"
                     autoComplete="off"
-                    disabled={busy}
+                    disabled={busy || conflict}
                     placeholder="0 pour suspendre"
                     value={amount}
-                    onChange={(e) => setAmount(e.target.value)}
+                    onChange={(e) => {
+                      setMessage("");
+                      setError("");
+                      setEdit(
+                        e.target.value === saved
+                          ? undefined
+                          : {
+                              amount: e.target.value,
+                              revision: report.revision,
+                            },
+                      );
+                    }}
                   />
                 </label>
                 <button
                   type="button"
                   className="secondary"
-                  disabled={busy || !amount.trim()}
+                  disabled={busy || conflict || !amount.trim()}
                   onClick={save}
                 >
                   Enregistrer le plafond
                 </button>
                 {limit !== null && (
-                  <button
-                    type="button"
-                    className="danger-text"
-                    disabled={busy}
-                    onClick={() => void load(undefined, 0, null)}
+                  <RemovalButton
+                    title="Retirer le plafond mensuel ?"
+                    detail="Les appels OpenAI par clé API ne seront plus limités par le plafond de cet espace. Cette action concerne tout l’espace de travail."
+                    disabled={busy || conflict}
+                    onConfirm={() => void load(undefined, 0, null)}
                   >
                     Retirer le plafond
-                  </button>
+                  </RemovalButton>
                 )}
               </div>
+              {conflict && (
+                <div>
+                  <p
+                    role="alert"
+                    tabIndex={-1}
+                    ref={notice}
+                    className="account-error"
+                  >
+                    Le plafond a changé. Vérifiez le montant en vigueur avant de
+                    reprendre votre saisie.
+                  </p>
+                  <div className="ai-usage-toolbar">
+                    <button
+                      className="secondary"
+                      disabled={busy}
+                      onClick={() => {
+                        setEdit({ amount, revision: report.revision });
+                        requestAnimationFrame(() =>
+                          amountField.current?.focus(),
+                        );
+                      }}
+                    >
+                      Garder ma saisie
+                    </button>
+                    <button
+                      className="text-button"
+                      disabled={busy}
+                      onClick={() => {
+                        setEdit(undefined);
+                        requestAnimationFrame(() =>
+                          amountField.current?.focus(),
+                        );
+                      }}
+                    >
+                      Reprendre le montant en vigueur
+                    </button>
+                  </div>
+                </div>
+              )}
               <p>
                 Le contrôle est local à cet espace et se renouvelle le 1er du
                 mois à 0 h UTC. Avec un plafond, les modèles sans tarif connu
@@ -286,9 +371,9 @@ function UsageDetails({ workspaceId }: Props) {
             </section>
           )}
           {report.requests.length > 0 && <strong>Détail par demande</strong>}
-          {report.requests.map((r) => (
+          {report.requests.map((r, index) => (
             <details key={r.id} className="ai-usage-request">
-              <summary>
+              <summary ref={index === 0 ? firstRequest : undefined}>
                 {new Date(r.started).toLocaleString("fr-FR", {
                   timeZone: "UTC",
                 })}{" "}
@@ -320,7 +405,10 @@ function UsageDetails({ workspaceId }: Props) {
                 type="button"
                 className="secondary"
                 disabled={busy || !report.page}
-                onClick={() => void load(report.month, report.page - 1)}
+                onClick={() => {
+                  paging.current = true;
+                  void load(report.month, report.page - 1);
+                }}
               >
                 Plus récentes
               </button>
@@ -328,7 +416,10 @@ function UsageDetails({ workspaceId }: Props) {
                 type="button"
                 className="secondary"
                 disabled={busy || !report.more}
-                onClick={() => void load(report.month, report.page + 1)}
+                onClick={() => {
+                  paging.current = true;
+                  void load(report.month, report.page + 1);
+                }}
               >
                 Plus anciennes
               </button>

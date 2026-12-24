@@ -30,3 +30,8 @@
 .client-request-list small {
   display: block;
 }
+.modal > .client-letter {
+  padding: var(--modal-inset);
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}

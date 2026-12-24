@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { api } from "./api";
-import { Busy } from "./components";
+import { Busy, focusRow } from "./components";
 import {
   companyIdentification,
   type MatterCompany,
@@ -81,6 +81,7 @@ export default function CompanyUse({
                   value={company.id}
                   onChange={(e) => {
                     select(e.target.value);
+                    setError("");
                     setDone(false);
                   }}
                 >
@@ -105,6 +106,7 @@ export default function CompanyUse({
                     disabled={disabled || busy}
                     onChange={(e) => {
                       setTarget(e.target.value);
+                      setError("");
                       setDone(false);
                     }}
                   >
@@ -125,11 +127,20 @@ export default function CompanyUse({
               >
                 {fields ? "Ajouter au champ" : "Ajouter à la fin du document"}
               </button>
-              {done && <p role="status">Mention ajoutée.</p>}
+              {done && (
+                <p role="status" tabIndex={-1} ref={focusRow}>
+                  Mention ajoutée.
+                </p>
+              )}
             </>
           )}
           {error && (
-            <p className="workflow-error" role="alert">
+            <p
+              className="workflow-error"
+              role="alert"
+              tabIndex={-1}
+              ref={focusRow}
+            >
               {error}
             </p>
           )}

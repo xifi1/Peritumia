@@ -2,6 +2,11 @@ import { PublicError } from "./public-error";
 import { Router } from "express";
 import { z } from "zod";
 import { currentAccess } from "./access";
+import {
+  consumeInputDraft,
+  inputDraftRevision,
+  readInputDrafts,
+} from "./input-drafts";
 import { canReadDraftVersion, db, get } from "./store";
 import type { Draft, Piece } from "../src/types";
 import {
@@ -37,6 +42,9 @@ const text = z.string().trim().min(1).max(4000);
 const input = z.object({
   id: z.uuid(),
   expected: z.number().int().nonnegative(),
+  inputDraft: inputDraftRevision
+    .extend({ key: z.string().max(512) })
+    .optional(),
   content: z.discriminatedUnion("kind", [
     z.object({
       kind: z.literal("fact"),
@@ -109,7 +117,7 @@ export function matterNotes(id: string): MatterNote[] {
     .filter((note) => canReadNote(note.source));
 }
 export function saveMatterNote(matterId: string, body: unknown): MatterNote {
-  const { id, expected, content } = input.parse(body);
+  const { id, expected, content, inputDraft } = input.parse(body);
   const nested = db.isTransaction;
   if (!nested) db.exec("BEGIN IMMEDIATE");
   try {
@@ -123,10 +131,42 @@ export function saveMatterNote(matterId: string, body: unknown): MatterNote {
     const revision = Number(row?.revision ?? 0);
     if (row && !canReadNote(JSON.parse(String(row.content)).source))
       throw fail("Note introuvable.", 404);
-    if (
+    const unchanged =
       row?.content === encoded &&
-      (expected === revision || expected + 1 === revision)
-    ) {
+      (expected === revision || expected + 1 === revision);
+    if (inputDraft) {
+      // The form's initial passage can be removed or replaced while editing.
+      // Bind the key to the original note revision, not the final passage.
+      const { key, userId, workspaceId, revision: base } = inputDraft;
+      const prefix = [
+        "note",
+        content.kind,
+        expected ? id : "",
+        expected || "",
+        "",
+      ].join(":");
+      const origin = key.slice(prefix.length);
+      if (
+        !key.startsWith(prefix) ||
+        (origin &&
+          !z.uuid().safeParse(origin).success &&
+          !/^[a-f\d-]{36}:[1-9]\d*:\d+$/i.test(origin))
+      )
+        throw fail("Ce brouillon ne correspond pas à la note.", 409);
+      // After a lost response an exact retry can find the tombstone from
+      // the previous transaction. Never clear a newer draft on that retry.
+      const prior = unchanged
+        ? readInputDrafts({ key, userId, workspaceId, matterId })
+        : undefined;
+      if (
+        !prior ||
+        !("revision" in prior) ||
+        prior.revision !== base + 1 ||
+        prior.values !== null
+      )
+        consumeInputDraft(key, matterId, base, inputDraft);
+    }
+    if (unchanged) {
       if (!nested) db.exec("COMMIT");
       return { ...content, id, revision };
     }

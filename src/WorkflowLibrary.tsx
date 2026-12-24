@@ -10,8 +10,9 @@ import ContractAssemblyForm from "./ContractAssemblyForm";
 import {
   supportsAssembly,
   type ContractAssemblyRequest,
+  type PreparationRevision,
 } from "../shared/contract-assembly";
-import { useRef, useState, type FormEvent } from "react";
+import { useLayoutEffect, useRef, useState, type FormEvent } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -28,7 +29,8 @@ import {
   type PreparedWorkflow,
   type WorkflowTemplate,
 } from "../shared/workflows";
-import { Busy, Empty, Modal } from "./components";
+import { Busy, Empty, focusRow, Modal } from "./components";
+import { matterLabel, pieceOrigin, useContextChange } from "./ContextChange";
 import type { Matter, Piece } from "./types";
 
 type Props = {
@@ -39,9 +41,14 @@ type Props = {
   matters: Matter[];
   pieces: Piece[];
   defaultMatterId: string;
+  onMatterChoice: (id: string) => void;
+  storageLocation: string;
   disabled: boolean;
   onPrepare: (value: PreparedWorkflow) => void;
-  onOutline: (value: PreparedWorkflow) => Promise<void>;
+  onOutline: (
+    value: PreparedWorkflow,
+    inputDraft?: PreparationRevision,
+  ) => Promise<void>;
   onAssemble: (request: ContractAssemblyRequest) => Promise<void>;
   onImport: (
     file: File,
@@ -50,6 +57,7 @@ type Props = {
   ) => Promise<Piece>;
 };
 export default function WorkflowLibrary(props: Props) {
+  const contextChange = useContextChange();
   const [query, setQuery] = useState("");
   const searchInput = useRef<HTMLInputElement>(null);
   const [category, setCategory] = useState("Tous");
@@ -61,6 +69,26 @@ export default function WorkflowLibrary(props: Props) {
     revision: number;
   }>();
   const [resumeError, setResumeError] = useState("");
+  const creator = useRef<HTMLButtonElement>(null);
+  const management = useRef<HTMLButtonElement>(null);
+  const catalogList = useRef<HTMLDivElement>(null);
+  const returnTo = useRef<
+    { mode: "create" | "manage" } | { templateId: string } | null
+  >(null);
+  useLayoutEffect(() => {
+    const next = returnTo.current;
+    if (!next || selected || editing || props.disabled) return;
+    const target =
+      "mode" in next
+        ? (next.mode === "create" ? creator : management).current
+        : Array.from(
+            catalogList.current?.querySelectorAll<HTMLButtonElement>(
+              "[data-template]",
+            ) ?? [],
+          ).find((button) => button.dataset.template === next.templateId);
+    returnTo.current = null;
+    (target ?? searchInput.current)?.focus();
+  }, [selected, editing, props.custom, props.disabled]);
   const { request } = useDraftNavigation();
   useResumeInput(request?.matterId ?? props.defaultMatterId, (key) => {
     if (!request || props.disabled) return;
@@ -129,7 +157,11 @@ export default function WorkflowLibrary(props: Props) {
   );
   return (
     <div className="standard-content workflow-library">
-      {resumeError && <p role="alert">{resumeError}</p>}
+      {resumeError && (
+        <p role="alert" ref={focusRow} tabIndex={-1}>
+          {resumeError}
+        </p>
+      )}
       <div className="page-heading">
         <div>
           <h1>Modèles juridiques</h1>
@@ -140,11 +172,25 @@ export default function WorkflowLibrary(props: Props) {
         </div>
         {props.manageTemplates && (
           <div className="button-row">
-            <button className="primary" onClick={() => setEditing("create")}>
+            <button
+              ref={creator}
+              className="primary"
+              onClick={() => {
+                setResumeError("");
+                setEditing("create");
+              }}
+            >
               <Plus size={16} aria-hidden="true" />
               Créer un modèle
             </button>
-            <button className="secondary" onClick={() => setEditing("manage")}>
+            <button
+              ref={management}
+              className="secondary"
+              onClick={() => {
+                setResumeError("");
+                setEditing("manage");
+              }}
+            >
               {props.team
                 ? "Gérer les modèles du cabinet"
                 : "Gérer mes modèles"}
@@ -157,8 +203,12 @@ export default function WorkflowLibrary(props: Props) {
           initialMode={editing}
           team={props.team}
           latest={latest}
-          onClose={() => setEditing(null)}
+          onClose={() => {
+            returnTo.current = { mode: editing };
+            setEditing(null);
+          }}
           onPublished={(t) => {
+            returnTo.current = { templateId: t.id };
             props.onPublish(t);
             setQuery("");
             setCategory("Tous");
@@ -198,10 +248,11 @@ export default function WorkflowLibrary(props: Props) {
         {visible.length} modèle{visible.length > 1 ? "s" : ""}
         {visible.length !== catalog.length && ` sur ${catalog.length}`}
       </p>
-      <div className="workflow-list">
+      <div ref={catalogList} className="workflow-list">
         {visible.map((t) => (
           <button
             className="workflow-item"
+            data-template={t.id}
             key={t.id}
             disabled={props.disabled}
             onClick={() => {
@@ -249,14 +300,19 @@ export default function WorkflowLibrary(props: Props) {
           }
         />
       )}
+      {contextChange.dialog}
       {selected && (
         <Preparation
           key={JSON.stringify([selected.id, resume])}
           {...props}
+          ask={contextChange.ask}
           defaultMatterId={resume?.matterId ?? props.defaultMatterId}
           initialPanel={resume?.panel}
           template={selected}
-          onClose={() => setSelected(undefined)}
+          onClose={() => {
+            returnTo.current = { templateId: selected.id };
+            setSelected(undefined);
+          }}
         />
       )}
     </div>
@@ -266,10 +322,12 @@ function Preparation({
   template,
   onClose,
   initialPanel,
+  ask,
   ...props
 }: Props & {
   template: WorkflowTemplate;
   onClose: () => void;
+  ask: ReturnType<typeof useContextChange>["ask"];
   initialPanel?: "workflow" | "assembly" | "clause-guide";
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -288,6 +346,63 @@ function Preparation({
     (p) => !matterId || p.matterId === matterId,
   );
   const comparison = template.id === "comparaison-contrats";
+  const hasInput =
+    Object.values(answers).some(Boolean) ||
+    documentIds.some(Boolean) ||
+    temporaryPieces.length > 0;
+  function resetFields() {
+    setAnswers({});
+    setDocumentIds([]);
+    setTemporaryPieces([]);
+    setGuided(true);
+    setError("");
+  }
+  function chooseMatter(next: string, hasClauses: boolean) {
+    if (next === matterId) return;
+    const apply = () => {
+      resetFields();
+      setMatterId(next);
+      props.onMatterChoice(next);
+      setCollectedFor("");
+    };
+    if (!hasInput && !hasClauses) return apply();
+    const destination = matterLabel(props.matters.find((m) => m.id === next));
+    ask({
+      title: "Changer de dossier ?",
+      detail: `Vous allez ouvrir « ${destination} ». La saisie et la sélection actuelles seront retirées de cette fiche. ${temporary ? "Les réponses et imports temporaires seront perdus." : "Les brouillons déjà enregistrés restent dans leur dossier."}`,
+      action: "Changer de dossier",
+      apply,
+    });
+  }
+  function changeStorage() {
+    if (!temporary) {
+      setTemporary(true);
+      return;
+    }
+    const apply = () => {
+      resetFields();
+      setTemporary(false);
+    };
+    if (!hasInput) return apply();
+    ask({
+      title: "Quitter la session temporaire ?",
+      detail:
+        "Les réponses, les imports temporaires et la sélection de pièces seront effacés sans être enregistrés. Un brouillon antérieur pourra réapparaître.",
+      action: "Effacer et changer",
+      apply,
+    });
+  }
+  function closePreparation() {
+    if (working) return;
+    if (!temporary || !hasInput) return onClose();
+    ask({
+      title: "Fermer la fiche temporaire ?",
+      detail:
+        "Les réponses et imports temporaires de cette fiche seront perdus.",
+      action: "Effacer et fermer",
+      apply: onClose,
+    });
+  }
   const preparation = useInputDraft(
     temporary ? null : "workflow:" + template.id,
     matterId,
@@ -300,15 +415,47 @@ function Preparation({
       );
       setDocumentIds(comparison ? available : available.filter(Boolean));
     },
+    { requireLoaded: true },
   );
+  const locked = !!working || !preparation.ready;
+  const entry = useRef<HTMLButtonElement>(null);
+  const scope = useRef<HTMLFormElement>(null);
+  const destination = useRef<"open" | "back" | null>("open");
+  useLayoutEffect(() => {
+    if (assembly || locked || !destination.current) return;
+    const target =
+      destination.current === "back"
+        ? entry.current
+        : scope.current?.querySelector<HTMLSelectElement>(
+            ".workflow-form-main > label > select",
+          );
+    if (target) {
+      destination.current = null;
+      target.focus();
+    }
+  }, [assembly, locked]);
+  async function savePreparation() {
+    if (!(await preparation.flush()))
+      throw new Error(
+        "Vérifiez l’enregistrement de la fiche avant de créer le document.",
+      );
+    const revision = preparation.revision();
+    return preparation.identity && revision !== undefined
+      ? { ...preparation.identity, revision }
+      : undefined;
+  }
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (locked || props.disabled) return;
     setError("");
     const action = (
       (event.nativeEvent as SubmitEvent).submitter as HTMLButtonElement
     )?.value;
     const missing = missingFields(template, answers);
-    if (missing.length) return setError(`Complétez : ${missing.join(", ")}.`);
+    if (missing.length)
+      return setError(
+        `Complétez les champs suivants pour continuer. ${missing.join(", ")}.`,
+      );
     const ids = documentIds.filter(Boolean);
     if (
       new Set(ids).size !== ids.length ||
@@ -317,7 +464,7 @@ function Preparation({
     )
       return setError(
         comparison
-          ? "Choisissez deux documents distincts : une version de référence et une version à comparer."
+          ? "Choisissez deux documents distincts, une version de référence et une version à comparer."
           : `Sélectionnez au moins ${template.minDocuments} pièce(s) pour ce travail.`,
       );
     const value: PreparedWorkflow = {
@@ -335,8 +482,9 @@ function Preparation({
     if (action === "outline") {
       setWorking("Création de la trame…");
       try {
-        await props.onOutline(value);
-        void preparation.clear();
+        const inputDraft = await savePreparation();
+        await props.onOutline(value, inputDraft);
+        preparation.consumed(inputDraft?.revision);
         onClose();
       } catch (e) {
         setError((e as Error).message);
@@ -370,37 +518,35 @@ function Preparation({
       setWorking("");
     }
   }
-  function renderFields(clauseFieldNames = new Set<string>()) {
+  function renderFields(
+    clauseFieldNames = new Set<string>(),
+    hasClauses = false,
+  ) {
     return (
       <>
         <label>
           Dossier de travail
           <select
             value={matterId}
-            onChange={(e) => {
-              setMatterId(e.target.value);
-              setAnswers({});
-              setDocumentIds([]);
-              setGuided(true);
-              setCollectedFor("");
-            }}
-            disabled={!!working}
+            onChange={(e) => chooseMatter(e.target.value, hasClauses)}
+            disabled={locked}
           >
             <option value="">Travail sans dossier</option>
             {props.matters.map((m) => (
               <option value={m.id} key={m.id}>
-                {m.title}
+                {matterLabel(m)}
               </option>
             ))}
           </select>
         </label>
-        {preparation.status}
+        {preparation.status ??
+          (!preparation.ready && <Busy text="Chargement du brouillon…" />)}
         {matterId && template.fields.length > 0 && (
           <CompanyUse
             key={matterId}
             matterId={matterId}
             fields={template.fields}
-            disabled={!!working}
+            disabled={locked}
             onUse={(text, id) => {
               const field = template.fields.find((f) => f.id === id);
               if (!field) throw new Error("Choisissez un champ de ce modèle.");
@@ -434,7 +580,7 @@ function Preparation({
                     onChange={(e) =>
                       setAnswers((old) => ({ ...old, [f.id]: e.target.value }))
                     }
-                    disabled={!!working}
+                    disabled={locked}
                     rows={3}
                   />
                 ) : (
@@ -446,7 +592,7 @@ function Preparation({
                     onChange={(e) =>
                       setAnswers((old) => ({ ...old, [f.id]: e.target.value }))
                     }
-                    disabled={!!working}
+                    disabled={locked}
                   />
                 )}
               </label>
@@ -466,14 +612,18 @@ function Preparation({
         matterId={matterId}
         renderFields={renderFields}
         working={working}
-        disabled={props.disabled}
-        onBack={() => setAssembly(false)}
+        disabled={props.disabled || !preparation.ready}
+        onBack={() => {
+          destination.current = "back";
+          setAssembly(false);
+        }}
         onClose={onClose}
         onSubmit={async (request) => {
           setWorking("Création du contrat Word…");
           try {
-            await props.onAssemble(request);
-            void preparation.clear();
+            const workflowDraft = await savePreparation();
+            await props.onAssemble({ ...request, workflowDraft });
+            preparation.consumed(workflowDraft?.revision);
             onClose();
           } finally {
             setWorking("");
@@ -484,12 +634,17 @@ function Preparation({
   return (
     <Modal
       title={template.title}
-      onClose={() => {
-        if (!working) onClose();
-      }}
+      onClose={closePreparation}
+      closeDisabled={!!working}
       wide
     >
-      <form className="workflow-preparation workflow-sheet" onSubmit={submit}>
+      <form
+        ref={scope}
+        className="workflow-preparation workflow-sheet"
+        onSubmit={submit}
+        inert={!!working}
+        aria-busy={!!working}
+      >
         <div className="workflow-form-main">
           {!!template.expectedPieces?.length && (
             <details>
@@ -505,7 +660,7 @@ function Preparation({
                 <button
                   type="button"
                   className="secondary"
-                  disabled={!!working || collectedFor === matterId}
+                  disabled={locked || collectedFor === matterId}
                   onClick={async () => {
                     setWorking("Ajout des justificatifs…");
                     setError("");
@@ -545,9 +700,10 @@ function Preparation({
           {supportsAssembly(template) && (
             <div className="workflow-assembly-entry">
               <button
+                ref={entry}
                 type="button"
                 className="text-button"
-                disabled={!!working || temporary}
+                disabled={locked || temporary}
                 onClick={() => {
                   setError("");
                   setAssembly(true);
@@ -570,28 +726,15 @@ function Preparation({
                 type="checkbox"
                 checked={temporary}
                 aria-describedby="workflow-storage-help"
-                onChange={(e) => {
-                  setTemporary(e.target.checked);
-                  if (temporary) setAnswers({});
-                  setDocumentIds((old) =>
-                    comparison
-                      ? old.map((id) =>
-                          temporaryPieces.some((p) => p.id === id) ? "" : id,
-                        )
-                      : old.filter(
-                          (id) => !temporaryPieces.some((p) => p.id === id),
-                        ),
-                  );
-                  setTemporaryPieces([]);
-                }}
-                disabled={!!working}
+                onChange={changeStorage}
+                disabled={locked}
               />
               <span>Session temporaire</span>
             </label>
             <p className="field-help" id="workflow-storage-help">
               {temporary
-                ? "Nouveaux imports et échanges non enregistrés. Une trame Word reste temporaire jusqu’à son enregistrement explicite."
-                : "Les imports et les réponses seront conservés localement."}
+                ? "Nouveaux imports et échanges non enregistrés. Les brouillons antérieurs restent conservés. Une trame Word reste temporaire jusqu’à son enregistrement explicite."
+                : `Les imports et les réponses seront conservés ${props.storageLocation}.`}
             </p>
           </div>
           <fieldset className="workflow-attachments">
@@ -610,7 +753,7 @@ function Preparation({
                       <select
                         required
                         value={documentIds[index] || ""}
-                        disabled={!!working}
+                        disabled={locked}
                         onChange={(e) =>
                           setDocumentIds((old) => {
                             const next = [...old];
@@ -623,6 +766,8 @@ function Preparation({
                         {candidates.map((p) => (
                           <option value={p.id} key={p.id}>
                             {p.name}
+                            {!matterId &&
+                              ` · ${pieceOrigin(props.matters, p.matterId)}`}
                           </option>
                         ))}
                       </select>
@@ -636,7 +781,7 @@ function Preparation({
                   <label key={p.id}>
                     <input
                       type="checkbox"
-                      disabled={!!working}
+                      disabled={locked}
                       checked={documentIds.includes(p.id)}
                       onChange={(e) =>
                         setDocumentIds((old) =>
@@ -650,6 +795,8 @@ function Preparation({
                       {p.name}
                       <small>
                         {p.pages.length} page(s) extraite(s)
+                        {!matterId &&
+                          ` · ${pieceOrigin(props.matters, p.matterId)}`}
                         {temporaryPieces.some((t) => t.id === p.id)
                           ? " · temporaire"
                           : ""}
@@ -672,7 +819,7 @@ function Preparation({
                 type="file"
                 aria-label="Importer une pièce pour le modèle"
                 accept=".pdf,.docx,.txt,.md"
-                disabled={!!working}
+                disabled={locked}
                 onChange={(e) => {
                   void upload(e.target.files?.[0]);
                   e.target.value = "";
@@ -708,7 +855,7 @@ function Preparation({
                 name="workflow-mode"
                 checked={guided}
                 onChange={() => setGuided(true)}
-                disabled={!!working}
+                disabled={locked}
               />
               <span>
                 Valider le plan d’abord
@@ -721,7 +868,7 @@ function Preparation({
                 name="workflow-mode"
                 checked={!guided}
                 onChange={() => setGuided(false)}
-                disabled={!!working}
+                disabled={locked}
               />
               <span>
                 {template.kind === "draft"
@@ -734,7 +881,12 @@ function Preparation({
         </aside>
         <div className="workflow-form-footer">
           {error && (
-            <p role="alert" className="workflow-error">
+            <p
+              role="alert"
+              className="workflow-error"
+              tabIndex={-1}
+              ref={focusRow}
+            >
               {error}
             </p>
           )}
@@ -752,7 +904,7 @@ function Preparation({
                 className="primary"
                 type="submit"
                 value="outline"
-                disabled={!!working || props.disabled}
+                disabled={locked || props.disabled}
               >
                 <FileText size={16} />
                 Créer une trame Word
@@ -762,7 +914,7 @@ function Preparation({
               className={template.kind === "draft" ? "secondary" : "primary"}
               type="submit"
               value="ai"
-              disabled={!!working || props.disabled}
+              disabled={locked || props.disabled}
             >
               <Sparkle size={16} />
               Préparer avec l’IA
@@ -771,7 +923,7 @@ function Preparation({
               type="button"
               className="text-button"
               disabled={!!working}
-              onClick={onClose}
+              onClick={closePreparation}
             >
               Annuler
             </button>

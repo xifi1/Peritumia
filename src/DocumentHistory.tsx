@@ -14,7 +14,7 @@ import type { VersionPreview } from "../shared/source-reviews";
 import { useEffect, useState } from "react";
 import { ArrowCounterClockwise, DownloadSimple } from "@phosphor-icons/react";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, Modal, useFocusReturn } from "./components";
 import type { Draft, DraftVersion } from "./types";
 const date = (value: string) =>
   new Intl.DateTimeFormat("fr-FR", {
@@ -48,6 +48,7 @@ export default function DocumentHistory({
   const [preview, setPreview] = useState<VersionPreview>();
   const [loading, setLoading] = useState(true);
   const [working, setWorking] = useState("");
+  const actOpener = useFocusReturn(!!working || actText !== undefined);
   const [error, setError] = useState("");
   const [confirm, setConfirm] = useState(false);
   const base = `/office/drafts/${draft.id}/versions`;
@@ -168,7 +169,8 @@ export default function DocumentHistory({
       setWorking("");
     }
   }
-  async function checkAct() {
+  async function checkAct(opener: HTMLButtonElement) {
+    actOpener.current = opener;
     setWorking("Lecture du document Word…");
     setError("");
     try {
@@ -275,12 +277,18 @@ export default function DocumentHistory({
                       ? "Note interne au cabinet. Préparez une copie relue pour le destinataire."
                       : "Aperçu du texte. Téléchargez le fichier Word pour consulter sa mise en page."}
                   </p>
-                  <pre>{preview.text || "Document vide."}</pre>
+                  <pre
+                    role="region"
+                    aria-label={`Aperçu de la version · ${preview.title}`}
+                    tabIndex={0}
+                  >
+                    {preview.text || "Document vide."}
+                  </pre>
                   {!draft.internalOnly && (
                     <button
                       className="secondary"
                       disabled={!!working}
-                      onClick={() => void checkAct()}
+                      onClick={(event) => void checkAct(event.currentTarget)}
                     >
                       Contrôler la cohérence de l’acte
                     </button>

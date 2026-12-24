@@ -34,6 +34,11 @@
 .hub-actions {
   margin-top: 12px;
 }
+.hub-actions > .secondary {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 .hub-head {
   justify-content: space-between;
   margin-bottom: 12px;
@@ -213,8 +218,6 @@ button.hub-row:hover {
 }
 .hub-form .hub-check input {
   flex: none;
-  width: 17px;
-  height: 17px;
   accent-color: var(--ink);
 }
 .hub-form label.hub-row {
@@ -233,6 +236,10 @@ button.hub-row:hover {
   }
 }
 @container directory (max-width: 600px) {
+  .cabinet-hub .hub-back,
+  .cabinet-hub .hub-actions > .secondary {
+    min-height: 44px;
+  }
   .cabinet-hub .practice-nav {
     grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     gap: 0;

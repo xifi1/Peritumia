@@ -100,6 +100,10 @@ export function DraftPreview({
         v === null ||
         v === "" ||
         v === undefined ||
+        (k === "selection" &&
+          Array.isArray(v) &&
+          (draft.key.startsWith("assistant:") ||
+            draft.key === "matter-request")) ||
         /(^id$|Ids?$|token|password|secret|base64|digest|apiKey|[Rr]evision|^offset$|^hash$|^[0-9a-f]{8}-[0-9a-f]{4}-)/.test(
           k,
         )
@@ -373,16 +377,11 @@ export default function ResumeWork({
             className="resume-open"
             disabled={busy}
             onClick={() => void open(row, true)}
-            aria-label={
-              "Reprendre · " +
-              label +
-              " · " +
-              title +
-              (status(row) ? " · " + status(row) : "")
-            }
           >
             <NotePencil size={18} aria-hidden />
+            <span className="workspace-sr">Reprendre · </span>
             <strong>{label}</strong>
+            <span className="workspace-sr"> · </span>
             <span>{title}</span>
             <span className="resume-date">
               {status(row) && (

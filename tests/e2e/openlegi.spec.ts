@@ -2,6 +2,120 @@ import { test, expect, register } from "./fixtures";
 import { mockOpenlegi } from "../helpers/mock-openlegi";
 const headers = { "x-peritumia-client": "local" };
 
+test("Openlegi · une réponse correspond toujours aux critères affichés", async ({
+  page,
+}) => {
+  await page.route("**/api/legi/status", (route) =>
+    route.fulfill({ json: { ready: false } }),
+  );
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    const status = await response.json();
+    await route.fulfill({
+      response,
+      json: {
+        ...status,
+        openlegi: { configured: true, connected: true, tools: 1 },
+      },
+    });
+  });
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  let releaseCancelled!: () => void;
+  const cancelled = new Promise<void>((resolve) => {
+    releaseCancelled = resolve;
+  });
+  const queries: string[] = [];
+  const bodies: Record<string, unknown>[] = [];
+  await page.route("**/api/openlegi/search", async (route) => {
+    const { query } = route.request().postDataJSON();
+    bodies.push(route.request().postDataJSON());
+    queries.push(query);
+    if (query === "1217") await delayed;
+    if (query === "annuler") await cancelled;
+    if (query === "indisponible") {
+      await route.fulfill({
+        status: 503,
+        json: { error: "Recherche temporairement indisponible." },
+      });
+      return;
+    }
+    await route.fulfill({
+      json: { text: "Réponse fictive " + query, sources: [] },
+    });
+  });
+  await page.goto("/app");
+  await page
+    .getByRole("button", { name: "Sources juridiques", exact: true })
+    .click();
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page
+    .getByRole("button", { name: "Ouvrir la recherche Openlegi" })
+    .press("Enter");
+  const query = page.getByLabel("Recherche Openlegi");
+  const submit = page.getByRole("button", { name: "Rechercher", exact: true });
+  const result = page.getByRole("heading", { name: "Résultats Openlegi" });
+  await expect(query).toBeFocused();
+  await query.fill("1240");
+  await submit.press("Enter");
+  await expect(result).toBeFocused();
+  await expect(result).toBeInViewport();
+  await query.fill("1217");
+  await expect(result).toHaveCount(0);
+  try {
+    await submit.press("Enter");
+    await expect.poll(() => queries.length).toBe(2);
+    await query.fill("1103");
+    await expect(submit).toBeEnabled();
+    await submit.press("Enter");
+    await expect(page.locator(".source-results")).toContainText(
+      "Réponse fictive 1103",
+    );
+  } finally {
+    release();
+  }
+  await page.getByLabel("Nom du code").fill("Code de commerce");
+  await expect(result).toHaveCount(0);
+  await query.fill("indisponible");
+  await submit.press("Enter");
+  const alert = page
+    .getByRole("alert")
+    .filter({ hasText: "Recherche temporairement indisponible." });
+  await expect(alert).toBeFocused();
+  await page.getByLabel("Fonds documentaire").selectOption("jorf");
+  await expect(alert).toHaveCount(0);
+  await expect(result).toHaveCount(0);
+  await query.fill("publication");
+  await submit.press("Enter");
+  await expect(result).toBeFocused();
+  expect(bodies.at(-1)).toEqual({ query: "publication", kind: "jorf" });
+  try {
+    await query.fill("annuler");
+    await query.press("Enter");
+    await expect.poll(() => queries.at(-1)).toBe("annuler");
+    await page
+      .locator(".source-search")
+      .getByRole("button", { name: "Annuler" })
+      .press("Enter");
+    await expect(query).toBeFocused();
+    await expect(submit).toBeEnabled();
+  } finally {
+    releaseCancelled();
+  }
+  await expect(query).toHaveValue("annuler");
+  await expect(result).toHaveCount(0);
+  expect(queries).toEqual([
+    "1240",
+    "1217",
+    "1103",
+    "indisponible",
+    "publication",
+    "annuler",
+  ]);
+});
+
 test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et suppression", async ({
   page,
   browser,
@@ -20,12 +134,21 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
   page.on("pageerror", (error) => errors.push(error.message));
   other.on("pageerror", (error) => errors.push(error.message));
   try {
+    await page.route("**/api/legi/status", (route) =>
+      route.fulfill({ json: { ready: false } }),
+    );
     await page.goto("/app");
     await page
       .getByRole("button", { name: "Sources juridiques", exact: true })
       .click();
-    await page
-      .getByRole("button", { name: "Openlegi en ligne", exact: true })
+    const help = page.locator(".legi-import-help");
+    await expect(help).toContainText("n’ont pas encore été indexés");
+    await expect(help.getByText("npm run legi:import")).toBeHidden();
+    await help.getByText("Administration de la bibliothèque LEGI").click();
+    await expect(help.getByText("npm run legi:import")).toBeVisible();
+    await expect(help.getByText("LEGI_INDEX_PATH")).toBeVisible();
+    await help
+      .getByRole("button", { name: "Ouvrir la recherche Openlegi" })
       .click();
     await expect(
       page.getByRole("heading", { name: "Connectez votre compte Openlegi" }),
@@ -139,7 +262,25 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
     await expect(
       other.getByText("Connexion établie", { exact: true }),
     ).toBeVisible();
-    await other.getByRole("button", { name: "Supprimer ma connexion" }).click();
+    const disconnect = other.getByRole("button", {
+      name: "Supprimer ma connexion",
+    });
+    await disconnect.press("Enter");
+    const confirm = other.getByRole("dialog", {
+      name: "Supprimer la connexion Openlegi ?",
+    });
+    await expect(
+      confirm.getByRole("button", { name: "Annuler" }),
+    ).toBeFocused();
+    await other.keyboard.press("Escape");
+    await expect(disconnect).toBeFocused();
+    await expect(
+      other.getByText("Connexion établie", { exact: true }),
+    ).toBeVisible();
+    await disconnect.press("Enter");
+    await confirm
+      .getByRole("button", { name: "Confirmer la suppression" })
+      .press("Enter");
     await expect(
       other.getByText("Aucune connexion configurée", { exact: true }),
     ).toBeVisible();

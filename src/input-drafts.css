@@ -1,15 +1,40 @@
 .input-draft {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 4px 12px;
+  gap: 0 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
   font-size: 13px;
   line-height: 1.45;
   color: var(--muted);
   grid-column: 1 / -1;
 }
+.input-draft[role="alert"] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 8px;
+  color: #80390e;
+  background: #fff3e1;
+  padding: 8px 12px;
+  border-left: 3px solid #a34a15;
+  border-radius: var(--radius);
+}
+.input-draft[role="alert"] .text-button {
+  grid-column: 2;
+  justify-self: start;
+  color: inherit;
+}
 .input-draft .text-button {
   font-size: inherit;
+  text-align: left;
+  white-space: normal;
+  max-width: 100%;
   padding: 0;
-  min-height: 0;
+  min-height: 36px;
+}
+@media (max-width: 700px), (pointer: coarse) {
+  .input-draft .text-button {
+    min-height: 44px;
+  }
 }

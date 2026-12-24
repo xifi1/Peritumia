@@ -25,9 +25,11 @@ docs/docker-hub.md
 docs/installation.md
 docs/rc1.md
 docs/rc2.md
+docs/rc3.md
 docs/recette-prompt-cabinet.md
 docs/recette-rc1.md
 docs/recette-rc2.md
+docs/recette-rc3.md
 docs/serveur-cabinet.md
 index.html
 package-lock.json
@@ -343,6 +345,7 @@ src/ClientPortalPage.tsx
 src/CompanySearch.tsx
 src/CompanyUse.tsx
 src/Connections.tsx
+src/ContextChange.tsx
 src/ContractAnalysis.tsx
 src/ContractAssemblyForm.tsx
 src/ContractObligations.tsx
@@ -415,6 +418,7 @@ src/PublicQuestionnaire.tsx
 src/Questionnaires.tsx
 src/ReceiptFields.tsx
 src/RedactPdf.tsx
+src/RemovalButton.tsx
 src/ResearchInbox.tsx
 src/ResolutionSheet.tsx
 src/ResumeWork.tsx
@@ -443,6 +447,7 @@ src/analytics-consent.css
 src/api.ts
 src/assets/chatgpt-logo-white.svg
 src/assistant-checks.css
+src/barreau-messages.css
 src/base.css
 src/beta4.css
 src/bodacc.css
@@ -456,6 +461,7 @@ src/client-portal.css
 src/company-search.css
 src/components.tsx
 src/connections.css
+src/context-change.css
 src/contract-obligations.css
 src/contract-review.css
 src/deadlines.css
@@ -512,15 +518,18 @@ src/matterRequest.ts
 src/normalizeSearch.ts
 src/onboarding.css
 src/pending-actions.css
+src/pieceSize.ts
 src/portalMessageDraft.ts
 src/practice-dashboard.css
 src/prebilling.css
+src/questionnaires.css
 src/redact-pdf.css
 src/research.css
 src/resume-work.css
 src/security-center.css
 src/security-settings.css
 src/styles.css
+src/team-template-editor.css
 src/transmission-review.css
 src/trial-workspace.css
 src/types.ts

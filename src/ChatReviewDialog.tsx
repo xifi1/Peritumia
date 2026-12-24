@@ -203,9 +203,9 @@ export default function ChatReviewDialog({
     setError("");
   }
   return (
-    <Modal title="Relire avant l’envoi à l’IA" wide onClose={onClose}>
-      {draft.status}
+    <Modal title="Relire avant l’envoi à l’IA" wide workspace onClose={onClose}>
       <div className="chat-review">
+        {draft.status}
         <p>
           Destinataire <strong>{destination}</strong>. Vérifiez la demande et
           les extraits retenus pour cet envoi.
@@ -279,8 +279,10 @@ export default function ChatReviewDialog({
                   checked={accepted === key}
                   onChange={(e) => setAccepted(e.target.checked ? key : "")}
                 />
-                Je confirme que les coordonnées restantes peuvent être
-                transmises à ce destinataire.
+                <span>
+                  Je confirme que les coordonnées restantes peuvent être
+                  transmises à ce destinataire.
+                </span>
               </label>
             )}
             {warning && <p role="status">{warning}</p>}
@@ -477,16 +479,18 @@ export default function ChatReviewDialog({
                 checked={research}
                 onChange={(e) => setResearch(e.target.checked)}
               />
-              Autoriser les recherches juridiques complémentaires. Le modèle
-              pourra formuler des requêtes et recevoir leurs résultats après ce
-              premier envoi.
-              {preview.researchOrigin && (
-                <>
-                  {" "}
-                  Le serveur Openlegi recevra ces requêtes à l’origine{" "}
-                  <strong>{preview.researchOrigin}</strong>.
-                </>
-              )}
+              <span>
+                Autoriser les recherches juridiques complémentaires. Le modèle
+                pourra formuler des requêtes et recevoir leurs résultats après
+                ce premier envoi.
+                {preview.researchOrigin && (
+                  <>
+                    {" "}
+                    Le serveur Openlegi recevra ces requêtes à l’origine{" "}
+                    <strong>{preview.researchOrigin}</strong>.
+                  </>
+                )}
+              </span>
             </label>
           ))}
         <details>

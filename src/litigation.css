@@ -130,17 +130,46 @@
 .case-pdf + .case-pdf {
   border-top: 1px solid var(--line);
 }
-.case-stamp .case-pdf label:first-child {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
+.case-stamp {
+  padding: var(--modal-inset);
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
 }
-.case-stamp .case-pdf input[type="checkbox"] {
-  width: auto;
+.case-stamp fieldset {
+  margin: 0;
+  background: var(--paper);
+}
+.case-stamp fieldset.litigation-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+}
+.case-stamp .litigation-controls label,
+.case-stamp .case-pdf {
+  grid-template-columns: minmax(0, 1fr);
+}
+.case-stamp .case-pdf label:first-child {
+  color: var(--ink);
 }
 .case-stamp img {
   width: 100%;
+  height: auto;
   border: 1px solid var(--line);
+}
+.case-stamp .modal-footer {
+  flex-wrap: wrap;
+  margin-top: 0;
+  padding-top: 16px;
+}
+.case-stamp button {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+}
+@media (max-width: 600px) {
+  .case-stamp .modal-footer button {
+    width: 100%;
+    min-height: 44px;
+  }
 }
 .case-audit > *,
 .case-proposal > *,

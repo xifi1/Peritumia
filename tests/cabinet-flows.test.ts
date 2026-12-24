@@ -23,6 +23,8 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
   const { db, list, put } = await import("../server/store");
   const portal = await import("../server/client-portal");
   const q = await import("../server/questionnaires");
+  const { readInputDrafts, saveInputDraft } =
+    await import("../server/input-drafts");
   const { createMatter } = await import("../server/opening");
   const {
     newContact,
@@ -85,7 +87,7 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
     extra: "Non précisé",
   };
   const submitted = { kind: "submit", expected: 0, answers, confirmed: true };
-  const publish = { template, days: 2, confirmed: true };
+  const publish = { template, days: 2, confirmed: true, expected: 1 };
   await t.test(
     "Préouverture, confidentialité du brouillon, conditions, relecture et reprise à l’ouverture",
     () => {
@@ -101,7 +103,39 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
           note: "Noms examinés",
         }),
       );
-      const a = as(() => q.publishContact(file.id, publish));
+      const owner = { userId: user, workspaceId: ws };
+      const draft = {
+        ...owner,
+        key: "intake-questionnaire:" + file.id + ":publish",
+        matterId: "",
+      };
+      const values = { template, days: "2" };
+      as(() => saveInputDraft({ ...draft, revision: 0, values }));
+      assert.throws(
+        () =>
+          as(() =>
+            q.publishContact(file.id, {
+              ...publish,
+              inputDraft: { ...owner, revision: 0 },
+            }),
+          ),
+        { status: 409 },
+      );
+      assert.deepEqual(
+        as(() => readInputDrafts(draft)),
+        { revision: 1, values },
+      );
+      assert.equal(as(() => q.contactRecords(file.id)).length, 0);
+      const a = as(() =>
+        q.publishContact(file.id, {
+          ...publish,
+          inputDraft: { ...owner, revision: 1 },
+        }),
+      );
+      assert.deepEqual(
+        as(() => readInputDrafts(draft)),
+        { revision: 2, values: null },
+      );
       const token = a.token + a.code;
       assert.throws(() => portal.publicPortal(a.token), { status: 404 });
       const p = portal.publicPortal(token);
@@ -179,7 +213,37 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
           ),
         { status: 409 },
       );
-      as(() => q.reviewQuestionnaire(scope, a.id, review));
+      const selection = {
+        ...draft,
+        key: "intake-questionnaire:" + file.id + ":" + a.id,
+      };
+      as(() =>
+        saveInputDraft({ ...selection, revision: 0, values: review.values }),
+      );
+      assert.throws(
+        () =>
+          as(() =>
+            q.reviewQuestionnaire(scope, a.id, {
+              ...review,
+              inputDraft: { ...owner, revision: 0 },
+            }),
+          ),
+        { status: 409 },
+      );
+      assert.deepEqual(
+        as(() => readInputDrafts(selection)),
+        { revision: 1, values: review.values },
+      );
+      as(() =>
+        q.reviewQuestionnaire(scope, a.id, {
+          ...review,
+          inputDraft: { ...owner, revision: 1 },
+        }),
+      );
+      assert.deepEqual(
+        as(() => readInputDrafts(selection)),
+        { revision: 2, values: null },
+      );
       assert.equal(as(() => list("drafts")).length, 0);
       const intake = {
         parties,
@@ -507,6 +571,10 @@ test("Questionnaires et préfacturation du cabinet", async (t) => {
       assert.throws(() => portal.publicPortal(token), { status: 404 });
       assert.throws(check, { status: 409 });
       clear(changed.revision);
+      assert.throws(() => as(() => q.publishContact(file.id, publish)), {
+        status: 409,
+        message: /parties ont changé/,
+      });
       const stale = as(() => q.contactRecords(file.id))[0];
       assert.equal(stale.outdated, true);
       assert.equal(stale.openingCheck, undefined);

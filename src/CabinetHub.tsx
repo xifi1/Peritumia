@@ -1,5 +1,11 @@
 import { Balances } from "./CabinetBalances";
-import { useState, useEffect, type ReactNode } from "react";
+import {
+  useState,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  type ReactNode,
+} from "react";
 import {
   ArrowClockwise,
   ArrowLeft,
@@ -18,7 +24,7 @@ import { eventLabels } from "../shared/client-portal";
 import { feeDate, formatFee } from "../shared/matter-fees";
 import type { MatterSection } from "./MatterWorkspace";
 import { api } from "./api";
-import { Modal } from "./components";
+import { focusRow, Modal } from "./components";
 import { DeskSearch, normalizeSearch } from "./DeskSearch";
 import CabinetBilling from "./CabinetBilling";
 import CabinetAbsences from "./CabinetAbsences";
@@ -199,6 +205,9 @@ function Clients({
 }) {
   const [query, search] = useState("");
   const [id, select] = useState("");
+  const [returnTo, setReturnTo] = useState("");
+  const searchField = useRef<HTMLInputElement>(null);
+  const previousRow = useRef<HTMLButtonElement>(null);
   const groups = new Map<string, CabinetMatter[]>();
   for (const m of matters) {
     const key = m.clientId ?? m.id;
@@ -208,31 +217,49 @@ function Clients({
   }
   const terms = normalizeSearch(query).split(" ");
   const results = [...groups.values()]
-    .filter((items) => {
-      const index = normalizeSearch(
-        items
-          .map((m) => [m.client, m.title, m.reference, m.contacts].join(" "))
-          .join(" "),
+    .flatMap((items) => {
+      const index = items.map((m) =>
+        normalizeSearch([m.client, m.title, m.reference, m.contacts].join(" ")),
       );
-      return terms.every((t) => index.includes(t));
+      const matches = (text: string) => terms.every((t) => text.includes(t));
+      if (!matches(index.join(" "))) return [];
+      // The row only previews two matters. Show the matching one first,
+      // and use it as the source for any identity check.
+      const match = index.findIndex(matches);
+      return match > 0
+        ? [[items[match], ...items.filter((_, i) => i !== match)]]
+        : [items];
     })
     .sort(([a], [b]) => a.client.localeCompare(b.client, "fr"));
   const selected = matters.find((m) => m.id === id);
+  useLayoutEffect(() => {
+    if (selected) return;
+    if (id) {
+      select("");
+      searchField.current?.focus();
+    } else if (returnTo) {
+      (previousRow.current ?? searchField.current)?.focus();
+      setReturnTo("");
+    }
+  }, [selected, id, returnTo]);
   if (selected)
     return (
       <>
-        <button className="text-button hub-back" onClick={() => select("")}>
-          <ArrowLeft size={16} />
+        <button
+          ref={focusRow}
+          className="text-button hub-back"
+          onClick={() => {
+            setReturnTo(id);
+            select("");
+          }}
+        >
+          <ArrowLeft size={16} aria-hidden />
           Toutes les fiches
         </button>
         <h2>{selected.client || selected.title}</h2>
         {admin && selected.client && (
           <IdentityControls
-            key={
-              JSON.stringify(
-                matters.map((m) => [m.id, m.clientId, m.client, m.contacts]),
-              ) + id
-            }
+            key={id}
             matters={matters}
             source={selected}
             refresh={refresh}
@@ -284,6 +311,7 @@ function Clients({
     <>
       <div className="directory-tools practice-tools">
         <DeskSearch
+          inputRef={searchField}
           value={query}
           onChange={search}
           label="Rechercher un client, un contact ou un dossier"
@@ -316,6 +344,11 @@ function Clients({
                 <tr className="directory-row" key={first.id}>
                   <td>
                     <button
+                      ref={
+                        returnTo && group.some((m) => m.id === returnTo)
+                          ? previousRow
+                          : undefined
+                      }
                       className="directory-name"
                       onClick={() => select(first.id)}
                     >
@@ -352,6 +385,18 @@ function Clients({
   );
 }
 
+function sameIdentity(before: CabinetMatter, after?: CabinetMatter) {
+  return (
+    after &&
+    before.id === after.id &&
+    before.clientId === after.clientId &&
+    before.client === after.client &&
+    before.contacts === after.contacts &&
+    before.reference === after.reference &&
+    before.title === after.title
+  );
+}
+
 function IdentityControls({
   source,
   matters,
@@ -361,9 +406,10 @@ function IdentityControls({
   matters: CabinetMatter[];
   refresh: (message?: string) => void;
 }) {
-  const [dialog, open] = useState(false);
-  const [target, select] = useState("");
+  const [dialog, open] = useState<CabinetMatter>();
+  const [target, select] = useState<CabinetMatter>();
   const [error, setError] = useState("");
+  const [conflict, setConflict] = useState(false);
   const [busy, save] = useState(false);
   const [confirmed, confirm] = useState(false);
   const matches = matters
@@ -376,7 +422,16 @@ function IdentityControls({
   const linked = matters.filter(
     (m) => source.clientId && source.clientId === m.clientId,
   );
-  const candidate = matters.find((m) => m.id === target);
+  const candidate = matters.find((m) => m.id === target?.id);
+  // The directory refreshes on window focus. Never turn a previously
+  // confirmed link into an unlink, or silently apply it to changed identities.
+  const changed =
+    conflict ||
+    (dialog && !sameIdentity(dialog, source)) ||
+    (target && !sameIdentity(target, candidate));
+  useEffect(() => {
+    if (changed) confirm(false);
+  }, [changed]);
   const unlink = !!candidate?.clientId;
   const describe = (m: CabinetMatter) =>
     [m.client, m.title, m.reference, m.contacts].filter(Boolean).join(" · ");
@@ -387,8 +442,9 @@ function IdentityControls({
     contacts: m.contacts,
   });
   async function submit() {
-    if (!candidate || !confirmed || busy) return;
+    if (!candidate || !confirmed || busy || changed) return;
     save(true);
+    setError("");
     try {
       await api(
         "/cabinet/clients",
@@ -401,26 +457,28 @@ function IdentityControls({
               confirmed: true,
             },
       );
-      open(false);
+      open(undefined);
       refresh(
         unlink ? "Dossier séparé." : "Identité rapprochée après vérification.",
       );
     } catch (e) {
       setError((e as Error).message);
+      setConflict([403, 404, 409].includes((e as { status: number }).status));
       confirm(false);
     } finally {
       save(false);
     }
   }
-  if (!matches.length && !linked.length) return null;
+  if (!dialog && !matches.length && !linked.length) return null;
   return (
     <div className="hub-actions">
       <button
         className="secondary"
         onClick={() => {
-          open(true);
-          select("");
+          open(source);
+          select(undefined);
           setError("");
+          setConflict(false);
           confirm(false);
         }}
       >
@@ -430,8 +488,9 @@ function IdentityControls({
         <Modal
           workspace
           title="Vérifier l’identité du client"
+          closeDisabled={busy}
           onClose={() => {
-            if (!busy) open(false);
+            if (!busy) open(undefined);
           }}
         >
           <form
@@ -449,10 +508,12 @@ function IdentityControls({
             <label>
               Dossier à vérifier
               <select
+                ref={focusRow}
                 required
-                value={target}
+                disabled={busy || changed}
+                value={target?.id ?? ""}
                 onChange={(e) => {
-                  select(e.target.value);
+                  select(matters.find((m) => m.id === e.target.value));
                   confirm(false);
                   setError("");
                 }}
@@ -478,13 +539,13 @@ function IdentityControls({
                 )}
               </select>
             </label>
-            {candidate && <p>{describe(candidate)}</p>}
+            {candidate && !changed && <p>{describe(candidate)}</p>}
             <label className="hub-check">
               <input
                 type="checkbox"
                 required
-                disabled={!candidate}
-                checked={confirmed}
+                disabled={!candidate || busy || changed}
+                checked={confirmed && !changed}
                 onChange={(e) => confirm(e.target.checked)}
               />
               {unlink
@@ -495,10 +556,32 @@ function IdentityControls({
               Ce choix modifie la fiche du cabinet. Les droits et les pièces de
               chaque dossier restent inchangés.
             </p>
-            {error && <p role="alert">{error}</p>}
-            <button className="primary" disabled={!confirmed || busy}>
-              {unlink ? "Séparer le dossier" : "Rattacher le dossier"}
-            </button>
+            {(error || changed) && (
+              <p role="alert" ref={focusRow} tabIndex={-1}>
+                {error ||
+                  "La fiche a changé. Vérifiez à nouveau les deux dossiers."}
+              </p>
+            )}
+            {changed ? (
+              <button
+                className="secondary"
+                type="button"
+                disabled={busy}
+                onClick={() => {
+                  open(undefined);
+                  refresh();
+                }}
+              >
+                Actualiser la fiche
+              </button>
+            ) : (
+              <button
+                className="primary"
+                disabled={!candidate || !confirmed || busy}
+              >
+                {unlink ? "Séparer le dossier" : "Rattacher le dossier"}
+              </button>
+            )}
           </form>
         </Modal>
       )}
@@ -512,6 +595,7 @@ function ClientBalances({
   records: { m: CabinetMatter; r: ClientRecord }[];
 }) {
   const [selected, select] = useState<string[]>([]);
+  if (!records.length) return null;
   if (records.length === 1)
     return records[0].r.fees ? <Balances rows={[records[0].r.fees]} /> : null;
   const rows = records.flatMap(({ m, r }) =>

@@ -1,6 +1,8 @@
 import { useRef, useState, type FormEvent } from "react";
 import { BookOpen, UploadSimple, Trash } from "@phosphor-icons/react";
 import { api } from "./api";
+import { focusRow } from "./components";
+import RemovalButton from "./RemovalButton";
 import {
   parseOpenlegiConfig,
   parseOpenlegiImport,
@@ -14,10 +16,12 @@ export default function OpenlegiSettings({
   canManage,
   team,
   onSources,
+  storageLocation,
 }: {
   status?: OpenlegiStatus;
   canManage: boolean;
   team: boolean;
+  storageLocation: string;
   onChange: (status: OpenlegiStatus) => void;
   onSources?: () => void;
 }) {
@@ -246,28 +250,44 @@ export default function OpenlegiSettings({
         </form>
       )}
       {canManage && status?.configured && (
-        <button
-          type="button"
+        <RemovalButton
+          title="Supprimer la connexion Openlegi ?"
+          detail={
+            team
+              ? "Les membres du cabinet ne pourront plus interroger Openlegi avec cette connexion."
+              : "Vous devrez configurer de nouveau cet accès pour interroger Openlegi depuis cet espace."
+          }
+          action="Confirmer la suppression"
           className="secondary"
           disabled={busy}
-          onClick={() => void disconnect()}
+          onConfirm={() => void disconnect()}
         >
           <Trash size={16} aria-hidden="true" />
           Supprimer ma connexion
-        </button>
+        </RemovalButton>
       )}
       {error && (
-        <p className="openlegi-form-error" role="alert">
+        <p
+          className="openlegi-form-error"
+          role="alert"
+          tabIndex={-1}
+          ref={focusRow}
+        >
           {error}
         </p>
       )}
       {notice && (
-        <p className="openlegi-form-notice" role="status">
+        <p
+          className="openlegi-form-notice"
+          role="status"
+          tabIndex={-1}
+          ref={focusRow}
+        >
           {notice}
         </p>
       )}
       <p className="field-help">
-        Connexion chiffrée sur le serveur et réservée à cet espace. Les
+        Connexion chiffrée {storageLocation} et réservée à cet espace. Les
         identifiants ne sont jamais renvoyés au navigateur. Ils restent
         disponibles après déconnexion ou redémarrage.
       </p>

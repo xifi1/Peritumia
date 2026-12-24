@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Modal } from "./components";
+import { useLayoutEffect, useRef, useState } from "react";
+import { focusRow, Modal } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import { api } from "./api";
 import {
@@ -46,46 +46,70 @@ export default function MatterNoteForm({
   const [id] = useState(() => editor.original?.id ?? crypto.randomUUID());
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
+  const field = useRef<HTMLTextAreaElement>(null);
   const isFact = content.kind === "fact";
   const source = editor.content.source;
   const origin =
     source?.kind === "piece"
       ? [source.pieceId, source.page, source.offset]
       : [source?.versionId];
-  const draft = useInputDraft(
+  const key =
     editor.resumeKey ??
-      [
-        "note",
-        editor.content.kind,
-        editor.original?.id,
-        editor.original?.revision,
-        ...origin,
-      ].join(":"),
+    [
+      "note",
+      editor.content.kind,
+      editor.original?.id,
+      editor.original?.revision,
+      ...origin,
+    ].join(":");
+  const draft = useInputDraft(
+    key,
     editor.matterId,
     { content },
     (saved) => set(saved.content),
+    { requireLoaded: true },
   );
+  useLayoutEffect(() => {
+    if (draft.ready) field.current?.focus();
+  }, [draft.ready]);
+  const title = isFact ? "Fait de la chronologie" : "Point à vérifier";
+  if (!draft.ready)
+    return (
+      <Modal title={title} onClose={onClose}>
+        <div className="note-form">
+          {draft.status ?? <p role="status">Ouverture de la saisie…</p>}
+        </div>
+      </Modal>
+    );
   return (
-    <Modal
-      title={isFact ? "Fait de la chronologie" : "Point à vérifier"}
-      onClose={() => {
-        if (!busy) onClose();
-      }}
-    >
+    <Modal title={title} onClose={onClose} closeDisabled={busy}>
       <form
         className="piece-form note-form"
+        inert={busy}
         onSubmit={async (e) => {
           e.preventDefault();
-          if (busy) return;
+          if (busy || !content.text.trim()) return;
           setBusy(true);
           setError("");
           try {
+            if (!(await draft.flush()))
+              throw new Error(
+                "Vérifiez le brouillon avant d’enregistrer la note.",
+              );
+            const revision = draft.revision();
+            if (draft.identity && revision === undefined)
+              throw new Error("La version du brouillon est indisponible.");
             await api("/matters/" + editor.matterId + "/notes", {
               id,
               expected: editor.original?.revision ?? 0,
               content,
+              inputDraft: draft.identity && {
+                ...draft.identity,
+                key,
+                revision,
+              },
             });
-            void draft.clear();
+            draft.consumed(revision);
             onSaved();
           } catch (err) {
             setError((err as Error).message);
@@ -107,6 +131,7 @@ export default function MatterNoteForm({
         <label>
           {isFact ? "Description du fait" : "Point à transmettre"}
           <textarea
+            ref={field}
             autoFocus
             required
             rows={3}
@@ -179,29 +204,31 @@ export default function MatterNoteForm({
                   <button
                     type="button"
                     className="text-button"
-                    onClick={() =>
+                    onClick={() => {
+                      field.current?.focus();
                       set({
                         ...content,
                         evidence: content.evidence!.filter(
                           (_, index) => index !== i,
                         ),
-                      })
-                    }
+                      });
+                    }}
                   >
                     Retirer ce passage
                   </button>
                   <button
                     type="button"
                     className="text-button"
-                    onClick={() =>
+                    onClick={() => {
+                      field.current?.focus();
                       set({
                         ...content,
                         source,
                         evidence: content.evidence!.filter(
                           (_, index) => index !== i,
                         ),
-                      })
-                    }
+                      });
+                    }}
                   >
                     Remplacer la source principale par ce passage
                   </button>
@@ -233,7 +260,11 @@ export default function MatterNoteForm({
             </select>
           </label>
         )}
-        {error && <p role="alert">{error}</p>}
+        {error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
         <div className="modal-footer">
           <button
             type="button"

@@ -84,6 +84,26 @@ test("Politiques du stockage : refus par défaut, relations et périmètre SQL",
         );
       },
     );
+    await t.test(
+      "Un éditeur devenu lecteur ne reçoit plus ses conversations",
+      () => {
+        const exchange = { id: randomUUID(), matterId: shared, messages: [] };
+        as(editor, () => {
+          store.put("conversations", exchange);
+          assert.ok(store.get("conversations", exchange.id));
+        });
+        as(reader, () => {
+          assert.ok(store.get("matters", shared));
+          assert.ok(store.get("drafts", draft));
+          assert.equal(store.get("conversations", exchange.id), undefined);
+          assert.deepEqual(store.list("conversations"), []);
+        });
+        as(a, () => assert.ok(store.get("conversations", exchange.id)));
+        as(b, () =>
+          assert.equal(store.get("conversations", exchange.id), undefined),
+        );
+      },
+    );
     await t.test("Rôle inconnu et type de ressource inconnu refusés", () => {
       as({ ...a, role: "unexpected" as any }, () =>
         denies(() => store.list("drafts"), 401),

@@ -41,6 +41,12 @@ export default function ClauseForm({
   onCancel: () => void;
 }) {
   const valid = validClauseFields(form.body);
+  const initial =
+    clauseExamples.find((c) => c.title === example) ?? emptyClause;
+  const modified =
+    (Object.keys(emptyClause) as (keyof ClauseText)[]).some(
+      (k) => form[k] !== initial[k],
+    ) || form.position !== initial.position;
   const setForm = (next: ClauseText) => onChange(next, example);
   return (
     <form
@@ -57,6 +63,13 @@ export default function ClauseForm({
           <select
             value={example}
             onChange={(e) => {
+              if (
+                modified &&
+                !window.confirm(
+                  "Changer le point de départ remplacera votre saisie. Continuer ?",
+                )
+              )
+                return;
               onChange(
                 clauseExamples.find((c) => c.title === e.target.value) ??
                   emptyClause,
@@ -125,6 +138,7 @@ export default function ClauseForm({
         <textarea
           required
           maxLength={16000}
+          aria-invalid={!valid}
           rows={6}
           value={form.body}
           onChange={(e) => setForm({ ...form, body: e.target.value })}

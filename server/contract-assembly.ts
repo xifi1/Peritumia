@@ -25,6 +25,7 @@ import {
   type WorkflowTemplate,
 } from "../shared/workflows";
 import { currentAccess } from "./access";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import { publishedClause } from "./clauses";
 import { htmlToWord } from "./office";
 import { db, get, writeDraft } from "./store";
@@ -34,6 +35,8 @@ import { renderWordTemplate } from "./documents";
 import { wordPreviewHtml } from "./team-template-render";
 
 const requestSchema = z.strictObject({
+  inputDraft: inputDraftRevision.optional(),
+  workflowDraft: inputDraftRevision.optional(),
   templateId: z.string().min(1).max(80),
   guideRevision: z.int().nonnegative().optional(),
   matterId: z.union([z.uuid(), z.literal("")]),
@@ -243,6 +246,20 @@ export async function assembleContract(input: unknown) {
   db.exec("BEGIN IMMEDIATE");
   try {
     checkAssemblyGuide(template, request.selections, guideRevision);
+    // Both forms contribute to the same Word file. Recheck their revisions
+    // after rendering so a concurrent edit cannot be lost or filed by mistake.
+    for (const [prefix, draft] of [
+      ["assembly", request.inputDraft],
+      ["workflow", request.workflowDraft],
+    ] as const) {
+      if (draft)
+        consumeInputDraft(
+          prefix + ":" + request.templateId,
+          request.matterId,
+          draft.revision,
+          draft,
+        );
+    }
     writeDraft(draft, buffer.toString("base64"));
     db.exec("COMMIT");
   } catch (error) {

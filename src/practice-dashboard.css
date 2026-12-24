@@ -15,6 +15,14 @@
 .practice .late {
   color: #983b2d;
 }
+.practice-refresh {
+  font-size: 13px;
+  color: var(--muted);
+}
+.practice .directory-heading button[aria-busy="true"] {
+  cursor: progress;
+  color: var(--muted);
+}
 .practice-nav {
   gap: 0 clamp(12px, 2cqi, 26px);
 }
@@ -157,6 +165,12 @@
   }
   .practice aside {
     display: none;
+  }
+}
+@container directory (max-width: 880px) {
+  .practice-refresh {
+    grid-row: 2;
+    grid-column: 1 / -1;
   }
 }
 @container directory (max-width: 760px) {

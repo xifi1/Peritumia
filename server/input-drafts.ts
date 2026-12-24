@@ -50,6 +50,11 @@ const change = scope.extend({
   revision: z.int().nonnegative(),
   values: z.record(z.string(), z.unknown()).nullable(),
 });
+export const inputDraftRevision = change.pick({
+  userId: true,
+  workspaceId: true,
+  revision: true,
+});
 
 function checkedScope(input: z.infer<typeof scope>) {
   // The session cookie may have switched account or workspace in a different
@@ -151,6 +156,22 @@ function writeInputDraft(request: z.infer<typeof change>) {
       409,
     );
 
+  // An agent may disappear before its first autosave, when there is no
+  // revision to invalidate. Still allow clearing a pre-existing orphan.
+  const prefix = "local-agent:";
+  if (payload !== null && request.key.startsWith(prefix)) {
+    const id = request.key.slice(prefix.length);
+    if (
+      z.uuid().safeParse(id).success &&
+      !db
+        .prepare(
+          "SELECT 1 FROM local_agents WHERE actor=? AND workspace=? AND mid=? AND id=?",
+        )
+        .get(...params, id)
+    )
+      throw new PublicError("Cet agent n’est plus disponible.", 409);
+  }
+
   // Keep an empty revision on clear, so a delayed write cannot resurrect it.
   // Bound the response to a bulk read, including the retained revisions.
   const previousBytes = Buffer.byteLength(String(previous?.payload ?? ""));
@@ -186,8 +207,13 @@ export function consumeInputDraft(
   key: string,
   matterId: string,
   expected: number,
+  owner: Pick<
+    z.infer<typeof scope>,
+    "userId" | "workspaceId"
+  > = currentAccess(),
 ) {
-  const { userId, workspaceId } = currentAccess();
+  // checkedScope compares the submitting tab's identity with the active session.
+  const { userId, workspaceId } = owner;
   return writeInputDraft({
     key,
     userId,

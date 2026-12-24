@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   ArrowClockwise,
   ArrowUpRight,
@@ -40,6 +40,12 @@ const labels = {
 };
 const shortDate = new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium" });
 
+function actionKey(row: PendingAction) {
+  return (
+    row.kind + row.matterId + (row.kind === "approval" ? row.versionId : row.id)
+  );
+}
+
 function actionDate(action: PendingAction, day: string) {
   if (action.kind === "procedure") return "À traiter";
   if (action.kind === "deadline" || action.kind === "contract") {
@@ -78,6 +84,8 @@ export default function PendingActions({
   const [error, setError] = useState("");
   const [expanded, setExpanded] = useState(false);
   const [refresh, setRefresh] = useState(0);
+  const section = useRef<HTMLElement>(null);
+  const completedIndex = useRef<number | null>(null);
   const reload = () => setRefresh((n) => n + 1);
   useEffect(() => {
     let controller: AbortController;
@@ -129,8 +137,38 @@ export default function PendingActions({
   }
   const day = today();
   const visible = expanded ? rows : rows?.slice(0, 5);
+  function complete() {
+    if (selected) {
+      const key = actionKey(selected);
+      completedIndex.current = Math.max(
+        0,
+        visible?.findIndex((row) => actionKey(row) === key) ?? 0,
+      );
+    }
+    close();
+  }
+  useLayoutEffect(() => {
+    // Only a completed action needs a replacement for its disappearing opener.
+    // The user may already have moved on while the refreshed list was loading.
+    const index = completedIndex.current;
+    completedIndex.current = null;
+    if (
+      index === null ||
+      document.activeElement !== document.body ||
+      !section.current
+    )
+      return;
+    const buttons =
+      section.current.querySelectorAll<HTMLButtonElement>(".pending-row");
+    const target =
+      buttons[Math.min(index, buttons.length - 1)] ??
+      section.current.querySelector<HTMLButtonElement>(
+        ".pending-heading button",
+      );
+    target?.focus();
+  }, [rows]);
   return (
-    <section className="pending-actions" aria-label="À traiter">
+    <section ref={section} className="pending-actions" aria-label="À traiter">
       <div className="pending-heading">
         <h2>À traiter</h2>
         {rows && !rows.length && <span role="status">Tout est à jour.</span>}
@@ -147,10 +185,9 @@ export default function PendingActions({
             ? "Visa sans relais · Vérifier Mes absences"
             : labels[row.kind];
         const date = actionDate(row, day);
-        const id = row.kind === "approval" ? row.versionId : row.id;
         return (
           <button
-            key={row.kind + row.matterId + id}
+            key={actionKey(row)}
             className="pending-row"
             title={label}
             aria-label={[
@@ -219,7 +256,7 @@ export default function PendingActions({
                 target={{
                   id: selected.id,
                   receipt: selected.receipt,
-                  onDone: close,
+                  onDone: complete,
                 }}
                 onAccepted={onAccepted}
                 refreshKey={0}
@@ -227,7 +264,7 @@ export default function PendingActions({
             ) : (
               <DeadlinePanel
                 matter={{ id: selected.matterId }}
-                target={{ id: selected.id, onDone: close }}
+                target={{ id: selected.id, onDone: complete }}
                 pieces={pieces}
                 readOnly={false}
                 onPiece={onPiece}

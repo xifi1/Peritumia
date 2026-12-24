@@ -159,6 +159,33 @@ test("EUR-Lex · requête française CELLAR, redirection vérifiée et lien CELE
     );
 });
 
+test("AMF · distinguer un portail indisponible ou saturé d’une page non reconnue", async () => {
+  for (const [status, code, message] of [
+    [503, 503, /AMF.*temporairement indisponible/],
+    [500, 503, /AMF.*temporairement indisponible/],
+    [429, 429, /AMF.*limite/],
+    [200, 502, /format inattendu/],
+  ] as const) {
+    const body = "Diagnostic interne du portail";
+    await assert.rejects(
+      searchOfficial(
+        { collection: "amf", query: "Placements collectifs", reviewed: true },
+        async () =>
+          new Response(body, {
+            status,
+            headers: { "Content-Type": "text/html" },
+          }),
+      ),
+      (error: Error & { status: number }) => {
+        assert.equal(error.status, code);
+        assert.match(error.message, message);
+        assert.ok(!error.message.includes(body));
+        return true;
+      },
+    );
+  }
+});
+
 test("CNIL et AMF · seules les notices de l’autorité demandée sont reprises", async () => {
   const cnil = await searchOfficial(
     { collection: "cnil", query: "données & exemple", reviewed: true },

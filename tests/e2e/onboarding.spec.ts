@@ -51,7 +51,7 @@ test("Premiers pas : reprise persistante, mobile et premier document sans IA", a
   ).toBeVisible();
   await page.getByRole("button", { name: "Continuer", exact: true }).click();
   await expect(
-    page.getByText("IA : à configurer", { exact: true }),
+    page.getByText("Une connexion IA est nécessaire pour envoyer votre demande.", { exact: true }),
   ).toBeVisible();
   await page
     .getByLabel("Titre du premier document")
@@ -178,6 +178,9 @@ test("Premiers pas cabinet : accès partagés, vérifications et lecteur", async
       fullPage: true,
     });
     await page.getByRole("button", { name: "Continuer", exact: true }).click();
+    await expect(
+      page.getByText("IA sélectionnée · OpenAI · test-text-model", { exact: true }),
+    ).toBeVisible();
     await page
       .getByRole("button", { name: "Terminer sans créer de document" })
       .click();

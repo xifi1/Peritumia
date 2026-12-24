@@ -188,7 +188,12 @@ test("Configurer Judilibre par clé puis OAuth, tester à la demande et supprime
   await panel
     .getByRole("button", { name: "Supprimer la connexion Judilibre" })
     .click();
-  await panel.getByRole("button", { name: "Annuler" }).click();
+  const cancel = panel.getByRole("button", { name: "Annuler" });
+  await expect(cancel).toBeFocused();
+  await cancel.press("Enter");
+  await expect(
+    panel.getByRole("button", { name: "Supprimer la connexion Judilibre" }),
+  ).toBeFocused();
   expect(calls.some((c) => c.path === "DELETE /settings")).toBe(false);
   await panel
     .getByRole("button", { name: "Supprimer la connexion Judilibre" })
@@ -197,6 +202,45 @@ test("Configurer Judilibre par clé puis OAuth, tester à la demande et supprime
   await expect(
     panel.getByText("Aucun accès Judilibre enregistré"),
   ).toBeVisible();
+});
+
+test("Judilibre · le clavier suit la réinitialisation, l’annulation et les erreurs", async ({
+  page,
+}) => {
+  await intercept(page, configured);
+  const pane = await open(page);
+  await page.setViewportSize({ width: 320, height: 800 });
+  const query = pane.getByLabel("Recherche Judilibre");
+  await query.fill("mobilité");
+  await pane.getByRole("button", { name: "Réinitialiser" }).press("Enter");
+  await expect(query).toBeFocused();
+  await expect(query).toHaveValue("");
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route("**/api/judilibre/search", async (route) => {
+    if (route.request().postDataJSON().query === "attente") await delayed;
+    await route.fulfill({
+      status: 503,
+      json: { error: "Judilibre temporairement indisponible." },
+    });
+  });
+  try {
+    await query.fill("attente");
+    await query.press("Enter");
+    await pane
+      .getByRole("button", { name: "Annuler", exact: true })
+      .press("Enter");
+    await expect(query).toBeFocused();
+  } finally {
+    release();
+  }
+  await query.fill("autre");
+  await query.press("Enter");
+  await expect(pane.getByRole("alert")).toBeFocused();
+  await expect(pane.getByRole("alert")).toBeInViewport();
+  await expect(query).toHaveValue("autre");
 });
 
 test("Filtrer et paginer Judilibre, consulter la source, sélectionner un extrait sans lancer de requête IA", async ({

@@ -64,6 +64,89 @@ test("Créateur de modèles du cabinet", async (t) => {
     ],
   };
   const original = publish(model);
+  await t.test(
+    "La publication protège le brouillon privé et distingue création, révision et nouvelle tentative",
+    async () => {
+      const { saveInputDraft, readInputDrafts } =
+        await import("../server/input-drafts");
+      const userId = randomUUID();
+      db.prepare(
+        "INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)",
+      ).run(userId, "modeles@exemple.test", "Cabinet", "fictif");
+      db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+        userId,
+        workspaceId,
+        "admin",
+      );
+      runWithAccess({ ...access, userId }, () => {
+        const owner = { userId, workspaceId };
+        const creation = {
+          ...owner,
+          matterId: "",
+          key: "template-editor:create",
+        };
+        const revision = { ...creation, key: "template-editor:manage" };
+        const values = { draft: { title: "Brouillon plus récent" } };
+        saveInputDraft({ ...creation, revision: 0, values });
+        saveInputDraft({ ...revision, revision: 0, values });
+        const count = teamTemplates().length;
+        const create = {
+          ...model,
+          family: randomUUID(),
+          inputDraft: { ...owner, revision: 1 },
+        };
+        assert.throws(
+          () =>
+            publishTemplate({
+              ...create,
+              inputDraft: { ...owner, revision: 0 },
+            }),
+          { status: 409 },
+        );
+        assert.throws(
+          () =>
+            publishTemplate({
+              ...create,
+              inputDraft: { ...owner, userId: randomUUID(), revision: 1 },
+            }),
+          { status: 403 },
+        );
+        assert.equal(teamTemplates().length, count);
+        assert.deepEqual(readInputDrafts(creation), { revision: 1, values });
+        const first = publishTemplate(create);
+        assert.equal("inputDraft" in first, false);
+        assert.deepEqual(readInputDrafts(creation), {
+          revision: 2,
+          values: null,
+        });
+        assert.deepEqual(readInputDrafts(revision), { revision: 1, values });
+        saveInputDraft({ ...creation, revision: 2, values });
+        assert.deepEqual(publishTemplate(create), first);
+        assert.deepEqual(readInputDrafts(creation), { revision: 3, values });
+        const edit = {
+          ...create,
+          previousId: first.id,
+          title: "Deuxième version",
+        };
+        assert.equal(publishTemplate(edit).revision, 2);
+        assert.deepEqual(readInputDrafts(revision), {
+          revision: 2,
+          values: null,
+        });
+        saveInputDraft({ ...revision, revision: 2, values });
+        assert.throws(
+          () =>
+            publishTemplate({
+              ...edit,
+              title: "Version obsolète",
+              inputDraft: { ...owner, revision: 3 },
+            }),
+          { status: 409 },
+        );
+        assert.deepEqual(readInputDrafts(revision), { revision: 3, values });
+      });
+    },
+  );
   const run = {
     templateId: original.id,
     answers: { client: "**A** <B> &copy; {{Contact}}" },

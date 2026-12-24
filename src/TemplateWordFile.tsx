@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { focusRow } from "./components";
 import { DownloadSimple, FileDoc, UploadSimple } from "@phosphor-icons/react";
 import type { WorkflowTemplate } from "../shared/workflows";
 
@@ -23,6 +24,7 @@ export default function TemplateWordFile({
 }) {
   const [working, setWorking] = useState(false);
   const [error, setError] = useState("");
+  const downloadButton = useRef<HTMLButtonElement>(null);
   async function download() {
     if (!info || (!file && !revisionId)) return;
     setWorking(true);
@@ -44,6 +46,7 @@ export default function TemplateWordFile({
       link.href = url;
       link.download = info.name;
       link.click();
+      focusRow(downloadButton.current);
       setTimeout(() => URL.revokeObjectURL(url), 30000);
     } catch (e) {
       setError((e as Error).message);
@@ -120,7 +123,12 @@ export default function TemplateWordFile({
           </label>
         )}
         {info && (file || revisionId) && (
-          <button className="text-button" type="button" onClick={download}>
+          <button
+            ref={downloadButton}
+            className="text-button"
+            type="button"
+            onClick={download}
+          >
             <DownloadSimple size={16} aria-hidden /> Télécharger le fichier
             source
           </button>
@@ -140,7 +148,7 @@ export default function TemplateWordFile({
       </div>
       {onChoose && <small>Formats DOCX et DOTX · 10 Mo maximum</small>}
       {error && (
-        <p className="workflow-error" role="alert">
+        <p className="workflow-error" role="alert" tabIndex={-1} ref={focusRow}>
           {error}
         </p>
       )}

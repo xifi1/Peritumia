@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import {
   ArrowDown,
   ArrowUp,
@@ -8,8 +8,9 @@ import {
 } from "@phosphor-icons/react";
 import { api, uploadForm } from "./api";
 import { useInputDraft } from "./inputDrafts";
-import { Markdown, Modal } from "./components";
+import { focusRow, Markdown, Modal } from "./components";
 import TemplateWordFile from "./TemplateWordFile";
+import "./team-template-editor.css";
 import {
   workflowOutline,
   workflowSectionError,
@@ -176,6 +177,7 @@ function SectionEditor({
       <label>
         Titre de rubrique
         <input
+          data-section-title={index}
           required
           maxLength={180}
           value={section.title}
@@ -201,7 +203,7 @@ function SectionEditor({
         />
       </label>
       {(bodyError || insertionError) && (
-        <p className="workflow-error" id={bodyErrorId}>
+        <p className="workflow-error" id={bodyErrorId} role="alert">
           {bodyError || insertionError}
         </p>
       )}
@@ -399,6 +401,7 @@ export default function TeamTemplateEditor({
   const [fileDigest, setFileDigest] = useState("");
   const [inspecting, setInspecting] = useState(false);
   const [publishing, setPublishing] = useState(false);
+  const [closing, setClosing] = useState(false);
   const [error, setError] = useState("");
   const [preview, setPreview] = useState(false);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -407,20 +410,28 @@ export default function TeamTemplateEditor({
   const previewButton = useRef<HTMLButtonElement>(null);
   const [dirty, setDirty] = useState(false);
   const [pickedFields, setPickedFields] = useState<Record<string, string>>({});
+  const snapshot = {
+    draft,
+    source,
+    answers,
+    preview,
+    pickedFields,
+    fileDigest,
+    dirty,
+    ready,
+  };
+  // Browsing an existing model or toggling the preview alone is not an edit.
+  const [initial] = useState(snapshot);
+  const focusNext = useRef<string | null>("start");
   const autosave = useInputDraft(
     "template-editor:" + initialMode,
     "",
-    {
-      draft,
-      source,
-      answers,
-      preview,
-      pickedFields,
-      fileDigest,
-      dirty,
-      ready,
-    },
+    dirty || fileDigest || Object.values(answers).some(Boolean)
+      ? snapshot
+      : initial,
     (saved) => {
+      focusNext.current = "start";
+      setError("");
       setDraft(saved.draft);
       setSource(saved.source);
       setAnswers(saved.answers);
@@ -431,19 +442,57 @@ export default function TeamTemplateEditor({
       setDirty(saved.dirty);
       setReady(saved.ready);
     },
+    { requireLoaded: true },
   );
-  const busy = publishing || inspecting || !autosave.ready;
+  const changing = publishing || inspecting || closing;
+  const busy = changing || !autosave.ready;
+  useLayoutEffect(() => {
+    const destination = focusNext.current;
+    if (busy || !destination) return;
+    focusNext.current = null;
+    const target =
+      destination === "start"
+        ? preview
+          ? previewButton.current
+          : form.current?.querySelector<HTMLElement>("[data-template-start]")
+        : form.current?.querySelector<HTMLElement>(destination);
+    if (!target) return;
+    target.focus({ preventScroll: true });
+    const frame = requestAnimationFrame(() => {
+      if (document.activeElement === target)
+        target.scrollIntoView({ block: "nearest" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [busy, draft, initialMode, preview]);
   const missingFile = Boolean(fileDigest && !newFile);
   function confirmDiscard() {
     return (
-      !dirty ||
+      (!dirty && !Object.values(answers).some(Boolean)) ||
       window.confirm("Abandonner les modifications apportées à ce modèle ?")
     );
   }
   async function close() {
-    if (!busy && (await autosave.flush())) onClose();
+    if (changing) return;
+    setClosing(true);
+    try {
+      if (
+        (await autosave.flush()) ||
+        window.confirm(
+          "Certaines modifications n’ont pas été enregistrées. Fermer le modèle malgré le risque de les perdre ?",
+        )
+      )
+        onClose();
+      else focusNext.current = ".input-draft button";
+    } finally {
+      setClosing(false);
+    }
   }
   const previous = source && "family" in source ? source : undefined;
+  const newer =
+    previous &&
+    latest.find(
+      (t) => t.family === previous.family && t.revision > previous.revision,
+    );
   const revisions =
     previous && !latest.some((t) => t.id === previous.id)
       ? [previous, ...latest]
@@ -461,6 +510,7 @@ export default function TeamTemplateEditor({
     setPickedFields({});
     setError("");
     setAnswers({});
+    setReady(false);
   }
   function update(patch: Partial<Draft>) {
     setDraft((old) => ({ ...old, ...patch }));
@@ -528,10 +578,12 @@ export default function TeamTemplateEditor({
       setNewFile(file);
       setFileDigest(digest);
     } finally {
+      focusNext.current = '.template-word-file input[type="file"]';
       setInspecting(false);
     }
   }
   function removeWordFile() {
+    focusNext.current = '.template-word-file input[type="file"]';
     setNewFile(undefined);
     setFileDigest("");
     update({
@@ -594,15 +646,26 @@ export default function TeamTemplateEditor({
     const sections = [...draft.sections];
     const dest = index + direction;
     [sections[index], sections[dest]] = [sections[dest], sections[index]];
+    focusNext.current = '[data-section-title="' + dest + '"]';
     update({ sections });
   }
   async function publish() {
-    if (busy || missingFile || (preview && !ready)) return;
+    if (busy || missingFile || newer || (preview && !ready)) return;
     if (bindingError) return setError(bindingError);
     setPublishing(true);
     setError("");
     try {
+      if (!(await autosave.flush())) {
+        focusNext.current = ".input-draft button";
+        return;
+      }
+      const revision = autosave.revision();
+      const inputDraft =
+        revision !== undefined && autosave.identity
+          ? { ...autosave.identity, revision }
+          : undefined;
       const template = {
+        inputDraft,
         family: previous?.family ?? draft.family,
         baseId: previous ? previous.baseId : (source?.id ?? null),
         previousId: previous?.id,
@@ -623,7 +686,7 @@ export default function TeamTemplateEditor({
             template: JSON.stringify(template),
           })
         : await api<TeamTemplate>("/team-templates", template);
-      await autosave.clear();
+      autosave.consumed(inputDraft?.revision);
       onPublished(saved);
     } catch (err) {
       setError((err as Error).message);
@@ -635,10 +698,13 @@ export default function TeamTemplateEditor({
     <Modal
       title={`${initialMode === "create" ? "Créer" : "Publier"} un modèle ${team ? "du cabinet" : "personnel"}`}
       wide
+      closeDisabled={changing}
       onClose={close}
     >
       <form
         ref={form}
+        inert={changing}
+        aria-busy={changing}
         className="piece-form team-template-editor"
         onSubmit={(e) => {
           e.preventDefault();
@@ -646,6 +712,14 @@ export default function TeamTemplateEditor({
         }}
       >
         {autosave.status}
+        {newer && (
+          <p role="alert" className="workflow-error">
+            La version {newer.revision} de ce modèle a déjà été publiée. Votre
+            brouillon de la version {previous?.revision} reste disponible.
+            Conservez vos modifications avant de choisir la nouvelle version
+            dans « Trame à adapter ».
+          </p>
+        )}
         {missingFile && (
           <p role="status">
             Pour publier ce modèle, sélectionnez à nouveau le fichier «{" "}
@@ -724,6 +798,7 @@ export default function TeamTemplateEditor({
               <label>
                 Trame à adapter
                 <select
+                  data-template-start=""
                   disabled={busy}
                   value={source?.id}
                   onChange={(e) => select(e.target.value)}
@@ -762,6 +837,7 @@ export default function TeamTemplateEditor({
               <label>
                 Nom du modèle
                 <input
+                  data-template-start=""
                   value={draft.title}
                   disabled={busy}
                   required
@@ -833,6 +909,7 @@ export default function TeamTemplateEditor({
                   <label>
                     Libellé
                     <input
+                      data-field-label={i}
                       required
                       maxLength={180}
                       value={f.label}
@@ -898,14 +975,25 @@ export default function TeamTemplateEditor({
                       wordFieldIds.has(f.id) ||
                       (!draft.wordFile && draft.fields.length === 1)
                     }
-                    onClick={() =>
+                    onClick={() => {
+                      focusNext.current = "[data-add-field]";
+                      setAnswers((old) =>
+                        Object.fromEntries(
+                          Object.entries(old).filter(([id]) => id !== f.id),
+                        ),
+                      );
+                      setPickedFields((old) =>
+                        Object.fromEntries(
+                          Object.entries(old).filter(([, id]) => id !== f.id),
+                        ),
+                      );
                       update(
                         bindFields(
                           draft,
                           draft.fields.filter((_, j) => j !== i),
                         ),
-                      )
-                    }
+                      );
+                    }}
                   >
                     Retirer le champ {i + 1}
                   </button>
@@ -915,10 +1003,13 @@ export default function TeamTemplateEditor({
             <button
               type="button"
               className="secondary"
+              data-add-field=""
               disabled={busy || draft.fields.length >= 15}
-              onClick={() =>
-                update({ fields: [...draft.fields, emptyField()] })
-              }
+              onClick={() => {
+                focusNext.current =
+                  '[data-field-label="' + draft.fields.length + '"]';
+                update({ fields: [...draft.fields, emptyField()] });
+              }}
             >
               <Plus size={15} aria-hidden />
               Ajouter un champ
@@ -951,16 +1042,27 @@ export default function TeamTemplateEditor({
                   )
                 }
                 onMove={(direction) => moveSection(i, direction)}
-                onRemove={() =>
-                  changeSections(draft.sections.filter((_, j) => j !== i))
-                }
+                onRemove={() => {
+                  focusNext.current = "[data-add-section]";
+                  setPickedFields((old) =>
+                    Object.fromEntries(
+                      Object.entries(old).filter(
+                        ([id]) => id !== section.editorKey,
+                      ),
+                    ),
+                  );
+                  changeSections(draft.sections.filter((_, j) => j !== i));
+                }}
               />
             ))}
             <button
               type="button"
               className="secondary"
+              data-add-section=""
               disabled={busy || draft.sections.length >= 30}
-              onClick={() =>
+              onClick={() => {
+                focusNext.current =
+                  '[data-section-title="' + draft.sections.length + '"]';
                 update({
                   sections: [
                     ...draft.sections,
@@ -970,8 +1072,8 @@ export default function TeamTemplateEditor({
                       instruction: "",
                     },
                   ],
-                })
-              }
+                });
+              }}
             >
               <Plus size={15} aria-hidden />
               Ajouter une rubrique
@@ -979,7 +1081,12 @@ export default function TeamTemplateEditor({
           </>
         )}
         {error && (
-          <p role="alert" className="workflow-error">
+          <p
+            role="alert"
+            className="workflow-error"
+            ref={focusRow}
+            tabIndex={-1}
+          >
             {error}
           </p>
         )}
@@ -994,7 +1101,7 @@ export default function TeamTemplateEditor({
           <button
             type="button"
             className="secondary"
-            disabled={busy}
+            disabled={changing}
             onClick={close}
           >
             Fermer le modèle
@@ -1003,7 +1110,7 @@ export default function TeamTemplateEditor({
             className="primary"
             type={preview ? "button" : "submit"}
             onClick={preview ? publish : undefined}
-            disabled={busy || missingFile || (preview && !ready)}
+            disabled={busy || missingFile || !!newer || (preview && !ready)}
           >
             Publier la version {(previous?.revision ?? 0) + 1}
           </button>

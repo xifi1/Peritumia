@@ -1,6 +1,6 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { useEffect, useRef, useState } from "react";
-import { focusRow } from "./components";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { focusRow, useFocusReturn } from "./components";
 import { api } from "./api";
 import type { ResearchAlerts } from "../shared/research";
 import { codes } from "../shared/citation-audit";
@@ -84,6 +84,19 @@ export function ScheduledResearch({ mid }: { mid: string }) {
     [number, setNumber] = useState("");
   const panel = useRef<HTMLDetailsElement>(null);
   const article = useRef<HTMLDetailsElement>(null);
+  const source = useRef<HTMLSelectElement>(null);
+  const refresh = useRef<HTMLButtonElement>(null);
+  const returnTo = useFocusReturn(busy);
+  const added = useRef<string | null>(null);
+  useLayoutEffect(() => {
+    if (busy || !added.current) return;
+    const id = added.current;
+    added.current = null;
+    if (document.activeElement === document.body && panel.current?.open)
+      panel.current
+        .querySelector<HTMLButtonElement>(`[data-schedule="${id}"]`)
+        ?.focus();
+  }, [busy]);
   useResumeInput(mid, (requested, values) => {
     if (requested !== "scheduled-research" || !panel.current) return;
     if (!panel.current.open) {
@@ -108,7 +121,24 @@ export function ScheduledResearch({ mid }: { mid: string }) {
       setNumber(saved.number);
       agree(false);
     },
+    { requireLoaded: true },
   );
+  // An article option represents only the last locally prepared code and
+  // number. Never keep its consent or offer it after either field changes.
+  function invalidateArticle() {
+    agree(false);
+    setError("");
+    if (key.startsWith("o:")) setKey("");
+    setData(
+      (current) =>
+        current && {
+          ...current,
+          options: current.options.filter(
+            (option) => !option.key.startsWith("o:"),
+          ),
+        },
+    );
+  }
   const path = "/matters/" + mid + "/research/";
   async function load(body?: unknown, article = false) {
     if (busy) return;
@@ -116,30 +146,38 @@ export function ScheduledResearch({ mid }: { mid: string }) {
     setError("");
     agree(false);
     try {
+      const action =
+        body && typeof body === "object" && "action" in body
+          ? body.action
+          : undefined;
+      if (action === "subscribe" && !(await autosave.flush()))
+        throw new Error("Vérifiez votre brouillon avant d’activer la veille.");
       const result = await api<ResearchAlerts>(
         path + (article ? "article" : "alerts"),
         body,
       );
-      if (
-        body &&
-        typeof body === "object" &&
-        "action" in body &&
-        body.action === "subscribe"
-      ) {
+      if (action === "subscribe") {
         await autosave.clear();
+        added.current = result.schedules.find((s) => s.key === key)?.id ?? null;
+        setKey("");
         setNumber("");
         setCode(codes[0]);
         setDays(1);
       }
       setData(result);
-      if (body)
-        setKey(
-          article
-            ? result.options.find((o) => o.key.startsWith("o:"))?.key || ""
-            : "",
-        );
-      if (article && !result.options.some((o) => o.key.startsWith("o:")))
-        setError("Configurez Openlegi dans les paramètres de l’espace.");
+      if (article) {
+        const prepared = result.options.find((o) => o.key.startsWith("o:"));
+        if (!prepared)
+          setError("Configurez Openlegi dans les paramètres de l’espace.");
+        else if (result.schedules.some((s) => s.key === prepared.key))
+          setError("Une veille est déjà programmée pour cet article.");
+        else {
+          setKey(prepared.key);
+          returnTo.current = source.current;
+        }
+      } else if (action === "remove") {
+        returnTo.current = refresh.current;
+      }
       if (body && !article) window.dispatchEvent(new Event(event));
     } catch (e) {
       setError((e as Error).message);
@@ -147,7 +185,14 @@ export function ScheduledResearch({ mid }: { mid: string }) {
       setBusy(false);
     }
   }
-  const selected = data?.options.find((o) => o.key === key);
+  const articleKey =
+    "o:" + code + ":" + number.toUpperCase().replace(/[. ]/g, "");
+  const options = data?.options.filter(
+    (o) => !o.key.startsWith("o:") || o.key === articleKey,
+  );
+  const selected = options?.find(
+    (o) => o.key === key && !data?.schedules.some((s) => s.key === o.key),
+  );
   return (
     <details
       ref={panel}
@@ -163,21 +208,28 @@ export function ScheduledResearch({ mid }: { mid: string }) {
         sur les réponses reçues. Les pages suivantes restent à vérifier
         manuellement.
       </p>
-      {error && <p role="alert">{error}</p>}
+      {error && (
+        <p role="alert" ref={focusRow} tabIndex={-1}>
+          {error}
+        </p>
+      )}
       <button
+        ref={refresh}
         type="button"
         className="text-button"
         disabled={busy}
-        onClick={() => void load()}
+        onClick={(event) => {
+          returnTo.current = event.currentTarget;
+          void load();
+        }}
       >
         {busy ? "Actualisation…" : "Actualiser la liste locale"}
       </button>
       {data && (
         <>
           {data.writable && (
-            <fieldset disabled={busy}>
+            <fieldset disabled={busy || !autosave.ready}>
               <legend>Nouvelle programmation</legend>
-              {autosave.status}
               <p>
                 Créez une veille Judilibre ou rattachez une entreprise au
                 dossier pour les retrouver ici. Les articles du corpus LEGI
@@ -190,7 +242,10 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                     Code
                     <select
                       value={code}
-                      onChange={(e) => setCode(e.target.value)}
+                      onChange={(e) => {
+                        invalidateArticle();
+                        setCode(e.target.value);
+                      }}
                     >
                       {codes.map((c) => (
                         <option key={c}>{c}</option>
@@ -203,7 +258,10 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                       maxLength={54}
                       value={number}
                       placeholder="Ex. 1217"
-                      onChange={(e) => setNumber(e.target.value)}
+                      onChange={(e) => {
+                        invalidateArticle();
+                        setNumber(e.target.value);
+                      }}
                     />
                   </label>
                   <button
@@ -228,14 +286,15 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                 <label>
                   Source à surveiller
                   <select
-                    value={key}
+                    ref={source}
+                    value={selected?.key ?? ""}
                     onChange={(e) => {
                       setKey(e.target.value);
                       agree(false);
                     }}
                   >
                     <option value="">Choisir une source</option>
-                    {data.options.map((o) => (
+                    {options?.map((o) => (
                       <option
                         value={o.key}
                         key={o.key}
@@ -260,6 +319,12 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                   </select>
                 </label>
               </div>
+              {key.startsWith("o:") && !selected && (
+                <p>
+                  Préparez à nouveau l’article pour vérifier la source avant de
+                  programmer sa veille.
+                </p>
+              )}
               {selected && (
                 <>
                   <p>
@@ -297,6 +362,9 @@ export function ScheduledResearch({ mid }: { mid: string }) {
               )}
             </fieldset>
           )}
+          {data.writable && autosave.status && (
+            <div inert={busy}>{autosave.status}</div>
+          )}
           {data.schedules.map((s) => (
             <article key={s.id}>
               <strong>{s.label}</strong>
@@ -312,6 +380,7 @@ export function ScheduledResearch({ mid }: { mid: string }) {
               {data.writable && (
                 <button
                   type="button"
+                  data-schedule={s.id}
                   className="text-button"
                   disabled={busy}
                   onClick={() => void load({ action: "remove", id: s.id })}
@@ -341,13 +410,14 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                     <select
                       disabled={busy}
                       value={a.assigned}
-                      onChange={(e) =>
+                      onChange={(e) => {
+                        returnTo.current = e.currentTarget;
                         void load({
                           action: "assign",
                           id: a.id,
                           assigned: e.target.value,
-                        })
-                      }
+                        });
+                      }}
                     >
                       {!data.members.some((m) => m.id === a.assigned) && (
                         <option value={a.assigned}>À réattribuer</option>
@@ -363,9 +433,10 @@ export function ScheduledResearch({ mid }: { mid: string }) {
                     type="button"
                     disabled={busy}
                     className="secondary"
-                    onClick={() =>
-                      void load({ action: "read", id: a.id, read: !a.read })
-                    }
+                    onClick={(e) => {
+                      returnTo.current = e.currentTarget;
+                      void load({ action: "read", id: a.id, read: !a.read });
+                    }}
                   >
                     {a.read ? "Rouvrir" : "Marquer comme traitée"}
                   </button>

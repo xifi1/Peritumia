@@ -24,6 +24,7 @@ export type ProcedureRun = {
   plan: Procedure;
   revision: number;
   point: number;
+  cancelled?: boolean;
   assignments: string[];
   log: {
     at: string;

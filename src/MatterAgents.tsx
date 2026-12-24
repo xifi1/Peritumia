@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ClockClockwise } from "@phosphor-icons/react";
-import { Modal } from "./components";
+import { Modal, useFocusReturn } from "./components";
 import { api } from "./api";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import {
@@ -65,6 +65,74 @@ export function AgentInbox({ onOpen }: { onOpen: (mid: string) => void }) {
     </details>
   );
 }
+// Older versions left the personal edit behind after removing its agent.
+// Consume the resume request here, without turning it into a new agent.
+function UnavailableAgent({
+  mid,
+  id,
+  onBack,
+}: {
+  mid: string;
+  id: string;
+  onBack: () => void;
+}) {
+  const [saved, restore] = useState<{ plan?: AgentPlan }>({});
+  const draft = useInputDraft("local-agent:" + id, mid, saved, restore);
+  const { plan } = saved;
+  const text = plan
+    ? [
+        plan.name,
+        sources[plan.source],
+        rhythms[plan.rhythm],
+        plan.terms,
+        plan.instruction,
+      ]
+        .filter((line) => typeof line === "string" && line.trim())
+        .join("\n\n")
+    : "";
+  const [copyStatus, setCopyStatus] = useState("");
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopyStatus("Texte copié.");
+    } catch {
+      setCopyStatus("Sélectionnez le texte pour le copier.");
+    }
+  }
+  const back = useRef<HTMLButtonElement>(null);
+  useLayoutEffect(() => {
+    if (draft.ready && !text && document.activeElement === document.body)
+      back.current?.focus();
+  }, [draft.ready, text]);
+  return (
+    <>
+      <p role="alert">
+        L’agent n’est plus disponible.
+        {text &&
+          " Vous pouvez copier le texte de votre brouillon ou l’effacer."}
+      </p>
+      {text && (
+        <label>
+          Texte du brouillon
+          <textarea autoFocus readOnly rows={9} value={text} />
+        </label>
+      )}
+      {draft.status}
+      {text && copyStatus && <small role="status">{copyStatus}</small>}
+      <div className="control-actions">
+        {text && (
+          <button className="primary" onClick={copy}>
+            Copier le texte
+          </button>
+        )}
+        <button ref={back} className="secondary" onClick={onBack}>
+          Retour
+        </button>
+      </div>
+    </>
+  );
+}
+
 function Composer({
   original,
   view,
@@ -108,6 +176,20 @@ function Composer({
     },
   );
   const t = view.templates.find((t) => t.id === plan.template);
+  const name = useRef<HTMLInputElement>(null);
+  const entered = useRef(false);
+  useLayoutEffect(() => {
+    if (!draft.ready || entered.current) return;
+    entered.current = true;
+    // On resume the dialog opens before its form is ready.
+    const active = document.activeElement;
+    if (
+      active === document.body ||
+      active === name.current?.closest("dialog")?.querySelector("header button")
+    )
+      name.current?.focus();
+  }, [draft.ready]);
+  const paused = original && !original.active;
   return (
     <form
       onSubmit={async (e) => {
@@ -150,6 +232,7 @@ function Composer({
         <label>
           Nom de l’agent
           <input
+            ref={name}
             required
             maxLength={100}
             value={plan.name}
@@ -300,10 +383,13 @@ function Composer({
           </>
         )}
         <p>
+          {paused && "L’agent restera en pause après l’enregistrement. "}
           {plan.rhythm === "change"
-            ? "Les nouveaux éléments sont détectés à partir de l’activation ou de la reprise, environ chaque minute."
-            : "Le premier rapport sera disponible dans " +
-              (plan.rhythm === "weekly" ? "sept jours." : "24 heures.")}{" "}
+            ? "La détection des nouveaux éléments se fera environ chaque minute " +
+              (paused ? "à partir de la reprise." : "à partir de l’activation.")
+            : "Le premier contrôle est prévu " +
+              (plan.rhythm === "weekly" ? "sept jours" : "24 heures") +
+              (paused ? " après la reprise." : " après l’enregistrement.")}{" "}
           Une analyse manuelle reste possible à tout moment.
         </p>
         <div className="control-actions">
@@ -339,7 +425,7 @@ export function MatterAgents({
   mid: string;
   refresh: () => Promise<void>;
   onDraft: (d: Draft) => void;
-  onProcedure: () => void;
+  onProcedure: (id?: string) => void;
 }) {
   const [open, show] = useState(false),
     [create, edit] = useState<string>(""),
@@ -347,8 +433,17 @@ export function MatterAgents({
   const [data, set] = useState<AgentView>(),
     [error, warn] = useState(""),
     [status, report] = useState("");
-  async function load(body?: object) {
+  const opener = useFocusReturn(busy);
+  const createButton = useRef<HTMLButtonElement>(null);
+  const [backTo, returnTo] = useState("");
+  function leaveForm() {
+    returnTo(data?.agents.some((a) => a.id === create) ? create : "new");
+    edit("");
+  }
+  async function load(body?: object, fallback?: HTMLElement | null) {
     if (busy) return false;
+    const active = document.activeElement;
+    opener.current = open && active instanceof HTMLElement ? active : null;
     lock(true);
     warn("");
     report("");
@@ -359,6 +454,7 @@ export function MatterAgents({
         body,
       );
       set(v);
+      if (fallback) opener.current = fallback;
       if (body) {
         window.dispatchEvent(new Event(event));
         report("Modifications enregistrées.");
@@ -390,11 +486,19 @@ export function MatterAgents({
     if (
       action === "remove" &&
       !window.confirm(
-        "Supprimer cet agent et ses rapports ? Les procédures déjà ouvertes restent dans le dossier.",
+        "Supprimer cet agent, ses rapports et son éventuel brouillon de modification ? Les procédures déjà ouvertes restent dans le dossier.",
       )
     )
       return;
-    void load({ action, id: a.id, version: a.version });
+    const fallback =
+      action === "remove"
+        ? createButton.current
+        : action === "review"
+          ? document.activeElement
+              ?.closest("article")
+              ?.querySelector<HTMLButtonElement>("[data-agent-run]")
+          : null;
+    void load({ action, id: a.id, version: a.version }, fallback);
   }
   return (
     <>
@@ -402,6 +506,7 @@ export function MatterAgents({
         className="text-button"
         onClick={() => {
           edit("");
+          returnTo("");
           void load();
         }}
       >
@@ -416,6 +521,7 @@ export function MatterAgents({
             if (!busy) {
               show(false);
               set(undefined);
+              returnTo("");
             }
           }}
         >
@@ -444,24 +550,24 @@ export function MatterAgents({
                 {create &&
                 create !== "new" &&
                 !data.agents.some((a) => a.id === create) ? (
-                  <p role="alert">
-                    L’agent n’est plus disponible.{" "}
-                    <button className="text-button" onClick={() => edit("")}>
-                      Retour
-                    </button>
-                  </p>
+                  <UnavailableAgent mid={mid} id={create} onBack={leaveForm} />
                 ) : create ? (
                   <Composer
                     original={data.agents.find((a) => a.id === create)}
                     view={data}
                     mid={mid}
-                    onCancel={() => edit("")}
+                    onCancel={leaveForm}
                     onCreate={load}
                   />
                 ) : (
                   <>
                     <div className="control-actions">
-                      <button className="primary" onClick={() => edit("new")}>
+                      <button
+                        ref={createButton}
+                        autoFocus={backTo === "new"}
+                        className="primary"
+                        onClick={() => edit("new")}
+                      >
                         Créer un agent
                       </button>
                       <button className="text-button" onClick={() => load()}>
@@ -528,26 +634,21 @@ export function MatterAgents({
                               </strong>
                               <p>{r.text}</p>
                               <div className="control-actions">
-                                {r.started ? (
+                                {(r.started || (!!p.template && !!r.count)) && (
                                   <button
-                                    className="text-button"
+                                    className={
+                                      r.started ? "text-button" : "secondary"
+                                    }
                                     onClick={() => {
+                                      if (!r.started) return act(a, "start");
                                       show(false);
-                                      onProcedure();
+                                      onProcedure(r.procedureId);
                                     }}
                                   >
-                                    Voir les procédures
+                                    {r.started
+                                      ? "Voir les procédures"
+                                      : "Lancer la procédure"}
                                   </button>
-                                ) : (
-                                  !!p.template &&
-                                  !!r.count && (
-                                    <button
-                                      className="secondary"
-                                      onClick={() => act(a, "start")}
-                                    >
-                                      Lancer la procédure
-                                    </button>
-                                  )
                                 )}
                                 {!r.draftId && (
                                   <button
@@ -584,6 +685,7 @@ export function MatterAgents({
                           )}
                           <div className="control-actions">
                             <button
+                              data-agent-run
                               className="secondary"
                               onClick={() => act(a, "run")}
                             >
@@ -598,6 +700,7 @@ export function MatterAgents({
                               {a.active ? "Suspendre" : "Reprendre"}
                             </button>
                             <button
+                              autoFocus={backTo === a.id}
                               className="text-button"
                               onClick={() => edit(a.id)}
                             >

@@ -107,6 +107,8 @@ test("Règles et ensembles du cabinet protègent l’assemblage Word et les rév
   process.env.DATA_DIR = dir;
   await import("../server/auth");
   const { db, list } = await import("../server/store");
+  const { saveInputDraft, readInputDrafts } =
+    await import("../server/input-drafts");
   t.after(() => {
     db.close();
     rmSync(dir, { recursive: true, force: true });
@@ -288,5 +290,72 @@ test("Règles et ensembles du cabinet protègent l’assemblage Word et les rév
   assert.equal(
     act("reader", () => list("drafts").length),
     before,
+  );
+
+  await t.test(
+    "Une saisie privée plus récente survit au conflit, à une règle invalide et au rejeu du guide",
+    () => {
+      const userId = randomUUID();
+      db.prepare(
+        "INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)",
+      ).run(userId, "admin-guide@example.test", "Test", "fiction");
+      db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+        userId,
+        ws,
+        "admin",
+      );
+      runWithAccess(
+        {
+          userId,
+          workspaceId: ws,
+          role: "admin",
+          sessionId: "test",
+          validate: () => true,
+        },
+        () => {
+          const owner = { userId, workspaceId: ws };
+          const current = getClauseGuide(service.id).guide;
+          const form = {
+            ...owner,
+            matterId: "",
+            key: "clause-guide:" + service.id,
+          };
+          const values = { form: { ...rules, revision: current.revision } };
+          saveInputDraft({ ...form, revision: 0, values });
+          const attempt = {
+            rules,
+            expected: current.revision,
+            inputDraft: { ...owner, revision: 1 },
+          };
+          saveInputDraft({ ...form, revision: 1, values });
+          assert.throws(() => saveClauseGuide(service.id, attempt), {
+            status: 409,
+          });
+          const changed = { ...attempt, inputDraft: { ...owner, revision: 2 } };
+          assert.throws(
+            () =>
+              saveClauseGuide(service.id, {
+                ...changed,
+                rules: {
+                  ...rules,
+                  required: [...rules.required, ...rules.required],
+                },
+              }),
+            { status: 400 },
+          );
+          assert.deepEqual(getClauseGuide(service.id).guide, current);
+          assert.deepEqual(readInputDrafts(form), { revision: 2, values });
+          const updated = saveClauseGuide(service.id, changed);
+          assert.equal(updated.guide.revision, current.revision + 1);
+          assert.deepEqual(readInputDrafts(form), {
+            revision: 3,
+            values: null,
+          });
+          saveInputDraft({ ...form, revision: 3, values });
+          assert.deepEqual(saveClauseGuide(service.id, changed), updated);
+          assert.deepEqual(readInputDrafts(form), { revision: 4, values });
+        },
+      );
+    },
   );
 });

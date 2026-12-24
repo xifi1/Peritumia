@@ -13,9 +13,11 @@ export function InternalDocument({
   onCreated: (copy: Draft) => Promise<void>;
 }) {
   const [head, setHead] = useState<DraftVersion>();
+  const [reviewed, setReviewed] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, fail] = useState("");
   async function prepare() {
+    setReviewed(false);
     fail("");
     setBusy(true);
     try {
@@ -61,9 +63,15 @@ export function InternalDocument({
         >
           <form
             className="modal-form"
+            onChange={(e) => {
+              if (e.target !== e.currentTarget.elements.namedItem("reviewed"))
+                setReviewed(false);
+            }}
             onSubmit={async (e) => {
               e.preventDefault();
+              if (!reviewed || disabled || busy) return;
               const form = new FormData(e.currentTarget);
+              setReviewed(false);
               setBusy(true);
               fail("");
               try {
@@ -107,12 +115,21 @@ export function InternalDocument({
               <textarea required name="text" rows={7} maxLength={100000} />
             </label>
             <label className="internal-check">
-              <input type="checkbox" required name="reviewed" /> J’ai vérifié le
-              destinataire, les extraits retenus et l’absence de contenu
-              confidentiel à écarter.
+              <input
+                type="checkbox"
+                required
+                name="reviewed"
+                checked={reviewed}
+                onChange={(e) => setReviewed(e.target.checked)}
+              />{" "}
+              J’ai vérifié le destinataire, les extraits retenus et l’absence de
+              contenu confidentiel à écarter.
             </label>
             {error && <p role="alert">{error}</p>}
-            <button className="primary" disabled={disabled || busy}>
+            <button
+              className="primary"
+              disabled={disabled || busy || !reviewed}
+            >
               Créer le projet relu
             </button>
           </form>

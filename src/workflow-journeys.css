@@ -120,6 +120,12 @@
 .team-template-editor label {
   overflow-wrap: anywhere;
 }
+.workflow-sheet details > summary {
+  min-height: 36px;
+  padding-block: 8px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
 .workflow-sheet .workflow-form-main .workflow-temporary,
 .team-template-editor .template-field .template-check {
   display: flex;
@@ -395,7 +401,7 @@
   background: var(--soft);
 }
 .assistant-page .input-hint {
-  font-size: 11px;
+  font-size: 12px;
 }
 .assistant-page .input-hint button {
   display: inline;
@@ -500,7 +506,7 @@
 }
 @media (max-width: 370px) {
   .assistant-page .composer-bottom {
-    padding-inline: 5px;
+    padding-inline-end: 5px;
     gap: 4px;
   }
   .assistant-page .composer-controls {
@@ -532,5 +538,23 @@
     height: 52px;
     padding-block: 6px;
     line-height: 1.4;
+  }
+}
+@media (max-height: 450px) and (min-width: 600px) {
+  .assistant-composer form:has(> .attachment-summary) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .assistant-composer form > :not(.attachment-chips, .attachment-summary) {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+  .assistant-composer .attachment-chips:has(+ .attachment-summary) {
+    flex-wrap: nowrap;
+    padding-right: 0;
+  }
+  .assistant-composer .attachment-summary {
+    margin-block-start: 6px;
   }
 }

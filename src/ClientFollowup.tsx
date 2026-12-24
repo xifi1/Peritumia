@@ -1,7 +1,13 @@
-import { useInputDraft, useResumeInput } from "./inputDrafts";
+import {
+  useInputDraft,
+  useResumeInput,
+  type ResumeRequest,
+} from "./inputDrafts";
+import { DraftPreview } from "./ResumeWork";
 import {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type FormEvent,
@@ -62,9 +68,36 @@ export default function ClientFollowup({
   const [busy, setBusy] = useState(false);
   const [reload, setReload] = useState(0);
   const [edit, setEdit] = useState<RequestedPiece>();
+  const [unavailable, setUnavailable] = useState<ResumeRequest>();
   const [letter, setLetter] = useState<ClientLetter["kind"]>();
   const [showList, setShowList] = useState(false);
   const [model, setModel] = useState("");
+  const addButton = useRef<HTMLButtonElement>(null);
+  const listButton = useRef<HTMLButtonElement>(null);
+  const requestList = useRef<HTMLUListElement>(null);
+  const nextFocus = useRef<(() => HTMLElement | null) | null>(null);
+  const errorMessage = useRef<HTMLParagraphElement>(null);
+  function editButton(id?: string) {
+    return (
+      (id &&
+        requestList.current?.querySelector<HTMLButtonElement>(
+          `[data-edit-request="${CSS.escape(id)}"]`,
+        )) ||
+      addButton.current
+    );
+  }
+  useLayoutEffect(() => {
+    if (busy || !nextFocus.current) return;
+    const target = errorMessage.current ?? nextFocus.current();
+    nextFocus.current = null;
+    // The disabled opener cannot receive the browser's native focus return.
+    // Respect anyone who moved on while the list was refreshing.
+    if (
+      document.activeElement === document.body ||
+      document.activeElement?.matches("dialog")
+    )
+      target?.focus();
+  }, [busy]);
   const requestDraft = useInputDraft(
     edit
       ? "client-request-" +
@@ -111,7 +144,12 @@ export default function ClientFollowup({
     });
     return () => activeRead.current?.abort();
   }, [readFollowup, refreshKey, reload]);
-  async function mutate(fn: () => Promise<unknown>) {
+  async function mutate(
+    fn: () => Promise<unknown>,
+    target: () => HTMLElement | null,
+  ) {
+    if (busy) return;
+    nextFocus.current = target;
     setBusy(true);
     setError("");
     try {
@@ -127,13 +165,28 @@ export default function ClientFollowup({
       setBusy(false);
     }
   }
-  function save(item: RequestedPiece) {
-    return mutate(() =>
-      api(path + "/requests", { ...item, expected: item.revision }),
+  function save(item: RequestedPiece, toggle?: HTMLButtonElement) {
+    return mutate(
+      () => api(path + "/requests", { ...item, expected: item.revision }),
+      () => (toggle?.isConnected ? toggle : editButton(item.id)),
+    );
+  }
+  function remove(item: RequestedPiece) {
+    const rows = data?.requests ?? [];
+    const index = rows.findIndex((r) => r.id === item.id);
+    const neighbor = rows[index + 1] ?? rows[index - 1];
+    return mutate(
+      () =>
+        api(
+          path + "/requests/" + item.id + "?revision=" + item.revision,
+          undefined,
+          "DELETE",
+        ),
+      () => editButton(neighbor?.id),
     );
   }
   const alert = error && (
-    <p role="alert" className="workflow-error">
+    <p ref={errorMessage} tabIndex={-1} role="alert" className="workflow-error">
       {error}{" "}
       <button
         type="button"
@@ -149,20 +202,24 @@ export default function ClientFollowup({
     </p>
   );
   const pending = data?.requests.filter((r) => !r.received).length ?? 0;
-  useResumeInput(matter.id, (key) => {
-    if (!data || readOnly || busy || edit || letter || showList) return;
+  useResumeInput(matter.id, (key, _, draft) => {
+    if (!data || readOnly || busy || edit || letter || showList || unavailable)
+      return;
     if (key === "client-request-list" && lists.length) {
       setModel(lists[0].id);
       setShowList(true);
     } else if (key === "client-letter-update") setLetter("update");
-    else if (key === "client-letter-reminder" && pending > 0)
-      setLetter("reminder");
+    else if (key === "client-letter-reminder") setLetter("reminder");
     else if (key === "client-request-new") setEdit(emptyRequest());
     else if (key.startsWith("client-request-")) {
       const row = data.requests.find(
         (r) => key === `client-request-${r.id}-${r.revision}`,
       );
       if (row) setEdit(row);
+      else if (key !== "client-request-list") {
+        setUnavailable(draft);
+        return true;
+      }
     }
   });
   return (
@@ -212,6 +269,7 @@ export default function ClientFollowup({
             {!readOnly && (
               <div className="matter-work-actions">
                 <button
+                  ref={addButton}
                   className="text-button"
                   disabled={busy}
                   onClick={() => {
@@ -223,6 +281,7 @@ export default function ClientFollowup({
                 </button>
                 {!!lists.length && (
                   <button
+                    ref={listButton}
                     className="text-button"
                     disabled={busy}
                     onClick={() => {
@@ -248,7 +307,7 @@ export default function ClientFollowup({
             {!data.requests.length && (
               <p>Aucun justificatif demandé pour ce dossier.</p>
             )}
-            <ul className="client-request-list">
+            <ul ref={requestList} className="client-request-list">
               {data.requests.map((r) => (
                 <li
                   key={r.id}
@@ -277,12 +336,15 @@ export default function ClientFollowup({
                             ? "Remettre en attente "
                             : "Marquer reçu ") + r.label
                         }
-                        onClick={() =>
-                          void save({
-                            ...r,
-                            received: !r.received,
-                            pieceId: null,
-                          })
+                        onClick={(event) =>
+                          void save(
+                            {
+                              ...r,
+                              received: !r.received,
+                              pieceId: null,
+                            },
+                            event.currentTarget,
+                          )
                         }
                       >
                         {r.received ? "Remettre en attente" : "Marquer reçu"}
@@ -291,6 +353,7 @@ export default function ClientFollowup({
                         type="button"
                         className="text-button"
                         disabled={busy}
+                        data-edit-request={r.id}
                         aria-label={"Modifier " + r.label}
                         onClick={() => {
                           setError("");
@@ -320,8 +383,17 @@ export default function ClientFollowup({
           onPiecesChanged={onPiecesChanged}
         />
       )}
+      {unavailable && (
+        <DraftPreview
+          draft={unavailable}
+          title="Ancienne demande de justificatif"
+          context="Le justificatif a été modifié ou retiré. Ce brouillon reste disponible en lecture seule."
+          onClose={() => setUnavailable(undefined)}
+        />
+      )}
       {edit && (
         <Modal
+          closeDisabled={busy}
           title={
             edit.revision
               ? "Modifier le justificatif"
@@ -333,9 +405,10 @@ export default function ClientFollowup({
         >
           <form
             className="piece-form"
+            inert={busy}
             onSubmit={(e) => {
               e.preventDefault();
-              void save(edit);
+              if (requestDraft.ready) void save(edit);
             }}
           >
             {requestDraft.status}
@@ -393,31 +466,24 @@ export default function ClientFollowup({
             )}
             {alert}
             <div className="button-row">
-              <button className="primary" disabled={busy}>
+              <button
+                className="primary"
+                disabled={busy || !requestDraft.ready}
+              >
                 Enregistrer le justificatif
               </button>
               {!!edit.revision && (
                 <button
                   type="button"
                   className="text-button"
-                  disabled={busy}
+                  disabled={busy || !requestDraft.ready}
                   onClick={() => {
                     if (
                       window.confirm(
                         "Retirer ce justificatif de la liste des pièces attendues ?",
                       )
                     )
-                      void mutate(() =>
-                        api(
-                          path +
-                            "/requests/" +
-                            edit.id +
-                            "?revision=" +
-                            edit.revision,
-                          undefined,
-                          "DELETE",
-                        ),
-                      );
+                      void remove(edit);
                   }}
                 >
                   Retirer de la liste
@@ -429,6 +495,7 @@ export default function ClientFollowup({
       )}
       {showList && (
         <Modal
+          closeDisabled={busy}
           title="Reprendre la liste d’un modèle"
           onClose={() => {
             if (!busy) setShowList(false);
@@ -436,10 +503,13 @@ export default function ClientFollowup({
         >
           <form
             className="piece-form"
+            inert={busy}
             onSubmit={(e) => {
               e.preventDefault();
-              void mutate(() =>
-                api(path + "/requests/apply", { templateId: model }),
+              if (!listDraft.ready) return;
+              void mutate(
+                () => api(path + "/requests/apply", { templateId: model }),
+                () => listButton.current,
               );
             }}
           >
@@ -467,7 +537,7 @@ export default function ClientFollowup({
               responsable.
             </p>
             {alert}
-            <button className="primary" disabled={busy}>
+            <button className="primary" disabled={busy || !listDraft.ready}>
               Ajouter les pièces au suivi
             </button>
           </form>
@@ -513,7 +583,7 @@ function LetterComposer({
   const groups = [...new Set(pending.map((r) => r.provider))];
   const firstGroup =
     groups.find((g) => g === "Client" || g === matter.client) ??
-    (kind === "reminder" ? groups[0] : "Client");
+    (kind === "reminder" ? (groups[0] ?? "Client") : "Client");
   const [group, setGroup] = useState(firstGroup);
   const [recipient, setRecipient] = useState(
     firstGroup === "Client" ? matter.client : firstGroup,
@@ -553,6 +623,37 @@ function LetterComposer({
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const [stale, setStale] = useState(false);
+  const letterError = useRef<HTMLParagraphElement>(null);
+  const lastAction = useRef<HTMLElement | null>(null);
+  const reviewField = useRef<HTMLTextAreaElement>(null);
+  const previewButton = useRef<HTMLButtonElement>(null);
+  const groupField = useRef<HTMLSelectElement>(null);
+  const reading = !!review;
+  const wasReading = useRef(false);
+  // A saved selection can outlive a change of provider or receipt of a piece.
+  // Only the checkboxes shown for this provider may contribute to a letter.
+  const visibleRequests = pending.filter((r) => r.provider === group);
+  const selectedRequests = visibleRequests.filter((r) =>
+    requestIds.includes(r.id),
+  );
+  const changedRequests = selectedRequests.length !== requestIds.length;
+  const outdatedReview =
+    !!review &&
+    (changedRequests ||
+      review.selection.recipient !== recipient ||
+      review.selection.requests.length !== selectedRequests.length ||
+      review.selection.requests.some(
+        (ref) =>
+          !selectedRequests.some(
+            (r) => r.id === ref.id && r.revision === ref.revision,
+          ),
+      ) ||
+      review.selection.facts.some(
+        (ref) =>
+          !data.facts.some(
+            (f) => f.id === ref.id && f.revision === ref.revision,
+          ),
+      ));
   // Never send the generated bearer token back in a privately saved letter,
   // even when its surrounding URL has been edited in the textarea.
   const generatedTokens = useRef(new Set<string>());
@@ -596,8 +697,66 @@ function LetterComposer({
   );
   const toggle = (values: string[], id: string) =>
     values.includes(id) ? values.filter((k) => k !== id) : [...values, id];
+  function changeGroup(provider: string) {
+    const customized =
+      recipient !== (group === "Client" ? matter.client : group) ||
+      actions ||
+      next ||
+      expectedAction ||
+      factIds.length ||
+      Object.keys(answers).length;
+    if (
+      customized &&
+      !window.confirm(
+        "Changer de destinataire effacera le texte saisi et les sélections de ce courrier. Continuer ?",
+      )
+    )
+      return;
+    setGroup(provider);
+    setRecipient(provider === "Client" ? matter.client : provider);
+    setFacts([]);
+    setRequests([]);
+    setActions("");
+    setNext("");
+    setExpectedAction("");
+    setAnswers({});
+    setError("");
+    setStale(false);
+  }
+  const canPreview =
+    autosave.ready &&
+    !busy &&
+    (kind !== "reminder" || selectedRequests.length > 0);
+  useLayoutEffect(() => {
+    if (busy || !autosave.ready) return;
+    const previous = lastAction.current;
+    lastAction.current = null;
+    if (wasReading.current === reading) {
+      if (
+        previous &&
+        (document.activeElement === document.body ||
+          document.activeElement?.matches("dialog"))
+      ) {
+        const target =
+          previous.isConnected && !previous.matches(":disabled")
+            ? previous
+            : reviewField.current;
+        (letterError.current ?? target)?.focus();
+      }
+      return;
+    }
+    wasReading.current = reading;
+    if (reading) reviewField.current?.focus();
+    else if (canPreview) previewButton.current?.focus();
+    else groupField.current?.focus();
+  }, [reading, busy, autosave.ready, canPreview]);
   const model = templates.find((t) => t.id === paper);
   async function execute(fn: () => Promise<void>) {
+    if (busy) return;
+    lastAction.current =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
     setBusy(true);
     setError("");
     setCopied(false);
@@ -612,6 +771,7 @@ function LetterComposer({
   }
   function preview(e: FormEvent) {
     e.preventDefault();
+    if (!canPreview) return;
     const ref = ({ id, revision }: { id: string; revision: number }) => ({
       id,
       revision,
@@ -620,13 +780,15 @@ function LetterComposer({
       kind,
       recipient,
       facts: data.facts.filter((f) => factIds.includes(f.id)).map(ref),
-      requests: pending.filter((r) => requestIds.includes(r.id)).map(ref),
+      requests: selectedRequests.map(ref),
       actions,
       next,
       expectedAction,
     };
     void execute(async () => {
       const { text } = await api<{ text: string }>(path + "/letter", selection);
+      if (changedRequests) setRequests(selection.requests.map((r) => r.id));
+      setStale(false);
       setReview({ selection, text });
     });
   }
@@ -663,7 +825,12 @@ function LetterComposer({
   const messages = (
     <>
       {error && (
-        <p role="alert" className="workflow-error">
+        <p
+          role="alert"
+          ref={letterError}
+          tabIndex={-1}
+          className="workflow-error"
+        >
           {error}
           {stale && (
             <button type="button" className="text-button" onClick={onReload}>
@@ -677,6 +844,8 @@ function LetterComposer({
   );
   return (
     <Modal
+      workspace
+      closeDisabled={busy}
       title={
         kind === "update"
           ? "Point d’étape client"
@@ -687,23 +856,40 @@ function LetterComposer({
         if (!busy) onClose();
       }}
     >
-      {autosave.status}
       {!review ? (
-        <form className="piece-form" onSubmit={preview}>
+        <form
+          inert={busy}
+          className="piece-form client-letter"
+          onSubmit={preview}
+        >
+          {autosave.status}
+          {kind === "reminder" && !pending.length ? (
+            <p role="status">
+              Toutes les demandes ont été traitées ou retirées. Ce brouillon ne
+              peut plus servir à une relance.
+            </p>
+          ) : (
+            changedRequests && (
+              <p role="alert" className="workflow-error">
+                Vérifiez les justificatifs et le destinataire. Les demandes
+                retirées, déjà reçues ou confiées à une autre personne sont
+                exclues du courrier.
+              </p>
+            )
+          )}
           {groups.length > 0 && (
             <label>
               Pièces attendues de
               <select
+                ref={groupField}
                 value={group}
-                onChange={(e) => {
-                  const g = e.target.value;
-                  setGroup(g);
-                  setRequests(
-                    pending.filter((r) => r.provider === g).map((r) => r.id),
-                  );
-                  setRecipient(g === "Client" ? matter.client : g);
-                }}
+                onChange={(e) => changeGroup(e.target.value)}
               >
+                {group !== firstGroup && !groups.includes(group) && (
+                  <option value={group} disabled>
+                    {group} · aucune pièce en attente
+                  </option>
+                )}
                 {[...new Set([firstGroup, ...groups])].map((g) => (
                   <option key={g}>{g}</option>
                 ))}
@@ -788,21 +974,26 @@ function LetterComposer({
               </label>
             </>
           )}
-          {pending.some((r) => r.provider === group) && (
+          {visibleRequests.length > 0 && (
             <fieldset className="template-field">
               <legend>Justificatifs à demander</legend>
-              {pending
-                .filter((r) => r.provider === group)
-                .map((r) => (
-                  <label key={r.id} className="template-check">
-                    <input
-                      type="checkbox"
-                      checked={requestIds.includes(r.id)}
-                      onChange={() => setRequests(toggle(requestIds, r.id))}
-                    />
-                    {r.label}
-                  </label>
-                ))}
+              {visibleRequests.map((r) => (
+                <label key={r.id} className="template-check">
+                  <input
+                    type="checkbox"
+                    checked={requestIds.includes(r.id)}
+                    onChange={() =>
+                      setRequests(
+                        toggle(
+                          selectedRequests.map((item) => item.id),
+                          r.id,
+                        ),
+                      )
+                    }
+                  />
+                  {r.label}
+                </label>
+              ))}
             </fieldset>
           )}
           <label>
@@ -816,17 +1007,31 @@ function LetterComposer({
           </label>
           {messages}
           <button
+            ref={previewButton}
             className="primary"
-            disabled={busy || (kind === "reminder" && !requestIds.length)}
+            disabled={!canPreview}
           >
             Relire le courrier
           </button>
         </form>
       ) : (
-        <div className="piece-form">
+        <div inert={busy} className="piece-form client-letter">
+          {autosave.status}
+          {outdatedReview && (
+            <p role="alert" className="workflow-error" id="old-client-letter">
+              Ce brouillon correspond à une ancienne sélection. Revenez aux
+              éléments sélectionnés et vérifiez le destinataire avant de
+              préparer un nouveau courrier.
+            </p>
+          )}
           <label>
             Courrier à relire
             <textarea
+              ref={reviewField}
+              readOnly={outdatedReview}
+              aria-describedby={
+                outdatedReview ? "old-client-letter" : undefined
+              }
               rows={11}
               maxLength={180000}
               value={review.text}
@@ -861,7 +1066,7 @@ function LetterComposer({
               <button
                 type="button"
                 className="secondary"
-                disabled={busy || stale}
+                disabled={busy || stale || outdatedReview}
                 onClick={() =>
                   void execute(async () => {
                     const link = await makeDepositLink(
@@ -929,7 +1134,7 @@ function LetterComposer({
           <div className="button-row">
             <button
               className="secondary"
-              disabled={busy || !review.text.trim() || stale}
+              disabled={busy || !review.text.trim() || stale || outdatedReview}
               onClick={() =>
                 void execute(async () => {
                   await api(path + "/letter", review.selection);
@@ -943,7 +1148,7 @@ function LetterComposer({
             </button>
             <button
               className="primary"
-              disabled={busy || !review.text.trim() || stale}
+              disabled={busy || !review.text.trim() || stale || outdatedReview}
               onClick={() => void execute(download)}
             >
               Télécharger le courrier Word

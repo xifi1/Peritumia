@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Réservez la [RC2](rc2.md) aux essais sur données fictives. Pour passer de la [RC1](rc1.md) à la RC2, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
+Réservez les versions candidates aux essais sur données fictives. Pour passer de la [RC2](rc2.md) à la RC3, [répétez la mise à niveau et le retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
@@ -24,7 +24,7 @@ Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au
 
 Avec le [kit Compose RC2](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
 
-Pour **construire la RC2** sur un serveur neuf, placez-vous à la racine des [sources RC2](rc2.md). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante pour préparer la construction depuis les sources.
+Pour **construire la RC3** sur un serveur neuf, placez-vous à la racine des [sources RC3](rc3.md#essayer-la-révision-candidate). Omettez `--docker-hub` pour éviter de sélectionner la RC2. Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante pour préparer la construction depuis les sources.
 
 ```sh
 ./scripts/peritumia-server.sh init

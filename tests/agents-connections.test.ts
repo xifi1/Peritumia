@@ -158,6 +158,7 @@ test("Agents et connexions · droits, déclenchements, rotation et agenda Micros
     assert.match(a.report!.text, /Durand <test> · 1/);
     assert.equal(a.report!.started, true);
     assert.equal(procedureView(mid).runs.length, 1);
+    assert.equal(a.report!.procedureId, procedureView(mid).runs[0].id);
     assert.throws(
       () => changeAgent(mid, { id, action: "start", version: a.version }),
       { status: 409 },

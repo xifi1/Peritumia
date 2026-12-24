@@ -1,5 +1,120 @@
-import { test, expect, seedModel } from "./fixtures";
+import { cabinetTest, test, expect, seedModel } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
+
+cabinetTest(
+  "Trame Word · une fiche modifiée dans un autre onglet reste intacte",
+  async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 844 });
+    await page.goto("/app");
+    await page
+      .getByRole("button", { name: "Parcourir les modèles", exact: true })
+      .click();
+    const search = page.getByLabel("Rechercher un modèle");
+    await search.fill("accord de confidentialite");
+    const card = page
+      .locator(".workflow-item")
+      .filter({ hasText: "Accord de confidentialité" });
+    await card.press("Enter");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.getByLabel("Dossier de travail")).toBeFocused();
+    const assemble = dialog.getByRole("button", {
+      name: "Assembler avec le clausier",
+    });
+    await assemble.press("Enter");
+    await dialog
+      .getByRole("button", { name: "Retour à la préparation" })
+      .press("Enter");
+    await expect(assemble).toBeFocused();
+    const fields = dialog.locator(
+      ".workflow-fields textarea[required],.workflow-fields input[required]",
+    );
+    const count = await fields.count();
+    expect(count).toBeGreaterThanOrEqual(3);
+    for (let n = 0; n < count; n++)
+      await fields.nth(n).fill("Projet initial " + n);
+    const scope = {
+      userId: "",
+      workspaceId: "",
+      matterId: "",
+      key: "workflow:accord-confidentialite",
+    };
+    const newer = {
+      answers: { parties: "Nouvelle saisie conservée" },
+      documentIds: [],
+      guided: true,
+    };
+    await page.route(
+      "**/api/drafts",
+      async (route) => {
+        const { workflowDraft } = route.request().postDataJSON();
+        scope.userId = workflowDraft.userId;
+        scope.workspaceId = workflowDraft.workspaceId;
+        const change = await page.request.post("/api/input-drafts", {
+          headers,
+          data: { ...scope, revision: workflowDraft.revision, values: newer },
+        });
+        expect(change.ok()).toBe(true);
+        await route.continue();
+      },
+      { times: 1 },
+    );
+    const response = page.waitForResponse(
+      (r) =>
+        r.request().method() === "POST" &&
+        new URL(r.url()).pathname === "/api/drafts",
+    );
+    await dialog
+      .getByRole("button", { name: "Créer une trame Word" })
+      .press("Enter");
+    expect((await response).status()).toBe(409);
+    await expect(dialog.getByRole("alert")).toBeFocused();
+    await expect(fields.first()).toHaveValue("Projet initial 0");
+    const read = await page.request.get("/api/input-drafts", {
+      headers,
+      params: scope,
+    });
+    expect((await read.json()).values).toEqual(newer);
+    const state = await (
+      await page.request.get("/api/state", { headers })
+    ).json();
+    expect(state.drafts).toHaveLength(0);
+    // A second edit exposes the autosave conflict. Prevent submission of
+    // the old answers with the revision about to arrive from the server.
+    await fields.first().fill("Modification après conflit");
+    const reload = dialog.getByRole("button", {
+      name: "Recharger la version enregistrée",
+    });
+    await expect(reload).toBeVisible();
+    let release!: () => void;
+    const delayed = new Promise<void>((done) => {
+      release = done;
+    });
+    const reading = page.waitForRequest("**/api/input-drafts?*");
+    await page.route(
+      "**/api/input-drafts?*",
+      async (route) => {
+        await delayed;
+        await route.continue();
+      },
+      { times: 1 },
+    );
+    const create = dialog.getByRole("button", { name: "Créer une trame Word" });
+    try {
+      page.once("dialog", (prompt) => prompt.accept());
+      await reload.click();
+      await reading;
+      await expect(create).toBeDisabled({ timeout: 1500 });
+      await expect(fields.first()).toBeDisabled();
+    } finally {
+      release();
+    }
+    await expect(fields.first()).toHaveValue(newer.answers.parties);
+    await expect(create).toBeEnabled();
+    await page.keyboard.press("Escape");
+    await expect(card).toBeFocused();
+    await expect(search).toHaveValue("accord de confidentialite");
+  },
+);
 
 test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", async ({
   page,
@@ -149,7 +264,9 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
     .getByRole("button", { name: "Envoyer la demande", exact: true })
     .click();
   const payload = modal.locator("details").filter({
-    has: page.getByText("Voir le contenu complet du premier envoi", { exact: true }),
+    has: page.getByText("Voir le contenu complet du premier envoi", {
+      exact: true,
+    }),
   });
   await payload.locator("summary").click();
   await expect(payload).toContainText(filenameA);
@@ -162,7 +279,9 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
   await expect(payload).not.toContainText("100 euros");
   await expect(payload).toContainText(filenameB);
   await expect(payload).toContainText("200 euros");
-  await modal.getByRole("button", { name: "Rétablir le passage initial" }).click();
+  await modal
+    .getByRole("button", { name: "Rétablir le passage initial" })
+    .click();
   await expect(payload).toContainText(filenameA);
   await expect(payload).toContainText("100 euros");
   await page.getByRole("button", { name: "Confirmer l’envoi" }).click();

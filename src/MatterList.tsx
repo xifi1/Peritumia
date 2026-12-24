@@ -26,12 +26,25 @@ type Props = {
   onMatter: (id: string) => void;
 };
 
-function Empty({ title, description }: { title: string; description: string }) {
+function Empty({
+  title,
+  description,
+  onReset,
+}: {
+  title: string;
+  description: string;
+  onReset?: () => void;
+}) {
   return (
     <div className="empty">
       <FileText size={32} weight="thin" />
       <h2>{title}</h2>
       <p>{description}</p>
+      {onReset && (
+        <button className="secondary" onClick={onReset}>
+          Voir tous les dossiers actifs
+        </button>
+      )}
     </div>
   );
 }
@@ -78,6 +91,11 @@ export function MatterList({
   }, [pieces]);
   const query = normalize(filter);
   const words = query.split(" ");
+  function resetToActive() {
+    setShowClosed(false);
+    setFilter("");
+    searchRef.current?.focus();
+  }
   const matches = entries.filter(
     ({ matter, index }) =>
       !!matter.closedAt === showClosed &&
@@ -177,11 +195,13 @@ export function MatterList({
         <Empty
           title="Aucun dossier trouvé"
           description="Vérifiez la recherche ou changez de filtre entre les dossiers actifs et clos."
+          onReset={resetToActive}
         />
       ) : showClosed ? (
         <Empty
           title="Aucun dossier clos"
           description="Les dossiers clôturés apparaîtront ici."
+          onReset={resetToActive}
         />
       ) : entries.length ? (
         <Empty

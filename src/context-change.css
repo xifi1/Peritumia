@@ -1,0 +1,50 @@
+.context-change > p,
+.modal-form.piece-picker > p {
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.context-change .modal-footer {
+  flex-wrap: wrap;
+}
+.home-composer .request-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.request-context > span {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.request-context .text-button {
+  min-height: 34px;
+  white-space: normal;
+  text-align: left;
+}
+.piece-picker fieldset {
+  min-width: 0;
+  padding: 0;
+  margin: 0 0 16px;
+  border: none;
+}
+.piece-picker legend {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0;
+  color: var(--ink);
+}
+.piece-picker :is(legend, .piece-checkbox span) {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.piece-picker .piece-checkbox :is(input, svg) {
+  flex: none;
+}

@@ -4,6 +4,7 @@ import type {
   PublicKeyCredentialRequestOptionsJSON,
 } from "@simplewebauthn/browser";
 import { api } from "./api";
+import { focusRow, useFocusReturn } from "./components";
 import "./account-security.css";
 
 type Dashboard = {
@@ -155,6 +156,7 @@ export function IdentityConfirmation() {
             Mot de passe actuel
             <input
               name="password"
+              autoFocus
               autoComplete="current-password"
               required
               type="password"
@@ -163,7 +165,12 @@ export function IdentityConfirmation() {
           </label>
         )}
         {error && (
-          <p className="account-error" role="alert">
+          <p
+            className="account-error"
+            role="alert"
+            tabIndex={-1}
+            ref={focusRow}
+          >
             {error}
           </p>
         )}
@@ -171,7 +178,12 @@ export function IdentityConfirmation() {
           <button type="button" className="secondary" onClick={cancel}>
             Annuler
           </button>
-          <button type="submit" className="primary" disabled={!method || busy}>
+          <button
+            type="submit"
+            className="primary"
+            disabled={!method || busy}
+            ref={method === "key" ? focusRow : undefined}
+          >
             {method === "key" ? "Utiliser ma clé" : "Confirmer"}
           </button>
         </div>
@@ -273,7 +285,10 @@ export default function AccountSecurity({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
-  const [adding, setAdding] = useState(false);
+  const [adding, setAdding] = useState<"closed" | "open" | "cancelled">(
+    "closed",
+  );
+  const refresh = useFocusReturn(busy);
   useEffect(() => {
     let live = true;
     void api<Dashboard>("/account/security")
@@ -294,10 +309,12 @@ export default function AccountSecurity({
     setNotice("");
     try {
       await work?.();
-      setNotice(message);
+      if (work) setNotice(message);
       if (work) onChange?.();
       setData(await api<Dashboard>("/account/security"));
+      if (!work) setNotice(message);
     } catch (e: any) {
+      refresh.current = null;
       setError(e.message);
     } finally {
       setBusy(false);
@@ -310,14 +327,21 @@ export default function AccountSecurity({
   return (
     <div className="identity-panels">
       {error && (
-        <p className="account-error" role="alert">
+        <p className="account-error" role="alert" tabIndex={-1} ref={focusRow}>
           {error}
         </p>
       )}
-      {notice && <p role="status">{notice}</p>}
+      {notice && (
+        <p role="status" tabIndex={-1} ref={focusRow}>
+          {notice}
+        </p>
+      )}
       {!data ? (
         error ? (
-          <button className="secondary" onClick={() => void act()}>
+          <button
+            className="secondary"
+            onClick={() => void act(undefined, "Accès actualisés.")}
+          >
             Actualiser mes accès
           </button>
         ) : (
@@ -385,7 +409,7 @@ export default function AccountSecurity({
                   </>
                 )}
               </p>
-            ) : adding ? (
+            ) : adding === "open" ? (
               <form
                 onSubmit={(event) => {
                   event.preventDefault();
@@ -397,7 +421,7 @@ export default function AccountSecurity({
                     );
                     const answer = await proof(mfa);
                     await api("/account/keys/complete", { ...answer, name });
-                    setAdding(false);
+                    setAdding("closed");
                   }, "Clé enregistrée. Vos autres sessions sont fermées.");
                 }}
               >
@@ -405,6 +429,8 @@ export default function AccountSecurity({
                   Nom de la clé
                   <input
                     name="name"
+                    autoFocus
+                    disabled={busy}
                     required
                     maxLength={64}
                     placeholder="Ex. Clé de secours"
@@ -420,7 +446,10 @@ export default function AccountSecurity({
                     className="secondary"
                     type="button"
                     disabled={busy}
-                    onClick={() => setAdding(false)}
+                    onClick={() => {
+                      setError("");
+                      setAdding("cancelled");
+                    }}
                   >
                     Annuler
                   </button>
@@ -433,7 +462,12 @@ export default function AccountSecurity({
               <button
                 className="secondary"
                 disabled={busy || data.keys.length >= 10}
-                onClick={() => setAdding(true)}
+                ref={adding === "cancelled" ? focusRow : undefined}
+                onClick={() => {
+                  setError("");
+                  setNotice("");
+                  setAdding("open");
+                }}
               >
                 Ajouter une clé d’accès
               </button>
@@ -479,7 +513,10 @@ export default function AccountSecurity({
             <button
               className="secondary"
               disabled={busy}
-              onClick={() => void act()}
+              onClick={(event) => {
+                refresh.current = event.currentTarget;
+                void act();
+              }}
             >
               Actualiser les sessions
             </button>

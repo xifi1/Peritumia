@@ -1,0 +1,33 @@
+.questionnaire {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#root .questionnaire label.portal-check input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.questionnaire label.portal-check > span {
+  min-width: 0;
+}
+.questionnaire .portal-fields > div > label + label {
+  margin-top: 0.6rem;
+}
+.questionnaire :is(ul, ol) {
+  padding-inline-start: 1.4rem;
+}
+.questionnaire
+  :is([role="alert"], [role="status"], [data-revoked]):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .questionnaire :is(.primary, .secondary, .text-button, summary) {
+    min-height: 44px;
+    white-space: normal;
+    max-width: 100%;
+  }
+  .questionnaire :is(.primary, .secondary) {
+    width: 100%;
+  }
+}

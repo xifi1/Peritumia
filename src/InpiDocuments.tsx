@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type {
   PDFDocumentProxy,
   PDFDocumentLoadingTask,
   RenderTask,
 } from "pdfjs-dist";
-import { Busy, Modal } from "./components";
+import { Busy, Modal, focusRow } from "./components";
 import { api } from "./api";
 import { useInpiStatus, inpiEnvironments } from "./InpiSettings";
 import type {
@@ -32,6 +32,17 @@ const kinds = { act: "Acte", accounts: "Comptes annuels" };
 const stamp = (doc: InpiDocument) =>
   (doc.date || doc.closingDate || doc.updatedAt || "").slice(0, 10);
 const date = (v: string) => v.slice(0, 10).split("-").reverse().join("/");
+// Annual accounts for different fiscal years often share exactly the same title.
+function reference(doc: InpiDocument) {
+  return [
+    doc.date && "Dépôt du " + date(doc.date),
+    doc.closingDate && "Clôture le " + date(doc.closingDate),
+    doc.updatedAt && "Mis à jour le " + date(doc.updatedAt),
+    "Référence " + doc.id,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
 const same = (a: InpiDocument, b: InpiDocument) =>
   a.id === b.id && a.kind === b.kind;
 const requestBody = ({ doc, environment }: Preview) => ({
@@ -68,6 +79,8 @@ function CompanyDocuments({
   const [revision, refresh] = useState(0);
   const [archiveError, setArchiveError] = useState("");
   const [kind, setKind] = useState("");
+  const kindSelect = useRef<HTMLSelectElement>(null);
+  const consulting = useRef(false);
   const [from, setFrom] = useState("");
   const [to, setTo] = useState("");
   const [query, setQuery] = useState("");
@@ -91,6 +104,11 @@ function CompanyDocuments({
     }) ?? [];
   const load = useRef<AbortController | null>(null);
   useEffect(() => () => load.current?.abort(), []);
+  useLayoutEffect(() => {
+    if (!list || !consulting.current) return;
+    consulting.current = false;
+    kindSelect.current?.focus();
+  }, [list]);
   useEffect(() => {
     const c = new AbortController();
     setArchiveError("");
@@ -108,6 +126,7 @@ function CompanyDocuments({
     setTo("");
     setKind("");
     setQuery("");
+    kindSelect.current?.focus();
   }
   async function consult() {
     if (!status?.configured || busy) return;
@@ -115,7 +134,6 @@ function CompanyDocuments({
     setError("");
     setNotice("");
     setList(undefined);
-    clearFilters();
     const c = new AbortController();
     load.current = c;
     try {
@@ -133,6 +151,7 @@ function CompanyDocuments({
         throw new Error(
           "La liste reçue ne correspond pas à cette entreprise ou à cet environnement.",
         );
+      consulting.current = true;
       setList(response);
     } catch (e) {
       if (!c.signal.aborted) setError((e as Error).message);
@@ -219,6 +238,7 @@ function CompanyDocuments({
               <span>
                 {doc.number && "N° " + doc.number + " · "}
                 {doc.title}
+                <small>{reference(doc)}</small>
                 <small>
                   {inpiEnvironments[doc.environment]} · Importé le{" "}
                   {date(doc.importedAt)}
@@ -227,6 +247,7 @@ function CompanyDocuments({
               <button
                 type="button"
                 className="secondary"
+                aria-description={reference(doc)}
                 onClick={() =>
                   setPreview({
                     doc,
@@ -287,14 +308,18 @@ function CompanyDocuments({
         </>
       )}
       {error && !pending && (
-        <p role="alert" className="company-error">
+        <p role="alert" className="company-error" tabIndex={-1} ref={focusRow}>
           {error}
         </p>
       )}
-      {notice && <p role="status">{notice}</p>}
+      {notice && (
+        <p role="status" tabIndex={-1} ref={focusRow}>
+          {notice}
+        </p>
+      )}
       {list &&
         (list.documents.length === 0 ? (
-          <p role="status">
+          <p role="status" tabIndex={-1} ref={focusRow}>
             Aucun document public trouvé pour cette entreprise.
           </p>
         ) : (
@@ -302,7 +327,11 @@ function CompanyDocuments({
             <div className="inpi-filters">
               <label>
                 Type de document
-                <select value={kind} onChange={(e) => setKind(e.target.value)}>
+                <select
+                  ref={kindSelect}
+                  value={kind}
+                  onChange={(e) => setKind(e.target.value)}
+                >
                   <option value="">Tous les types</option>
                   <option value="act">Actes</option>
                   <option value="accounts">Comptes annuels</option>
@@ -335,9 +364,9 @@ function CompanyDocuments({
               </label>
             </div>
             <div className="company-line">
-              <span className="company-help">
+              <span className="company-help" role="status">
                 {visible.length} / {list.documents.length} documents · Date du
-                document ou, à défaut, de clôture ou de mise à jour
+                dépôt ou, à défaut, de clôture ou de mise à jour
               </span>
               <button
                 type="button"
@@ -361,12 +390,9 @@ function CompanyDocuments({
                     <article key={doc.kind + "/" + doc.id}>
                       <strong>{doc.title}</strong>
                       <p className="company-help">
-                        {kinds[doc.kind]}
-                        {doc.date && " · Document du " + date(doc.date)}
-                        {doc.closingDate &&
-                          " · Clôture le " + date(doc.closingDate)}
-                        {doc.updatedAt &&
-                          " · Mis à jour le " + date(doc.updatedAt)}
+                        {doc.title !== kinds[doc.kind] &&
+                          kinds[doc.kind] + " · "}
+                        {reference(doc)}
                       </p>
                       <div className="company-controls">
                         {doc.pieceId ? (
@@ -376,6 +402,7 @@ function CompanyDocuments({
                               type="button"
                               className="secondary"
                               aria-label={"Relire le PDF de " + doc.title}
+                              aria-description={reference(doc)}
                               onClick={() =>
                                 setPreview({ ...item, stored: doc.pieceId })
                               }
@@ -389,6 +416,7 @@ function CompanyDocuments({
                               type="button"
                               className="secondary"
                               aria-label={"Aperçu de " + doc.title}
+                              aria-description={reference(doc)}
                               onClick={() => setPreview(item)}
                             >
                               Aperçu
@@ -398,6 +426,7 @@ function CompanyDocuments({
                                 type="button"
                                 className="primary"
                                 aria-label={"Importer " + doc.title}
+                                aria-description={reference(doc)}
                                 onClick={() => confirmImport(item)}
                               >
                                 Importer
@@ -428,6 +457,7 @@ function CompanyDocuments({
       {pending && (
         <Modal
           title="Importer une pièce INPI"
+          closeDisabled={!!busy}
           onClose={() => {
             if (!busy) {
               setPending(undefined);
@@ -437,6 +467,7 @@ function CompanyDocuments({
         >
           <div className="inpi-modal">
             <strong>{pending.doc.title}</strong>
+            <p className="company-help">{reference(pending.doc)}</p>
             {pending.environment === "sandbox" && (
               <p className="company-caution">
                 Préproduction INPI · Vous allez ajouter un document d’essai au
@@ -449,7 +480,12 @@ function CompanyDocuments({
               personnes autorisées à consulter le dossier y auront accès.
             </p>
             {error && (
-              <p role="alert" className="company-error">
+              <p
+                role="alert"
+                className="company-error"
+                tabIndex={-1}
+                ref={focusRow}
+              >
                 {error}
               </p>
             )}
@@ -457,6 +493,7 @@ function CompanyDocuments({
               <button
                 type="button"
                 className="secondary"
+                ref={focusRow}
                 disabled={!!busy}
                 onClick={() => {
                   setPending(undefined);
@@ -498,10 +535,42 @@ function PdfPreview({
   const [error, setError] = useState("");
   const [drawing, setDrawing] = useState(true);
   const canvas = useRef<HTMLCanvasElement>(null);
+  const previous = useRef<HTMLButtonElement>(null);
+  const next = useRef<HTMLButtonElement>(null);
+  const counter = useRef<HTMLSpanElement>(null);
+  const direction = useRef<"previous" | "next" | null>(null);
+  useLayoutEffect(() => {
+    if (drawing || !pdf || !direction.current) return;
+    const forward = direction.current === "next";
+    direction.current = null;
+    if (document.activeElement !== counter.current) return;
+    const control =
+      (forward && page < pdf.numPages) || page === 1 ? next : previous;
+    control.current?.focus();
+  }, [drawing, pdf, page]);
+  function turn(forward: boolean) {
+    if (
+      drawing ||
+      direction.current ||
+      !pdf ||
+      (forward ? page >= pdf.numPages : page <= 1)
+    )
+      return;
+    direction.current = forward ? "next" : "previous";
+    // Both navigation controls are disabled while the new page is drawn.
+    // Keep a stable focus target until the user moves or drawing completes.
+    counter.current?.focus();
+    setDrawing(true);
+    setPage((old) => old + (forward ? 1 : -1));
+  }
   useEffect(() => {
     const c = new AbortController();
     let task: PDFDocumentLoadingTask | undefined;
     async function load() {
+      // Strict Mode can mount and immediately discard this effect. Avoid
+      // starting a second request to the registry for the same preview.
+      await Promise.resolve();
+      if (c.signal.aborted) return;
       const url =
         "/api" +
         base +
@@ -517,10 +586,10 @@ function PdfPreview({
         body: item.stored ? undefined : JSON.stringify(requestBody(item)),
         signal: c.signal,
       });
-      if (!response.ok)
-        throw new Error(
-          (await response.json()).error || "La lecture de ce PDF a échoué.",
-        );
+      if (!response.ok) {
+        const detail = await response.json().catch(() => null);
+        throw new Error(detail?.error || "La lecture de ce PDF a échoué.");
+      }
       if (
         !response.headers
           .get("content-type")
@@ -570,6 +639,7 @@ function PdfPreview({
         node.height = Math.ceil(viewport.height);
         render = sheet.render({ canvas: node, viewport });
         await render.promise;
+        render = undefined;
         if (current) setDrawing(false);
       })
       .catch(() => {
@@ -586,11 +656,17 @@ function PdfPreview({
         <strong>
           {item.doc.title} · {inpiEnvironments[item.environment]}
         </strong>
+        <p className="company-help">{reference(item.doc)}</p>
         {item.stored && (
           <p className="company-help">PDF conservé dans le dossier</p>
         )}
         {error ? (
-          <p className="company-error" role="alert">
+          <p
+            className="company-error"
+            role="alert"
+            tabIndex={-1}
+            ref={focusRow}
+          >
             {error}
           </p>
         ) : !pdf ? (
@@ -602,19 +678,21 @@ function PdfPreview({
                 <button
                   type="button"
                   className="secondary"
+                  ref={previous}
                   disabled={page <= 1 || drawing}
-                  onClick={() => setPage(page - 1)}
+                  onClick={() => turn(false)}
                 >
                   Précédente
                 </button>
-                <span>
+                <span ref={counter} role="status" tabIndex={-1}>
                   {page} / {pdf.numPages}
                 </span>
                 <button
                   type="button"
                   className="secondary"
+                  ref={next}
                   disabled={page >= pdf.numPages || drawing}
-                  onClick={() => setPage(page + 1)}
+                  onClick={() => turn(true)}
                 >
                   Suivante
                 </button>
@@ -631,7 +709,14 @@ function PdfPreview({
                 </select>
               </label>
             </div>
-            <div className="inpi-sheet" key={page} aria-busy={drawing}>
+            <div
+              className="inpi-sheet"
+              key={page}
+              aria-busy={drawing}
+              role="region"
+              aria-label="Lecture du PDF INPI"
+              tabIndex={0}
+            >
               {drawing && <Busy text="Affichage de la page…" />}
               <canvas
                 ref={canvas}
@@ -647,7 +732,12 @@ function PdfPreview({
             Fermer l’aperçu
           </button>
           {!error && onImport && pdf && (
-            <button type="button" className="primary" onClick={onImport}>
+            <button
+              type="button"
+              className="primary"
+              disabled={drawing}
+              onClick={onImport}
+            >
               Importer ce document
             </button>
           )}

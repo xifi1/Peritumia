@@ -44,6 +44,8 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
     rmSync(dir, { recursive: true, force: true });
   });
   const { changeClause } = await import("../server/clauses");
+  const { readInputDrafts, saveInputDraft } =
+    await import("../server/input-drafts");
   const { assembleContract } = await import("../server/contract-assembly");
   const { publishTemplate, inspectTemplateUpload } =
     await import("../server/team-templates");
@@ -126,6 +128,81 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
     const zip = await JSZip.loadAsync(Buffer.from(version.base64!, "base64"));
     return zip.file("word/document.xml")!.async("string");
   }
+
+  await t.test(
+    "Les deux brouillons sont consommés avec le contrat, jamais au détriment d’une saisie concurrente",
+    async () => {
+      const owner = { userId: randomUUID(), workspaceId: workspace };
+      db.prepare(
+        "INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)",
+      ).run(owner.userId, "assembleur@example.test", "Test", "fixture");
+      db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+        owner.userId,
+        workspace,
+        "editor",
+      );
+      await runWithAccess(
+        { ...owner, role: "editor", sessionId: "test", validate: () => true },
+        async () => {
+          const assembly = { ...owner, matterId, key: "assembly:" + base.id };
+          const workflow = { ...owner, matterId, key: "workflow:" + base.id };
+          const clauses = { selections: request.selections };
+          const answers = { answers: request.answers };
+          const before = list("drafts").length;
+          saveInputDraft({ ...assembly, revision: 0, values: clauses });
+          saveInputDraft({ ...workflow, revision: 0, values: answers });
+          const data = {
+            ...request,
+            inputDraft: { ...owner, revision: 1 },
+            workflowDraft: { ...owner, revision: 1 },
+          };
+          const pending = assembleContract(data);
+          saveInputDraft({
+            ...workflow,
+            revision: 1,
+            values: { ...answers, guided: false },
+          });
+          await assert.rejects(pending, { status: 409 });
+          assert.deepEqual(readInputDrafts(assembly), {
+            revision: 1,
+            values: clauses,
+          });
+          assert.deepEqual(readInputDrafts(workflow), {
+            revision: 2,
+            values: { ...answers, guided: false },
+          });
+          const current = { ...data, workflowDraft: { ...owner, revision: 2 } };
+          await assert.rejects(
+            assembleContract({
+              ...current,
+              inputDraft: { ...owner, revision: 0 },
+            }),
+            { status: 409 },
+          );
+          await assert.rejects(
+            assembleContract({
+              ...current,
+              workflowDraft: { ...current.workflowDraft, userId: randomUUID() },
+            }),
+            { status: 403 },
+          );
+          assert.equal(list("drafts").length, before);
+          const draft = await assembleContract(current);
+          assert.equal(draft.matterId, matterId);
+          assert.deepEqual(readInputDrafts(assembly), {
+            revision: 2,
+            values: null,
+          });
+          assert.deepEqual(readInputDrafts(workflow), {
+            revision: 3,
+            values: null,
+          });
+          await assert.rejects(assembleContract(current), { status: 409 });
+          assert.equal(list("drafts").length, before + 1);
+        },
+      );
+    },
+  );
 
   await t.test(
     "Ancre la révision choisie, les paragraphes et les valeurs communes dans la première version Word",

@@ -5,6 +5,171 @@ import { test, expect } from "./fixtures";
 import { emptySheet } from "../../shared/matter-practice";
 import { emptyStatement } from "../../shared/matter-fees";
 import { randomUUID } from "node:crypto";
+import type { Page } from "@playwright/test";
+
+test("Honoraires · un conflit entre onglets ne valide pas une mission concurrente", async ({
+  page,
+  context,
+}) => {
+  const headers = { "x-peritumia-client": "local" };
+  const title = "Mission inter-onglets";
+  const result = await context.request.post("/api/matters", {
+    headers,
+    data: {
+      title,
+      client: "Client fictif",
+      area: "Civil",
+      visibility: "private",
+    },
+  });
+  const { id } = await result.json();
+  const url = "/api/matters/" + id + "/fees";
+  const open = async (tab: Page) => {
+    await tab.goto("/app");
+    await tab
+      .getByRole("button", { name: "Mes dossiers", exact: true })
+      .click();
+    await tab.getByRole("button", { name: new RegExp(title) }).click();
+    await openMatterSection(tab, "honoraires");
+    await tab.getByRole("button", { name: "Renseigner la mission" }).click();
+    const field = tab.getByLabel("Mission convenue");
+    await expect(field).toBeEditable();
+    return field;
+  };
+  const first = await open(page);
+  const other = await context.newPage();
+  const second = await open(other);
+  await second.fill("Mission du second onglet");
+  await expect(other.getByText("Brouillon enregistré")).toBeVisible();
+  await first.fill("Mission du premier onglet");
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByText(/Brouillon modifié dans un autre onglet/),
+  ).toBeVisible();
+  const save = dialog.getByRole("button", { name: "Enregistrer", exact: true });
+  await save.press("Enter");
+  await expect(dialog.getByText(/Vérifiez le brouillon/)).toBeFocused();
+  await expect(first).toHaveValue("Mission du premier onglet");
+  expect(
+    (await (await context.request.get(url, { headers })).json()).revision,
+  ).toBe(0);
+  page.once("dialog", (d) => d.accept());
+  await dialog
+    .getByRole("button", { name: "Recharger la version enregistrée" })
+    .click();
+  await expect(first).toHaveValue("Mission du second onglet");
+  await save.press("Enter");
+  await expect(dialog).toHaveCount(0);
+  expect(
+    await (await context.request.get(url, { headers })).json(),
+  ).toMatchObject({ revision: 1, scope: "Mission du second onglet" });
+  await other.close();
+});
+
+test("Honoraires · retrouver la commande au clavier et relire une ligne désormais figée", async ({
+  page,
+  context,
+}) => {
+  const headers = { "x-peritumia-client": "local" };
+  const title = "Diligence du cabinet";
+  const response = await context.request.post("/api/matters", {
+    headers,
+    data: {
+      title,
+      client: "Client fictif",
+      area: "Civil",
+      visibility: "private",
+    },
+  });
+  expect(response.ok()).toBe(true);
+  const { id } = await response.json();
+  await page.goto("/app");
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  const dialog = page.getByRole("dialog");
+  await button("Mes dossiers").click();
+  await page.getByRole("button", { name: new RegExp(title) }).click();
+  await openMatterSection(page, "honoraires");
+  await page.setViewportSize({ width: 320, height: 844 });
+  const mission = button("Renseigner la mission");
+  await mission.press("Enter");
+  await dialog.getByLabel("Mission convenue").fill("Relecture du projet");
+  const save = button("Enregistrer");
+  await save.press("Enter");
+  await expect(mission).toBeFocused();
+  const add = button("Ajouter une ligne au relevé");
+  await add.press("Enter");
+  await expect(dialog.getByLabel("Nature de la ligne")).toBeEnabled();
+  await expect(dialog.locator('option[value="advance"]')).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await expect(add).toBeFocused();
+  await add.press("Enter");
+  const label = dialog.getByLabel("Libellé pour le client");
+  await label.fill("Rédaction");
+  const amount = dialog.getByLabel("Montant TTC en euros");
+  await amount.fill("125,400");
+  await save.press("Enter");
+  const alert = dialog.getByRole("alert");
+  await expect(alert).toContainText("deux décimales");
+  await expect(alert).toBeFocused();
+  await expect(alert).toBeInViewport();
+  await amount.fill("125,40");
+  await save.press("Enter");
+  const edit = button("Modifier Rédaction");
+  await expect(edit).toBeFocused();
+  await edit.press("Enter");
+  await amount.fill("135.45");
+  await save.press("Enter");
+  await expect(edit).toBeFocused();
+  await edit.press("Enter");
+  await label.fill("À relire");
+  await expect(dialog.getByText("Brouillon enregistré")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(edit).toBeFocused();
+  await button("Préparer la préfacturation").press("Enter");
+  const confirm = dialog.getByLabel("J’ai vérifié ces données");
+  await expect(confirm).toBeEnabled();
+  await confirm.press("Space");
+  await button("Valider la préfacturation").press("Enter");
+  await expect(edit).toHaveCount(0);
+  await page.reload();
+  await page
+    .getByRole("button", {
+      name: /^Reprendre · Prestation ou règlement · Diligence du cabinet/,
+    })
+    .press("Enter");
+  await expect(label).toHaveValue("À relire");
+  await expect(label).not.toBeEditable();
+  await expect(alert).toContainText("préfacturation validée");
+  await expect(alert).toBeFocused();
+  await expect(save).toBeDisabled();
+  await expect(button("Retirer la ligne")).toBeDisabled();
+  await button("Recharger le relevé").press("Enter");
+  await expect(
+    page.getByRole("heading", { name: "Honoraires du dossier" }),
+  ).toBeFocused();
+  const fees = await (
+    await context.request.get("/api/matters/" + id + "/fees", { headers })
+  ).json();
+  expect(fees.entries).toMatchObject([{ label: "Rédaction", cents: 13545 }]);
+  // An existing prebill sits above the next line. Its refresh must not
+  // collapse the history and push the focused command out of view.
+  await expect(button("Rattacher une facture")).toBeVisible();
+  await add.press("Enter");
+  await label.fill("Entretien");
+  await amount.fill("70");
+  const updated = page.waitForResponse(
+    (r) =>
+      r.url().endsWith("/fees/prebilling") && r.request().method() === "GET",
+  );
+  await save.press("Enter");
+  await updated;
+  await expect(button("Préparer la préfacturation")).toBeEnabled();
+  const next = button("Modifier Entretien");
+  await expect(next).toBeFocused();
+  await expect(next).toBeInViewport();
+});
+
 test("Le cabinet prépare le relevé client avec un supplément accepté et une provision", async ({
   page,
 }) => {

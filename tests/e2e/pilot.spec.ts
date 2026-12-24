@@ -331,6 +331,9 @@ test("IA non configurée: indication honnête, et interface mobile utilisable", 
     .getByRole("button", { name: "Assistant juridique", exact: true })
     .click();
   await page.getByRole("button", { name: "Conservé", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Ouvrir une session temporaire" })
+    .click();
   await expect(
     page.getByRole("button", { name: "Temporaire", exact: true }),
   ).toBeVisible();

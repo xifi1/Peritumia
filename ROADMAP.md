@@ -303,3 +303,14 @@ La [fiche de recette RC2](docs/recette-rc2.md) complète les parcours de la RC1.
 - [ ] Faire relire les projets et leurs renvois par les pilotes et un praticien.
 - [x] Tester les migrations directes depuis la RC1 et la bêta 11 sur des bases chiffrées temporaires, puis restaurer les sauvegardes et réappliquer les révocations.
 - [ ] Vérifier les images de distribution sur les architectures cibles et répéter la restauration Docker sur la révision retenue.
+
+## 15. Troisième version candidate · [RC3](docs/rc3.md) · 0.1.0-rc.3
+
+La [fiche de recette RC3](docs/recette-rc3.md) réunit les contrôles d’accès, de conservation des saisies et de navigation au clavier. Cette phase stabilise les parcours existants sur données fictives.
+
+- [x] Exclure les conversations IA des données reçues par un lecteur et vérifier la reprise d’une sélection de pièces explicite.
+- [x] Contrôler les modifications concurrentes des notes de procédure, des questionnaires, de la clôture et des projets.
+- [x] Revoir l’historique des documents, le retour depuis Word, les recherches, les relances, les honoraires et le pilotage sur quatre formats d’écran.
+- [x] Ajouter à la CI la migration depuis la RC2 et répéter la reprise depuis la RC2, la RC1 et la bêta 11.
+- [ ] Faire relire les parcours et les livrables par les pilotes et un praticien.
+- [ ] Vérifier les images de diffusion, leurs empreintes et les attestations sur la révision retenue pour publication.

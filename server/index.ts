@@ -41,7 +41,12 @@ import { matterCompanyApi } from "./company-api";
 import { bodaccApi } from "./bodacc";
 import { inpiApi } from "./inpi";
 import { hearingApi } from "./hearing-bundle";
-import { inputDraftApi } from "./input-drafts";
+import {
+  inputDraftApi,
+  inputDraftRevision,
+  consumeInputDraft,
+} from "./input-drafts";
+import { findWorkflow } from "../shared/workflows";
 import { preflightApi } from "./preflight";
 import { clauseGuideApi } from "./clause-guide";
 import { initActivity, practiceDashboard } from "./practice-dashboard";
@@ -478,9 +483,12 @@ app.post("/api/drafts/:id/reviewed-copy", (req, res) => {
 });
 app.post("/api/drafts", (req, res) => {
   currentAccess(true);
-  const b = z
+  const { workflowDraft, ...b } = z
     .object({
       id: uuid.optional(),
+      workflowDraft: inputDraftRevision
+        .extend({ templateId: z.string().min(1).max(80) })
+        .optional(),
       internalOnly: z.literal(true).optional(),
       matterId,
       title: z.string().trim().min(1).max(200),
@@ -491,7 +499,31 @@ app.post("/api/drafts", (req, res) => {
   if (b.internalOnly && b.id && get("drafts", b.id))
     throw fail("Créez une note interne distincte.");
   const draft = { ...b, id: b.id || randomUUID(), updatedAt: now() };
-  saveDraft(draft);
+  if (workflowDraft) {
+    const template = findWorkflow(workflowDraft.templateId, teamTemplates());
+    if (
+      b.id ||
+      b.internalOnly ||
+      !template ||
+      template.kind !== "draft" ||
+      template.wordFile ||
+      b.title !== template.title + " — trame"
+    )
+      throw fail("Vérifiez le modèle de la trame à créer.");
+  }
+  saveDraft(
+    draft,
+    undefined,
+    workflowDraft
+      ? () =>
+          consumeInputDraft(
+            "workflow:" + workflowDraft.templateId,
+            draft.matterId,
+            workflowDraft.revision,
+            workflowDraft,
+          )
+      : undefined,
+  );
   invalidateOffice(draft.id);
   res.json(get<Draft>("drafts", draft.id));
 });

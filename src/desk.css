@@ -1,6 +1,7 @@
-/* Home, pilotage and matters share one desk. Editors retain the compact navigation rail. */
+/* Main pages share the desk. Setup and the editor retain the compact rail. */
 .desk {
   --desk-gutter: clamp(24px, 3.2vw, 52px);
+  --desk-top: 28px;
   --desk-gap: 18px;
 }
 .desk .main {
@@ -164,28 +165,49 @@
   line-height: 1.5;
   border-top: 1px solid var(--line);
 }
-.desk .main > :is(.home-content, .matter-journey, .practice) {
+.desk .main > :is(.home-content, .standard-content, .assistant-page) {
   width: 100%;
   max-width: 1360px;
-  padding: 28px var(--desk-gutter) 42px;
+  padding: var(--desk-top) var(--desk-gutter) 42px;
 }
-.desk .main > .matter-space {
+.desk .main > .standard-content.matter-journey {
+  padding-top: var(--desk-top);
+}
+.desk .main > .assistant-page {
+  padding-bottom: 0;
+}
+.desk .main > .standard-content.matter-space {
   padding-top: 14px;
+}
+.desk .main :is(.directory-heading, .page-heading, .home-intro, .assistant-top) {
+  align-items: flex-start;
+}
+.desk .main :is(.directory-heading, .page-heading, .home-intro, .assistant-top) h1 {
+  font: 400 clamp(26px, 8vw, 36px)/1.1 var(--serif);
+  letter-spacing: -0.025em;
+}
+.desk .main .page-heading {
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  margin-bottom: 18px;
+}
+.desk .main .page-heading p {
+  margin-top: 6px;
+}
+.desk .main .page-heading > .button-row {
+  margin-top: 0;
 }
 .desk .home-intro {
   margin-bottom: 20px;
-  align-items: center;
-}
-.desk .home-intro h1 {
-  font-size: 38px;
-  letter-spacing: -0.025em;
 }
 .desk .home-links {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
 }
-.desk .home-intro :is(.primary, .secondary),
+.desk :is(.home-intro, .page-heading, .assistant-top) :is(.primary, .secondary),
 .desk .matter-title .primary,
 .desk .matter-request .primary {
   min-height: 36px;
@@ -371,22 +393,25 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+@media (max-height: 450px) {
+  .desk .main > .assistant-page {
+    padding-top: 8px;
+  }
+}
 @media (max-width: 700px) {
   .desk {
     --desk-gutter: 16px;
+    --desk-top: 16px;
     --desk-gap: 14px;
   }
-  .desk .main > :is(.home-content, .matter-journey, .practice) {
-    padding-top: 16px;
-  }
-  .desk .main > .matter-space {
+  .desk .main > .standard-content.matter-space {
     padding-top: 8px;
   }
   .desk .home-intro {
     gap: 12px;
     margin-bottom: 16px;
   }
-  .desk .home-intro .home-links button {
+  .desk :is(.home-intro, .page-heading, .assistant-top) :is(.primary, .secondary) {
     min-height: 42px;
     padding: 8px 12px;
   }
@@ -395,9 +420,6 @@
   }
   .desk .home-links button > span::first-letter {
     text-transform: uppercase;
-  }
-  .desk .home-intro h1 {
-    font-size: 32px;
   }
   .desk .main > .topbar {
     gap: 8px;

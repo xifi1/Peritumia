@@ -144,20 +144,33 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       member.getByRole("heading", { name: "Connexion Openlegi du cabinet" }),
     ).toBeVisible();
     await expect(member.getByLabel("URL du serveur MCP")).toHaveCount(0);
+    await member.route("**/api/legi/status", (route) =>
+      route.fulfill({ json: { ready: false } }),
+    );
+    const searches: string[] = [];
+    member.on("request", (request) => {
+      if (request.url().endsWith("/api/openlegi/search"))
+        searches.push(request.postDataJSON().query);
+    });
     await member.getByRole("button", { name: "Ouvrir le menu" }).click();
     await member
       .getByRole("button", { name: "Sources juridiques", exact: true })
       .click();
-    await member
-      .getByRole("button", { name: "Openlegi en ligne", exact: true })
+    const help = member.locator(".legi-import-help");
+    await expect(help).toContainText("Openlegi reçoit vos termes");
+    await expect(help).not.toContainText("npm run");
+    await help
+      .getByRole("button", { name: "Ouvrir la recherche Openlegi" })
       .click();
     await member.getByLabel("Recherche Openlegi").fill("contrat");
+    expect(searches).toEqual([]);
     await member
       .getByRole("button", { name: "Rechercher", exact: true })
       .click();
     await expect(member.locator(".source-results")).toContainText(
       "Cabinet navigateur",
     );
+    expect(searches).toEqual(["contrat"]);
     await member.getByRole("button", { name: "Ouvrir le menu" }).click();
     await member
       .getByRole("button", { name: "Paramètres", exact: true })
@@ -229,18 +242,15 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await expect(page.getByText(memberEmail, { exact: true })).toBeVisible();
     await expect(page.getByLabel("Rôle de Alex Lecteur")).toHaveValue("reader");
     await page.mouse.move(1100, 30);
-    await expect
-      .poll(() =>
-        page
-          .locator(".sidebar")
-          .evaluate((el) => el.getBoundingClientRect().width),
-      )
-      .toBeLessThanOrEqual(65);
+    const sidebarWidth = async () => (await page.locator(".sidebar").boundingBox())!.width;
+    await expect.poll(sidebarWidth).toBe(238);
     await page.screenshot({
       animations: "disabled",
       path: "test-results/account-admin-desktop.png",
       fullPage: true,
     });
+    await page.getByRole("button", { name: "Réduire le menu" }).click();
+    await expect.poll(sidebarWidth).toBe(64);
     const remove = page
       .locator(".account-member")
       .filter({ hasText: memberEmail })

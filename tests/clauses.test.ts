@@ -98,7 +98,9 @@ test("Droits, publications immuables et brouillons concurrents du clausier", asy
   const dir = mkdtempSync(join(tmpdir(), "peritumia-clauses-"));
   process.env.DATA_DIR = dir;
   await import("../server/auth");
-  const { db } = await import("../server/store");
+  const { db, put } = await import("../server/store");
+  const { saveInputDraft, readInputDrafts } =
+    await import("../server/input-drafts");
   const { listClauses, changeClause } = await import("../server/clauses");
   const workspace = randomUUID(),
     other = randomUUID();
@@ -176,6 +178,83 @@ test("Droits, publications immuables et brouillons concurrents du clausier", asy
     );
     assert.deepEqual(act("reader", listClauses), [second, first]);
     assert.deepEqual(act("admin", listClauses, other), []);
+
+    const userId = randomUUID();
+    db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
+      userId,
+      "editeur@example.test",
+      "Test",
+      "fiction",
+    );
+    db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+      userId,
+      workspace,
+      "editor",
+    );
+    runWithAccess(
+      {
+        userId,
+        workspaceId: workspace,
+        role: "editor",
+        sessionId: "test",
+        validate: () => true,
+      },
+      () => {
+        const doc = { id: randomUUID(), matterId: "", title: "Contrat fictif" };
+        put("drafts", doc);
+        const scope = { userId, workspaceId: workspace, matterId: "" };
+        const form = { ...scope, key: "clausier:" + doc.id };
+        const next = {
+          id: randomUUID(),
+          expected: null,
+          content: clauseExamples[1],
+        };
+        const values = { preparation: { kind: "edit", form: next.content } };
+        saveInputDraft({ ...form, revision: 0, values });
+        const old = { ...scope, documentId: doc.id, revision: 1 };
+        const latest = { ...old, revision: 2 };
+        saveInputDraft({ ...form, revision: 1, values });
+        assert.throws(() => changeClause({ ...next, inputDraft: old }, false), {
+          status: 409,
+        });
+        assert.throws(
+          () =>
+            changeClause(
+              { ...next, inputDraft: { ...latest, userId: randomUUID() } },
+              false,
+            ),
+          { status: 403 },
+        );
+        assert.throws(
+          () =>
+            changeClause(
+              { ...next, inputDraft: { ...latest, documentId: randomUUID() } },
+              false,
+            ),
+          { status: 409 },
+        );
+        assert.equal(
+          listClauses().some((c) => c.id === next.id),
+          false,
+        );
+        assert.deepEqual(readInputDrafts(form), { revision: 2, values });
+        assert.equal(
+          changeClause({ ...next, inputDraft: latest }, false).status,
+          "draft",
+        );
+        assert.deepEqual(readInputDrafts(form), { revision: 3, values: null });
+        saveInputDraft({ ...form, revision: 3, values });
+        assert.throws(
+          () =>
+            changeClause(
+              { ...next, inputDraft: { ...latest, revision: 4 } },
+              false,
+            ),
+          { status: 409 },
+        );
+        assert.deepEqual(readInputDrafts(form), { revision: 4, values });
+      },
+    );
   } finally {
     db.close();
     rmSync(dir, { recursive: true, force: true });

@@ -9,10 +9,10 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 1.3px;
-  color: #77766e;
+  color: var(--muted);
   margin-bottom: 17px;
 }
 .subtle-label {
@@ -349,6 +349,19 @@
   transform: translateY(-160%);
 }
 .workspace-skip:focus { transform: none; }
+.app-shell .workspace-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  white-space: nowrap;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+#workspace-main:focus-visible {
+  outline: 2px solid var(--muted);
+  outline-offset: -2px;
+}
 .workspace-divider {
   height: 18px;
   width: 1px;
@@ -412,6 +425,11 @@
 .danger-text:hover {
   color: #6f2017;
   text-decoration: underline;
+}
+.settings-page button.danger-text {
+  min-height: 36px;
+  justify-content: center;
+  padding: 6px 10px;
 }
 .text-button {
   display: inline-flex;
@@ -479,8 +497,8 @@ label select {
   display: flex;
   align-items: flex-start;
   gap: 7px;
-  color: #787367;
-  font-size: 11px;
+  color: var(--muted);
+  font-size: 12px;
   line-height: 1.8;
   margin-top: 14px;
 }
@@ -544,6 +562,9 @@ label select {
   line-height: 1.75;
   background: transparent;
   border-radius: 0;
+}
+.home-composer {
+  --composer-inset: 18px;
 }
 .home-composer textarea {
   min-height: 107px;
@@ -1242,6 +1263,7 @@ label select {
   border-color: #baa985;
 }
 .assistant-composer {
+  --composer-inset: 20px;
   flex-shrink: 0;
   min-height: 0;
   max-height: 55%;
@@ -1255,28 +1277,79 @@ label select {
   color: #9c8b6e;
   margin-top: 12px;
 }
+.composer > form > .input-draft {
+  margin-inline: var(--composer-inset);
+}
+.composer .selection-warning {
+  margin: 4px var(--composer-inset) 8px;
+  padding: 8px 12px;
+  color: #80390e;
+  background: #fff3e1;
+  border-radius: var(--radius);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.selection-warning .text-button,
+.composer .attachment-summary {
+  display: flex;
+  font-size: 13px;
+  min-height: 36px;
+}
+.composer .attachment-summary {
+  margin-inline: var(--composer-inset);
+}
+.attachment-extra-compact {
+  display: none;
+}
+.assistant-composer .composer-bottom {
+  /* The 21px paperclip is centred inside a 33px button. */
+  padding-inline-start: calc(var(--composer-inset) - 6px);
+}
+.input-draft + .attachment-chips {
+  margin-top: 6px;
+}
 .attachment-chips {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  padding: 0 20px 10px;
+  padding: 0 var(--composer-inset) 10px;
 }
 .attachment-chips > span {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 8px;
-  font-size: 10px;
-  color: #8c7048;
+  padding: 1px 1px 1px 8px;
+  font-size: 12px;
+  color: #665030;
   background: #f1e9d9;
   border: 1px solid #e3d3b6;
   border-radius: 4px;
   max-width: 100%;
+  min-width: 0;
   overflow-wrap: anywhere;
 }
+.attachment-name {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
 .attachment-chips button {
-  display: flex;
+  display: grid;
+  place-items: center;
+  flex: none;
+  min-width: 32px;
+  min-height: 32px;
   padding: 0;
+  border-radius: var(--radius);
+}
+.attachment-chips button svg {
+  width: 16px;
+  height: 16px;
+}
+.attachment-chips button:is(:hover, :focus-visible) {
+  background: #e3d3b6;
+  color: var(--ink);
+  outline-offset: -2px;
 }
 .message {
   display: flex;
@@ -1309,6 +1382,8 @@ label select {
 }
 .message-author {
   display: flex;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
   align-items: center;
   gap: 9px;
   font-size: 12px;
@@ -1316,12 +1391,12 @@ label select {
   margin-bottom: 11px;
 }
 .message-author small {
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 400;
   padding: 3px 5px;
   border: 1px solid #e2d6be;
   border-radius: 3px;
-  color: #927b55;
+  color: #665030;
 }
 .user .message-body {
   padding: 16px 20px;
@@ -1367,7 +1442,7 @@ label select {
   margin: 16px 0;
   padding: 10px 15px;
   background: #f5efe1;
-  color: #97805a;
+  color: #665030;
   font-size: 12px;
 }
 .markdown blockquote p {
@@ -1407,19 +1482,22 @@ label select {
 }
 .message-actions {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 4px 20px;
   margin-top: 18px;
 }
 .message-actions button {
   display: inline-flex;
   gap: 6px;
   align-items: center;
-  color: #987e52;
-  font-size: 11px;
+  color: #665030;
+  font-size: 13px;
+  min-height: 32px;
   padding: 3px 0;
 }
-.message-actions button:hover {
-  color: #5a421f;
+.message-actions button:is(:hover, :focus-visible) {
+  color: var(--ink);
+  text-decoration: underline;
 }
 .source-links {
   display: flex;
@@ -1663,6 +1741,7 @@ label select {
 }
 .connection-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 17px;
   padding: 22px;
@@ -1673,7 +1752,9 @@ label select {
   color: #a5895c;
 }
 .connection-row > div {
-  flex: 1;
+  flex: 1 1 10rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .connection-row strong {
   display: block;
@@ -2125,8 +2206,8 @@ html:has(.modal[open]) {
 }
 .piece-checkbox small {
   display: block;
-  color: #a28a63;
-  font-size: 10px;
+  color: var(--muted);
+  font-size: 12px;
   margin-top: 5px;
 }
 .piece-view {
@@ -2404,22 +2485,7 @@ html:has(.modal[open]) {
   .conversation-welcome p {
     font-size: 12px;
   }
-  .editor-layout {
-    display: flex;
-    flex-direction: column;
-    height: auto;
-  }
-  .editor-page {
-    height: auto;
-    overflow: visible;
-  }
-  .editor-main {
-    height: calc(100dvh - 105px);
-  }
   .writing-assistant {
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    max-height: 650px;
     padding: 29px;
   }
   .writing-suggestions {
@@ -2597,9 +2663,6 @@ html:has(.modal[open]) {
     font-size: 14px;
     line-height: 1.55;
     margin-top: 10px;
-  }
-  .eyebrow {
-    font-size: 9px;
   }
   .page-heading .primary {
     padding: 10px 14px;
@@ -2791,9 +2854,6 @@ html:has(.modal[open]) {
   label select {
     font-size: 12px;
   }
-  .field-help {
-    font-size: 10px;
-  }
   .button-row {
     gap: 10px;
   }
@@ -2887,32 +2947,21 @@ html:has(.modal[open]) {
     font-size: 12px;
   }
   .message-author {
-    font-size: 11px;
+    font-size: 12px;
   }
   .user .message-body {
     padding: 13px 15px;
   }
   .message-actions {
-    gap: 14px;
-  }
-  .message-actions button {
-    font-size: 10px;
+    column-gap: 14px;
   }
   .assistant-composer {
+    --composer-inset: 15px;
     padding-bottom: 12px;
   }
   .input-hint {
     font-size: 8px;
     line-height: 1.6;
-  }
-  .attachment-chips {
-    padding-inline: 15px;
-  }
-  .attachment-chips > span {
-    font-size: 9px;
-  }
-  .editor-main {
-    height: calc(100dvh - 97px);
   }
   .paper-surround {
     padding: 15px;
@@ -3177,8 +3226,14 @@ html:has(.modal[open]) {
   margin-top: 8px;
 }
 @media (max-width: 1200px) {
+  /* Scroll the whole page as soon as the assistant moves below Word. */
+  .editor-page {
+    height: auto;
+    overflow: visible;
+  }
   .euro-office-layout {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
     height: auto;
   }
   .euro-office-layout .editor-main {
@@ -3186,7 +3241,9 @@ html:has(.modal[open]) {
     min-height: 540px;
   }
   .euro-office-layout .writing-assistant {
-    min-height: 280px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    overflow: visible;
   }
 }
 @media (max-width: 600px) {
@@ -3608,14 +3665,32 @@ html:has(.modal[open]) {
   }
 }
 
-.assistant-composer .attachment-chips {
-  max-height: 88px;
-  overflow-y: auto;
+@media (max-width: 700px), (max-height: 700px) {
+  .attachment-chips:has(> span:nth-child(3)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .attachment-chips button {
+    margin-inline-start: auto;
+  }
+  .attachment-chips:has(+ .attachment-summary) {
+    padding-bottom: 0;
+  }
+  .composer .attachment-summary {
+    min-height: 44px;
+  }
 }
 .assistant-scroll .workflow-context {
   margin: 16px 3px 0;
 }
 @media (max-height: 700px) {
+  .attachment-chips:has(+ .attachment-summary) > span:nth-child(n + 3),
+  .attachment-extra {
+    display: none;
+  }
+  .attachment-extra-compact {
+    display: inline;
+  }
   .assistant-page {
     padding-top: 16px;
   }
@@ -3649,6 +3724,7 @@ html:has(.modal[open]) {
     margin-top: 16px;
   }
   .assistant-composer {
+    max-height: clamp(55%, 310px, calc(100% - 64px));
     padding-top: 8px;
     padding-bottom: 8px;
   }
@@ -3656,9 +3732,6 @@ html:has(.modal[open]) {
     min-height: 64px;
     height: 64px;
     padding: 12px 16px;
-  }
-  .assistant-composer .attachment-chips {
-    max-height: 48px;
   }
   .assistant-composer .input-hint {
     margin-top: 7px;
@@ -3678,6 +3751,10 @@ html:has(.modal[open]) {
 }
 .writing-assistant[hidden] {
   display: none;
+}
+.writing-assistant:focus-visible {
+  outline: 2px solid #8b7854;
+  outline-offset: -2px;
 }
 .editor-toolbar .assistant-toggle {
   gap: 6px;
@@ -3757,9 +3834,12 @@ html:has(.modal[open]) {
   .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible)) .brand-mark {
     display: inline;
   }
+  /* Keep the native button name available to assistive technology in the rail. */
+  .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible)) .nav-text {
+    clip-path: inset(50%);
+  }
   .sidebar:not(.open, .pinned):not(:hover:not([data-dismissed])):not(:has(:focus-visible))
     :is(
-      .nav-text,
       .nav-count,
       .new-work-arrow,
       .nav-label,
@@ -3866,7 +3946,7 @@ html:has(.modal[open]) {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
   gap: 20px;
-  margin-top: 20px;
+  margin-block: 20px;
 }
 .version-list {
   max-height: 380px;

@@ -18,7 +18,7 @@ import {
   Plus,
   Users,
 } from "@phosphor-icons/react";
-import { Modal } from "./components";
+import { Modal, useFocusReturn } from "./components";
 import { MatterBrief } from "./MatterBrief";
 import { useInputDraft } from "./inputDrafts";
 import {
@@ -68,6 +68,7 @@ const direct: MatterSection[] = [
   "client",
 ];
 const compact: MatterSection[] = ["overview", "pieces", "analyse"];
+const compactQuery = "(max-width: 860px)";
 const groups: [string, MatterSection[]][] = [
   [
     "Dossier",
@@ -360,7 +361,7 @@ function MatterRequest({
 >) {
   const [request, setRequest] = useState<MatterRequestValues>({ text: "" });
   const [editing, edit] = useState<string[]>();
-  const opener = useRef<HTMLButtonElement>(null);
+  const opener = useFocusReturn(!!editing);
   const availableIds = pieces.map((p) => p.id);
   const { pieces: selected, changed } = requestSelection(request, availableIds);
   const draft = useInputDraft(
@@ -369,9 +370,12 @@ function MatterRequest({
     request,
     setRequest,
   );
+  function openSelection(button: HTMLButtonElement) {
+    opener.current = button;
+    edit(selected);
+  }
   function close() {
     edit(undefined);
-    requestAnimationFrame(() => opener.current?.focus());
   }
   return (
     <>
@@ -413,7 +417,7 @@ function MatterRequest({
               <button
                 type="button"
                 className="text-button"
-                onClick={() => edit(selected)}
+                onClick={(event) => openSelection(event.currentTarget)}
               >
                 Vérifier la sélection
               </button>
@@ -425,11 +429,10 @@ function MatterRequest({
             <button
               type="button"
               className="request-sources"
-              ref={opener}
               aria-haspopup="dialog"
               title="Choisir les pièces de la demande"
               disabled={!draft.ready}
-              onClick={() => edit(selected)}
+              onClick={(event) => openSelection(event.currentTarget)}
             >
               <Paperclip size={17} />
               {selected.length} pièce{selected.length > 1 ? "s" : ""}
@@ -510,10 +513,15 @@ function MatterRequest({
 export default function MatterWorkspace(props: Props) {
   const { matter, section, onSelect, onBack, panels, readOnly } = props;
   const [showIndex, show] = useState(false);
-  const tabs =
-    direct.includes(section) && !compact.includes(section)
-      ? ["overview", "pieces", section]
-      : compact;
+  const [small, setSmall] = useState(() => matchMedia(compactQuery).matches);
+  useEffect(() => {
+    const screen = matchMedia(compactQuery);
+    const update = () => setSmall(screen.matches);
+    screen.addEventListener("change", update);
+    return () => screen.removeEventListener("change", update);
+  }, []);
+  const tabs = small ? compact : direct;
+  const inIndex = !tabs.includes(section);
   const active: Panel = isLitigationSection(section) ? "litige" : section;
   // Mount on first use, then keep local form state. Access logging runs on entry.
   const [visited, remember] = useState<Set<Panel>>(
@@ -522,16 +530,20 @@ export default function MatterWorkspace(props: Props) {
   useEffect(() => {
     if (!visited.has(active)) remember(new Set([...visited, active]));
   }, [active, visited]);
-  const target = useRef<HTMLDivElement>(null),
-    listButton = useRef<HTMLButtonElement>(null);
+  const target = useRef<HTMLDivElement>(null);
+  const listButton = useFocusReturn(showIndex);
   const title = useRef<HTMLHeadingElement>(null);
-  const first = useRef(true);
+  const previousSection = useRef(section);
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
-    (first.current ? title.current : target.current)?.focus({
+    // Replaying the mount effect is still an entry into the same dossier.
+    (previousSection.current === section
+      ? title.current
+      : target.current
+    )?.focus({
       preventScroll: true,
     });
-    first.current = false;
+    previousSection.current = section;
   }, [section]);
   function choose(id: MatterSection) {
     show(false);
@@ -562,8 +574,7 @@ export default function MatterWorkspace(props: Props) {
         {matter.closedAt && <strong>Dossier clos</strong>}
         <button
           className="brief-settings"
-          aria-label="Gestion du dossier"
-          aria-description={access}
+          aria-label={access + " · Gestion du dossier"}
           title={access + " · Coordonnées, accès, procédures et clôture"}
           onClick={() => choose("gestion")}
         >
@@ -610,11 +621,12 @@ export default function MatterWorkspace(props: Props) {
         )}
       </div>
       <nav aria-label="Dans ce dossier" className="matter-tabs">
-        {direct.map((id) => (
+        {/* CSS applies the compact layout before matchMedia updates the index. */}
+        {tabs.map((id) => (
           <button
             key={id}
             data-section={id}
-            data-compact={tabs.includes(id)}
+            data-compact={compact.includes(id)}
             aria-current={section === id ? "page" : undefined}
             onClick={() => choose(id)}
           >
@@ -632,29 +644,28 @@ export default function MatterWorkspace(props: Props) {
           </button>
         ))}
         <button
-          ref={listButton}
           className="brief-index"
           aria-haspopup="dialog"
           aria-expanded={showIndex}
-          onClick={() => show(true)}
-          aria-label="Toutes les rubriques du dossier"
+          onClick={(event) => {
+            listButton.current = event.currentTarget;
+            show(true);
+          }}
+          aria-label={
+            (inIndex ? sections[section] + " · " : "") +
+            "Toutes les rubriques du dossier"
+          }
           aria-description={"Rubrique active · " + sections[section]}
-          aria-current={!direct.includes(section) ? "page" : undefined}
+          aria-current={inIndex ? "page" : undefined}
         >
           <ListBullets size={18} />
-          <span className="full-label">
-            {direct.includes(section) ? "Rubriques" : sections[section]}
-          </span>
-          <span className="compact-label">Rubriques</span>
+          <span>{inIndex ? sections[section] : "Rubriques"}</span>
         </button>
         {showIndex && (
           <Directory
             current={section}
             choose={choose}
-            close={() => {
-              show(false);
-              requestAnimationFrame(() => listButton.current?.focus());
-            }}
+            close={() => show(false)}
           />
         )}
       </nav>

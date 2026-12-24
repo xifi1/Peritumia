@@ -4,6 +4,8 @@ import JSZip from "jszip";
 import { PublicError } from "./public-error";
 
 const MiB = 1024 * 1024;
+export const pdfPageLimit = 150;
+export const pdfPageLimitMessage = `Limite du pilote : ${pdfPageLimit} pages par fichier. Divisez ce document.`;
 export const wordZipLimits = {
   entries: 2000,
   input: 25 * MiB,

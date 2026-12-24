@@ -10,6 +10,7 @@ import {
   type ReactNode,
 } from "react";
 import { api } from "./api";
+import { WarningCircle } from "@phosphor-icons/react";
 import type { Identity } from "./types";
 import "./input-drafts.css";
 
@@ -56,6 +57,8 @@ class InputDraft {
 
   load(replace = false) {
     if (this.reading) return this.reading;
+    // Keep the old answers out of submissions while fetching a new revision.
+    if (replace) this.notify("loading");
     const before = this.values;
     this.reading = this.read()
       .then(({ revision, values }) => {
@@ -423,6 +426,7 @@ export function useInputDraft<T extends object>(
   matterId: string,
   values: T,
   restore: (saved: T) => void,
+  { preferInitial = false, requireLoaded = false } = {},
 ) {
   const store = useContext(DraftContext);
   const entry = useMemo(
@@ -435,6 +439,8 @@ export function useInputDraft<T extends object>(
     () => ({
       initial: values,
       previous: snapshot,
+      preferInitial,
+      separate: false,
       hydrated: false,
       resumed: false,
       reloading: false,
@@ -444,7 +450,15 @@ export function useInputDraft<T extends object>(
   );
   useResumeInput(matterId, (requested, _, row) => {
     if (!entry || key !== requested || entry.phase === "loading") return;
+    if (form.separate && entry.revision === row.revision && row.values) {
+      form.separate = false;
+      form.resumed = true;
+      form.previous = JSON.stringify(row.values);
+      form.restore(row.values as T);
+      return true;
+    }
     entry.adopt(row, () => {
+      form.preferInitial = false;
       form.hydrated = false;
     });
     return true;
@@ -455,18 +469,32 @@ export function useInputDraft<T extends object>(
     if (!entry || snapshot === form.previous) return;
     form.previous = snapshot;
     form.hydrated = true;
+    form.separate = false;
     form.resumed = false;
     entry.change(snapshot === JSON.stringify(form.initial) ? null : values);
   });
   useLayoutEffect(() => {
     if (!entry) return;
     return entry.subscribe(() => {
-      if (!form.hydrated && (entry.values || entry.phase === "empty")) {
+      if (
+        !form.hydrated &&
+        entry.phase !== "loading" &&
+        (entry.values || entry.phase === "empty")
+      ) {
         form.hydrated = true;
         const saved = (entry.values as T | null) ?? form.initial;
-        form.previous = JSON.stringify(saved);
-        form.resumed = !!entry.values;
-        if (entry.values || form.reloading) form.restore(saved);
+        // A newly prepared request is already scoped to an explicit selection.
+        // Preserve the other draft until the user edits or explicitly resumes it.
+        form.separate =
+          form.preferInitial &&
+          !form.reloading &&
+          !!entry.values &&
+          JSON.stringify(saved) !== form.previous;
+        if (!form.separate) {
+          form.previous = JSON.stringify(saved);
+          form.resumed = !!entry.values;
+          if (entry.values || form.reloading) form.restore(saved);
+        }
         form.reloading = false;
       }
       update();
@@ -474,7 +502,7 @@ export function useInputDraft<T extends object>(
   }, [entry, form]);
 
   async function clear() {
-    if (!entry || form.previous !== snapshot) return;
+    if (!entry || form.separate || form.previous !== snapshot) return;
     form.hydrated = true;
     form.resumed = false;
     if (entry.values || entry.phase === "pending") {
@@ -497,8 +525,10 @@ export function useInputDraft<T extends object>(
   const submittedValues = entry?.values;
   let status: ReactNode = null;
   if (entry && entry.phase !== "loading" && entry.phase !== "empty") {
+    const warning = entry.phase === "conflict" || entry.phase === "failed";
     status = (
-      <span className="input-draft" aria-live="polite">
+      <span className="input-draft" role={warning ? "alert" : "status"}>
+        {warning && <WarningCircle size={18} aria-hidden="true" />}
         {entry.phase === "conflict" ? (
           <>
             Brouillon modifié dans un autre onglet. Votre saisie reste affichée.
@@ -522,7 +552,9 @@ export function useInputDraft<T extends object>(
           </>
         ) : entry.phase === "failed" ? (
           <>
-            Enregistrement automatique indisponible.
+            {entry.revision === undefined
+              ? "Impossible de charger le brouillon."
+              : "Enregistrement automatique indisponible."}
             <button
               type="button"
               className="text-button"
@@ -531,6 +563,8 @@ export function useInputDraft<T extends object>(
               Réessayer
             </button>
           </>
+        ) : form.separate ? (
+          "Un autre brouillon est conservé. Modifier cette demande le remplacera."
         ) : (
           <>
             {entry.phase === "pending"
@@ -553,7 +587,10 @@ export function useInputDraft<T extends object>(
     workspaceId: entry.scope.workspaceId,
   };
   return {
-    ready: !entry || entry.phase !== "loading",
+    ready:
+      !entry ||
+      (entry.phase !== "loading" &&
+        (!requireLoaded || entry.revision !== undefined)),
     status,
     clear,
     clearSubmitted:

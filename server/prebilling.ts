@@ -1,4 +1,5 @@
 import { clientId } from "./client-identities";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import {
   receiptSchema,
   checkReceipt,
@@ -53,12 +54,15 @@ function readHistory(id: string) {
     batches: row ? (JSON.parse(String(row.content)) as Batch[]) : [],
   };
 }
+export function lockedFeeIds(id: string) {
+  return new Set(lockedLines(readHistory(id).batches).keys());
+}
 export function checkLockedLines(
   id: string,
   old: FeeEntry[],
   next: FeeEntry[],
 ) {
-  const locked = lockedLines(readHistory(id).batches);
+  const locked = lockedFeeIds(id);
   if (!locked.size) return;
   const byId = new Map(next.map((e) => [e.id, e]));
   for (const e of old)
@@ -114,6 +118,7 @@ const rev = z.int().nonnegative();
 const change = z.strictObject({
   expected: rev,
   confirmed: z.literal(true),
+  inputDraft: inputDraftRevision.optional(),
   action: z.discriminatedUnion("kind", [
     z.strictObject({
       kind: z.literal("validate"),
@@ -181,7 +186,7 @@ export function changeBilling(
   input: unknown,
 ) {
   currentAccess(true);
-  const { expected, action: a } = change.parse(input);
+  const { expected, action: a, inputDraft } = change.parse(input);
   db.exec("SAVEPOINT change_prebilling");
   try {
     const statement = read(id);
@@ -307,6 +312,13 @@ export function changeBilling(
       }
       audit += " · PF-" + b.number;
     }
+    if (inputDraft)
+      consumeInputDraft(
+        "prebill:" + a.kind + ":" + (a.kind === "validate" ? "" : a.id),
+        id,
+        inputDraft.revision,
+        inputDraft,
+      );
     data.revision++;
     db.prepare(
       `INSERT INTO matter_prebilling VALUES (?,?,?) ON CONFLICT(matter_id) DO UPDATE SET revision=excluded.revision,content=excluded.content`,

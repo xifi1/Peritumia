@@ -3,6 +3,7 @@ import { z } from "zod";
 import { createHash } from "node:crypto";
 import { db } from "./store";
 import { currentAccess, requireAdmin } from "./access";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import { inspectUploadedTemplate } from "./documents";
 import {
   findWorkflow,
@@ -118,6 +119,7 @@ const customTasks = {
   Conseil: "research",
 };
 const schema = z.object({
+  inputDraft: inputDraftRevision.optional(),
   family: z.uuid(),
   baseId: text(80).nullable(),
   previousId: text(80).optional(),
@@ -298,6 +300,15 @@ export function publishTemplate(
         );
       db.exec("COMMIT");
       return published;
+    }
+    // A replay of an already committed publication must leave the next draft intact.
+    if (data.inputDraft) {
+      consumeInputDraft(
+        previous || base ? "template-editor:manage" : "template-editor:create",
+        "",
+        data.inputDraft.revision,
+        data.inputDraft,
+      );
     }
     db.prepare("INSERT INTO team_templates VALUES(?,?,?,?)").run(
       workspaceId,

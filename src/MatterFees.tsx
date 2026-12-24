@@ -1,7 +1,13 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import { api } from "./api";
-import { Modal } from "./components";
+import { focusRow, Modal, useFocusReturn } from "./components";
 import { TimePanel } from "./TimeTracking";
 import Prebilling from "./Prebilling";
 import {
@@ -53,6 +59,30 @@ export default function MatterFees({
   const [conflict, setConflict] = useState(false);
   const [reload, setReload] = useState(0);
   const [locked, setLocked] = useState(new Set<string>());
+  const heading = useRef<HTMLHeadingElement>(null);
+  const missionButton = useRef<HTMLButtonElement>(null);
+  const addButton = useRef<HTMLButtonElement>(null);
+  const exportButton = useFocusReturn(exporting);
+  const destination = useRef<string>(undefined);
+  useLayoutEffect(() => {
+    const target = destination.current;
+    if (!target || busy || form || !statement) return;
+    destination.current = undefined;
+    const control =
+      target === "mission"
+        ? missionButton.current
+        : target === "entry"
+          ? addButton.current
+          : target === "heading"
+            ? heading.current
+            : document.getElementById("fee-edit-" + target);
+    (control ?? addButton.current ?? heading.current)?.focus();
+  }, [busy, form, statement]);
+  function refresh() {
+    destination.current = "heading";
+    setStatement(undefined);
+    setReload((n) => n + 1);
+  }
   const base = "/matters/" + matter.id + "/fees";
   useEffect(() => {
     function reloadFees(event: Event) {
@@ -69,7 +99,10 @@ export default function MatterFees({
     setStatement(undefined);
     api<FeeStatement>(base)
       .then((data) => {
-        if (active) setStatement(data);
+        if (active) {
+          setStatement(data);
+          setLocked(new Set(data.lockedEntryIds));
+        }
       })
       .catch((e) => {
         if (active) setError(e.message);
@@ -86,11 +119,20 @@ export default function MatterFees({
     matter.id,
     { form },
     (saved) => setForm(saved.form),
+    { requireLoaded: true },
   );
   const outdated = Boolean(
     form && statement && form.revision !== statement.revision,
   );
-  const reviewOnly = conflict || outdated;
+  const frozen = form?.kind === "entry" && locked.has(form.entry.id);
+  const restricted =
+    form?.kind === "entry" &&
+    (form.entry.kind === "advance" ||
+      statement?.entries.some(
+        (row) => row.id === form.entry.id && row.kind === "advance",
+      )) &&
+    (!statement?.trialReceipts || Boolean(matter.closedAt));
+  const reviewOnly = conflict || outdated || frozen || restricted;
   async function open(kind: "mission" | "entry", entry?: FeeEntry) {
     if (busy || readOnly) return;
     setError("");
@@ -98,6 +140,7 @@ export default function MatterFees({
     try {
       const current = await api<FeeStatement>(base);
       setStatement(current);
+      setLocked(new Set(current.lockedEntryIds));
       if (kind === "mission") {
         setForm({
           kind,
@@ -133,16 +176,10 @@ export default function MatterFees({
     }
   }
   function addEntry() {
-    const now = new Date();
-    const date = [
-      now.getFullYear(),
-      String(now.getMonth() + 1).padStart(2, "0"),
-      String(now.getDate()).padStart(2, "0"),
-    ].join("-");
     void open("entry", {
       id: crypto.randomUUID(),
       kind: "service",
-      date,
+      date: dayInParis(),
       label: "",
       cents: null,
       approval: "",
@@ -183,8 +220,9 @@ export default function MatterFees({
   function close() {
     if (busy) return;
     setForm(undefined);
-    if (reviewOnly) setReload((n) => n + 1);
-    else setError("");
+    setError("");
+    if (reviewOnly) refresh();
+    else destination.current = feeKey;
   }
   async function save(e: FormEvent, removeEntry = false) {
     e.preventDefault();
@@ -248,14 +286,32 @@ export default function MatterFees({
         const entries = old.entries.filter((item) => item.id !== entry.id);
         content = { ...old, entries: [...entries, entry] };
       }
-      setStatement(
-        await api<FeeStatement>(base, {
-          expected: revision,
-          content,
-          correction: form.kind === "entry" ? form.correction : undefined,
-        }),
-      );
-      await autosave.clear();
+      if (!(await autosave.flush()))
+        throw new Error("Vérifiez le brouillon avant d’enregistrer le relevé.");
+      const draftRevision = autosave.revision();
+      const inputDraft =
+        autosave.identity && draftRevision !== undefined
+          ? {
+              ...autosave.identity,
+              revision: draftRevision,
+              lineId: form.kind === "entry" ? form.entry.id : undefined,
+            }
+          : undefined;
+      const next = await api<FeeStatement>(base, {
+        expected: revision,
+        content,
+        correction: form.kind === "entry" ? form.correction : undefined,
+        inputDraft,
+      });
+      autosave.consumed(inputDraft?.revision);
+      setStatement(next);
+      setLocked(new Set(next.lockedEntryIds));
+      destination.current =
+        form.kind === "mission"
+          ? "mission"
+          : removeEntry
+            ? "entry"
+            : form.entry.id;
       setForm(undefined);
     } catch (e) {
       setError((e as Error).message);
@@ -277,13 +333,16 @@ export default function MatterFees({
       aria-label="Honoraires du dossier"
     >
       <div className="section-heading piece-heading">
-        <h2>Honoraires du dossier</h2>
-        {meaningful && (
+        <h2 ref={heading} tabIndex={-1}>
+          Honoraires du dossier
+        </h2>
+        {meaningful && statement?.mayExport && (
           <button
             type="button"
             className="secondary"
             disabled={exporting}
-            onClick={async () => {
+            onClick={async (event) => {
+              exportButton.current = event.currentTarget;
               setExporting(true);
               setError("");
               try {
@@ -310,13 +369,9 @@ export default function MatterFees({
         )}
       </div>
       {error && !form && (
-        <p role="alert">
+        <p role="alert" ref={focusRow} tabIndex={-1}>
           {error}{" "}
-          <button
-            type="button"
-            className="text-button"
-            onClick={() => setReload((n) => n + 1)}
-          >
+          <button type="button" className="text-button" onClick={refresh}>
             Actualiser
           </button>
         </p>
@@ -365,13 +420,19 @@ export default function MatterFees({
           {!readOnly && (
             <div className="matter-work-actions">
               <button
+                ref={missionButton}
                 className="secondary"
                 disabled={busy}
                 onClick={() => void open("mission")}
               >
                 Renseigner la mission
               </button>
-              <button className="secondary" disabled={busy} onClick={addEntry}>
+              <button
+                ref={addButton}
+                className="secondary"
+                disabled={busy}
+                onClick={addEntry}
+              >
                 Ajouter une ligne au relevé
               </button>
             </div>
@@ -381,7 +442,7 @@ export default function MatterFees({
             statement={statement}
             readOnly={readOnly || Boolean(matter.closedAt)}
             setLocked={setLocked}
-            refresh={() => setReload((n) => n + 1)}
+            refresh={refresh}
           />
           {orderedFees(statement.entries).map((item) => (
             <article className="matter-note" key={item.id}>
@@ -398,6 +459,7 @@ export default function MatterFees({
                 (item.kind !== "advance" ||
                   (statement.trialReceipts && !matter.closedAt)) && (
                   <button
+                    id={"fee-edit-" + item.id}
                     className="text-button"
                     aria-label={"Modifier " + item.label}
                     disabled={busy}
@@ -424,26 +486,23 @@ export default function MatterFees({
               : "Ligne du relevé d’honoraires"
           }
           onClose={close}
+          closeDisabled={busy}
         >
-          <form className="modal-form" onSubmit={save}>
+          <form className="modal-form fee-form" onSubmit={save} inert={busy}>
             {autosave.status}
             {reviewOnly && (
-              <p role="alert">
-                Le relevé a changé depuis le début de la saisie. Votre brouillon
-                est affiché en lecture seule. Vous pouvez en copier les passages
-                à reprendre avant de l’effacer.
+              <p role="alert" ref={focusRow} tabIndex={-1}>
+                {frozen
+                  ? "Cette ligne figure sur une préfacturation validée."
+                  : restricted
+                    ? "La saisie de provisions est indisponible pour ce dossier."
+                    : "Le relevé a changé depuis le début de la saisie."}{" "}
+                Votre brouillon est affiché en lecture seule. Vous pouvez en
+                copier les passages à reprendre avant de l’effacer.
               </p>
             )}
             <fieldset
-              disabled={
-                busy ||
-                !autosave.ready ||
-                readOnly ||
-                reviewOnly ||
-                (form.kind === "entry" &&
-                  form.entry.kind === "advance" &&
-                  !statement?.trialReceipts)
-              }
+              disabled={busy || !autosave.ready || readOnly || reviewOnly}
               className="workflow-fields"
             >
               {form.kind === "mission" ? (
@@ -503,7 +562,8 @@ export default function MatterFees({
                         .filter(
                           (k) =>
                             k !== "advance" ||
-                            (statement?.trialReceipts && !matter.closedAt),
+                            (statement?.trialReceipts && !matter.closedAt) ||
+                            form.entry.kind === k,
                         )
                         .map((k) => (
                           <option value={k} key={k}>
@@ -550,7 +610,7 @@ export default function MatterFees({
                     />
                   </label>
                   {form.entry.kind === "advance" &&
-                    statement?.trialReceipts && (
+                    (statement?.trialReceipts || form.entry.receipt) && (
                       <ReceiptFields
                         client={matter.client}
                         receipt={
@@ -617,7 +677,11 @@ export default function MatterFees({
                 </>
               )}
             </fieldset>
-            {error && <p role="alert">{error}</p>}
+            {error && !reviewOnly && (
+              <p role="alert" ref={focusRow} tabIndex={-1}>
+                {error}
+              </p>
+            )}
             <div className="modal-footer">
               {form.kind === "entry" &&
                 statement?.entries.some(
@@ -654,10 +718,7 @@ export default function MatterFees({
                   reviewOnly ||
                   !autosave.ready ||
                   readOnly ||
-                  !statement ||
-                  (form.kind === "entry" &&
-                    form.entry.kind === "advance" &&
-                    !statement.trialReceipts)
+                  !statement
                 }
               >
                 Enregistrer

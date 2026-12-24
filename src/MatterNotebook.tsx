@@ -1,4 +1,4 @@
-import { useEffect, useState, useMemo } from "react";
+import { useEffect, useLayoutEffect, useState, useMemo, useRef } from "react";
 import {
   datedPassages,
   factWarnings,
@@ -52,14 +52,36 @@ export default function MatterNotebook({
   const [scan, setScan] = useState(false);
   const [scope, setScope] = useState("");
   const [limit, setLimit] = useState(8);
+  const [unavailable, setUnavailable] = useState(false);
+  const notebook = useRef<HTMLElement>(null);
+  const person = useRef<HTMLInputElement>(null);
+  const restore = useRef("");
+  useLayoutEffect(() => {
+    if (busy || loading || !restore.current) return;
+    const key = restore.current;
+    restore.current = "";
+    const root = notebook.current;
+    if (!root || document.activeElement !== document.body) return;
+    const target =
+      root.querySelector<HTMLElement>('[role="alert"]') ??
+      Array.from(root.querySelectorAll<HTMLElement>("[data-note-return]")).find(
+        (el) => el.dataset.noteReturn === key,
+      ) ??
+      root.querySelector<HTMLElement>('[aria-pressed="true"]');
+    target?.focus();
+  }, [busy, loading]);
   useResumeInput(matterId, (key) => {
-    if (loading || readOnly || !key.startsWith("note:")) return;
+    if (loading || error || readOnly || !key.startsWith("note:")) return;
     const [, kind, id, revision] = key.split(":");
     const original = notes.find(
-      (n) => n.id === id && String(n.revision) === revision,
+      (n) => n.kind === kind && n.id === id && String(n.revision) === revision,
     );
-    if ((id && !original) || (kind !== "check" && kind !== "fact")) return;
+    if (kind !== "check" && kind !== "fact") return;
     setTab(kind === "check" ? "checks" : "timeline");
+    setUnavailable(!!id && !original);
+    if (id && !original) return true;
+    if (kind === "check")
+      setResolved(original?.kind === "check" && original.resolved);
     onEdit({
       matterId,
       original,
@@ -77,6 +99,10 @@ export default function MatterNotebook({
   );
   useEffect(() => {
     let active = true;
+    // Closing a dialog restores the opener, then the refreshed list replaces it.
+    const opener = document.activeElement;
+    if (opener instanceof HTMLElement && notebook.current?.contains(opener))
+      restore.current = opener.dataset.noteReturn ?? "";
     setLoading(true);
     setError("");
     api<MatterNote[]>("/matters/" + matterId + "/notes")
@@ -162,6 +188,7 @@ export default function MatterNotebook({
   }
   async function toggle(n: MatterNote) {
     if (n.kind !== "check" || busy) return;
+    restore.current = "points";
     setBusy(true);
     setError("");
     try {
@@ -234,6 +261,7 @@ export default function MatterNotebook({
           <div className="matter-work-actions">
             <button
               className="text-button"
+              data-note-return={n.id}
               disabled={busy}
               onClick={() => onEdit({ matterId, original: n, content: n })}
             >
@@ -277,6 +305,7 @@ export default function MatterNotebook({
   const timeline = tab === "timeline";
   return (
     <section
+      ref={notebook}
       id="dossier-suivi"
       className="matter-notebook"
       tabIndex={-1}
@@ -289,10 +318,22 @@ export default function MatterNotebook({
           role="group"
           aria-label="Suivi du dossier"
         >
-          <button aria-pressed={timeline} onClick={() => setTab("timeline")}>
+          <button
+            aria-pressed={timeline}
+            onClick={() => {
+              setTab("timeline");
+              setUnavailable(false);
+            }}
+          >
             Chronologie
           </button>
-          <button aria-pressed={!timeline} onClick={() => setTab("checks")}>
+          <button
+            aria-pressed={!timeline}
+            onClick={() => {
+              setTab("checks");
+              setUnavailable(false);
+            }}
+          >
             À vérifier
           </button>
         </div>
@@ -310,11 +351,18 @@ export default function MatterNotebook({
           </button>
         )}
       </div>
+      {unavailable && (
+        <p role="alert">
+          La note a changé ou n’est plus disponible. Votre brouillon reste
+          consultable dans l’aperçu de l’accueil.
+        </p>
+      )}
       {error && (
-        <div role="alert">
+        <div role="alert" tabIndex={-1}>
           {error}{" "}
           <button
             className="text-button"
+            data-note-return="reload"
             onClick={() => setReload((r) => r + 1)}
           >
             Actualiser
@@ -343,6 +391,7 @@ export default function MatterNotebook({
                   Personne ou organisation
                   <input
                     type="search"
+                    ref={person}
                     value={people}
                     onChange={(e) => setPeople(e.target.value)}
                   />
@@ -359,6 +408,18 @@ export default function MatterNotebook({
                     <option value="warnings">Divergences à examiner</option>
                   </select>
                 </label>
+                {(people || divergent) && (
+                  <button
+                    className="text-button"
+                    onClick={() => {
+                      setPeople("");
+                      setDivergent(false);
+                      person.current?.focus();
+                    }}
+                  >
+                    Effacer les filtres
+                  </button>
+                )}
                 {!!visible.length && (
                   <CaseExport
                     path={"/matters/" + matterId + "/chronologie.docx"}
@@ -403,6 +464,13 @@ export default function MatterNotebook({
                   {link(source)}
                   <button
                     className="text-button"
+                    data-note-return={[
+                      "proposal",
+                      source.pieceId,
+                      source.page,
+                      source.offset,
+                      date,
+                    ].join(":")}
                     onClick={() =>
                       onEdit({
                         matterId,
@@ -422,6 +490,13 @@ export default function MatterNotebook({
                     <label>
                       Associer ce passage à un fait existant
                       <select
+                        data-note-return={[
+                          "link",
+                          source.pieceId,
+                          source.page,
+                          source.offset,
+                          date,
+                        ].join(":")}
                         value=""
                         onChange={(event) => {
                           const original = facts.find(
@@ -482,6 +557,7 @@ export default function MatterNotebook({
           <label className="note-filter">
             Afficher les points
             <select
+              data-note-return="points"
               value={resolved ? "closed" : "open"}
               onChange={(e) => setResolved(e.target.value === "closed")}
             >

@@ -16,6 +16,7 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   };
   const first = await create("Livraison des meubles");
   await create("Révision du bail");
+  const contents = Buffer.from("Le transporteur confirme la livraison.");
   for (const name of ["Livraison.md", "Annexe.md"]) {
     const imported = await context.request.post("/api/import", {
       headers,
@@ -24,7 +25,7 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
         file: {
           name,
           mimeType: "text/markdown",
-          buffer: Buffer.from("Le transporteur confirme la livraison."),
+          buffer: contents,
         },
       },
     });
@@ -48,6 +49,10 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Livraison des meubles/ }).click();
   await expect(overview).toContainText("Livraison.md");
+  const settings = page.locator(".brief-settings");
+  await expect(settings).toHaveAccessibleName(
+    (await settings.innerText()).trim() + " · Gestion du dossier",
+  );
   await expect(current).toHaveAttribute("data-section", "overview");
   await expect(
     page.locator(
@@ -59,11 +64,25 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   await openMatterSection(page, "pieces");
   await expect(overview).toBeHidden();
   await expect(current).toHaveAttribute("data-section", "pieces");
+  await expect(
+    page.locator(".piece-row").filter({ hasText: "Livraison.md" }),
+  ).toContainText(`1 bloc · ${contents.length} octets`);
   await search.fill("transporteur");
   await openMatterSection(page, "travaux");
   await expect(search).toBeHidden();
   await page.setViewportSize({ width: 390, height: 844 });
-  await expect(current).toHaveCount(1);
+  const shortcuts = nav.locator(":scope > button[data-section]:visible");
+  const stableShortcuts = () =>
+    expect(shortcuts).toHaveText(["Aperçu", "Pièces", "Analyse"], {
+      useInnerText: true,
+    });
+  await stableShortcuts();
+  await expect(current).toHaveText("Travaux");
+  await openMatterSection(page, "client");
+  await stableShortcuts();
+  await expect(current).toHaveText("Suivi client");
+  await expect(menu).toHaveAccessibleName(/Suivi client/);
+  await fits();
   await openMatterSection(page, "pieces");
   await expect(search).toHaveValue("transporteur");
   await expect(current).toHaveCount(1);
@@ -73,6 +92,27 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   await page.keyboard.press("Escape");
   await expect(index).toBeHidden();
   await expect(menu).toBeFocused();
+  // Move to the next control as soon as the dialog has left the DOM,
+  // before the next paint, as when returning directly to a Word document.
+  await menu.press("Enter");
+  await index.evaluate((dialog) => {
+    const nav = dialog.closest("nav")!;
+    const observer = new MutationObserver(() => {
+      if (dialog.isConnected) return;
+      observer.disconnect();
+      nav.querySelector<HTMLButtonElement>('[data-section="pieces"]')!.focus();
+    });
+    observer.observe(nav, { childList: true, subtree: true });
+  });
+  await page.keyboard.press("Escape");
+  await expect(index).toBeHidden();
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => requestAnimationFrame(() => resolve())),
+  );
+  await expect(
+    nav.locator(':scope > button[data-section="pieces"]'),
+  ).toBeFocused();
   await menu.click();
   const filter = index.getByLabel("Filtrer les rubriques");
   await filter.press("ArrowDown");
@@ -95,6 +135,14 @@ test("Dossier · vue d’ensemble, saisie conservée et accès aux rubriques sur
   await expect(search).toBeHidden();
 
   await page.setViewportSize({ width: 320, height: 760 });
+  await stableShortcuts();
+  await expect(current).toHaveText("Références juridiques");
+  await expect(menu.locator("svg")).toBeVisible();
+  await fits();
+  await openMatterSection(page, "honoraires");
+  await stableShortcuts();
+  await expect(current).toHaveText("Honoraires");
+  await fits();
   await page.getByRole("button", { name: "Tous les dossiers" }).click();
   await page.getByRole("button", { name: /Révision du bail/ }).click();
   await expect(overview).toContainText(

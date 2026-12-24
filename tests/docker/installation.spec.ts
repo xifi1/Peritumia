@@ -100,6 +100,15 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     if (/vercel-insights|_vercel\/insights/.test(r.url()))
       analytics.push(r.url());
   });
+  await page.addInitScript(() => {
+    if (window !== window.top) return;
+    document.addEventListener("securitypolicyviolation", (event) => {
+      if (event.effectiveDirective.startsWith("script-src")) {
+        document.documentElement.dataset.blockedScript =
+          event.effectiveDirective;
+      }
+    });
+  });
   const openDocument = async (url: string) => {
     await page.goto(`${url}/app`);
     await page
@@ -112,6 +121,9 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     await expect(
       page.getByText("Euro-Office connecté", { exact: true }),
     ).toBeVisible({ timeout: 90000 });
+    expect(
+      await page.locator("html").getAttribute("data-blocked-script"),
+    ).toBeNull();
   };
   const exportedWord = async () => {
     const downloading = page.waitForEvent("download");

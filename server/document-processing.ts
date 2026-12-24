@@ -5,7 +5,12 @@ import { createWorker } from "tesseract.js";
 import { createCanvas } from "@napi-rs/canvas";
 import { access } from "node:fs/promises";
 import { resolve } from "node:path";
-import { checkWordInflation, documentError } from "./document-zip";
+import {
+  checkWordInflation,
+  documentError,
+  pdfPageLimit,
+  pdfPageLimitMessage,
+} from "./document-zip";
 import { validateDepositedWord } from "./word-template-file";
 const models = process.env.PERITUMIA_OCR_DIR;
 const cacheDir = resolve(process.env.PERITUMIA_LOCAL_OCR_CACHE || ".data");
@@ -30,11 +35,9 @@ async function openPdf(buffer: Buffer) {
     canvasMaxAreaInBytes: 88_000_000,
   });
   const pdf = await loading.promise;
-  if (pdf.numPages > 150) {
+  if (pdf.numPages > pdfPageLimit) {
     await loading.destroy();
-    throw new PublicError(
-      "Limite du pilote : 150 pages par fichier. Divisez ce document.",
-    );
+    throw new PublicError(pdfPageLimitMessage);
   }
   return { pdf, loading };
 }

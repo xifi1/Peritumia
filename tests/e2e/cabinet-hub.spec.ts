@@ -92,6 +92,9 @@ test("Fiche client et règlement réparti entre deux dossiers", async ({
     .filter({ hasText: "Conseil Bastide" })
     .getAttribute("value");
   await verify.getByLabel("Dossier à vérifier").selectOption(target!);
+  await expect(
+    verify.getByRole("button", { name: "Rattacher le dossier" }),
+  ).toBeDisabled();
   await verify.getByRole("checkbox").check();
   await verify.getByRole("button", { name: "Rattacher le dossier" }).click();
   await expect(
@@ -135,6 +138,9 @@ test("Fiche client et règlement réparti entre deux dossiers", async ({
   await expect(check).toBeDisabled();
   await dialog.getByLabel(/Montant pour F-12/).fill("34,51");
   await verifyReceipt(dialog);
+  await expect(
+    dialog.getByRole("button", { name: "Enregistrer le règlement" }),
+  ).toBeDisabled();
   await check.check();
   await dialog
     .getByRole("button", { name: "Enregistrer le règlement" })
@@ -155,10 +161,20 @@ test("Fiche client et règlement réparti entre deux dossiers", async ({
   await correction
     .getByLabel("Référence comptable de correction")
     .fill("AC-02");
-  await correction.getByRole("checkbox").check();
+  const cancel = correction.getByRole("button", {
+    name: "Confirmer l’annulation",
+  });
+  const confirm = correction.getByRole("checkbox");
+  await expect(cancel).toBeDisabled();
+  await confirm.check();
+  await expect(cancel).toBeEnabled();
   await correction
-    .getByRole("button", { name: "Confirmer l’annulation" })
-    .click();
+    .getByLabel("Motif de correction")
+    .fill("Erreur de répartition corrigée");
+  await expect(confirm).not.toBeChecked();
+  await expect(cancel).toBeDisabled();
+  await confirm.check();
+  await cancel.click();
   await expect(card).toContainText("Erreur de répartition");
   await expect(
     page.getByRole("article").filter({ hasText: "Conseil Bastide" }),
@@ -240,7 +256,13 @@ test("Déléguer un visa à un autre rédacteur et enregistrer le signataire eff
     await dialog.getByLabel("Visas sur les versions Word").check();
     await dialog.getByLabel(/Recours Canal/).check();
     await expect(dialog.getByRole("alert")).toContainText("Visas sans relais");
+    const confirmation = dialog.getByLabel(/Je confirme le collègue/);
+    await expect(confirmation).toBeEnabled();
+    await expect(confirmation).toHaveAccessibleDescription(/Vous gardez/);
+    await confirmation.check();
     await dialog.getByLabel("Collègue remplaçant").selectOption(sub.id);
+    await expect(confirmation).not.toBeChecked();
+    await expect(confirmation).toBeDisabled();
     await dialog.getByLabel("Visas sur les versions Word").check();
     await dialog.getByLabel(/Recours Canal/).check();
     await dialog.getByLabel(/Je confirme le collègue/).check();

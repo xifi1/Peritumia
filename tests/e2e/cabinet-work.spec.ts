@@ -267,8 +267,44 @@ async function checkLetterhead(
     ).body(),
   ).toEqual(source);
   await library.click();
-  await published.click();
-  await modal.getByLabel("Destinataire").fill("Trame éphémère");
+  const loadDraft = (url: URL) =>
+    url.pathname === "/api/input-drafts" &&
+    url.searchParams.get("matterId") === "" &&
+    !url.searchParams.has("key");
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => (release = resolve));
+  await page.route(
+    loadDraft,
+    async (route) => {
+      await delayed;
+      if (scope === "team") await route.abort();
+      else await route.continue();
+    },
+    { times: 1 },
+  );
+  const recipient = modal.getByLabel("Destinataire");
+  try {
+    await Promise.all([
+      page.waitForRequest((request) => loadDraft(new URL(request.url()))),
+      published.click(),
+    ]);
+    await expect(recipient).toBeDisabled();
+    await expect(
+      modal.getByRole("button", { name: "Créer une trame Word" }),
+    ).toBeDisabled();
+    await expect(modal.getByLabel("Session temporaire")).toBeDisabled();
+  } finally {
+    release();
+  }
+  if (scope === "team") {
+    await expect(modal.getByRole("alert")).toContainText(
+      "Impossible de charger le brouillon",
+    );
+    await expect(recipient).toBeDisabled();
+    await modal.getByRole("button", { name: "Réessayer" }).click();
+  }
+  await expect(recipient).toHaveValue("Bureau des Pins");
+  await recipient.fill("Trame éphémère");
   await modal.getByLabel("Session temporaire").check();
   await page.route("**/api/office/sessions", (route) =>
     route.fulfill({
@@ -284,6 +320,7 @@ async function checkLetterhead(
     await mammoth.extractRawText({ buffer: await readFile(copyPath!) })
   ).value;
   expect(tempText).toContain("Nous accompagnons Trame éphémère.");
+  expect(tempText).not.toContain("Bureau des Pins");
   expect((await state()).drafts).toEqual(saved.drafts);
 }
 

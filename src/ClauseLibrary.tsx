@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api } from "./api";
-import { Modal } from "./components";
+import { focusRow, Modal, useFocusReturn } from "./components";
 import ClauseForm, { emptyClause } from "./ClauseForm";
 import { useInputDraft } from "./inputDrafts";
 import {
@@ -13,6 +13,7 @@ import {
   type DocumentClause,
 } from "../shared/clauses";
 import type { Role } from "./types";
+import "./clause-guide.css";
 
 export type InsertClause = {
   tag: string;
@@ -73,20 +74,66 @@ export default function ClauseLibrary({
   const [loading, setLoading] = useState(true);
   const [running, setRunning] = useState(false);
   const busy = loading || running;
+  const activeTab = useFocusReturn(busy);
   const lock = useRef(false);
   const [error, setError] = useState("");
-  const [notice, setNotice] = useState("");
+  const [notice, setNotice] = useState<{ id: string; text: string }>();
+  const root = useRef<HTMLFieldSetElement>(null);
+  const opener = useRef<string | undefined>(undefined);
+  const restoreOpener = useRef(false);
+  const blank =
+    preparation.kind === "edit" &&
+    !preparation.source &&
+    !preparation.selection &&
+    !preparation.example &&
+    !Object.values(preparation.form).some(Boolean);
   const canWrite = role !== "reader";
   const autosave = useInputDraft(
     temporary || !canWrite ? null : "clausier:" + documentId,
     matterId,
-    { preparation, values: [...values] },
+    {
+      preparation: blank ? ({ kind: "browse" } as View) : preparation,
+      values: [...values],
+    },
     (saved) => {
+      setError("");
       setPreparation(saved.preparation);
       setValues(new Map(saved.values));
       setPaused(false);
+      if (saved.preparation.kind === "browse") restoreOpener.current = true;
     },
+    { requireLoaded: true },
   );
+  const ready = !busy && autosave.ready;
+  useLayoutEffect(() => {
+    if (!ready || !root.current || error || notice) return;
+    if (view.kind !== "browse") {
+      root.current
+        .querySelector<HTMLElement>(
+          ".piece-form :is(select,input,textarea,.primary:not(:disabled))",
+        )
+        ?.focus();
+    } else if (restoreOpener.current) {
+      restoreOpener.current = false;
+      const button =
+        Array.from(
+          root.current.querySelectorAll<HTMLButtonElement>(
+            "[data-clause-open]",
+          ),
+        ).find(
+          (el) => el.dataset.clauseOpen === opener.current && !el.disabled,
+        ) ??
+        root.current.querySelector<HTMLButtonElement>(
+          "[data-resume-clause], .clause-tabs button[aria-pressed=true]",
+        );
+      button?.focus();
+    }
+  }, [view.kind, ready, error, notice]);
+  function pause() {
+    restoreOpener.current = true;
+    setPaused(true);
+    setError("");
+  }
   useEffect(() => {
     let active = true;
     api<Clause[]>("/clauses")
@@ -108,7 +155,7 @@ export default function ClauseLibrary({
     lock.current = true;
     setRunning(true);
     setError("");
-    setNotice("");
+    setNotice(undefined);
     try {
       await action();
     } catch (e) {
@@ -141,31 +188,39 @@ export default function ClauseLibrary({
         ),
     )
     .sort((a, b) => a.title.localeCompare(b.title, "fr"));
-  function start(next: View) {
+  function start(next: View, origin: string) {
     if (
       paused &&
+      !blank &&
       preparation.kind !== "browse" &&
       !window.confirm("Remplacer la préparation de clause en cours ?")
     )
       return;
+    opener.current = origin;
     setValues(new Map());
     setPreparation(next);
     setPaused(false);
-    setNotice("");
+    setNotice(undefined);
     setError("");
   }
   function edit(source?: Clause, selection?: string) {
-    start({
-      kind: "edit",
-      id: source?.id ?? crypto.randomUUID(),
-      source,
-      selection,
-      form: source ?? { ...emptyClause, body: selection ?? "" },
-      example: "",
-    });
+    start(
+      {
+        kind: "edit",
+        id: source?.id ?? crypto.randomUUID(),
+        source,
+        selection,
+        form: source ?? { ...emptyClause, body: selection ?? "" },
+        example: "",
+      },
+      source ? "edit-" + source.id : selection ? "selection" : "new",
+    );
   }
   function useClause(clause: Clause, previous?: DocumentClause) {
-    start({ kind: "use", clause, previous });
+    start(
+      { kind: "use", clause, previous },
+      previous ? "replace-" + previous.controlId : "insert-" + clause.id,
+    );
   }
   function saved(record: Clause) {
     setRows((old) => [
@@ -185,14 +240,27 @@ export default function ClauseLibrary({
   function save(content: ClauseText) {
     if (view.kind === "edit")
       void run(async () => {
+        if (!(await autosave.flush()))
+          throw new Error(
+            "Vérifiez votre préparation avant de partager le brouillon.",
+          );
+        const revision = autosave.revision();
+        const inputDraft =
+          revision !== undefined && autosave.identity
+            ? { ...autosave.identity, revision, documentId, matterId }
+            : undefined;
         const record = await api<Clause>("/clauses/drafts", {
+          inputDraft,
           id: view.id,
           expected: view.source?.stamp ?? null,
           content,
         });
-        await autosave.clear();
+        autosave.consumed(inputDraft?.revision);
         saved(record);
-        setNotice("Brouillon enregistré pour relecture.");
+        setNotice({
+          id: record.id,
+          text: "Brouillon enregistré pour relecture.",
+        });
       });
   }
   const fields = view.kind === "use" ? clauseFields(view.clause.body) : [];
@@ -211,18 +279,33 @@ export default function ClauseLibrary({
       title="Clausier"
       closeDisabled={running}
       onClose={async () => {
-        if (!lock.current && (await autosave.flush())) onClose();
+        if (lock.current) return;
+        if (await autosave.flush()) onClose();
+        else
+          setError(
+            "Impossible d’enregistrer votre préparation. Vérifiez le brouillon avant de fermer.",
+          );
       }}
     >
-      {autosave.status}
-      <fieldset className="clausier" disabled={busy || !autosave.ready}>
+      {autosave.status && (
+        <div className="clause-draft" inert={running}>
+          {autosave.status}
+        </div>
+      )}
+      <fieldset className="clausier" disabled={!ready} ref={root}>
         {view.kind === "browse" && (
           <>
             {paused && preparation.kind !== "browse" && (
               <button
                 type="button"
                 className="secondary"
-                onClick={() => setPaused(false)}
+                data-resume-clause
+                onClick={() => {
+                  opener.current = undefined;
+                  setError("");
+                  setNotice(undefined);
+                  setPaused(false);
+                }}
               >
                 Reprendre la préparation de la clause
               </button>
@@ -239,7 +322,10 @@ export default function ClauseLibrary({
                   key={t}
                   aria-pressed={tab === t}
                   disabled={t === "Dans ce document" && !connected}
-                  onClick={() => void run(() => browse(t))}
+                  onClick={(event) => {
+                    activeTab.current = event.currentTarget;
+                    void run(() => browse(t));
+                  }}
                 >
                   {t}
                 </button>
@@ -261,6 +347,13 @@ export default function ClauseLibrary({
                         type="search"
                         placeholder="Titre ou texte de la variante"
                         value={query}
+                        onKeyDown={(e) => {
+                          if (e.key === "Escape" && query) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            setQuery("");
+                          }
+                        }}
                         onChange={(e) => setQuery(e.target.value)}
                       />
                     </label>
@@ -290,12 +383,17 @@ export default function ClauseLibrary({
                 )}
                 {canWrite && (
                   <div className="clause-actions">
-                    <button className="secondary" onClick={() => edit()}>
+                    <button
+                      className="secondary"
+                      data-clause-open="new"
+                      onClick={() => edit()}
+                    >
                       Nouvelle clause
                     </button>
                     <button
                       className="secondary"
                       disabled={!connected}
+                      data-clause-open="selection"
                       onClick={() =>
                         void run(async () => {
                           const text = await readSelection();
@@ -326,6 +424,11 @@ export default function ClauseLibrary({
                       {c.family} · {c.contract} · {c.party} · v{c.revision}
                     </small>
                     <h3>{c.title}</h3>
+                    {notice?.id === c.id && (
+                      <p role="status" ref={focusRow} tabIndex={-1}>
+                        {notice.text}
+                      </p>
+                    )}
                     <p>
                       <strong>Quand l’utiliser</strong> · {c.guidance}
                     </p>
@@ -338,6 +441,7 @@ export default function ClauseLibrary({
                         <button
                           className="primary"
                           disabled={!connected}
+                          data-clause-open={"insert-" + c.id}
                           onClick={() => useClause(c)}
                         >
                           Préparer l’insertion
@@ -346,6 +450,7 @@ export default function ClauseLibrary({
                       {canWrite && (
                         <button
                           className="secondary"
+                          data-clause-open={"edit-" + c.id}
                           onClick={() =>
                             edit(
                               rows.find(
@@ -370,7 +475,10 @@ export default function ClauseLibrary({
                                   expected: c.stamp,
                                 }),
                               );
-                              setNotice("Version publiée dans cet espace.");
+                              setNotice({
+                                id: c.id,
+                                text: "Version publiée dans cet espace.",
+                              });
                             })
                           }
                         >
@@ -420,6 +528,7 @@ export default function ClauseLibrary({
                             {canWrite && (
                               <button
                                 className="secondary"
+                                data-clause-open={"replace-" + u.controlId}
                                 onClick={() => useClause(latest, u)}
                               >
                                 Préparer la mise à jour
@@ -444,7 +553,7 @@ export default function ClauseLibrary({
               setPreparation({ ...view, form, example })
             }
             onSave={save}
-            onCancel={() => setPaused(true)}
+            onCancel={pause}
           />
         )}
         {view.kind === "use" && (
@@ -453,6 +562,10 @@ export default function ClauseLibrary({
             onSubmit={(e) => {
               e.preventDefault();
               void run(async () => {
+                if (!(await autosave.flush()))
+                  throw new Error(
+                    "Vérifiez votre préparation avant de l’insérer dans Word.",
+                  );
                 await insert({
                   tag: clauseTag(view.clause),
                   title: view.clause.title,
@@ -492,11 +605,7 @@ export default function ClauseLibrary({
               <p className="clause-text">{preview}</p>
             </div>
             <div className="clause-actions">
-              <button
-                type="button"
-                className="secondary"
-                onClick={() => setPaused(true)}
-              >
+              <button type="button" className="secondary" onClick={pause}>
                 Retour au clausier
               </button>
               <button
@@ -511,8 +620,11 @@ export default function ClauseLibrary({
           </form>
         )}
         {busy && <p role="status">Chargement en cours…</p>}
-        {error && <p role="alert">{error}</p>}
-        {notice && <p role="status">{notice}</p>}
+        {error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
       </fieldset>
     </Modal>
   );

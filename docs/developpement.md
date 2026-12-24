@@ -8,7 +8,7 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent aux sources de la [RC2](rc2.md) (`0.1.0-rc.2`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [RC1](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.1), de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la [RC3](rc3.md) (`0.1.0-rc.3`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [RC2](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.2), de la [RC1](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.1), de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 La CI utilise Node.js 24 à partir de la version 24.24.0. Un arrêt du module natif SQLCipher a été reproduit sous Node 24.19.0 sur macOS ARM64. Pour les essais locaux, utilisez la même branche que la CI ou Node 26 à partir de la version 26.7. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
@@ -59,11 +59,14 @@ node --test scripts/*.test.mjs
 npm run build
 node scripts/verify-source-archive.mjs dist
 npm test
-# Indiquer le chemin de l’archive source publiée, vérifiée avant extraction.
-npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.1-source.tar.gz
-# Pour tester également une migration directe depuis la bêta 11
-npm cache add semver@7.8.5 --ignore-scripts
-npm run test:upgrade -- /chemin/peritumia-0.1.0-beta.11-source.tar.gz
+# Préparer les paquets des anciens verrous avant les installations hors ligne.
+for dependency in dom-serializer@3.1.1 domutils@4.0.2 hono@4.13.24 semver@7.8.5; do
+  npm cache add "$dependency" --ignore-scripts
+done
+# Utiliser les archives sources publiées. Le script contrôle leurs empreintes.
+npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.2-source.tar.gz 0.1.0-rc.2
+npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.1-source.tar.gz 0.1.0-rc.1
+npm run test:upgrade -- /chemin/peritumia-0.1.0-beta.11-source.tar.gz 0.1.0-beta.11
 npm run test:site -- --forbid-only
 # Quatre lots sur les ports 3411 et 5175. Euro-Office doit être prêt.
 PERITUMIA_TEST_LEGI=1 PERITUMIA_TEST_LEGI_OFFICE=1 CLAUSE_OFFICE_TEST=1 npm run test:e2e
@@ -79,7 +82,7 @@ npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
 
-Pour la [RC2](rc2.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
+Pour la [RC3](rc3.md), contrôlez le comportement des deux profils sur des données fictives. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 

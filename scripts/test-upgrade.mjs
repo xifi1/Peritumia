@@ -20,7 +20,7 @@ import { sourceFile } from "./bundle-sources.mjs";
 import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 const source = resolve(import.meta.dirname, "..");
-const defaultVersion = "0.1.0-rc.1";
+const defaultVersion = "0.1.0-rc.2";
 const archive =
   process.argv[2] ??
   join(
@@ -31,9 +31,11 @@ const archive =
     "peritumia-" + defaultVersion + "-source.tar.gz",
   );
 // Pin each published archive before extraction. CI also passes the expected
-// version to prevent two copies of one release from satisfying both runs.
+// version to prevent the same release from satisfying multiple runs.
 const expectedVersion = process.argv[2] ? process.argv[3] : defaultVersion;
 const digests = {
+  "0.1.0-rc.2":
+    "dfbb72b11c0637d5636d4899d6d06ae31752be4d4bc1fdcb2740371f67e77f8a",
   "0.1.0-rc.1":
     "3f01e5d14b901696d8f0cac4a367f652090c657b09b1d2d133598c2e2df131f8",
   "0.1.0-beta.11":
@@ -60,7 +62,7 @@ function check(ok, message) {
 function prepare() {
   check(
     process.argv.length <= 4 && existsSync(archive),
-    "Indiquez le chemin de l’archive source de la RC1 ou de la bêta 11.",
+    "Indiquez le chemin de l’archive source de la RC2, de la RC1 ou de la bêta 11.",
   );
   const bytes = readFileSync(archive);
   const digest = sha256(bytes);

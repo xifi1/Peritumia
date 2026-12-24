@@ -57,7 +57,48 @@
 .prebilling-form small {
   color: var(--muted);
 }
-.prebilling-form .workflow-fields {
+.fee-form .modal-footer,
+.prebilling-form .modal-footer {
+  flex-wrap: wrap;
+}
+.fee-form > [role="alert"] {
+  margin: 14px 0 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.fee-form > [role="alert"] + fieldset {
+  margin-top: 16px;
+}
+.prebilling-form :is([role="alert"], [role="status"]:not(.input-draft)),
+.prebilling .matter-note > [role="alert"] {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.prebilling-form label {
+  min-width: 0;
+}
+@media (max-width: 480px) {
+  .prebilling-form .prebill-line > label {
+    flex-basis: 100%;
+  }
+  .modal-form:is(.fee-form, .prebilling-form) {
+    padding-block: 16px;
+  }
+  :is(.fee-form, .prebilling-form) .modal-footer {
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+  :is(.fee-form, .prebilling-form) .modal-footer button {
+    min-height: 44px;
+    font-size: 13px;
+    white-space: normal;
+  }
+  .prebilling-form .modal-footer button,
+  .fee-form .modal-footer .danger-text {
+    width: 100%;
+  }
+}
+:is(.fee-form, .prebilling-form) .workflow-fields {
   border: none;
   padding: 0;
   margin: 0;
@@ -65,7 +106,7 @@
   grid-template-columns: minmax(0, 1fr);
   overflow-wrap: anywhere;
 }
-.prebilling-form .workflow-fields :is(input, select, textarea) {
+:is(.fee-form, .prebilling-form) .workflow-fields :is(input, select, textarea) {
   min-width: 0;
   max-width: 100%;
 }

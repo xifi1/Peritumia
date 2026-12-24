@@ -49,7 +49,7 @@ async function inspect(page: Page, name: string) {
 test("Gestion · créer un agent, reprendre la saisie, analyser puis ouvrir la procédure", async ({
   page,
 }) => {
-  await setup(page);
+  const matter = await setup(page);
   await page.getByRole("button", { name: /Suivi des livraisons/ }).click();
   await openMatterSection(page, "gestion");
   const open = page.getByRole("button", {
@@ -86,11 +86,292 @@ test("Gestion · créer un agent, reprendre la saisie, analyser puis ouvrir la p
   await modal.getByRole("button", { name: "Analyser maintenant" }).click();
   await expect(modal).toContainText("Examiner 1 pièce(s) de Client fictif.");
   await inspect(page, "agent-resultat");
-  await modal.getByRole("button", { name: "Lancer la procédure" }).click();
-  await modal.getByRole("button", { name: "Voir les procédures" }).click();
-  await expect(page.getByRole("dialog")).toContainText("Vérifier les conflits");
+  await modal
+    .getByRole("button", { name: "Lancer la procédure" })
+    .press("Enter");
+  const see = modal.getByRole("button", { name: "Voir les procédures" });
+  await expect(see).toBeFocused();
+  // A second run of the same template must not steal the link from the report.
+  const url = "/api/matters/" + matter.id + "/procedures";
+  const { runs } = await (await page.request.get(url, { headers })).json();
+  expect(runs).toHaveLength(1);
+  const { plan, assignments } = runs[0];
+  const started = await page.request.post(url, {
+    headers,
+    data: {
+      action: "start",
+      id: randomUUID(),
+      template: plan.id,
+      revision: plan.revision,
+      assignments,
+    },
+  });
+  expect(started.ok()).toBe(true);
+  await see.press("Enter");
+  const procedures = page.getByRole("dialog", {
+    name: "Procédures du dossier",
+  });
+  await expect(procedures).toContainText("Vérifier les conflits");
+  await expect(procedures.locator(".control-run")).toHaveCount(2);
+  await expect(procedures.getByLabel(/Note de suivi/).last()).toBeFocused();
   await inspect(page, "procedure-mobile");
+  await page.keyboard.press("Escape");
+  await expect(open).toBeFocused();
 });
+test("Automatisations · conserver le clavier et retirer le brouillon de l’agent supprimé", async ({
+  page,
+}) => {
+  const matter = await setup(page);
+  const modal = page.getByRole("dialog", {
+    name: "Automatisations du dossier",
+  });
+  const button = (name: string) =>
+    modal.getByRole("button", { name, exact: true });
+  const name = modal.getByLabel("Nom de l’agent");
+  const row = modal.locator("article.control-run");
+  const saved = modal.getByText("Brouillon enregistré");
+  const focus = async (target: ReturnType<typeof button>) => {
+    await expect(modal.locator(".agent-body")).toHaveAttribute(
+      "aria-busy",
+      "false",
+    );
+    await expect(target).toBeFocused();
+    await expect(target).toBeInViewport();
+  };
+  const press = async (label: string) => {
+    await expect(button(label)).toBeEnabled();
+    await button(label).press("Enter");
+  };
+  await page.getByRole("button", { name: /Suivi des livraisons/ }).click();
+  await openMatterSection(page, "gestion");
+  const launcher = page.getByRole("button", {
+    name: "Automatisations",
+    exact: true,
+  });
+  await launcher.press("Enter");
+  await press("Créer un agent");
+  await focus(name);
+  await press("Retour");
+  await focus(button("Créer un agent"));
+  await press("Créer un agent");
+  await focus(name);
+  await name.fill("Factures reçues");
+  await modal.getByLabel("Fréquence").selectOption("daily");
+  await modal.getByLabel(/Mots ou expressions/).fill("facture");
+  await modal.getByLabel(/Consigne en tête/).fill("{{nombre}} pièce à relire");
+  await expect(saved).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(launcher).toBeFocused();
+
+  await page.setViewportSize({ width: 320, height: 844 });
+  await page.reload();
+  const index = page.getByRole("region", { name: "Reprendre mon travail" });
+  const resume = index.getByRole("button", {
+    name: /^Reprendre · Agent du dossier · Suivi des livraisons/,
+  });
+  await resume.press("Enter");
+  await expect(name).toHaveValue("Factures reçues");
+  await expect(modal.getByLabel("Fréquence")).toHaveValue("daily");
+  await focus(name);
+  await inspect(page, "agent-reprise-clavier");
+  await press("Activer l’agent");
+  await expect(row).toContainText("Factures reçues · Actif");
+  await focus(button("Créer un agent"));
+  await page.keyboard.press("Tab");
+  await focus(button("Actualiser"));
+  const reloaded = page.waitForResponse(
+    (r) =>
+      new URL(r.url()).pathname === `/api/matters/${matter.id}/agents` &&
+      r.request().method() === "GET",
+  );
+  await press("Actualiser");
+  expect((await reloaded).ok()).toBe(true);
+  await focus(button("Actualiser"));
+  await press("Modifier");
+  await focus(name);
+  await press("Retour");
+  await focus(button("Modifier"));
+  await press("Suspendre");
+  await focus(button("Reprendre"));
+  await page.keyboard.press("Tab");
+  await focus(button("Modifier"));
+  await press("Modifier");
+  await focus(name);
+  await expect(modal.locator("form")).toContainText(/restera en pause/i);
+  await name.fill("Factures à relire");
+  await press("Enregistrer les modifications");
+  await expect(row).toContainText("Factures à relire · En pause");
+  await focus(button("Modifier"));
+  await press("Reprendre");
+  await focus(button("Suspendre"));
+  await press("Analyser maintenant");
+  await expect(row).toContainText("1 pièce à relire");
+  await focus(button("Analyser maintenant"));
+  await press("Marquer comme lu");
+  await expect(row).toContainText("Dernier rapport");
+  await focus(button("Analyser maintenant"));
+
+  await press("Modifier");
+  await name.fill("Modification non validée");
+  await expect(saved).toBeVisible();
+  await press("Retour");
+  await focus(button("Modifier"));
+  const { user, workspace } = await (
+    await page.request.get("/api/auth/me", { headers })
+  ).json();
+  const drafts = async () => {
+    const response = await page.request.get("/api/input-drafts/index", {
+      headers,
+      params: { userId: user.id, workspaceId: workspace.id },
+    });
+    expect(response.ok()).toBe(true);
+    const data: { drafts: { matterId: string; key: string }[] } =
+      await response.json();
+    return data.drafts
+      .filter(
+        (d) => d.matterId === matter.id && d.key.startsWith("local-agent"),
+      )
+      .map((d) => d.key);
+  };
+  expect(await drafts()).toEqual([expect.stringMatching(/^local-agent:/)]);
+  page.once("dialog", (dialog) => dialog.accept());
+  await press("Supprimer");
+  await expect(row).toHaveCount(0);
+  await focus(button("Créer un agent"));
+  await expect.poll(drafts).toEqual([]);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await page.reload();
+  await expect(index).toBeVisible();
+  await expect(resume).toHaveCount(0);
+});
+
+test("Automatisations · revenir au bon agent et respecter un déplacement du clavier", async ({
+  page,
+}) => {
+  const matter = await setup(page);
+  await page.getByRole("button", { name: /Suivi des livraisons/ }).click();
+  await openMatterSection(page, "gestion");
+  await page
+    .getByRole("button", { name: "Automatisations", exact: true })
+    .press("Enter");
+  const modal = page.getByRole("dialog", {
+    name: "Automatisations du dossier",
+  });
+  const name = modal.getByLabel("Nom de l’agent");
+  const rows = modal.locator("article.control-run");
+  for (const label of ["Factures", "Livraisons"]) {
+    await modal.getByRole("button", { name: "Créer un agent" }).press("Enter");
+    await name.fill(label);
+    await modal.getByRole("button", { name: "Activer l’agent" }).press("Enter");
+    await expect(rows.filter({ hasText: label })).toBeVisible();
+  }
+  const second = rows.nth(1);
+  const label = (await second.locator("strong").first().innerText()).split(
+    " · ",
+  )[0];
+  const row = rows.filter({ hasText: label });
+  const modify = row.getByRole("button", { name: "Modifier" });
+  await modify.press("Enter");
+  await expect(name).toHaveValue(label);
+  await expect(name).toBeFocused();
+  await modal.getByRole("button", { name: "Retour" }).press("Enter");
+  await expect(modify).toBeFocused();
+  const analyze = row.getByRole("button", { name: "Analyser maintenant" });
+  await analyze.press("Enter");
+  await expect(row).toContainText("Rapport à lire");
+  await expect(analyze).toBeFocused();
+  await row.getByRole("button", { name: "Marquer comme lu" }).press("Enter");
+  await expect(row).toContainText("Dernier rapport");
+  await expect(analyze).toBeFocused();
+
+  const close = modal.getByRole("button", { name: "Fermer" });
+  await page.route(
+    `**/api/matters/${matter.id}/agents`,
+    async (route) => {
+      await close.focus();
+      await route.continue();
+    },
+    { times: 1 },
+  );
+  await row.getByRole("button", { name: "Suspendre" }).press("Enter");
+  await expect(row.getByRole("button", { name: "Reprendre" })).toBeEnabled();
+  await expect(close).toBeFocused();
+});
+
+test("Automatisations · récupérer le texte d’un ancien brouillon dont l’agent est indisponible", async ({
+  page,
+}) => {
+  const matter = await setup(page);
+  await page.getByRole("button", { name: /Suivi des livraisons/ }).click();
+  await openMatterSection(page, "gestion");
+  await page
+    .getByRole("button", { name: "Automatisations", exact: true })
+    .click();
+  const modal = page.getByRole("dialog", {
+    name: "Automatisations du dossier",
+  });
+  const name = modal.getByLabel("Nom de l’agent");
+  await modal.getByRole("button", { name: "Créer un agent" }).click();
+  await name.fill("Factures");
+  await modal.getByRole("button", { name: "Activer l’agent" }).click();
+  await modal.getByRole("button", { name: "Modifier" }).click();
+  await name.fill("Vérifier la réception");
+  await modal.getByLabel(/Mots ou expressions/).fill("bon de livraison");
+  await modal.getByLabel(/Consigne en tête/).fill("Comparer les dates.");
+  await expect(modal.getByText("Brouillon enregistré")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 320, height: 844 });
+  await page.reload();
+  // Simulate an older server that retained the edit after deleting its agent.
+  await page.route(`**/api/matters/${matter.id}/agents`, async (route) => {
+    expect(route.request().method()).toBe("GET");
+    const response = await route.fetch();
+    await route.fulfill({
+      response,
+      json: { ...(await response.json()), agents: [] },
+    });
+  });
+  const resume = page.getByRole("button", {
+    name: /^Reprendre · Agent du dossier/,
+  });
+  await resume.click();
+  const recovered = modal.getByLabel("Texte du brouillon");
+  await expect(recovered).toHaveValue(
+    /Vérifier la réception[\s\S]*bon de livraison[\s\S]*Comparer les dates\./,
+  );
+  await expect(recovered).toHaveJSProperty("readOnly", true);
+  await expect(recovered).toBeFocused();
+  await expect(
+    modal.getByRole("button", { name: "Activer l’agent" }),
+  ).toHaveCount(0);
+  await inspect(page, "agent-brouillon-indisponible");
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, "clipboard", {
+      value: {
+        writeText: async (value: string) => {
+          if (!value.includes("Comparer les dates.")) throw Error();
+        },
+      },
+    });
+  });
+  await modal.getByRole("button", { name: "Copier le texte" }).press("Enter");
+  await expect(modal.getByText("Texte copié.")).toBeVisible();
+  const discard = modal.getByRole("button", { name: "Effacer le brouillon" });
+  page.once("dialog", (dialog) => dialog.dismiss());
+  await discard.press("Enter");
+  await expect(recovered).toHaveValue(/Comparer les dates/);
+  page.once("dialog", (dialog) => dialog.accept());
+  await discard.press("Enter");
+  await expect(recovered).toHaveCount(0);
+  await expect(modal.getByRole("button", { name: "Retour" })).toBeFocused();
+  await expect(modal.locator(".input-draft")).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await expect(modal).toBeHidden();
+  await page.reload();
+  await expect(page.getByText("Aucun brouillon à reprendre.")).toBeVisible();
+});
+
 test("Messagerie et agenda · choisir un courriel puis vérifier une date externe avant enregistrement", async ({
   page,
 }) => {

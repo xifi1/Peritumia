@@ -93,6 +93,9 @@ test("Le cabinet prépare ses règles, compare les positions et assemble un ense
   await form
     .getByRole("button", { name: "Gérer le guide du clausier" })
     .click();
+  await expect(
+    guidance.getByRole("button", { name: "Obligations", exact: true }),
+  ).toBeFocused();
   await guidance
     .getByRole("button", { name: "Ajouter une obligation" })
     .click();
@@ -164,6 +167,9 @@ test("Le cabinet prépare ses règles, compare les positions et assemble un ense
     await expect(suggestion).toContainText(title);
   }
   await suggestion.getByRole("button", { name: /Remplacer/ }).click();
+  await expect(
+    suggestion.getByRole("heading", { name: advance.title }),
+  ).toBeFocused();
   await expect(form.getByText(/doit inclure/)).toBeVisible();
   await form.getByLabel("Facturation", { exact: true }).selectOption(client.id);
   await form.getByLabel("Recette", { exact: true }).selectOption(advance.id);

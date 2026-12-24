@@ -7,6 +7,7 @@ import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import express from "express";
+import { PDFDocument } from "pdf-lib";
 import { runWithAccess, type Access } from "../server/access";
 import type {
   InpiSettings,
@@ -294,6 +295,49 @@ test("RNE INPI · accès, import et provenance sur registre simulé", async (t) 
       }
       respond = mockInpi;
       assert.deepEqual(await call(base + "/pieces"), []);
+    },
+  );
+  await t.test(
+    "Aperçu et import distinguent un bilan de plus de 150 pages d’un PDF illisible sans créer de pièce",
+    async () => {
+      identity = editor;
+      const retained = db.prepare(`
+        SELECT 1 FROM records WHERE kind='pieces'
+        UNION ALL SELECT 1 FROM piece_originals
+        UNION ALL SELECT 1 FROM inpi_piece_sources LIMIT 1
+      `);
+      const pdf = await PDFDocument.create();
+      for (let i = 0; i < 150; i++) pdf.addPage();
+      let bytes = Buffer.from(await pdf.save());
+      respond = async (url, init) =>
+        url.pathname.endsWith("/download")
+          ? new Response(bytes)
+          : mockInpi(url, init);
+      try {
+        assert.deepEqual(await call(base + "/preview", balance), bytes);
+        pdf.addPage();
+        for (const [body, message] of [
+          [
+            Buffer.from(await pdf.save()),
+            "Ce PDF INPI dépasse la limite de 150 pages. Aucun fichier n’a été importé.",
+          ],
+          [
+            Buffer.from("%PDF-1.6 sans pages " + credentials.password),
+            "PDF INPI illisible ou chiffré. Aucun fichier n’a été importé.",
+          ],
+        ] as const) {
+          bytes = body;
+          for (const path of ["/preview", "/import"]) {
+            assert.deepEqual(await call(base + path, balance, 422), {
+              error: message,
+            });
+            assert.deepEqual(await call(base + "/pieces"), []);
+            assert.equal(retained.get(), undefined);
+          }
+        }
+      } finally {
+        respond = mockInpi;
+      }
     },
   );
   let imported: InpiImportResult;

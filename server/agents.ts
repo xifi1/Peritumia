@@ -89,6 +89,12 @@ export function setupAgents() {
  CREATE INDEX IF NOT EXISTS local_agents_owner ON local_agents(actor, workspace, mid);
  CREATE TRIGGER IF NOT EXISTS local_agent_reader AFTER UPDATE OF role ON memberships WHEN NEW.role='reader'
  BEGIN DELETE FROM local_agents WHERE actor=NEW.user_id AND workspace=NEW.workspace_id; END;
+ CREATE TRIGGER IF NOT EXISTS local_agent_remove_draft AFTER DELETE ON local_agents
+ BEGIN
+ UPDATE input_drafts SET payload=NULL,revision=revision+1,updated_at=CAST(unixepoch('subsec')*1000 AS INTEGER)
+ WHERE user_id=OLD.actor AND workspace_id=OLD.workspace AND matter_id=OLD.mid
+ AND form_key='local-agent:'||OLD.id AND payload IS NOT NULL;
+ END;
  CREATE TRIGGER IF NOT EXISTS agent_piece_added AFTER INSERT ON records WHEN NEW.kind='pieces'
  BEGIN UPDATE local_agents SET data=json_set(data,'$.scanRequired',json('true'))
  WHERE mid=json_extract(NEW.data,'$.matterId') AND json_extract(data,'$.plan.source') IN ('pieces','context');
@@ -288,14 +294,16 @@ function start(mid: string, a: Saved) {
     a.lastStart === hash(a.keys)
   )
     throw stale();
+  const procedureId = randomUUID();
   applyProcedure(mid, {
     action: "start",
-    id: randomUUID(),
+    id: procedureId,
     template: plan.id,
     revision: plan.revision,
     assignments: plan.steps.map(() => a.plan.assignee),
   });
   a.report.started = true;
+  a.report.procedureId = procedureId;
   a.lastStart = hash(a.keys);
 }
 function log(a: Saved, at: number, label: string) {

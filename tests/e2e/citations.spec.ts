@@ -161,4 +161,314 @@ test("Une plage ouvre la première page citée et reste indisponible si une page
   await expect(viewer.locator("pre")).toContainText("Section 1");
   await viewer.getByRole("button", { name: "Page suivante" }).click();
   await expect(viewer.locator("pre")).toContainText("Section 2");
+  await page.keyboard.press("Escape");
+  await expect(range).toBeFocused();
+});
+
+async function seedCitations(page: Page, html: string) {
+  const matter = await page.request.post("/api/matters", {
+    headers,
+    data: {
+      title: "Contrôle des sources",
+      client: "Fictif",
+      visibility: "private",
+      area: "Civil",
+    },
+  });
+  expect(matter.ok()).toBe(true);
+  const draft = await page.request.post("/api/drafts", {
+    headers,
+    data: {
+      matterId: (await matter.json()).id,
+      title: "Note de contrôle",
+      html,
+    },
+  });
+  expect(draft.ok()).toBe(true);
+  await page.goto("/app");
+}
+
+async function history(page: Page, html: string) {
+  await seedCitations(page, html);
+  await page
+    .getByRole("button", { name: "Mes documents", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: "Historique de Note de contrôle" })
+    .press("Enter");
+  return page.getByRole("dialog", { name: "Historique du document" });
+}
+
+test("Citations du dossier · le clavier suit les résultats, la suite et les erreurs Openlegi", async ({
+  page,
+}) => {
+  await seedCitations(
+    page,
+    Array.from(
+      { length: 9 },
+      (_, i) => "<p>Exemple privé. Pourvoi 22-12.34" + i + ".</p>",
+    ).join(""),
+  );
+  await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
+  await page.getByRole("button", { name: /Contrôle des sources/ }).click();
+  await page.setViewportSize({ width: 320, height: 844 });
+  await openMatterSection(page, "citations");
+  const audit = page.getByRole("region", { name: "Références juridiques" });
+  await audit
+    .getByLabel("Écrit à contrôler")
+    .selectOption({ label: "Note de contrôle" });
+  await audit
+    .getByRole("button", { name: "Contrôler localement" })
+    .press("Enter");
+  await expect(audit.getByText("9 éléments repérés")).toBeFocused();
+  await audit
+    .getByRole("button", { name: "Afficher d’autres références" })
+    .press("Enter");
+  const last = audit.locator(".case-audit").last();
+  await expect(last.getByRole("heading")).toBeFocused();
+  await expect(last.getByRole("heading")).toContainText("22-12.348");
+  const calls: unknown[] = [];
+  await page.route("**/citation-lookup", async (route) => {
+    calls.push(route.request().postDataJSON());
+    if (calls.length > 1)
+      return route.fulfill({
+        status: 503,
+        json: { error: "Essai indisponible" },
+      });
+    await route.fulfill({
+      json: { text: "Résultat fictif JURITEXT000000000001" },
+    });
+  });
+  await last
+    .getByRole("button", { name: /Rechercher cette référence via Openlegi/ })
+    .press("Enter");
+  await expect(last.getByText("Réponse pour 22-12.348")).toBeFocused();
+  await last.getByRole("button", { name: /Consulter JURITEXT/ }).press("Enter");
+  await expect(last.getByRole("alert")).toBeFocused();
+  await expect(last.getByText("Réponse pour 22-12.348")).toHaveCount(0);
+  expect(calls).toEqual([
+    { kind: "judicial", query: "22-12.348", consent: true },
+    { kind: "judicial", query: "JURITEXT000000000001", consent: true },
+  ]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320,
+  );
+});
+
+test("Relecture des sources · reprendre sans perdre le clavier puis repartir sur une fiche vide", async ({
+  page,
+}) => {
+  const modal = await history(page, "<p>Note fictive.</p>");
+  await page.setViewportSize({ width: 320, height: 844 });
+  const open = modal.getByRole("button", { name: "Consigner une relecture" });
+  const source = modal.getByLabel("Référence relue");
+  const reference = modal.getByLabel("Référence précise");
+  await open.press("Enter");
+  await expect(source).toBeFocused();
+  await reference.fill("Source A");
+  await modal
+    .getByLabel("Lien vers la source")
+    .fill("https://example.test/fiche");
+  await modal.getByLabel("Date retenue pour le dossier").fill("2025-01-02");
+  await modal.getByLabel("Conclusion de la relecture").fill("Contrôle fictif.");
+  await modal
+    .locator("form")
+    .filter({ has: page.getByLabel("Référence relue") })
+    .getByRole("button", { name: "Annuler" })
+    .press("Enter");
+  await expect(open).toBeFocused();
+  await open.press("Enter");
+  await expect(reference).toHaveValue("Source A");
+  await modal
+    .getByRole("button", { name: "Enregistrer la relecture" })
+    .press("Enter");
+  await expect(modal.locator(".source-review")).toBeFocused();
+  await open.press("Enter");
+  await expect(source).toBeFocused();
+  await expect(reference).toHaveValue("");
+  await expect(modal.getByLabel("Lien vers la source")).toHaveValue("");
+  await expect(modal.getByLabel("Date retenue pour le dossier")).toHaveValue(
+    "",
+  );
+  expect(
+    await modal.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  ).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(
+    page.getByRole("button", { name: "Historique de Note de contrôle" }),
+  ).toBeFocused();
+});
+
+test("Contrôle avant visa · changer la date retire le lien LEGI proposé sans effacer un lien manuel", async ({
+  page,
+}) => {
+  const modal = await history(page, "<p>LEGIARTI000000000002</p>");
+  const report = modal
+    .locator("summary")
+    .filter({ hasText: "référence(s) à examiner" });
+  await report.press("Enter");
+  await modal
+    .getByRole("button", { name: "Vérifier la portée" })
+    .press("Enter");
+  const date = modal.getByLabel("Date d’application à vérifier");
+  await expect(date).toBeFocused();
+  await date.fill("2025-01-02");
+  const url = modal.getByLabel("Lien vérifié");
+  const compare = modal.getByRole("button", {
+    name: "Comparer à la version LEGI",
+  });
+  await page.route("**/api/legi/status", (route) =>
+    route.fulfill({ json: { ready: true, exportDate: "2025-07-13" } }),
+  );
+  await page.route("**/api/legi/articles/LEGIARTI000000000002", (route) =>
+    route.fulfill({
+      json: {
+        id: "LEGIARTI000000000002",
+        url: "https://example.test/legi",
+        start: "2025-01-01",
+        end: "2026-01-01",
+        content: "Règle fictive.",
+      },
+    }),
+  );
+  await compare.press("Enter");
+  await expect(url).toHaveValue("https://example.test/legi");
+  await expect(modal.locator(".research-view p[role=status]")).toBeFocused();
+  await date.fill("2025-01-03");
+  await expect(url).toHaveValue("");
+  await url.fill("https://example.test/manuel");
+  await compare.press("Enter");
+  await expect(modal.locator(".research-view p[role=status]")).toBeFocused();
+  await date.fill("2025-01-04");
+  await expect(url).toHaveValue("https://example.test/manuel");
+  await modal.getByLabel("Motifs et limites").fill("Exemple de relecture.");
+  await modal
+    .getByRole("button", { name: "Enregistrer le contrôle" })
+    .press("Enter");
+  await expect(
+    modal.getByRole("button", { name: "Vérifier la portée" }),
+  ).toBeFocused();
+  await expect(modal.getByText("Exemple de relecture.")).toBeVisible();
+  await modal.getByLabel("Afficher uniquement les points à examiner").check();
+  await modal
+    .getByRole("button", { name: "Vérifier la portée" })
+    .press("Enter");
+  await expect(date).toBeFocused();
+  await date.fill("2025-01-05");
+  await url.fill("https://example.test/manuel");
+  await modal.getByLabel("Attribution du passage").selectOption("Article");
+  await modal.getByLabel("Portée de la source").selectOption("Appui confirmé");
+  await modal.getByLabel("Motifs et limites").fill("Confirmation fictive.");
+  await modal
+    .getByRole("button", { name: "Enregistrer le contrôle" })
+    .press("Enter");
+  await expect(report).toBeFocused();
+  await expect(report).toContainText("0 référence(s) à examiner");
+});
+
+test("Une relecture en conflit ne soumet pas la version dépassée du brouillon", async ({
+  page,
+}) => {
+  const modal = await history(page, "<p>Exemple.</p>");
+  await modal
+    .getByRole("button", { name: "Consigner une relecture" })
+    .press("Enter");
+  const conclusion = modal.getByLabel("Conclusion de la relecture");
+  await modal.getByLabel("Référence précise").fill("Source B");
+  await modal.getByLabel("Lien vers la source").fill("https://example.test/b");
+  await modal.getByLabel("Date retenue pour le dossier").fill("2025-02-02");
+  await expect(
+    modal.getByText("Brouillon enregistré", { exact: false }),
+  ).toBeVisible();
+  let submitted = 0;
+  page.on("request", (r) => {
+    if (r.method() === "POST" && r.url().endsWith("/reviews")) submitted++;
+  });
+  await page.route(
+    "**/api/input-drafts",
+    async (route) => {
+      const data = route.request().postDataJSON();
+      expect(data.key).toMatch(/^source-review:/);
+      data.values.conclusion = "Version du second onglet.";
+      const change = await page.request.post("/api/input-drafts", {
+        headers,
+        data,
+      });
+      expect(change.ok()).toBe(true);
+      await route.continue();
+    },
+    { times: 1 },
+  );
+  await conclusion.fill("Version initiale.");
+  await modal
+    .getByRole("button", { name: "Enregistrer la relecture" })
+    .press("Enter");
+  await expect(
+    modal.getByText(
+      "Vérifiez votre brouillon avant de consigner la relecture.",
+    ),
+  ).toBeFocused();
+  await expect(conclusion).toHaveValue("Version initiale.");
+  expect(submitted).toBe(0);
+  page.once("dialog", (dialog) => dialog.accept());
+  await modal
+    .getByRole("button", { name: "Recharger la version enregistrée" })
+    .click();
+  await expect(conclusion).toHaveValue("Version du second onglet.");
+});
+
+test("Décision Judilibre dans l’historique · Échap ferme seulement la décision et la reprise conserve le lien manuel", async ({
+  page,
+}) => {
+  const config = await page.request.post("/api/judilibre/settings", {
+    headers,
+    data: {
+      mode: "key",
+      environment: "sandbox",
+      keyId: "judilibre-e2e-fictif",
+    },
+  });
+  expect(config.ok()).toBe(true);
+  const modal = await history(
+    page,
+    "<p>Pourvoi 24-19.876 « Le motif concerne EntrepriseExemple. »</p>",
+  );
+  await page.setViewportSize({ width: 320, height: 844 });
+  await modal
+    .locator("summary")
+    .filter({ hasText: "référence(s) à examiner" })
+    .press("Enter");
+  const verify = modal.getByRole("button", { name: "Vérifier la portée" });
+  await verify.press("Enter");
+  const link = modal.getByLabel("Lien vérifié");
+  await expect(link).toBeEditable();
+  await link.fill("https://example.test/manuel");
+  await modal
+    .getByRole("button", { name: "Contrôler sur Judilibre" })
+    .press("Enter");
+  const open = modal.getByRole("button", {
+    name: "Lire et comparer dans Judilibre",
+  });
+  await open.press("Enter");
+  const reader = page.getByRole("dialog", { name: "Décision Judilibre" });
+  const choose = reader.getByRole("button", {
+    name: "Retenir pour le contrôle de cette version",
+  });
+  await expect(choose).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(reader).toBeHidden();
+  await expect(open).toBeFocused();
+  await open.press("Enter");
+  await choose.press("Enter");
+  await expect(reader).toBeHidden();
+  await expect(link).not.toBeEditable();
+  await modal
+    .getByRole("button", { name: "Replier", exact: true })
+    .press("Enter");
+  await verify.press("Enter");
+  await expect(link).toBeEditable();
+  await expect(link).toHaveValue("https://example.test/manuel");
+  expect(
+    await modal.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  ).toBe(true);
 });

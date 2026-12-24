@@ -70,15 +70,20 @@
   min-height: 28px;
   padding: 4px 14px;
 }
-.directory-tools .search-input {
-  width: auto;
-  flex: 1;
+:is(.directory-tools, .matter-work) .desk-search {
   min-width: 0;
   max-width: 100%;
   color: var(--muted);
   padding-right: 0;
 }
-.directory-tools .search-input input {
+.directory-tools .search-input {
+  width: auto;
+  flex: 1;
+}
+.matter-work .desk-search {
+  width: 300px;
+}
+:is(.directory-tools, .matter-work) .desk-search input {
   min-height: 34px;
   min-width: 0;
   padding-block: 6px;
@@ -87,16 +92,29 @@
 .desk-search input::-webkit-search-cancel-button {
   appearance: none;
 }
-.directory-tools .search-input button {
+:is(.directory-tools, .matter-work) .desk-search button {
   flex: none;
   display: grid;
   place-items: center;
   width: 34px;
   height: 34px;
 }
-.directory-tools .search-input button:hover {
+:is(.directory-tools, .matter-work) .desk-search button:hover {
   color: var(--ink);
   background: var(--soft);
+}
+@media (max-width: 760px) {
+  .matter-work .desk-search {
+    width: 100%;
+  }
+  .matter-work .desk-search input {
+    min-height: 42px;
+    font-size: 16px;
+  }
+  .matter-work .desk-search button {
+    width: 42px;
+    height: 42px;
+  }
 }
 .directory-list {
   width: 100%;

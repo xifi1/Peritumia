@@ -30,8 +30,10 @@ export default function WorkspaceSearch({
   onOpen,
   onClose,
   matters,
+  readOnly,
 }: {
   commands: Action[];
+  readOnly: boolean;
   onMatter: (id: string, section: MatterSection) => void;
   activeMatterId?: string;
   onOpen: (h: WorkspaceHit) => void;
@@ -46,11 +48,15 @@ export default function WorkspaceSearch({
   const [offset, setOffset] = useState(0);
   const [result, set] = useState<WorkspaceResults>();
   const [error, fail] = useState("");
+  const [attempt, retry] = useState(0);
+  const [checking, setChecking] = useState(false);
   const [current, focus] = useState<WorkspaceHit>();
   const input = useRef<HTMLInputElement>(null);
   const returnButton = useRef<HTMLButtonElement>(null);
   const lastResult = useRef<number | null>(null);
   const hitList = useRef<HTMLDivElement>(null);
+  const recovery = useRef<HTMLButtonElement>(null);
+  const followPage = useRef(false);
   const activeSearch = useRef<AbortController | null>(null);
   useEffect(() => {
     input.current?.focus();
@@ -113,8 +119,16 @@ export default function WorkspaceSearch({
     else if (lastResult.current !== null) {
       hitList.current?.querySelectorAll("button")[lastResult.current]?.focus();
       lastResult.current = null;
+    } else if (followPage.current && (result || error)) {
+      followPage.current = false;
+      if (document.activeElement === document.body)
+        (hitList.current?.querySelector("button") ?? recovery.current)?.focus();
     }
-  }, [current]);
+  }, [current, result, error]);
+  function changePage(next: number) {
+    followPage.current = true;
+    setOffset(next);
+  }
   function run(action: Action) {
     onClose();
     action.run();
@@ -144,12 +158,14 @@ export default function WorkspaceSearch({
   async function openDetail(hit: WorkspaceHit) {
     // A detail can outlive a policy change. Ask for the current authorized
     // result again before expanding any previously returned text.
-    const signal = activeSearch.current?.signal;
-    if (!signal || signal.aborted || commandsOnly) return;
+    if (!activeSearch.current || commandsOnly) return;
+    activeSearch.current.abort();
+    activeSearch.current = new AbortController();
+    const { signal } = activeSearch.current;
+    setChecking(true);
     try {
       const fresh = await results(signal);
       if (signal.aborted) return;
-      set(fresh);
       const found = fresh.hits.find(
         (r) =>
           r.kind === hit.kind &&
@@ -161,13 +177,17 @@ export default function WorkspaceSearch({
         throw new Error(
           "Cet élément n’est plus disponible. Relancez la recherche.",
         );
+      set(fresh);
       lastResult.current = fresh.hits.indexOf(found);
       focus(found);
     } catch (e) {
       if (!signal.aborted) {
+        followPage.current = true;
         set(undefined);
         fail((e as Error).message);
       }
+    } finally {
+      if (!signal.aborted) setChecking(false);
     }
   }
   useEffect(() => {
@@ -175,6 +195,7 @@ export default function WorkspaceSearch({
     document.getElementById(listId)?.scrollTo(0, 0);
     select(0);
     set(undefined);
+    setChecking(false);
     fail("");
     focus(undefined);
     if (query.trim().length < 2 || commandsOnly) return;
@@ -184,7 +205,9 @@ export default function WorkspaceSearch({
       () =>
         void results(c.signal)
           .then((r) => {
-            if (!c.signal.aborted) set(r);
+            if (c.signal.aborted) return;
+            if (offset > 0 && !r.hits.length) setOffset(0);
+            else set(r);
           })
           .catch((e) => {
             if (!c.signal.aborted) fail(e.message);
@@ -193,9 +216,10 @@ export default function WorkspaceSearch({
     );
     return () => {
       clearTimeout(timer);
-      c.abort();
+      activeSearch.current?.abort();
+      activeSearch.current = null;
     };
-  }, [query, kind, related, semantic, matterId, offset, commandsOnly]);
+  }, [query, kind, related, semantic, matterId, offset, commandsOnly, attempt]);
   return (
     <Modal title="Recherche dans l’espace" wide onClose={onClose}>
       <div className="modal-form universal-search">
@@ -268,7 +292,9 @@ export default function WorkspaceSearch({
               <option value="commands">Commandes uniquement</option>
               {Object.entries(groups)
                 .filter(
-                  ([v]) => !matterId || (v !== "memory" && v !== "clause"),
+                  ([v]) =>
+                    (!readOnly || v !== "conversation") &&
+                    (!matterId || (v !== "memory" && v !== "clause")),
                 )
                 .map(([v, l]) => (
                   <option key={v} value={v}>
@@ -392,9 +418,30 @@ export default function WorkspaceSearch({
             </div>
           )
         ) : error ? (
-          <p role="alert">{error}</p>
+          <div className="search-empty">
+            <p role="alert">{error}</p>
+            <button
+              type="button"
+              ref={recovery}
+              className="secondary"
+              onClick={() => {
+                followPage.current = true;
+                retry((n) => n + 1);
+              }}
+            >
+              Réessayer
+            </button>
+          </div>
         ) : current ? (
-          <article className="search-detail">
+          <article
+            className="search-detail"
+            onKeyDown={(event) => {
+              if (event.key !== "Escape") return;
+              event.preventDefault();
+              event.stopPropagation();
+              focus(undefined);
+            }}
+          >
             <button
               ref={returnButton}
               className="text-button"
@@ -430,6 +477,7 @@ export default function WorkspaceSearch({
           <>
             <small role="status">
               {result.total} résultat{result.total === 1 ? "" : "s"}{" "}
+              {checking && " · Vérification de l’accès au résultat…"}
               {result.partial && " · Périmètre partiel, filtrez par catégorie."}
               {semantic && (
                 <>
@@ -455,7 +503,7 @@ export default function WorkspaceSearch({
                   Essayez un autre terme ou élargissez le périmètre de
                   recherche.
                 </p>
-                <button className="secondary" onClick={reset}>
+                <button ref={recovery} className="secondary" onClick={reset}>
                   Réinitialiser la recherche
                 </button>
               </div>
@@ -491,7 +539,7 @@ export default function WorkspaceSearch({
                 <button
                   className="secondary"
                   disabled={!offset}
-                  onClick={() => setOffset(offset - 30)}
+                  onClick={() => changePage(offset - 30)}
                 >
                   Précédents
                 </button>
@@ -499,7 +547,7 @@ export default function WorkspaceSearch({
                 <button
                   className="secondary"
                   disabled={offset + 30 >= result.total || offset + 30 > 2000}
-                  onClick={() => setOffset(offset + 30)}
+                  onClick={() => changePage(offset + 30)}
                 >
                   Suivants
                 </button>

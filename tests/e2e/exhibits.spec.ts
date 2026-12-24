@@ -1,3 +1,4 @@
+import { expectDialogInset } from "./dialog-inset";
 import { test, expect } from "./fixtures";
 import { openMatterSection } from "./matter-navigation";
 import JSZip from "jszip";
@@ -55,6 +56,11 @@ test("Classer un ZIP e-Barreau, retrouver ses originaux et contrôler un export 
   await expect(classification.locator(".barreau-excerpt")).toContainText(
     "communication de deux documents",
   );
+  const viewport = page.viewportSize();
+  await page.setViewportSize({ width: 320, height: 720 });
+  await expectDialogInset(classification.locator(".barreau-files"));
+  await expectDialogInset(classification.locator(".barreau-excerpt"));
+  if (viewport) await page.setViewportSize(viewport);
   await classification
     .getByRole("checkbox", { name: "Réponse.txt", exact: true })
     .uncheck();
@@ -71,6 +77,12 @@ test("Classer un ZIP e-Barreau, retrouver ses originaux et contrôler un export 
     .getByRole("button", { name: "Corps du message.pdf", exact: true })
     .click();
   expect(await readFile((await (await downloaded).path())!)).toEqual(body);
+  await exchange.getByRole("button", { name: "Retirer ce message" }).click();
+  const removal = page.getByRole("dialog", {
+    name: "Retirer le message du dossier",
+  });
+  await expectDialogInset(removal.getByRole("paragraph"));
+  await removal.getByRole("button", { name: "Annuler" }).click();
 
   await file.setInputFiles(upload);
   await expect(

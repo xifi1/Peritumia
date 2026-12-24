@@ -9,6 +9,7 @@ import BarreauMessages from "./BarreauMessages";
 import PdfImportReview from "./PdfImportReview";
 import ExhibitStamp from "./ExhibitStamp";
 import FolderImport from "./FolderImport";
+import { formatPieceSize } from "./pieceSize";
 import {
   communicationLabel,
   communicationName,
@@ -516,7 +517,7 @@ export default function MatterPieces({
                 {p.name.toLowerCase().endsWith(".pdf") ? "page" : "bloc"}
                 {p.pages.length > 1 ? "s" : ""}
                 {p.pages.some((page) => page.ocr) && " · OCR"} ·{" "}
-                {(p.size / 1024).toFixed(0)} Ko
+                {formatPieceSize(p.size)}
               </small>
               {p.ocrRevision && (
                 <small>

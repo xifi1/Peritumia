@@ -7,6 +7,8 @@ import {
 } from "@phosphor-icons/react";
 import type { Conversation, Draft } from "./types";
 import { findWorkflow, type TeamTemplate } from "../shared/workflows";
+import { DeskSearch, normalizeSearch } from "./DeskSearch";
+
 export default function MatterWorkList({
   drafts,
   custom,
@@ -28,11 +30,8 @@ export default function MatterWorkList({
 }) {
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState("Tous");
-  const normalize = (text: string) =>
-    text
-      .toLocaleLowerCase("fr")
-      .normalize("NFD")
-      .replace(/\p{Diacritic}/gu, "");
+  const words = normalizeSearch(query).split(" ").filter(Boolean);
+  const selectedKind = readOnly ? "Tous" : kind;
   const works = [
     ...drafts.map((d) => ({
       id: d.id,
@@ -42,7 +41,7 @@ export default function MatterWorkList({
       detail: "Document rédigé · Euro-Office",
       open: () => onDraft(d),
     })),
-    ...conversations.map((c) => ({
+    ...(readOnly ? [] : conversations).map((c) => ({
       id: c.id,
       title: c.title,
       date: c.updatedAt,
@@ -53,20 +52,23 @@ export default function MatterWorkList({
       open: () => onConversation(c),
     })),
   ]
-    .filter(
-      (w) =>
-        (kind === "Tous" || w.kind === kind) &&
-        normalize(`${w.title} ${w.detail}`).includes(normalize(query)),
-    )
+    .filter((w) => {
+      if (selectedKind !== "Tous" && w.kind !== selectedKind) return false;
+      if (!words.length) return true;
+      const index = normalizeSearch(`${w.title} ${w.kind} ${w.detail}`);
+      return words.every((word) => index.includes(word));
+    })
     .sort((a, b) => b.date.localeCompare(a.date));
+  const documents = works.filter((work) => work.kind === "Documents").length;
+  const exchanges = works.length - documents;
   return (
     <section id="dossier-travaux" className="matter-work" tabIndex={-1}>
       <div className="section-heading">
         <div>
           <h2>Travaux du dossier</h2>
-          <p>
-            {drafts.length} document{drafts.length > 1 ? "s" : ""} ·{" "}
-            {conversations.length} échange{conversations.length > 1 ? "s" : ""}
+          <p role="status">
+            {documents} document{documents > 1 ? "s" : ""}
+            {!readOnly && ` · ${exchanges} échange${exchanges > 1 ? "s" : ""}`}
           </p>
         </div>
         {!readOnly && (
@@ -87,27 +89,30 @@ export default function MatterWorkList({
         )}
       </div>
       <div className="work-filters">
-        <div
-          className="workflow-tabs"
-          role="group"
-          aria-label="Type de travail"
-        >
-          {["Tous", "Documents", "Analyses et recherches"].map((k) => (
-            <button
-              key={k}
-              aria-pressed={kind === k}
-              onClick={() => setKind(k)}
-            >
-              {k}
-            </button>
-          ))}
-        </div>
-        <input
-          type="search"
-          aria-label="Rechercher dans les travaux du dossier"
-          placeholder="Titre ou type de travail…"
+        {!readOnly && (
+          <div
+            className="workflow-tabs"
+            role="group"
+            aria-label="Type de travail"
+          >
+            {["Tous", "Documents", "Analyses et recherches"].map((k) => (
+              <button
+                key={k}
+                aria-pressed={kind === k}
+                onClick={() => setKind(k)}
+              >
+                {k}
+              </button>
+            ))}
+          </div>
+        )}
+        <DeskSearch
+          label="Rechercher dans les travaux du dossier"
+          placeholder={
+            readOnly ? "Titre du document…" : "Titre ou type de travail…"
+          }
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={setQuery}
         />
       </div>
       {works.map((w) => (
@@ -136,9 +141,11 @@ export default function MatterWorkList({
       ))}
       {!works.length && (
         <p className="muted">
-          {query || kind !== "Tous"
+          {words.length || selectedKind !== "Tous"
             ? "Aucun travail ne correspond à ces filtres."
-            : "Les documents, analyses et recherches conservés dans ce dossier apparaîtront ici."}
+            : readOnly
+              ? "Aucun document dans ce dossier."
+              : "Les documents, analyses et recherches conservés dans ce dossier apparaîtront ici."}
         </p>
       )}
     </section>

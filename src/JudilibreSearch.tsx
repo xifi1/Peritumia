@@ -13,7 +13,7 @@ import {
   MagnifyingGlass,
 } from "@phosphor-icons/react";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, Modal, focusRow, useFocusReturn } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import { environments, useJudilibreStatus } from "./JudilibreSettings";
 import {
@@ -144,9 +144,11 @@ export default function JudilibreSearch({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const request = useRef<AbortController | null>(null);
-  const heading = useRef<HTMLHeadingElement>(null);
+  const query = useRef<HTMLInputElement>(null);
+  const returnToQuery = useFocusReturn(busy);
   useEffect(() => () => request.current?.abort(), []);
   function edit(patch: Partial<typeof defaults>) {
+    request.current?.abort();
     setValues((v) => ({ ...v, ...patch }));
     setError("");
     setResults(undefined);
@@ -199,7 +201,6 @@ export default function JudilibreSearch({
         );
       }
       setResults(response);
-      requestAnimationFrame(() => heading.current?.focus());
     } catch (e) {
       if (!controller.signal.aborted) setError((e as Error).message);
     } finally {
@@ -334,6 +335,7 @@ export default function JudilibreSearch({
               <div className="source-query">
                 <MagnifyingGlass size={20} aria-hidden="true" />
                 <input
+                  ref={query}
                   aria-label="Recherche Judilibre"
                   type="search"
                   value={values.query}
@@ -358,7 +360,10 @@ export default function JudilibreSearch({
                 <button
                   type="button"
                   className="text-button"
-                  onClick={() => edit(defaults)}
+                  onClick={() => {
+                    edit(defaults);
+                    query.current?.focus();
+                  }}
                 >
                   Réinitialiser
                 </button>
@@ -371,7 +376,10 @@ export default function JudilibreSearch({
               <Busy text="Recherche dans Judilibre…" />
               <button
                 className="secondary"
-                onClick={() => request.current?.abort()}
+                onClick={() => {
+                  returnToQuery.current = query.current;
+                  request.current?.abort();
+                }}
               >
                 Annuler
               </button>
@@ -379,14 +387,19 @@ export default function JudilibreSearch({
           ) : (
             <>
               {error && (
-                <p className="judi-alert" role="alert">
+                <p
+                  className="judi-alert"
+                  role="alert"
+                  ref={focusRow}
+                  tabIndex={-1}
+                >
                   {error}
                 </p>
               )}
               {results && (
                 <section aria-label="Résultats Judilibre">
                   <div className="judi-line">
-                    <h3 ref={heading} tabIndex={-1}>
+                    <h3 ref={focusRow} tabIndex={-1}>
                       {results.total
                         ? formatNumber(results.total) +
                           " décision" +
@@ -473,7 +486,11 @@ export function JudilibreReader(props: ReaderProps) {
   );
 }
 
-export function LoadDecision({ id, expectedEnvironment, ...actions }: ReaderProps) {
+export function LoadDecision({
+  id,
+  expectedEnvironment,
+  ...actions
+}: ReaderProps) {
   const [decision, setDecision] = useState<JudilibreDecision>();
   const [attempt, retry] = useState(0);
   const [error, setError] = useState("");
@@ -629,7 +646,10 @@ function DecisionBody({
       )}
       {renderCheck?.(d)}
       {renderExcerpt && d.text.trim() && (
-        <p className="judi-hint">Sélectionnez le passage à citer dans le texte intégral. Distinguez les arguments des parties des motifs retenus par la juridiction.</p>
+        <p className="judi-hint">
+          Sélectionnez le passage à citer dans le texte intégral. Distinguez les
+          arguments des parties des motifs retenus par la juridiction.
+        </p>
       )}
       {attachable && (
         <p className="judi-hint">
@@ -639,7 +659,11 @@ function DecisionBody({
       )}
       {d.text.trim() ? (
         <textarea
-          className={renderExcerpt && d.text.length < 240 ? "judi-decision judi-short" : "judi-decision"}
+          className={
+            renderExcerpt && d.text.length < 240
+              ? "judi-decision judi-short"
+              : "judi-decision"
+          }
           aria-label="Texte intégral de la décision"
           ref={body}
           readOnly

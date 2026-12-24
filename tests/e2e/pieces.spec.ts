@@ -65,6 +65,9 @@ test("Vérifier une facture mixte, retrouver le montant et exporter son borderea
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page.getByRole("button", { name: /Assignation en paiement/ }).click();
   await openMatterSection(page, "pieces");
+  await expect(page.locator(".piece-row")).toContainText(
+    /2 pages · [1-9]\d*(?:,\d)? Ko/,
+  );
   await page.getByLabel("PDF à vérifier").setInputFiles(pdf);
   const review = page.getByRole("dialog", {
     name: "Vérifier le PDF avant import",

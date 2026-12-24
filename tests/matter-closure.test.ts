@@ -15,6 +15,8 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
   await import("../server/auth");
   const { changeClosure, closureReview } =
     await import("../server/matter-closure");
+  const { saveInputDraft, readInputDrafts } =
+    await import("../server/input-drafts");
   const { saveDeadline, listDeadlines } = await import("../server/deadlines");
   const { createDepositLink, depositPortal, receiveDeposit, reviewFile } =
     await import("../server/client-deposits");
@@ -146,13 +148,32 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
       assert.throws(() => changeClosure(id, close(stale)), { status: 409 });
       const link = createDepositLink(id, { days: 1, requests: [requested] });
       const beforeDeposit = closureReview(id);
+      const identity = { userId: admin.userId, workspaceId };
+      const previous = {
+        ...identity,
+        matterId: id,
+        key: "matter-closure-" + beforeDeposit.snapshot,
+      };
+      const old = saveInputDraft({
+        ...previous,
+        revision: 0,
+        values: { choices: close(beforeDeposit).assignments },
+      });
       const slot = depositPortal(link.token).items[0].id;
       const receipt = randomUUID();
       const bytes = Buffer.from("Copie pour test");
       await receiveDeposit(link.token, slot, receipt, "copie.txt", bytes);
-      assert.throws(() => changeClosure(id, close(beforeDeposit)), {
-        status: 409,
-      });
+      assert.throws(
+        () =>
+          changeClosure(id, {
+            ...close(beforeDeposit),
+            inputDraft: { ...identity, revision: old.revision },
+          }),
+        {
+          status: 409,
+        },
+      );
+      assert.deepEqual(readInputDrafts(previous), old);
       const data = closureReview(id);
       assert.match(
         data.points.find((p) => p.kind === "request")!.label,
@@ -176,12 +197,74 @@ test("Clôture et reprise du suivi, concurrence, droits et réouverture", async 
         status: 400,
       });
       assert.equal(listDeadlines()[0].assigneeId, admin.userId);
-      const request = close(data);
+      const scope = { ...previous, key: "matter-closure-" + data.snapshot };
+      const draft = saveInputDraft({
+        ...scope,
+        revision: 0,
+        values: { choices: close(data, admin.userId).assignments },
+      });
+      const current = saveInputDraft({
+        ...scope,
+        revision: draft.revision,
+        values: { choices: close(data).assignments },
+      });
+      const inputDraft = { ...identity, revision: current.revision };
+      const request = { ...close(data), inputDraft };
+      for (const changed of [
+        { userId: editor.userId },
+        { workspaceId: randomUUID() },
+      ]) {
+        assert.throws(
+          () =>
+            changeClosure(id, {
+              ...request,
+              inputDraft: { ...inputDraft, ...changed },
+            }),
+          { status: 403 },
+        );
+      }
+      assert.throws(
+        () =>
+          changeClosure(id, {
+            ...request,
+            inputDraft: { ...inputDraft, revision: draft.revision },
+          }),
+        { status: 409 },
+      );
+      assert.deepEqual(readInputDrafts(scope), current);
+      assert.equal(closureReview(id).closed, false);
+      assert.equal(closureReview(id).history.length, 0);
+      assert.equal(listDeadlines()[0].assigneeId, admin.userId);
+      assert.equal(depositPortal(link.token).items[0].state, "pending");
       const closed = changeClosure(id, request);
       assert.ok(closed.closedAt);
       assert.throws(() => depositPortal(link.token), { status: 404 });
       assert.deepEqual(reviewFile(id, slot, receipt).bytes, bytes);
       assert.equal(changeClosure(id, request).closedAt, closed.closedAt);
+      assert.deepEqual(readInputDrafts(scope), {
+        revision: current.revision + 1,
+        values: null,
+      });
+      assert.deepEqual(readInputDrafts(previous), old);
+      assert.throws(
+        () =>
+          changeClosure(id, {
+            ...request,
+            inputDraft: { ...inputDraft, userId: editor.userId },
+          }),
+        { status: 403 },
+      );
+      assert.throws(
+        () =>
+          changeClosure(id, {
+            action: "reopen",
+            assignments: {},
+            snapshot: closureReview(id).snapshot,
+            inputDraft,
+          }),
+        { status: 400 },
+      );
+      assert.deepEqual(readInputDrafts(previous), old);
       assert.equal(closureReview(id).history.length, 1);
       assert.throws(() => changeClosure(id, close(data, admin.userId)), {
         status: 409,
