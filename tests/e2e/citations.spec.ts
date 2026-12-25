@@ -470,11 +470,16 @@ test("Décision Judilibre dans l’historique · Échap ferme seulement la déci
   await open.press("Enter");
   await choose.press("Enter");
   await expect(reader).toBeHidden();
-  await expect(link).not.toBeEditable();
+  await expect(
+    modal.getByRole("status").filter({ hasText: "Dissocier cette décision" }),
+  ).toBeFocused();
+  await expect(link).toHaveJSProperty("readOnly", true);
   await modal
     .getByRole("button", { name: "Replier", exact: true })
     .press("Enter");
-  await verify.press("Enter");
+  await expect(verify).toHaveAttribute("aria-expanded", "false");
+  await expect(verify).toBeFocused();
+  await page.keyboard.press("Enter");
   await expect(date).toBeFocused();
   await expect(link).toBeEditable();
   await expect(link).toHaveValue(manualUrl);

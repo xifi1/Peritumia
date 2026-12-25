@@ -46,3 +46,16 @@ RUN set -eu; \
     test "$(grep -oF ':me.api.asc_enableKeyEvents(!0),me.dontCloseDummyComment' app.js | wc -l)" -eq 1; \
     sed -i 's|:me\.api\.asc_enableKeyEvents(!0),me\.dontCloseDummyComment|:"area_id"===e.target.id\&\&!e.relatedTarget?setTimeout(function(){if(document.hasFocus()\&\&document.activeElement===document.body)me.api.asc_enableKeyEvents(!0)},0)/* Peritumia 2026-12-25 */:me.api.asc_enableKeyEvents(!0),me.dontCloseDummyComment|' app.js; \
     test "$(grep -oF 'if(document.hasFocus()&&document.activeElement===document.body)me.api.asc_enableKeyEvents(!0)' app.js | wc -l)" -eq 1
+
+# During startup Word focuses its input and then the document holder. Neither
+# should take the keyboard from the host. Keep explicit entry into Word intact.
+RUN set -eu; \
+    cd /var/www/euro-office/documentserver; \
+    sdk=sdkjs/word/sdk-all.js; \
+    app=web-apps/apps/documenteditor/main/app.js; \
+    test "$(grep -oF 'api.isMobileVersion||api.isEmbedVersion||focusHtmlElement(api.getFocusElement())' "$sdk" | wc -l)" -eq 1; \
+    test "$(grep -oF 'focus:function(){var me=this;_.defer(function(){me.cmpEl.focus()},50)},SetDisabled:' "$app" | wc -l)" -eq 1; \
+    sed -i 's#api\.isMobileVersion||api\.isEmbedVersion||focusHtmlElement(api\.getFocusElement())#api.isMobileVersion||api.isEmbedVersion||!document.hasFocus()||focusHtmlElement(api.getFocusElement())/* Peritumia 2026-12-25 */#' "$sdk"; \
+    sed -i 's#focus:function(){var me=this;_\.defer(function(){me\.cmpEl\.focus()},50)},SetDisabled:#focus:function(){var me=this;_.defer(function(){if(document.hasFocus())me.cmpEl.focus()/* Peritumia 2026-12-25 */},50)},SetDisabled:#' "$app"; \
+    test "$(grep -oF 'api.isEmbedVersion||!document.hasFocus()||focusHtmlElement(api.getFocusElement())' "$sdk" | wc -l)" -eq 1; \
+    test "$(grep -oF 'if(document.hasFocus())me.cmpEl.focus()/* Peritumia 2026-12-25 */' "$app" | wc -l)" -eq 1

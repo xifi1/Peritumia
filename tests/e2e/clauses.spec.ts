@@ -100,6 +100,17 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
 test("Variante mobile · une préparation reste privée et le retour retrouve l’action d’origine", async ({
   page,
 }) => {
+  // Finish opening the real editor only after the user returns from the library.
+  let startOffice: (() => void) | undefined;
+  if (process.env.CLAUSE_OFFICE_TEST === "1") {
+    const closed = new Promise<void>((resolve) => {
+      startOffice = resolve;
+    });
+    await page.route("**/api/office/sessions", async (route) => {
+      await closed;
+      await route.continue();
+    });
+  }
   await seed(page);
   await page.setViewportSize({ width: 320, height: 740 });
   const open = page.getByRole("button", { name: "Clausier", exact: true });
@@ -161,6 +172,17 @@ test("Variante mobile · une préparation reste privée et le retour retrouve l�
   await expect(search).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(open).toBeFocused();
+  if (startOffice) {
+    startOffice();
+    await expect(
+      page.getByText("Euro-Office connecté", { exact: true }),
+    ).toBeVisible({ timeout: 30000 });
+    await expect(open).toBeFocused();
+    await page.keyboard.press("Tab");
+    await expect(
+      page.getByRole("button", { name: /l’assistant de rédaction$/ }),
+    ).toBeFocused();
+  }
 });
 
 test("Word conserve la clause au curseur, sa version et la mise à jour choisie", async ({

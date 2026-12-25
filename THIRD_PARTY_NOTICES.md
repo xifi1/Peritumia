@@ -53,6 +53,8 @@ Le 24 décembre 2026, Peritumia a aussi adapté la fermeture de l’éditeur de 
 
 Le 25 décembre 2026, Peritumia a adapté dans ce même fichier le retour du clavier au champ de saisie de Word. Lorsque la destination du clavier est inconnue, l’éditeur attend que le navigateur ait terminé le changement de focus et vérifie que l’utilisateur est toujours dans Word avant de le reprendre.
 
+Le 25 décembre 2026, Peritumia a également modifié l’initialisation du champ de saisie dans `sdkjs/word/sdk-all.js` et le retour différé au document dans `web-apps/apps/documenteditor/main/app.js`. L’éditeur vérifie que le clavier est déjà dans son cadre avant de déplacer le focus. Le chargement de Word peut ainsi se terminer pendant que l’utilisateur consulte une autre partie de l’application.
+
 L’image amont examinée est `ghcr.io/euro-office/documentserver:v9.3.10@sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486`. Les attestations OCI des variantes AMD64 et ARM64 désignent le commit `97b6f07887597602553b40d33b3c7914fbde897f` et les mêmes onze révisions de sous-modules.
 
 La [procédure de compilation amont](https://github.com/Euro-Office/DocumentServer/blob/97b6f07887597602553b40d33b3c7914fbde897f/.github/workflows/build.yml#L145-L196) utilise la branche `main` de `dictionaries` et de `document-templates`. Leurs révisions diffèrent de celles du tag Git. Pour retrouver les sources de l’image, utiliser les révisions de `submodules` dans [third-party/euro-office-source.json](third-party/euro-office-source.json). Le champ `tagSubmoduleDifferences` conserve les deux références du tag à titre de comparaison. Le fichier indique aussi les instructions de compilation. Cette correspondance reste à vérifier par recompilation indépendante.
