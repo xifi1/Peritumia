@@ -88,10 +88,21 @@ test("La relecture conserve les deux autorisations lisibles et activables avec u
     if (!text.includes("@")) {
       await expect(dialog.getByText(origin, { exact: true })).toBeVisible();
     }
-    await dialog.locator("label").filter({ hasText: name }).tap();
-    await expect(box).toBeChecked();
-    await box.press("Space");
+    const label = dialog.locator("label").filter({ hasText: name });
+    const confirm = dialog.getByRole("button", { name: "Confirmer l’envoi" });
+    const requiresConsent = text.includes("@");
     await expect(box).not.toBeChecked();
+    await expect(confirm).toBeEnabled({ enabled: !requiresConsent });
+    // Chromium can drop the native click when Space overlaps the end of a
+    // touch gesture. Exercise both directions with each input independently.
+    for (const toggle of [() => box.press("Space"), () => label.tap()]) {
+      await toggle();
+      await expect(box).toBeChecked();
+      await expect(confirm).toBeEnabled();
+      await toggle();
+      await expect(box).not.toBeChecked();
+      await expect(confirm).toBeEnabled({ enabled: !requiresConsent });
+    }
     await dialog.getByRole("button", { name: "Revenir sans envoyer" }).click();
   }
 });
