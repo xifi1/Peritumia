@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/rc3.md"><img src="https://img.shields.io/badge/0.1.0--rc.3-en_préparation-645544" alt="0.1.0 RC3 en préparation"></a>
+  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3"><img src="https://img.shields.io/badge/0.1.0--rc.3-préversion-645544" alt="0.1.0 RC3 en préversion"></a>
   <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
@@ -28,7 +28,7 @@
   <a href="docs/images/dossier-mobile.png">Voir sur mobile</a>
 </p>
 
-> **RC3 en préparation** · [Construisez la candidate depuis les sources](docs/rc3.md#essayer-la-révision-candidate) et [vérifiez les droits du lecteur, les brouillons et la navigation au clavier](docs/recette-rc3.md) sur des dossiers fictifs. L’IA reste facultative. Vous ou l’administrateur du cabinet choisissez le modèle. Les règlements et provisions restent réservés au cabinet d’essai.
+> **[RC3 en préversion](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3)** · [Installez la RC3](#lancer) et [vérifiez les droits du lecteur, les brouillons et la navigation au clavier](docs/recette-rc3.md) sur des dossiers fictifs. L’IA reste facultative. Vous ou l’administrateur du cabinet choisissez le modèle. Les règlements et provisions restent réservés au cabinet d’essai.
 
 ## Du dossier au courrier
 
@@ -70,26 +70,22 @@
 ## Lancer
 
 > [!IMPORTANT]
-> Réservez les versions candidates aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+> Réservez la RC3 aux essais sur données fictives. Consultez le [bilan des alertes de sécurité](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.3/ALERTES.md) et [vérifiez les droits du lecteur avant la mise à jour](docs/rc3.md#avant-de-changer-de-version). Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
 
-### Construire la RC3
+### Installer la RC3 avec Docker
 
-Suivez les [instructions de la branche de préparation](docs/rc3.md#essayer-la-révision-candidate). Sur un poste vierge, lancez `./scripts/peritumia.sh install` à la racine des sources RC3, avec `PERITUMIA_APP_IMAGE` absente de l’environnement. L’option `--docker-hub` pointe encore vers la RC2.
+L’image [**xifi1/peritumia:0.1.0-rc.3**](https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.3) est disponible pour Linux AMD64 et ARM64. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
-### Installer la RC2 publiée
-
-L’image [**xifi1/peritumia:0.1.0-rc.2**](https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2) est disponible pour Linux AMD64 et ARM64. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
-
-**Sans Git**, téléchargez le [kit Compose RC2](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz) et [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz.sha256) dans un dossier vide. Pour une installation locale neuve, exécutez chaque commande uniquement si la précédente a réussi.
+**Sans Git**, téléchargez le [kit Compose RC3](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.3/peritumia-0.1.0-rc.3-compose.tar.gz) et [son empreinte SHA-256](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.3/peritumia-0.1.0-rc.3-compose.tar.gz.sha256) dans un dossier vide. Pour une installation locale neuve, exécutez chaque commande uniquement si la précédente a réussi.
 
 ```sh
-shasum -a 256 -c peritumia-0.1.0-rc.2-compose.tar.gz.sha256
-tar xzf peritumia-0.1.0-rc.2-compose.tar.gz
-cd peritumia-0.1.0-rc.2-compose
+shasum -a 256 -c peritumia-0.1.0-rc.3-compose.tar.gz.sha256
+tar xzf peritumia-0.1.0-rc.3-compose.tar.gz
+cd peritumia-0.1.0-rc.3-compose
 ./scripts/peritumia.sh install --docker-hub
 ```
 
-**Avec Git**, vous pouvez aussi récupérer le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Vérifiez que [l’empreinte de la RC2](docs/docker-hub.md) figure bien dans `compose.docker-hub.yaml` avant la dernière commande.
+**Avec Git**, vous pouvez aussi récupérer le lanceur de `main` sans télécharger les 9,51 Go du corpus LEGI facultatif. Vérifiez que [l’empreinte de la RC3](docs/docker-hub.md) figure bien dans `compose.docker-hub.yaml` avant la dernière commande.
 
 ```sh
 git clone --branch main --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
@@ -98,20 +94,20 @@ git sparse-checkout set --no-cone '/*' '!/legi/global/'
 ./scripts/peritumia.sh install --docker-hub
 ```
 
-Le lanceur télécharge l’image par son empreinte, prépare les volumes et les secrets, puis construit Euro-Office. Le [kit est aussi disponible depuis Docker Hub](docs/docker-hub.md#installation-sans-git) sous le tag `0.1.0-rc.2-sources`. La RC2 ne reçoit pas de tag `latest`.
+Le lanceur télécharge l’image par son empreinte, prépare les volumes et les secrets, puis construit Euro-Office. Le [kit est aussi disponible depuis Docker Hub](docs/docker-hub.md#installation-sans-git) sous le tag `0.1.0-rc.3-sources`. La RC3 ne reçoit pas de tag `latest`.
 
 **Conservez le kit de secours hors ligne**, séparément des sauvegardes. Pour exiger une phrase secrète, remplacez dès le premier lancement la commande du kit Compose ou de `main` par `./scripts/peritumia.sh install --docker-hub --manual`.
 
-**Depuis l’archive source** du [tag GitHub `v0.1.0-rc.2`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2), exécutez `./scripts/peritumia.sh install` pour construire la RC2. Dans cette archive, `--docker-hub` sélectionne encore l’image de la **RC1**.
+**Depuis l’archive source** du [tag GitHub `v0.1.0-rc.3`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3), exécutez `./scripts/peritumia.sh install` pour [construire la RC3](docs/rc3.md#essayer-la-révision-candidate). Dans cette archive, `--docker-hub` sélectionne encore l’image de la **RC2**.
 
 Ouvrez **[http://127.0.0.1:8090/app](http://127.0.0.1:8090/app)** et créez votre compte. Le [parcours de prise en main](docs/premiers-pas.md) permet de créer un premier document sans clé IA ni connexion Openlegi.
 
 [Image, sources et empreintes](docs/docker-hub.md) · [Installation et dépannage](docs/installation.md) · [Serveur de cabinet avec HTTPS](docs/serveur-cabinet.md) · [Développement avec Node.js](docs/developpement.md)
 
 <details>
-<summary>Contrôler une archive source de la RC2</summary>
+<summary>Contrôler une archive source de la RC3</summary>
 
-Dans les [fichiers de la RC2](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2), téléchargez `peritumia-0.1.0-rc.2-source.tar.gz` et son fichier `.sha256`. Dans le dossier qui contient les deux fichiers, lancez `shasum -a 256 -c peritumia-0.1.0-rc.2-source.tar.gz.sha256`. Si le contrôle réussit, décompressez l’archive et suivez `LISEZ-MOI.txt`.
+Dans les [fichiers de la RC3](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3), téléchargez `peritumia-0.1.0-rc.3-source.tar.gz` et son fichier `.sha256`. Dans le dossier qui contient les deux fichiers, lancez `shasum -a 256 -c peritumia-0.1.0-rc.3-source.tar.gz.sha256`. Si le contrôle réussit, décompressez l’archive et suivez `LISEZ-MOI.txt`.
 
 </details>
 

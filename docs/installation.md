@@ -4,7 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
-- **RC3 · `0.1.0-rc.3` en préparation.** [Construisez la RC3 depuis les sources](rc3.md#essayer-la-révision-candidate) sans `--docker-hub`. Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
+- **RC3 · `0.1.0-rc.3`.** [Installez la RC3 depuis son kit ou ses sources](#installation-locale-de-la-rc3). Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
 - **RC1 · `0.1.0-rc.1`.** Sur un poste vierge, [installez l’image depuis Docker Hub ou construisez la version candidate depuis les sources](rc1.md#essayer-la-révision-candidate). Pour une installation existante, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie.
 - **Bêta 11.** Suivez la [procédure locale](#installation-locale-de-la-bêta-11) ou récupérez le [kit Compose de la bêta 11](docker-hub.md#retrouver-la-bêta-11).
@@ -25,9 +25,17 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
+## Installation locale de la RC3
+
+Pour un poste vierge, [vérifiez l’empreinte de la RC3](docker-hub.md) puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC3. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
+
+Pour construire la RC3 depuis les [sources du tag GitHub](rc3.md#essayer-la-révision-candidate), vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez `./scripts/peritumia.sh doctor` puis `./scripts/peritumia.sh install`. Dans les sources du tag `v0.1.0-rc.3`, l’option `--docker-hub` sélectionne la RC2.
+
+Conservez le kit de secours séparément. Ouvrez [votre installation](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC3](recette-rc3.md).
+
 ## Installation locale de la RC2
 
-Sur un poste vierge, [vérifiez l’empreinte de la RC2](docker-hub.md), puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC2. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
+Sur un poste vierge, [vérifiez l’empreinte de la RC2](docker-hub.md#retrouver-la-rc2), puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC2. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
 
 **Autre méthode avec les sources du tag GitHub**
 
@@ -68,6 +76,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
 - **Sources de la RC3, de la RC2 ou de la RC1** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la version candidate.
+- **Image de la RC3** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC3.
 - **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
 - **Image de la RC1** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose de la RC1.
 

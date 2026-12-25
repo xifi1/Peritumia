@@ -27,16 +27,16 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("En préparation · 0.1.0-rc.3");
+  await expect(release).toContainText("Préversion · 0.1.0-rc.3");
   await expect(release).toContainText("Essayez la RC3 sur un dossier fictif");
   await expect(release).toContainText(
-    "Les kits et images proposés ici installent la RC2.",
+    "Installez la RC3 avec le kit Compose ou depuis les sources.",
   );
   await expect(
-    release.getByRole("link", { name: "Construire la RC3" }),
+    release.getByRole("link", { name: "Guide de la RC3" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/release/0.1.0-rc.3/docs/rc3.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc3.md",
   );
   await expect(release).toContainText(
     "La saisie des versements reste réservée au cabinet d’essai",
@@ -45,28 +45,28 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "explorez les onze simulations" }),
   ).toHaveAttribute("href", "/demo#parcours");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · RC2" }),
+    release.getByRole("link", { name: "Image Docker Hub · RC3" }),
   ).toHaveAttribute(
     "href",
-    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2",
+    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.3",
   );
   await expect(
     release.getByRole("link", { name: "Fiche d’essai RC3" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/release/0.1.0-rc.3/docs/recette-rc3.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc3.md",
   );
   await expect(
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/release/0.1.0-rc.3/docs/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière",
   );
   await expect(
-    release.getByRole("link", { name: "Sources RC2 et empreinte SHA-256" }),
+    release.getByRole("link", { name: "Sources RC3 et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -395,15 +395,15 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   const kit =
-    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.2/peritumia-0.1.0-rc.2-compose.tar.gz";
+    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.3/peritumia-0.1.0-rc.3-compose.tar.gz";
   await expect(
-    page.getByRole("link", { name: "kit Compose RC2", exact: true }),
+    page.getByRole("link", { name: "kit Compose RC3", exact: true }),
   ).toHaveAttribute("href", kit);
   await expect(
     page.getByRole("link", { name: "empreinte SHA-256", exact: true }),
   ).toHaveAttribute("href", kit + ".sha256");
   await expect(page.locator(".lp-install-options")).toContainText(
-    "Dans l’archive source du tag v0.1.0-rc.2, omettez --docker-hub pour construire la RC2. Cette option y sélectionne encore la RC1.",
+    "Dans l’archive source du tag v0.1.0-rc.3, omettez --docker-hub pour construire la RC3. Cette option y sélectionne encore la RC2.",
   );
   await expect(page.getByLabel("Initialisation du serveur")).toHaveText(
     "./scripts/peritumia-server.sh init --docker-hub",

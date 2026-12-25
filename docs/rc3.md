@@ -1,6 +1,6 @@
 # Peritumia 0.1.0-rc.3 · Troisième version candidate
 
-La RC3 est en préparation. Elle porte sur les droits d’accès, la reprise des saisies et la navigation au clavier. Utilisez uniquement des dossiers fictifs. Le kit Compose et l’image [Docker Hub](docker-hub.md) publiés correspondent à la RC2.
+La RC3 porte sur les droits d’accès, la reprise des saisies et la navigation au clavier. Utilisez uniquement des dossiers fictifs. Le [kit Compose RC3](docker-hub.md) contient l’empreinte de l’image de cette version.
 
 ## Avant de changer de version
 
@@ -20,10 +20,14 @@ La RC3 est en préparation. Elle porte sur les droits d’accès, la reprise des
 
 ## Essayer la révision candidate
 
-Sur un poste vierge avec les [prérequis Docker](installation.md#prérequis), récupérez les sources sans le corpus LEGI facultatif. Notez le résultat de `git rev-parse HEAD` dans la [fiche de recette](recette-rc3.md). La branche peut évoluer.
+**Kit Compose RC3.** Sur un poste vierge, [vérifiez l’empreinte de la RC3](docker-hub.md) puis lancez `./scripts/peritumia.sh install --docker-hub` à la racine du kit.
+
+**Construction depuis le tag GitHub.** Les sources originales du tag RC3 conservent l’empreinte de la [RC2](docker-hub.md#retrouver-la-rc2). Dans ces sources, omettez `--docker-hub`.
+
+Sur un poste vierge avec les [prérequis Docker](installation.md#prérequis), récupérez les sources sans le corpus LEGI facultatif. Notez le résultat de `git rev-parse HEAD` dans la [fiche de recette](recette-rc3.md).
 
 ```sh
-git clone --branch release/0.1.0-rc.3 --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
+git clone --branch v0.1.0-rc.3 --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
 cd Peritumia
 git sparse-checkout set --no-cone '/*' '!/legi/global/'
 git rev-parse HEAD
@@ -41,7 +45,7 @@ Conservez le kit de secours à part. Ouvrez [l’application locale](http://127.
 ## Répéter une mise à niveau et un retour arrière
 
 1. Sur la [RC2](rc2.md), fermez les documents et suspendez les écritures. Conservez les sources ou l’image, la configuration privée et le kit de secours. Préparez une [sauvegarde](installation.md#stockage-et-sauvegarde) et vérifiez sa [restauration à vide](installation.md#restaurer-dans-une-installation-neuve) avec la RC2.
-2. Sur une copie isolée, suivez la [mise à jour locale](installation.md#mettre-à-jour) ou [serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes). Retirez `PERITUMIA_APP_IMAGE` du fichier privé de la **copie** et de son environnement pour reconstruire les sources. Conservez les volumes et les secrets de la copie. Ne relancez pas `init`.
+2. Sur une copie isolée, suivez la [mise à jour locale](installation.md#mettre-à-jour) ou [serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes). Pour utiliser l’image RC3, [mettez à jour l’empreinte sur la copie](docker-hub.md#configuration-et-mises-à-jour). Pour reconstruire les sources, retirez `PERITUMIA_APP_IMAGE` du fichier privé de la **copie** et de son environnement. Conservez les volumes et les secrets de la copie. Ne relancez pas `init`.
 3. Rechargez les onglets, reconnectez les comptes et vérifiez les accès avec deux rôles. Ouvrez une pièce et un projet Word, modifiez une note et révoquez un lien de dépôt fictif. Vérifiez la persistance de la note et le refus du lien après redémarrage, puis après restauration d’une sauvegarde RC3 dans un projet neuf.
 4. Pour revenir en arrière, restaurez **le cliché initial avec sa version d’origine sur des volumes vides**. Ne démarrez jamais la RC2 sur la base migrée. Rejouez les révocations intervenues depuis le cliché, vérifiez les refus après redémarrage et tenez compte des anciennes permissions du lecteur avant de rouvrir les accès.
 
