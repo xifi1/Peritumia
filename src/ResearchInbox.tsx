@@ -198,7 +198,8 @@ export function ScheduledResearch({ mid }: { mid: string }) {
       ref={panel}
       className="judilibre-watch research-view"
       onToggle={(e) => {
-        if (e.currentTarget.open) void load();
+        // A nested article toggle must not reload the list and drop its source.
+        if (e.target === e.currentTarget && e.currentTarget.open) void load();
       }}
     >
       <summary>Programmer les veilles et traiter les alertes</summary>

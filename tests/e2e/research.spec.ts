@@ -162,9 +162,11 @@ test("Préparation d'une veille · une modification d'article invalide la source
     alerts: [],
     members: [],
   };
+  let loads = 0;
   let submissions = 0;
   await page.route("**/api/matters/" + id + "/research/alerts", (route) => {
     if (route.request().method() === "POST") submissions++;
+    else loads++;
     return route.fulfill({ json: base });
   });
   await page.route("**/api/matters/" + id + "/research/article", (route) => {
@@ -197,7 +199,10 @@ test("Préparation d'une veille · une modification d'article invalide la source
   await panel
     .getByText("Programmer les veilles et traiter les alertes", { exact: true })
     .click();
-  await panel.getByText("Préparer le suivi d’un article via Openlegi").click();
+  const article = panel.getByText(
+    "Préparer le suivi d’un article via Openlegi",
+  );
+  await article.click();
   const number = panel.getByLabel("Article", { exact: true });
   const prepare = panel.getByRole("button", {
     name: "Préparer le suivi localement",
@@ -208,6 +213,11 @@ test("Préparation d'une veille · une modification d'article invalide la source
   await prepare.press("Enter");
   await expect(source).toBeFocused();
   await expect(source).toBeInViewport();
+  await article.press("Enter");
+  await expect(number).toBeHidden();
+  await article.press("Enter");
+  await expect(number).toBeVisible();
+  await expect(source).toHaveValue(/:1217$/);
   await consent.check();
   await number.fill("1218");
   await expect(source).toHaveValue("");
@@ -226,5 +236,6 @@ test("Préparation d'une veille · une modification d'article invalide la source
   await expect(refresh).toBeFocused();
   await expect(consent).toHaveCount(0);
   await expect(number).toHaveValue("1218");
+  expect(loads).toBe(2); // Ouverture du panneau puis actualisation explicite.
   expect(submissions).toBe(0);
 });
