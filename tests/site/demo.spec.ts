@@ -7,6 +7,29 @@ async function fits(page: Page) {
   ).toBeLessThanOrEqual(page.viewportSize()!.width);
 }
 
+for (const [platform, shortcut, keys] of [
+  ["MacIntel", "⌘ K", "Meta+k"],
+  ["Linux x86_64", "Ctrl K", "Control+k"],
+]) {
+  test(`Cabinet public · raccourci de recherche sans erreur au chargement sur ${platform}`, async ({
+    page,
+  }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.addInitScript((platform) => {
+      Object.defineProperty(navigator, "platform", { value: platform });
+    }, platform);
+    await page.goto("/demo");
+    const search = page.getByRole("button", {
+      name: "Recherche dans tout l’espace",
+    });
+    await expect(search.locator("kbd")).toHaveText(shortcut);
+    await page.keyboard.press(keys);
+    await expect(page.getByLabel("Recherche locale")).toBeFocused();
+    expect(errors).toEqual([]);
+  });
+}
+
 test("Cabinet public · de la question de droit à la décision, à la preuve et à la demande au tribunal", async ({
   page,
 }) => {

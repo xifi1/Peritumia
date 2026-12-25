@@ -241,13 +241,13 @@ export default function DemoWorkspace() {
   const [menu, setMenu] = useState(false);
   const [collapsed, collapse] = useState(false);
   const [finder, search] = useState(false);
-  const shortcut = /Mac|iPhone|iPad/.test(navigator.platform)
-    ? "⌘ K"
-    : "Ctrl K";
+  const [shortcut, setShortcut] = useState("Ctrl K");
   const [reading, open] = useState<Reading>();
   const main = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    // Keep the first render identical to the HTML built on the server.
+    if (/Mac|iPhone|iPad/.test(navigator.platform)) setShortcut("⌘ K");
     function onKey(e: KeyboardEvent) {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
