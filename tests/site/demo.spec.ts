@@ -23,9 +23,13 @@ for (const [platform, shortcut, keys] of [
     const search = page.getByRole("button", {
       name: "Recherche dans tout l’espace",
     });
-    await expect(search.locator("kbd")).toHaveText(shortcut);
+    const hint = search.locator("kbd");
+    await expect(hint).toBeVisible();
+    await expect(hint).toHaveText(shortcut);
     await page.keyboard.press(keys);
     await expect(page.getByLabel("Recherche locale")).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(search).toHaveAttribute("title", `Rechercher · ${shortcut}`);
     expect(errors).toEqual([]);
   });
 }
