@@ -263,14 +263,15 @@ test("Relecture des sources · reprendre sans perdre le clavier puis repartir su
   const open = modal.getByRole("button", { name: "Consigner une relecture" });
   const source = modal.getByLabel("Référence relue");
   const reference = modal.getByLabel("Référence précise");
+  const link = modal.getByLabel("Lien vers la source");
+  const date = modal.getByLabel("Date retenue pour le dossier");
+  const conclusion = modal.getByLabel("Conclusion de la relecture");
   await open.press("Enter");
   await expect(source).toBeFocused();
   await reference.fill("Source A");
-  await modal
-    .getByLabel("Lien vers la source")
-    .fill("https://example.test/fiche");
-  await modal.getByLabel("Date retenue pour le dossier").fill("2025-01-02");
-  await modal.getByLabel("Conclusion de la relecture").fill("Contrôle fictif.");
+  await link.fill("https://example.test/fiche");
+  await date.fill("2025-01-02");
+  await conclusion.fill("Contrôle fictif.");
   await modal
     .locator("form")
     .filter({ has: page.getByLabel("Référence relue") })
@@ -278,7 +279,11 @@ test("Relecture des sources · reprendre sans perdre le clavier puis repartir su
     .press("Enter");
   await expect(open).toBeFocused();
   await open.press("Enter");
+  await expect(source).toBeFocused();
   await expect(reference).toHaveValue("Source A");
+  await expect(link).toHaveValue("https://example.test/fiche");
+  await expect(date).toHaveValue("2025-01-02");
+  await expect(conclusion).toHaveValue("Contrôle fictif.");
   await modal
     .getByRole("button", { name: "Enregistrer la relecture" })
     .press("Enter");
@@ -286,10 +291,9 @@ test("Relecture des sources · reprendre sans perdre le clavier puis repartir su
   await open.press("Enter");
   await expect(source).toBeFocused();
   await expect(reference).toHaveValue("");
-  await expect(modal.getByLabel("Lien vers la source")).toHaveValue("");
-  await expect(modal.getByLabel("Date retenue pour le dossier")).toHaveValue(
-    "",
-  );
+  await expect(link).toHaveValue("");
+  await expect(date).toHaveValue("");
+  await expect(conclusion).toHaveValue("");
   expect(
     await modal.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
   ).toBe(true);
@@ -373,6 +377,7 @@ test("Une relecture en conflit ne soumet pas la version dépassée du brouillon"
   await modal
     .getByRole("button", { name: "Consigner une relecture" })
     .press("Enter");
+  await expect(modal.getByLabel("Référence relue")).toBeFocused();
   const conclusion = modal.getByLabel("Conclusion de la relecture");
   await modal.getByLabel("Référence précise").fill("Source B");
   await modal.getByLabel("Lien vers la source").fill("https://example.test/b");
