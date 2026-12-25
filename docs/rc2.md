@@ -12,7 +12,7 @@ La RC2 porte sur la rédaction en cabinet, le contrôle des pièces et la repris
 
 ## Essayer la révision candidate
 
-**Kit Compose RC2.** Sur un poste vierge, vérifiez [l’empreinte de la RC2](docker-hub.md) et lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit.
+**Kit Compose RC2.** Sur un poste vierge, vérifiez [l’empreinte de la RC2](docker-hub.md#retrouver-la-rc2) et lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit.
 
 **Construction depuis l’archive source GitHub.**
 

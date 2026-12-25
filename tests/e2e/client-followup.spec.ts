@@ -222,12 +222,21 @@ cabinetTest(
     await expect(modal.getByText("Brouillon enregistré")).toBeVisible();
     await page.keyboard.press("Escape");
     await action("Préparer une relance").press("Enter");
+    // Open the draft before another session marks the request as received.
+    const preview = command("Relire le courrier");
+    await expect(preview).toBeEnabled();
     const received = await page.request.post(path + "/requests", {
       headers,
       data: { ...requests[0], expected: 1, received: true },
     });
     expect(received.ok()).toBe(true);
-    await command("Relire le courrier").press("Enter");
+    const conflict = page.waitForResponse(
+      (r) =>
+        r.request().method() === "POST" &&
+        new URL(r.url()).pathname === path + "/letter",
+    );
+    await preview.press("Enter");
+    expect((await conflict).status()).toBe(409);
     await expect(modal.getByRole("alert")).toBeFocused();
     await expect(command("Recharger le dossier")).toBeVisible();
     await command("Recharger le dossier").press("Enter");

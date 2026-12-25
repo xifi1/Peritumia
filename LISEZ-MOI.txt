@@ -25,9 +25,14 @@ Nouvelle installation locale avec Docker Compose v2
 Prévoyez 6 Go de mémoire pour Docker, 15 Go libres et une connexion Internet.
 Utilisez de préférence Compose 2.24.4 ou plus.
 
-Pour construire la RC3 depuis ces sources sur un poste vierge,
+Sur main ou avec le kit Compose RC3, vérifiez l’empreinte dans docs/docker-hub.md
+puis lancez la commande suivante sur un poste vierge.
+
+    ./scripts/peritumia.sh install --docker-hub
+
+Pour construire la RC3 depuis les sources du tag GitHub v0.1.0-rc.3,
 vérifiez que PERITUMIA_APP_IMAGE est absente de l’environnement.
-Omettez --docker-hub, car cette option sélectionne encore la RC2.
+Dans les sources du tag, omettez --docker-hub, qui sélectionne la RC2.
 
     ./scripts/peritumia.sh install
 
