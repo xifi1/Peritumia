@@ -439,10 +439,14 @@ test("Décision Judilibre dans l’historique · Échap ferme seulement la déci
     .filter({ hasText: "référence(s) à examiner" })
     .press("Enter");
   const verify = modal.getByRole("button", { name: "Vérifier la portée" });
+  const date = modal.getByLabel("Date d’application à vérifier");
   await verify.press("Enter");
+  await expect(date).toBeFocused();
   const link = modal.getByLabel("Lien vérifié");
   await expect(link).toBeEditable();
-  await link.fill("https://example.test/manuel");
+  const manualUrl = "https://example.test/manuel";
+  await link.fill(manualUrl);
+  await expect(link).toHaveValue(manualUrl);
   await modal
     .getByRole("button", { name: "Contrôler sur Judilibre" })
     .press("Enter");
@@ -466,8 +470,9 @@ test("Décision Judilibre dans l’historique · Échap ferme seulement la déci
     .getByRole("button", { name: "Replier", exact: true })
     .press("Enter");
   await verify.press("Enter");
+  await expect(date).toBeFocused();
   await expect(link).toBeEditable();
-  await expect(link).toHaveValue("https://example.test/manuel");
+  await expect(link).toHaveValue(manualUrl);
   expect(
     await modal.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
   ).toBe(true);
