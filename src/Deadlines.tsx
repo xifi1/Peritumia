@@ -1,6 +1,12 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { Bell } from "@phosphor-icons/react";
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import Connections from "./Connections";
 import type { CalendarPreview } from "../shared/connections";
 import { CalendarSubscription, exportDates } from "./CalendarSubscription";
@@ -88,7 +94,7 @@ async function save(
   },
   outlookCalendar?: string,
 ) {
-  await api("/matters/" + matterId + "/deadlines", {
+  const saved = await api<Deadline>("/matters/" + matterId + "/deadlines", {
     id,
     expected,
     content,
@@ -96,6 +102,7 @@ async function save(
     inputDraft,
   });
   window.dispatchEvent(new Event(deadlinesChanged));
+  return saved;
 }
 
 export function useDeadlineAssignment(matterId: string, original?: Deadline) {
@@ -190,6 +197,7 @@ export function DeadlineForm({
   suggestion,
   outlook,
   onSaved,
+  onConflict,
   original,
   onClose,
 }: {
@@ -199,7 +207,8 @@ export function DeadlineForm({
   resumeKey?: string;
   outlook?: CalendarPreview;
   suggestion?: { date: string; label: string; excerpt: string };
-  onSaved?: () => void;
+  onSaved?: (saved: Deadline) => void;
+  onConflict?: () => void;
   original?: Deadline;
   onClose: () => void;
 }) {
@@ -211,6 +220,7 @@ export function DeadlineForm({
   );
   const [baseRevision, setBaseRevision] = useState(original?.revision ?? 0);
   const stale = Boolean(original && baseRevision !== original.revision);
+  const titleField = useRef<HTMLInputElement>(null);
   const [title, setTitle] = useState(
     original?.title ?? outlook?.label ?? suggestion?.label ?? "",
   );
@@ -280,7 +290,7 @@ export function DeadlineForm({
       const revision = autosave.revision();
       if (autosave.identity && revision === undefined)
         throw new Error("La version du brouillon est indisponible. Réessayez.");
-      await save(
+      const saved = await save(
         matterId,
         id,
         baseRevision,
@@ -299,10 +309,12 @@ export function DeadlineForm({
         outlookCalendar,
       );
       autosave.consumed(revision);
-      onSaved?.();
+      onSaved?.(saved);
       onClose();
     } catch (cause) {
       setError((cause as Error).message);
+      if (original && (cause as { status?: number }).status === 409)
+        onConflict?.();
     } finally {
       setBusy(false);
     }
@@ -317,7 +329,7 @@ export function DeadlineForm({
       </Modal>
     );
   return (
-    <Modal title={heading} onClose={onClose}>
+    <Modal title={heading} onClose={onClose} closeDisabled={busy}>
       <form className="note-form deadline-form" onSubmit={submit} inert={busy}>
         {autosave.status}
         {stale && original && (
@@ -325,6 +337,7 @@ export function DeadlineForm({
             <p>
               L’échéance a changé depuis votre saisie. Valeurs actuelles du
               dossier · {original.title}, {formatDate(original.dueDate)},{" "}
+              {original.completed ? "traitée" : "à traiter"},{" "}
               {original.assigneeName}, {original.sourceLabel}
               {original.page ? " · page " + original.page : ""},{" "}
               {original.reminderDays === null
@@ -335,7 +348,12 @@ export function DeadlineForm({
             <button
               type="button"
               className="secondary"
-              onClick={() => setBaseRevision(original.revision)}
+              ref={focusRow}
+              onClick={() => {
+                setError("");
+                setBaseRevision(original.revision);
+                titleField.current?.focus();
+              }}
             >
               Reprendre ma saisie sur cette version
             </button>
@@ -359,6 +377,7 @@ export function DeadlineForm({
         <label>
           Intitulé de l’échéance
           <input
+            ref={titleField}
             autoFocus
             required
             maxLength={240}
@@ -432,7 +451,11 @@ export function DeadlineForm({
         )}
         {assignment.fields}
         {assignment.error && <p role="alert">{assignment.error}</p>}
-        {error && <p role="alert">{error}</p>}
+        {error && !stale && (
+          <p role="alert" tabIndex={-1} ref={focusRow}>
+            {error}
+          </p>
+        )}
         <div className="modal-footer">
           <button type="button" className="secondary" onClick={onClose}>
             Annuler
@@ -501,11 +524,45 @@ export function DeadlinePanel({
     return true;
   });
   const [done, setDone] = useState(false);
+  const [arrivalId, setArrivalId] = useState(focusId);
   useEffect(() => {
+    setArrivalId(focusId);
     if (focusId) setDone(false);
   }, [focusId]);
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState("");
+  const panel = useRef<HTMLElement>(null);
+  const filter = useRef<HTMLSelectElement>(null);
+  const create = useRef<HTMLButtonElement>(null);
+  const destination = useRef<{
+    id: string;
+    revision: number;
+    toFilter: boolean;
+  } | null>(null);
+  // The refreshed list can arrive after the dialog closes. Wait for the
+  // actual saved revision and don't displace a user who has moved on.
+  useLayoutEffect(() => {
+    const goal = destination.current;
+    if (!goal || busy || edit) return;
+    if (error) {
+      destination.current = null;
+      return;
+    }
+    if (!rows.some((r) => r.id === goal.id && r.revision >= goal.revision))
+      return;
+    destination.current = null;
+    if (
+      document.activeElement !== document.body &&
+      document.activeElement !== create.current
+    )
+      return;
+    const element = goal.toFilter
+      ? filter.current
+      : panel.current?.querySelector<HTMLElement>(
+          `[data-deadline-id="${CSS.escape(goal.id)}"]`,
+        );
+    element?.focus();
+  }, [busy, edit, rows, error, done]);
   const date = today();
   const selected = target && rows[0];
   const inMatter = matter
@@ -519,11 +576,19 @@ export function DeadlinePanel({
     setBusy(true);
     setFailure("");
     try {
-      await save(row.matterId, row.id, row.revision, {
+      const saved = await save(row.matterId, row.id, row.revision, {
         ...row,
         completed: !row.completed,
       });
-      target?.onDone();
+      if (target) target.onDone();
+      else {
+        destination.current = {
+          id: saved.id,
+          revision: saved.revision,
+          toFilter: saved.completed,
+        };
+        setDone(false);
+      }
     } catch (e) {
       setFailure((e as Error).message);
       reload();
@@ -533,6 +598,7 @@ export function DeadlinePanel({
   }
   return (
     <section
+      ref={panel}
       id="dossier-echeances"
       className="matter-notebook"
       aria-label={matter ? "Échéances du dossier" : "Échéancier de l’espace"}
@@ -541,7 +607,11 @@ export function DeadlinePanel({
         <div className="section-heading piece-heading">
           <h2>{matter ? "Échéances du dossier" : "Échéancier de l’espace"}</h2>
           {matter && !readOnly && inMatter.length > 0 && (
-            <button className="secondary" onClick={() => setEdit("new")}>
+            <button
+              ref={create}
+              className="secondary"
+              onClick={() => setEdit("new")}
+            >
               Ajouter une échéance
             </button>
           )}
@@ -568,8 +638,14 @@ export function DeadlinePanel({
         <label className="note-filter">
           Afficher les échéances
           <select
+            ref={filter}
             value={done ? "done" : "open"}
-            onChange={(e) => setDone(e.target.value === "done")}
+            onChange={(e) => {
+              // A filter change must not replay the original reminder link
+              // when the same deadline reappears in another list.
+              setArrivalId(undefined);
+              setDone(e.target.value === "done");
+            }}
           >
             <option value="open">À traiter</option>
             <option value="done">Traitées</option>
@@ -615,8 +691,9 @@ export function DeadlinePanel({
           <article
             className="matter-note"
             key={r.matterId + r.id}
-            tabIndex={focusId === r.id ? -1 : undefined}
-            ref={focusId === r.id ? focusRow : undefined}
+            tabIndex={-1}
+            data-deadline-id={r.id}
+            ref={arrivalId === r.id ? focusRow : undefined}
           >
             <small>
               {r.completed
@@ -664,7 +741,7 @@ export function DeadlinePanel({
                   : "pièce source indisponible"}
               </small>
             )}
-            {r.remindOn && (
+            {!r.completed && r.remindOn && (
               <small>
                 Rappel pour {r.assigneeName} le {formatDate(r.remindOn)}
               </small>
@@ -708,7 +785,23 @@ export function DeadlinePanel({
         <DeadlineForm
           matterId={matter.id}
           pieces={inMatter}
-          original={edit === "new" ? undefined : edit}
+          original={
+            edit === "new"
+              ? undefined
+              : (rows.find((r) => r.id === edit.id) ?? edit)
+          }
+          onConflict={reload}
+          onSaved={(saved) => {
+            if (target) return;
+            if (edit === "new" || saved.completed !== done) {
+              destination.current = {
+                id: saved.id,
+                revision: saved.revision,
+                toFilter: false,
+              };
+              setDone(saved.completed);
+            }
+          }}
           resumeKey={resumeKey}
           outlook={outlook}
           onClose={() => {

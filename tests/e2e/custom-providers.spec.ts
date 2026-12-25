@@ -29,6 +29,12 @@ test("Connexions Ollama et Open WebUI : enregistrement, modèles, reprise et mob
       ),
     ).toBeVisible();
     expect(mock.requests.at(-1)?.authorization).toBeUndefined();
+    const storedKeyHelp = page.getByText(/Laissez la clé vide/);
+    await expect(storedKeyHelp).toHaveCount(0);
+    await expect(page.getByLabel("Modèle de texte")).toHaveAttribute(
+      "placeholder",
+      "Identifiant du modèle",
+    );
     await page.getByLabel("Modèle de texte").fill("local-test-model");
     await page.getByRole("button", { name: /Open WebUI À connecter/ }).click();
     await page.getByLabel("URL de l’API").fill(mock.url);
@@ -41,6 +47,8 @@ test("Connexions Ollama et Open WebUI : enregistrement, modèles, reprise et mob
     await expect(
       page.getByRole("button", { name: /Open WebUI Connexion configurée/ }),
     ).toBeVisible();
+    await expect(storedKeyHelp).toBeVisible();
+    await expect(storedKeyHelp).not.toContainText("Ollama");
     await page
       .getByRole("button", { name: "Tester et lister les modèles" })
       .click();
@@ -84,7 +92,21 @@ test("Connexions Ollama et Open WebUI : enregistrement, modèles, reprise et mob
       fullPage: true,
       animations: "disabled",
     });
-    await page.getByRole("button", { name: /Retirer/ }).click();
+    const remove = page.getByRole("button", { name: "Retirer la connexion" });
+    const dialog = page.getByRole("dialog", {
+      name: "Retirer la connexion Open WebUI ?",
+    });
+    await remove.click();
+    await expect(dialog.getByRole("button", { name: "Annuler" })).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(remove).toBeFocused();
+    await expect(page.getByLabel("URL de l’API")).toHaveValue(
+      mock.url + "/api",
+    );
+    await remove.press("Enter");
+    await dialog
+      .getByRole("button", { name: "Confirmer le retrait" })
+      .press("Enter");
     await expect(
       page.getByRole("button", { name: /Open WebUI À connecter/ }),
     ).toBeVisible();

@@ -12,6 +12,7 @@ import { currentAccess } from "./access";
 import { pendingDeposits } from "./client-deposits";
 import { requestedPieces } from "./client-followup";
 import { deadlineMembers, listDeadlines, saveDeadline } from "./deadlines";
+import { consumeInputDraft } from "./input-drafts";
 import { handoverHistory } from "./matter-delivery";
 import "./document-threads";
 import { matterNotes } from "./matter-notes";
@@ -34,6 +35,13 @@ const change = z.object({
   snapshot: z.string().regex(/^[a-f0-9]{64}$/),
   assignments: z.record(z.string().max(80), z.uuid()),
   reasons: z.record(z.string().max(80), z.string().trim().max(500)).default({}),
+  inputDraft: z
+    .object({
+      userId: z.uuid(),
+      workspaceId: z.uuid(),
+      revision: z.int().nonnegative(),
+    })
+    .optional(),
 });
 const digest = (data: unknown) =>
   createHash("sha256").update(JSON.stringify(data)).digest("hex");
@@ -189,15 +197,23 @@ export function closureReview(matterId: string) {
 }
 
 export function changeClosure(matterId: string, input: unknown) {
-  const { userId } = currentAccess(true);
+  const { userId, workspaceId } = currentAccess(true);
   const body = change.parse(input);
   const closing = body.action === "close";
+  const { inputDraft } = body;
+  if (inputDraft) {
+    if (inputDraft.userId !== userId || inputDraft.workspaceId !== workspaceId)
+      throw fail("Le compte ou l’espace actif a changé.", 403);
+    if (!closing)
+      throw fail("La réouverture ne modifie aucun brouillon de clôture.");
+  }
   const requestHash = digest([
     userId,
     body.action,
     body.snapshot,
     Object.entries(body.assignments).sort(),
     Object.entries(body.reasons).sort(),
+    ...(inputDraft ? [inputDraft.revision] : []),
   ]);
   db.exec("BEGIN IMMEDIATE");
   try {
@@ -238,6 +254,12 @@ export function changeClosure(matterId: string, input: unknown) {
       return { ...point, assigneeId, assigneeName, reason };
     });
     if (closing) {
+      if (inputDraft)
+        consumeInputDraft(
+          "matter-closure-" + data.snapshot,
+          matterId,
+          inputDraft.revision,
+        );
       for (const deadline of deadlines) {
         const assigneeId = body.assignments["deadline:" + deadline.id];
         if (assigneeId !== deadline.assigneeId)

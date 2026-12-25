@@ -34,7 +34,8 @@
   border-top: 1px solid var(--line);
   padding-top: 1rem;
 }
-.intake-form {
+.intake-form,
+.intake-registry {
   overflow-wrap: anywhere;
 }
 .intake-form h3,
@@ -47,6 +48,7 @@
 .intake-registry,
 .intake-form > form {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 .intake-form > form {
@@ -61,6 +63,8 @@
 .intake-form button,
 .intake-registry button {
   justify-self: start;
+  max-width: 100%;
+  white-space: normal;
 }
 .intake-registry > h3,
 .intake-registry > p {
@@ -91,14 +95,46 @@
   gap: 7px;
   margin: 6px 0;
 }
-.intake-from-file input[type="checkbox"] {
-  width: auto;
+#root .intake-form .intake-from-file input[type="checkbox"],
+#root .intake-form label.portal-check input[type="checkbox"] {
+  flex: none;
+  width: 20px;
+  height: 20px;
   margin: 0;
 }
 .intake-from-file .opening-date {
   display: grid;
   gap: 4px;
   padding-block: 6px;
+}
+.intake-form
+  :is(label, select, input, textarea, .intake-person, .intake-company) {
+  min-width: 0;
+  max-width: 100%;
+}
+.intake-form [tabindex="-1"]:focus-visible,
+.intake-registry [role="alert"]:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .intake-party-fields {
+    padding: 0.65rem;
+  }
+  .intake-form .modal-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .intake-form .modal-footer button {
+    width: 100%;
+  }
+  .intake-form .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .intake-form :is(button, summary),
+  .intake-registry button {
+    min-height: 44px;
+  }
 }
 .intake-from-file small {
   display: block;

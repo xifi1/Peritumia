@@ -51,6 +51,7 @@ test("Erreurs inattendues et CSP en présence de Word", () => {
   assert.ok(
     content.includes("script-src 'self' https://office.example.test:9300;"),
   );
+  assert.ok(content.includes("script-src-attr 'none';"));
   assert.ok(!content.includes("unsafe-eval"));
 });
 const previousDataDir = process.env.DATA_DIR;

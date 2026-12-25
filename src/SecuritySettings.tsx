@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   ArrowClockwise,
   ArrowRight,
@@ -7,7 +7,7 @@ import {
 } from "@phosphor-icons/react";
 import type { StorageStatus } from "../shared/security";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, Modal, useFocusReturn } from "./components";
 import "./security-settings.css";
 
 const modes = {
@@ -169,12 +169,31 @@ function RecoveryGuide({
   );
 }
 
-export default function SecuritySettings({ server }: { server: boolean }) {
+export default function SecuritySettings({
+  server,
+  onReady,
+}: {
+  server: boolean;
+  onReady?: () => void;
+}) {
   const [status, setStatus] = useState<StorageStatus>();
   const [error, setError] = useState(false);
   const [refresh, setRefresh] = useState(0);
   const [guide, setGuide] = useState(false);
-  const trigger = useRef<HTMLButtonElement>(null);
+  const trigger = useFocusReturn(guide);
+  const control = useRef<HTMLButtonElement>(null);
+  const restore = useRef(false);
+  function reload() {
+    restore.current = true;
+    setRefresh((n) => n + 1);
+  }
+  useLayoutEffect(() => {
+    if (!status && !error) return;
+    onReady?.();
+    if (!restore.current) return;
+    restore.current = false;
+    if (document.activeElement === document.body) control.current?.focus();
+  }, [status, error, onReady]);
   useEffect(() => {
     const controller = new AbortController();
     const { signal } = controller;
@@ -199,7 +218,7 @@ export default function SecuritySettings({ server }: { server: boolean }) {
           Impossible de vérifier le chiffrement de cette installation. Vérifiez
           votre accès administrateur et réessayez.
         </p>
-        <button className="secondary" onClick={() => setRefresh(refresh + 1)}>
+        <button className="secondary" ref={control} onClick={reload}>
           Réessayer
         </button>
       </section>
@@ -215,7 +234,7 @@ export default function SecuritySettings({ server }: { server: boolean }) {
       >
         <div className="security-heading">
           <h2>Chiffrement au repos</h2>
-          <button className="secondary" onClick={() => setRefresh(refresh + 1)}>
+          <button className="secondary" ref={control} onClick={reload}>
             <ArrowClockwise size={16} aria-hidden="true" /> Actualiser
           </button>
         </div>
@@ -289,8 +308,10 @@ export default function SecuritySettings({ server }: { server: boolean }) {
               <button
                 type="button"
                 className="primary"
-                ref={trigger}
-                onClick={() => setGuide(true)}
+                onClick={(event) => {
+                  trigger.current = event.currentTarget;
+                  setGuide(true);
+                }}
               >
                 Préparer une récupération{" "}
                 <ArrowRight size={16} aria-hidden="true" />
@@ -331,10 +352,7 @@ export default function SecuritySettings({ server }: { server: boolean }) {
         <RecoveryGuide
           server={server}
           id={status.recoveryId}
-          close={() => {
-            setGuide(false);
-            requestAnimationFrame(() => trigger.current?.focus());
-          }}
+          close={() => setGuide(false)}
         />
       )}
     </div>

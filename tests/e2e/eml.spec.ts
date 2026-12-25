@@ -1,3 +1,4 @@
+import { expectDialogInset } from "./dialog-inset";
 import { test, expect } from "./fixtures";
 import { openMatterSection } from "./matter-navigation";
 import { readFile } from "node:fs/promises";
@@ -49,6 +50,7 @@ test("classer deux courriels partageant une pièce et relire le message original
     });
     await expect(dialog).toContainText(subject);
     await expect(dialog).toContainText("Message pour le dossier.");
+    await expectDialogInset(dialog.locator(".email-preview"));
     const selection = dialog.getByRole("checkbox", { name: /facture\.txt/ });
     if (index === 0) await expect(selection).toBeChecked();
     else await expect(selection).toBeDisabled();

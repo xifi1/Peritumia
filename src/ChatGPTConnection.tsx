@@ -119,17 +119,19 @@ export function ChatGPTConnection({
 
   return (
     <div className="chatgpt-connection">
-      <p>
-        Les demandes utilisent le quota ou les crédits de votre compte ChatGPT
-        éligible. Ce compte vous est personnel dans cet espace.
-      </p>
+      {status?.available && !readOnly && (
+        <p>
+          Les demandes utilisent le quota ou les crédits de votre compte ChatGPT
+          éligible. Ce compte vous est personnel dans cet espace.
+        </p>
+      )}
       {status?.connected && (
         <p role="status">
           <strong>Compte ChatGPT connecté</strong>
           {status.email && <> · {status.email}</>}
         </p>
       )}
-      {!status?.connected && status?.registered && (
+      {status?.available && !status.connected && status.registered && !readOnly && (
         <p>
           Compte ChatGPT enregistré{status.email && <> · {status.email}</>}.
           Autorisez l’utilisation du forfait pour reprendre les demandes.
@@ -150,12 +152,6 @@ export function ChatGPTConnection({
         <a href={manualLink} target="_blank" rel="noreferrer">
           Ouvrir la connexion ChatGPT dans un nouvel onglet
         </a>
-      )}
-      {!status?.available && status && (
-        <p>
-          {status.unavailableReason ||
-            "La connexion au forfait ChatGPT est indisponible sur cette installation."}
-        </p>
       )}
       {status?.available && !status.pending && !readOnly && (
         <button

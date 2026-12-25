@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useLayoutEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import {
   feeDate,
@@ -11,7 +11,7 @@ import type { CabinetAccount, CabinetMatter } from "../shared/cabinet";
 import type { CabinetLinks } from "./CabinetHub";
 import { Balances } from "./CabinetBalances";
 import { DeskSearch, normalizeSearch } from "./DeskSearch";
-import { Modal } from "./components";
+import { focusRow, Modal } from "./components";
 import { api } from "./api";
 import {
   Instructions,
@@ -54,6 +54,30 @@ export default function CabinetBilling({
   const [query, search] = useState("");
   const [filter, setFilter] = useState<keyof typeof fields>("all");
   const [selection, choose] = useState<Invoice[]>();
+  const stateField = useRef<HTMLSelectElement>(null);
+  const returning = useRef<{
+    previous: CabinetAccount[];
+    summary?: string;
+  } | null>(null);
+  // The dialog first restores its opener. A subsequent refresh can remove
+  // that button or even the entire card from the filtered list.
+  function saved(message?: string) {
+    if (message)
+      returning.current = { previous: accounts, summary: reversing?.summary };
+    refresh(message);
+  }
+  useLayoutEffect(() => {
+    const target = returning.current;
+    if (!target || target.previous === accounts) return;
+    returning.current = null;
+    if (
+      document.activeElement !== document.body &&
+      !document.activeElement?.matches(":disabled")
+    )
+      return;
+    const summary = target.summary && document.getElementById(target.summary);
+    (summary || stateField.current)?.focus();
+  }, [accounts]);
   const today = dayInParis();
   const byId = new Map(matters.map((m) => [m.id, m]));
   const terms = normalizeSearch(query).split(" ");
@@ -108,11 +132,23 @@ export default function CabinetBilling({
     )
     .sort((a, b) => a.bill.invoice.due.localeCompare(b.bill.invoice.due));
   const revisions = new Map(invoices.map((i) => [i.bill.id, i.expected]));
-  const stale = selection?.some(
-    (i) =>
-      revisions.get(i.bill.id) !== i.expected ||
-      byId.get(i.m.id)?.clientId !== i.m.clientId,
-  );
+  const stale =
+    selection?.some(
+      (i) =>
+        revisions.get(i.bill.id) !== i.expected ||
+        byId.get(i.m.id)?.clientId !== i.m.clientId ||
+        byId.get(i.m.id)?.client !== i.m.client,
+    ) ||
+    reversing?.shares.some(
+      ({ matterId, expected }) =>
+        !byId.has(matterId) ||
+        byId.get(matterId)?.closed ||
+        accounts.find((a) => a.matterId === matterId)?.revision !== expected,
+    );
+  function close() {
+    choose(undefined);
+    reverse(undefined);
+  }
   return (
     <>
       <div className="directory-tools practice-tools">
@@ -123,6 +159,7 @@ export default function CabinetBilling({
           onChange={search}
         />
         <select
+          ref={stateField}
           value={filter}
           aria-label="État des dossiers"
           onChange={(e) => setFilter(e.target.value as keyof typeof fields)}
@@ -218,7 +255,9 @@ export default function CabinetBilling({
                   {b.client !== m.client && " · " + b.client}
                   {!!b.payments.length && (
                     <details>
-                      <summary>Règlements ({b.payments.length})</summary>
+                      <summary id={"payments-" + b.id}>
+                        Règlements ({b.payments.length})
+                      </summary>
                       {b.payments.map((p) => (
                         <p key={p.reference}>
                           {feeDate(p.date)} · {p.reference} ·{" "}
@@ -243,6 +282,7 @@ export default function CabinetBilling({
                                 onClick={() =>
                                   reverse({
                                     reference: p.reference,
+                                    summary: "payments-" + b.id,
                                     shares: accounts.flatMap((account) =>
                                       account.bills.flatMap((bill) =>
                                         bill.payments
@@ -257,6 +297,8 @@ export default function CabinetBilling({
                                             matterId: account.matterId,
                                             expected: account.revision,
                                             label: [
+                                              byId.get(account.matterId)
+                                                ?.reference,
                                               bill.client,
                                               bill.invoice?.reference,
                                               formatFee(part.cents),
@@ -303,36 +345,25 @@ export default function CabinetBilling({
           </div>
         </article>
       ))}
-      {reversing && trialReceipts && (
-        <ReversePayment
-          reversal={reversing}
-          close={() => reverse(undefined)}
-          refresh={refresh}
-        />
+      {trialReceipts && reversing && !stale && (
+        <ReversePayment reversal={reversing} close={close} refresh={saved} />
       )}
-      {stale ? (
-        <Modal
-          workspace
-          title="Sélection à vérifier"
-          onClose={() => choose(undefined)}
-        >
+      {trialReceipts && stale ? (
+        <Modal workspace title="Sélection à vérifier" onClose={close}>
           <div className="hub-form">
-            <p role="alert">
-              Un dossier ou un règlement a changé. Vérifiez les soldes avant de
-              reprendre la ventilation.
+            <p role="alert" ref={focusRow} tabIndex={-1}>
+              Un dossier ou un règlement a changé. Vérifiez que les dossiers
+              concernés sont ouverts et que leurs soldes sont à jour.
             </p>
-            <button className="secondary" onClick={() => choose(undefined)}>
+            <button className="secondary" onClick={close}>
               Revoir les dossiers
             </button>
           </div>
         </Modal>
       ) : (
+        trialReceipts &&
         selection && (
-          <Allocation
-            invoices={selection}
-            close={() => choose(undefined)}
-            refresh={refresh}
-          />
+          <Allocation invoices={selection} close={close} refresh={saved} />
         )
       )}
     </>
@@ -346,6 +377,16 @@ const cents = (s: string) => {
     return NaN;
   }
 };
+const emptyBasis: Basis = { basis: "instructions", instructions: "" };
+function amountError(value: string, balance?: number) {
+  if (!value.trim()) return "";
+  const amount = cents(value);
+  if (!(amount > 0))
+    return "Saisissez un montant positif avec deux décimales au maximum.";
+  if (balance !== undefined && amount > balance)
+    return "Montant supérieur au solde de " + formatFee(balance) + ".";
+  return "";
+}
 function Allocation({
   invoices,
   close,
@@ -365,8 +406,11 @@ function Allocation({
   const [busy, save] = useState(false);
   const [error, setError] = useState("");
   const [confirm, approve] = useState(false);
+  const errorId = useId();
+  const amountProblem = amountError(amount);
+  const future = date > dayInParis();
   const total = cents(amount);
-  const selected = invoices.filter(({ bill }) => !!values[bill.id]);
+  const selected = invoices.filter(({ bill }) => values[bill.id]?.trim());
   const debtors = new Map(
     selected.map(({ m, bill }) => [
       m.clientId ?? m.id,
@@ -374,8 +418,10 @@ function Allocation({
     ]),
   );
   const client = selected[0]?.bill.client ?? "";
+  const debtor = debtors.size === 1 ? [...debtors.keys()][0] : undefined;
   const receipt = {
     ...proof,
+    ...(debtor ? (bases[debtor] ?? emptyBasis) : emptyBasis),
     payer: proof.capacity === "client" ? client : proof.payer,
   };
   const invalid = selected.some(
@@ -387,16 +433,14 @@ function Allocation({
   const ready =
     !!receipt.payer.trim() &&
     !!receipt.accounting.trim() &&
-    (debtors.size > 1
-      ? [...debtors.keys()].every((id) => bases[id]?.instructions?.trim())
-      : !!receipt.instructions.trim()) &&
+    [...debtors.keys()].every((id) => bases[id]?.instructions?.trim()) &&
     (receipt.capacity === "client"
       ? debtors.size === 1
       : [...debtors.keys()].every((id) => mandates[id]?.trim())) &&
     !!reference.trim() &&
     !!date &&
-    date <= dayInParis() &&
-    !!total &&
+    !future &&
+    total > 0 &&
     remaining === 0 &&
     !invalid &&
     selected.length <= 500;
@@ -415,7 +459,7 @@ function Allocation({
           clientId: m.clientId,
           receipt: {
             ...receipt,
-            ...(debtors.size > 1 && bases[m.clientId ?? m.id]),
+            ...bases[m.clientId ?? m.id],
             mandate:
               receipt.capacity === "agent" ? mandates[m.clientId ?? m.id] : "",
           },
@@ -445,12 +489,13 @@ function Allocation({
       workspace
       wide
       title="Ventiler un règlement"
-      onClose={() => {
-        if (!busy) close();
-      }}
+      onClose={close}
+      closeDisabled={busy}
     >
       <form
         className="hub-form"
+        inert={busy}
+        onChange={() => setError("")}
         onSubmit={(e) => {
           e.preventDefault();
           void submit();
@@ -475,61 +520,101 @@ function Allocation({
               required
               type="date"
               max={dayInParis()}
+              aria-invalid={future}
+              aria-describedby={future ? errorId + "-date" : undefined}
               value={date}
               onChange={(e) => {
                 setDate(e.target.value);
                 approve(false);
               }}
             />
+            {future && (
+              <small className="late" id={errorId + "-date"}>
+                La date du versement ne peut pas être future.
+              </small>
+            )}
           </label>
           <label>
             Montant reçu (€)
             <input
               required
               inputMode="decimal"
+              aria-invalid={!!amountProblem}
+              aria-describedby={amountProblem ? errorId : undefined}
               value={amount}
               onChange={(e) => {
                 enter(e.target.value);
                 approve(false);
               }}
             />
+            {amountProblem && (
+              <small className="late" id={errorId}>
+                {amountProblem}
+              </small>
+            )}
           </label>
         </div>
         <p>
           Renseignez uniquement les factures concernées, dans la limite de 500.
           Vérifiez le client et le dossier de chaque ligne.
         </p>
-        {invoices.map(({ bill: b, m }) => (
-          <label key={b.id} className="hub-row">
-            <span>
-              <strong>
-                {b.invoice.reference} · {b.client}
-              </strong>{" "}
-              · {m.title} {m.reference}
-              <br />
-              Solde de {formatFee(b.balance)} · Échéance le{" "}
-              {feeDate(b.invoice.due)}
-            </span>
-            <input
-              aria-label={
-                "Montant pour " + b.invoice.reference + " · " + m.title + " (€)"
-              }
-              inputMode="decimal"
-              placeholder="0,00 €"
-              value={values[b.id] || ""}
-              onChange={(e) => {
-                set({ ...values, [b.id]: e.target.value });
-                approve(false);
-              }}
-            />
-          </label>
-        ))}
+        {invoices.map(({ bill: b, m }) => {
+          const value = values[b.id] ?? "";
+          const problem = amountError(value, b.balance);
+          const messageId = errorId + "-" + b.id;
+          return (
+            <label key={b.id} className="hub-row">
+              <span>
+                <strong>
+                  {b.invoice.reference} · {b.client}
+                </strong>{" "}
+                · {m.title} {m.reference}
+                <br />
+                Solde de {formatFee(b.balance)} · Échéance le{" "}
+                {feeDate(b.invoice.due)}
+                {problem && (
+                  <small className="late" id={messageId}>
+                    <br />
+                    {problem}
+                  </small>
+                )}
+              </span>
+              <input
+                aria-label={
+                  "Montant pour " +
+                  b.invoice.reference +
+                  " · " +
+                  m.title +
+                  " (€)"
+                }
+                inputMode="decimal"
+                placeholder="0,00 €"
+                value={value}
+                aria-invalid={!!problem}
+                aria-describedby={problem ? messageId : undefined}
+                onChange={(e) => {
+                  set({ ...values, [b.id]: e.target.value });
+                  approve(false);
+                }}
+              />
+            </label>
+          );
+        })}
         {selected.length > 0 && (
           <ReceiptFields
             receipt={receipt}
             client={client}
             change={(r) => {
+              if (r.payer !== receipt.payer || r.capacity !== receipt.capacity)
+                setMandates({});
               updateProof(r);
+              // Keep instructions attached to the same verified debtor,
+              // including when the selection shrinks back to one invoice.
+              if (debtor)
+                setBases({
+                  ...bases,
+                  [debtor]: { basis: r.basis, instructions: r.instructions },
+                });
               approve(false);
             }}
             requireAgent={debtors.size > 1}
@@ -552,17 +637,12 @@ function Allocation({
                 </label>
                 {debtors.size > 1 && (
                   <Instructions
-                    receipt={
-                      bases[id] ?? { basis: "instructions", instructions: "" }
-                    }
+                    receipt={bases[id] ?? emptyBasis}
                     patch={(changes) => {
                       setBases({
                         ...bases,
                         [id]: {
-                          ...(bases[id] ?? {
-                            basis: "instructions",
-                            instructions: "",
-                          }),
+                          ...(bases[id] ?? emptyBasis),
                           ...changes,
                         },
                       });
@@ -575,26 +655,33 @@ function Allocation({
           />
         )}
         <p role="status">
-          {!amount.trim()
-            ? "Indiquez le montant reçu pour vérifier la répartition."
-            : invalid || !Number.isFinite(remaining) || total <= 0
-              ? "Utilisez des montants positifs à deux décimales au plus, sans dépasser les soldes."
-              : remaining < 0
-                ? "En excédent · " + formatFee(-remaining)
-                : "Reste à répartir · " + formatFee(remaining)}{" "}
+          {selected.length > 500
+            ? "Répartissez le règlement sur 500 factures au maximum."
+            : !amount.trim()
+              ? "Indiquez le montant reçu pour vérifier la répartition."
+              : invalid || !Number.isFinite(remaining) || total <= 0
+                ? "Utilisez des montants positifs à deux décimales au plus, sans dépasser les soldes."
+                : remaining < 0
+                  ? "En excédent · " + formatFee(-remaining)
+                  : "Reste à répartir · " + formatFee(remaining)}{" "}
           · {selected.length} facture{selected.length > 1 ? "s" : ""}
         </p>
         <label className="hub-check">
           <input
             type="checkbox"
             checked={confirm}
+            required
             disabled={!ready || busy}
             onChange={(e) => approve(e.target.checked)}
           />
           J’ai vérifié le payeur, les débiteurs et la concordance de chaque
           affectation avec les justificatifs.
         </label>
-        {error && <p role="alert">{error}</p>}
+        {error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
         <div className="hub-actions">
           <button
             className="secondary"
@@ -619,6 +706,7 @@ function Allocation({
 
 type Reversal = {
   reference: string;
+  summary: string;
   shares: {
     batchId: string;
     matterId: string;
@@ -637,10 +725,14 @@ function ReversePayment({
 }) {
   const [busy, save] = useState(false);
   const [error, setError] = useState("");
-  async function submit(form: HTMLFormElement) {
-    if (busy) return;
-    const data = new FormData(form);
+  const [confirmed, setConfirmed] = useState(false);
+  const [reason, setReason] = useState("");
+  const [accounting, setAccounting] = useState("");
+  const ready = !!reason.trim() && !!accounting.trim();
+  async function submit() {
+    if (busy || !ready || !confirmed) return;
     save(true);
+    setError("");
     try {
       await api("/cabinet/billing", {
         kind: "reverse",
@@ -651,17 +743,16 @@ function ReversePayment({
           matterId,
           expected,
         })),
-        correction: {
-          reason: data.get("reason"),
-          accounting: data.get("accounting"),
-        },
+        correction: { reason, accounting },
       });
       close();
       refresh(
         "Versement annulé. En cas de nouvelle saisie, utilisez une référence distincte et rapprochez les écritures.",
       );
     } catch (e) {
+      setConfirmed(false);
       setError((e as Error).message);
+      if ([403, 404, 409].includes((e as { status: number }).status)) refresh();
     } finally {
       save(false);
     }
@@ -670,15 +761,15 @@ function ReversePayment({
     <Modal
       workspace
       title="Annuler ce versement"
-      onClose={() => {
-        if (!busy) close();
-      }}
+      onClose={close}
+      closeDisabled={busy}
     >
       <form
         className="hub-form"
+        onChange={() => setError("")}
         onSubmit={(e) => {
           e.preventDefault();
-          void submit(e.currentTarget);
+          void submit();
         }}
       >
         <strong>
@@ -693,20 +784,60 @@ function ReversePayment({
         </p>
         <label>
           Motif de correction
-          <input name="reason" required maxLength={200} />
+          <input
+            name="reason"
+            required
+            maxLength={200}
+            disabled={busy}
+            value={reason}
+            onChange={(e) => {
+              setReason(e.target.value);
+              setConfirmed(false);
+            }}
+          />
         </label>
         <label>
           Référence comptable de correction
-          <input name="accounting" required maxLength={200} />
+          <input
+            name="accounting"
+            required
+            maxLength={200}
+            disabled={busy}
+            value={accounting}
+            onChange={(e) => {
+              setAccounting(e.target.value);
+              setConfirmed(false);
+            }}
+          />
         </label>
         <label className="hub-check">
-          <input type="checkbox" required />
+          <input
+            type="checkbox"
+            required
+            disabled={busy || !ready}
+            checked={confirmed}
+            onChange={(e) => setConfirmed(e.target.checked)}
+          />
           Je confirme l’annulation de l’ensemble du versement fictif.
         </label>
-        {error && <p role="alert">{error}</p>}
-        <button className="primary" disabled={busy}>
-          Confirmer l’annulation
-        </button>
+        {error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
+        <div className="hub-actions">
+          <button
+            className="secondary"
+            type="button"
+            disabled={busy}
+            onClick={close}
+          >
+            Retour
+          </button>
+          <button className="primary" disabled={busy || !ready || !confirmed}>
+            Confirmer l’annulation
+          </button>
+        </div>
       </form>
     </Modal>
   );

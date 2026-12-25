@@ -51,8 +51,44 @@ test("Partager une version Word privée crée une copie lisible sans l’histori
       .getByRole("button", { name: "Mes documents", exact: true })
       .click();
     await page.getByRole("button", { name: "Ouvrir Note de synthèse" }).click();
-    await page.getByLabel("Dossier du document").selectOption(matterId);
+    const destination = page.getByLabel("Dossier du document");
     const sharing = page.getByRole("dialog", { name: "Partager le document" });
+    const clausier = page.getByRole("button", {
+      name: "Clausier",
+      exact: true,
+    });
+    for (const moved of [false, true]) {
+      const error = "Lecture du partage impossible " + (moved ? "B" : "A");
+      await page.route(
+        "**/api/office/drafts/*/sharing?matterId=*",
+        async (route) => {
+          if (moved) await page.locator(".assistant-toggle").focus();
+          await route.fulfill({ status: 503, json: { error } });
+        },
+        { times: 1 },
+      );
+      await destination.focus();
+      await destination.selectOption(matterId);
+      await expect(page.getByRole("alert")).toContainText(error);
+      await expect(sharing).toBeHidden();
+      await expect(destination).toHaveValue("");
+      await expect(
+        moved ? page.locator(".assistant-toggle") : destination,
+      ).toBeFocused();
+    }
+    for (const close of ["Échap", "Annuler"]) {
+      await destination.focus();
+      await destination.selectOption(matterId);
+      await expect(sharing).toBeVisible();
+      if (close === "Échap") await page.keyboard.press("Escape");
+      else await sharing.getByRole("button", { name: close }).press("Enter");
+      await expect(sharing).toBeHidden();
+      await expect(destination).toHaveValue("");
+      await expect(destination).toBeFocused();
+      await page.keyboard.press("Tab");
+      await expect(clausier).toBeFocused();
+    }
+    await destination.selectOption(matterId);
     await expect(
       sharing.getByLabel("Version à copier").locator("option:checked"),
     ).toHaveText(/Version 2/);

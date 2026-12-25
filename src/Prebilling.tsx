@@ -1,4 +1,10 @@
-import { useState, useEffect, type FormEvent } from "react";
+import {
+  useState,
+  useEffect,
+  useRef,
+  useLayoutEffect,
+  type FormEvent,
+} from "react";
 import {
   feeDate,
   feeInCents,
@@ -18,8 +24,13 @@ import {
   type Treatment,
 } from "../shared/prebilling";
 import { api } from "./api";
-import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { Modal } from "./components";
+import {
+  useInputDraft,
+  useResumeInput,
+  type ResumeRequest,
+} from "./inputDrafts";
+import { focusRow, Modal, useFocusReturn } from "./components";
+import { DraftPreview } from "./ResumeWork";
 import { downloadBlob } from "./download";
 import "./prebilling.css";
 import { blankReceipt, ReceiptFields, ReceiptDetail } from "./ReceiptFields";
@@ -39,6 +50,21 @@ const actions = {
 };
 type Action = keyof typeof actions;
 type Operation = { kind: Action; batch?: Batch };
+function available(
+  kind: Exclude<Action, "validate">,
+  batch: Batch,
+  data: Billing,
+  today: string,
+) {
+  if (kind === "invoice") return !batch.invoice && batch.charges > 0;
+  if (kind === "payment")
+    return !!data.trialReceipts && !!batch.invoice && balance(batch) > 0;
+  return (
+    data.mayExport &&
+    statusOf(batch, today) === "En retard" &&
+    !batch.reminders.some((r) => r.date === today)
+  );
+}
 function detail(batch: Batch) {
   return batch.invoice
     ? "Facture " +
@@ -46,6 +72,20 @@ function detail(batch: Batch) {
         " · échéance du " +
         feeDate(batch.invoice.due)
     : "Préfacturation du " + feeDate(batch.date);
+}
+function paymentError(amount: string, remaining: number) {
+  try {
+    const cents = feeInCents(amount);
+    if (!cents) return "Indiquez un montant supérieur à zéro.";
+    if (cents > remaining)
+      return (
+        "Le montant ne peut pas dépasser le solde de " +
+        formatFee(remaining) +
+        "."
+      );
+  } catch (e) {
+    return (e as Error).message;
+  }
 }
 
 export default function Prebilling({
@@ -58,18 +98,38 @@ export default function Prebilling({
   const path = "/matters/" + matterId + "/fees/prebilling";
   const [data, setData] = useState<Billing>();
   const [operation, setOperation] = useState<Operation>();
+  const [preview, setPreview] = useState<ResumeRequest>();
   const [error, setError] = useState("");
   const [exporting, setExporting] = useState(false);
+  const [exportError, setExportError] = useState<{
+    id: string;
+    message: string;
+  }>();
+  const exportButton = useFocusReturn(exporting);
   const [notice, setNotice] = useState("");
+  const panel = useRef<HTMLElement>(null);
+  const focusBatch = useRef<string>(undefined);
+  useLayoutEffect(() => {
+    if (operation || preview || focusBatch.current === undefined) return;
+    const row = panel.current?.querySelector<HTMLElement>(
+      '[data-batch="' + focusBatch.current + '"]',
+    );
+    (row ?? panel.current)?.focus();
+    focusBatch.current = undefined;
+  }, [operation, preview]);
   function apply(next: Billing) {
     setData(next);
     setLocked(new Set(lockedLines(next.batches).keys()));
   }
   useEffect(() => {
     const c = new AbortController();
+    setError("");
     api<Billing>(path, undefined, "GET", c.signal)
       .then((result) => {
-        if (!c.signal.aborted) apply(result);
+        if (c.signal.aborted) return;
+        if (result.statementRevision !== statement.revision)
+          setError("Le relevé a changé.");
+        else apply(result);
       })
       .catch((e) => {
         if (!c.signal.aborted) setError(e.message);
@@ -77,23 +137,46 @@ export default function Prebilling({
     return () => c.abort();
   }, [path, statement.revision]);
 
-  useResumeInput(matterId, (key) => {
-    if (!data || !key.startsWith("prebill:") || readOnly || operation) return;
+  const today = dayInParis();
+  const stale = data && data.statementRevision !== statement.revision;
+  // Keep the list in the layout while reloading after a local fee change.
+  // Removing it moves the focused fee below the viewport when it returns.
+  const refreshing = data && data.statementRevision < statement.revision;
+  const eligible =
+    data && allocate(statement.entries, data, {}, false).lines.length > 0;
+  useResumeInput(matterId, (key, _, draft) => {
+    if (!data || stale || !key.startsWith("prebill:") || operation || preview)
+      return;
     const [, kind, id] = key.split(":");
     const batch = data.batches.find((b) => b.id === id);
-    if (kind === "payment" && !data.trialReceipts) return;
-    if (kind === "validate" || (Object.hasOwn(actions, kind) && batch))
-      setOperation({ kind: kind as Action, batch });
+    if (!readOnly && kind === "validate" && eligible) {
+      setOperation({ kind });
+    } else if (
+      !readOnly &&
+      batch &&
+      (kind === "invoice" || kind === "payment" || kind === "reminder") &&
+      available(kind, batch, data, today)
+    ) {
+      setOperation({ kind, batch });
+    } else {
+      setPreview(draft);
+      focusBatch.current = batch?.id ?? "";
+      return true;
+    }
   });
   async function exportCsv(batch: Batch) {
-    setError("");
+    setNotice("");
+    setExportError(undefined);
     setExporting(true);
     try {
       const response = await fetch("/api" + path + "/" + batch.id + "/export", {
         headers: { "x-peritumia-client": "local" },
       });
       if (!response.ok)
-        throw new Error((await response.json()).error || "Export impossible.");
+        throw new Error(
+          (await response.json().catch(() => null))?.error ||
+            "Export impossible.",
+        );
       downloadBlob(
         await response.blob(),
         "prefacturation-" + batch.id + ".csv",
@@ -114,13 +197,21 @@ export default function Prebilling({
           " exportée. Pour un nouvel import, rapprochez les identifiants de préfacture et de ligne.",
       );
     } catch (e) {
-      setError((e as Error).message);
+      setExportError({ id: batch.id, message: (e as Error).message });
     } finally {
       setExporting(false);
     }
   }
-  const stale = data && data.statementRevision !== statement.revision;
-  if (error || stale)
+  if (preview)
+    return (
+      <DraftPreview
+        title="Ancienne saisie de préfacturation"
+        context="Cette opération n’est plus disponible. Votre saisie reste consultable en lecture seule."
+        draft={preview}
+        onClose={() => setPreview(undefined)}
+      />
+    );
+  if (error || (stale && !refreshing))
     return (
       <p role="alert">
         {error || "Le relevé a changé."}{" "}
@@ -137,13 +228,18 @@ export default function Prebilling({
       ))
   )
     return null;
-  const eligible = allocate(statement.entries, data, {}, false).lines.length;
-  const today = dayInParis();
   return (
-    <section className="prebilling" aria-label="Préfacturation et règlements">
+    <section
+      ref={panel}
+      tabIndex={-1}
+      inert={refreshing}
+      aria-busy={refreshing}
+      className="prebilling"
+      aria-label="Préfacturation et règlements"
+    >
       <div className="section-heading piece-heading">
         <h3>Préfacturation et règlements</h3>
-        {!readOnly && eligible > 0 && (
+        {!readOnly && eligible && (
           <button
             className="secondary"
             onClick={() => setOperation({ kind: "validate" })}
@@ -157,7 +253,13 @@ export default function Prebilling({
       )}
       {notice && <p role="status">{notice}</p>}
       {data.batches.map((batch) => (
-        <article key={batch.id} className="matter-note">
+        <article
+          key={batch.id}
+          data-batch={batch.id}
+          tabIndex={-1}
+          aria-label={"PF-" + batch.number + " · " + detail(batch)}
+          className="matter-note"
+        >
           <div className="prebill-line">
             <div>
               <small>
@@ -175,12 +277,18 @@ export default function Prebilling({
               <button
                 className="secondary"
                 disabled={exporting}
-                onClick={() => void exportCsv(batch)}
+                onClick={(event) => {
+                  exportButton.current = event.currentTarget;
+                  void exportCsv(batch);
+                }}
               >
                 Exporter en CSV
               </button>
             )}
           </div>
+          {exportError?.id === batch.id && (
+            <p role="alert">{exportError.message}</p>
+          )}
           <details>
             <summary>Voir les lignes et l’historique</summary>
             {batch.lines.map((l) => (
@@ -237,7 +345,7 @@ export default function Prebilling({
           </details>
           {!readOnly && (
             <div className="matter-work-actions">
-              {!batch.invoice && !!batch.charges && (
+              {available("invoice", batch, data, today) && (
                 <button
                   className="text-button"
                   onClick={() => setOperation({ kind: "invoice", batch })}
@@ -245,7 +353,7 @@ export default function Prebilling({
                   {actions.invoice}
                 </button>
               )}
-              {data.trialReceipts && batch.invoice && balance(batch) > 0 && (
+              {available("payment", batch, data, today) && (
                 <button
                   className="text-button"
                   onClick={() => setOperation({ kind: "payment", batch })}
@@ -253,16 +361,14 @@ export default function Prebilling({
                   {actions.payment}
                 </button>
               )}
-              {data.mayExport &&
-                statusOf(batch, today) === "En retard" &&
-                !batch.reminders.some((r) => r.date === today) && (
-                  <button
-                    className="text-button"
-                    onClick={() => setOperation({ kind: "reminder", batch })}
-                  >
-                    {actions.reminder}
-                  </button>
-                )}
+              {available("reminder", batch, data, today) && (
+                <button
+                  className="text-button"
+                  onClick={() => setOperation({ kind: "reminder", batch })}
+                >
+                  {actions.reminder}
+                </button>
+              )}
             </div>
           )}
           {batch.reminders.at(-1)?.date === today &&
@@ -281,6 +387,7 @@ export default function Prebilling({
           close={() => setOperation(undefined)}
           refresh={refresh}
           done={(next) => {
+            focusBatch.current = operation.batch?.id ?? next.batches[0]?.id;
             apply(next);
             setOperation(undefined);
             setNotice(
@@ -340,11 +447,19 @@ function BillingForm({
   const [error, setError] = useState("");
   const [conflict, setConflict] = useState(false);
   const [busy, setBusy] = useState(false);
+  // Only the values the user just reviewed are confirmed. Never persist consent.
+  const [confirmed, setConfirmed] = useState(false);
+  function replaceForm(next: typeof form) {
+    setConfirmed(false);
+    setError("");
+    setForm(next);
+  }
   const draft = useInputDraft(
     "prebill:" + kind + ":" + (batch?.id ?? ""),
     matterId,
     form,
-    setForm,
+    replaceForm,
+    { requireLoaded: true },
   );
   const plan = allocate(
     statement.entries,
@@ -358,15 +473,53 @@ function BillingForm({
     conflict ||
     form.expected !== data.revision ||
     (kind === "validate" && form.statement !== statement.revision);
+  const amountError =
+    kind === "payment" && batch && form.amount
+      ? paymentError(form.amount, balance(batch))
+      : undefined;
+  const missingReason =
+    !form.note.trim() &&
+    plan.lines.some(
+      (l) => (l.treatment === "gift" || l.treatment === "defer") && !l.reason,
+    );
+  const billable = plan.lines.some(
+    (l) => l.treatment === "charge" || l.treatment === "gift",
+  );
+  const locked = lockedLines(data.batches);
+  const hasAdvance =
+    data.trialReceipts &&
+    plan.charges > 0 &&
+    statement.entries.some(
+      (e) =>
+        e.kind === "advance" &&
+        e.date <= form.through &&
+        (e.cents ?? 0) > (locked.get(e.id) ?? 0),
+    );
+  const canConfirm =
+    !busy &&
+    !stale &&
+    draft.ready &&
+    (kind !== "validate" || (!!form.through && billable && !missingReason)) &&
+    (kind !== "payment" ||
+      (!!form.amount && !amountError && !!form.reference.trim())) &&
+    (kind !== "invoice" || (!!form.due && !!form.reference.trim())) &&
+    (kind !== "reminder" || !!form.message.trim());
   function patch(changes: Partial<typeof form>) {
-    setForm({ ...form, ...changes });
+    replaceForm({ ...form, ...changes });
   }
   async function submit(e: FormEvent) {
     e.preventDefault();
-    if (busy || stale || !draft.ready) return;
+    if (!canConfirm || !confirmed) return;
     setError("");
     setBusy(true);
     try {
+      if (!(await draft.flush()))
+        throw new Error(
+          "Vérifiez l’enregistrement du brouillon avant de confirmer l’opération.",
+        );
+      const revision = draft.revision();
+      if (draft.identity && revision === undefined)
+        throw new Error("La version du brouillon est indisponible. Réessayez.");
       const {
         expected,
         statement,
@@ -395,7 +548,7 @@ function BillingForm({
               decisions: selected,
               reasons,
               through,
-              useAdvances: !!data.trialReceipts && useAdvances,
+              useAdvances: !!hasAdvance && useAdvances,
               note,
             }
           : kind === "invoice"
@@ -414,12 +567,32 @@ function BillingForm({
         expected,
         action,
         confirmed: true,
+        inputDraft:
+          draft.identity && revision !== undefined
+            ? { ...draft.identity, revision }
+            : undefined,
       });
-      await draft.clear();
+      draft.consumed(revision);
       done(next);
     } catch (e) {
+      setConfirmed(false);
+      let changed = (e as { status?: number }).status === 409;
+      // An existing payment reference in another matter also yields a 409.
+      // Keep the form editable only after verifying the same bill is current.
+      if (changed && kind === "payment" && batch) {
+        const latest = await api<Billing>(path).catch(() => undefined);
+        const bill = latest?.batches.find((b) => b.id === batch.id);
+        if (
+          latest &&
+          bill &&
+          latest.revision === form.expected &&
+          latest.statementRevision === statement.revision &&
+          available("payment", bill, latest, dayInParis())
+        )
+          changed = false;
+      }
       setError((e as Error).message);
-      setConflict((e as { status?: number }).status === 409);
+      setConflict(changed);
     } finally {
       setBusy(false);
     }
@@ -427,17 +600,22 @@ function BillingForm({
   return (
     <Modal
       title={actions[kind]}
-      onClose={() => {
-        if (!busy) close();
-      }}
+      onClose={close}
+      closeDisabled={busy}
       wide={kind === "validate"}
     >
-      <form className="modal-form prebilling-form" onSubmit={submit}>
+      <form
+        className="modal-form prebilling-form"
+        onSubmit={submit}
+        inert={busy}
+      >
         {draft.status}
         {stale && (
-          <p role="alert">
-            Le suivi a changé. Vérifiez le relevé et effacez le brouillon
-            obsolète avant de reprendre.
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error || "Le suivi a changé."}{" "}
+            {conflict
+              ? "Actualisez le suivi pour consulter les données à jour."
+              : "Votre brouillon est affiché en lecture seule. Vérifiez le relevé avant d’effacer cette saisie."}
           </p>
         )}
         <fieldset
@@ -541,7 +719,7 @@ function BillingForm({
                   />
                 </label>
               )}
-              {data.trialReceipts && (
+              {hasAdvance && (
                 <label className="prebill-check">
                   <input
                     type="checkbox"
@@ -562,7 +740,7 @@ function BillingForm({
               <p>
                 À facturer · {formatFee(plan.charges)} TTC
                 <br />
-                Provisions · − {formatFee(plan.advances)}
+                Provisions déduites · {formatFee(plan.advances)}
                 <br />
                 <strong>Net à payer · {formatFee(plan.total)} TTC</strong>
               </p>
@@ -571,6 +749,17 @@ function BillingForm({
                 provisions utilisées. Les reports restent disponibles. Ce relevé
                 ne vaut pas facture.
               </small>
+              {!!plan.lines.length && !billable && (
+                <p role="status">
+                  Choisissez au moins une ligne à facturer ou à offrir.
+                </p>
+              )}
+              {missingReason && (
+                <p role="status">
+                  Indiquez un motif pour chaque ligne offerte ou reportée, ou un
+                  motif commun.
+                </p>
+              )}
             </>
           )}
           {(kind === "payment" || kind === "invoice") && (
@@ -609,10 +798,19 @@ function BillingForm({
                 <input
                   inputMode="decimal"
                   required
+                  aria-invalid={!!amountError}
+                  aria-describedby={
+                    amountError ? "prebilling-amount-error" : undefined
+                  }
                   value={form.amount}
                   onChange={(e) => patch({ amount: e.target.value })}
                 />
               </label>
+              {amountError && (
+                <p id="prebilling-amount-error" role="status">
+                  {amountError}
+                </p>
+              )}
               <label>
                 Date du règlement
                 <input
@@ -644,11 +842,21 @@ function BillingForm({
             </>
           )}
           <label className="prebill-check">
-            <input type="checkbox" required />
+            <input
+              type="checkbox"
+              required
+              checked={confirmed}
+              disabled={!canConfirm}
+              onChange={(e) => setConfirmed(e.target.checked)}
+            />
             J’ai vérifié ces données et je confirme cette opération.
           </label>
         </fieldset>
-        {error && <p role="alert">{error}</p>}
+        {!stale && error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
         <div className="modal-footer">
           <button
             type="button"
@@ -658,15 +866,7 @@ function BillingForm({
           >
             {stale ? "Actualiser" : "Fermer"}
           </button>
-          <button
-            className="primary"
-            disabled={
-              busy ||
-              stale ||
-              !draft.ready ||
-              (kind === "validate" && !plan.lines.length)
-            }
-          >
+          <button className="primary" disabled={!canConfirm || !confirmed}>
             {kind === "validate"
               ? "Valider la préfacturation"
               : kind === "reminder"

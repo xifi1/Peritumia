@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { PencilLine } from "@phosphor-icons/react";
-import { Markdown, Modal } from "./components";
+import { Markdown, Modal, useFocusReturn } from "./components";
 import type { Alias } from "../shared/chat-review";
 import { documentText } from "./DocumentText";
 import { markdownHtml } from "./markdown";
@@ -70,6 +70,7 @@ export default function PassageReview({
   const [reviewNotices, setReviewNotices] = useState<string>();
   const [track, setTrack] = useState(true);
   const [working, setWorking] = useState(false);
+  const opener = useFocusReturn(working || open);
   const [error, setError] = useState("");
   const [limit, setLimit] = useState(50);
   const [checkSnapshot, setCheckSnapshot] = useState(false);
@@ -148,7 +149,8 @@ export default function PassageReview({
   }, [checkSnapshot, open, busy, draft.ready]);
   const unbound = chosen.filter((p) => !p.key);
 
-  async function choose() {
+  async function choose(button: HTMLButtonElement) {
+    opener.current = button;
     setWorking(true);
     setError("");
     setReview(undefined);
@@ -228,7 +230,7 @@ export default function PassageReview({
         type="button"
         className="secondary"
         disabled={busy || working}
-        onClick={choose}
+        onClick={(event) => void choose(event.currentTarget)}
       >
         <PencilLine size={17} /> Réviser des passages
       </button>

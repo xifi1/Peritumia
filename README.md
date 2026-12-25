@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.2"><img src="https://img.shields.io/badge/v0.1.0--rc.2-645544" alt="Préversion 0.1.0 RC2"></a>
+  <a href="docs/rc3.md"><img src="https://img.shields.io/badge/0.1.0--rc.3-en_préparation-645544" alt="0.1.0 RC3 en préparation"></a>
   <a href="https://hub.docker.com/r/xifi1/peritumia"><img src="https://img.shields.io/badge/Docker_Hub-xifi1%2Fperitumia-645544?logo=docker&amp;logoColor=white" alt="Docker Hub · xifi1/peritumia"></a>
   <a href="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml"><img src="https://github.com/xifi1/Peritumia/actions/workflows/ci.yml/badge.svg?branch=main" alt="Intégration continue sur main"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/AGPL--3.0--only-645544" alt="Licence AGPL-3.0-only"></a>
@@ -28,7 +28,7 @@
   <a href="docs/images/dossier-mobile.png">Voir sur mobile</a>
 </p>
 
-> **RC2 · Deuxième version candidate** — [Installez la RC2](#lancer) et [testez la rédaction sur pièces](docs/recette-rc2.md) avec un dossier fictif. Vous ou l’administrateur du cabinet choisissez le modèle d’IA. Vous pouvez aussi créer une trame Word sans IA. Les règlements et provisions restent réservés au cabinet d’essai.
+> **RC3 en préparation** · [Construisez la candidate depuis les sources](docs/rc3.md#essayer-la-révision-candidate) et [vérifiez les droits du lecteur, les brouillons et la navigation au clavier](docs/recette-rc3.md) sur des dossiers fictifs. L’IA reste facultative. Vous ou l’administrateur du cabinet choisissez le modèle. Les règlements et provisions restent réservés au cabinet d’essai.
 
 ## Du dossier au courrier
 
@@ -58,19 +58,25 @@
 - **[Préparer un acte](docs/modeles-word.md)** — Partez de l’un des 45 modèles, insérez les clauses du cabinet et exportez en DOCX ou PDF.
 - **[Échanger avec le client](docs/espace-client.md)** — Partagez une version précise, demandez les pièces manquantes et recueillez les instructions du client.
 
-## Ce que vous pouvez vérifier dans la RC2
+## Ce que vous pouvez vérifier dans la RC3
 
-- **Maîtriser les pièces transmises.** Retirez une pièce dans l’aperçu et vérifiez les extraits restants avant de confirmer l’envoi à l’assistant. [Suivre la fiche d’essai](docs/recette-rc2.md)
-- **Relire le projet dans Euro-Office.** Validez le plan de rédaction, ouvrez les pages citées et vérifiez les passages signalés avant le transfert dans Word. [Essayer les consignes du cabinet](docs/recette-prompt-cabinet.md)
-- **Suivre la consommation d’IA.** Hors du cabinet d’essai, l’administrateur peut consulter les appels du mois et [définir un plafond sur les coûts estimés des appels par clé API OpenAI](docs/connexions-ia.md#consommation-et-plafond-ia).
-- **Répéter une mise à jour depuis la RC1.** Restaurez une sauvegarde chiffrée sur une copie isolée, vérifiez les accès révoqués et préparez un retour arrière. [Suivre le guide RC2](docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
+- **Accès au dossier.** Partagez un dossier fictif avec un lecteur. Il peut relire les documents partagés. Le serveur exclut désormais les conversations IA des données qu’il reçoit. [Vérifier les accès après la RC2](docs/rc3.md#avant-de-changer-de-version)
+- **Reprise des saisies.** Écartez une pièce avant d’ouvrir l’assistant. Vérifiez la sélection, même en présence d’un ancien brouillon. Essayez aussi de modifier une note de procédure depuis deux onglets. [Suivre la fiche d’essai](docs/recette-rc3.md)
+- **Retour depuis Word.** Ouvrez l’historique puis une version au clavier. Refermez-les et revenez à vos documents. Le clavier doit retrouver sa position.
+- **Mise à jour et reprise.** Testez une sauvegarde chiffrée, les refus d’accès et le retour arrière sur une copie de la RC2. [Suivre le guide RC3](docs/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
 
 [Onze simulations sans installation](https://peritumia.fr/demo#parcours) · [Douze parcours sans clé IA](docs/recette-rc1.md) · [Revue des parcours et précautions](docs/legal/revue-globale.md)
 
 ## Lancer
 
 > [!IMPORTANT]
-> Réservez la [RC2](docs/rc2.md) aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+> Réservez les versions candidates aux essais sur données fictives. Conservez la sauvegarde, la configuration et le kit de secours de la version précédente. **Depuis la bêta 5, sauvegardez et [migrez une copie de votre installation](docs/installation.md#migrer-depuis-la-bêta-5) avant de démarrer la nouvelle version.**
+
+### Construire la RC3
+
+Suivez les [instructions de la branche de préparation](docs/rc3.md#essayer-la-révision-candidate). Sur un poste vierge, lancez `./scripts/peritumia.sh install` à la racine des sources RC3, avec `PERITUMIA_APP_IMAGE` absente de l’environnement. L’option `--docker-hub` pointe encore vers la RC2.
+
+### Installer la RC2 publiée
 
 L’image [**xifi1/peritumia:0.1.0-rc.2**](https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2) est disponible pour Linux AMD64 et ARM64. Sur macOS, Linux ou Windows avec WSL2, prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire pour Docker et 15 Go d’espace libre.
 
@@ -115,7 +121,7 @@ La [bêta 8](docs/beta8.md) a mis à jour les images Docker de Peritumia, Euro-O
 
 La [bêta 7](docs/beta7.md) a introduit les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
 
-Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
+Avant une mise à jour, sauvegardez et vérifiez la restauration sur une installation isolée. Conservez le domaine HTTPS d’origine et prévoyez une seconde clé d’accès. [Préparer la mise à jour](docs/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière) · [Centre de sécurité](docs/security/centre.md) · [Procédures du cabinet](docs/security/cabinet.md)
 
 ## Données et intelligence artificielle
 

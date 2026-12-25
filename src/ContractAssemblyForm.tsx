@@ -1,5 +1,6 @@
 import {
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type FormEvent,
@@ -27,7 +28,7 @@ import {
 } from "../shared/contract-assembly";
 import { missingFields, type WorkflowTemplate } from "../shared/workflows";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, focusRow, Modal } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import ClauseGuideEditor from "./ClauseGuideEditor";
 import ClauseSuggestions, { initialChoices } from "./ClauseSuggestions";
@@ -43,7 +44,7 @@ type Props = {
   initialGuide?: boolean;
   answers: Record<string, string>;
   matterId: string;
-  renderFields: (clauseFields: Set<string>) => ReactNode;
+  renderFields: (clauseFields: Set<string>, hasClauses: boolean) => ReactNode;
   working: string;
   disabled: boolean;
   onBack: () => void;
@@ -73,19 +74,25 @@ export default function ContractAssemblyForm({
   const [settings, setSettings] = useState<GuideAccess>();
   const [managing, setManaging] = useState(initialGuide);
   const [error, setError] = useState("");
-  const submitting = useRef(false);
+  const [submitting, setSubmitting] = useState(false);
+  const busy = submitting || !!working;
+  const context = useRef<HTMLParagraphElement>(null);
   const previewHeading = useRef<HTMLHeadingElement>(null);
   const previewLink = useRef<HTMLButtonElement>(null);
   const manageButton = useRef<HTMLButtonElement>(null);
+  const refreshButton = useRef<HTMLButtonElement>(null);
+  const refreshing = useRef(false);
   const returningToAssembly = useRef(false);
   function closeGuide() {
     returningToAssembly.current = true;
     setManaging(false);
   }
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!managing && returningToAssembly.current) {
       returningToAssembly.current = false;
       manageButton.current?.focus();
+    } else {
+      context.current?.focus();
     }
   }, [managing]);
   const draft = useInputDraft(
@@ -97,7 +104,20 @@ export default function ContractAssemblyForm({
       setInputs(new Map(saved.inputs));
       setChoices(saved.choices ?? initialChoices);
     },
+    { requireLoaded: true },
   );
+
+  function refresh() {
+    refreshing.current = true;
+    setLoading(true);
+    setError("");
+    setAttempt((n) => n + 1);
+  }
+  useLayoutEffect(() => {
+    if (!refreshing.current || loading || disabled || !draft.ready) return;
+    refreshing.current = false;
+    if (!loadError) refreshButton.current?.focus();
+  }, [loading, disabled, draft.ready, loadError]);
 
   useEffect(() => {
     let active = true;
@@ -148,6 +168,8 @@ export default function ContractAssemblyForm({
     !loading &&
     !loadError &&
     selected.length < Object.values(selectedIds).filter(Boolean).length;
+  const duplicate =
+    new Set(selections.map((s) => s.id)).size !== selections.length;
   const names = new Set(
     selected.flatMap(({ clause }) => clauseFields(clause.body)),
   );
@@ -178,10 +200,11 @@ export default function ContractAssemblyForm({
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (
-      submitting.current ||
+      busy ||
       !selected.length ||
       exceedsLimit ||
       unavailable ||
+      duplicate ||
       !draft.ready ||
       loading ||
       disabled ||
@@ -198,10 +221,20 @@ export default function ContractAssemblyForm({
       return setError(
         "Renseignez les champs suivants : " + [...missing].join(", ") + ".",
       );
-    submitting.current = true;
+    setSubmitting(true);
     setError("");
     try {
+      if (!(await draft.flush()))
+        throw new Error(
+          "Vérifiez l’enregistrement du brouillon de l’assemblage avant de créer le contrat.",
+        );
+      const revision = draft.revision();
+      const inputDraft =
+        draft.identity && revision !== undefined
+          ? { ...draft.identity, revision }
+          : undefined;
       await onSubmit({
+        inputDraft,
         templateId: template.id,
         guideRevision: settings.guide.revision,
         matterId,
@@ -209,12 +242,12 @@ export default function ContractAssemblyForm({
         selections,
         fields: extraFields,
       });
-      await draft.clear();
+      draft.consumed(inputDraft?.revision);
     } catch (e) {
       setError((e as Error).message);
       if ((e as { status?: number }).status === 409) setAttempt((n) => n + 1);
     } finally {
-      submitting.current = false;
+      setSubmitting(false);
     }
   }
   if (managing && settings?.canManage)
@@ -237,18 +270,19 @@ export default function ContractAssemblyForm({
     <Modal
       workspace
       title="Assembler le contrat Word"
-      onClose={() => {
-        if (!working) onClose();
-      }}
+      closeDisabled={busy}
+      onClose={onClose}
       wide
     >
       <form
         className="workflow-preparation workflow-sheet contract-assembly"
         onSubmit={submit}
+        inert={busy}
+        aria-busy={busy}
       >
         <div className="workflow-form-main">
           <div className="assembly-context">
-            <p>
+            <p ref={context} tabIndex={-1}>
               <FileText size={17} aria-hidden="true" />
               {template.title}
             </p>
@@ -333,7 +367,8 @@ export default function ContractAssemblyForm({
                   className="text-button"
                   aria-label="Actualiser les règles et les publications"
                   title="Actualiser les règles et les publications"
-                  onClick={() => setAttempt((n) => n + 1)}
+                  ref={refreshButton}
+                  onClick={refresh}
                 >
                   <ArrowClockwise size={16} aria-hidden="true" />
                   Actualiser
@@ -364,14 +399,15 @@ export default function ContractAssemblyForm({
               <Busy text="Chargement du clausier…" />
             ) : loadError ? (
               <>
-                <p className="workflow-error" role="alert">
+                <p
+                  className="workflow-error"
+                  role="alert"
+                  ref={focusRow}
+                  tabIndex={-1}
+                >
                   {loadError}
                 </p>
-                <button
-                  className="secondary"
-                  type="button"
-                  onClick={() => setAttempt((n) => n + 1)}
-                >
+                <button className="secondary" type="button" onClick={refresh}>
                   Réessayer
                 </button>
               </>
@@ -432,10 +468,10 @@ export default function ContractAssemblyForm({
                             const choice = options.find(
                               (c) => optionValue(c) === e.target.value,
                             );
-                            setSelectedIds({
-                              ...selectedIds,
-                              [slot.id]: choice ? publicationKey(choice) : "",
-                            });
+                            const next = { ...selectedIds };
+                            if (choice) next[slot.id] = publicationKey(choice);
+                            else delete next[slot.id];
+                            setSelectedIds(next);
                             setError("");
                           }}
                         >
@@ -478,7 +514,12 @@ export default function ContractAssemblyForm({
               </div>
             )}
           </fieldset>
-          {renderFields(names)}
+          {renderFields(
+            names,
+            Object.values(selectedIds).some(Boolean) ||
+              [...inputs.values()].some(Boolean) ||
+              Object.values(choices).some(Boolean),
+          )}
           {!!extraFields.length && (
             <fieldset disabled={!!working || !draft.ready}>
               <legend>Champs obligatoires des clauses</legend>
@@ -490,9 +531,12 @@ export default function ContractAssemblyForm({
                       required
                       maxLength={assemblyFieldLimit}
                       value={value}
-                      onChange={(e) =>
-                        setInputs(new Map(inputs).set(name, e.target.value))
-                      }
+                      onChange={(e) => {
+                        const next = new Map(inputs);
+                        if (e.target.value) next.set(name, e.target.value);
+                        else next.delete(name);
+                        setInputs(next);
+                      }}
                     />
                   </label>
                 ))}
@@ -552,13 +596,41 @@ export default function ContractAssemblyForm({
         </aside>
         <div className="workflow-form-footer">
           {unavailable && (
+            <div className="workflow-error" role="alert">
+              Une révision ou une rubrique est indisponible. Modifiez la
+              sélection avant de créer le document.
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => {
+                  setSelectedIds(
+                    Object.fromEntries(
+                      selected.map(({ slot, clause }) => [
+                        slot.id,
+                        publicationKey(clause),
+                      ]),
+                    ),
+                  );
+                  context.current?.focus();
+                }}
+              >
+                Retirer les choix indisponibles
+              </button>
+            </div>
+          )}
+          {duplicate && (
             <p className="workflow-error" role="alert">
-              Une révision de clause est indisponible. Modifiez la sélection
-              avant de créer le document.
+              Une clause est utilisée dans plusieurs rubriques. Conservez une
+              seule variante de cette clause.
             </p>
           )}
           {error && (
-            <p className="workflow-error" role="alert">
+            <p
+              className="workflow-error"
+              role="alert"
+              ref={focusRow}
+              tabIndex={-1}
+            >
               {error}
             </p>
           )}
@@ -581,6 +653,7 @@ export default function ContractAssemblyForm({
                 !!guideIssues.length ||
                 !draft.ready ||
                 unavailable ||
+                duplicate ||
                 !selected.length ||
                 exceedsLimit
               }

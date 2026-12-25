@@ -40,15 +40,15 @@ La modification ou le retrait d’une provision non imputée exige un motif et u
 
 ### Échange comptable CSV
 
-Le fichier utilise UTF-8 avec marqueur initial, le point-virgule comme séparateur, la virgule décimale, des champs entre guillemets et des dates AAAA-MM-JJ. Les montants sont en euros TTC. Une apostrophe protège les cellules susceptibles d’être interprétées comme des formules. Le fichier contient l’identité du client, la référence du dossier et les motifs. Réservez-le aux personnes autorisées.
+Le fichier utilise UTF-8 avec marqueur initial, le point-virgule comme séparateur, la virgule décimale et des champs entre guillemets. Les dates suivent le format AAAA-MM-JJ, sauf **Annulé le** qui conserve la date et l’heure de la correction en UTC au format ISO 8601. Les montants sont en euros TTC. Une apostrophe protège les cellules susceptibles d’être interprétées comme des formules. Le fichier contient l’identité du client, la référence du dossier et les motifs. Réservez-le aux personnes autorisées.
 
-| Ligne | Données à utiliser lors de l’import |
-| --- | --- |
-| Diligence ou frais | Importer uniquement la colonne **À facturer TTC (EUR)** pour les lignes **Facturer**. Les minutes réelles et facturées restent distinctes. |
-| Provision | Soustraire uniquement **Provision imputée (EUR)**. Le montant initial peut être supérieur au montant imputé. |
-| Règlement fictif | Rapprocher la référence du règlement dans **Libellé**, la date, **Règlement (EUR)** et la référence comptable. |
-| Règlement annulé | Le montant retenu est nul. Contrôler le montant initial, la date d’annulation, le motif et la référence de correction sans importer une seconde fois la somme d’origine. |
-| Synthèse | Contrôler le solde TTC, l’état, la référence de facture et l’échéance. Ne pas additionner le solde aux lignes. |
+| Ligne              | Données à utiliser lors de l’import                                                                                                                                      |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Diligence ou frais | Importer uniquement la colonne **À facturer TTC (EUR)** pour les lignes **Facturer**. Les minutes réelles et facturées restent distinctes.                               |
+| Provision          | Soustraire uniquement **Provision imputée (EUR)**. Le montant initial peut être supérieur au montant imputé.                                                             |
+| Règlement fictif   | Rapprocher la référence du règlement dans **Libellé**, la date, **Règlement (EUR)** et la référence comptable.                                                           |
+| Règlement annulé   | Le montant retenu est nul. Contrôler le montant initial, la date d’annulation, le motif et la référence de correction sans importer une seconde fois la somme d’origine. |
+| Synthèse           | Contrôler le solde TTC, l’état, la référence de facture et l’échéance. Ne pas additionner le solde aux lignes.                                                           |
 
 Le numéro PF est local au dossier. Utilisez l’**Identifiant de préfacture** et l’**Identifiant de ligne** ensemble pour rapprocher les exports successifs. Une provision partiellement consommée ou un report conserve son identifiant de ligne dans une autre préfacture. Pour un règlement, utilisez l’identifiant de préfacture et la référence du versement. Une nouvelle extraction actualise les informations de paiement et garde les identifiants. Le compteur recense les demandes d’export, sans confirmer leur import dans le logiciel destinataire.
 

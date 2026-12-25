@@ -1,7 +1,7 @@
-import { useRef, useState, type FormEvent } from "react";
+import { useLayoutEffect, useRef, useState, type FormEvent } from "react";
 import { FileText, Minus, Plus } from "@phosphor-icons/react";
 import { api } from "./api";
-import { Modal } from "./components";
+import { focusRow, Modal } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import { latestPublishedClauses, type Clause } from "../shared/clauses";
 import {
@@ -48,9 +48,24 @@ export default function ClauseGuideEditor({
     "clause-guide:" + template.id,
     "",
     { form },
-    (saved) => setForm(saved.form),
+    (saved) => {
+      setForm(saved.form);
+      setConflict(false);
+      setError("");
+    },
+    { requireLoaded: true },
   );
   const stale = conflict || form.revision !== guide.revision;
+  useLayoutEffect(() => {
+    formElement.current
+      ?.querySelector<HTMLButtonElement>(".guide-navigation button")
+      ?.focus();
+  }, []);
+  async function close() {
+    if (working) return;
+    if (await draft.flush()) onClose();
+    else setError("Vérifiez votre brouillon avant de fermer le guide.");
+  }
   const latest = [...latestPublishedClauses(catalogue).values()];
   const sorted = (clauses: Clause[]) =>
     clauses.sort(
@@ -67,16 +82,28 @@ export default function ClauseGuideEditor({
     setWorking(true);
     setError("");
     try {
+      if (!(await draft.flush()))
+        throw new Error(
+          "Vérifiez votre brouillon avant d’enregistrer le guide.",
+        );
+      const version = draft.revision();
+      const inputDraft =
+        version !== undefined && draft.identity
+          ? { ...draft.identity, revision: version }
+          : undefined;
       const { revision, ...rules } = form;
       const result = await api<GuideAccess>(
         "/clause-guides/" + encodeURIComponent(template.id),
-        { expected: revision, rules },
+        { expected: revision, rules, inputDraft },
       );
-      await draft.clear();
+      draft.consumed(inputDraft?.revision);
       onSaved(result);
     } catch (e) {
       setError((e as Error).message);
-      setConflict((e as { status?: number }).status === 409);
+      setConflict(
+        (e as { status?: number }).status === 409 &&
+          (e as Error).message.startsWith("Le guide a changé"),
+      );
     } finally {
       setWorking(false);
     }
@@ -97,11 +124,16 @@ export default function ClauseGuideEditor({
       workspace
       title="Guide du clausier"
       wide
-      onClose={() => {
-        if (!working) onClose();
-      }}
+      onClose={close}
+      closeDisabled={working}
     >
-      <form className="clause-guide-editor" ref={formElement} onSubmit={save}>
+      <form
+        className="clause-guide-editor"
+        ref={formElement}
+        onSubmit={save}
+        inert={working}
+        aria-busy={working}
+      >
         <div className="assembly-context">
           <p>
             <FileText size={17} aria-hidden="true" />
@@ -125,8 +157,8 @@ export default function ClauseGuideEditor({
           </button>
         </nav>
         {draft.status}
-        {stale && (
-          <p role="alert">
+        {stale && !error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
             Le guide a changé pendant votre préparation. Vous pouvez relire vos
             choix, puis revenir à l’assemblage et actualiser les règles du
             cabinet.
@@ -409,13 +441,17 @@ export default function ClauseGuideEditor({
               : "Créer un ensemble"}
           </button>
         </fieldset>
-        {error && <p role="alert">{error}</p>}
+        {error && (
+          <p role="alert" ref={focusRow} tabIndex={-1}>
+            {error}
+          </p>
+        )}
         <div className="modal-footer">
           <button
             type="button"
             className="secondary"
             disabled={working}
-            onClick={onClose}
+            onClick={close}
           >
             Revenir à l’assemblage
           </button>

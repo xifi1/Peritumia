@@ -3,6 +3,7 @@ import { TrialEntry } from "./TrialWorkspace";
 import { useFlushInputDrafts, useInputDraft } from "./inputDrafts";
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
+import { focusRow, useFocusReturn } from "./components";
 import type { Identity, Role } from "./types";
 import DepositNoticeSettings from "./DepositNoticeSettings";
 const roles: Record<Role, string> = {
@@ -12,6 +13,13 @@ const roles: Record<Role, string> = {
 };
 type Member = { id: string; name: string; email: string; role: Role };
 type Invitation = { id: string; email: string; role: Role; expires: number };
+type TeamData = {
+  members: Member[];
+  invitations: Invitation[];
+  mailEnabled: boolean;
+};
+type InviteDraft = { invitationEmail: string; invitationRole?: Role };
+const emptyInvite: InviteDraft = { invitationEmail: "" };
 export default function AccountSettings({
   identity,
   onIdentityChange,
@@ -23,37 +31,66 @@ export default function AccountSettings({
   onLogout: () => Promise<void>;
   blockTrial?: boolean;
 }) {
-  const [data, setData] = useState<{
-    members: Member[];
-    invitations: Invitation[];
-    mailEnabled?: boolean;
-  }>({ members: [], invitations: [] });
+  const [data, setData] = useState<TeamData>();
+  const [memberError, setMemberError] = useState("");
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [busy, setBusy] = useState(false);
-  const [link, setLink] = useState("");
+  const returnTo = useFocusReturn(busy);
+  const [link, setLink] = useState<{
+    id: string;
+    url: string;
+    email: string;
+  }>();
   const admin = identity.workspace.role === "admin",
     team = identity.workspace.kind === "team";
-  const [invitationEmail, setInvitationEmail] = useState("");
+  const [invite, setInvite] = useState(emptyInvite);
   const [teamName, setTeamName] = useState("");
+  function editInvite(value: InviteDraft) {
+    setLink(undefined);
+    setInvite(value);
+  }
   const invitationDraft = useInputDraft(
     admin && team ? "account-invitation" : null,
     "",
-    { invitationEmail },
-    (saved) => setInvitationEmail(saved.invitationEmail),
+    invite,
+    editInvite,
+    { requireLoaded: true },
   );
   const teamDraft = useInputDraft(
     "account-new-team",
     "",
     { teamName },
     (saved) => setTeamName(saved.teamName),
+    { requireLoaded: true },
   );
-  const refresh = async () => setData(await api("/account/members"));
+  async function refresh(signal?: AbortSignal) {
+    setMemberError("");
+    try {
+      const current = await api<TeamData>(
+        "/account/members",
+        undefined,
+        "GET",
+        signal,
+      );
+      if (signal?.aborted) return;
+      setData(current);
+      return true;
+    } catch (e) {
+      if (signal?.aborted) return;
+      setData(undefined);
+      setMemberError((e as Error).message);
+    }
+  }
   useEffect(() => {
-    void refresh().catch((e) => setError(e.message));
-  }, [identity.workspace.id]);
+    if (!team) return;
+    const request = new AbortController();
+    void refresh(request.signal);
+    return () => request.abort();
+  }, [identity.workspace.id, team]);
   const flushDrafts = useFlushInputDrafts();
   async function act(work: () => Promise<void>) {
+    if (busy) return;
     setBusy(true);
     setError("");
     setNotice("");
@@ -72,11 +109,15 @@ export default function AccountSettings({
   return (
     <div className="account-settings">
       {error && (
-        <p role="alert" className="account-error">
+        <p role="alert" className="account-error" tabIndex={-1} ref={focusRow}>
           {error}
         </p>
       )}
-      {notice && <p role="status">{notice}</p>}
+      {notice && (
+        <p role="status" tabIndex={-1} ref={focusRow}>
+          {notice}
+        </p>
+      )}
       <section className="settings-panel">
         <h2>Mon compte</h2>
         <InstalledSources />
@@ -144,9 +185,37 @@ export default function AccountSettings({
             dossiers privés et travaux sans dossier restent personnels.
           </p>
           <div className="account-members">
-            {data.members.map((m) => (
+            {memberError ? (
+              <>
+                <p
+                  role="alert"
+                  className="account-error"
+                  tabIndex={-1}
+                  ref={focusRow}
+                >
+                  {memberError}
+                </p>
+                <button
+                  type="button"
+                  className="secondary"
+                  disabled={busy}
+                  onClick={() =>
+                    void act(async () => {
+                      if (await refresh()) setNotice("Membres actualisés.");
+                    })
+                  }
+                >
+                  Actualiser les membres
+                </button>
+              </>
+            ) : (
+              !data && (
+                <p role="status">Chargement des membres et des invitations…</p>
+              )
+            )}
+            {data?.members.map((m) => (
               <div className="account-member" key={m.id}>
-                <div>
+                <div id={`member-${m.id}`}>
                   <strong>
                     {m.name}
                     {m.id === identity.user.id ? " (vous)" : ""}
@@ -157,6 +226,7 @@ export default function AccountSettings({
                   <>
                     <select
                       aria-label={`Rôle de ${m.name}`}
+                      aria-describedby={`member-${m.id}`}
                       value={m.role}
                       disabled={busy}
                       onChange={(e) =>
@@ -168,6 +238,7 @@ export default function AccountSettings({
                           );
                           await refresh();
                           onIdentityChange(await api("/auth/me"));
+                          setNotice("Rôle mis à jour.");
                         })
                       }
                     >
@@ -180,7 +251,9 @@ export default function AccountSettings({
                     <button
                       className="danger-text"
                       disabled={busy}
-                      onClick={() => {
+                      aria-describedby={`member-${m.id}`}
+                      onClick={(event) => {
+                        returnTo.current = event.currentTarget;
                         void act(async () => {
                           const path = `/account/members/${m.id}`;
                           const summary = await api<{
@@ -209,6 +282,7 @@ export default function AccountSettings({
                           if (m.id === identity.user.id) return onLogout();
                           await refresh();
                           onIdentityChange(await api("/auth/me"));
+                          setNotice("Membre retiré du cabinet.");
                         });
                       }}
                     >
@@ -222,8 +296,10 @@ export default function AccountSettings({
             ))}
           </div>
           <p className="field-help">
-            Administrateur : membres et connexions. Éditeur : création et
-            modification. Lecteur : consultation et export.
+            Les administrateurs gèrent les membres et les connexions. Les
+            éditeurs créent et modifient les contenus. Les lecteurs peuvent
+            consulter et exporter les documents, sans accès aux conversations
+            IA.
           </p>
           {admin && (
             <>
@@ -231,14 +307,23 @@ export default function AccountSettings({
               <form
                 onSubmit={(e) => {
                   const b = form(e);
+                  if (busy || !data || !invitationDraft.ready) return;
                   void act(async () => {
+                    if (!(await invitationDraft.flush()))
+                      throw new Error(
+                        "Vérifiez votre brouillon avant de créer ou d’envoyer une invitation.",
+                      );
                     const i = await api("/account/invitations", b);
-                    await invitationDraft.clear();
-                    setInvitationEmail("");
+                    await invitationDraft.clearSubmitted?.();
+                    setInvite(emptyInvite);
                     setLink(
                       i.sent
-                        ? ""
-                        : `${location.origin}/app#invitation=${encodeURIComponent(i.token)}`,
+                        ? undefined
+                        : {
+                            id: i.id,
+                            email: invite.invitationEmail,
+                            url: `${location.origin}/app#invitation=${encodeURIComponent(i.token)}`,
+                          },
                     );
                     if (i.sent)
                       setNotice(
@@ -256,14 +341,36 @@ export default function AccountSettings({
                       <input
                         type="email"
                         name="email"
-                        value={invitationEmail}
-                        onChange={(e) => setInvitationEmail(e.target.value)}
+                        disabled={!invitationDraft.ready}
+                        value={invite.invitationEmail}
+                        onChange={(e) =>
+                          editInvite(
+                            e.target.value
+                              ? { ...invite, invitationEmail: e.target.value }
+                              : emptyInvite,
+                          )
+                        }
                         required
                       />
                     </label>
                     <label>
                       Rôle
-                      <select name="role" defaultValue="editor">
+                      <select
+                        name="role"
+                        disabled={!invitationDraft.ready}
+                        value={
+                          invite.invitationRole &&
+                          Object.hasOwn(roles, invite.invitationRole)
+                            ? invite.invitationRole
+                            : "editor"
+                        }
+                        onChange={(e) =>
+                          editInvite({
+                            ...invite,
+                            invitationRole: e.target.value as Role,
+                          })
+                        }
+                      >
                         {Object.entries(roles).map(([v, l]) => (
                           <option key={v} value={v}>
                             {l}
@@ -272,11 +379,16 @@ export default function AccountSettings({
                       </select>
                     </label>
                   </div>
-                  <button className="primary">
-                    {data.mailEnabled
-                      ? "Envoyer l’invitation par e-mail"
-                      : "Créer le lien d’invitation"}
-                  </button>
+                  {data && (
+                    <button
+                      className="primary"
+                      disabled={!invitationDraft.ready}
+                    >
+                      {data.mailEnabled
+                        ? "Envoyer l’invitation par e-mail"
+                        : "Créer le lien d’invitation"}
+                    </button>
+                  )}
                 </fieldset>
               </form>
               {link && (
@@ -285,30 +397,33 @@ export default function AccountSettings({
                     Lien d’invitation
                     <input
                       readOnly
-                      value={link}
+                      ref={focusRow}
+                      aria-describedby="invitation-destination"
+                      value={link.url}
                       onFocus={(e) => e.target.select()}
                     />
                   </label>
                   <button
                     className="secondary"
+                    disabled={busy}
                     onClick={() =>
                       void act(async () => {
-                        await navigator.clipboard.writeText(link);
+                        await navigator.clipboard.writeText(link.url);
                         setNotice("Lien copié.");
                       })
                     }
                   >
                     Copier le lien
                   </button>
-                  <p className="field-help">
-                    À transmettre au membre. Valable 7 jours, une seule
-                    utilisation, pour cette adresse e-mail.
+                  <p className="field-help" id="invitation-destination">
+                    À transmettre à {link.email}. Ce lien est valable 7 jours et
+                    utilisable une seule fois.
                   </p>
                 </div>
               )}
-              {data.invitations.map((i) => (
+              {data?.invitations.map((i) => (
                 <div className="account-member" key={i.id}>
-                  <span>
+                  <span id={`invitation-${i.id}`}>
                     {i.email} · {roles[i.role]}
                     <small>
                       Expire le{" "}
@@ -317,6 +432,7 @@ export default function AccountSettings({
                   </span>
                   <button
                     className="danger-text"
+                    aria-describedby={`invitation-${i.id}`}
                     disabled={busy}
                     onClick={() =>
                       void act(async () => {
@@ -325,7 +441,8 @@ export default function AccountSettings({
                           undefined,
                           "DELETE",
                         );
-                        setLink("");
+                        if (link?.id === i.id) setLink(undefined);
+                        setNotice("Invitation révoquée.");
                         await refresh();
                       })
                     }
@@ -354,7 +471,12 @@ export default function AccountSettings({
         <form
           onSubmit={(e) => {
             const b = form(e);
+            if (busy || !teamDraft.ready) return;
             void act(async () => {
+              if (!(await teamDraft.flush()))
+                throw new Error(
+                  "Vérifiez votre brouillon avant de créer un cabinet.",
+                );
               await flushDrafts();
               onIdentityChange(
                 await api("/account/teams", {
@@ -377,13 +499,14 @@ export default function AccountSettings({
             Nom du nouveau cabinet
             <input
               name="name"
+              disabled={busy || !teamDraft.ready}
               required
               maxLength={120}
               value={teamName}
               onChange={(e) => setTeamName(e.target.value)}
             />
           </label>
-          <button className="secondary" disabled={busy}>
+          <button className="secondary" disabled={busy || !teamDraft.ready}>
             Créer le cabinet
           </button>
         </form>

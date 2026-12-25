@@ -10,7 +10,7 @@ import {
   judilibreJurisdictions,
   type JudilibreResults,
 } from "../shared/judilibre";
-import { Modal, Busy } from "./components";
+import { Modal, Busy, focusRow, useFocusReturn } from "./components";
 import { api } from "./api";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { environments, useJudilibreStatus } from "./JudilibreSettings";
@@ -29,6 +29,7 @@ const initial = { query: "", jurisdiction: "cc", ...emptyReview };
 export default function WordCaseSearch(props: Props) {
   const [selection, select] = useState<string>();
   const [loading, pending] = useState(false);
+  const opener = useFocusReturn(loading || selection !== undefined);
   const [message, notify] = useState("");
   useResumeInput(props.matterId, (key) => {
     if (props.draftId && key === "editor-case:" + props.draftId) {
@@ -36,7 +37,8 @@ export default function WordCaseSearch(props: Props) {
       return true;
     }
   });
-  async function start() {
+  async function start(button: HTMLButtonElement) {
+    opener.current = button;
     pending(true);
     notify("");
     try {
@@ -53,7 +55,7 @@ export default function WordCaseSearch(props: Props) {
       <button
         className="secondary"
         disabled={props.busy || loading}
-        onClick={() => void start()}
+        onClick={(event) => void start(event.currentTarget)}
       >
         <Scales size={17} /> Jurisprudence sur la sélection
       </button>
@@ -95,12 +97,17 @@ function SearchDialog({
   const [result, list] = useState<JudilibreResults>();
   const [id, open] = useState("");
   const request = useRef<AbortController | null>(null);
+  const query = useRef<HTMLInputElement>(null);
+  const summary = useRef<HTMLParagraphElement>(null);
+  const back = useRef<HTMLButtonElement>(null);
+  const previous = useRef("");
   useEffect(() => () => request.current?.abort(), []);
   function update(patch: Partial<typeof form>) {
     set((current) => ({ ...current, ...patch }));
     approve(false);
   }
   function changeQuery(patch: Partial<typeof form>) {
+    previous.current = "";
     confirm(false);
     update(patch);
     list(undefined);
@@ -113,10 +120,15 @@ function SearchDialog({
     form,
     changeQuery,
   );
+  useEffect(() => {
+    if (id || !autosave.ready) return;
+    return focusRow(result ? (back.current ?? summary.current) : query.current);
+  }, [id, autosave.ready, result]);
   async function search() {
     if (!status?.configured || !form.query.trim() || !reviewed || working)
       return;
     confirm(false);
+    previous.current = "";
     work("Recherche Judilibre…");
     fail("");
     list(undefined);
@@ -163,136 +175,151 @@ function SearchDialog({
     <Modal
       title="Jurisprudence sur la sélection"
       wide
+      closeDisabled={!!working && !!id}
       onClose={() => {
         if (!working || !id) close();
       }}
     >
       {id && status ? (
         <>
-          <LoadDecision
-            key={id}
-            id={id}
-            expectedEnvironment={status.environment}
-            onClose={() => {
-              if (!working) {
-                open("");
-                fail("");
-                approve(false);
-              }
-            }}
-            renderExcerpt={(decision, selected) => {
-              if (decision.environment !== "production")
-                return (
-                  <p className="judi-notice">
-                    Insertion indisponible pour les données d’essai.
-                  </p>
-                );
-              const quote = form.source === id ? form.excerpt : "";
-              const citation = caseCitation(decision, form);
-              return (
-                <>
-                  <div className="judi-actions">
-                    <button
-                      type="button"
-                      className="secondary"
-                      disabled={
-                        !selected.trim() ||
-                        selected.length > excerptLimit ||
-                        !!working
-                      }
-                      onClick={() => {
-                        if (
-                          form.source &&
-                          form.source !== id &&
-                          !window.confirm(
-                            "Remplacer l’extrait et la note de portée de l’autre décision ?",
-                          )
-                        )
-                          return;
-                        update({
-                          ...(form.source !== id ? emptyReview : {}),
-                          source: id,
-                          excerpt: selected.trim(),
-                        });
-                      }}
-                    >
-                      Retenir cet extrait
-                    </button>
-                    <small>
-                      {selected.length} / {excerptLimit} caractères
-                    </small>
-                  </div>
-                  {quote && (
-                    <>
-                      <p className="judi-notice">« {quote} »</p>
-                      {!decision.text.includes(quote) && (
-                        <p role="alert">
-                          Cet extrait a changé. Sélectionnez à nouveau les mots
-                          à citer.
-                        </p>
-                      )}
-                      <label>
-                        Portée pour le passage Word
-                        <select
-                          value={form.position}
-                          onChange={(e) => update({ position: e.target.value })}
-                        >
-                          <option value="">Qualifier la décision</option>
-                          {casePositions.map((position) => (
-                            <option key={position}>{position}</option>
-                          ))}
-                        </select>
-                      </label>
-                      <label>
-                        Motifs et limites de l’analogie
-                        <textarea
-                          rows={3}
-                          maxLength={1000}
-                          value={form.note}
-                          onChange={(e) => update({ note: e.target.value })}
-                        />
-                      </label>
-                      {autosave.status}
-                      {citation && (
-                        <>
-                          <strong>Aperçu de l’insertion</strong>
-                          <p style={{ whiteSpace: "pre-wrap" }}>{citation}</p>
-                        </>
-                      )}
-                      <label className="search-toggle">
-                        <input
-                          type="checkbox"
-                          checked={approved}
-                          onChange={(e) => approve(e.target.checked)}
-                        />
-                        J’ai vérifié la référence, l’extrait et sa portée pour
-                        ce passage.
-                      </label>
-                      <button
-                        className="primary"
-                        disabled={
-                          !approved ||
-                          !citation ||
-                          !!working ||
-                          busy ||
-                          !selection.trim()
-                        }
-                        onClick={() => citation && void insert(citation)}
-                      >
-                        Insérer en fin de document
-                      </button>
-                    </>
-                  )}
-                  {error && (
-                    <p className="judi-alert" role="alert">
-                      {error}
+          <div inert={!!working}>
+            <LoadDecision
+              key={id}
+              id={id}
+              expectedEnvironment={status.environment}
+              onClose={() => {
+                if (!working) {
+                  previous.current = id;
+                  open("");
+                  fail("");
+                  approve(false);
+                }
+              }}
+              renderExcerpt={(decision, selected) => {
+                if (decision.environment !== "production")
+                  return (
+                    <p className="judi-notice">
+                      Insertion indisponible pour les données d’essai.
                     </p>
-                  )}
-                  {working && <Busy text={working} />}
-                </>
-              );
-            }}
-          />
+                  );
+                const quote = form.source === id ? form.excerpt : "";
+                const citation = caseCitation(decision, form);
+                return (
+                  <>
+                    <div className="judi-actions">
+                      <button
+                        type="button"
+                        className="secondary"
+                        disabled={
+                          !selected.trim() ||
+                          selected.length > excerptLimit ||
+                          !!working
+                        }
+                        onClick={() => {
+                          if (
+                            form.source &&
+                            form.source !== id &&
+                            !window.confirm(
+                              "Remplacer l’extrait et la note de portée de l’autre décision ?",
+                            )
+                          )
+                            return;
+                          update({
+                            ...(form.source !== id ? emptyReview : {}),
+                            source: id,
+                            excerpt: selected.trim(),
+                          });
+                        }}
+                      >
+                        Retenir cet extrait
+                      </button>
+                      <small>
+                        {selected.length} / {excerptLimit} caractères
+                      </small>
+                    </div>
+                    {quote && (
+                      <>
+                        <p className="judi-notice">« {quote} »</p>
+                        {!decision.text.includes(quote) && (
+                          <p role="alert">
+                            Cet extrait a changé. Sélectionnez à nouveau les
+                            mots à citer.
+                          </p>
+                        )}
+                        <label>
+                          Portée pour le passage Word
+                          <select
+                            ref={focusRow}
+                            value={form.position}
+                            disabled={!!working}
+                            onChange={(e) =>
+                              update({ position: e.target.value })
+                            }
+                          >
+                            <option value="">Qualifier la décision</option>
+                            {casePositions.map((position) => (
+                              <option key={position}>{position}</option>
+                            ))}
+                          </select>
+                        </label>
+                        <label>
+                          Motifs et limites de l’analogie
+                          <textarea
+                            disabled={!!working}
+                            rows={3}
+                            maxLength={1000}
+                            value={form.note}
+                            onChange={(e) => update({ note: e.target.value })}
+                          />
+                        </label>
+                        {autosave.status}
+                        {citation && (
+                          <>
+                            <strong>Aperçu de l’insertion</strong>
+                            <p style={{ whiteSpace: "pre-wrap" }}>{citation}</p>
+                          </>
+                        )}
+                        <label className="search-toggle">
+                          <input
+                            type="checkbox"
+                            disabled={!!working}
+                            checked={approved}
+                            onChange={(e) => approve(e.target.checked)}
+                          />
+                          J’ai vérifié la référence, l’extrait et sa portée pour
+                          ce passage.
+                        </label>
+                        <button
+                          className="primary"
+                          disabled={
+                            !approved ||
+                            !citation ||
+                            !!working ||
+                            busy ||
+                            !selection.trim()
+                          }
+                          onClick={() => citation && void insert(citation)}
+                        >
+                          Insérer en fin de document
+                        </button>
+                      </>
+                    )}
+                    {error && (
+                      <p
+                        className="judi-alert"
+                        role="alert"
+                        ref={focusRow}
+                        tabIndex={-1}
+                      >
+                        {error}
+                      </p>
+                    )}
+                  </>
+                );
+              }}
+            />
+          </div>
+          {working && <Busy text={working} />}
         </>
       ) : (
         <div className="modal-form judi-search case-research">
@@ -329,6 +356,7 @@ function SearchDialog({
             <label>
               Requête publique à relire
               <input
+                ref={query}
                 value={form.query}
                 maxLength={240}
                 placeholder="Décrivez la question de droit"
@@ -397,14 +425,19 @@ function SearchDialog({
             </button>
           </div>
           {error && (
-            <p className="judi-alert" role="alert">
+            <p className="judi-alert" role="alert" ref={focusRow} tabIndex={-1}>
               {error}
             </p>
           )}
           {working && <Busy text={working} />}
           {result && (
             <section>
-              <p className="judi-hint" role="status">
+              <p
+                className="judi-hint"
+                role="status"
+                ref={summary}
+                tabIndex={-1}
+              >
                 {result.results.length}{" "}
                 {result.results.length === 1
                   ? "décision affichée"
@@ -420,6 +453,7 @@ function SearchDialog({
                   {hit.snippet && <p>{hit.snippet}</p>}
                   <div className="judi-actions">
                     <button
+                      ref={previous.current === hit.id ? back : undefined}
                       type="button"
                       className="secondary"
                       onClick={() => open(hit.id)}

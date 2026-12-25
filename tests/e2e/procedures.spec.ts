@@ -1,6 +1,6 @@
 import { openMatterSection } from "./matter-navigation";
 import { test, expect, type APIRequestContext } from "@playwright/test";
-import { register } from "./fixtures";
+import { cabinetTest, register, type Page } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 async function call(
   api: APIRequestContext,
@@ -21,6 +21,143 @@ async function call(
   ).toBeTruthy();
   return response.json();
 }
+
+async function openCollection(page: Page) {
+  const { id } = await call(page.request, "/matters", {
+    title: "Recouvrement Iris",
+    visibility: "private",
+    client: "Client fictif",
+    area: "Civil",
+  });
+  await page.goto("/app");
+  await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
+  await page.getByRole("button", { name: /Recouvrement Iris/ }).click();
+  await openMatterSection(page, "gestion");
+  await page
+    .getByRole("button", { name: "Procédures", exact: true })
+    .press("Enter");
+  const dialog = page.getByRole("dialog", { name: "Procédures du dossier" });
+  const start = dialog.getByRole("button", { name: "Démarrer la procédure" });
+  await expect(start).toBeEnabled();
+  return { id, dialog, start, runs: dialog.locator(".control-run") };
+}
+
+cabinetTest(
+  "Procédures · reprendre la note et distinguer un arrêt d’une fin normale",
+  async ({ page }) => {
+    const { id, dialog, start, runs } = await openCollection(page);
+    const { user, workspace } = await call(page.request, "/auth/me");
+    const query = new URLSearchParams({
+      userId: user.id,
+      workspaceId: workspace.id,
+    });
+    const drafts = async () => {
+      const index = await call(page.request, "/input-drafts/index?" + query);
+      return index.drafts.filter(
+        (d: { matterId: string }) => d.matterId === id,
+      );
+    };
+    await start.click();
+    const note = runs.getByLabel(/Note de suivi/);
+    await note.fill("Mandat à compléter");
+    await expect(runs.getByText("Brouillon enregistré")).toBeVisible();
+    expect(await drafts()).toHaveLength(1);
+    await page.keyboard.press("Escape");
+    await expect(dialog).toBeHidden();
+    await page.setViewportSize({ width: 320, height: 844 });
+    await page.reload();
+    const index = page.getByRole("region", { name: "Reprendre mon travail" });
+    await index
+      .getByRole("button", {
+        name: /^Reprendre · Étape de procédure · Recouvrement Iris/,
+      })
+      .press("Enter");
+    await expect(note).toHaveValue("Mandat à compléter");
+    await expect(note).toBeFocused();
+
+    const history = runs.getByText("Historique des étapes", { exact: true });
+    const stop = runs.getByRole("button", {
+      name: "Arrêter la procédure",
+      exact: true,
+    });
+    const confirm = runs.getByRole("button", { name: "Confirmer l’arrêt" });
+    await history.press("Enter");
+    await stop.press("Enter");
+    await runs
+      .getByRole("button", { name: "Poursuivre la procédure" })
+      .press("Enter");
+    await expect(stop).toBeFocused();
+    await stop.press("Enter");
+    await expect(confirm).toBeVisible();
+    await expect(confirm).toBeInViewport({ ratio: 1 });
+    await history.press("Enter");
+    await expect(confirm).toBeHidden();
+    await history.press("Enter");
+    await expect(stop).toBeVisible();
+    await expect(confirm).toBeHidden();
+    await expect(note).toHaveValue("Mandat à compléter");
+    await stop.press("Enter");
+    await confirm.press("Enter");
+    await expect(runs).toContainText("Arrêtée");
+    await expect(runs).not.toContainText("Terminée");
+    await expect(history).toBeFocused();
+    await expect(history).toBeInViewport();
+    await expect.poll(drafts).toEqual([]);
+    await page.keyboard.press("Escape");
+    await page.reload();
+    await expect(index).toContainText("Aucun brouillon à reprendre.");
+    expect(await drafts()).toEqual([]);
+  },
+);
+
+cabinetTest(
+  "Procédures · le clavier suit l’étape de la bonne procédure",
+  async ({ page }) => {
+    const { id, dialog, start, runs } = await openCollection(page);
+    await start.press("Enter");
+    await expect(runs.getByLabel(/Note de suivi/)).toBeFocused();
+    await dialog
+      .getByText("Lancer une procédure", { exact: true })
+      .press("Enter");
+    await expect(start).toBeEnabled();
+    await start.press("Enter");
+    await expect(runs).toHaveCount(2);
+    await expect(runs.first().getByLabel(/Note de suivi/)).toBeFocused();
+    const older = runs.last();
+    await older
+      .getByRole("button", { name: "Terminer l’étape" })
+      .press("Enter");
+    const prepare = older.getByRole("button", {
+      name: "Ajouter au suivi client",
+    });
+    await expect(prepare).toBeFocused();
+    await prepare.press("Enter");
+    const message = older.getByText(/Confirmez la réception/);
+    await expect(message).toBeFocused();
+    await expect(message).toBeInViewport();
+    await expect(runs.first().getByLabel(/Note de suivi/)).toHaveValue("");
+    await page.keyboard.press("Escape");
+    const client = "/matters/" + id + "/client";
+    const [invoice] = (await call(page.request, client)).requests;
+    const removed = await page.request.delete(
+      `/api${client}/requests/${invoice.id}?revision=${invoice.revision}`,
+      { headers },
+    );
+    expect(removed.ok()).toBe(true);
+    await page
+      .getByRole("button", { name: "Procédures", exact: true })
+      .press("Enter");
+    await expect(prepare).toBeVisible();
+    await expect(message).toBeHidden();
+    await prepare.press("Enter");
+    await expect(message).toBeFocused();
+    const { requests } = await call(page.request, client);
+    expect(requests).toHaveLength(1);
+    expect(requests[0].id).not.toBe(invoice.id);
+    expect(requests[0].label).toBe(invoice.label);
+  },
+);
+
 test("Dossier restreint, double visa et procédure attribuée à un collègue", async ({
   browser,
   page,

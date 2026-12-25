@@ -17,7 +17,8 @@ import {
   uploadAdmission,
 } from "./document-upload";
 import { extractDocument, pdfPageCount } from "./documents";
-import { screenDocument } from "./document-security";
+import { scannerRefusalMessage, screenDocument } from "./document-security";
+import { pdfPageLimit, pdfPageLimitMessage } from "./document-zip";
 import { inpiPieces, recordInpiSource } from "./inpi-pieces";
 import {
   configureInpi,
@@ -86,17 +87,30 @@ async function inspectPdf<T>(work: () => Promise<T>) {
   try {
     return await work();
   } catch (error) {
-    const status = (error as { status?: number }).status;
-    if (status === 503 || status === 422) throw error;
-    if (status === 408 || status === 429)
-      throw fail(
-        "Le traitement local du PDF est interrompu ou saturé. Réessayez.",
-        status,
-      );
-    if (status === 413)
-      throw fail("Le PDF dépasse les capacités du traitement local.", 413);
+    if (error instanceof PublicError) {
+      // Both parser transports retain only the public status and message.
+      // An isolated parser may also return 422 for an unreadable PDF.
+      const { status, message } = error;
+      if (
+        status === 503 ||
+        (status === 422 && message === scannerRefusalMessage)
+      )
+        throw error;
+      if (status === 400 && message === pdfPageLimitMessage)
+        throw fail(
+          `Ce PDF INPI dépasse la limite de ${pdfPageLimit} pages. Aucun fichier n’a été importé.`,
+          422,
+        );
+      if (status === 408 || status === 429)
+        throw fail(
+          "Le traitement local du PDF est interrompu ou saturé. Réessayez.",
+          status,
+        );
+      if (status === 413)
+        throw fail("Le PDF dépasse les capacités du traitement local.", 413);
+    }
     throw fail(
-      "PDF INPI illisible, chiffré ou supérieur à 150 pages. Aucun fichier n’a été importé.",
+      "PDF INPI illisible ou chiffré. Aucun fichier n’a été importé.",
       422,
     );
   }

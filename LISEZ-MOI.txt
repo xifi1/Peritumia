@@ -1,12 +1,12 @@
-Peritumia · 0.1.0-rc.2 · Deuxième version candidate
+Peritumia · 0.1.0-rc.3 · Troisième version candidate
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
 ----------------------------------------
-Lisez docs/rc2.md avant le premier démarrage. Gardez une copie restaurable
+Lisez docs/rc3.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis la RC1 ou les bêtas 8 à 11, fermez les documents, sauvegardez et
+Depuis la RC2, la RC1 ou les bêtas 8 à 11, fermez les documents, sauvegardez et
 vérifiez la restauration avec l’ancienne version avant de changer d’image
 ou de reconstruire les sources. Si PERITUMIA_APP_IMAGE est enregistré dans
 votre configuration, le lanceur continue d’utiliser cette image. Suivez
@@ -17,26 +17,22 @@ Pour revenir en arrière, restaurez la sauvegarde initiale avec l’ancienne
 version sur des volumes vides. Réappliquez les révocations postérieures
 à la sauvegarde et vérifiez les refus après redémarrage avant de rouvrir
 les accès.
+Après la mise à niveau, rechargez les onglets et contrôlez les droits
+du lecteur ainsi que la révision des questionnaires de premier contact.
 
 Nouvelle installation locale avec Docker Compose v2
 --------------------------------------------------
 Prévoyez 6 Go de mémoire pour Docker, 15 Go libres et une connexion Internet.
 Utilisez de préférence Compose 2.24.4 ou plus.
 
-Pour installer l’image sur un poste vierge avec le kit Compose RC2,
-vérifiez la version et l’empreinte dans docs/docker-hub.md puis lancez
-
-    ./scripts/peritumia.sh install --docker-hub
-
-Autre méthode pour construire la RC2 depuis les sources du tag GitHub v0.1.0-rc.2,
-sans définir PERITUMIA_APP_IMAGE, lancez
+Pour construire la RC3 depuis ces sources sur un poste vierge,
+vérifiez que PERITUMIA_APP_IMAGE est absente de l’environnement.
+Omettez --docker-hub, car cette option sélectionne encore la RC2.
 
     ./scripts/peritumia.sh install
 
 Le lanceur vérifie le poste, installe Peritumia puis construit Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
-Dans l’archive du tag GitHub v0.1.0-rc.2, omettez --docker-hub. Cette option
-installe la RC1. L’empreinte de l’image RC2 a été calculée après le tag.
 Pour une image publiée, vérifiez la version et l’empreinte dans
 docs/docker-hub.md avant de lancer l’installation.
 Pour un déverrouillage manuel, ajoutez --manual à la fin de la commande
@@ -49,8 +45,8 @@ Les nouveaux règlements et provisions sont réservés aux essais
 fictifs. L’adresse /app existe uniquement sur votre installation.
 L’IA est facultative. L’utilisateur ou l’administrateur choisit le modèle.
 Consultez docs/connexions-ia.md avant le premier envoi à un fournisseur.
-Suivez docs/rc2.md pour vérifier les accès et les sauvegardes, puis notez
-vos essais dans docs/recette-rc2.md. Les sources sont accessibles depuis
+Suivez docs/rc3.md pour vérifier les accès et les sauvegardes, puis notez
+vos essais dans docs/recette-rc3.md. Les sources sont accessibles depuis
 Compte & équipe après installation.
 Pour arrêter les services sans supprimer les données, exécutez
 « ./scripts/peritumia.sh stop ».

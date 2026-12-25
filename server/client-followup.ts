@@ -119,6 +119,30 @@ function transaction<T>(fn: () => T) {
     throw e;
   }
 }
+// A revision change closes the old deposit slots and deletion cascades to them.
+// Check inside the same transaction so neither can discard an unreviewed file.
+function requireNoPendingDeposit(
+  matterId: string,
+  id: string,
+  revision: number,
+) {
+  if (
+    db
+      .prepare(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='client_deposit_items'",
+      )
+      .get() &&
+    db
+      .prepare(
+        "SELECT 1 FROM client_deposit_items WHERE matter_id=? AND request_id=? AND request_revision=? AND state='pending'",
+      )
+      .get(matterId, id, revision)
+  )
+    throw fail(
+      "Vérifiez le fichier dans « Dépôts clients ». Acceptez-le ou demandez une nouvelle copie avant de modifier ou de retirer ce justificatif.",
+      409,
+    );
+}
 export function saveRequest(matterId: string, input: unknown) {
   const record = change.parse(input);
   return transaction(() => {
@@ -135,6 +159,8 @@ export function saveRequest(matterId: string, input: unknown) {
     )
       return existing;
     if ((existing?.revision ?? 0) !== record.expected) throw conflict();
+    if (existing)
+      requireNoPendingDeposit(matterId, existing.id, existing.revision);
     if (
       all.some((r) => r.id !== record.id && key(r.label) === key(record.label))
     )
@@ -168,6 +194,19 @@ export function saveRequest(matterId: string, input: unknown) {
       received: record.received,
       pieceId: record.pieceId,
     };
+  });
+}
+export function removeRequest(matterId: string, id: string, revision: unknown) {
+  return transaction(() => {
+    requireMatter(matterId, true);
+    const expected = z.coerce.number().int().positive().parse(revision);
+    requireNoPendingDeposit(matterId, id, expected);
+    const row = db
+      .prepare(
+        "DELETE FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=?",
+      )
+      .run(matterId, id, expected);
+    if (!row.changes) throw conflict();
   });
 }
 export function applyRequestTemplate(matterId: string, templateId: string) {
@@ -240,14 +279,7 @@ clientFollowupApi.post("/:id/client/requests/apply", (req, res) => {
   res.json(applyRequestTemplate(req.params.id, templateId));
 });
 clientFollowupApi.delete("/:id/client/requests/:requestId", (req, res) => {
-  requireMatter(req.params.id, true);
-  const expected = z.coerce.number().int().positive().parse(req.query.revision);
-  const row = db
-    .prepare(
-      "DELETE FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=?",
-    )
-    .run(req.params.id, req.params.requestId, expected);
-  if (!row.changes) throw conflict();
+  removeRequest(req.params.id, req.params.requestId, req.query.revision);
   res.json({ ok: true });
 });
 clientFollowupApi.post("/:id/client/letter", (req, res) =>

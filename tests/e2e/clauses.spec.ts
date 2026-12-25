@@ -34,6 +34,7 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   const dialog = page.getByRole("dialog");
   await dialog.getByRole("button", { name: "Nouvelle clause" }).click();
   const examples = dialog.getByLabel("Point de départ");
+  await expect(examples).toBeFocused();
   await expect(examples.locator("optgroup")).toHaveCount(13);
   await expect(
     examples.locator('optgroup[label="Accord de confidentialité"] option'),
@@ -49,12 +50,13 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   await expect(dialog.getByLabel("Point de départ")).toHaveValue(
     "Réversibilité · restitution simple",
   );
+  await expect(examples).toBeFocused();
   await dialog
     .getByRole("button", { name: "Enregistrer le brouillon" })
     .click();
   await expect(
     dialog.getByText("Brouillon enregistré pour relecture."),
-  ).toBeVisible();
+  ).toBeFocused();
   // Hold the response so closing during publication is tested even on fast hosts.
   let release!: () => void;
   const pending = new Promise<void>((resolve) => {
@@ -80,6 +82,9 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   await expect(
     dialog.getByText("Version publiée dans cet espace."),
   ).toBeVisible();
+  await expect(
+    dialog.getByText("Version publiée dans cet espace."),
+  ).toBeFocused();
   await expect(close).toBeEnabled();
   await dialog.getByLabel("Rechercher une clause").fill("reversibilite");
   await dialog.getByLabel("Partie représentée").selectOption("Client");
@@ -90,6 +95,94 @@ test("Créer, relire et publier une variante de réversibilité sans IA", async 
   expect(
     await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
   ).toBe(true);
+});
+
+test("Variante mobile · une préparation reste privée et le retour retrouve l’action d’origine", async ({
+  page,
+}) => {
+  // Finish opening the real editor only after the user returns from the library.
+  let startOffice: (() => void) | undefined;
+  if (process.env.CLAUSE_OFFICE_TEST === "1") {
+    const closed = new Promise<void>((resolve) => {
+      startOffice = resolve;
+    });
+    await page.route("**/api/office/sessions", async (route) => {
+      await closed;
+      await route.continue();
+    });
+  }
+  await seed(page);
+  await page.setViewportSize({ width: 320, height: 740 });
+  const open = page.getByRole("button", { name: "Clausier", exact: true });
+  await open.press("Enter");
+  const modal = page.getByRole("dialog", { name: "Clausier" });
+  const button = (name: string) =>
+    modal.getByRole("button", { name, exact: true });
+  const create = button("Nouvelle clause");
+  const resume = button("Reprendre la préparation de la clause");
+  const back = button("Retour au clausier");
+  const example = modal.getByLabel("Point de départ");
+  const title = modal.getByLabel("Titre de la variante");
+  await expect(create).toBeEnabled();
+  await create.press("Enter");
+  await expect(example).toBeFocused();
+  await expect(example).toBeInViewport();
+  await back.press("Enter");
+  await expect(create).toBeFocused();
+  await expect(modal.getByText("Brouillon enregistré")).toHaveCount(0);
+  await resume.press("Enter");
+  await example.selectOption("Réversibilité · restitution simple");
+  await title.fill("Variante à relire");
+  let question = "";
+  page.once("dialog", async (d) => {
+    question = d.message();
+    await d.dismiss();
+  });
+  await example.selectOption("Réversibilité · reprise accompagnée");
+  expect(question).toContain("point de départ");
+  await expect(example).toHaveValue("Réversibilité · restitution simple");
+  await expect(title).toHaveValue("Variante à relire");
+  await back.press("Enter");
+  await expect(resume).toBeFocused();
+  await resume.press("Enter");
+  await expect(example).toBeFocused();
+  await expect(title).toHaveValue("Variante à relire");
+  await expect(modal.getByText("Brouillon enregistré")).toBeVisible();
+  expect(
+    await modal.evaluate((e) => e.scrollWidth - e.clientWidth),
+  ).toBeLessThanOrEqual(1);
+  await page.keyboard.press("Escape");
+  await expect(open).toBeFocused();
+  await open.press("Enter");
+  await expect(title).toHaveValue("Variante à relire");
+  await expect(example).toBeFocused();
+  await button("Enregistrer le brouillon").press("Enter");
+  await expect(
+    modal.getByText("Brouillon enregistré pour relecture."),
+  ).toBeFocused();
+  const search = modal.getByLabel("Rechercher une clause");
+  await search.fill("relire");
+  await button("Modifier le brouillon").press("Enter");
+  await expect(title).toBeFocused();
+  await back.press("Enter");
+  await expect(button("Modifier le brouillon")).toBeFocused();
+  await expect(search).toHaveValue("relire");
+  await search.press("Escape");
+  await expect(search).toHaveValue("");
+  await expect(search).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(open).toBeFocused();
+  if (startOffice) {
+    startOffice();
+    await expect(
+      page.getByText("Euro-Office connecté", { exact: true }),
+    ).toBeVisible({ timeout: 30000 });
+    await expect(open).toBeFocused();
+    await page.keyboard.press("Tab");
+    await expect(
+      page.getByRole("button", { name: /l’assistant de rédaction$/ }),
+    ).toBeFocused();
+  }
 });
 
 test("Word conserve la clause au curseur, sa version et la mise à jour choisie", async ({
@@ -119,6 +212,7 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
   });
   await expect(take).toBeEnabled({ timeout: 30000 });
   await take.click();
+  await expect(dialog.getByLabel("Titre de la variante")).toBeFocused();
   await expect(dialog.getByLabel("Texte de la clause")).toHaveValue(
     /Ouverture/,
   );
@@ -146,6 +240,7 @@ test("Word conserve la clause au curseur, sa version et la mise à jour choisie"
   await dialog.getByRole("button", { name: "Préparer l’insertion" }).click();
   const insert = dialog.getByRole("button", { name: "Insérer au curseur" });
   await expect(insert).toBeDisabled();
+  await expect(dialog.getByLabel("Format", { exact: true })).toBeFocused();
   await dialog.getByLabel("Format", { exact: true }).fill("CSV");
   await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
   await expect(dialog).toHaveCount(0);

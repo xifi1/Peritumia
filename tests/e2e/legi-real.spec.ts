@@ -50,32 +50,35 @@ test("Corpus réel : Code civil, article 1103, navigation et citation", async ({
     .getByRole("button", { name: "Rechercher dans LEGI", exact: true })
     .click();
   await expect(page.locator(".legi-result")).toHaveCount(result.items.length);
+  const sidebar = page.getByRole("complementary", {
+    name: "Navigation de l’espace de travail",
+  });
   await page.mouse.move(1000, 300);
-  await expect
-    .poll(
-      async () =>
-        (await page
-          .getByRole("complementary", {
-            name: "Navigation de l’espace de travail",
-          })
-          .boundingBox())!.width,
-    )
-    .toBe(64);
+  await expect(sidebar).toHaveCSS("width", "238px");
+  await page.getByRole("button", { name: "Réduire le menu" }).click();
+  await expect(sidebar).toHaveCSS("width", "64px");
   await page.screenshot({
     path: "test-results/legi-real-desktop.png",
     fullPage: true,
     animations: "disabled",
   });
-  await page.screenshot({ path: "test-results/legi-real-viewport.png", animations: "disabled" });
+  await page.screenshot({
+    path: "test-results/legi-real-viewport.png",
+    animations: "disabled",
+  });
   await page
     .getByRole("button", { name: "Lire et citer", exact: true })
     .first()
     .click();
-  await expect(
-    page.getByRole("dialog").locator(".legi-body").first(),
-  ).toHaveText(detail.content);
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator(".legi-body").first()).toHaveText(detail.content);
   await page.screenshot({
     path: "test-results/legi-real-article.png",
-    fullPage: true,
+    animations: "disabled",
   });
+  await dialog.getByText("Citation complète à copier", { exact: true }).click();
+  const citation = await dialog.getByLabel("Citation LEGI").inputValue();
+  expect(citation).toContain(detail.id);
+  expect(citation).toContain(detail.url);
+  expect(citation).toContain(detail.start);
 });

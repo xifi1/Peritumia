@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { Modal } from "./components";
 import { DeadlineForm } from "./Deadlines";
@@ -29,6 +29,13 @@ export default function PieceViewer({
   const passage = useRef<HTMLPreElement>(null);
   const [selected, setSelected] = useState<PiecePassage>();
   const [deadlineOpen, setDeadlineOpen] = useState(false);
+  const deadlineButton = useRef<HTMLButtonElement>(null);
+  const returning = useRef(false);
+  useLayoutEffect(() => {
+    if (deadlineOpen || !returning.current) return;
+    returning.current = false;
+    deadlineButton.current?.focus();
+  }, [deadlineOpen]);
   useEffect(() => {
     setSelected(undefined);
     function capture() {
@@ -77,7 +84,10 @@ export default function PieceViewer({
         matterId={piece.matterId}
         pieces={[piece]}
         initialPage={page?.number}
-        onClose={() => setDeadlineOpen(false)}
+        onClose={() => {
+          returning.current = true;
+          setDeadlineOpen(false);
+        }}
       />
     );
   return (
@@ -194,7 +204,11 @@ export default function PieceViewer({
         )}
         {onNote && !attaching && (
           <div className="passage-actions">
-            <button className="secondary" onClick={() => setDeadlineOpen(true)}>
+            <button
+              ref={deadlineButton}
+              className="secondary"
+              onClick={() => setDeadlineOpen(true)}
+            >
               Fixer une échéance depuis cette pièce
             </button>
           </div>

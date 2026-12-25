@@ -14,6 +14,8 @@ RUN set -eu; \
     go mod edit -require="$module@$version" \
         -require=github.com/klauspost/compress@v1.20.5 \
         -require=golang.org/x/net@v0.65.0 \
+        -require=github.com/smallstep/certificates@v0.31.0 \
+        -require=go.step.sm/crypto@v0.96.0 \
         -require=github.com/go-chi/chi/v5@v5.5.0 \
         -require=go.opentelemetry.io/otel/sdk@v1.48.0 \
         -require=go.opentelemetry.io/otel/sdk/log@v1.48.0; \
@@ -23,8 +25,11 @@ RUN set -eu; \
     cp "$GOPATH/pkg/mod/$module@$version/LICENSE" .; \
     go list -mod=mod -tags=nobadger,nomysql,nopgx -deps . >/dev/null; \
     go mod verify
+# Check linked dependencies for go-jose v3 (GHSA-mgcc-cww5-fp2q).
 RUN set -eu; \
     GOPROXY=off go build -mod=readonly -trimpath -tags=nobadger,nomysql,nopgx -ldflags="-s -w" -o caddy .; \
+    go version -m ./caddy > linked; \
+    awk '$2 == "github.com/go-jose/go-jose/v3" { exit 1 }' linked; \
     test "$(./caddy version)" = "$(upstream-caddy version)"; \
     upstream-caddy list-modules > expected; \
     ./caddy list-modules > actual; \

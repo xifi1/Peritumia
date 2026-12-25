@@ -1,11 +1,19 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { useEffect, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type Ref,
+} from "react";
 import {
   ArrowClockwise,
   DownloadSimple,
   ShieldCheck,
 } from "@phosphor-icons/react";
 import { api } from "./api";
+import { Busy, useFocusReturn } from "./components";
 import { downloadBlob } from "./download";
 import { controls } from "../shared/controls";
 import { providerNames, providerIds } from "../shared/providers";
@@ -27,6 +35,11 @@ const sections = [
   "IA et incidents",
   "Contrôles",
 ] as const;
+type Section = (typeof sections)[number];
+// A response can arrive after the administrator has moved to another control.
+function focusResult(result: HTMLParagraphElement | null) {
+  if (document.activeElement === document.body) result?.focus();
+}
 const when = (date?: string) =>
   date
     ? new Date(date).toLocaleString("fr-FR", {
@@ -40,12 +53,20 @@ const freshness = {
   unknown: "À vérifier",
   recent: "Récente",
 };
-function Recovery({ center: c }: { center: Center }) {
+function Recovery({
+  center: c,
+  destination,
+}: {
+  center: Center;
+  destination: Ref<HTMLHeadingElement>;
+}) {
   const b = c.backup,
     d = c.documents;
   return (
     <section className="settings-panel security-panel">
-      <h2>Continuité du cabinet</h2>
+      <h2 tabIndex={-1} ref={destination}>
+        Continuité du cabinet
+      </h2>
       <dl className="security-facts">
         <div>
           <dt>Dernière sauvegarde</dt>
@@ -120,12 +141,17 @@ function Journal({
   center: c,
   busy,
   respond,
+  filter,
+  setFilter,
+  destination,
 }: {
   center: Center;
   busy: boolean;
   respond: (action: "acknowledge") => void;
+  filter: string;
+  setFilter: (value: string) => void;
+  destination: Ref<HTMLSelectElement>;
 }) {
-  const [filter, setFilter] = useState("all");
   const events = c.events.filter(
     (e) =>
       filter === "all" ||
@@ -138,6 +164,7 @@ function Journal({
       <div className="security-heading">
         <h2>Journal de sécurité</h2>
         <select
+          ref={destination}
           value={filter}
           onChange={(e) => setFilter(e.target.value)}
           aria-label="Filtrer le journal"
@@ -165,9 +192,17 @@ function Journal({
           Prendre en charge les alertes ({c.alerts})
         </button>
       )}
-      {!events.length ? (
-        <p>Aucun événement dans cette sélection.</p>
-      ) : (
+      <p role="status">
+        {!events.length
+          ? "Aucun événement dans cette sélection."
+          : events.length === 1
+            ? "1 événement dans cette sélection."
+            : events.length + " événements dans cette sélection."}
+        {filter === "alerts" &&
+          c.alerts > events.length &&
+          " Certaines alertes sont antérieures à la liste affichée. Consultez le rapport avant de les prendre en charge."}
+      </p>
+      {events.length > 0 && (
         <ol className="sc-journal">
           {events.map((e) => (
             <li key={e.id}>
@@ -221,46 +256,80 @@ function ControlForm({
   row,
   busy,
   save,
+  heading,
 }: {
   selected: (typeof controls)[number];
   row?: Assessment;
   busy: boolean;
   save: (item: Assessment) => Promise<boolean>;
+  heading: Ref<HTMLHeadingElement>;
 }) {
   const [fields, setFields] = useState({
     owner: row?.owner ?? "",
     due: row?.due ?? "",
     evidence: row?.evidence ?? "",
   });
+  const initialState = row?.state ?? "pending";
+  const [choice, choose] = useState<ControlStatus>();
+  const state = choice ?? initialState;
+  const proofRequired = state === "verified" || state === "excepted";
+  const [submitting, submit] = useState(false);
   const autosave = useInputDraft(
     "security-control-" + selected.id + "-" + (row?.updated ?? "new"),
     "",
-    { fields },
-    (saved) => setFields(saved.fields),
+    { fields, choice },
+    (saved) => {
+      setFields(saved.fields);
+      choose(saved.choice);
+    },
+    { requireLoaded: true },
   );
+  const locked = busy || submitting || !autosave.ready;
+  const form = useRef<HTMLFormElement>(null);
+  const blocked = useRef(false);
+  useLayoutEffect(() => {
+    if (submitting || !blocked.current) return;
+    blocked.current = false;
+    if (document.activeElement === document.body)
+      form.current
+        ?.querySelector<HTMLButtonElement>('[role="alert"] button')
+        ?.focus();
+  }, [submitting]);
   return (
     <form
+      ref={form}
       onSubmit={async (e) => {
         e.preventDefault();
-        const data = new FormData(e.currentTarget);
-        if (
-          await save({
-            id: selected.id,
-            state: String(data.get("state")) as ControlStatus,
-            owner: String(data.get("owner")),
-            evidence: String(data.get("evidence")),
-            due: String(data.get("due")),
-            updated: row?.updated ?? "",
-          })
-        )
-          await autosave.clear();
+        if (locked) return;
+        submit(true);
+        try {
+          if (!(await autosave.flush())) {
+            blocked.current = true;
+            return;
+          }
+          if (
+            await save({
+              id: selected.id,
+              state,
+              owner: fields.owner,
+              evidence: fields.evidence,
+              due: fields.due,
+              updated: row?.updated ?? "",
+            })
+          )
+            await autosave.clearSubmitted?.();
+        } finally {
+          submit(false);
+        }
       }}
     >
       {autosave.status}
       <small>
         {selected.priority} · {selected.owner} · NIST {selected.nist}
       </small>
-      <h3>{selected.title}</h3>
+      <h3 tabIndex={-1} ref={heading}>
+        {selected.title}
+      </h3>
       <p>{selected.action}</p>
       <p>
         <strong>Preuve attendue</strong>
@@ -269,7 +338,18 @@ function ControlForm({
       </p>
       <label>
         État
-        <select name="state" defaultValue={row?.state || "pending"}>
+        <select
+          name="state"
+          value={state}
+          disabled={locked}
+          onChange={(e) =>
+            choose(
+              e.target.value === initialState
+                ? undefined
+                : (e.target.value as ControlStatus),
+            )
+          }
+        >
           {Object.entries(checks).map(([v, label]) => (
             <option key={v} value={v}>
               {label}
@@ -282,6 +362,9 @@ function ControlForm({
           Responsable
           <input
             name="owner"
+            disabled={locked}
+            required={proofRequired}
+            pattern={proofRequired ? ".*\\S.*" : undefined}
             value={fields.owner}
             onChange={(e) => setFields({ ...fields, owner: e.target.value })}
             maxLength={80}
@@ -292,6 +375,8 @@ function ControlForm({
           <input
             type="date"
             name="due"
+            disabled={locked}
+            required={state === "excepted"}
             value={fields.due}
             onChange={(e) => setFields({ ...fields, due: e.target.value })}
           />
@@ -301,6 +386,9 @@ function ControlForm({
         Référence du justificatif
         <input
           name="evidence"
+          disabled={locked}
+          required={proofRequired}
+          pattern={proofRequired ? ".*\\S.*" : undefined}
           maxLength={120}
           value={fields.evidence}
           onChange={(e) => setFields({ ...fields, evidence: e.target.value })}
@@ -312,7 +400,7 @@ function ControlForm({
         contrôle. Une dérogation demande aussi une échéance.
       </small>
       <div>
-        <button className="primary" disabled={busy}>
+        <button className="primary" disabled={locked}>
           Enregistrer le suivi
         </button>
       </div>
@@ -330,7 +418,11 @@ function Controls({
   busy: boolean;
 }) {
   const [query, search] = useState(""),
-    [focus, select] = useState("01");
+    [selection, select] = useState<{ id: string }>();
+  const heading = useRef<HTMLHeadingElement>(null);
+  useLayoutEffect(() => {
+    if (selection) heading.current?.focus();
+  }, [selection]);
   const normalized = (s: string) =>
     s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   const items = controls.filter((m) =>
@@ -338,7 +430,7 @@ function Controls({
       [m.id, m.title, m.nist, m.owner, m.priority, m.action].join(" "),
     ).includes(normalized(query)),
   );
-  const selected = items.find((m) => m.id === focus) || items[0];
+  const selected = items.find((m) => m.id === selection?.id) || items[0];
   const row = selected && c.checks.find((i) => i.id === selected.id);
   useResumeInput("", (key) => {
     const control = controls.find(
@@ -350,7 +442,8 @@ function Controls({
           (c.checks.find((check) => check.id === item.id)?.updated ?? "new"),
     );
     if (!control) return;
-    select(control.id);
+    search("");
+    select({ id: control.id });
     return true;
   });
   const verified = c.checks.filter((t) => t.state === "verified").length;
@@ -376,7 +469,7 @@ function Controls({
         />
       </div>
       {!selected ? (
-        <p>Aucun contrôle trouvé.</p>
+        <p role="status">Aucun contrôle trouvé.</p>
       ) : (
         <div className="sc-controls">
           <div className="sc-items" role="group" aria-label="Mesures">
@@ -384,7 +477,7 @@ function Controls({
               <button
                 key={m.id}
                 aria-pressed={selected.id === m.id}
-                onClick={() => select(m.id)}
+                onClick={() => select({ id: m.id })}
               >
                 <span>
                   {m.id} · {m.title}
@@ -402,6 +495,7 @@ function Controls({
           <ControlForm
             key={selected.id + (row?.updated ?? "")}
             selected={selected}
+            heading={heading}
             row={row}
             busy={busy}
             save={save}
@@ -412,11 +506,37 @@ function Controls({
   );
 }
 export default function SecurityCenter({ server }: { server: boolean }) {
-  const [tab, go] = useState<(typeof sections)[number]>("Vue d’ensemble"),
+  const [view, show] = useState<{ tab: Section; shortcut?: boolean }>({
+      tab: "Vue d’ensemble",
+    }),
+    [filter, setFilter] = useState("all"),
     [center, set] = useState<Center>(),
+    [loading, setLoading] = useState(true),
     [busy, wait] = useState(false),
     [error, fail] = useState(""),
     [notice, say] = useState("");
+  const { tab } = view;
+  const destination = useRef<HTMLElement | null>(null);
+  // The encryption cards load above the backup section and can move a
+  // focused heading off screen. Do not steal focus if the user moved on.
+  const onStorageReady = useCallback(() => {
+    if (destination.current === document.activeElement)
+      destination.current?.scrollIntoView({ block: "nearest" });
+  }, []);
+  const refreshButton = useFocusReturn(busy);
+  function target(el: HTMLElement | null) {
+    destination.current = el;
+  }
+  function go(next: Section, shortcut = false) {
+    if (next === "Journal" && (shortcut || tab !== next))
+      setFilter(shortcut ? "alerts" : "all");
+    say("");
+    if (center) fail("");
+    show({ tab: next, shortcut });
+  }
+  useLayoutEffect(() => {
+    if (view.shortcut) destination.current?.focus();
+  }, [view]);
   useResumeInput("", (key) => {
     if (key.startsWith("security-control-") && tab !== "Contrôles")
       go("Contrôles");
@@ -432,13 +552,17 @@ export default function SecurityCenter({ server }: { server: boolean }) {
   };
   useEffect(() => {
     const abort = new AbortController();
-    refresh(abort.signal).catch(() => {
-      if (!abort.signal.aborted) fail("Suivi de sécurité indisponible.");
-    });
+    refresh(abort.signal)
+      .catch(() => {
+        if (!abort.signal.aborted) fail("Suivi de sécurité indisponible.");
+      })
+      .finally(() => {
+        if (!abort.signal.aborted) setLoading(false);
+      });
     return () => abort.abort();
   }, []);
   async function act(work: () => Promise<void>) {
-    if (busy) return false;
+    if (busy || loading) return false;
     wait(true);
     fail("");
     say("");
@@ -511,8 +635,11 @@ export default function SecurityCenter({ server }: { server: boolean }) {
         <div className="sc-actions">
           <button
             className="secondary"
-            disabled={busy}
-            onClick={() => void act(refresh)}
+            disabled={busy || loading}
+            onClick={(event) => {
+              refreshButton.current = event.currentTarget;
+              void act(refresh);
+            }}
           >
             <ArrowClockwise size={16} />
             Actualiser la revue
@@ -529,23 +656,23 @@ export default function SecurityCenter({ server }: { server: boolean }) {
       </div>
       {center && coverage && (
         <div className="sc-overview">
-          <button onClick={() => go("Accès et appareils")}>
+          <button onClick={() => go("Accès et appareils", true)}>
             <small>Clés d’accès</small>
             <strong>
               {coverage.enrolled} / {coverage.members} membres
             </strong>
           </button>
-          <button onClick={() => go("Journal")}>
+          <button onClick={() => go("Journal", true)}>
             <small>Alertes en attente</small>
             <strong className={center.alerts ? "sc-alert" : ""}>
               {center.alerts}
             </strong>
           </button>
-          <button onClick={() => go("Vue d’ensemble")}>
+          <button onClick={() => go("Vue d’ensemble", true)}>
             <small>Sauvegarde · {center.backup.hours} h</small>
             <strong>{freshness[center.backup.state]}</strong>
           </button>
-          <button onClick={() => go("IA et incidents")}>
+          <button onClick={() => go("IA et incidents", true)}>
             <small>Transmissions IA</small>
             <strong>{center.paused ? "Suspendues" : "Selon les règles"}</strong>
           </button>
@@ -566,22 +693,33 @@ export default function SecurityCenter({ server }: { server: boolean }) {
         {sections.map((s) => (
           <button
             key={s}
-            onClick={() => {
-              go(s);
-              say("");
-            }}
+            ref={s === "Accès et appareils" && tab === s ? target : undefined}
+            onClick={() => go(s)}
             aria-pressed={tab === s}
           >
             {s}
           </button>
         ))}
       </div>
-      {error && <p role="alert">{error}</p>}
-      {notice && <p role="status">{notice}</p>}
+      {loading && <Busy text="Ouverture de la revue de sécurité…" />}
+      {error && (
+        <p
+          role="alert"
+          tabIndex={-1}
+          ref={loading || !center ? undefined : focusResult}
+        >
+          {error}
+        </p>
+      )}
+      {notice && (
+        <p role="status" tabIndex={-1} ref={focusResult}>
+          {notice}
+        </p>
+      )}
       {tab === "Vue d’ensemble" && (
         <>
-          <SecuritySettings server={server} />
-          {center && <Recovery center={center} />}
+          <SecuritySettings server={server} onReady={onStorageReady} />
+          {center && <Recovery destination={target} center={center} />}
         </>
       )}
       {tab === "Accès et appareils" && (
@@ -626,7 +764,14 @@ export default function SecurityCenter({ server }: { server: boolean }) {
         </>
       )}
       {tab === "Journal" && center && (
-        <Journal center={center} busy={busy} respond={respond} />
+        <Journal
+          center={center}
+          busy={busy}
+          respond={respond}
+          destination={target}
+          filter={filter}
+          setFilter={setFilter}
+        />
       )}
       {tab === "Contrôles" && center && (
         <Controls center={center} save={save} busy={busy} />
@@ -634,7 +779,9 @@ export default function SecurityCenter({ server }: { server: boolean }) {
       {tab === "IA et incidents" && center && (
         <div className="security-grid">
           <section className="settings-panel security-panel">
-            <h2>Connexions et transmissions</h2>
+            <h2 tabIndex={-1} ref={target}>
+              Connexions et transmissions
+            </h2>
             <p>
               Connexions API configurées dans cet espace ·{" "}
               {center.providers.map((p) => providerNames[p]).join(", ") ||
@@ -702,7 +849,8 @@ export default function SecurityCenter({ server }: { server: boolean }) {
             <p>
               Prévenez le responsable, conservez les traces et retirez les accès
               des membres concernés. Une mesure d’urgence permet d’invalider
-              tous les liens clients, y compris les questionnaires avant ouverture, les agendas et les invitations de cet espace et de
+              tous les liens clients, y compris les questionnaires avant
+              ouverture, les agendas et les invitations de cet espace et de
               suspendre l’IA.
             </p>
             <p>

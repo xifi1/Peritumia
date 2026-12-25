@@ -37,7 +37,7 @@ import {
 } from "@phosphor-icons/react";
 import type { Draft, Matter, Role, TemporaryTemplateWord } from "./types";
 import { api } from "./api";
-import { Busy, Markdown, Modal } from "./components";
+import { Busy, Markdown, Modal, useFocusReturn } from "./components";
 import { markdownHtml } from "./markdown";
 import DraftSharing, { type SharingOptions } from "./DraftSharing";
 
@@ -132,8 +132,17 @@ export default function Editor({
       return false;
     }
   });
+  const assistantPanel = useRef<HTMLElement>(null);
+  const revealAssistant = useRef(false);
+  useLayoutEffect(() => {
+    if (assistantHidden || !revealAssistant.current) return;
+    revealAssistant.current = false;
+    assistantPanel.current?.focus({ preventScroll: true });
+    assistantPanel.current?.scrollIntoView({ block: "nearest" });
+  }, [assistantHidden]);
   function toggleAssistant() {
     const next = !assistantHidden;
+    revealAssistant.current = !next;
     setAssistantHidden(next);
     try {
       localStorage.setItem("pt.editor.assistantHidden", String(next));
@@ -231,10 +240,14 @@ export default function Editor({
   const [bridgeReady, setBridgeReady] = useState(false);
   const [error, setError] = useState("");
   const [working, setWorking] = useState("");
+  const checkOpener = useFocusReturn(
+    !!working || actText !== undefined || !!exhibit.review,
+  );
   const [sharing, setSharing] = useState<{
     matterId: string;
     options: SharingOptions;
   }>();
+  const sharingOpener = useFocusReturn(!!working || !!sharing);
   const [retry, setRetry] = useState(0);
   useLayoutEffect(
     () => startWritingSession?.(),
@@ -279,7 +292,14 @@ export default function Editor({
     setBridgeReady(false);
     const mount = document.createElement("div");
     mount.id = `euro-office-${crypto.randomUUID()}`;
-    holder.current!.replaceChildren(mount);
+    const container = holder.current!;
+    container.replaceChildren(mount);
+    // Euro-Office creates the frame itself and can replace it during startup.
+    const frames = new MutationObserver(() => {
+      for (const frame of container.querySelectorAll("iframe"))
+        frame.title = "Éditeur Word Euro-Office";
+    });
+    frames.observe(container, { childList: true, subtree: true });
     function message(e: MessageEvent) {
       if (
         e.origin !== window.location.origin ||
@@ -421,6 +441,7 @@ export default function Editor({
     return () => {
       cancelled = true;
       clearTimeout(timeout);
+      frames.disconnect();
       window.removeEventListener("message", message);
       editor.current?.destroyEditor();
       editor.current = null;
@@ -617,7 +638,17 @@ export default function Editor({
       type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     });
   }
-  async function checkCurrent(kind: "exhibits" | "act" = "exhibits") {
+  async function locateFinding(occurrence: ExhibitOccurrence) {
+    const found = await call("locateExhibit", undefined, undefined, occurrence);
+    // A successful jump hands control to Word instead of the toolbar.
+    if (found) checkOpener.current = null;
+    return found;
+  }
+  async function checkCurrent(
+    kind: "exhibits" | "act",
+    opener: HTMLButtonElement,
+  ) {
+    checkOpener.current = opener;
     setWorking(
       kind === "act"
         ? "Contrôle de cohérence de l’acte…"
@@ -668,7 +699,8 @@ export default function Editor({
       if (!writingSession.aborted) setError((e as Error).message);
     }
   }
-  async function chooseMatter(matterId: string) {
+  async function chooseMatter(control: HTMLSelectElement) {
+    const matterId = control.value;
     if (!savedDraft && draft.matterId && draft.matterId !== matterId) {
       try {
         await api("/matters/" + draft.matterId + "/transfer", { matterId });
@@ -682,6 +714,7 @@ export default function Editor({
       onChange({ ...draft, matterId });
       return;
     }
+    sharingOpener.current = control;
     setWorking("destination");
     setError("");
     try {
@@ -719,7 +752,7 @@ export default function Editor({
             aria-label="Dossier du document"
             value={draft.matterId}
             disabled={readOnly || !!working}
-            onChange={(e) => void chooseMatter(e.target.value)}
+            onChange={(e) => void chooseMatter(e.currentTarget)}
           >
             <option value="">Sans dossier</option>
             {matters.map((m) => (
@@ -800,7 +833,9 @@ export default function Editor({
             title="Vérifier les pièces citées"
             aria-label="Vérifier les pièces citées"
             disabled={!draft.matterId || !!working || (ready && !bridgeReady)}
-            onClick={() => void checkCurrent()}
+            onClick={(event) =>
+              void checkCurrent("exhibits", event.currentTarget)
+            }
           >
             <Quotes />
             <span>Vérifier les pièces</span>
@@ -809,7 +844,7 @@ export default function Editor({
             title="Contrôler la cohérence de l’acte"
             aria-label="Contrôler la cohérence de l’acte"
             disabled={!!working || (ready && !bridgeReady)}
-            onClick={() => void checkCurrent("act")}
+            onClick={(event) => void checkCurrent("act", event.currentTarget)}
           >
             <ListChecks />
           </button>
@@ -970,11 +1005,7 @@ export default function Editor({
         <ExhibitCheck
           review={exhibit.review}
           close={exhibit.close}
-          onLocate={
-            bridgeReady
-              ? (o) => call("locateExhibit", undefined, undefined, o)
-              : undefined
-          }
+          onLocate={bridgeReady ? locateFinding : undefined}
         />
       )}
       {actText !== undefined && (
@@ -983,11 +1014,7 @@ export default function Editor({
           text={actText.text}
           marks={actText}
           onClose={() => setActText(undefined)}
-          onLocate={
-            bridgeReady
-              ? (o) => call("locateExhibit", undefined, undefined, o)
-              : undefined
-          }
+          onLocate={bridgeReady ? locateFinding : undefined}
         />
       )}
       {clausesOpen && (
@@ -1020,6 +1047,8 @@ export default function Editor({
         />
       )}
       <aside
+        ref={assistantPanel}
+        tabIndex={-1}
         id="writing-assistant"
         aria-label="Assistant de rédaction"
         className="writing-assistant"
@@ -1236,7 +1265,9 @@ export default function Editor({
                   setError("");
                   setWorking("Insertion de la proposition…");
                   if ((await call("append", markdownHtml(answer))) !== true)
-                    throw new Error("Euro-Office n’a pas confirmé l’insertion.");
+                    throw new Error(
+                      "Euro-Office n’a pas confirmé l’insertion.",
+                    );
                   if (!writingSession.aborted) onChange(live.current.draft);
                 } catch (e) {
                   if (!writingSession.aborted) setError((e as Error).message);

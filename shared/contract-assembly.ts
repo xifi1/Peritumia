@@ -54,7 +54,14 @@ export const assemblyFieldLimit = 400;
 export const assemblyAnswerLimit = 10_000;
 export const assemblyClauseLimit = 100_000;
 
+export type PreparationRevision = {
+  userId: string;
+  workspaceId: string;
+  revision: number;
+};
 export type ContractAssemblyRequest = {
+  inputDraft?: PreparationRevision;
+  workflowDraft?: PreparationRevision;
   templateId: string;
   guideRevision?: number;
   matterId: string;

@@ -10,6 +10,7 @@ import {
   type WorkflowTemplate,
 } from "../shared/workflows";
 import { currentAccess } from "./access";
+import { inputDraftRevision, consumeInputDraft } from "./input-drafts";
 import { htmlToWord } from "./office";
 import { get, saveDraft, policyFor } from "./store";
 import { mayExport, requireMatterExport } from "./matter-policy";
@@ -18,6 +19,7 @@ import { workflowSchema } from "./workflows";
 
 const notFound = () => new PublicError("Modèle Word introuvable.", 404);
 const requestSchema = z.object({
+  inputDraft: inputDraftRevision.optional(),
   answers: workflowSchema.shape.answers,
   matterId: z.union([z.uuid(), z.literal("")]),
   temporary: z.boolean().optional(),
@@ -131,8 +133,13 @@ export async function createTemplateWordDraft(
   input: unknown,
 ) {
   currentAccess(true);
-  const { answers, matterId, temporary, contentHtml } =
+  const { answers, matterId, temporary, contentHtml, inputDraft } =
     requestSchema.parse(input);
+  if (inputDraft && (temporary || contentHtml !== undefined))
+    throw new PublicError(
+      "Cette fiche ne correspond pas à une création de trame enregistrée.",
+      400,
+    );
   function checkMatter() {
     currentAccess(true);
     if (matterId && !get("matters", matterId))
@@ -166,6 +173,18 @@ export async function createTemplateWordDraft(
     html,
     updatedAt: new Date().toISOString(),
   };
-  saveDraft(draft, buffer);
+  saveDraft(
+    draft,
+    buffer,
+    inputDraft
+      ? () =>
+          consumeInputDraft(
+            "workflow:" + templateId,
+            matterId,
+            inputDraft.revision,
+            inputDraft,
+          )
+      : undefined,
+  );
   return draft;
 }

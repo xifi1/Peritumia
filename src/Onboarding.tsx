@@ -27,6 +27,8 @@ export default function Onboarding({
   onIdentityChange,
   status,
   aiPanel,
+  aiStatus,
+  storageLocation,
   connectionBusy,
   onOpenlegiChange,
   onClose,
@@ -38,6 +40,8 @@ export default function Onboarding({
   onIdentityChange: (value: Identity) => void;
   status?: Status;
   aiPanel: ReactNode;
+  aiStatus: string;
+  storageLocation: string;
   connectionBusy: boolean;
   onOpenlegiChange: (value: OpenlegiStatus) => void;
   onClose: () => void;
@@ -80,10 +84,6 @@ export default function Onboarding({
   const canManage = identity.workspace.role === "admin";
   const readOnly = identity.workspace.role === "reader";
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
-  const aiConfigured =
-    status &&
-    (status.openaiOAuth?.connected ||
-      Object.values(status.keys).some((key) => key[scope]));
   const locked = busy || connectionBusy;
   useEffect(() => {
     heading.current?.focus();
@@ -323,6 +323,7 @@ export default function Onboarding({
               </p>
             )}
             <OpenlegiSettings
+              storageLocation={storageLocation}
               status={status?.openlegi}
               canManage={canManage}
               team={scope === "team"}
@@ -378,12 +379,7 @@ export default function Onboarding({
                 Espace : {identity.workspace.name} (
                 {scope === "team" ? "cabinet" : "individuel"})
               </li>
-              <li>
-                IA :{" "}
-                {aiConfigured
-                  ? "connexion enregistrée, modèle à vérifier dans les réglages"
-                  : "à configurer"}
-              </li>
+              {!readOnly && <li>{aiStatus}</li>}
               <li>
                 Openlegi :{" "}
                 {status?.openlegi.connected

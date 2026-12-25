@@ -17,6 +17,7 @@ import { findWorkflow, type WorkflowTemplate } from "../shared/workflows";
 import { currentAccess, requireAdmin } from "./access";
 import { listClauses, publishedClause } from "./clauses";
 import { PublicError } from "./public-error";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import { db } from "./store";
 import { getTeamTemplate } from "./team-templates";
 
@@ -31,6 +32,7 @@ const target = z.strictObject({
   id: z.uuid(),
 });
 const change = z.strictObject({
+  inputDraft: inputDraftRevision.optional(),
   expected: z.int().nonnegative(),
   rules: z.strictObject({
     required: z.array(target).max(34),
@@ -161,11 +163,18 @@ function validateRules(template: WorkflowTemplate, rules: GuideRules) {
 export function saveClauseGuide(id: string, input: unknown): GuideAccess {
   const { workspaceId } = requireAdmin();
   const template = findTemplate(id);
-  const { expected, rules } = change.parse(input);
+  const { expected, rules, inputDraft } = change.parse(input);
   db.exec("BEGIN IMMEDIATE");
   try {
     const { revision, ...previous } = readGuide(workspaceId, id);
     const encoded = JSON.stringify(rules);
+    if (expected === revision && inputDraft)
+      consumeInputDraft(
+        "clause-guide:" + id,
+        "",
+        inputDraft.revision,
+        inputDraft,
+      );
     if (
       encoded === JSON.stringify(previous) &&
       (expected === revision || expected + 1 === revision)

@@ -29,6 +29,7 @@ export type AgentReport = {
   count: number;
   text: string;
   started: boolean;
+  procedureId?: string;
   reviewed: boolean;
   draftId?: string;
 };

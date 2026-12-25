@@ -1,0 +1,21 @@
+.modal > .barreau-form {
+  padding: var(--modal-inset);
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.barreau-form .barreau-files {
+  margin: 0;
+}
+.barreau-form .barreau-files li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+.barreau-form .barreau-files .text-button {
+  justify-self: start;
+}
+.barreau-form .modal-footer {
+  flex-wrap: wrap;
+  margin-top: 0;
+  padding-top: 16px;
+}

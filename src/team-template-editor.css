@@ -1,0 +1,38 @@
+.team-template-editor,
+.team-template-editor .template-field {
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.team-template-editor :is(button, .template-file-picker, label) {
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+}
+#root .team-template-editor .template-check > input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+.team-template-editor :is(h3, [role="alert"]):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.team-template-editor :is(input, button, select, textarea) {
+  scroll-margin-block: 12px;
+}
+@media (max-width: 600px) {
+  .team-template-editor .modal-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .team-template-editor .modal-footer button,
+  .team-template-editor .template-insertion button {
+    width: 100%;
+  }
+  .team-template-editor :is(button, summary, .template-file-picker),
+  .team-template-editor .template-row-actions .text-button {
+    min-height: 44px;
+  }
+  .team-template-editor .template-editor-nav {
+    gap: 6px 12px;
+  }
+}

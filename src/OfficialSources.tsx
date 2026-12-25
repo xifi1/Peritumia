@@ -10,10 +10,15 @@ import {
   type OfficialResults,
 } from "../shared/official-sources";
 import { api } from "./api";
-import { Busy, Modal } from "./components";
+import { Busy, focusRow, Modal } from "./components";
 import { useInputDraft } from "./inputDrafts";
 import type { Matter } from "./types";
 import "./judilibre.css";
+
+// Keep the preview and the date in the exported citation in the same zone.
+const consulted = (timestamp: string) =>
+  new Date(timestamp).toLocaleString("fr-FR", { timeZone: "Europe/Paris" }) +
+  " (Paris)";
 
 type Props = {
   matterId: string;
@@ -55,9 +60,11 @@ export default function OfficialSources({
     edit,
   );
   const info = officialCollections[values.collection];
-  const valid = officialQuery.safeParse({ ...values, reviewed: true }).success;
+  const parsed = officialQuery.safeParse({ ...values, reviewed: true });
+  const valid = parsed.success;
+  const query = useRef<HTMLInputElement>(null);
   async function search() {
-    if (!reviewed || working || !valid) return;
+    if (!reviewed || working || !valid || !autosave.ready) return;
     confirm(false);
     fail("");
     list(undefined);
@@ -74,6 +81,7 @@ export default function OfficialSources({
       if (c.signal.aborted) return;
       if (
         data.collection !== values.collection ||
+        data.query !== parsed.data.query ||
         data.records.some((r) => officialLink(data.collection, r.url) !== r.url)
       )
         throw new Error(
@@ -104,12 +112,13 @@ export default function OfficialSources({
               Fonds documentaire
               <select
                 value={values.collection}
-                onChange={(e) =>
+                onChange={(e) => {
                   edit({
                     collection: e.target.value as OfficialCollection,
                     query: "",
-                  })
-                }
+                  });
+                  query.current?.focus();
+                }}
               >
                 {Object.entries(officialCollections).map(([v, d]) => (
                   <option key={v} value={v}>
@@ -121,6 +130,7 @@ export default function OfficialSources({
             <label>
               {info.label}
               <input
+                ref={query}
                 maxLength={128}
                 placeholder={info.example}
                 value={values.query}
@@ -169,20 +179,19 @@ export default function OfficialSources({
       </form>
       {working && <Busy text={"Consultation de " + info.title + "…"} />}
       {error && (
-        <p role="alert" className="judi-alert">
+        <p role="alert" className="judi-alert" ref={focusRow} tabIndex={-1}>
           {error}
         </p>
       )}
       {results && (
         <>
-          <p className="judi-meta" role="status">
+          <p className="judi-meta" role="status" ref={focusRow} tabIndex={-1}>
             {results.records.length
               ? results.records.length +
                 " publication" +
                 (results.records.length > 1 ? "s" : "")
               : "Aucune publication trouvée"}{" "}
-            · {info.title} ·{" "}
-            {new Date(results.checkedAt).toLocaleString("fr-FR")}
+            · {info.title} · {consulted(results.checkedAt)}
           </p>
           {results.records.map((source) => (
             <article className="judi-hit" key={source.url}>
@@ -240,10 +249,13 @@ function OfficialReader({
   const [mid, target] = useState(matterId);
   const [selection, select] = useState("");
   const body = useRef<HTMLTextAreaElement>(null);
+  const link = useRef<HTMLAnchorElement>(null);
   const [verified, confirm] = useState(false);
   const [working, work] = useState(false);
+  const [error, fail] = useState("");
   useEffect(() => {
     const field = body.current;
+    (field ?? link.current)?.focus();
     if (!field) return;
     const update = () => {
       if (document.activeElement !== field) return;
@@ -260,13 +272,17 @@ function OfficialReader({
   }, []);
   // Blurring a read-only textarea can emit another selection event for
   // the same range. Only a change of excerpt invalidates the review.
-  useEffect(() => confirm(false), [selection]);
+  useEffect(() => {
+    confirm(false);
+    fail("");
+  }, [selection]);
   const info = officialCollections[results.collection];
   const citation = officialCitation(results, record, selection);
   const allowed = !mid || matters.some((m) => m.id === mid);
   async function save() {
     if (!citation || !verified || !create || working || !allowed) return;
     work(true);
+    fail("");
     try {
       if (
         await create(
@@ -276,6 +292,12 @@ function OfficialReader({
         )
       )
         close();
+      else
+        fail(
+          "La création n’a pas abouti. Vérifiez le dossier de destination avant de réessayer.",
+        );
+    } catch (e) {
+      fail((e as Error).message);
     } finally {
       work(false);
     }
@@ -284,6 +306,7 @@ function OfficialReader({
     <Modal
       title={"Référence " + info.title}
       wide
+      closeDisabled={working}
       onClose={() => {
         if (!working) close();
       }}
@@ -293,10 +316,11 @@ function OfficialReader({
           <h3>{record.title}</h3>
           <p className="judi-meta">
             {record.date && record.date + " · "}Consulté le{" "}
-            {new Date(results.checkedAt).toLocaleString("fr-FR")}
+            {consulted(results.checkedAt)}
           </p>
         </header>
         <a
+          ref={link}
           target="_blank"
           rel="noopener noreferrer"
           href={record.url}
@@ -315,6 +339,7 @@ function OfficialReader({
             </p>
             <textarea
               readOnly
+              disabled={working}
               className={
                 record.text.length < 240
                   ? "judi-decision judi-short"
@@ -351,6 +376,7 @@ function OfficialReader({
                 onChange={(e) => {
                   target(e.target.value);
                   confirm(false);
+                  fail("");
                 }}
               >
                 <option value="">Sans dossier</option>
@@ -370,11 +396,22 @@ function OfficialReader({
             <label className="search-toggle">
               <input
                 type="checkbox"
+                disabled={working}
                 checked={verified}
                 onChange={(e) => confirm(e.target.checked)}
               />
               J’ai vérifié la référence et sa version sur le portail officiel.
             </label>
+            {error && (
+              <p
+                role="alert"
+                className="judi-alert"
+                tabIndex={-1}
+                ref={focusRow}
+              >
+                {error}
+              </p>
+            )}
             <div className="judi-actions">
               <button
                 className="primary"

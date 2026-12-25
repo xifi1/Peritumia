@@ -3,6 +3,98 @@ import { cabinetTest as test, expect, register } from "./fixtures";
 
 const headers = { "x-peritumia-client": "local" };
 
+test("À traiter · conserver le clavier après une échéance, sans le reprendre pendant une actualisation", async ({
+  page,
+}) => {
+  const post = async (path: string, data: unknown) => {
+    const response = await page.request.post("/api" + path, { headers, data });
+    expect(response.ok(), await response.text()).toBeTruthy();
+    return response.json();
+  };
+  const matter = await post("/matters", {
+    title: "Échéances fictives",
+    client: "Client fictif",
+    area: "Civil",
+    visibility: "private",
+  });
+  const imported = await page.request.post("/api/import", {
+    headers,
+    multipart: {
+      matterId: matter.id,
+      file: {
+        name: "planning.txt",
+        mimeType: "text/plain",
+        buffer: Buffer.from("Dates fictives du dossier."),
+      },
+    },
+  });
+  expect(imported.ok()).toBeTruthy();
+  const piece = await imported.json();
+  const path = "/matters/" + matter.id + "/deadlines";
+  const { currentUserId } = await (
+    await page.request.get("/api" + path + "/members", { headers })
+  ).json();
+  for (const n of [1, 2, 3])
+    await post(path, {
+      id: randomUUID(),
+      expected: 0,
+      content: {
+        title: "Tâche " + n,
+        dueDate: "2020-04-0" + n,
+        assigneeId: currentUserId,
+        pieceId: piece.id,
+        page: 1,
+        reminderDays: null,
+        completed: false,
+      },
+    });
+
+  await page.goto("/app");
+  const list = page.getByRole("region", { name: "À traiter", exact: true });
+  const refresh = list.getByRole("button", { name: "Actualiser", exact: true });
+  const task = (n: number) =>
+    list.getByRole("button", {
+      name: new RegExp("Traiter l’échéance · Tâche " + n),
+    });
+  const dialog = page.getByRole("dialog", { name: "Traiter l’échéance" });
+  const finish = dialog.getByRole("button", {
+    name: "Marquer l’échéance comme traitée",
+  });
+  await task(1).press("Enter");
+  await finish.press("Enter");
+  await expect(task(1)).toHaveCount(0);
+  await expect(task(2)).toBeFocused();
+  await expect(task(2)).toBeInViewport();
+
+  // Hold the refresh until the user moves to a different button.
+  await page.keyboard.press("Enter");
+  await expect(finish).toBeEnabled();
+  let release!: () => void;
+  const gate = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route("**/api/pending-actions", async (route) => {
+    await gate;
+    await route.continue();
+  });
+  try {
+    await finish.press("Enter");
+    await expect(dialog).toBeHidden();
+    await refresh.focus();
+  } finally {
+    release();
+  }
+  await expect(task(2)).toHaveCount(0);
+  await expect(refresh).toBeFocused();
+  await page.unroute("**/api/pending-actions");
+
+  await task(3).press("Enter");
+  await finish.press("Enter");
+  await expect(list).toContainText("Tout est à jour.");
+  await expect(refresh).toBeFocused();
+  await expect(refresh).toBeInViewport();
+});
+
 test("Traiter un visa, un dépôt et une échéance de trois dossiers depuis l’accueil", async ({
   context,
   browser,
@@ -170,11 +262,13 @@ test("Traiter un visa, un dépôt et une échéance de trois dossiers depuis l�
       .getByRole("button", { name: "Marquer l’échéance comme traitée" })
       .click();
     await expect(action(/Traiter l’échéance/)).toHaveCount(0);
+    await expect(action(/Examiner la pièce/)).toBeFocused();
     await action(/Examiner la pièce/).click();
     const deposit = page.getByRole("dialog", { name: "Examiner la pièce" });
     await expect(deposit).toContainText("attestation.txt");
     await deposit.getByRole("button", { name: "Accepter au dossier" }).click();
     await expect(actions).toContainText("Tout est à jour.");
+    await expect(action(/Actualiser/)).toBeFocused();
     await page.reload();
     await expect(actions).toContainText("Tout est à jour.");
     const remaining = await (

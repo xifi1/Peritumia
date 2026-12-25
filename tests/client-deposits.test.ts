@@ -16,7 +16,7 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   await import("../server/auth");
   const { db, put, list } = await import("../server/store");
   const { pendingActions } = await import("../server/pending-actions");
-  const { saveRequest, clientFollowup } =
+  const { saveRequest, removeRequest, clientFollowup } =
     await import("../server/client-followup");
   const {
     createDepositLink,
@@ -235,6 +235,34 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
   await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
   await t.test(
+    "Un dépôt à vérifier empêche de marquer le justificatif reçu ou de le retirer",
+    () => {
+      assert.deepEqual(
+        run(() => saveRequest(matter, { ...b, expected: 0 })),
+        b,
+      );
+      assert.throws(
+        () =>
+          run(() =>
+            saveRequest(matter, { ...b, expected: b.revision, received: true }),
+          ),
+        { status: 409, message: /Dépôts clients/ },
+      );
+      assert.throws(() => run(() => removeRequest(matter, b.id, b.revision)), {
+        status: 409,
+        message: /Dépôts clients/,
+      });
+      assert.deepEqual(
+        run(() => clientFollowup(matter)).requests.find((r) => r.id === b.id),
+        b,
+      );
+      assert.deepEqual(
+        run(() => reviewFile(matter, slot2.id, r2)).bytes,
+        bytes,
+      );
+    },
+  );
+  await t.test(
     "L’accueil respecte l’accès au dossier et reconnaît les dépôts sans date",
     () => {
       const actions = run(pendingActions);
@@ -351,13 +379,24 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
     run(() => reviewFile(matter, s.id, priorReceipt)).bytes,
     doc,
   );
-  run(() =>
-    saveRequest(matter, {
-      ...c,
-      expected: c.revision,
-      provider: "Madame Martin",
-    }),
+  const changeProvider = () =>
+    run(() =>
+      saveRequest(matter, {
+        ...c,
+        expected: c.revision,
+        provider: "Madame Martin",
+      }),
+    );
+  assert.throws(changeProvider, { status: 409, message: /Dépôts clients/ });
+  assert.equal(depositPortal(link2.token).items[0].state, "pending");
+  assert.deepEqual(
+    run(() => reviewFile(matter, s.id, priorReceipt)).bytes,
+    doc,
   );
+  run(() =>
+    requestDepositCopy(matter, s.id, priorReceipt, "Document incomplet."),
+  );
+  const updated = changeProvider();
   assert.equal(depositPortal(link2.token).items[0].state, "closed");
   assert.equal(
     db.prepare("SELECT bytes FROM client_deposit_items WHERE id=?").get(s.id)!
@@ -371,6 +410,13 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   await assert.rejects(
     receiveDeposit(link2.token, s.id, randomUUID(), "note.txt", bytes),
     /changé/,
+  );
+  assert.throws(() => run(() => removeRequest(matter, c.id, c.revision)), {
+    status: 409,
+  });
+  run(() => removeRequest(matter, updated.id, updated.revision));
+  assert.ok(
+    !run(() => clientFollowup(matter)).requests.some((r) => r.id === c.id),
   );
   db.prepare(
     "UPDATE client_deposit_links SET expires_at='2001-02-01' WHERE id=?",

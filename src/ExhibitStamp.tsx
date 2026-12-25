@@ -8,6 +8,7 @@ import { stampPositions, type Stamp } from "../shared/exhibit-stamp";
 import { Modal } from "./components";
 import { api, uploadForm } from "./api";
 import { downloadCaseFile } from "./CaseExport";
+import "./litigation.css";
 
 type Preview = { page: number; total: number; image: string };
 const available = (f: DeliverySource) =>
@@ -122,6 +123,7 @@ export default function ExhibitStamp({
     <Modal
       title="Tamponner les pièces PDF"
       wide
+      workspace
       onClose={() => {
         if (!busy) onClose();
       }}
@@ -173,9 +175,11 @@ export default function ExhibitStamp({
                       setPreview(undefined);
                     }
                   }}
-                />{" "}
-                N° {file.number} · {file.label} · Bordereau sous «{" "}
-                {file.exportLabel} »
+                />
+                <span>
+                  N° {file.number} · {file.label} · Bordereau sous «{" "}
+                  {file.exportLabel} »
+                </span>
               </label>
               {file.state === "missing" &&
                 (readOnly ? (

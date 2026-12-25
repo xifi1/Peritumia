@@ -93,6 +93,10 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     /clamav:1\.\d+\.\d+/,
     "clamav:latest",
   );
+  const clamav = "deploy/images/clamav/Dockerfile";
+  rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
+  rejected(clamav, /FROM upstream AS runtime/, "FROM build AS runtime");
+  rejected(clamav, /ADD --checksum=sha256:[a-f0-9]{64}/, "ADD");
   rejected(
     "deploy/images/caddy/Dockerfile",
     /(caddy:\S+?)@sha256:[a-f0-9]{64}/,
@@ -112,6 +116,24 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     "third-party/euro-office-source.json",
     /"path": "core"/,
     '"path": "server"',
+  );
+  // The upstream build checks out two repositories separately from the tag.
+  // Reject a substituted build commit, a changed Git reference or an extra override.
+  const ledger = "third-party/euro-office-source.json";
+  rejected(
+    ledger,
+    /("path": "dictionaries",\s*"commit": ")[a-f0-9]{40}/,
+    "$1" + "f".repeat(40),
+  );
+  rejected(
+    ledger,
+    /("tagSubmoduleDifferences": \{\s*"dictionaries": ")[a-f0-9]{40}/,
+    "$1" + "f".repeat(40),
+  );
+  rejected(
+    ledger,
+    /"tagSubmoduleDifferences": \{/,
+    '"tagSubmoduleDifferences": {"core": "' + "f".repeat(40) + '",',
   );
   rejected("THIRD_PARTY_NOTICES.md", /Caddy 2\.\d+\.\d+/, "Caddy 2.0.0");
 });

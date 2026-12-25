@@ -40,7 +40,13 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · v0.1.0-rc.2");
+  await expect(release).toContainText("En préparation · 0.1.0-rc.3");
+  await expect(
+    release.getByRole("link", { name: "Construire la RC3" }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/xifi1/Peritumia/blob/release/0.1.0-rc.3/docs/rc3.md",
+  );
   await expect(page.locator(".lp-providers")).toContainText(
     "Aucun modèle n’est présélectionné",
   );

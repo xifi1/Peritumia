@@ -1,7 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { InpiEnvironment, InpiStatus } from "../shared/inpi";
 import { api } from "./api";
-import { Busy } from "./components";
+import { Busy, focusRow } from "./components";
 import "./company-search.css";
 
 export const inpiEnvironments = {
@@ -49,17 +49,28 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState(false);
+  const remove = useRef<HTMLButtonElement>(null);
   const [busy, setBusy] = useState<"save" | "test" | "delete">();
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
-  function clear() {
+  function clearCredentials() {
     setUsername("");
     setPassword("");
-    setEnvironment(undefined);
+  }
+  function cancelRemoval() {
+    setConfirm(false);
+    requestAnimationFrame(() => remove.current?.focus());
   }
   const valid = !!username.trim() && !!password.trim();
   async function run(action: "save" | "test" | "delete") {
-    if (!status || !canManage || busy || (action === "save" && !valid)) return;
+    if (
+      !status ||
+      !canManage ||
+      busy ||
+      (action !== "delete" && confirm) ||
+      (action === "save" && !valid)
+    )
+      return;
     setBusy(action);
     setConfirm(false);
     setNotice("");
@@ -82,6 +93,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
         action === "save" ? "POST" : "DELETE",
       );
       setStatus(next);
+      setEnvironment(undefined);
       setNotice(
         action === "delete"
           ? "Connexion INPI supprimée de cet espace."
@@ -95,7 +107,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
           : message,
       );
     } finally {
-      if (action !== "test") clear();
+      if (action !== "test") clearCredentials();
       setBusy(undefined);
     }
   }
@@ -125,7 +137,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
               <button
                 type="button"
                 className="secondary"
-                disabled={!!busy}
+                disabled={!!busy || confirm}
                 onClick={() => void run("test")}
               >
                 {busy === "test"
@@ -134,9 +146,18 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
               </button>
             )}
           </div>
-          {notice && <p role="status">{notice}</p>}
+          {notice && (
+            <p role="status" tabIndex={-1} ref={focusRow}>
+              {notice}
+            </p>
+          )}
           {error && (
-            <p role="alert" className="company-error">
+            <p
+              role="alert"
+              className="company-error"
+              tabIndex={-1}
+              ref={focusRow}
+            >
               {error}
             </p>
           )}
@@ -162,7 +183,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
                     <select
                       value={environment ?? status.environment}
                       onChange={(e) => {
-                        clear();
+                        clearCredentials();
                         setNotice("");
                         setError("");
                         setEnvironment(e.target.value as InpiEnvironment);
@@ -179,6 +200,8 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
                     Identifiant INPI
                     <input
                       required
+                      type="email"
+                      maxLength={254}
                       autoComplete="off"
                       spellCheck={false}
                       autoCapitalize="none"
@@ -191,6 +214,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
                     <input
                       required
                       type="password"
+                      maxLength={2048}
                       autoComplete="off"
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
@@ -213,7 +237,16 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
               </form>
               {status.configured &&
                 (confirm ? (
-                  <div className="company-controls">
+                  <div
+                    className="company-controls"
+                    onKeyDown={(event) => {
+                      if (event.key === "Escape") {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        cancelRemoval();
+                      }
+                    }}
+                  >
                     <p>
                       Les membres de cet espace ne pourront plus interroger
                       l’INPI. Les pièces déjà importées resteront dans les
@@ -222,7 +255,8 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
                     <button
                       type="button"
                       className="secondary"
-                      onClick={() => setConfirm(false)}
+                      ref={focusRow}
+                      onClick={cancelRemoval}
                     >
                       Annuler
                     </button>
@@ -239,6 +273,7 @@ export default function InpiSettings({ canManage }: { canManage: boolean }) {
                     type="button"
                     className="text-button"
                     disabled={!!busy}
+                    ref={remove}
                     onClick={() => {
                       setConfirm(true);
                       setNotice("");

@@ -156,6 +156,105 @@ test("Saisies automatiques privées par compte, espace, dossier et formulaire", 
       [matterId],
     );
   });
+  await t.test(
+    "Supprimer un agent retire seulement sa saisie de modification",
+    async () => {
+      const { changeAgent, setupAgents } = await import("../server/agents");
+      setupAgents();
+      const id = randomUUID();
+      const plan = {
+        name: "Suivi de pièces",
+        source: "pieces",
+        rhythm: "change",
+        terms: "",
+        days: 7,
+        instruction: "",
+        template: "",
+        revision: 0,
+        assignee: owner.userId,
+        automatic: false,
+      };
+      const edit = { ...scope, key: "local-agent:" + id };
+      const creation = { ...scope, key: "local-agent" };
+      const sibling = randomUUID();
+      const otherEdit = { ...scope, key: "local-agent:" + sibling };
+      const remove = { action: "remove", id, version: 1 };
+      const forbid = (form: typeof edit, revision = 0) =>
+        assert.throws(() => saveInputDraft({ ...form, revision, values }), {
+          status: 409,
+        });
+      runWithAccess(owner, () => {
+        for (const agentId of [id, sibling])
+          changeAgent(matterId, { action: "create", id: agentId, plan });
+        for (const form of [edit, creation, otherEdit])
+          saveInputDraft({ ...form, revision: 0, values });
+        const another = { id: randomUUID(), visibility: "team" };
+        const elsewhere = { id: randomUUID(), visibility: "team" };
+        put("matters", another);
+        runWithAccess(other, () => put("matters", elsewhere));
+        const foreign = [
+          [owner, { ...edit, matterId: another.id }],
+          [reader, { ...edit, userId: reader.userId }],
+          [
+            other,
+            { ...edit, workspaceId: other.workspaceId, matterId: elsewhere.id },
+          ],
+        ] as const;
+        // Older versions accepted any key. Even a matching key elsewhere belongs
+        // to that other form and must be left alone.
+        for (const [access, form] of foreign) {
+          runWithAccess(access, () => forbid(form));
+          db.prepare(
+            "INSERT INTO input_drafts(user_id, workspace_id, matter_id, form_key, revision, payload) VALUES(?, ?, ?, ?, 1, ?)",
+          ).run(
+            form.userId,
+            form.workspaceId,
+            form.matterId,
+            form.key,
+            JSON.stringify(values),
+          );
+        }
+
+        db.exec("BEGIN");
+        try {
+          changeAgent(matterId, remove);
+          assert.deepEqual(readInputDrafts(edit), {
+            revision: 2,
+            values: null,
+          });
+        } finally {
+          db.exec("ROLLBACK");
+        }
+        assert.deepEqual(readInputDrafts(edit), initial);
+        changeAgent(matterId, remove);
+        assert.deepEqual(readInputDrafts(edit), { revision: 2, values: null });
+        assert.equal(
+          draftIndex(identity).some(
+            (r) => r.key === edit.key && r.matterId === matterId,
+          ),
+          false,
+        );
+        for (const revision of [1, 2]) forbid(edit, revision);
+        for (const form of [creation, otherEdit])
+          assert.deepEqual(readInputDrafts(form), initial);
+        for (const [access, form] of foreign)
+          runWithAccess(access, () => {
+            assert.deepEqual(readInputDrafts(form), initial);
+            saveInputDraft({ ...form, revision: 1, values: null });
+          });
+        deleteMatter(another.id);
+        runWithAccess(other, () => deleteMatter(elsewhere.id));
+
+        // The first autosave can arrive when there was no draft to clear yet.
+        const late = randomUUID();
+        changeAgent(matterId, { action: "create", id: late, plan });
+        changeAgent(matterId, { ...remove, id: late });
+        const delayed = { ...scope, key: "local-agent:" + late };
+        forbid(delayed);
+        assert.deepEqual(readInputDrafts(delayed), empty);
+      });
+    },
+  );
   db.prepare("INSERT INTO matter_policies VALUES(?,?)").run(
     matterId,
     JSON.stringify({ members: [owner.userId] }),

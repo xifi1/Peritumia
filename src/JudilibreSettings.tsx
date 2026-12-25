@@ -1,7 +1,8 @@
 import { useState, useEffect, type FormEvent } from "react";
 import { Scales, Trash } from "@phosphor-icons/react";
 import type { JudilibreStatus } from "../shared/judilibre";
-import { Busy } from "./components";
+import { Busy, focusRow } from "./components";
+import RemovalButton from "./RemovalButton";
 import { api } from "./api";
 import "./judilibre.css";
 
@@ -104,7 +105,6 @@ function Connection({
   const [clientId, setClientId] = useState("");
   const [clientSecret, setClientSecret] = useState("");
   const [busy, setBusy] = useState<"save" | "test" | "delete">();
-  const [confirm, setConfirm] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const filled =
@@ -119,7 +119,6 @@ function Connection({
   function reset() {
     setError("");
     setNotice("");
-    setConfirm(false);
   }
   async function operate(action: "save" | "test" | "delete") {
     if (!canManage || busy) return;
@@ -202,12 +201,12 @@ function Connection({
         )}
       </div>
       {notice && (
-        <p role="status" className="judi-notice">
+        <p role="status" className="judi-notice" ref={focusRow} tabIndex={-1}>
           {notice}
         </p>
       )}
       {error && (
-        <p role="alert" className="judi-alert">
+        <p role="alert" className="judi-alert" ref={focusRow} tabIndex={-1}>
           {error}
         </p>
       )}
@@ -219,7 +218,7 @@ function Connection({
       ) : (
         <>
           <form onSubmit={submit} autoComplete="off">
-            <fieldset disabled={!!busy || confirm}>
+            <fieldset disabled={!!busy}>
               <legend>
                 {status.configured
                   ? "Remplacer les identifiants Judilibre"
@@ -322,41 +321,17 @@ function Connection({
           </form>
           {status.configured && (
             <div className="judi-actions">
-              {confirm ? (
-                <>
-                  <p>
-                    Les personnes qui utilisent cet espace ne pourront plus
-                    interroger Judilibre avec cette connexion.
-                  </p>
-                  <button
-                    type="button"
-                    className="secondary"
-                    onClick={() => setConfirm(false)}
-                  >
-                    Annuler
-                  </button>
-                  <button
-                    type="button"
-                    className="primary"
-                    onClick={() => void operate("delete")}
-                  >
-                    Confirmer la suppression
-                  </button>
-                </>
-              ) : (
-                <button
-                  type="button"
-                  className="text-button"
-                  disabled={!!busy}
-                  onClick={() => {
-                    reset();
-                    setConfirm(true);
-                  }}
-                >
-                  <Trash size={15} aria-hidden="true" /> Supprimer la connexion
-                  Judilibre
-                </button>
-              )}
+              <RemovalButton
+                title="Supprimer la connexion Judilibre ?"
+                detail="Les personnes qui utilisent cet espace ne pourront plus interroger Judilibre avec cette connexion."
+                action="Confirmer la suppression"
+                className="text-button"
+                disabled={!!busy}
+                onConfirm={() => void operate("delete")}
+              >
+                <Trash size={15} aria-hidden="true" /> Supprimer la connexion
+                Judilibre
+              </RemovalButton>
             </div>
           )}
         </>

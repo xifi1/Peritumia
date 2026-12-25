@@ -62,7 +62,7 @@ test("Cabinet fictif · reprise, commandes du dossier, filtres et clavier sur mo
     page.getByRole("heading", { name: /Exécution des décisions/ }).first(),
   ).toBeVisible();
   await page.setViewportSize({ width: 360, height: 800 });
-  await button("Recherche dans tout l’espace").click();
+  await button("Recherche et commandes").click();
   await input.fill(">");
   await input.press("ArrowDown");
   await expect(dialog.locator("[aria-selected=true]")).toContainText("Pièces");
@@ -71,7 +71,7 @@ test("Cabinet fictif · reprise, commandes du dossier, filtres et clavier sur mo
   ).toBeLessThanOrEqual(1);
   await input.press("Escape");
   await expect(dialog).toHaveCount(0);
-  await expect(button("Recherche dans tout l’espace")).toBeFocused();
+  await expect(button("Recherche et commandes")).toBeFocused();
   await page.keyboard.press("Meta+k");
   await input.fill(">facturation");
   await input.press("Enter");
@@ -379,11 +379,23 @@ test("Note renommée · copie rédigée séparément et contrôle de la version"
   await modal
     .getByLabel("Texte à communiquer")
     .fill("Votre demande sera examinée.");
-  await modal.getByRole("checkbox").check();
+  const reviewed = modal.getByRole("checkbox");
+  const createCopy = modal.getByRole("button", {
+    name: "Créer le projet relu",
+  });
+  await expect(createCopy).toBeDisabled();
+  await reviewed.check();
+  await expect(createCopy).toBeEnabled();
+  await modal
+    .getByLabel("Titre du nouveau projet")
+    .fill("Lettre revue et corrigée");
+  await expect(reviewed).not.toBeChecked();
+  await expect(createCopy).toBeDisabled();
+  await reviewed.check();
   const created = page.waitForResponse((r) =>
     r.url().endsWith("/reviewed-copy"),
   );
-  await modal.getByRole("button", { name: "Créer le projet relu" }).click();
+  await createCopy.click();
   const response = await created;
   expect(response.status(), await response.text()).toBe(201);
   const copy = await response.json();

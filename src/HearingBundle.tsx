@@ -10,6 +10,7 @@ import {
 import { approvalLabels } from "../shared/version-approvals";
 import HearingReport, { type HearingReportProps } from "./HearingReport";
 import type { Matter } from "./types";
+import "./matter-delivery.css";
 
 export default function HearingBundle({
   matter,
@@ -217,6 +218,7 @@ function Preparation({
     <Modal
       title="Préparer le dossier de plaidoirie"
       wide
+      workspace
       onClose={() => {
         if (!busy) close();
       }}
@@ -225,7 +227,7 @@ function Preparation({
         {autosave.status}
         <fieldset
           disabled={busy || !autosave.ready}
-          className="workflow-fields"
+          className="workflow-fields hearing-fields"
         >
           <label>
             Juridiction et chambre

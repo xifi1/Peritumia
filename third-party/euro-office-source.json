@@ -1,19 +1,19 @@
 {
-  "reviewedAt": "2026-12-12",
+  "reviewedAt": "2026-12-24",
   "image": "ghcr.io/euro-office/documentserver",
-  "tag": "v9.3.8",
-  "indexDigest": "sha256:0f19cb676d48f85b826e199ac9e773ea12130f7d32bfc9a45e86aea320441b8a",
-  "upstreamProvenanceRevision": "8f3597157ce1c91009f5bb9e20ffedb252742a92",
-  "source": "https://github.com/Euro-Office/DocumentServer/tree/8f3597157ce1c91009f5bb9e20ffedb252742a92",
-  "buildInstructions": "https://github.com/Euro-Office/DocumentServer/tree/8f3597157ce1c91009f5bb9e20ffedb252742a92/build",
+  "tag": "v9.3.10",
+  "indexDigest": "sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486",
+  "upstreamProvenanceRevision": "97b6f07887597602553b40d33b3c7914fbde897f",
+  "source": "https://github.com/Euro-Office/DocumentServer/tree/97b6f07887597602553b40d33b3c7914fbde897f",
+  "buildInstructions": "https://github.com/Euro-Office/DocumentServer/tree/97b6f07887597602553b40d33b3c7914fbde897f/build",
   "platformAttestations": {
-    "amd64": "sha256:2a3a158f4d877749eb49efa7e64a20f24f0988a59509ae7f66f9652f72edac73",
-    "arm64": "sha256:629a9f984d5bebcec66d28e059885f2ba0ac90f1958f7bf939c9d3637c0cef50"
+    "amd64": "sha256:0a8d749f181e512d6e0a8b4a1b48f0a302acd3558f0985641efc45148339f857",
+    "arm64": "sha256:31e8b9b97568305198422ac9722e2e911366e13f90d3fc1fb54d11a50bfeb5af"
   },
   "submodules": [
     {
       "path": "core",
-      "commit": "0c489c97a84c6dd896392de574a4c7e3913030a1"
+      "commit": "890992c74a2441a39c78ff5f1a3968893abd2485"
     },
     {
       "path": "core-fonts",
@@ -21,7 +21,7 @@
     },
     {
       "path": "dictionaries",
-      "commit": "0020f5ed5174e2a213171c4c7da9ec06ca140869"
+      "commit": "4743579990510ca71f443abf8a20d584d41be9dd"
     },
     {
       "path": "document-formats",
@@ -29,19 +29,19 @@
     },
     {
       "path": "document-server-integration",
-      "commit": "aedcb528d5f72bcbcf7a752760f70e0c355de636"
+      "commit": "558d2fa9fc69abd452545498516c9fae8a967fa8"
     },
     {
       "path": "document-server-package",
-      "commit": "7be57e6f967d6467e8a4923737533d4f97eb01ec"
+      "commit": "45d45807c7c94f0c198447ebe33bdc96061e6fe5"
     },
     {
       "path": "document-templates",
-      "commit": "40cc88d509bac3283539b80b9534a41191d7c4ff"
+      "commit": "84b70ef069a6306ff500a1a88591a1d1fd17f137"
     },
     {
       "path": "sdkjs",
-      "commit": "a1b8cac5d1bc575a0a28d8628d4bd30757b1e908"
+      "commit": "b1c27ea570055b409fe032f4b8a6548fc76e5b90"
     },
     {
       "path": "sdkjs-forms",
@@ -49,12 +49,16 @@
     },
     {
       "path": "server",
-      "commit": "2e7a2a131061b6cf867e18e9c8676d1623fd7308"
+      "commit": "540928f66862279090e8f60c6d8bad9423576520"
     },
     {
       "path": "web-apps",
-      "commit": "f8d4506c130d06f9939dee66f939e0e5bce13b99"
+      "commit": "b5346953a64173ba9236f44457c2e4e4a4c3e67c"
     }
   ],
+  "tagSubmoduleDifferences": {
+    "dictionaries": "0020f5ed5174e2a213171c4c7da9ec06ca140869",
+    "document-templates": "40cc88d509bac3283539b80b9534a41191d7c4ff"
+  },
   "limitation": "Upstream OCI provenance inspected; binary not independently rebuilt or compared."
 }

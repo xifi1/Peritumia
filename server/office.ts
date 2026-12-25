@@ -50,6 +50,7 @@ import {
 import type { Draft } from "../src/types";
 import { allowedOrigins } from "./runtime";
 import { workflowSchema } from "./workflows";
+import { officePluginSdk } from "./office-sdk";
 import { officeDownloadUrl } from "./office-urls";
 export { officeDownloadUrl } from "./office-urls";
 
@@ -785,12 +786,22 @@ officeBridge.use("/:id/:capability", (req, res, next) => {
     res.sendStatus(410);
   }
 });
+// The SDK loads both files even for a nonvisual plugin with no translation keys.
+const pluginTranslations = {
+  "translations/langs.json": ["fr-FR"],
+  "translations/fr-FR.json": {},
+};
 // A matched and successful read is activity. The bridge prefix also handles
 // unmatched URLs, so its authorization middleware must never renew a lease.
 officeBridge.get(
-  ["document.docx", "config.json", "index.html", "plugin.js", "sdk.js"].map(
-    (file) => "/:id/:capability/" + file,
-  ),
+  [
+    "document.docx",
+    "config.json",
+    "index.html",
+    "plugin.js",
+    "sdk.js",
+    ...Object.keys(pluginTranslations),
+  ].map((file) => "/:id/:capability/" + file),
   (_req, res, next) => {
     const s: OfficeSession = res.locals.officeSession;
     res.once("finish", () => {
@@ -908,6 +919,11 @@ officeBridge.get("/:id/:capability/plugin.js", (_req, res) =>
   res.sendFile(resolve("server/office-plugin.js")),
 );
 officeBridge.get("/:id/:capability/sdk.js", (_req, res) =>
-  res.sendFile(resolve("server/vendor/office-plugins.js")),
+  res.type("js").send(officePluginSdk),
 );
+for (const [file, content] of Object.entries(pluginTranslations)) {
+  officeBridge.get(`/:id/:capability/${file}`, (_req, res) =>
+    res.json(content),
+  );
+}
 officeBridge.use((_req, res) => res.sendStatus(404));

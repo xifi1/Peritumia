@@ -83,12 +83,29 @@
 .control-body [role="alert"] {
   color: #a63523;
 }
+.control-run p[data-step-target]:focus-visible {
+  outline: 2px solid #8b7854;
+  outline-offset: 4px;
+}
+.control-run .procedure-stop {
+  scroll-margin-block: 16px;
+}
+.procedure-stop .danger-text {
+  min-height: 36px;
+  font-size: 13px;
+}
 .control-body button {
   justify-self: start;
   max-width: 100%;
   white-space: normal;
 }
 @media (max-width: 600px) {
+  .control-run[data-procedure-id] {
+    gap: 10px;
+  }
+  .control-run .procedure-stop button {
+    min-height: 44px;
+  }
   .control-body fieldset,
   .control-run {
     padding: 10px;

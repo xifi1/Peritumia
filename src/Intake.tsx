@@ -1,12 +1,25 @@
-import { lazy, Suspense, useEffect, useState, type FormEvent } from "react";
+import {
+  lazy,
+  Suspense,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import {
   protectedCompanyName,
   type CompanySnapshot,
 } from "../shared/matter-companies";
 import { api, uploadForm, uploadPiece } from "./api";
 import { identifyDocument } from "../shared/office-intake";
-import { Modal } from "./components";
-import { useInputDraft, useResumeInput } from "./inputDrafts";
+import { focusRow, Modal } from "./components";
+import { DraftPreview } from "./ResumeWork";
+import {
+  useInputDraft,
+  useResumeInput,
+  type ResumeRequest,
+} from "./inputDrafts";
 import type { Matter } from "./types";
 import {
   decisionLabels,
@@ -22,7 +35,11 @@ import {
   type PartyRole,
 } from "../shared/intake";
 import "./intake.css";
-import { ContactQuestionnaires, TransferQuestionnaire } from "./Questionnaires";
+import {
+  ContactQuestionnaires,
+  TransferQuestionnaire,
+  useOpeningQuestionnaire,
+} from "./Questionnaires";
 
 const CompanySearch = lazy(() => import("./CompanySearch"));
 type PartyInput = {
@@ -51,6 +68,16 @@ type EditorProps = {
   onMatter?: (m: Matter) => void | Promise<void>;
   onSaved?: (f: IntakeSummary) => void;
 };
+async function saveDraft(draft: ReturnType<typeof useInputDraft>) {
+  if (!(await draft.flush()))
+    throw new Error(
+      "Vérifiez l’enregistrement du brouillon avant de continuer.",
+    );
+  const revision = draft.revision();
+  return revision !== undefined && draft.identity
+    ? { ...draft.identity, revision }
+    : undefined;
+}
 export function IntakeEditor({
   mode,
   team,
@@ -81,7 +108,15 @@ export function IntakeEditor({
     {},
   );
   const [visibility, setVisibility] = useState("private");
-  const [questionnaireId, setQuestionnaireId] = useState("");
+  const questionnaire = useOpeningQuestionnaire(
+    opening && !file?.matterId ? file?.id : undefined,
+  );
+  const questionnaireId = questionnaire.value;
+  const [confirmedParties, setConfirmedParties] = useState(false);
+  function chooseQuestionnaire(id: string) {
+    questionnaire.choose(id);
+    setConfirmedParties(false);
+  }
   const [expectedHash, setExpectedHash] = useState("");
   const [requestId, setRequestId] = useState(() => crypto.randomUUID());
   const draft = useInputDraft(
@@ -104,14 +139,40 @@ export function IntakeEditor({
       setTitle(saved.title);
       setArea(saved.area);
       setVisibility(saved.visibility);
-      setQuestionnaireId(saved.questionnaireId ?? "");
+      chooseQuestionnaire(saved.questionnaireId ?? "");
       setDocumentFields(saved.documentFields);
       setExpectedHash(saved.expectedHash);
       setRequestId(saved.requestId);
       setSource(undefined);
       change(saved.parties);
     },
+    { requireLoaded: true },
   );
+  const editorForm = useRef<HTMLFormElement>(null);
+  useLayoutEffect(() => {
+    editorForm.current
+      ?.querySelector<HTMLInputElement>(
+        opening ? 'input[name="title"]' : ".intake-person input",
+      )
+      ?.focus();
+  }, [opening]);
+  const addParty = useRef<HTMLButtonElement>(null);
+  const lastParty = useRef<HTMLInputElement>(null);
+  const focusParty = useRef<"add" | "remove" | null>(null);
+  useLayoutEffect(() => {
+    const action = focusParty.current;
+    if (!action) return;
+    focusParty.current = null;
+    const target = (action === "add" ? lastParty : addParty).current;
+    if (!target) return;
+    target.focus({ preventScroll: true });
+    // L’ajout décale le bouton qui servait d’ancre au défilement du dialogue.
+    const frame = requestAnimationFrame(() => {
+      if (target === document.activeElement)
+        target.scrollIntoView({ block: "center" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [values.length]);
   const missingCompany = values.some(
     ({ company }) =>
       company &&
@@ -162,6 +223,7 @@ export function IntakeEditor({
   function change(parties: PartyInput[]) {
     setValues(parties);
     setMatches(undefined);
+    setConfirmedParties(false);
     setError("");
   }
   function update(i: number, value: Partial<PartyInput>) {
@@ -207,6 +269,21 @@ export function IntakeEditor({
         );
       }))
   );
+  function validParties() {
+    const invalid = parties().findIndex(
+      (p) =>
+        !p.name ||
+        p.aliases.length > 12 ||
+        p.aliases.some((a) => a.length > 200),
+    );
+    if (invalid < 0) return true;
+    setError(
+      "Partie " +
+        (invalid + 1) +
+        " · Indiquez un nom, puis au maximum 12 autres noms de 200 caractères chacun.",
+    );
+    return false;
+  }
   async function check() {
     return await api<IntakeMatch[]>("/intake/preview", {
       parties: parties(),
@@ -215,6 +292,9 @@ export function IntakeEditor({
     });
   }
   async function verify() {
+    if (busy || !validParties()) return;
+    setMatches(undefined);
+    setConfirmedParties(false);
     setBusy(true);
     setError("");
     try {
@@ -225,9 +305,16 @@ export function IntakeEditor({
       setBusy(false);
     }
   }
+  const canSave =
+    !busy &&
+    draft.ready &&
+    !missingCompany &&
+    (!expectedHash || !!source) &&
+    questionnaire.ready &&
+    (!reconfirmParties || (!!matches && confirmedParties));
   async function save(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (missingCompany || (expectedHash && !source) || !draft.ready) return;
+    if (!canSave || !validParties()) return;
     const fields = new FormData(e.currentTarget);
     setBusy(true);
     setError("");
@@ -237,21 +324,21 @@ export function IntakeEditor({
         const found = await check();
         reviewed = found;
         setMatches(found);
-        if (found.length || reconfirmParties) {
+        if (found.length) {
           setError(
-            reconfirmParties
-              ? "Confirmez votre décision pour les parties modifiées."
-              : "Consultez les rapprochements avant de confirmer l’ouverture du dossier.",
+            "Consultez les rapprochements avant de confirmer l’ouverture du dossier.",
           );
           return;
         }
       }
+      const inputDraft = await saveDraft(draft);
       const payload = parties();
       if (opening) {
         const input = {
           ...Object.fromEntries(fields),
           client: payload[0].name,
           intake: {
+            inputDraft,
             parties: payload,
             contactId: file?.id,
             questionnaireId: questionnaireId || undefined,
@@ -290,33 +377,33 @@ export function IntakeEditor({
               },
             )
           : await api<Matter>("/matters", input);
-        void draft.clear();
+        draft.consumed(inputDraft?.revision);
         await onMatter?.(created);
       } else if (mode === "contact") {
-        onSaved?.(
-          await api<IntakeSummary>("/intake/contacts", {
-            id: requestId,
-            parties: payload,
-          }),
-        );
-        void draft.clear();
+        const created = await api<IntakeSummary>("/intake/contacts", {
+          id: requestId,
+          parties: payload,
+          inputDraft,
+        });
+        draft.consumed(inputDraft?.revision);
+        onSaved?.(created);
       } else {
         const path = file
           ? "/intake/files/" + file.id + "/parties"
           : "/intake/matters/" + matter!.id;
-        onSaved?.(
-          await api<IntakeSummary>(path, {
-            expected: file?.revision ?? 0,
-            parties: payload,
-            removedCompanies: file?.parties.flatMap((p) =>
-              p.company &&
-              !payload.some((n) => n.company?.siren === p.company?.siren)
-                ? [p.company.siren]
-                : [],
-            ),
-          }),
-        );
-        void draft.clear();
+        const updated = await api<IntakeSummary>(path, {
+          inputDraft,
+          expected: file?.revision ?? 0,
+          parties: payload,
+          removedCompanies: file?.parties.flatMap((p) =>
+            p.company &&
+            !payload.some((n) => n.company?.siren === p.company?.siren)
+              ? [p.company.siren]
+              : [],
+          ),
+        });
+        draft.consumed(inputDraft?.revision);
+        onSaved?.(updated);
       }
     } catch (e) {
       if ((e as { status?: number }).status === 409) setMatches(undefined);
@@ -334,11 +421,16 @@ export function IntakeEditor({
             ? "Nouveau premier contact"
             : "Parties à vérifier"
       }
-      onClose={() => {
-        if (!busy) onClose();
-      }}
+      onClose={onClose}
+      closeDisabled={busy}
     >
-      <form className="modal-form intake-form" onSubmit={save}>
+      <form
+        className="modal-form intake-form"
+        ref={editorForm}
+        onSubmit={save}
+        inert={busy}
+        aria-busy={busy}
+      >
         {draft.status}
         {missingCompany && (
           <p>
@@ -493,7 +585,6 @@ export function IntakeEditor({
               name="title"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              autoFocus
               required
               maxLength={200}
               placeholder="Ex. Litige commercial — Société Martin"
@@ -509,7 +600,7 @@ export function IntakeEditor({
                   ? "Client ou organisation"
                   : "Nom de la partie " + (i + 1)}
                 <input
-                  autoFocus={!opening && i === 0}
+                  ref={i === values.length - 1 ? lastParty : undefined}
                   required
                   maxLength={200}
                   value={p.name}
@@ -608,7 +699,8 @@ export function IntakeEditor({
                 </label>
               )}
               <label>
-                Autres noms de {p.name || "cette partie"} (un par ligne)
+                Autres noms de {p.name || "cette partie"} (un par ligne, 12
+                maximum)
                 <textarea
                   value={p.aliases}
                   rows={2}
@@ -621,8 +713,10 @@ export function IntakeEditor({
                   type="button"
                   className="text-button"
                   onClick={() => {
-                    if (confirmRemoval(p))
+                    if (confirmRemoval(p)) {
+                      focusParty.current = "remove";
                       change(values.filter((_, n) => n !== i));
+                    }
                   }}
                 >
                   Retirer la partie {i + 1}
@@ -634,9 +728,11 @@ export function IntakeEditor({
             <button
               type="button"
               className="secondary"
-              onClick={() =>
-                change([...values, { name: "", role: "adverse", aliases: "" }])
-              }
+              ref={addParty}
+              onClick={() => {
+                focusParty.current = "add";
+                change([...values, { name: "", role: "adverse", aliases: "" }]);
+              }}
             >
               Ajouter une partie
             </button>
@@ -644,9 +740,8 @@ export function IntakeEditor({
         </fieldset>
         {opening && file && !file.matterId && (
           <TransferQuestionnaire
-            fileId={file.id}
-            value={questionnaireId}
-            choose={setQuestionnaireId}
+            {...questionnaire}
+            choose={chooseQuestionnaire}
           />
         )}
         {opening && (
@@ -686,12 +781,18 @@ export function IntakeEditor({
         >
           Vérifier les noms
         </button>
-        {matches && <MatchList matches={matches} />}
+        {matches && <MatchList matches={matches} focus={!error} />}
         {reconfirmParties && (
           <div className="portal-fields">
             {matches ? (
               <label className="portal-check" key={questionnaireId}>
-                <input type="checkbox" name="confirmedParties" required />
+                <input
+                  type="checkbox"
+                  name="confirmedParties"
+                  required
+                  checked={confirmedParties}
+                  onChange={(e) => setConfirmedParties(e.target.checked)}
+                />
                 J’ai revérifié les parties modifiées et les rapprochements. Je
                 confirme l’intervention et la reprise du questionnaire.
               </label>
@@ -710,7 +811,13 @@ export function IntakeEditor({
           </p>
         )}
         {error && (
-          <p role="alert" className="workflow-error">
+          <p
+            role="alert"
+            className="workflow-error"
+            tabIndex={-1}
+            ref={focusRow}
+            key={error}
+          >
             {error}
           </p>
         )}
@@ -723,15 +830,7 @@ export function IntakeEditor({
           >
             Annuler
           </button>
-          <button
-            className="primary"
-            disabled={
-              busy ||
-              !draft.ready ||
-              missingCompany ||
-              (!!expectedHash && !source)
-            }
-          >
+          <button className="primary" disabled={!canSave}>
             {opening
               ? "Créer le dossier"
               : mode === "contact"
@@ -743,9 +842,19 @@ export function IntakeEditor({
     </Modal>
   );
 }
-function MatchList({ matches }: { matches: IntakeMatch[] }) {
+function MatchList({
+  matches,
+  focus,
+}: {
+  matches: IntakeMatch[];
+  focus?: boolean;
+}) {
   return (
-    <div aria-live="polite">
+    <div
+      aria-live="polite"
+      ref={focus ? focusRow : undefined}
+      tabIndex={focus ? -1 : undefined}
+    >
       {matches.length ? (
         <>
           <h3>Rapprochements à examiner</h3>
@@ -769,18 +878,36 @@ function MatchList({ matches }: { matches: IntakeMatch[] }) {
 }
 export function Review({
   fileId,
+  requested,
   onClose,
   onEdit,
   onCreate,
   team,
 }: {
   fileId: string;
+  requested?: ResumeRequest;
   onClose: () => void;
   onEdit: (f: IntakeSummary) => void;
   onCreate?: (f: IntakeSummary) => void;
   team: boolean;
 }) {
   const [file, setFile] = useState<IntakeDetails>();
+  const [stale, setStale] = useState(false);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const resumeKey = requested?.key;
+  const decisionKey = file
+    ? "intake-decision:" + file.id + ":" + file.revision
+    : null;
+  const oldDecision =
+    requested &&
+    file &&
+    resumeKey?.startsWith("intake-decision:") &&
+    (resumeKey !== decisionKey || requested.matterId !== (file.matterId ?? ""));
+  const reason = useRef<HTMLTextAreaElement>(null);
+  const resumeReason = useRef(resumeKey?.startsWith("intake-decision:"));
+  useLayoutEffect(() => {
+    if (!resumeKey && file?.id) heading.current?.focus();
+  }, [file?.id, resumeKey]);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [outcome, setOutcome] = useState<DecisionKind>("discuss");
@@ -789,7 +916,7 @@ export function Review({
   const [saved, setSaved] = useState(false);
   const [decisionId, setDecisionId] = useState(() => crypto.randomUUID());
   const draft = useInputDraft(
-    file ? "intake-decision:" + file.id + ":" + file.revision : null,
+    oldDecision ? null : decisionKey,
     file?.matterId ?? "",
     { source, outcome, note },
     (saved) => {
@@ -797,7 +924,37 @@ export function Review({
       setOutcome(saved.outcome);
       setSource(saved.source);
     },
+    { requireLoaded: true },
   );
+  useLayoutEffect(() => {
+    if (!file || !draft.ready || !resumeReason.current || oldDecision) return;
+    resumeReason.current = false;
+    return focusRow(reason.current);
+  }, [file, draft.ready, oldDecision]);
+  async function refresh() {
+    if (!file || busy) return;
+    setError("");
+    setBusy(true);
+    try {
+      await saveDraft(draft);
+      const current = await api<IntakeDetails>("/intake/files/" + file.id);
+      if (
+        current.revision !== file.revision ||
+        current.matterId !== file.matterId
+      ) {
+        setNote("");
+      }
+      setOutcome("discuss");
+      setSource("");
+      setFile(current);
+      setStale(false);
+      focusRow(heading.current);
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
   useEffect(() => {
     let live = true;
     api<IntakeDetails>("/intake/files/" + fileId).then(
@@ -814,36 +971,68 @@ export function Review({
   }, [fileId]);
   async function decide(e: FormEvent) {
     e.preventDefault();
-    if (!file) return;
+    if (!file || busy || saved || stale || !draft.ready) return;
     setError("");
     setBusy(true);
-    setSaved(false);
     try {
+      const inputDraft = await saveDraft(draft);
       setFile(
         await api<IntakeDetails>("/intake/files/" + file.id + "/decisions", {
           id: decisionId,
+          inputDraft,
+          reviewStamp: file.reviewStamp,
           expected: file.revision,
           outcome,
           note,
           source,
         }),
       );
-      void draft.clear();
+      draft.consumed(inputDraft?.revision);
       setDecisionId(crypto.randomUUID());
+      setOutcome("discuss");
+      setSource("");
       setNote("");
       setSaved(true);
     } catch (e) {
+      if ((e as { status?: number }).status === 409) setStale(true);
       setError((e as Error).message);
     } finally {
       setBusy(false);
     }
   }
+  if (oldDecision && requested) {
+    const previous = requested.values as {
+      outcome?: DecisionKind;
+      note?: string;
+    } | null;
+    return (
+      <DraftPreview
+        title="Ancienne décision"
+        context="Les parties ont changé. Ce brouillon reste disponible en lecture seule."
+        draft={{
+          ...requested,
+          values: {
+            outcome: previous?.outcome && decisionLabels[previous.outcome],
+            note: previous?.note,
+          },
+        }}
+        onClose={onClose}
+      />
+    );
+  }
   return (
-    <Modal title="Contrôle des conflits d’intérêts" onClose={onClose}>
-      <div className="modal-form intake-form">
+    <Modal
+      title="Contrôle des conflits d’intérêts"
+      onClose={onClose}
+      closeDisabled={busy}
+    >
+      <div className="modal-form intake-form" inert={busy} aria-busy={busy}>
+        {!file && !error && <p role="status">Chargement du contrôle…</p>}
         {file && (
           <>
-            <h3>{file.parties[0].name}</h3>
+            <h3 tabIndex={-1} ref={heading}>
+              {file.parties[0].name}
+            </h3>
             <ul>
               {file.parties.map((p, i) => (
                 <li key={i}>
@@ -875,7 +1064,11 @@ export function Review({
                   : "Vérification terminée"}
               </p>
             ))}
-            <form className="modal-form" onSubmit={decide}>
+            <form
+              className="modal-form"
+              onSubmit={decide}
+              onChange={() => setSaved(false)}
+            >
               <h3>Consigner ma décision</h3>
               <p className="field-help">
                 Vérifiez aussi les anciens clients, les intérêts en présence et
@@ -925,15 +1118,24 @@ export function Review({
                 <textarea
                   rows={2}
                   maxLength={1200}
+                  ref={reason}
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
                 />
               </label>
-              <button className="primary" disabled={busy}>
+              <button
+                className="primary"
+                disabled={busy || saved || stale || !draft.ready}
+              >
                 Enregistrer ma décision
               </button>
             </form>
-            {saved && <p role="status">Décision enregistrée.</p>}
+            {saved && (
+              <p role="status" tabIndex={-1} ref={focusRow}>
+                Décision enregistrée.
+              </p>
+            )}
+
             {(file.decisions.length > 0 || !!file.history?.length) && (
               <>
                 <h3>Mes décisions</h3>
@@ -956,7 +1158,11 @@ export function Review({
                 </ul>
               </>
             )}
-            <ContactQuestionnaires key={file.id} file={file} />
+            <ContactQuestionnaires
+              key={file.id}
+              file={file}
+              resumeKey={resumeKey}
+            />
             {!file.matterId && onCreate && (
               <button
                 type="button"
@@ -969,9 +1175,19 @@ export function Review({
           </>
         )}
         {error && (
-          <p role="alert" className="workflow-error">
+          <p
+            role="alert"
+            className="workflow-error"
+            tabIndex={-1}
+            ref={focusRow}
+          >
             {error}
           </p>
+        )}
+        {stale && (
+          <button className="secondary" type="button" onClick={refresh}>
+            Actualiser le contrôle
+          </button>
         )}
       </div>
     </Modal>
@@ -981,7 +1197,8 @@ type View =
   | { kind: "contact" }
   | { kind: "list" }
   | { kind: "edit"; file?: IntakeSummary }
-  | { kind: "review"; id: string };
+  | { kind: "review"; id: string; requested?: ResumeRequest }
+  | { kind: "previous"; draft: ResumeRequest };
 export function IntakePanel({
   onChange,
   matter,
@@ -994,10 +1211,10 @@ export function IntakePanel({
   onCreate?: (file: IntakeSummary) => void;
 }) {
   const [view, setView] = useState<View>();
-  useResumeInput(matter?.id ?? "", (key) => {
+  useResumeInput(matter?.id ?? "", (key, _, draft) => {
     const [type, mode, fileId] = key.split(":");
     if ((type === "intake-decision" || type === "intake-questionnaire") && mode)
-      setView({ kind: "review", id: mode });
+      setView({ kind: "review", id: mode, requested: draft });
     else if (type === "intake" && mode === "contact" && !fileId)
       setView({ kind: "contact" });
     else if (type === "intake" && (mode === "parties" || mode === "contact")) {
@@ -1007,9 +1224,12 @@ export function IntakePanel({
           "/intake/files/" + encodeURIComponent(fileId),
         ).then(
           (file) => {
-            if (String(file.revision) === key.split(":")[3])
+            if (
+              (file.matterId ?? "") === draft.matterId &&
+              String(file.revision) === key.split(":")[3]
+            )
               setView({ kind: "edit", file });
-            else setError("Les parties ont été modifiées depuis cette saisie.");
+            else setView({ kind: "previous", draft });
           },
           (e: Error) => setError(e.message),
         );
@@ -1020,6 +1240,28 @@ export function IntakePanel({
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState(0);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const returning = useRef(false);
+  const list = useRef<HTMLDivElement>(null);
+  const answered = useRef(false);
+  function close() {
+    returning.current = true;
+    setView(undefined);
+  }
+  useLayoutEffect(() => {
+    if (busy) return;
+    if (!view && returning.current) {
+      returning.current = false;
+      trigger.current?.focus();
+    }
+    if (view?.kind === "list" && answered.current) {
+      answered.current = false;
+      const next =
+        list.current?.querySelector<HTMLButtonElement>(".matter-note button") ??
+        list.current?.querySelector<HTMLButtonElement>(".primary");
+      next?.focus();
+    }
+  }, [view, busy]);
   useEffect(() => {
     if (matter || !team) return;
     let live = true;
@@ -1059,12 +1301,14 @@ export function IntakePanel({
     }
   }
   async function reply(id: string, outcome: string) {
+    if (busy) return;
     setBusy(true);
     setError("");
     try {
       const result = await api<IntakeRegistry>("/intake/requests/" + id, {
         outcome,
       });
+      answered.current = true;
       setRegistry(result);
       setPending(result.requests.length);
     } catch (e) {
@@ -1075,21 +1319,27 @@ export function IntakePanel({
   }
   return (
     <div className="intake-actions">
-      <button className="secondary" disabled={busy} onClick={open}>
+      <button
+        ref={trigger}
+        className="secondary"
+        disabled={busy}
+        onClick={open}
+      >
         {matter ? "Contrôle des parties" : "Premiers contacts et conflits"}
         {!matter && pending > 0 && <span> · {pending} à vérifier</span>}
       </button>
-      {error && (
-        <p className="workflow-error" role="alert">
+      {error && !view && (
+        <p className="workflow-error" role="alert" ref={focusRow} tabIndex={-1}>
           {error}
         </p>
       )}
       {view?.kind === "list" && registry && (
         <Modal
           title="Premiers contacts et conflits"
-          onClose={() => setView(undefined)}
+          onClose={close}
+          closeDisabled={busy}
         >
-          <div className="modal-form">
+          <div ref={list} className="modal-form intake-registry" inert={busy}>
             <button
               className="primary"
               onClick={() => setView({ kind: "contact" })}
@@ -1150,15 +1400,28 @@ export function IntakePanel({
                   : "Vérification terminée"}
               </button>
             ))}
-            {error && <p role="alert">{error}</p>}
+            {error && (
+              <p role="alert" ref={focusRow} tabIndex={-1}>
+                {error}
+              </p>
+            )}
           </div>
         </Modal>
+      )}
+      {view?.kind === "previous" && (
+        <DraftPreview
+          title="Anciennes parties"
+          context="Les parties ont été modifiées depuis cette saisie. Ce brouillon reste disponible en lecture seule."
+          draft={view.draft}
+          onClose={close}
+        />
       )}
       {view?.kind === "review" && (
         <Review
           fileId={view.id}
+          requested={view.requested}
           team={team}
-          onClose={() => setView(undefined)}
+          onClose={close}
           onEdit={(file) => setView({ kind: "edit", file })}
           onCreate={
             onCreate
@@ -1176,7 +1439,7 @@ export function IntakePanel({
           file={view.kind === "edit" ? view.file : undefined}
           matter={matter}
           team={team}
-          onClose={() => setView(undefined)}
+          onClose={close}
           onSaved={(file) => {
             onChange?.();
             setView({ kind: "review", id: file.id });

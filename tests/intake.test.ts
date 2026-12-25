@@ -8,7 +8,7 @@ import { runWithAccess, type Access } from "../server/access";
 import { initialParty, type IntakeParty } from "../shared/intake";
 import type { Matter } from "../src/types";
 
-test("Les contrôles identifient les variantes, excluent les espaces tiers et sollicitent seulement le détenteur d'une fiche privée", async () => {
+test("Les contrôles identifient les variantes, excluent les espaces tiers et sollicitent seulement le détenteur d'une fiche privée", async (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-intake-"));
   process.env.DATA_DIR = dir;
   const store = await import("../server/store");
@@ -249,6 +249,90 @@ test("Les contrôles identifient les variantes, excluent les espaces tiers et so
     assert.throws(() => as("anne", () => intake.intakeDetails(id)), {
       status: 404,
     });
+    await t.test(
+      "Retirer un alias invalide uniquement sa demande, même après conversion en dossier privé",
+      () => {
+        const owner = {
+          ...initialParty("Atelier Ambre"),
+          aliases: ["Bérénice", "Société Topaze"],
+        };
+        const contact = as("jacques", () =>
+          intake.newContact({ id: randomUUID(), parties: [owner] }),
+        );
+        const request = as("anne", () =>
+          intake.newContact({
+            id: randomUUID(),
+            parties: [
+              initialParty("Berenice"),
+              { name: "Topaze Société", role: "adverse", aliases: [] },
+            ],
+          }),
+        );
+        const pending = () =>
+          as("jacques", () => intake.intakeRegistry().requests);
+        const before = pending();
+        assert.equal(before.length, 2);
+        as("anne", () =>
+          intake.saveOpening(matter(request.parties[0].name, "private"), {
+            contactId: request.id,
+            expected: request.revision,
+            parties: request.parties,
+          }),
+        );
+        assert.deepEqual(pending(), before);
+        const opened = matter(owner.name, "private");
+        as("jacques", () =>
+          intake.saveOpening(opened, {
+            contactId: contact.id,
+            expected: contact.revision,
+            parties: [owner],
+          }),
+        );
+        assert.deepEqual(
+          pending(),
+          before.map((r) => ({ ...r, source: opened.title })),
+        );
+        as("jacques", () =>
+          intake.saveParties(contact.id, {
+            expected: contact.revision,
+            parties: [{ ...owner, aliases: ["Société Topaze"] }],
+          }),
+        );
+        const after = pending();
+        assert.equal(after.length, 1);
+        const stale = before.find((r) => r.id !== after[0].id)!;
+        assert.throws(
+          () =>
+            as("jacques", () =>
+              intake.replyToReferral(stale.id, { outcome: "discuss" }),
+            ),
+          { status: 404 },
+        );
+        assert.deepEqual(
+          as("anne", () => intake.intakeDetails(request.id)).replies,
+          [],
+        );
+        assert.throws(
+          () =>
+            as(
+              "jacques",
+              () => intake.replyToReferral(after[0].id, { outcome: "clear" }),
+              randomUUID(),
+            ),
+          { status: 404 },
+        );
+        as("jacques", () =>
+          intake.replyToReferral(after[0].id, { outcome: "clear" }),
+        );
+        const replies = as("anne", () =>
+          intake.intakeDetails(request.id),
+        ).replies;
+        assert.deepEqual(
+          replies.map((r) => r.label),
+          ["Topaze Société"],
+        );
+      },
+    );
   } finally {
     store.db.close();
     rmSync(dir, { force: true, recursive: true });

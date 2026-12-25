@@ -9,6 +9,7 @@ import {
 import { Modal } from "./components";
 import { uploadForm } from "./api";
 import type { Matter, Piece } from "./types";
+import { formatPieceSize } from "./pieceSize";
 import "./document-tools.css";
 
 type Row = {
@@ -25,12 +26,6 @@ type Row = {
 };
 const folder = (row: Row) => row.path.split("/").slice(0, -1).join("/");
 const available = (row: Row) => !row.excluded && !row.number;
-const bytes = (size: number) =>
-  size < 1024 * 1024
-    ? Math.ceil(size / 1024) + " Ko"
-    : (size / 1024 / 1024).toLocaleString("fr-FR", {
-        maximumFractionDigits: 1,
-      }) + " Mo";
 
 async function preview(
   file: File,
@@ -366,7 +361,7 @@ export default function FolderImport({
                       <span>
                         {row.path}
                         <small>
-                          {bytes(row.file.size)} ·{" "}
+                          {formatPieceSize(row.file.size)} ·{" "}
                           {row.excluded ||
                             (row.number
                               ? "Ajoutée · pièce n° " + row.number
@@ -508,7 +503,7 @@ export default function FolderImport({
             >
               {review ? "Importer la sélection" : "Vérifier la sélection"} (
               {selected.length}) ·{" "}
-              {bytes(selected.reduce((n, r) => n + r.file.size, 0))}
+              {formatPieceSize(selected.reduce((n, r) => n + r.file.size, 0))}
             </button>
           )}
         </div>

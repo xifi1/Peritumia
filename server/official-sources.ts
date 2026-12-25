@@ -4,6 +4,7 @@ import { currentAccess } from "./access";
 import { PublicError } from "./public-error";
 import { limitedResponse } from "./response-limits";
 import {
+  officialCollections,
   officialQuery,
   officialLink,
   type OfficialCollection,
@@ -60,6 +61,7 @@ const unavailable = () =>
     "Publication indisponible ou format inattendu. Vérifiez la référence sur le portail officiel.",
     502,
   );
+class PortalUnavailable extends PublicError {}
 async function readPage(
   collection: OfficialCollection,
   query: string,
@@ -86,6 +88,15 @@ async function readPage(
     )
       return await limitedResponse(res, 4 * 1024 * 1024).text();
     await res.body?.cancel();
+    if (res.status === 429 || res.status >= 500) {
+      const portal = officialCollections[collection].title;
+      throw new PortalUnavailable(
+        res.status === 429
+          ? `Le portail ${portal} limite le nombre de recherches. Réessayez plus tard.`
+          : `Le portail ${portal} est temporairement indisponible. Réessayez plus tard ou consultez le portail officiel.`,
+        res.status === 429 ? 429 : 503,
+      );
+    }
     if (![301, 302, 303, 307, 308].includes(res.status)) throw unavailable();
     const next = redirect(collection, url, res.headers.get("location") || "");
     if (!next) throw unavailable();
@@ -249,7 +260,8 @@ export async function searchOfficial(
       await readPage(collection, query, get),
     );
     return { collection, query, records, checkedAt: new Date().toISOString() };
-  } catch {
+  } catch (error) {
+    if (error instanceof PortalUnavailable) throw error;
     throw unavailable();
   }
 }

@@ -22,7 +22,13 @@ function reference(service, pattern) {
     .split("\n")
     .filter((line) => /^\s*FROM\s/i.test(line));
   const caddy = service === "caddy";
-  assert.equal(stages.length, caddy ? 3 : 1, file);
+  const clamav = service === "clamav";
+  assert.equal(stages.length, caddy || clamav ? 3 : 1, file);
+  if (clamav) {
+    assert.equal(stages[1], "FROM upstream AS build");
+    assert.equal(stages[2], "FROM upstream AS runtime");
+    assert.match(read(file), /^ADD --checksum=sha256:[a-f0-9]{64} /m);
+  }
   if (caddy) {
     assert.match(
       stages[1],
@@ -38,7 +44,7 @@ function reference(service, pattern) {
     file + " doit épingler une image par son empreinte SHA-256.",
   );
   assert.match(match[1], pattern);
-  assert.equal(Boolean(match[3]), caddy);
+  assert.equal(Boolean(match[3]), caddy || clamav);
   return match[1] + "@" + match[2];
 }
 
@@ -65,6 +71,35 @@ async function json(url, headers = {}, expected) {
   return JSON.parse(new TextDecoder().decode(bytes));
 }
 
+// In 9.3.10, upstream's build.yml checks out main for these two repositories
+// before recording BUILD_COMMITS. Accept only the reviewed Git and build SHAs
+// for this index. All other submodules must match Git on both platforms.
+function reviewedSubmodules(indexDigest, sha, gitModules) {
+  if (
+    indexDigest !==
+    "sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486"
+  )
+    return { submodules: gitModules };
+  assert.equal(sha, "97b6f07887597602553b40d33b3c7914fbde897f");
+  const tagSubmoduleDifferences = {
+    dictionaries: "0020f5ed5174e2a213171c4c7da9ec06ca140869",
+    "document-templates": "40cc88d509bac3283539b80b9534a41191d7c4ff",
+  };
+  const builds = new Map([
+    ["dictionaries", "4743579990510ca71f443abf8a20d584d41be9dd"],
+    ["document-templates", "84b70ef069a6306ff500a1a88591a1d1fd17f137"],
+  ]);
+  for (const [name, commit] of Object.entries(tagSubmoduleDifferences))
+    assert.equal(gitModules.find((m) => m.path === name)?.commit, commit);
+  return {
+    submodules: gitModules.map(({ path, commit }) => ({
+      path,
+      commit: builds.get(path) ?? commit,
+    })),
+    tagSubmoduleDifferences,
+  };
+}
+
 async function provenance(ref) {
   const [tag, indexDigest] = ref.slice(office.length + 1).split("@");
   const { token } = await json(
@@ -89,10 +124,11 @@ async function provenance(ref) {
   assert.match(sha, /^[a-f0-9]{40}$/);
   const { tree, truncated } = await json(api + "git/trees/" + sha);
   assert.equal(truncated, false);
-  const submodules = tree
+  const gitModules = tree
     .filter((entry) => entry.type === "commit")
     .map(({ path, sha: commit }) => ({ path, commit }));
-  assert.ok(submodules.length);
+  assert.ok(gitModules.length);
+  const reviewed = reviewedSubmodules(indexDigest, sha, gitModules);
   const platformAttestations = {};
   for (const arch of ["amd64", "arm64"]) {
     const image = manifests.find(
@@ -122,7 +158,7 @@ async function provenance(ref) {
       recorded.sort(),
       [
         "DocumentServer=" + sha,
-        ...submodules.map((m) => m.path + "=" + m.commit),
+        ...reviewed.submodules.map((m) => m.path + "=" + m.commit),
       ].sort(),
     );
     platformAttestations[arch] = manifest.digest;
@@ -137,7 +173,7 @@ async function provenance(ref) {
     source,
     buildInstructions: source + "/build",
     platformAttestations,
-    submodules,
+    ...reviewed,
     limitation:
       "Upstream OCI provenance inspected; binary not independently rebuilt or compared.",
   };
@@ -165,6 +201,20 @@ function check(images, record, text) {
   assert.equal(names.size, record.submodules.length);
   assert.ok(names.has("server") && names.has("core"));
   for (const m of record.submodules) assert.match(m.commit, /^[a-f0-9]{40}$/);
+  const gitModules = record.submodules.map(({ path, commit }) => ({
+    path,
+    commit: record.tagSubmoduleDifferences?.[path] ?? commit,
+  }));
+  const reviewed = reviewedSubmodules(
+    record.indexDigest,
+    record.upstreamProvenanceRevision,
+    gitModules,
+  );
+  assert.deepEqual(
+    record.tagSubmoduleDifferences,
+    reviewed.tagSubmoduleDifferences,
+  );
+  assert.deepEqual(record.submodules, reviewed.submodules);
   const caddy = images.caddy.slice("caddy:".length).split("-")[0];
   for (const needle of [
     images["euro-office"],

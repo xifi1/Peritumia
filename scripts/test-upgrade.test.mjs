@@ -25,7 +25,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   const source = join(dir, "source");
   const previous = join(dir, "previous");
   const target = join(dir, "target");
-  const baseline = "0.1.0-rc.1";
+  const baseline = "0.1.0-rc.2";
   const driver = "node_modules/better-sqlite3";
   const binding = join(
     driver,
@@ -95,10 +95,13 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   }
   const old = pack("semver", "7.8.5");
   const current = pack("semver", "7.8.6");
+  project(previous, "0.1.0-rc.1", old);
+  project(target, "0.1.0-rc.3", current);
+  assert.throws(prepare, /Version source inattendue/);
   project(previous, baseline, old);
   project(target, baseline, current);
   assert.throws(prepare, /distincte de la version de départ/);
-  project(target, "0.1.0-rc.2", current);
+  project(target, "0.1.0-rc.3", current);
   prepare();
   for (const [cwd, expected] of [
     [previous, old],

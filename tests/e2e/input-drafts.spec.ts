@@ -91,6 +91,9 @@ test("Deux onglets conservent leurs saisies et signalent le conflit, une session
   await expect(
     other.getByText(/Brouillon modifié dans un autre onglet/),
   ).toBeVisible();
+  await expect(
+    other.getByRole("alert").filter({ hasText: "Brouillon modifié" }),
+  ).toBeVisible();
   await expect(requestField(other)).toHaveValue("Texte du second onglet");
   const directory = other.getByRole("region", {
     name: "Reprendre mon travail",
@@ -109,6 +112,9 @@ test("Deux onglets conservent leurs saisies et signalent le conflit, une session
     .click();
   await expect(requestField(other)).toHaveValue("Version du premier onglet");
   await other.getByRole("button", { name: "Conservé", exact: true }).click();
+  await other
+    .getByRole("button", { name: "Ouvrir une session temporaire" })
+    .click();
   const requests: string[] = [];
   other.on("request", (req) => {
     if (req.method() === "POST") requests.push(req.postData() || "");
@@ -138,6 +144,12 @@ test("Une erreur de sauvegarde laisse la dernière saisie disponible pour réess
   await expect(
     page.getByText(/Enregistrement automatique indisponible/),
   ).toBeVisible();
+  await expect(
+    page.getByRole("alert").filter({ hasText: "Enregistrement automatique" }),
+  ).toBeVisible();
+  await page.setViewportSize({ width: 320, height: 720 });
+  const retry = page.getByRole("button", { name: "Réessayer" });
+  expect((await retry.boundingBox())!.height).toBeGreaterThanOrEqual(36);
   await expect(requestField(page)).toHaveValue("À vérifier avant la réunion");
   await page.getByRole("button", { name: "Réessayer" }).click();
   await expect(page.getByText("Brouillon enregistré")).toBeVisible();

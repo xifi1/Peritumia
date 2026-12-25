@@ -204,9 +204,55 @@ test("Fichiers Word privés et versionnés de chaque espace", async (t) => {
     act("editor", () => list("drafts").length),
     0,
   );
-  const saved = await act("editor", () => createTemplateWordDraft(v4.id, req));
+  const { saveInputDraft, readInputDrafts } =
+    await import("../server/input-drafts");
+  const owner = { userId: randomUUID(), workspaceId: team };
+  db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
+    owner.userId,
+    "modele@example.test",
+    "Rédaction",
+    "fiction",
+  );
+  db.prepare("INSERT INTO memberships VALUES(?,?,?)").run(
+    owner.userId,
+    team,
+    "editor",
+  );
+  const author = <T>(fn: () => T) =>
+    runWithAccess(
+      { ...owner, role: "editor", sessionId: team, validate: () => true },
+      fn,
+    );
+  const scope = { ...owner, matterId: "", key: "workflow:" + v4.id };
+  const values = { answers: req.answers, documentIds: [], guided: true };
+  author(() => saveInputDraft({ ...scope, values, revision: 0 }));
+  const render = (revision: number) =>
+    author(() =>
+      createTemplateWordDraft(v4.id, {
+        ...req,
+        inputDraft: { ...owner, revision },
+      }),
+    );
+  await assert.rejects(render(0), { status: 409 });
+  assert.equal(
+    author(() => list("drafts").length),
+    0,
+  );
+  assert.deepEqual(
+    author(() => readInputDrafts(scope)),
+    { values, revision: 1 },
+  );
+  const saved = await render(1);
+  assert.deepEqual(
+    author(() => readInputDrafts(scope)),
+    { values: null, revision: 2 },
+  );
   assert.ok("id" in saved && saved.id);
-  const version = act("editor", () =>
+  assert.equal(
+    act("editor", () => draftVersions(saved.id).length),
+    0,
+  );
+  const version = author(() =>
     getDraftVersion(saved.id, draftVersions(saved.id)[0].id),
   );
   assert.ok(version?.base64);

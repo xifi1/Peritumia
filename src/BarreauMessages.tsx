@@ -10,6 +10,7 @@ import type {
 import type { Piece } from "./types";
 
 import { downloadBlob } from "./download";
+import "./barreau-messages.css";
 
 function EmailPreview({ email }: { email: EmailDetails }) {
   const date = email.date && new Date(email.date);
@@ -348,12 +349,13 @@ export default function BarreauMessages({
       ))}
       {removing && (
         <Modal
+          workspace
           title="Retirer le message du dossier"
           onClose={() => {
             if (!busy) setRemoving(undefined);
           }}
         >
-          <div className="piece-form">
+          <div className="piece-form barreau-form">
             <p>
               Retirer <strong>{removing.name}</strong> du dossier ? Les pièces
               du bordereau gardent leur numéro et leur texte extrait. Les
@@ -383,6 +385,7 @@ export default function BarreauMessages({
       )}
       {preview && (
         <Modal
+          workspace
           wide
           title={
             preview.email
@@ -396,7 +399,7 @@ export default function BarreauMessages({
             }
           }}
         >
-          <div className="piece-form">
+          <div className="piece-form barreau-form">
             <p>
               <strong>{preview.name}</strong>
             </p>
@@ -425,21 +428,24 @@ export default function BarreauMessages({
                           )
                         }
                       />
-                      {preview.email ? f.name : f.path}
-                      {f.pieceId && (
-                        <small>Déjà dans le dossier · N° {f.number}</small>
-                      )}
-                      {f.duplicatePath && (
-                        <small>
-                          Contenu identique à {f.duplicatePath} dans ce message.
-                        </small>
-                      )}
-                      {f.possibleDuplicate && (
-                        <small>
-                          Même nom et même taille qu’un ancien import. Vérifiez
-                          le fichier avant de le sélectionner.
-                        </small>
-                      )}
+                      <span>
+                        {preview.email ? f.name : f.path}
+                        {f.pieceId && (
+                          <small>Déjà dans le dossier · N° {f.number}</small>
+                        )}
+                        {f.duplicatePath && (
+                          <small>
+                            Contenu identique à {f.duplicatePath} dans ce
+                            message.
+                          </small>
+                        )}
+                        {f.possibleDuplicate && (
+                          <small>
+                            Même nom et même taille qu’un ancien import.
+                            Vérifiez le fichier avant de le sélectionner.
+                          </small>
+                        )}
+                      </span>
                     </label>
                   )}
                   {/\.(pdf|docx|txt|md)$/i.test(f.name) && (

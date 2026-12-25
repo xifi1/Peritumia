@@ -17,19 +17,26 @@ test("LEGI : parcourir, filtrer, lire les versions, citer et créer un document"
   await expect(page.getByLabel("Bibliothèque LEGI locale")).toContainText(
     "2 articles",
   );
+  const firstTitle = page.locator(".legi-title").first();
+  const read = page.getByRole("button", { name: "Lire et citer", exact: true });
+  await expect(page.locator(".legi-result")).toHaveCount(2);
+  await expect(firstTitle).not.toBeFocused();
   await page
     .getByRole("combobox", { name: "Type de texte", exact: true })
     .selectOption("TNC");
+  await expect(page.locator(".legi-result")).toHaveCount(0);
   await page
     .getByRole("button", { name: "Rechercher dans LEGI", exact: true })
     .click();
-  await expect(page.locator(".legi-results")).toContainText("Aucun article");
+  await expect(page.getByText(/^Aucun article ne correspond/)).toBeFocused();
   await page
     .locator(".legi-catalog > button")
     .filter({ hasText: "Code exemple" })
     .click();
   await expect(page.locator(".legi-result")).toHaveCount(2);
+  await expect(firstTitle).toBeFocused();
   await page.getByLabel("Recherche LEGI", { exact: true }).fill("L. 123-1");
+  await expect(page.locator(".legi-result")).toHaveCount(0);
   await page.getByLabel("Version applicable au").fill("2020-01-01");
   await page
     .getByRole("button", { name: "Rechercher dans LEGI", exact: true })
@@ -38,10 +45,11 @@ test("LEGI : parcourir, filtrer, lire les versions, citer et créer un document"
   await expect(page.locator(".legi-result")).toContainText(
     "LEGIARTI000000000002",
   );
-  await page
-    .getByRole("button", { name: "Lire et citer", exact: true })
-    .click();
+  await expect(firstTitle).toBeFocused();
+  await read.press("Enter");
   const dialog = page.getByRole("dialog");
+  const reference = dialog.locator(".legi-meta").first();
+  await expect(reference).toBeFocused();
   await expect(dialog.locator(".legi-body").first()).toContainText(
     "Deuxième paragraphe conservé.",
   );
@@ -52,25 +60,39 @@ test("LEGI : parcourir, filtrer, lire les versions, citer et créer un document"
   await expect(dialog.locator(".legi-body").first()).toContainText(
     "Ancienne rédaction",
   );
+  await expect(reference).toBeFocused();
   await dialog
     .getByRole("button", { name: /Article L123-1 · 2020-01-01/ })
     .click();
   await expect(dialog.locator(".legi-body").first()).toContainText(
     "Responsabilité contractuelle",
   );
+  await expect(reference).toBeFocused();
   await dialog
     .getByRole("button", { name: "Utiliser avec l’assistant", exact: true })
     .click();
   await expect(
     dialog.getByRole("button", { name: "Ajouté à l’assistant", exact: true }),
   ).toBeDisabled();
+  await expect(dialog.getByRole("status")).toBeFocused();
   await dialog.getByText("Citation complète à copier", { exact: true }).click();
   await expect(dialog.getByLabel("Citation LEGI", { exact: true })).toHaveValue(
     /LEGIARTI000000000002/,
   );
-  await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+  await page.keyboard.press("Escape");
+  await expect(read).toBeFocused();
   for (const width of [390, 320]) {
     await page.setViewportSize({ width, height: 844 });
+    const browse = page.getByRole("button", {
+      name: "Parcourir les textes",
+      exact: true,
+    });
+    await browse.press("Enter");
+    await expect(
+      page.getByLabel("Nom du texte", { exact: true }),
+    ).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(browse).toBeFocused();
     await expect(
       page.getByLabel("Recherche LEGI", { exact: true }),
     ).toBeVisible();
@@ -87,6 +109,7 @@ test("LEGI : parcourir, filtrer, lire les versions, citer et créer un document"
       await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth),
     ).toBe(true);
     await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+    await expect(read).toBeFocused();
   }
   await page.screenshot({
     path: "test-results/legi-mobile.png",
@@ -122,6 +145,150 @@ test("LEGI : parcourir, filtrer, lire les versions, citer et créer un document"
     headers,
   });
   expect(missing.status()).toBe(404);
+});
+
+test("LEGI : modifier les critères annule la pagination et les réponses tardives", async ({
+  page,
+  request,
+}) => {
+  const local = await request.post("/api/legi/search", { headers, data: {} });
+  const { items } = await local.json();
+  const searches: { offset: number; query: string }[] = [];
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route("**/api/legi/search", async (route) => {
+    const filters = route.request().postDataJSON();
+    searches.push(filters);
+    if (filters.offset === 20 && filters.query === "retard") await delayed;
+    await route.fulfill({
+      json: {
+        items: [items[filters.offset ? 1 : 0]],
+        offset: filters.offset,
+        hasMore: filters.offset === 0,
+      },
+    });
+  });
+  const catalogQueries: string[] = [];
+  await page.route("**/api/legi/texts?*", async (route) => {
+    const params = new URL(route.request().url()).searchParams;
+    const offset = Number(params.get("offset"));
+    const query = params.get("query");
+    catalogQueries.push(`${query}:${offset}`);
+    await route.fulfill({
+      json: {
+        items:
+          query === "absent"
+            ? []
+            : [
+                {
+                  id: "LEGITEXT000000000001",
+                  title: offset ? "Code fictif" : "Code exemple",
+                  nature: "CODE",
+                  state: "VIGUEUR",
+                },
+              ],
+        offset,
+        hasMore: !query && !offset,
+      },
+    });
+  });
+  await page.goto("/app");
+  const button = (name: string) =>
+    page.getByRole("button", { name, exact: true });
+  await button("Sources juridiques").click();
+  await button("Textes suivants").click();
+  await expect(page.getByRole("button", { name: /Code fictif/ })).toBeFocused();
+  const field = page.getByLabel("Nom du texte", { exact: true });
+  await field.fill("absent");
+  await expect(button("Textes précédents")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /Code fictif/ })).toHaveCount(
+    0,
+  );
+  await field.press("Enter");
+  await expect(page.getByText("Aucun texte trouvé.")).toBeFocused();
+  expect(catalogQueries).toEqual([":0", ":50", "absent:0"]);
+  const query = page.getByLabel("Recherche LEGI", { exact: true });
+  const result = page.locator(".legi-title");
+  await button("Articles suivants").click();
+  await expect(result).toBeFocused();
+  await expect(page.locator(".legi-result")).toContainText(items[1].id);
+  await page
+    .getByRole("combobox", { name: "État dans l’export", exact: true })
+    .selectOption("VIGUEUR");
+  await expect(button("Articles précédents")).toHaveCount(0);
+  await expect(result).toHaveCount(0);
+  await query.fill("retard");
+  await query.press("Enter");
+  await expect(result).toBeFocused();
+  expect(searches.at(-1)).toMatchObject({
+    query: "retard",
+    offset: 0,
+    state: "VIGUEUR",
+  });
+  await button("Articles suivants").click();
+  await expect(page.getByText("Recherche dans le corpus local…")).toBeVisible();
+  await query.fill("autre");
+  await query.press("Enter");
+  await expect(result).toBeFocused();
+  expect(searches.at(-1)).toMatchObject({ query: "autre", offset: 0 });
+  const late = page.waitForResponse("**/api/legi/search");
+  release();
+  await (await late).finished();
+  await expect(page.locator(".legi-result")).toContainText(items[0].id);
+  await expect(button("Articles précédents")).toBeDisabled();
+  await page.getByLabel("Version applicable au").fill("2010-01-01");
+  await expect(result).toHaveCount(0);
+  await expect(button("Articles suivants")).toHaveCount(0);
+});
+
+test("LEGI : aucune citation de l’ancienne version pendant une lecture et retour après échec", async ({
+  page,
+}) => {
+  let release!: () => void;
+  const delayed = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route(
+    "**/api/legi/articles/LEGIARTI000000000001",
+    async (route) => {
+      await delayed;
+      await route.fulfill({ status: 404, json: { error: "Version absente." } });
+    },
+  );
+  await page.goto("/app");
+  await page
+    .getByRole("button", { name: "Sources juridiques", exact: true })
+    .click();
+  const opener = page
+    .locator(".legi-result")
+    .filter({ hasText: "LEGIARTI000000000002" })
+    .locator(".legi-title");
+  await opener.press("Enter");
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator(".legi-meta").first()).toBeFocused();
+  await dialog.getByText("Citation complète à copier", { exact: true }).click();
+  await dialog
+    .getByRole("button", { name: /Article L123-1 · 2000-01-01/ })
+    .press("Enter");
+  await expect(dialog.getByText("Lecture de la version…")).toBeVisible();
+  await expect(
+    dialog.getByText("Lecture de la version…").locator(".."),
+  ).toBeFocused();
+  await expect(dialog.locator(".legi-actions")).toBeHidden();
+  await expect(dialog.getByLabel("Citation LEGI")).toBeHidden();
+  release();
+  await expect(dialog.getByRole("alert")).toBeFocused();
+  await expect(dialog.getByRole("alert")).toContainText(
+    "La version précédente reste affichée",
+  );
+  await expect(dialog.getByLabel("Citation LEGI")).toHaveValue(
+    /LEGIARTI000000000002/,
+  );
+  await page.keyboard.press("Escape");
+  await expect(opener).toBeFocused();
+  await expect(page.getByText(/Version absente/)).toHaveCount(0);
 });
 
 test("LEGI : outils IA locaux sans Openlegi, sources retenues et contexte sélectionné", async ({

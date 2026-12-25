@@ -8,6 +8,8 @@ import { serverMode } from "./runtime";
 import { PublicError } from "./public-error";
 
 type ScanResult = "clean" | "blocked" | "unavailable";
+export const scannerRefusalMessage =
+  "Le contrôle de sécurité a refusé le fichier. Conservez l’original à part et contactez le cabinet.";
 const pending = new DocumentQueue(2, 4, 45_000);
 // Administrators of unrelated workspaces must not be able to infer the time
 // or outcome of another team's uploads. The journal holds durable alerts.
@@ -165,10 +167,7 @@ export async function screenDocument(
     );
   }
   throw blocked
-    ? documentError(
-        "Le contrôle de sécurité a refusé le fichier. Conservez l’original à part et contactez le cabinet.",
-        422,
-      )
+    ? documentError(scannerRefusalMessage, 422)
     : new PublicError(
         "Contrôle de sécurité indisponible. Le traitement est suspendu. Réessayez dans quelques instants.",
         503,

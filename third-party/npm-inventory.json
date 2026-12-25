@@ -1,5 +1,5 @@
 {
-  "lockSha256": "3238ad683314d5896f3b3c55e08d06de561650fe312837b9132372ffd24f1095",
+  "lockSha256": "fc8a0ef694b128d48b19acaa94cea6ed1a4fd6a7c61ca02565aa250486e9b3ee",
   "packages": [
     {
       "path": "node_modules/@esbuild/aix-ppc64",
@@ -1904,12 +1904,22 @@
     {
       "path": "node_modules/dom-serializer",
       "name": "dom-serializer",
-      "version": "3.1.1",
+      "version": "3.2.0",
       "declaredLicense": "MIT",
       "reviewedLicense": "MIT",
       "dev": false,
       "optional": false,
-      "integrity": "sha512-4MEa38/QexBob6gFNwu+EGdWvhJ1OKuNwdYY3Y3NyeWDQfnGeDYQUDfIRzWu5B5gsv03so2Uxd28YC6zrsx3Lw=="
+      "integrity": "sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg=="
+    },
+    {
+      "path": "node_modules/dom-serializer/node_modules/entities",
+      "name": "entities",
+      "version": "9.0.0",
+      "declaredLicense": "BSD-2-Clause",
+      "reviewedLicense": "BSD-2-Clause",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg=="
     },
     {
       "path": "node_modules/domelementtype",
@@ -1934,12 +1944,12 @@
     {
       "path": "node_modules/domutils",
       "name": "domutils",
-      "version": "4.0.2",
+      "version": "4.1.2",
       "declaredLicense": "BSD-2-Clause",
       "reviewedLicense": "BSD-2-Clause",
       "dev": false,
       "optional": false,
-      "integrity": "sha512-qI4JLRKnSzqFqr7hAlS5xQDusBCjKSEG4t4+7aNrIQMHBcsC2TGEhuyABJdYkgSewL57PNLYEiibY2iPKhKpaA=="
+      "integrity": "sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg=="
     },
     {
       "path": "node_modules/dotenv",
@@ -2414,12 +2424,12 @@
     {
       "path": "node_modules/hono",
       "name": "hono",
-      "version": "4.13.24",
+      "version": "4.13.28",
       "declaredLicense": "MIT",
       "reviewedLicense": "MIT",
       "dev": false,
       "optional": false,
-      "integrity": "sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg=="
+      "integrity": "sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw=="
     },
     {
       "path": "node_modules/hpke",

@@ -20,9 +20,15 @@ export function officeDownloadUrl(
     throw failure("Adresse de document Euro-Office non autorisée.");
   const path = decodeURIComponent(u.pathname);
   const folder = path.match(/^\/cache\/files\/(?:data\/)?([^/]+)\//)?.[1];
+  // Euro-Office uses the session key alone, a conversion number (0–10000),
+  // or, since 9.3.10, a 64-digit lowercase hex suffix for multipart saves.
   if (
     !folder ||
-    !new RegExp(`^${key}(?:_[0-9]+)?$`).test(folder) ||
+    !key ||
+    !folder.startsWith(key) ||
+    !/^(?:_(?:0|[1-9][0-9]{0,3}|10000|[0-9a-f]{64}))?$/.test(
+      folder.slice(key.length),
+    ) ||
     /%2f|%5c|%25/i.test(u.pathname) ||
     path.includes("\\") ||
     path.split("/").some((part) => part === "." || part === "..")

@@ -1,5 +1,5 @@
 import { useInputDraft, useResumeInput } from "./inputDrafts";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { LockSimple, ListChecks } from "@phosphor-icons/react";
 import { api } from "./api";
 import { Modal } from "./components";
@@ -428,11 +428,17 @@ function Running({
 }: {
   run: Run;
   view: ProcedureView;
-  act: (cmd: object) => Promise<boolean>;
+  act: (cmd: object, focusId?: string) => Promise<boolean>;
   props: Props;
 }) {
   const [note, setNote] = useState("");
   const [stop, setStop] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [noteError, setNoteError] = useState("");
+  const stopActions = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    if (stop) stopActions.current?.scrollIntoView({ block: "nearest" });
+  }, [stop]);
   const s = r.plan.steps[r.point],
     assigned = r.assignments[r.point],
     mine = assigned === props.user;
@@ -441,21 +447,44 @@ function Running({
   useResumeInput(props.matter.id, (key) => {
     if (key === noteKey && noteField.current) noteField.current.focus();
   });
+  const canNote =
+    s && mine && !props.readOnly && (s.kind !== "piece" || r.received);
   const autosave = useInputDraft(
-    s && mine && !props.readOnly && (s.kind !== "piece" || r.received)
-      ? noteKey
-      : null,
+    canNote ? noteKey : null,
     props.matter.id,
     { note },
     (saved) => setNote(saved.note),
+    { requireLoaded: true },
   );
   const draft = props.drafts.find((d) => d.id === r.draftId);
   const call = async (action: string, data: object = {}) => {
-    if (
-      (await act({ action, id: r.id, revision: r.revision, ...data })) &&
-      ["validate", "stop"].includes(action)
-    )
-      await autosave.clear();
+    if (saving) return;
+    setSaving(true);
+    setNoteError("");
+    try {
+      const finish = canNote && (action === "validate" || action === "cancel");
+      if (finish && (!autosave.ready || !(await autosave.flush()))) {
+        setNoteError(
+          "Vérifiez l’enregistrement de la note avant de poursuivre.",
+        );
+        return;
+      }
+      const revision = finish ? autosave.revision() : undefined;
+      // Revision zero guards against a first autosave from another tab.
+      const inputDraft =
+        revision !== undefined && autosave.identity
+          ? { ...autosave.identity, revision }
+          : undefined;
+      if (
+        await act(
+          { action, id: r.id, revision: r.revision, ...data, inputDraft },
+          r.id,
+        )
+      )
+        autosave.consumed(inputDraft?.revision);
+    } finally {
+      setSaving(false);
+    }
   };
   const label = !s
     ? "Terminée"
@@ -465,10 +494,14 @@ function Running({
         ? "Valider après relecture"
         : "Terminer l’étape";
   return (
-    <section className="control-run">
+    <section className="control-run" data-procedure-id={r.id}>
       <strong>
         {r.plan.title} ·{" "}
-        {s ? r.point + 1 + " / " + r.plan.steps.length : "Terminée"}
+        {s
+          ? r.point + 1 + " / " + r.plan.steps.length
+          : r.cancelled
+            ? "Arrêtée"
+            : "Terminée"}
       </strong>
       {s && (
         <>
@@ -479,7 +512,7 @@ function Running({
             Responsable
             <select
               value={assigned}
-              disabled={props.readOnly || (!mine && !view.manager)}
+              disabled={saving || props.readOnly || (!mine && !view.manager)}
               onChange={(e) => call("assign", { user: e.target.value })}
             >
               {!view.members.some((m) => m.id === assigned) && (
@@ -513,12 +546,16 @@ function Running({
         <>
           {s.kind === "piece" && !r.received ? (
             r.requestId ? (
-              <p>
+              <p tabIndex={-1} data-step-target>
                 Confirmez la réception dans le suivi client, puis rouvrez la
                 procédure.
               </p>
             ) : (
-              <button className="primary" onClick={() => call("prepare")}>
+              <button
+                data-step-target
+                className="primary"
+                onClick={() => call("prepare")}
+              >
                 Ajouter au suivi client
               </button>
             )
@@ -535,6 +572,8 @@ function Running({
                 Note de suivi (facultative)
                 <textarea
                   ref={noteField}
+                  data-step-target
+                  readOnly={saving || !autosave.ready}
                   rows={2}
                   maxLength={1000}
                   value={note}
@@ -567,8 +606,12 @@ function Running({
           )}
         </>
       )}
+      {noteError && <p role="alert">{noteError}</p>}
       <details>
-        <summary>Historique des étapes</summary>
+        {/* Rapid toggles can coalesce into one native toggle event. */}
+        <summary data-step-target onClick={() => setStop(false)}>
+          Historique des étapes
+        </summary>
         {r.log.map((l, i) => (
           <p key={i}>
             {l.action}
@@ -580,12 +623,27 @@ function Running({
           </p>
         ))}
         {s && !props.readOnly && (mine || view.manager) && (
-          <button
-            className="danger-text"
-            onClick={() => (stop ? call("cancel") : setStop(true))}
-          >
-            {stop ? "Confirmer l’arrêt" : "Arrêter la procédure"}
-          </button>
+          <>
+            {stop && (
+              <p role="status">
+                L’arrêt est définitif. L’historique des étapes est conservé.
+                {note && " Votre note de suivi en cours sera effacée."}
+              </p>
+            )}
+            <div className="control-actions procedure-stop" ref={stopActions}>
+              <button
+                className={stop ? "secondary" : "danger-text"}
+                onClick={() => setStop(!stop)}
+              >
+                {stop ? "Poursuivre la procédure" : "Arrêter la procédure"}
+              </button>
+              {stop && (
+                <button className="danger" onClick={() => call("cancel")}>
+                  Confirmer l’arrêt
+                </button>
+              )}
+            </div>
+          </>
         )}
       </details>
     </section>
@@ -597,7 +655,7 @@ function Plans({
   props,
 }: {
   view: ProcedureView;
-  submit: (cmd: object) => Promise<boolean>;
+  submit: (cmd: object, focusId?: string) => Promise<boolean>;
   props: Props;
 }) {
   const [edit, setEdit] = useState<{ draftKey: string; plan: Procedure }>();
@@ -754,16 +812,20 @@ function Plans({
           <button
             className="primary"
             onClick={async () => {
+              const id = crypto.randomUUID();
               if (
-                await submit({
-                  action: "start",
-                  id: crypto.randomUUID(),
-                  template: plan.id,
-                  revision: plan.revision,
-                  assignments: plan.steps.map(
-                    (s) => owners[s.id] ?? props.user,
-                  ),
-                })
+                await submit(
+                  {
+                    action: "start",
+                    id,
+                    template: plan.id,
+                    revision: plan.revision,
+                    assignments: plan.steps.map(
+                      (s) => owners[s.id] ?? props.user,
+                    ),
+                  },
+                  id,
+                )
               )
                 await autosave.clear();
             }}
@@ -784,6 +846,27 @@ export default function MatterControls(props: Props) {
   const [busy, work] = useState(false);
   const [error, warn] = useState("");
   const [notice, report] = useState("");
+  const panel = useRef<HTMLFieldSetElement>(null);
+  const nextRun = useRef<string | undefined>(undefined);
+  useLayoutEffect(() => {
+    if (busy) return;
+    const id = nextRun.current;
+    nextRun.current = undefined;
+    if (!id || open !== "procedures" || !panel.current) return;
+    const active = document.activeElement;
+    if (
+      active !== document.body &&
+      active !== panel.current.closest("dialog")?.querySelector("header button")
+    )
+      return;
+    // The section is remounted after each revision. Follow the run, not its
+    // position in the list, once the fieldset is enabled again.
+    panel.current
+      .querySelector<HTMLElement>(
+        `[data-procedure-id="${CSS.escape(id)}"] [data-step-target]`,
+      )
+      ?.focus();
+  }, [busy, open]);
   useEffect(() => {
     const ctrl = new AbortController();
     api<PolicyView>(base + "/policy?open=1", undefined, undefined, ctrl.signal)
@@ -805,7 +888,11 @@ export default function MatterControls(props: Props) {
     )
       void load("procedures");
   });
-  async function load(kind: "policy" | "procedures", body?: object) {
+  async function load(
+    kind: "policy" | "procedures",
+    body?: object,
+    focusId?: string,
+  ) {
     show(kind);
     work(true);
     warn("");
@@ -813,7 +900,10 @@ export default function MatterControls(props: Props) {
     try {
       if (kind === "policy")
         setView(await api<PolicyView>(base + "/policy", body));
-      else setRuns(await api<ProcedureView>(base + "/procedures", body));
+      else {
+        setRuns(await api<ProcedureView>(base + "/procedures", body));
+        nextRun.current = focusId;
+      }
       if (body) {
         report(
           kind === "policy" ? "Règles enregistrées." : "Procédure enregistrée.",
@@ -851,13 +941,14 @@ export default function MatterControls(props: Props) {
           refresh={props.refresh}
           onAsk={props.onAsk}
           onDraft={props.onDraft}
-          onProcedure={() => void load("procedures")}
+          onProcedure={(id) => void load("procedures", undefined, id)}
         />
       )}
       {view?.policy.doubleApproval && <small>Double visa</small>}
       {open && (
         <Modal
           wide
+          workspace={open === "procedures"}
           title={
             open === "policy"
               ? "Confidentialité du dossier"
@@ -870,7 +961,7 @@ export default function MatterControls(props: Props) {
             }
           }}
         >
-          <fieldset className="control-body" disabled={busy}>
+          <fieldset ref={panel} className="control-body" disabled={busy}>
             {busy && <p role="status">Chargement…</p>}
             {!busy && notice && <p role="status">{notice}</p>}
             {error && (
@@ -893,7 +984,7 @@ export default function MatterControls(props: Props) {
             {open === "procedures" && runs && (
               <Plans
                 view={runs}
-                submit={(cmd) => load("procedures", cmd)}
+                submit={(cmd, id) => load("procedures", cmd, id)}
                 props={{
                   ...props,
                   onDraft: (d) => {

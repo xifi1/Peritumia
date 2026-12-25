@@ -29,6 +29,24 @@ export function PortalPage({ prefix, deposit }: Props) {
   const [feedback, setFeedback] = useState("");
   const [message, setMessage] = useState("");
   const [draftStatus, setDraftStatus] = useState("");
+  const [unsavedAnswers, setUnsavedAnswers] = useState(false);
+  function canLeaveQuestionnaire() {
+    return (
+      !unsavedAnswers ||
+      window.confirm(
+        "Certaines réponses ne sont pas encore enregistrées. Continuer et risquer de perdre ces réponses ?",
+      )
+    );
+  }
+  useEffect(() => {
+    if (!unsavedAnswers) return;
+    function warn(e: BeforeUnloadEvent) {
+      e.preventDefault();
+      e.returnValue = true;
+    }
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [unsavedAnswers]);
   const clearSigners = useRef(new Set<() => void>());
   const draft = useRef<Awaited<ReturnType<typeof portalMessageDraft>> | null>(
     null,
@@ -48,6 +66,7 @@ export function PortalPage({ prefix, deposit }: Props) {
   }
   function lock(keepDraft = false) {
     request.current?.abort();
+    setUnsavedAnswers(false);
     if (!keepDraft) {
       clearDraft();
       clearSigners.current.forEach((clear) => clear());
@@ -252,6 +271,7 @@ export function PortalPage({ prefix, deposit }: Props) {
           <button
             type="button"
             onClick={() => {
+              if (!canLeaveQuestionnaire()) return;
               lock();
               setError("");
             }}
@@ -267,9 +287,10 @@ export function PortalPage({ prefix, deposit }: Props) {
         <section className="portal-login">
           <p>
             Pour consulter ce que le cabinet vous a transmis, saisissez le code
-            reçu séparément. Ne communiquez ni le lien ni le code à un tiers.
-            Le cabinet peut enregistrer l’ouverture de votre espace et vos échanges.
-            Demandez-lui sa notice de confidentialité avant de poursuivre si vous ne l’avez pas reçue.
+            reçu séparément. Ne communiquez ni le lien ni le code à un tiers. Le
+            cabinet peut enregistrer l’ouverture de votre espace et vos
+            échanges. Demandez-lui sa notice de confidentialité avant de
+            poursuivre si vous ne l’avez pas reçue.
           </p>
           <form onSubmit={login} className="portal-fields">
             <label>
@@ -302,14 +323,18 @@ export function PortalPage({ prefix, deposit }: Props) {
             Publié le {when(portal.publishedAt)} · Accès jusqu’au{" "}
             {when(portal.expiresAt)}
           </p>
-          <p>
-            Fermeture automatique après 10 minutes d’inactivité.
-          </p>
+          <p>Fermeture automatique après 10 minutes d’inactivité.</p>
           <DepositNotice
             notice={portal.privacyNotice}
             context={portal.contactOnly ? "questionnaire" : "portal"}
           />
-          <button type="button" disabled={busy} onClick={() => open(token)}>
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => {
+              if (canLeaveQuestionnaire()) open(token);
+            }}
+          >
             Actualiser mon espace
           </button>
           {portal.next && (
@@ -325,6 +350,7 @@ export function PortalPage({ prefix, deposit }: Props) {
               progress={portal.progress}
               token={token}
               busy={busy}
+              onUnsaved={setUnsavedAnswers}
               lock={() => {
                 lock();
                 setError("Accès indisponible. Contactez votre cabinet.");
@@ -409,23 +435,30 @@ export function PortalPage({ prefix, deposit }: Props) {
                       </p>
                     </>
                   )}
-                  {portal.signatures?.filter((s) => s.version === d.id).map((state) => (
-                    <SignDocument
-                      key={state.id}
-                      state={state}
-                      token={token}
-                      expiresAt={portal.expiresAt}
-                      clearSigners={clearSigners.current}
-                      disabled={busy}
-                      perform={(path, callback, body) =>
-                        perform(path, token, async (r, signal) => {
-                          if (!body) return callback(r, signal);
-                          const next = await r.json();
-                          if (!signal.aborted) setPortal(next);
-                        }, body)
-                      }
-                    />
-                  ))}
+                  {portal.signatures
+                    ?.filter((s) => s.version === d.id)
+                    .map((state) => (
+                      <SignDocument
+                        key={state.id}
+                        state={state}
+                        token={token}
+                        expiresAt={portal.expiresAt}
+                        clearSigners={clearSigners.current}
+                        disabled={busy}
+                        perform={(path, callback, body) =>
+                          perform(
+                            path,
+                            token,
+                            async (r, signal) => {
+                              if (!body) return callback(r, signal);
+                              const next = await r.json();
+                              if (!signal.aborted) setPortal(next);
+                            },
+                            body,
+                          )
+                        }
+                      />
+                    ))}
                 </article>
               ))}
             </section>
@@ -441,65 +474,67 @@ export function PortalPage({ prefix, deposit }: Props) {
             </section>
           )}
           {portal.labels.length > 0 && deposit(token)}
-          {!portal.contactOnly && <section className="portal-section">
-            <h2>Écrire au cabinet</h2>
-            <form
-              className="portal-fields"
-              onSubmit={(e) => {
-                e.preventDefault();
-                send(false);
-              }}
-            >
-              <label>
-                Objet
-                <select
-                  value={target}
-                  disabled={busy}
-                  onChange={(e) => editMessage(message, e.target.value)}
-                >
-                  <option value="">Message ou instruction</option>
-                  {portal.documents.map((d) => (
-                    <option key={d.id} value={d.id}>
-                      {titleOf(d)}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                Votre message
-                <textarea
-                  id="portal-comment"
-                  disabled={busy}
-                  rows={4}
-                  required
-                  maxLength={2000}
-                  value={message}
-                  onChange={(e) => editMessage(e.target.value, target)}
-                />
-              </label>
-              {draftStatus && <small role="status">{draftStatus}</small>}
-              <button className="primary" disabled={busy || !message.trim()}>
-                Envoyer au cabinet
-              </button>
-            </form>
-            {feedback && <p role="status">{feedback}</p>}
-            {portal.messages.map((m, i) => {
-              const d = portal.documents.find((d) => d.id === m.documentId);
-              return (
-                <article key={i}>
-                  <small>
-                    {when(m.at)} ·{" "}
-                    {d
-                      ? titleOf(d)
-                      : m.kind === "confirm"
-                        ? "Confirmation"
-                        : "Message"}
-                  </small>
-                  <p>{m.kind === "confirm" ? portal.instruction : m.text}</p>
-                </article>
-              );
-            })}
-          </section>}
+          {!portal.contactOnly && (
+            <section className="portal-section">
+              <h2>Écrire au cabinet</h2>
+              <form
+                className="portal-fields"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  send(false);
+                }}
+              >
+                <label>
+                  Objet
+                  <select
+                    value={target}
+                    disabled={busy}
+                    onChange={(e) => editMessage(message, e.target.value)}
+                  >
+                    <option value="">Message ou instruction</option>
+                    {portal.documents.map((d) => (
+                      <option key={d.id} value={d.id}>
+                        {titleOf(d)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Votre message
+                  <textarea
+                    id="portal-comment"
+                    disabled={busy}
+                    rows={4}
+                    required
+                    maxLength={2000}
+                    value={message}
+                    onChange={(e) => editMessage(e.target.value, target)}
+                  />
+                </label>
+                {draftStatus && <small role="status">{draftStatus}</small>}
+                <button className="primary" disabled={busy || !message.trim()}>
+                  Envoyer au cabinet
+                </button>
+              </form>
+              {feedback && <p role="status">{feedback}</p>}
+              {portal.messages.map((m, i) => {
+                const d = portal.documents.find((d) => d.id === m.documentId);
+                return (
+                  <article key={i}>
+                    <small>
+                      {when(m.at)} ·{" "}
+                      {d
+                        ? titleOf(d)
+                        : m.kind === "confirm"
+                          ? "Confirmation"
+                          : "Message"}
+                    </small>
+                    <p>{m.kind === "confirm" ? portal.instruction : m.text}</p>
+                  </article>
+                );
+              })}
+            </section>
+          )}
           {error && (
             <p role="alert" className="portal-error">
               {error}

@@ -23,6 +23,7 @@ import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const releaseTag = "v0.1.0-rc.2";
+const candidateDocs = `${repositoryUrl}/blob/release/0.1.0-rc.3/docs`;
 const composeKit = `${repositoryUrl}/releases/download/${releaseTag}/peritumia-${releaseTag.slice(1)}-compose.tar.gz`;
 const publicSite = import.meta.env.MODE === "public-site";
 
@@ -554,16 +555,22 @@ export default function Landing() {
               className="lp-release-note"
               aria-label="Disponibilité du code"
             >
-              <p className="lp-eyebrow">Préversion · {releaseTag}</p>
-              <h3>Testez la RC2 sur un dossier fictif</h3>
+              <p className="lp-eyebrow">En préparation · 0.1.0-rc.3</p>
+              <h3>Essayez la RC3 sur un dossier fictif</h3>
               <p>
-                Préparez un plan avec l’assistant, vérifiez les renvois aux
-                pièces et relisez le projet dans Euro-Office. La saisie des
-                versements reste réservée au cabinet d’essai. Sans installation,{" "}
+                La RC3 se construit depuis les sources. Vérifiez les accès au
+                dossier, reprenez un brouillon et relisez les pièces retenues
+                par l’assistant. Les kits et images proposés ici installent la
+                RC2. La saisie des versements reste réservée au cabinet d’essai.
+                Sans installation,{" "}
                 <a href="/demo#parcours">explorez les onze simulations</a>. Le
                 code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
+                <a className="lp-text-link" href={`${candidateDocs}/rc3.md`}>
+                  Construire la RC3
+                  <ArrowUpRight size={17} aria-hidden="true" />
+                </a>
                 <a
                   className="lp-text-link"
                   href="https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.2"
@@ -575,19 +582,19 @@ export default function Landing() {
                   className="lp-text-link"
                   href={`${repositoryUrl}/releases/tag/${releaseTag}`}
                 >
-                  Sources et empreinte SHA-256
+                  Sources RC2 et empreinte SHA-256
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/recette-rc2.md`}
+                  href={`${candidateDocs}/recette-rc3.md`}
                 >
-                  Fiche d’essai RC2
+                  Fiche d’essai RC3
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${repositoryUrl}/blob/main/docs/rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
+                  href={`${candidateDocs}/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />

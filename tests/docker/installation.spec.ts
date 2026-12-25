@@ -100,6 +100,15 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     if (/vercel-insights|_vercel\/insights/.test(r.url()))
       analytics.push(r.url());
   });
+  await page.addInitScript(() => {
+    if (window !== window.top) return;
+    document.addEventListener("securitypolicyviolation", (event) => {
+      if (event.effectiveDirective.startsWith("script-src")) {
+        document.documentElement.dataset.blockedScript =
+          event.effectiveDirective;
+      }
+    });
+  });
   const openDocument = async (url: string) => {
     await page.goto(`${url}/app`);
     await page
@@ -112,6 +121,9 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     await expect(
       page.getByText("Euro-Office connecté", { exact: true }),
     ).toBeVisible({ timeout: 90000 });
+    expect(
+      await page.locator("html").getAttribute("data-blocked-script"),
+    ).toBeNull();
   };
   const exportedWord = async () => {
     const downloading = page.waitForEvent("download");
@@ -125,7 +137,17 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
   await openDocument(baseURL!);
   await page.frameLocator(".office-frame iframe").locator("#area_id").focus();
   await page.keyboard.insertText("Texte saisi dans Docker. ");
-  await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
+  const [save] = await Promise.all([
+    page.waitForResponse(
+      (r) =>
+        r.request().method() === "POST" &&
+        /^\/api\/office\/sessions\/[^/]+\/save$/.test(new URL(r.url()).pathname),
+      { timeout: 60000 },
+    ),
+    page.getByRole("button", { name: "Enregistrer", exact: true }).click(),
+  ]);
+  expect(save.status(), "Enregistrement Word sur le serveur").toBe(200);
+  expect((await save.json()).html).toContain("Texte saisi dans Docker.");
   await expect(
     page.getByText("Document enregistré", { exact: true }),
   ).toBeVisible({ timeout: 60000 });

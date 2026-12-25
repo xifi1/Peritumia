@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "./api";
+import { focusRow, useFocusReturn } from "./components";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { DecisionReview, checkArticle } from "./CitationAudit";
 import { JudilibreReference } from "./JudilibreWatch";
@@ -44,6 +45,10 @@ type Props = {
   readOnly: boolean;
   onReserve?: (text: string) => void;
 };
+type ReviewDraft = Pick<
+  ReturnType<typeof useInputDraft>,
+  "flush" | "clearSubmitted"
+>;
 export default function VersionCitations({
   draftId,
   versionId,
@@ -53,10 +58,12 @@ export default function VersionCitations({
 }: Props) {
   const [report, setReport] = useState<CitationReport>();
   const reportDetails = useRef<HTMLDetailsElement>(null);
+  const activeButton = useRef<HTMLButtonElement>(null);
   const [filter, setFilter] = useState(false),
     [active, setActive] = useState("");
   const [error, setError] = useState(""),
-    [busy, setBusy] = useState(false);
+    [busy, setBusy] = useState(true);
+  const refreshButton = useFocusReturn(busy);
   const path = "/matters/research/checks/" + draftId + "/" + versionId;
   const [count] = useState(() => auditReferences([{ number: 1, text }]).length);
   const [revision, refresh] = useState(0);
@@ -73,6 +80,9 @@ export default function VersionCitations({
       })
       .catch((e) => {
         if (!ctrl.signal.aborted) setError(e.message);
+      })
+      .finally(() => {
+        if (!ctrl.signal.aborted) setBusy(false);
       });
     return () => ctrl.abort();
   }, [path, count, revision]);
@@ -91,16 +101,29 @@ export default function VersionCitations({
   const pending = entries.filter(
     (e) => e.history[0]?.state !== "Appui confirmé",
   );
-  async function save(data: unknown) {
+  async function save(data: unknown, draft: ReviewDraft) {
     setBusy(true);
     setError("");
     try {
-      setReport(await api<CitationReport>(path, data));
+      if (!(await draft.flush()))
+        throw new Error(
+          "Vérifiez votre brouillon avant d’enregistrer le contrôle.",
+        );
+      const updated = await api<CitationReport>(path, data);
+      await draft.clearSubmitted?.();
+      const hidden =
+        filter &&
+        updated.entries.find((e) => e.id === active)?.history[0]?.state ===
+          "Appui confirmé";
+      focusRow(
+        hidden
+          ? (reportDetails.current?.querySelector("summary") ?? null)
+          : activeButton.current,
+      );
+      setReport(updated);
       setActive("");
-      return true;
     } catch (e) {
       setError((e as Error).message);
-      return false;
     } finally {
       setBusy(false);
     }
@@ -108,12 +131,25 @@ export default function VersionCitations({
   return (
     <section className="version-tools research-view">
       <h3>Contrôle avant visa</h3>
-      {error && <p role="alert">{error}</p>}
+      {error && (
+        <p
+          role="alert"
+          ref={report || revision ? focusRow : undefined}
+          tabIndex={-1}
+        >
+          {error}
+        </p>
+      )}
       <button
         type="button"
         className="text-button"
         disabled={busy}
-        onClick={() => refresh((n) => n + 1)}
+        onClick={(event) => {
+          refreshButton.current = event.currentTarget;
+          setBusy(true);
+          setError("");
+          refresh((n) => n + 1);
+        }}
       >
         Actualiser le rapport
       </button>
@@ -135,6 +171,7 @@ export default function VersionCitations({
           <label className="research-consent">
             <input
               type="checkbox"
+              disabled={busy}
               checked={filter}
               onChange={(e) => setFilter(e.target.checked)}
             />
@@ -191,6 +228,8 @@ export default function VersionCitations({
               <button
                 type="button"
                 className="text-button"
+                ref={entry.id === active ? activeButton : undefined}
+                aria-expanded={entry.id === active}
                 disabled={busy}
                 onClick={() => setActive(entry.id === active ? "" : entry.id)}
               >
@@ -226,7 +265,7 @@ function Review({
   entry: CitationReport["entries"][number];
   readOnly: boolean;
   busy: boolean;
-  save: (data: unknown) => Promise<boolean>;
+  save: (data: unknown, draft: ReviewDraft) => Promise<void>;
 }) {
   const ref = entry.ref;
   const [date, setDate] = useState(""),
@@ -235,26 +274,41 @@ function Review({
     [note, setNote] = useState(""),
     [state, setState] = useState("À vérifier");
   const [decision, select] = useState<JudilibreDecision>();
+  const manualLink = useRef<HTMLInputElement>(null);
   const [result, setResult] = useState("");
+  const [comparing, setComparing] = useState(false);
+  const [suggested, setSuggested] = useState(false);
   const draft = useInputDraft(
     readOnly
       ? null
       : `citation:${versionId}:${entry.id}:${entry.history.length}`,
     mid,
-    { date, url, context, note, state },
+    { date, url, context, note, state, ...(suggested ? { suggested } : {}) },
     (saved) => {
       setDate(saved.date);
       setUrl(saved.url);
+      setSuggested(!!saved.suggested);
       setContext(saved.context);
       setNote(saved.note);
       setState(saved.state);
       select(undefined);
       setResult("");
     },
+    { requireLoaded: true },
   );
+  const locked = !draft.ready || busy || comparing;
   const check = decision && compareJudilibreDecision(ref, decision);
+  // The Judilibre selection and its proof last only for this open review.
+  // Never restore its URL as if the user had supplied a verified link.
+  const reviewUrl = decision?.url ?? url;
   async function local() {
+    if (locked || !date) return;
+    setComparing(true);
     setResult("");
+    if (suggested) {
+      setUrl("");
+      setSuggested(false);
+    }
     try {
       const status = await api<LegiStatus>("/legi/status");
       if (!status.ready || date > status.exportDate) {
@@ -267,22 +321,38 @@ function Review({
       setResult(
         result.status + " · " + result.detail + " " + (result.excerpt || ""),
       );
-      if (article) setUrl(article.url);
+      if (
+        article &&
+        date >= article.start &&
+        date < article.end &&
+        (!url || suggested)
+      ) {
+        setUrl(article.url);
+        setSuggested(true);
+      }
     } catch (e) {
       setResult((e as Error).message);
+    } finally {
+      setComparing(false);
     }
   }
   return (
     <>
       {ref.quote && <blockquote>{ref.quote}</blockquote>}
-      {draft.status}
+      {draft.status && <div inert={busy || comparing}>{draft.status}</div>}
       <label>
         Date d’application à vérifier
         <input
+          ref={draft.ready ? focusRow : undefined}
+          disabled={locked}
           type="date"
           value={date}
           onChange={(e) => {
             setDate(e.target.value);
+            if (suggested) {
+              setUrl("");
+              setSuggested(false);
+            }
             setResult("");
           }}
         />
@@ -292,12 +362,16 @@ function Review({
           <button
             type="button"
             className="secondary"
-            disabled={!date}
+            disabled={locked || !date}
             onClick={() => void local()}
           >
-            Comparer à la version LEGI
+            {comparing ? "Comparaison…" : "Comparer à la version LEGI"}
           </button>
-          {result && <p>{result}</p>}
+          {result && (
+            <p role="status" tabIndex={-1} ref={focusRow}>
+              {result}
+            </p>
+          )}
         </>
       )}
       {mid && (
@@ -305,10 +379,7 @@ function Review({
           <JudilibreReference
             reference={ref}
             matterId={mid}
-            onSelect={(d) => {
-              select(d);
-              setUrl(d.url);
-            }}
+            onSelect={select}
           />
           <DecisionReview
             refItem={ref}
@@ -319,16 +390,19 @@ function Review({
         </>
       )}
       {check && (
-        <p>
+        <p tabIndex={-1} ref={focusRow} role="status">
           {check.status} · {check.zone} · {check.detail}
           <br />
           {check.excerpt}
+          <br />
+          Si vous fermez le contrôle avant de l’enregistrer, vous devrez
+          sélectionner de nouveau cette décision.
           <button
             type="button"
             className="text-button"
             onClick={() => {
               select(undefined);
-              setUrl("");
+              focusRow(manualLink.current);
             }}
           >
             Dissocier cette décision
@@ -347,16 +421,20 @@ function Review({
         </a>
       ))}
       {!readOnly && (
-        <fieldset disabled={busy}>
+        <fieldset disabled={locked}>
           <legend>Appréciation de l’avocat</legend>
           <label>
             Lien vérifié
             <input
-              value={url}
+              ref={manualLink}
+              value={reviewUrl}
               readOnly={!!decision}
               type="url"
               maxLength={1024}
-              onChange={(e) => setUrl(e.target.value)}
+              onChange={(e) => {
+                setSuggested(false);
+                setUrl(e.target.value);
+              }}
               placeholder="https://…"
             />
           </label>
@@ -398,21 +476,23 @@ function Review({
           <button
             type="button"
             className="primary"
-            disabled={!draft.ready || !note.trim() || !date}
+            disabled={locked || !note.trim() || !date}
             onClick={async () => {
-              const saved = await save({
-                id: entry.id,
-                expected: entry.history.length,
-                date,
-                url,
-                context,
-                state,
-                note,
-                source: decision
-                  ? { id: decision.id, token: decision.sourceToken }
-                  : undefined,
-              });
-              if (saved) await draft.clear();
+              await save(
+                {
+                  id: entry.id,
+                  expected: entry.history.length,
+                  date,
+                  url: reviewUrl,
+                  context,
+                  state,
+                  note,
+                  source: decision
+                    ? { id: decision.id, token: decision.sourceToken }
+                    : undefined,
+                },
+                draft,
+              );
             }}
           >
             Enregistrer le contrôle

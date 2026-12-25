@@ -48,12 +48,13 @@ function fixture(t) {
     },
     audit: { eligible: true, images },
   };
+  const runtimePackages = [
+    { name: "node", versionInfo: "24.24.0" },
+    { name: "sqlcipher", versionInfo: "4.21.0" },
+  ];
   const inventory = JSON.stringify({
     spdxVersion: "SPDX-2.3",
-    packages: [
-      { name: "node", versionInfo: "24.24.0" },
-      { name: "sqlcipher", versionInfo: "4.21.0" },
-    ],
+    packages: runtimePackages,
   });
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
     const image = name + ":local";
@@ -74,14 +75,25 @@ function fixture(t) {
       matches: [],
     };
     const results = JSON.stringify(report);
-    put(name + ".spdx.json", inventory);
+    const packages =
+      name === "clamav"
+        ? [
+            { name: "clamav", versionInfo: "1.5.5" },
+            {
+              name: "libxml2",
+              versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1",
+            },
+          ]
+        : runtimePackages;
+    const sbom = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
+    put(name + ".spdx.json", sbom);
     put(name + ".grype.json", results);
     const id = "sha256:" + hash(name);
     images[name] = {
       image,
       id,
-      packages: 2,
-      inventorySha256: hash(inventory),
+      packages: packages.length,
+      inventorySha256: hash(sbom),
       reportSha256: hash(results),
       ...summarize(report, now),
     };
@@ -136,6 +148,32 @@ test("Rattache chaque rapport et l’inventaire distribué à la compilation", (
   assert.throws(() => verifyAudit(dir, build, now), /Rapport euro-office/);
   put("runtime.spdx.json", "{}");
   assert.throws(verify);
+});
+
+test("Refuse une image ClamAV sans le correctif XML même si les empreintes concordent", (t) => {
+  const { dir, build, put, save } = fixture(t);
+  const unpatched = {
+    name: "libxml2",
+    versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+  };
+  const engine = { name: "clamav", versionInfo: "1.5.5" };
+  const root = { name: "scanner" };
+  const patched = {
+    name: "libxml2",
+    versionInfo: unpatched.versionInfo + "+peritumia1",
+  };
+  for (const packages of [
+    [root, engine],
+    [root, engine, unpatched],
+    [root, engine, patched, unpatched],
+  ]) {
+    const inventory = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
+    put("clamav.spdx.json", inventory);
+    build.audit.images.clamav.inventorySha256 = hash(inventory);
+    build.audit.images.clamav.packages = packages.length;
+    save();
+    assert.throws(() => verifyAudit(dir, build, now), /libxml2/);
+  }
 });
 
 test("Recalcule les alertes et refuse une base périmée même si le bilan indique un succès", (t) => {

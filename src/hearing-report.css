@@ -1,4 +1,4 @@
-.hearing-report {
+.hearing-fields {
   grid-template-columns: minmax(0, 1fr);
   border: 0;
   padding: 0;
@@ -6,11 +6,11 @@
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.hearing-report > p,
-.hearing-report > small {
+.hearing-fields > p,
+.hearing-fields > small {
   color: var(--muted);
 }
-.hearing-report > p[role="alert"] {
+.hearing-fields > p[role="alert"] {
   color: var(--ink);
   font-weight: 600;
 }
@@ -19,9 +19,7 @@
   gap: 18px;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
 }
-.hearing-report label {
-  min-width: 0;
-}
-.hearing-report select {
+.hearing-fields button {
+  white-space: normal;
   max-width: 100%;
 }

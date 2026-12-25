@@ -19,6 +19,7 @@ import { currentAccess } from "./access";
 import { auditMatter } from "./matter-policy";
 import { db, get, writeDraft } from "./store";
 import { PublicError } from "./public-error";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import { requestedPieces, saveRequest } from "./client-followup";
 import {
   intakeDetails,
@@ -195,13 +196,27 @@ export function revokeContact(fileId: string, id: string) {
 }
 export function publishContact(fileId: string, input: unknown): PortalAccess {
   const file = contact(fileId, true);
-  const { template, days } = z
+  const { template, days, expected, inputDraft } = z
     .strictObject({
       template: questionnaireSchema,
       days: z.int().min(1).max(30),
+      expected: z.int().positive(),
+      inputDraft: inputDraftRevision.optional(),
       confirmed: z.literal(true),
     })
     .parse(input);
+  if (expected !== file.revision)
+    throw new PublicError(
+      "Les parties ont changé. Rouvrez la fiche avant de proposer un questionnaire.",
+      409,
+    );
+  if (inputDraft)
+    consumeInputDraft(
+      "intake-questionnaire:" + fileId + ":publish",
+      "",
+      inputDraft.revision,
+      inputDraft,
+    );
   const id = randomUUID(),
     token = randomBytes(32).toString("base64url"),
     expiresAt = new Date(Date.now() + days * 86_400_000).toISOString();
@@ -388,6 +403,7 @@ export function checkQuestionnaire(scope: Scope, id: string, input: unknown) {
 }
 const reviewInput = z.strictObject({
   confirmed: z.literal(true),
+  inputDraft: inputDraftRevision.optional(),
   values: answers,
   pieces: z.array(z.string().max(180)).max(12),
   stamp: z.string().length(64),
@@ -434,12 +450,21 @@ function validateSelection(
 }
 export function reviewQuestionnaire(scope: Scope, id: string, input: unknown) {
   const q = checked(scope, id);
-  const { values, pieces, stamp } = reviewInput.parse(input);
+  const { values, pieces, stamp, inputDraft } = reviewInput.parse(input);
   validateSelection(q, values, pieces);
   if (conflicts(scope, q, values.counterparty ?? "").stamp !== stamp)
     throw new PublicError(
       "Recommencez le contrôle des parties avant de confirmer.",
       409,
+    );
+  if (inputDraft)
+    consumeInputDraft(
+      scope.fileId
+        ? "intake-questionnaire:" + scope.fileId + ":" + id
+        : "questionnaire:" + id,
+      scope.matterId ?? "",
+      inputDraft.revision,
+      inputDraft,
     );
   const review: QuestionnaireReview = {
     values,

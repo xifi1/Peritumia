@@ -9,6 +9,16 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
   page,
   browser,
 }) => {
+  const prior = await page.request.post("/api/matters", {
+    headers,
+    data: {
+      title: "Antécédent fictif",
+      client: "Fournisseur test",
+      area: "Civil",
+      visibility: "private",
+    },
+  });
+  expect(prior.ok()).toBe(true);
   await page.goto("/app");
   await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
   await page
@@ -28,10 +38,18 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
   await dlg.getByRole("button", { name: "Enregistrer ma décision" }).click();
   await dlg.getByText("Proposer un questionnaire").click();
   await dlg.getByLabel("Questionnaire client").selectOption("unpaid");
-  await dlg.getByLabel("J’ai vérifié les questions").check();
-  await dlg
-    .getByRole("button", { name: "Créer le lien du questionnaire" })
-    .click();
+  const publishConfirmation = dlg.getByLabel("J’ai vérifié les questions");
+  const createLink = dlg.getByRole("button", {
+    name: "Créer le lien du questionnaire",
+  });
+  await expect(createLink).toBeDisabled();
+  await publishConfirmation.check();
+  await expect(createLink).toBeEnabled();
+  await dlg.getByLabel("Durée de l’accès en jours").fill("8");
+  await expect(publishConfirmation).not.toBeChecked();
+  await expect(createLink).toBeDisabled();
+  await publishConfirmation.check();
+  await createLink.click();
   const url = await dlg.getByLabel("Lien du questionnaire").inputValue();
   const code = await dlg.getByLabel("Code du questionnaire").inputValue();
   expect(url).not.toContain(code);
@@ -131,11 +149,21 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
   await dlg
     .getByRole("checkbox", { name: "Bon de réception", exact: true })
     .check();
-  await dlg.getByRole("button", { name: "Contrôler l’autre partie" }).click();
-  await dlg.getByLabel("J’ai vérifié les conflits").check();
-  await dlg
-    .getByRole("button", { name: "Valider pour l’ouverture du dossier" })
-    .click();
+  const verify = dlg.getByRole("button", { name: "Contrôler l’autre partie" });
+  await verify.click();
+  const reviewCheck = dlg.getByLabel("J’ai vérifié les conflits");
+  const approve = dlg.getByRole("button", {
+    name: "Valider pour l’ouverture du dossier",
+  });
+  await expect(approve).toBeDisabled();
+  await reviewCheck.check();
+  await expect(approve).toBeEnabled();
+  await verify.click();
+  await expect(reviewCheck).toBeVisible();
+  await expect(reviewCheck).not.toBeChecked();
+  await expect(approve).toBeDisabled();
+  await reviewCheck.check();
+  await approve.click();
   await expect(dlg.getByText(/Réponses validées/)).toBeVisible();
   await dlg
     .getByRole("button", { name: "Ouvrir un dossier pour ce contact" })
@@ -144,11 +172,25 @@ test("Questionnaire avant ouverture, reprise chiffrée, contrôle et projet de c
   const select = dlg.getByLabel("Courrier à préparer à l’ouverture");
   await select.selectOption({ index: 1 });
   await expect(dlg.getByText(/Vérifier la sélection/)).toBeVisible();
+  const createMatter = dlg.getByRole("button", { name: "Créer le dossier" });
+  const recheck = dlg.getByLabel("J’ai réexaminé ces rapprochements");
+  await expect(recheck).toBeVisible();
+  await expect(createMatter).toBeDisabled();
+  await recheck.check();
+  await expect(createMatter).toBeEnabled();
+  await select.selectOption({ index: 0 });
+  await expect(createMatter).toBeEnabled();
+  await select.selectOption({ index: 1 });
+  await expect(recheck).not.toBeChecked();
+  await expect(createMatter).toBeDisabled();
+  await recheck.check();
   await dlg.getByRole("button", { name: "Ajouter une partie" }).click();
   await dlg.getByLabel("Nom de la partie 2").fill("Fournisseur test");
+  await expect(createMatter).toBeDisabled();
   await dlg.getByRole("button", { name: "Vérifier les noms" }).click();
+  await expect(createMatter).toBeDisabled();
   await dlg.getByLabel("J’ai revérifié les parties modifiées").check();
-  await dlg.getByRole("button", { name: "Créer le dossier" }).click();
+  await createMatter.click();
   await expect(
     page.getByRole("heading", { name: "Suivi de la livraison", exact: true }),
   ).toBeVisible();
@@ -226,10 +268,20 @@ test("Préfacturation, export répété, paiement partiel et relance contrôlée
   await dlg.getByLabel("Motif commun").fill("Geste commercial et décalage");
   await expect(dlg.getByText(/Net à payer · 90,00/)).toBeVisible();
   const confirm = async (name: string) => {
-    await dlg.getByLabel("J’ai vérifié ces données").check();
-    await dlg.getByRole("button", { name }).click();
+    const submit = dlg.getByRole("button", { name });
+    const check = dlg.getByLabel("J’ai vérifié ces données");
+    await expect(check).not.toBeChecked();
+    await expect(submit).toBeDisabled();
+    await check.check();
+    await expect(submit).toBeEnabled();
+    await submit.click();
     await expect(dlg).toHaveCount(0);
   };
+  await dlg.getByLabel("J’ai vérifié ces données").check();
+  const advances = dlg.getByLabel("Déduire les provisions disponibles");
+  await advances.uncheck();
+  await expect(dlg.getByLabel("J’ai vérifié ces données")).not.toBeChecked();
+  await advances.check();
   await confirm("Valider la préfacturation");
   const csv = async () => {
     const download = page.waitForEvent("download");
@@ -240,6 +292,14 @@ test("Préfacturation, export répété, paiement partiel et relance contrôlée
   await panel.getByRole("button", { name: "Rattacher une facture" }).click();
   await dlg.getByLabel("Référence de la facture").fill("F-01");
   await dlg.getByLabel("Date d’échéance").fill("2025-04-04");
+  await dlg.getByLabel("J’ai vérifié ces données").check();
+  await expect(dlg.getByText("Brouillon enregistré")).toBeVisible();
+  await dlg
+    .locator("form")
+    .getByRole("button", { name: "Fermer", exact: true })
+    .click();
+  await panel.getByRole("button", { name: "Rattacher une facture" }).click();
+  await expect(dlg.getByLabel("Référence de la facture")).toHaveValue("F-01");
   await confirm("Rattacher une facture");
   await panel.getByRole("button", { name: "Enregistrer un règlement" }).click();
   await dlg.getByLabel("Référence unique du règlement").fill("VIR-01");

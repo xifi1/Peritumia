@@ -46,6 +46,8 @@ export type FeeContent = {
 };
 export type FeeStatement = FeeContent & {
   revision: number;
+  mayExport?: boolean;
+  lockedEntryIds?: string[];
   trialReceipts?: boolean;
   corrections?: (Correction & { previous: FeeEntry })[];
 };

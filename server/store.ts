@@ -170,6 +170,8 @@ function canReadSnapshot(
 function visible(kind: string, record: ReturnType<typeof row>): boolean {
   const access = currentAccess();
   if (!record || record.workspace_id !== access.workspaceId) return false;
+  // Sharing the matter does not grant readers access to the assistant.
+  if (kind === "conversations" && access.role === "reader") return false;
   const data = JSON.parse(String(record.data));
   if (kind === "matters")
     return (
@@ -537,9 +539,14 @@ export function writeDraft(
     remove("office", `office:${draft.id}`);
   snapshot(draft, base64, restoredFrom);
 }
-export function saveDraft(draft: Draft, buffer?: Buffer) {
+export function saveDraft(
+  draft: Draft,
+  buffer?: Buffer,
+  beforeWrite?: () => void,
+) {
   db.exec("BEGIN");
   try {
+    beforeWrite?.();
     writeDraft(draft, buffer?.toString("base64"));
     db.exec("COMMIT");
   } catch (error) {

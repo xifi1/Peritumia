@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import type { Absences, CabinetMatter, Coverage } from "../shared/cabinet";
 import { feeDate } from "../shared/matter-fees";
@@ -259,6 +259,7 @@ function Plan({
   const [deadlines, dates] = useState(true);
   const [approvals, visas] = useState(false);
   const [confirmed, confirm] = useState(false);
+  const warningId = useId();
   const eligible =
     data.candidates
       .find((c) => c.id === substitute)
@@ -397,10 +398,11 @@ function Plan({
         </fieldset>
       )}
       {!!blocked.length && (
-        <p role="alert">
-          Visas sans relais · {blocked.map((b) => b.title).join(", ")}. Ce
-          collègue ne peut pas les viser. Choisissez un autre rédacteur ou
-          prévoyez une réattribution.
+        <p role="alert" id={warningId}>
+          Visas sans relais · {blocked.map((b) => b.title).join(", ")}. Vous
+          gardez ces visas si vous confirmez la délégation. Pour les confier à
+          un autre rédacteur, changez de remplaçant ou demandez leur
+          réattribution.
         </p>
       )}
       <p>
@@ -412,7 +414,9 @@ function Plan({
         <input
           type="checkbox"
           checked={confirmed}
-          disabled={!valid}
+          required
+          aria-describedby={blocked.length ? warningId : undefined}
+          disabled={!valid || busy}
           onChange={(e) => confirm(e.target.checked)}
         />
         Je confirme le collègue, la période et les dossiers.

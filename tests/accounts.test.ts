@@ -726,6 +726,25 @@ test(
         [shared.id],
       );
       assert.equal((await state(outside)).matters.length, 0);
+      // A shared matter must remain accessible to its readers without
+      // sending them the assistant's saved history via the initial state.
+      assert.equal(
+        (await sendReviewed(b, { ...chat, matterId: shared.id })).status,
+        200,
+      );
+      for (const member of [a, b, reader]) {
+        const snapshot = await state(member);
+        assert.ok(
+          snapshot.matters.some((m: { id: string }) => m.id === shared.id),
+        );
+        assert.equal(
+          snapshot.conversations.some(
+            (c: { matterId: string }) => c.matterId === shared.id,
+          ),
+          member !== reader,
+          "Les échanges IA sont réservés aux membres autorisés à utiliser l’assistant",
+        );
+      }
       const original = (
         await request(a, "/drafts", {
           title: "Projet privé",
@@ -975,10 +994,18 @@ test(
       assert.ok(piece.id);
       assert.equal(piece.number, 1);
       const registerPath = `/matters/${shared.id}/piece-register.docx`;
-      const register = { items: [{ id: piece.id, label: "Pièce 1", number: 1, date: "" }] };
+      const register = {
+        items: [{ id: piece.id, label: "Pièce 1", number: 1, date: "" }],
+      };
       assert.equal((await request(reader, registerPath, register)).status, 200);
-      assert.equal((await request(reader, registerPath, { items: [] })).status, 400);
-      assert.equal((await request(outside, registerPath, register)).status, 404);
+      assert.equal(
+        (await request(reader, registerPath, { items: [] })).status,
+        400,
+      );
+      assert.equal(
+        (await request(outside, registerPath, register)).status,
+        404,
+      );
       const editPiece = {
         label: "Justificatif",
         date: "",

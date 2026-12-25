@@ -20,25 +20,31 @@ type Props = {
   onChange: (draftCreated?: boolean) => void;
 };
 export function ClientPortal(props: Props) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState<{ resumeKey?: string }>();
   useResumeInput(props.matter.id, (key) => {
     if (
       (key === "client-portal" || key.startsWith("questionnaire:")) &&
       !props.readOnly &&
       !open
     )
-      setOpen(true);
+      setOpen({ resumeKey: key });
   });
   return (
     <>
       <button
         type="button"
         className="text-button portal-launch"
-        onClick={() => setOpen(true)}
+        onClick={() => setOpen({})}
       >
         Espace client
       </button>
-      {open && <PortalManager {...props} close={() => setOpen(false)} />}
+      {open && (
+        <PortalManager
+          {...props}
+          resumeKey={open.resumeKey}
+          close={() => setOpen(undefined)}
+        />
+      )}
     </>
   );
 }
@@ -46,8 +52,9 @@ function PortalManager({
   matter,
   readOnly,
   onChange,
+  resumeKey,
   close,
-}: Props & { close: () => void }) {
+}: Props & { resumeKey?: string; close: () => void }) {
   const path = "/matters/" + matter.id + "/client/portal";
   const [overview, setData] = useState<PortalOverview>();
   const [handoff, setHandoff] = useState<PortalAccess>();
@@ -61,7 +68,9 @@ function PortalManager({
     Record<string, PortalInspection | undefined>
   >({});
   const [authorised, setAuthorised] = useState<Record<string, boolean>>({});
+  const [confirmed, setConfirmed] = useState(false);
   async function inspect(id: string) {
+    setConfirmed(false);
     setBusy(true);
     setError("");
     setAuthorised((old) => ({ ...old, [id]: false }));
@@ -91,6 +100,8 @@ function PortalManager({
     matter.id,
     { fields, documents, requests },
     (saved) => {
+      setConfirmed(false);
+      setAuthorised({});
       setFields(saved.fields);
       setDocuments(
         Object.fromEntries(
@@ -136,6 +147,7 @@ function PortalManager({
       setCreating(true);
   });
   function reload() {
+    setConfirmed(false);
     setRefresh((n) => n + 1);
     setFields(initialFields);
     setCreating(false);
@@ -144,10 +156,20 @@ function PortalManager({
     setAuthorised({});
     setRequests([]);
   }
+  const canPublish =
+    !!overview &&
+    !busy &&
+    autosave.ready &&
+    confirmed &&
+    Object.entries(documents).every(
+      ([id, final]) =>
+        final || !checks[id]?.annotations.length || authorised[id],
+    );
   async function publish(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (!overview || busy) return;
+    if (!overview || !canPublish) return;
     const data = new FormData(e.currentTarget);
+    setConfirmed(false);
     setError("");
     setBusy(true);
     try {
@@ -366,6 +388,9 @@ function PortalManager({
                   {row.questionnaire && (
                     <ReviewQuestionnaire
                       item={row.questionnaire}
+                      resume={
+                        resumeKey === "questionnaire:" + row.questionnaire.id
+                      }
                       path={path + "/" + row.id}
                       matterId={matter.id}
                       readOnly={readOnly || Boolean(matter.closedAt)}
@@ -426,7 +451,15 @@ function PortalManager({
           </>
         ) : (
           overview && (
-            <form onSubmit={publish}>
+            <form
+              onSubmit={publish}
+              onChange={(e) => {
+                if (
+                  e.target !== e.currentTarget.elements.namedItem("confirmed")
+                )
+                  setConfirmed(false);
+              }}
+            >
               {autosave.status}
               <fieldset
                 disabled={busy || !autosave.ready}
@@ -644,7 +677,13 @@ function PortalManager({
                   </>
                 )}
                 <label className="portal-check">
-                  <input name="confirmed" required type="checkbox" />
+                  <input
+                    name="confirmed"
+                    required
+                    type="checkbox"
+                    checked={confirmed}
+                    onChange={(e) => setConfirmed(e.target.checked)}
+                  />
                   J’ai contrôlé le destinataire, les documents et les
                   informations que je publie.
                 </label>
@@ -653,7 +692,11 @@ function PortalManager({
                   <button type="button" className="secondary" onClick={reload}>
                     Annuler
                   </button>
-                  <button type="submit" className="primary">
+                  <button
+                    type="submit"
+                    className="primary"
+                    disabled={!canPublish}
+                  >
                     Publier la sélection
                   </button>
                 </div>

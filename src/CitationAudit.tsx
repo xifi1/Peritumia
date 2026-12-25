@@ -129,8 +129,10 @@ export function DecisionReview({
     ref.kind === "judicial" ||
     ref.kind === "administrative";
   async function search(identifier?: string) {
+    if (busy) return;
     setBusy(true);
     setError("");
+    setRemote(undefined);
     try {
       const data = await api<{ text: string; sources?: Source[] }>(
         "/matters/" + matterId + "/citation-lookup",
@@ -218,6 +220,7 @@ export function DecisionReview({
             au serveur Openlegi configuré.
           </small>
           <button
+            type="button"
             className="text-button"
             disabled={busy}
             onClick={() => void search()}
@@ -228,10 +231,16 @@ export function DecisionReview({
                 ? "Consulter cette décision via Openlegi"
                 : "Rechercher cette référence via Openlegi"}
           </button>
-          {error && <p role="alert">{error}</p>}
+          {error && (
+            <p role="alert" tabIndex={-1} ref={focusRow}>
+              {error}
+            </p>
+          )}
           {remote && (
             <>
-              <strong>Réponse pour {remote.requested}</strong>
+              <strong role="status" tabIndex={-1} ref={focusRow}>
+                Réponse pour {remote.requested}
+              </strong>
               <Result value={remote.result} />
               {remote.identifiers.map((identifier) => (
                 <button
@@ -445,7 +454,7 @@ export default function CitationAudit({
       )}
       {rows && revision === current && (
         <>
-          <p role="status">
+          <p role="status" key={run} tabIndex={-1} ref={focusRow}>
             {rows.length
               ? rows.length +
                 (rows.length === 1 ? " élément repéré" : " éléments repérés") +
@@ -454,7 +463,10 @@ export default function CitationAudit({
           </p>
           {rows.slice(0, limit).map(({ ref, result, article }, i) => (
             <article className="matter-note case-audit" key={run + "-" + i}>
-              <h3>
+              <h3
+                tabIndex={-1}
+                ref={limit > 8 && i === limit - 8 ? focusRow : undefined}
+              >
                 {ref.kind === "excerpt"
                   ? "Citation sans référence associée"
                   : ref.label}

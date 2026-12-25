@@ -49,6 +49,7 @@ export type IntakeDecision = {
   source: string;
 };
 export type IntakeDetails = IntakeSummary & {
+  reviewStamp: string;
   matches: IntakeMatch[];
   decisions: IntakeDecision[];
   history?: IntakeDecision[];

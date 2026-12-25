@@ -1,7 +1,14 @@
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import { api } from "./api";
 import { useInputDraft } from "./inputDrafts";
 import { when } from "./PortalShared";
+import "./questionnaires.css";
 import {
   questionnaireKinds,
   questionnaireTitles,
@@ -14,6 +21,10 @@ import {
 } from "../shared/questionnaires";
 import type { PortalAccess } from "../shared/client-portal";
 import type { IntakeDetails } from "../shared/intake";
+
+function focusResult(element: HTMLElement | null) {
+  element?.focus();
+}
 
 export function ChooseQuestionnaire({
   value,
@@ -85,6 +96,18 @@ export function ChooseQuestionnaire({
   );
 }
 
+async function prepareDraft(draft: ReturnType<typeof useInputDraft>) {
+  if (!(await draft.flush()))
+    throw new Error(
+      "Vérifiez l’enregistrement du brouillon avant de confirmer.",
+    );
+  if (!draft.identity) return;
+  const revision = draft.revision();
+  if (revision === undefined)
+    throw new Error("La version du brouillon est indisponible. Réessayez.");
+  return { ...draft.identity, revision };
+}
+
 type ReviewProps = {
   item: QuestionnaireRecord;
   path: string;
@@ -92,6 +115,7 @@ type ReviewProps = {
   fileId?: string;
   readOnly: boolean;
   reload: () => void;
+  resume?: boolean;
 };
 export function ReviewQuestionnaire({
   item,
@@ -100,13 +124,28 @@ export function ReviewQuestionnaire({
   fileId,
   readOnly,
   reload,
+  resume,
 }: ReviewProps) {
   const [values, setValues] = useState<Answers>({});
   const [pieces, setPieces] = useState<string[]>([]);
   const [checked, setChecked] = useState<ConflictPreview>();
+  const [confirmed, setConfirmed] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const review = item.outdated && !readOnly ? undefined : item.review;
+  const summary = useRef<HTMLElement>(null);
+  const focusReview = useRef(false);
+  const resumeReview = useRef(resume);
+  useLayoutEffect(() => {
+    if (
+      !item.answers ||
+      (!resumeReview.current && !(review && focusReview.current))
+    )
+      return;
+    focusReview.current = false;
+    resumeReview.current = false;
+    summary.current?.focus();
+  }, [review, item.answers]);
   function change(next: Answers, requests = pieces) {
     const selection = reviewSelection(
       item.template,
@@ -117,6 +156,7 @@ export function ReviewQuestionnaire({
     setValues(selection.values);
     setPieces(selection.pieces);
     setChecked(undefined);
+    setConfirmed(false);
   }
   const draft = useInputDraft(
     !review && !!item.answers && !readOnly
@@ -126,6 +166,7 @@ export function ReviewQuestionnaire({
     matterId ?? "",
     { values, pieces },
     (s) => change(s.values, s.pieces),
+    { requireLoaded: true },
   );
   const title = questionnaireTitles[item.template.kind];
   if (!item.answers)
@@ -138,6 +179,9 @@ export function ReviewQuestionnaire({
       </p>
     );
   const answers = item.answers;
+  const selectionReady =
+    Object.keys(values).length > 0 &&
+    Object.values(values).every((v) => v.trim());
   const original = questions(item.template, answers).fields;
   const { fields, pieces: suggestions } = questions(item.template, {
     ...answers,
@@ -148,6 +192,8 @@ export function ReviewQuestionnaire({
     ...fields.filter((f) => !Object.hasOwn(answers, f.id)),
   ];
   async function check() {
+    setConfirmed(false);
+    setChecked(undefined);
     setError("");
     setBusy(true);
     try {
@@ -164,28 +210,41 @@ export function ReviewQuestionnaire({
   }
   async function approve(e: FormEvent) {
     e.preventDefault();
-    if (!checked || busy || readOnly) return;
+    if (
+      !checked ||
+      !confirmed ||
+      busy ||
+      readOnly ||
+      !draft.ready ||
+      !selectionReady
+    )
+      return;
     setError("");
     setBusy(true);
+    setConfirmed(false);
     try {
+      const inputDraft = await prepareDraft(draft);
       await api(path + "/review", {
         values,
         pieces,
+        inputDraft,
         stamp: checked.stamp,
         confirmed: true,
       });
-      await draft.clear();
+      draft.consumed(inputDraft?.revision);
+      focusReview.current = true;
       reload();
     } catch (e) {
       setError((e as Error).message);
       setChecked(undefined);
+      setConfirmed(false);
     } finally {
       setBusy(false);
     }
   }
   return (
-    <details open={!review}>
-      <summary>
+    <details className="questionnaire" open={!review || resume}>
+      <summary ref={summary}>
         {title} · {review ? "Réponses validées" : "Réponses à vérifier"}
       </summary>
       {item.submittedAt && (
@@ -227,7 +286,7 @@ export function ReviewQuestionnaire({
           )}
         </>
       ) : (
-        <form className="portal-fields" onSubmit={approve}>
+        <form className="portal-fields" onSubmit={approve} inert={busy}>
           {draft.status}
           <fieldset className="portal-fields" disabled={busy || !draft.ready}>
             <small>
@@ -320,29 +379,46 @@ export function ReviewQuestionnaire({
             {checked && (
               <>
                 {checked.matches.length ? (
-                  <ul>
-                    {checked.matches.map((m) => (
-                      <li key={m.key}>
-                        {m.query} · {m.party} · {m.source}
-                      </li>
-                    ))}
-                  </ul>
+                  <div role="status" tabIndex={-1} ref={focusResult}>
+                    <strong>Rapprochements à vérifier</strong>
+                    <ul>
+                      {checked.matches.map((m) => (
+                        <li key={m.key}>
+                          {m.query} · {m.party} · {m.source}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 ) : (
-                  <p>Aucun rapprochement visible pour ce nom.</p>
+                  <p role="status" tabIndex={-1} ref={focusResult}>
+                    Aucun rapprochement visible pour ce nom.
+                  </p>
                 )}
                 <small>
                   Ce contrôle porte sur les fiches accessibles. Si une nouvelle
                   partie est identifiée, reprenez le contrôle des parties avant
                   de poursuivre.
                 </small>
+                {!selectionReady && (
+                  <small>
+                    Sélectionnez au moins une réponse et complétez chaque valeur
+                    retenue avant de confirmer.
+                  </small>
+                )}
                 <label className="portal-check">
-                  <input type="checkbox" required />
+                  <input
+                    type="checkbox"
+                    required
+                    disabled={!selectionReady}
+                    checked={confirmed}
+                    onChange={(e) => setConfirmed(e.target.checked)}
+                  />
                   J’ai vérifié les conflits éventuels, les données retenues et
                   les demandes de pièces.
                 </label>
                 <button
                   className="primary"
-                  disabled={!Object.keys(values).length}
+                  disabled={!confirmed || !selectionReady}
                 >
                   {fileId
                     ? "Valider pour l’ouverture du dossier"
@@ -356,7 +432,11 @@ export function ReviewQuestionnaire({
               </>
             )}
           </fieldset>
-          {error && <p role="alert">{error}</p>}
+          {error && (
+            <p role="alert" ref={focusResult} tabIndex={-1}>
+              {error}
+            </p>
+          )}
         </form>
       )}
     </details>
@@ -364,16 +444,21 @@ export function ReviewQuestionnaire({
 }
 const contactPath = (id: string) =>
   "/matters/contacts/" + id + "/questionnaire";
-function useContactRecords(id: string) {
-  const [all, setAll] = useState<QuestionnaireRecord[]>([]);
+function useContactRecords(id?: string) {
+  const [records, setRecords] = useState<{
+    id: string;
+    items: QuestionnaireRecord[];
+  }>();
   const [error, setError] = useState("");
   const [version, setVersion] = useState(0);
   useEffect(() => {
+    if (!id) return;
+    setError("");
     const c = new AbortController();
     api<QuestionnaireRecord[]>(contactPath(id), undefined, "GET", c.signal)
       .then((items) => {
         if (!c.signal.aborted) {
-          setAll(items);
+          setRecords({ id, items });
           setError("");
         }
       })
@@ -382,26 +467,49 @@ function useContactRecords(id: string) {
       });
     return () => c.abort();
   }, [id, version]);
+  const all = records && records.id === id ? records.items : [];
   return { all, error, setError, reload: () => setVersion((v) => v + 1) };
 }
-export function TransferQuestionnaire({
-  fileId,
-  value,
-  choose,
-}: {
-  fileId: string;
-  value: string;
-  choose: (id: string) => void;
-}) {
+export function useOpeningQuestionnaire(fileId?: string) {
   const { all, error } = useContactRecords(fileId);
+  const [value, setValue] = useState("");
+  const [reviewed, setReviewed] = useState<ConflictPreview>();
   const eligible = all.filter(
     (i) => i.openingCheck && i.review && !i.review.draftId,
   );
   const current = eligible.find((i) => i.id === value);
-  if (error) return <p role="alert">{error}</p>;
-  if (!eligible.length && !value) return null;
+  const check = current?.openingCheck;
+  const confirmed = !!check && reviewed === check;
+  return {
+    value,
+    eligible,
+    current,
+    error,
+    confirmed,
+    ready: !value || (!!check && (!check.matches.length || confirmed)),
+    choose(id: string) {
+      setValue(id);
+      setReviewed(undefined);
+    },
+    confirm(allowed: boolean) {
+      setReviewed(allowed ? check : undefined);
+    },
+  };
+}
+export function TransferQuestionnaire({
+  value,
+  eligible,
+  current,
+  error,
+  choose,
+  confirmed,
+  confirm,
+}: ReturnType<typeof useOpeningQuestionnaire>) {
+  if (!eligible.length && !value)
+    return error ? <p role="alert">{error}</p> : null;
   return (
-    <div className="intake-party-fields portal-fields">
+    <div className="intake-party-fields portal-fields questionnaire">
+      {error && <p role="alert">{error}</p>}
       <label>
         Courrier à préparer à l’ouverture
         <select value={value} onChange={(e) => choose(e.target.value)}>
@@ -436,7 +544,12 @@ export function TransferQuestionnaire({
                 ))}
               </ul>
               <label className="portal-check">
-                <input type="checkbox" required />
+                <input
+                  type="checkbox"
+                  required
+                  checked={confirmed}
+                  onChange={(e) => confirm(e.target.checked)}
+                />
                 J’ai réexaminé ces rapprochements.
               </label>
             </>
@@ -468,7 +581,13 @@ export function TransferQuestionnaire({
     </div>
   );
 }
-export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
+export function ContactQuestionnaires({
+  file,
+  resumeKey,
+}: {
+  file: IntakeDetails;
+  resumeKey?: string;
+}) {
   const { all, error, setError, reload } = useContactRecords(file.id);
   const clear =
     !file.matterId &&
@@ -480,26 +599,59 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
   });
   const [access, setAccess] = useState<PortalAccess>();
   const [busy, setBusy] = useState(false);
-  const draft = useInputDraft(
-    clear ? "intake-questionnaire:" + file.id + ":publish" : null,
-    "",
-    form,
-    setForm,
-  );
+  const [confirmed, setConfirmed] = useState(false);
+  const proposal = useRef<HTMLDetailsElement>(null);
+  const publishKey = "intake-questionnaire:" + file.id + ":publish";
+  const focusProposal = useRef(resumeKey === publishKey ? "resume" : "");
+  const revoking = useRef<string>(undefined);
+  const records = useRef<HTMLElement>(null);
+  function change(next: typeof form) {
+    setForm(next);
+    setConfirmed(false);
+  }
+  const draft = useInputDraft(clear ? publishKey : null, "", form, change, {
+    requireLoaded: true,
+  });
+  useLayoutEffect(() => {
+    if (!proposal.current || !focusProposal.current || busy || !draft.ready)
+      return;
+    const resume = focusProposal.current === "resume";
+    proposal.current.open = resume;
+    proposal.current
+      .querySelector<HTMLElement>(resume ? "select" : "summary")
+      ?.focus();
+    focusProposal.current = "";
+  }, [access, busy, draft.ready, clear]);
+  useLayoutEffect(() => {
+    if (
+      !revoking.current ||
+      !all.some((item) => item.id === revoking.current && item.revoked)
+    )
+      return;
+    records.current
+      ?.querySelector<HTMLElement>('[data-revoked="' + revoking.current + '"]')
+      ?.focus();
+    revoking.current = undefined;
+  }, [all]);
   async function publish(e: FormEvent) {
     e.preventDefault();
-    if (!clear || busy || !draft.ready) return;
+    if (!clear || busy || !draft.ready || !confirmed) return;
+    setConfirmed(false);
     setBusy(true);
     setError("");
     try {
+      const inputDraft = await prepareDraft(draft);
       setAccess(
         await api<PortalAccess>(contactPath(file.id), {
           template: form.template,
           days: Number(form.days),
+          expected: file.revision,
+          inputDraft,
           confirmed: true,
         }),
       );
-      await draft.clear();
+      draft.consumed(inputDraft?.revision);
+      setForm({ template: { kind: "unpaid", extra: "" }, days: "7" });
       reload();
     } catch (e) {
       setError((e as Error).message);
@@ -516,6 +668,7 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
     setError("");
     try {
       await api(contactPath(file.id) + "/" + id + "/revoke", {});
+      revoking.current = id;
       if (access?.id === id) setAccess(undefined);
       reload();
     } catch (e) {
@@ -526,10 +679,18 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
   }
   if (file.matterId && !all.length && !error) return null;
   return (
-    <section className="portal-manager portal-fields">
+    <section
+      ref={records}
+      className="portal-manager portal-fields questionnaire"
+    >
       <div className="portal-line">
         <h3>Questionnaires</h3>
-        <button type="button" onClick={reload} className="text-button">
+        <button
+          type="button"
+          disabled={busy}
+          onClick={reload}
+          className="text-button"
+        >
           Actualiser les réponses
         </button>
       </div>
@@ -553,6 +714,7 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
             Lien du questionnaire
             <input
               readOnly
+              ref={focusResult}
               value={window.location.origin + "/depot#espace/" + access.token}
               onFocus={(e) => e.target.select()}
             />
@@ -568,21 +730,24 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
           <button
             type="button"
             className="secondary"
-            onClick={() => setAccess(undefined)}
+            onClick={() => {
+              focusProposal.current = "return";
+              setAccess(undefined);
+            }}
           >
             Masquer le lien et le code
           </button>
         </div>
       ) : (
-        <details>
+        <details ref={proposal}>
           <summary>Proposer un questionnaire</summary>
-          <form className="portal-fields" onSubmit={publish}>
+          <form className="portal-fields" onSubmit={publish} inert={busy}>
             {draft.status}
             <fieldset className="portal-fields" disabled={busy || !draft.ready}>
               <ChooseQuestionnaire
                 value={form.template}
                 change={(template) => {
-                  if (template) setForm({ ...form, template });
+                  if (template) change({ ...form, template });
                 }}
               />
               <label>
@@ -593,28 +758,40 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
                   max={30}
                   required
                   value={form.days}
-                  onChange={(e) => setForm({ ...form, days: e.target.value })}
+                  onChange={(e) => change({ ...form, days: e.target.value })}
                 />
               </label>
               <label className="portal-check">
-                <input type="checkbox" required />
+                <input
+                  type="checkbox"
+                  required
+                  checked={confirmed}
+                  onChange={(e) => setConfirmed(e.target.checked)}
+                />
                 J’ai vérifié les questions et le destinataire.
               </label>
-              <button className="primary">
+              <button className="primary" disabled={!confirmed}>
                 Créer le lien du questionnaire
               </button>
             </fieldset>
           </form>
         </details>
       )}
-      {error && <p role="alert">{error}</p>}
+      {error && (
+        <p role="alert" ref={focusResult} tabIndex={-1}>
+          {error}
+        </p>
+      )}
       {all.map((item) => (
         <div
           key={item.id + ":" + item.contactRevision}
           className="portal-section"
         >
           <div className="portal-line">
-            <small>
+            <small
+              tabIndex={item.revoked ? -1 : undefined}
+              data-revoked={item.revoked ? item.id : undefined}
+            >
               {item.revoked
                 ? "Révoqué"
                 : "Expiration le " + when(item.expiresAt)}
@@ -646,6 +823,9 @@ export function ContactQuestionnaires({ file }: { file: IntakeDetails }) {
             item={item}
             path={contactPath(file.id) + "/" + item.id}
             fileId={file.id}
+            resume={
+              resumeKey === "intake-questionnaire:" + file.id + ":" + item.id
+            }
             readOnly={!clear}
             reload={reload}
           />

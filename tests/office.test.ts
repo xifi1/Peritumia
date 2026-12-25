@@ -140,6 +140,37 @@ test(
           .status,
         403,
       );
+      const translations = new URL(
+        "translations/",
+        doc.editorConfig.plugins.pluginsData[0],
+      );
+      await t.test(
+        "L’extension Word charge son catalogue et son dictionnaire français dans la session",
+        async () => {
+          for (const [file, expected] of [
+            ["langs.json", ["fr-FR"]],
+            ["fr-FR.json", {}],
+          ] as const) {
+            const url = new URL(file, translations);
+            const response = await fetch(url);
+            assert.equal(response.status, 200, file);
+            assert.match(
+              response.headers.get("content-type") || "",
+              /^application\/json\b/,
+            );
+            assert.equal(response.headers.get("cache-control"), "no-store");
+            assert.equal(
+              response.headers.get("access-control-allow-origin"),
+              "http://127.0.0.1:3419",
+            );
+            assert.deepEqual(await response.json(), expected);
+            assert.equal(
+              (await fetch(url.href.replace(opened.channel, "invalid"))).status,
+              403,
+            );
+          }
+        },
+      );
       const callback = (payload: any, token = jwt.sign(payload, secret)) =>
         fetch(doc.editorConfig.callbackUrl, {
           method: "POST",
@@ -156,13 +187,20 @@ test(
       });
       assert.equal(bad.status, 400);
       assert.equal(downloads, 0);
+      const saveFolder = opened.config.document.key + "_" + "19af".repeat(16);
       const saved = await (
         await request(`/office/sessions/${opened.sessionId}/save`, {
           draft: { ...draft, title: "Document Word" },
-          url: `http://127.0.0.1:3410/cache/files/data/${opened.config.document.key}_1/test.docx`,
+          url: `http://127.0.0.1:3410/cache/files/data/${saveFolder}/test.docx`,
         })
       ).json();
       assert.match(saved.html, /Texte réellement enregistré/);
+      const exported = await request(`/office/sessions/${opened.sessionId}/export`, {
+        url: `http://127.0.0.1:3419/cache/files/data/${saveFolder}/test.docx`,
+        format: "docx",
+      });
+      assert.equal(exported.status, 200);
+      assert.deepEqual(Buffer.from(await exported.arrayBuffer()), buffer);
       await request(`/office/sessions/${opened.sessionId}/save`, {
         draft: saved,
         url: `http://127.0.0.1:3419/cache/files/data/${opened.config.document.key}_1/test.docx`,
@@ -178,6 +216,10 @@ test(
         200,
       );
       assert.equal((await fetch(doc.document.url)).status, 410);
+      assert.equal(
+        (await fetch(new URL("fr-FR.json", translations))).status,
+        410,
+      );
       assert.equal(
         (await request(`/office/sessions/${opened.sessionId}/state`)).status,
         410,
@@ -526,6 +568,7 @@ test(
             ).json();
           const idle = await open();
           const knownRead = await open();
+          const translated = await open();
           const badExport = await open();
           const delayed = await open();
           const sharedMatter = await (
@@ -619,6 +662,15 @@ test(
           );
           assert.equal((await fetch(new URL("absent", docUrl))).status, 404);
           assert.equal(
+            (await fetch(new URL("translations/absent.json", docUrl))).status,
+            404,
+          );
+          const dictionary = new URL(
+            "translations/fr-FR.json",
+            translated.config.editorConfig.plugins.pluginsData[0],
+          );
+          assert.equal((await fetch(dictionary)).status, 200);
+          assert.equal(
             (await fetch(knownRead.config.document.url, { method: "HEAD" }))
               .status,
             200,
@@ -657,6 +709,10 @@ test(
           assert.equal((await fetch(delayed.config.document.url)).status, 410);
           assert.equal(
             (await fetch(knownRead.config.document.url)).status,
+            200,
+          );
+          assert.equal(
+            (await fetch(translated.config.document.url)).status,
             200,
           );
           assert.equal(

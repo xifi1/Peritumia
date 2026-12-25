@@ -7,7 +7,8 @@ test("Recherche et modèles sur écran étroit · filtres et retour du focus", a
   await page.goto("/app");
   await page.setViewportSize({ width: 320, height: 568 });
   const trigger = page.getByRole("button", {
-    name: "Recherche dans tout l’espace",
+    name: "Recherche et commandes",
+    exact: true,
   });
   await trigger.click();
   const modal = page.getByRole("dialog", { name: "Recherche dans l’espace" });
@@ -63,8 +64,23 @@ test("Navigation réduite : survol, clavier et menu mobile", async ({
     .click();
   await page.mouse.move(600, 300);
   await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(64);
+  const main = page.getByRole("main");
+  await expect(main).toBeFocused();
   await page.keyboard.press("Tab");
+  await expect(
+    main.getByRole("button", { name: "Ouvrir le menu" }),
+  ).toBeFocused();
+  await page.keyboard.press("Shift+Tab");
   await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(238);
+  await page.keyboard.press("Escape");
+  await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(64);
+  await sidebar.getByRole("button", { name: "Mes documents" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(main).toBeFocused();
+  await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(64);
+  await expect(
+    main.getByRole("heading", { name: "Mes documents" }),
+  ).toBeInViewport();
   await page
     .getByRole("button", { name: "Vue d’ensemble", exact: true })
     .click();
@@ -123,6 +139,7 @@ test("Euro-Office : masquer l’assistant agrandit le document sans réinitialis
       page.getByText("Euro-Office connecté", { exact: true }),
     ).toBeVisible({ timeout: 90000 });
     const iframe = page.locator(".office-frame iframe");
+    await expect(iframe).toHaveAccessibleName("Éditeur Word Euro-Office");
     const original = await iframe.elementHandle();
     const widthBefore = (await iframe.boundingBox())!.width;
     const office = page.frameLocator(".office-frame iframe");
@@ -185,6 +202,13 @@ test("Euro-Office : masquer l’assistant agrandit le document sans réinitialis
       "Clarifier la formulation",
     );
   } finally {
-    await request.delete(`/api/drafts/${created.id}`, { headers });
+    // The setup connection may have closed while Word was open. Retry only
+    // a connection reset during cleanup, never an editor action or HTTP error.
+    const cleanup = await request.delete(`/api/drafts/${created.id}`, {
+      headers,
+      maxRetries: 1,
+    });
+    // The first DELETE may have succeeded before its response was lost.
+    expect([200, 404]).toContain(cleanup.status());
   }
 });

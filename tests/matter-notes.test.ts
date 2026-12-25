@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 import { runWithAccess, type Access } from "../server/access";
-test("Chronologie et passation : sources exactes, droits par dossier, concurrence et suppression", async () => {
+test("Chronologie et passation : sources exactes, droits par dossier, concurrence et suppression", async (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-passation-"));
   process.env.DATA_DIR = dir;
   const store = await import("../server/store");
@@ -18,7 +18,7 @@ test("Chronologie et passation : sources exactes, droits par dossier, concurrenc
     draftId = randomUUID(),
     id = randomUUID();
   const admin: Access = {
-    userId: "a",
+    userId: randomUUID(),
     workspaceId: ws,
     sessionId: "a",
     role: "admin",
@@ -43,6 +43,16 @@ test("Chronologie et passation : sources exactes, droits par dossier, concurrenc
   const post = (expected: number, value = content) =>
     saveMatterNote(matter, { id, expected, content: value });
   try {
+    await import("../server/auth");
+    store.db
+      .prepare("INSERT INTO workspaces VALUES(?,?,?)")
+      .run(ws, "Cabinet", "team");
+    store.db
+      .prepare("INSERT INTO users(id,name,email,password) VALUES(?,?,?,?)")
+      .run(admin.userId, "Membre", "membre@example.test", "unused");
+    store.db
+      .prepare("INSERT INTO memberships VALUES(?,?,?)")
+      .run(admin.userId, ws, admin.role);
     as(admin, () => {
       for (const [key, visibility] of [
         [matter, "team"],
@@ -105,6 +115,67 @@ test("Chronologie et passation : sources exactes, droits par dossier, concurrenc
       assert.throws(() => matterNotes(matter), { status: 404 });
       assert.throws(() => post(2), { status: 404 });
     });
+    await t.test(
+      "Une note et son brouillon privé sont validés ensemble sur la révision relue",
+      async () => {
+        const { saveInputDraft, readInputDrafts } =
+          await import("../server/input-drafts");
+        as(admin, () => {
+          const key = "note:fact:::";
+          const identity = { userId: admin.userId, workspaceId: ws, key };
+          const target = { ...identity, matterId: matter };
+          const noteId = randomUUID();
+          const prepared = { ...content, source: null };
+          const request = { id: noteId, expected: 0, content: prepared };
+          const submit = (revision: number) =>
+            saveMatterNote(matter, {
+              ...request,
+              inputDraft: { ...identity, revision },
+            });
+          const values = { content: prepared };
+          saveInputDraft({ ...target, revision: 0, values });
+          saveInputDraft({ ...target, revision: 1, values });
+          assert.throws(() => submit(1), { status: 409 });
+          assert.throws(
+            () =>
+              saveMatterNote(matter, {
+                ...request,
+                inputDraft: { ...identity, revision: 2, userId: randomUUID() },
+              }),
+            { status: 403 },
+          );
+          assert.throws(
+            () =>
+              saveMatterNote(matter, {
+                ...request,
+                inputDraft: { ...identity, revision: 2, key: "note:check:::" },
+              }),
+            { status: 409 },
+          );
+          assert.throws(
+            () =>
+              saveMatterNote(matter, {
+                ...request,
+                content: { ...content, source: { ...passage, offset: 0 } },
+                inputDraft: { ...identity, revision: 2 },
+              }),
+            { status: 409 },
+          );
+          assert.equal(matterNotes(matter).length, 1);
+          assert.deepEqual(readInputDrafts(target), { revision: 2, values });
+          assert.equal(submit(2).revision, 1);
+          assert.deepEqual(readInputDrafts(target), {
+            revision: 3,
+            values: null,
+          });
+          assert.equal(submit(2).revision, 1);
+          assert.equal(matterNotes(matter).length, 2);
+          saveInputDraft({ ...target, revision: 3, values });
+          assert.throws(() => submit(2), { status: 409 });
+          assert.deepEqual(readInputDrafts(target), { revision: 4, values });
+        });
+      },
+    );
     as(admin, () => {
       store.remove("pieces", pieceId);
       assert.equal(matterNotes(matter)[0].source?.kind, "piece");

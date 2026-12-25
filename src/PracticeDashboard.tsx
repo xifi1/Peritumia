@@ -1,4 +1,10 @@
-import { useEffect, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import {
   ArrowClockwise,
   CalendarBlank,
@@ -98,12 +104,24 @@ export default function PracticeDashboard({
   const [data, setData] = useState<Dashboard>();
   const [error, setError] = useState("");
   const [refresh, update] = useState(0);
+  const [notice, setNotice] = useState<"idle" | "pending" | "done">("idle");
+  const refreshing = notice === "pending";
+  const refreshButton = useRef<HTMLButtonElement>(null);
+  const alert = useRef<HTMLParagraphElement>(null);
   const [view, setView] = useState<keyof typeof views>("work");
   const [person, select] = useState("*");
   const [period, horizon] = useState(7);
   const [inactive, threshold] = useState(30);
   const [excess, onlyExcess] = useState(false);
   const [query, search] = useState("");
+  useLayoutEffect(() => {
+    if (
+      error &&
+      (document.activeElement === document.body ||
+        document.activeElement === refreshButton.current)
+    )
+      alert.current?.focus();
+  }, [error]);
   useEffect(() => {
     let active: AbortController | undefined;
     const load = () => {
@@ -120,11 +138,13 @@ export default function PracticeDashboard({
           if (request.signal.aborted) return;
           setData(result);
           setError("");
+          setNotice((current) => (current === "pending" ? "done" : "idle"));
         })
         .catch((e: Error) => {
           if (!request.signal.aborted) {
             setData(undefined);
             setError(e.message);
+            setNotice("idle");
           }
         });
     };
@@ -204,13 +224,17 @@ export default function PracticeDashboard({
           ? waiting
           : contracts;
   const counts = {
-    work: all.length,
+    work: workload.length,
     dates: due.length,
     contracts: contracts.length,
     visas: waiting.length,
     inactive: stale.length,
     budget: budgets.length,
   };
+  const displayedMatters =
+    view === "inactive" || view === "budget"
+      ? counts[view]
+      : new Set(actions.map((a) => a.matterId)).size;
   function open(a: PracticeAction) {
     switch (a.kind) {
       case "approval":
@@ -233,18 +257,39 @@ export default function PracticeDashboard({
       <div className="matter-directory">
         <header className="directory-heading">
           <h1>Pilotage du cabinet</h1>
+          {notice !== "idle" && (
+            <span className="practice-refresh" role="status">
+              {refreshing
+                ? "Actualisation du pilotage…"
+                : "Pilotage actualisé."}
+            </span>
+          )}
           <button
+            ref={refreshButton}
             className="secondary"
             aria-label="Actualiser"
+            aria-busy={refreshing}
+            aria-disabled={refreshing}
             title="Actualiser"
-            onClick={() => update((v) => v + 1)}
+            onClick={() => {
+              if (refreshing) return;
+              setNotice("pending");
+              setError("");
+              update((v) => v + 1);
+            }}
           >
             <ArrowClockwise size={17} aria-hidden />
             <span>Actualiser</span>
           </button>
         </header>
-        {error && <p role="alert">{error}</p>}
-        {!data && !error && <p role="status">Chargement des dossiers…</p>}
+        {error && (
+          <p ref={alert} role="alert" tabIndex={-1}>
+            {error}
+          </p>
+        )}
+        {!data && !error && !refreshing && (
+          <p role="status">Chargement des dossiers…</p>
+        )}
         {data && (
           <>
             <nav
@@ -324,8 +369,8 @@ export default function PracticeDashboard({
                 </label>
               )}
               <span aria-live="polite">
-                {matters.length} dossier
-                {matters.length > 1 ? "s ouverts" : " ouvert"}
+                {displayedMatters} dossier
+                {displayedMatters > 1 ? "s affichés" : " affiché"}
               </span>
             </div>
             {view === "inactive" ? (

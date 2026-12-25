@@ -54,8 +54,36 @@
   margin-top: 12px;
 }
 .legi-import-help {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
   margin-top: 30px;
   max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.legi-browser .legi-import-help h2 {
+  margin-bottom: 0;
+}
+.legi-import-help a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legi-import-help details {
+  width: 100%;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.legi-import-help summary {
+  padding: 12px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+.legi-import-help details p + p {
+  margin-top: 10px;
 }
 .legi-import-help code {
   background: var(--soft);

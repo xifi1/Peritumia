@@ -148,6 +148,27 @@ test("Assembler un contrat pour un dossier conserve les valeurs partagées et le
   const response = await generated;
   expect(response.ok(), await response.text()).toBe(true);
   const draft = await response.json();
+  const { inputDraft, workflowDraft } = response.request().postDataJSON();
+  expect(inputDraft.revision).toBeGreaterThan(0);
+  expect(workflowDraft.revision).toBeGreaterThan(0);
+  for (const [prefix, submitted] of [
+    ["assembly", inputDraft],
+    ["workflow", workflowDraft],
+  ] as const) {
+    const stored = await api.get("/api/input-drafts", {
+      headers,
+      params: {
+        userId: submitted.userId,
+        workspaceId: submitted.workspaceId,
+        matterId: matter.id,
+        key: prefix + ":contrat-prestation",
+      },
+    });
+    expect(await stored.json()).toEqual({
+      revision: submitted.revision + 1,
+      values: null,
+    });
+  }
   expect(draft.matterId).toBe(matter.id);
   await expect(page.getByLabel("Titre du document")).toHaveValue(draft.title);
   await page
@@ -315,6 +336,78 @@ test("Reprendre l’accord de confidentialité préserve les trois rubriques et 
   );
 });
 
+test("Un brouillon ancien peut retirer les choix indisponibles, corriger un doublon et vider sa sélection", async ({
+  page,
+}) => {
+  const clause = await publish(page.request, {
+    title: "Recette du projet",
+    family: "Livraison et recette",
+    body: "Confirmation écrite.",
+  });
+  const { user, workspace } = await (
+    await page.request.get("/api/auth/me", { headers })
+  ).json();
+  const params = {
+    workspaceId: workspace.id,
+    userId: user.id,
+    key: "assembly:contrat-prestation",
+    matterId: "",
+  };
+  const key = clause.id + ":1";
+  const data = {
+    ...params,
+    revision: 0,
+    values: {
+      selectedIds: {
+        recette: key,
+        facturation: key,
+        ancienne: randomUUID() + ":1",
+      },
+      inputs: [],
+      choices: { party: "", position: "", slot: "", setId: "" },
+    },
+  };
+  expect(
+    (await page.request.post("/api/input-drafts", { headers, data })).ok(),
+  ).toBe(true);
+  await page.goto("/app");
+  await page
+    .getByRole("button", { name: "Modèles juridiques", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: /Contrat de prestation de services/ })
+    .click();
+  const form = page.getByRole("dialog");
+  await form
+    .getByRole("button", { name: "Assembler avec le clausier" })
+    .press("Enter");
+  const create = form.getByRole("button", { name: "Créer le contrat Word" });
+  const remove = form.getByRole("button", {
+    name: "Retirer les choix indisponibles",
+  });
+  const receipt = form.getByLabel("Recette", { exact: true });
+  await expect(remove).toBeVisible();
+  await expect(create).toBeDisabled();
+  await remove.press("Enter");
+  await expect(remove).toHaveCount(0);
+  await expect(receipt).toHaveValue(clause.id);
+  await expect(create).toBeDisabled();
+  await form.getByLabel("Facturation", { exact: true }).selectOption("");
+  await expect(create).toBeEnabled();
+  await receipt.selectOption("");
+  await expect(create).toBeDisabled();
+  await expect
+    .poll(
+      async () =>
+        (
+          await (
+            await page.request.get("/api/input-drafts", { headers, params })
+          ).json()
+        ).values,
+    )
+    .toBeNull();
+});
+
 test("Sur mobile, un clausier sans publication conserve la préparation et la session temporaire ouvre une trame sans l’enregistrer", async ({
   page,
   context,
@@ -347,6 +440,36 @@ test("Sur mobile, un clausier sans publication conserve la préparation et la se
   const service = form.getByLabel("Prestation et livrables");
   await service.fill("Refonte de la boutique");
   await open.click();
+  await expect(empty).toBeVisible();
+  const contextLine = form.getByText("Contrat de prestation de services", {
+    exact: true,
+  });
+  await expect(contextLine).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    form.getByRole("button", { name: "Aperçu des clauses" }),
+  ).toBeFocused();
+  const reload = form.getByRole("button", {
+    name: "Actualiser les règles et les publications",
+  });
+  await page.route(
+    "**/api/clauses",
+    (route) =>
+      route.fulfill({
+        status: 503,
+        json: { error: "Clausier temporairement indisponible." },
+      }),
+    { times: 1 },
+  );
+  await reload.press("Enter");
+  const alert = form.getByRole("alert");
+  await expect(alert).toBeFocused();
+  await expect(alert).toBeInViewport();
+  await page.keyboard.press("Tab");
+  await expect(form.getByRole("button", { name: "Réessayer" })).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(reload).toBeFocused();
+  await expect(reload).toBeInViewport();
   await expect(empty).toBeVisible();
   await expect(create).toBeDisabled();
   await expect(service).toHaveValue("Refonte de la boutique");

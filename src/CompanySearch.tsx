@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { ArrowUpRight, MagnifyingGlass } from "@phosphor-icons/react";
 import { api } from "./api";
-import { Busy } from "./components";
+import { Busy, focusRow } from "./components";
 import {
   companyQueryLimit,
   companyQuerySchema,
@@ -134,7 +134,7 @@ export default function CompanySearch({
   const [busy, setBusy] = useState(false);
   const active = useRef<AbortController | undefined>(undefined);
   const section = useId();
-  const list = useRef<HTMLParagraphElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
   const field = useRef<HTMLInputElement>(null);
   const normalized = normalizeCompanyQuery(query);
   const ready = companyQuerySchema.safeParse({ query }).success;
@@ -150,6 +150,7 @@ export default function CompanySearch({
     clear();
     setOpen(false);
     setQuery("");
+    toggle.current?.focus();
   }
   async function search(page = 1) {
     if (!ready || busy) return;
@@ -166,8 +167,6 @@ export default function CompanySearch({
       );
       if (active.current !== controller) return;
       setResults(data);
-      if (page !== 1 || results)
-        requestAnimationFrame(() => list.current?.focus());
     } catch (e) {
       if (!controller.signal.aborted) setError((e as Error).message);
     } finally {
@@ -180,6 +179,7 @@ export default function CompanySearch({
   return (
     <section className="company-search" aria-label="Recherche d’entreprises">
       <button
+        ref={toggle}
         type="button"
         className="text-button"
         aria-expanded={open}
@@ -234,7 +234,12 @@ export default function CompanySearch({
           </button>
         </div>
         {error && (
-          <p role="alert" className="company-error">
+          <p
+            role="alert"
+            className="company-error"
+            tabIndex={-1}
+            ref={focusRow}
+          >
             {error}
           </p>
         )}
@@ -244,7 +249,11 @@ export default function CompanySearch({
           results && (
             <>
               <div className="company-line">
-                <p role="status" tabIndex={-1} ref={list}>
+                <p
+                  role="status"
+                  tabIndex={-1}
+                  ref={error ? undefined : focusRow}
+                >
                   {results.total
                     ? results.total.toLocaleString("fr-FR") +
                       " résultat" +

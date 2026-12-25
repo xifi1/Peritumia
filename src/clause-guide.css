@@ -354,3 +354,30 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.clause-draft {
+  padding: 16px clamp(14px, 4vw, 29px) 0;
+}
+.clausier .piece-form,
+.clausier .piece-form label {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+:is(.clausier, .clause-guide-editor, .clause-proposal)
+  [tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  scroll-margin-block: 4.5rem;
+}
+@media (max-width: 650px) {
+  .clausier .clause-actions button,
+  .clausier [data-resume-clause],
+  .guide-rule > .text-button,
+  .guide-section > .secondary {
+    min-height: 44px;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

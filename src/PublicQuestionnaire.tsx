@@ -9,6 +9,7 @@ import {
 } from "../shared/questionnaires";
 import { portalDraftKey } from "./portalMessageDraft";
 import { when } from "./PortalShared";
+import "./questionnaires.css";
 
 async function seal(key: CryptoKey, answers: Answers) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -35,6 +36,7 @@ type Props = {
   token: string;
   busy: boolean;
   lock: () => void;
+  onUnsaved: (unsaved: boolean) => void;
 };
 export function PublicQuestionnaire({
   template,
@@ -42,6 +44,7 @@ export function PublicQuestionnaire({
   token,
   busy,
   lock,
+  onUnsaved,
 }: Props) {
   const [values, setValues] = useState<Answers>({});
   const [ready, setReady] = useState(false);
@@ -52,7 +55,17 @@ export function PublicQuestionnaire({
     if (sent && !progress.submittedAt) confirmation.current?.focus();
   }, [sent, progress.submittedAt]);
   const [error, setError] = useState("");
+  const [retry, setRetry] = useState(false);
+  const [conflict, setConflict] = useState(false);
+  const alert = useRef<HTMLParagraphElement>(null);
+  const afterAction = useRef(false);
+  const savedNotice = useRef<HTMLElement>(null);
   const [posting, setPosting] = useState(false);
+  useEffect(() => {
+    if (!afterAction.current || posting || (!error && !saved)) return;
+    afterAction.current = false;
+    (error ? alert : savedNotice).current?.focus();
+  }, [error, saved, posting]);
   const [confirmed, setConfirmed] = useState(false);
   const state = useRef<{
     key: CryptoKey;
@@ -91,8 +104,9 @@ export function PublicQuestionnaire({
     return () => {
       live = false;
       if (state.current) state.current.live = false;
+      onUnsaved(false);
     };
-  }, [token]);
+  }, [token, onUnsaved]);
   async function send(payload: object) {
     const response = await fetch("/api/client-portal/questionnaire", {
       method: "POST",
@@ -107,12 +121,15 @@ export function PublicQuestionnaire({
     });
     if (!response.ok) {
       if (response.status === 404 && state.current?.live) lock();
-      if (response.status === 409)
+      if (response.status === 409) {
+        if (state.current?.live) setConflict(true);
         throw new Error(
           "Une autre saisie a été enregistrée. Conservez votre texte avant d’actualiser l’espace.",
         );
+      }
       throw new Error(
-        (await response.json()).error || "Vérifiez votre connexion.",
+        (await response.json().catch(() => null))?.error ||
+          "Vérifiez votre connexion.",
       );
     }
     return (await response.json()) as {
@@ -122,7 +139,7 @@ export function PublicQuestionnaire({
   }
   async function flush(): Promise<boolean> {
     const s = state.current;
-    if (!s) return false;
+    if (!s || conflict) return false;
     if (s.writing) return s.writing;
     if (!s.pending) return true;
     const write = async () => {
@@ -141,12 +158,16 @@ export function PublicQuestionnaire({
           s.pending ??= input;
           if (s.live) {
             setSaved("");
+            setConfirmed(false);
+            setRetry(true);
             setError("Brouillon non enregistré. " + (e as Error).message);
           }
           return false;
         }
       }
       if (s.live) {
+        onUnsaved(false);
+        setRetry(false);
         setSaved(
           "Brouillon chiffré enregistré. Reprise avec votre lien et votre code.",
         );
@@ -161,19 +182,26 @@ export function PublicQuestionnaire({
   }
   function change(id: string, value: string) {
     const s = state.current;
-    if (!s || posting) return;
+    if (!s || posting || conflict) return;
+    afterAction.current = false;
     const next = activeAnswers(template, { ...values, [id]: value });
     setValues(next);
     setConfirmed(false);
+    setError("");
+    setRetry(false);
     setSaved("Enregistrement…");
+    onUnsaved(true);
     s.pending = next;
     void flush();
   }
   async function submit(e: FormEvent) {
     e.preventDefault();
     const s = state.current;
-    if (!s || posting || busy || !confirmed || sent) return;
+    if (!s || posting || busy || !confirmed || !complete || conflict || sent)
+      return;
     setPosting(true);
+    setConfirmed(false);
+    afterAction.current = true;
     setError("");
     try {
       if (!(await flush()) || !s.live) return;
@@ -184,6 +212,7 @@ export function PublicQuestionnaire({
         answers: activeAnswers(template, values),
       });
       if (s.live) {
+        afterAction.current = false;
         setSent(result.submittedAt);
         setValues({});
       }
@@ -195,8 +224,12 @@ export function PublicQuestionnaire({
   }
   const { fields, pieces } = questions(template, values);
   const answered = fields.filter((f) => values[f.id]?.trim()).length;
+  const complete = answered === fields.length;
   return (
-    <section className="portal-section" aria-label="Questionnaire">
+    <section
+      className="portal-section questionnaire"
+      aria-label="Questionnaire"
+    >
       <h2>{questionnaireTitles[template.kind]}</h2>
       {sent ? (
         <p role="status" tabIndex={-1} ref={confirmation}>
@@ -209,6 +242,9 @@ export function PublicQuestionnaire({
             la saisie avec le même accès. Répondez à chaque question et indiquez
             si une information vous manque.
           </p>
+          {!ready && !error && (
+            <small role="status">Ouverture du questionnaire…</small>
+          )}
           <div className="portal-progress">
             <label>
               {answered} réponse{answered > 1 ? "s" : ""} sur {fields.length}
@@ -225,6 +261,7 @@ export function PublicQuestionnaire({
                 {f.options ? (
                   <select
                     required
+                    disabled={conflict}
                     value={values[f.id] ?? ""}
                     onChange={(e) => change(f.id, e.target.value)}
                   >
@@ -236,6 +273,7 @@ export function PublicQuestionnaire({
                 ) : f.max ? (
                   <input
                     required
+                    readOnly={conflict}
                     value={values[f.id] ?? ""}
                     maxLength={f.max}
                     onChange={(e) => change(f.id, e.target.value)}
@@ -243,6 +281,7 @@ export function PublicQuestionnaire({
                 ) : (
                   <textarea
                     required
+                    readOnly={conflict}
                     rows={3}
                     maxLength={1500}
                     value={values[f.id] ?? ""}
@@ -265,9 +304,15 @@ export function PublicQuestionnaire({
                 </small>
               </div>
             )}
+            {!complete && (
+              <small>
+                Complétez toutes les réponses avant de confirmer l’envoi.
+              </small>
+            )}
             <label className="portal-check">
               <input
                 type="checkbox"
+                disabled={!complete || retry || conflict}
                 checked={confirmed}
                 onChange={(e) => setConfirmed(e.target.checked)}
                 required
@@ -278,8 +323,32 @@ export function PublicQuestionnaire({
               {posting ? "Envoi en cours…" : "Transmettre mes réponses"}
             </button>
           </fieldset>
-          {saved && <small role="status">{saved}</small>}
-          {error && <p role="alert">{error}</p>}
+          {saved && (
+            <small role="status" tabIndex={-1} ref={savedNotice}>
+              {saved}
+            </small>
+          )}
+          {error && (
+            <p role="alert" tabIndex={-1} ref={alert}>
+              {error}
+            </p>
+          )}
+          {retry && !conflict && (
+            <button
+              type="button"
+              className="secondary"
+              disabled={busy || posting}
+              onClick={() => {
+                afterAction.current = true;
+                setError("");
+                setRetry(false);
+                setSaved("");
+                void flush();
+              }}
+            >
+              Réessayer l’enregistrement
+            </button>
+          )}
         </form>
       )}
     </section>

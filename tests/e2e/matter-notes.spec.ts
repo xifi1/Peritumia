@@ -141,12 +141,30 @@ test("Passation du dossier fictif depuis le solde scanné jusqu’au bordereau e
   await check
     .getByLabel("Point à transmettre")
     .fill("Réexaminer le solde sur la première version");
+  // dossier() reloads the app. Wait for the note itself, not just its autosave.
+  const saved = page.waitForResponse(
+    (response) =>
+      response.request().method() === "POST" &&
+      new URL(response.url()).pathname ===
+        "/api/matters/" + matter.id + "/notes",
+  );
   await check.getByRole("button", { name: "Enregistrer" }).click();
+  const recorded = await saved;
+  expect(recorded.ok(), await recorded.text()).toBe(true);
+  expect(await recorded.json()).toMatchObject({
+    kind: "check",
+    source: { kind: "version", draftId: draft.id },
+    text: "Réexaminer le solde sur la première version",
+  });
+  await expect(check).toHaveCount(0);
   await dossier();
   await openMatterSection(page, "suivi");
   await book.getByRole("button", { name: "À vérifier", exact: true }).click();
   await expect(
     book.getByText("Demander le justificatif bancaire"),
+  ).toBeVisible();
+  await expect(
+    book.getByText("Réexaminer le solde sur la première version"),
   ).toBeVisible();
   await book
     .getByRole("button", { name: "Ouvrir la version de Note de passation" })

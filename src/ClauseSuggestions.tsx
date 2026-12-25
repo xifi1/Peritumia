@@ -152,7 +152,7 @@ export default function ClauseSuggestions({
           return (
             <article className="clause-proposal" key={clause.id}>
               <header>
-                <h4>{clause.title}</h4>
+                <h4 tabIndex={-1}>{clause.title}</h4>
                 <small>v{clause.revision}</small>
               </header>
               <p className="clause-position">
@@ -176,12 +176,16 @@ export default function ClauseSuggestions({
                   !!inUse &&
                   (inUse.slot !== slot.id || inUse.revision === clause.revision)
                 }
-                onClick={() =>
+                onClick={(event) => {
+                  const heading = event.currentTarget
+                    .closest("article")
+                    ?.querySelector("h4");
                   onApply([
                     ...selected.filter((s) => s.slot !== slot.id),
                     { slot: slot.id, id: clause.id, revision: clause.revision },
-                  ])
-                }
+                  ]);
+                  heading?.focus();
+                }}
               >
                 {inUse && inUse.slot !== slot.id
                   ? `Déjà dans « ${label(inUse.slot)} »`

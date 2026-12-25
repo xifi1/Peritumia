@@ -142,6 +142,12 @@
   color: var(--ink);
   text-align: left;
 }
+.matter-tabs > .brief-index > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  padding-block: 4px;
+}
 .brief-index svg,
 .brief-row svg,
 .matter-brief h2 svg {
@@ -581,9 +587,6 @@ time.visit-date strong {
   }
 }
 @media (max-width: 365px) {
-  .brief-index svg {
-    display: none;
-  }
   .matter-trail {
     gap: 4px;
   }

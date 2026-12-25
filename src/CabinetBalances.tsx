@@ -3,6 +3,8 @@ import { formatFee } from "../shared/matter-fees";
 export function Balances({ rows }: { rows: FeeSummary[] }) {
   const sum = (key: Exclude<keyof FeeSummary, "matterId">) =>
     rows.reduce((s, r) => s + r[key], 0);
+  const missing = sum("missing");
+  const overdue = sum("overdue");
   return (
     <>
       <dl className="hub-balances">
@@ -24,14 +26,12 @@ export function Balances({ rows }: { rows: FeeSummary[] }) {
         </div>
         <div>
           <dt>Dont en retard</dt>
-          <dd className={sum("overdue") ? "late" : ""}>
-            {formatFee(sum("overdue"))}
-          </dd>
+          <dd className={overdue ? "late" : ""}>{formatFee(overdue)}</dd>
         </div>
       </dl>
-      {!!sum("missing") && (
+      {missing > 0 && (
         <p className="late">
-          {sum("missing")} ligne(s) à chiffrer avant facturation.
+          {missing} ligne{missing > 1 ? "s" : ""} à chiffrer avant facturation.
         </p>
       )}
     </>

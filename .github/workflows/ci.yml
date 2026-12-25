@@ -46,10 +46,13 @@ jobs:
         run: node scripts/verify-source-archive.mjs dist
       - name: Run unit, integration, migration and compliance tests
         run: npm test
-      - name: Test upgrades from RC1 and beta 11, encrypted restore and rollback
+      - name: Test upgrades from RC2, RC1 and beta 11, encrypted restore and rollback
         run: |
-          npm cache add semver@7.8.5 --ignore-scripts
-          for version in 0.1.0-rc.1 0.1.0-beta.11; do
+          # Older lockfiles need these exact tarballs during offline restores.
+          for dependency in dom-serializer@3.1.1 domutils@4.0.2 hono@4.13.24 semver@7.8.5; do
+            npm cache add "$dependency" --ignore-scripts
+          done
+          for version in 0.1.0-rc.2 0.1.0-rc.1 0.1.0-beta.11; do
             file="peritumia-$version-source.tar.gz"
             curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 120 \
               "https://github.com/xifi1/Peritumia/releases/download/v$version/$file" -o "$RUNNER_TEMP/$file"
@@ -111,12 +114,12 @@ jobs:
           gateway="$(docker network inspect "${COMPOSE_PROJECT_NAME}_default" --format '{{(index .IPAM.Config 0).Gateway}}')"
           test -n "$gateway"
           export EURO_OFFICE_CALLBACK_BASE="http://$gateway:3411"
-          # Spread the registration-heavy batches across both required checks.
-          # Each batch starts a fresh API. Report failures from both batches.
+          # Keep each fresh API below the registration limit. Run all batches
+          # even if an earlier batch fails, and retain the two required checks.
           status=0
-          for batch in "$SHARD" "$((SHARD + 2))"; do
-            echo "::group::Application journeys $batch/4"
-            npm run test:e2e:ci -- --shard="$batch/4" --output="test-results/batch-$batch" || status=1
+          for ((batch=SHARD; batch<=8; batch+=2)); do
+            echo "::group::Application journeys $batch/8"
+            npm run test:e2e:ci -- --shard="$batch/8" --output="test-results/batch-$batch" || status=1
             echo "::endgroup::"
           done
           exit "$status"

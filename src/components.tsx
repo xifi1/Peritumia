@@ -1,6 +1,14 @@
-import { useLayoutEffect, useRef, useId, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useLayoutEffect,
+  useRef,
+  useId,
+  type ReactNode,
+  type ComponentPropsWithoutRef,
+} from "react";
 import { X, ArrowUpRight, SpinnerGap, FileText } from "@phosphor-icons/react";
-import ReactMarkdown from "react-markdown";
+import ReactMarkdown, { type ExtraProps } from "react-markdown";
 import {
   citationPlugin,
   markdownImageText,
@@ -18,6 +26,19 @@ export function focusRow(row: HTMLElement | null) {
     row.scrollIntoView({ block: "nearest" });
   });
   return () => cancelAnimationFrame(frame);
+}
+
+// A read can disable a control before the browser can restore its focus.
+// Wait for the read and any dialog to finish, respecting voluntary focus moves.
+export function useFocusReturn(pendingOrOpen: boolean) {
+  const opener = useRef<HTMLElement | null>(null);
+  useLayoutEffect(() => {
+    if (pendingOrOpen || !opener.current) return;
+    const control = opener.current;
+    opener.current = null;
+    if (document.activeElement === document.body) control.focus();
+  }, [pendingOrOpen]);
+  return opener;
 }
 
 export function Modal({
@@ -65,7 +86,10 @@ export function Modal({
       aria-labelledby={titleId}
       className={`modal${wide ? " wide" : ""}${workspace ? " workspace-modal" : ""}`}
       onCancel={(event) => {
+        // React also delivers cancel events from nested dialogs and file inputs.
+        if (event.target !== event.currentTarget) return;
         event.preventDefault();
+        event.stopPropagation();
         if (!closeDisabled) onClose();
       }}
       onPointerDown={(e) => {
@@ -99,6 +123,48 @@ export function Modal({
     </dialog>
   );
 }
+type OpenCitation = (id: string, page: number) => void;
+const CitationContext = createContext<{
+  targets: CitationTarget[];
+  onCitation?: OpenCitation;
+}>({ targets: [] });
+
+// A stable link component keeps the original button mounted while its piece
+// viewer is open, so the browser can restore keyboard focus on close.
+function MarkdownLink({
+  node,
+  ...props
+}: ComponentPropsWithoutRef<"a"> & ExtraProps) {
+  const { targets, onCitation } = useContext(CitationContext);
+  const index = node?.properties.dataPieceIndex;
+  const target = typeof index === "number" && targets[index];
+  if (target)
+    return (
+      <button
+        type="button"
+        className={`piece-citation ${target.reason ? "unavailable" : ""}`}
+        aria-disabled={!!target.reason}
+        title={
+          target.reason ||
+          (target.endPage && target.endPage !== target.page
+            ? `Ouvrir la pièce au début de la plage ${target.page} à ${target.endPage}`
+            : `Ouvrir la pièce à la page / bloc ${target.page}`)
+        }
+        onClick={() => {
+          if (!target.reason && target.id) onCitation?.(target.id, target.page);
+        }}
+      >
+        {props.children}
+        {target.reason && (
+          <span className="citation-unavailable-label">
+            {" "}
+            · référence indisponible
+          </span>
+        )}
+      </button>
+    );
+  return <a {...props} target="_blank" rel="noopener noreferrer" />;
+}
 export function Markdown({
   text,
   pieceReferences = [],
@@ -108,7 +174,7 @@ export function Markdown({
   text: string;
   pieceReferences?: PieceReference[];
   availablePieceIds?: string[];
-  onCitation?: (id: string, page: number) => void;
+  onCitation?: OpenCitation;
 }) {
   const targets: CitationTarget[] = [];
   const citations = citationPlugin(
@@ -123,45 +189,17 @@ export function Markdown({
   );
   return (
     <div className="markdown">
-      <ReactMarkdown
-        remarkPlugins={onCitation ? [remarkGfm, citations] : [remarkGfm]}
-        components={{
-          img: markdownImageText,
-          a: ({ node, ...props }) => {
-            const index = node?.properties.dataPieceIndex;
-            const target = typeof index === "number" && targets[index];
-            if (target)
-              return (
-                <button
-                  type="button"
-                  className={`piece-citation ${target.reason ? "unavailable" : ""}`}
-                  aria-disabled={!!target.reason}
-                  title={
-                    target.reason ||
-                    (target.endPage && target.endPage !== target.page
-                      ? `Ouvrir la pièce au début de la plage ${target.page} à ${target.endPage}`
-                      : `Ouvrir la pièce à la page / bloc ${target.page}`)
-                  }
-                  onClick={() => {
-                    if (!target.reason && target.id)
-                      onCitation?.(target.id, target.page);
-                  }}
-                >
-                  {props.children}
-                  {target.reason && (
-                    <span className="citation-unavailable-label">
-                      {" "}
-                      · référence indisponible
-                    </span>
-                  )}
-                </button>
-              );
-            return <a {...props} target="_blank" rel="noopener noreferrer" />;
-          },
-        }}
-      >
-        {text}
-      </ReactMarkdown>
+      <CitationContext.Provider value={{ targets, onCitation }}>
+        <ReactMarkdown
+          remarkPlugins={onCitation ? [remarkGfm, citations] : [remarkGfm]}
+          components={{
+            img: markdownImageText,
+            a: MarkdownLink,
+          }}
+        >
+          {text}
+        </ReactMarkdown>
+      </CitationContext.Provider>
     </div>
   );
 }

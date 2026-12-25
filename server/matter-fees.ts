@@ -1,4 +1,5 @@
 import { PublicError } from "./public-error";
+import { consumeInputDraft, inputDraftRevision } from "./input-drafts";
 import {
   checkReceipt,
   receiptSchema,
@@ -7,7 +8,7 @@ import {
   requireTrialReceipts,
 } from "./receipt";
 import { dayInParis } from "../shared/prebilling";
-import { auditMatter, requireMatterExport } from "./matter-policy";
+import { auditMatter, mayExport, requireMatterExport } from "./matter-policy";
 import { Router } from "express";
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { z } from "zod";
@@ -17,6 +18,7 @@ import {
   billing,
   changeBilling,
   checkLockedLines,
+  lockedFeeIds,
   prebillCsv,
 } from "./prebilling";
 import type { Matter } from "../src/types";
@@ -64,6 +66,9 @@ const entry = z
 
 const update = z.object({
   correction: correctionSchema.optional(),
+  inputDraft: inputDraftRevision
+    .extend({ lineId: z.uuid().optional() })
+    .optional(),
   expected: z.number().int().nonnegative(),
   content: z.object({
     scope: plain(4000),
@@ -91,15 +96,13 @@ export function feeStatement(id: string): FeeStatement {
 }
 export function saveFeeStatement(id: string, input: unknown): FeeStatement {
   currentAccess(true);
-  const { expected, content, correction } = update.parse(input);
+  const { expected, content, correction, inputDraft } = update.parse(input);
   db.exec("SAVEPOINT fee_statement");
   try {
     const { revision, ...old } = feeStatement(id);
     const encoded = JSON.stringify(content);
-    if (
-      (expected === revision || expected + 1 === revision) &&
-      JSON.stringify(old) === encoded
-    ) {
+    const unchanged = JSON.stringify(old) === encoded;
+    if (expected + 1 === revision && unchanged) {
       db.exec("RELEASE fee_statement");
       return { ...content, revision };
     }
@@ -108,6 +111,33 @@ export function saveFeeStatement(id: string, input: unknown): FeeStatement {
         "Un autre membre a modifié le relevé. Rechargez-le avant de reprendre la modification.",
         409,
       );
+    if (inputDraft) {
+      const { lineId } = inputDraft;
+      // Only the edited line may differ. Derive the draft key from the
+      // original statement, including when removing an existing line.
+      const existing = old.entries.some((e) => e.id === lineId);
+      const others = (entries: typeof old.entries) =>
+        JSON.stringify(entries.filter((e) => e.id !== lineId));
+      if (
+        others(old.entries) !== others(content.entries) ||
+        (lineId &&
+          ((!existing && !content.entries.some((e) => e.id === lineId)) ||
+            old.scope !== content.scope ||
+            old.terms !== content.terms ||
+            old.convention !== content.convention))
+      )
+        throw new PublicError("La saisie ne correspond pas au relevé.");
+      const key = !lineId
+        ? "fees-mission"
+        : existing
+          ? "fees-" + lineId
+          : "fees-entry";
+      consumeInputDraft(key, id, inputDraft.revision, inputDraft);
+    }
+    if (unchanged) {
+      db.exec("RELEASE fee_statement");
+      return { ...content, revision };
+    }
     const previous = old.entries.filter((e) => e.kind === "advance");
     const advances = content.entries.filter((e) => e.kind === "advance");
     const oldById = new Map(previous.map((e) => [e.id, JSON.stringify(e)]));
@@ -237,6 +267,8 @@ feeApi.get("/:id/fees/prebilling/:batch/export", (req, res) => {
 function activity(id: string, statement: FeeStatement) {
   return {
     ...statement,
+    mayExport: mayExport(id),
+    lockedEntryIds: [...lockedFeeIds(id)],
     trialReceipts: trialReceipts(),
     corrections: db
       .prepare(

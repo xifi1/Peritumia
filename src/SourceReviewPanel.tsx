@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import type { SourceReview, VersionPreview } from "../shared/source-reviews";
 import { api } from "./api";
+import { focusRow } from "./components";
 import { useInputDraft, useResumeInput } from "./inputDrafts";
 import { legiReference, type LegiArticle } from "../shared/legi";
 
@@ -29,9 +30,20 @@ export default function SourceReviewPanel({
   const [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const [article, setArticle] = useState<LegiArticle>();
+  const [destination, setDestination] = useState("");
+  function start() {
+    setDestination("");
+    setSource(preview.citedArticles[0] ?? "other");
+    setReference("");
+    setUrl("");
+    setApplicableDate("");
+    setOfficialCheckDate("");
+    setConclusion("");
+    setEditing(true);
+  }
   useResumeInput(matterId, (key) => {
     if (!readOnly && key === "source-review:" + preview.id) {
-      setEditing(true);
+      start();
       return true;
     }
   });
@@ -47,7 +59,9 @@ export default function SourceReviewPanel({
       setOfficialCheckDate(saved.officialCheckDate);
       setConclusion(saved.conclusion);
     },
+    { requireLoaded: true },
   );
+  const locked = busy || !draft.ready;
   useEffect(() => {
     let active = true;
     setError("");
@@ -69,7 +83,12 @@ export default function SourceReviewPanel({
       <h3>Relecture des sources</h3>
       {!reviews.length && <p>Aucune relecture consignée sur cette version.</p>}
       {reviews.map((review) => (
-        <article key={review.id} className="source-review">
+        <article
+          key={review.id}
+          className="source-review"
+          tabIndex={-1}
+          ref={destination === review.id ? focusRow : undefined}
+        >
           <strong>{review.reference}</strong>
           <p>
             Date retenue pour le dossier · {review.applicableDate}
@@ -111,7 +130,11 @@ export default function SourceReviewPanel({
         </button>
       )}
       {!readOnly && !editing && (
-        <button className="secondary" onClick={() => setEditing(true)}>
+        <button
+          ref={destination === "return" ? focusRow : undefined}
+          className="secondary"
+          onClick={start}
+        >
           Consigner une relecture
         </button>
       )}
@@ -120,10 +143,14 @@ export default function SourceReviewPanel({
           className="piece-form"
           onSubmit={async (e) => {
             e.preventDefault();
-            if (!draft.ready || busy) return;
+            if (locked) return;
             setBusy(true);
             setError("");
             try {
+              if (!(await draft.flush()))
+                throw new Error(
+                  "Vérifiez votre brouillon avant de consigner la relecture.",
+                );
               const review = await api<SourceReview>(
                 base + "/" + preview.id + "/reviews",
                 {
@@ -137,13 +164,13 @@ export default function SourceReviewPanel({
                   conclusion,
                 },
               );
-              await draft.clear();
+              await draft.clearSubmitted?.();
               setReviews((prev) => [
                 review,
                 ...prev.filter((r) => r.id !== review.id),
               ]);
               setEditing(false);
-              setConclusion("");
+              setDestination(review.id);
               setRequestId(crypto.randomUUID());
             } catch (err) {
               setError((err as Error).message);
@@ -152,10 +179,15 @@ export default function SourceReviewPanel({
             }
           }}
         >
-          {draft.status}
+          {draft.status && <div inert={busy}>{draft.status}</div>}
           <label>
             Référence relue
-            <select value={source} onChange={(e) => setSource(e.target.value)}>
+            <select
+              ref={draft.ready ? focusRow : undefined}
+              disabled={locked}
+              value={source}
+              onChange={(e) => setSource(e.target.value)}
+            >
               {preview.citedArticles.map((id) => (
                 <option key={id}>{id}</option>
               ))}
@@ -167,6 +199,7 @@ export default function SourceReviewPanel({
               <label>
                 Référence précise
                 <input
+                  disabled={locked}
                   required
                   maxLength={500}
                   value={reference}
@@ -176,6 +209,7 @@ export default function SourceReviewPanel({
               <label>
                 Lien vers la source
                 <input
+                  disabled={locked}
                   type="url"
                   required
                   pattern="https://.+"
@@ -194,11 +228,12 @@ export default function SourceReviewPanel({
               </a>
             </details>
           ) : (
-            <p>Lecture de la référence dans le corpus local…</p>
+            !error && <p>Lecture de la référence dans le corpus local…</p>
           )}
           <label>
             Date retenue pour le dossier
             <input
+              disabled={locked}
               required
               type="date"
               value={applicableDate}
@@ -208,6 +243,7 @@ export default function SourceReviewPanel({
           <label>
             Date du contrôle sur la source officielle (facultative)
             <input
+              disabled={locked}
               type="date"
               value={officialCheckDate}
               onChange={(e) => setOfficialCheckDate(e.target.value)}
@@ -216,28 +252,34 @@ export default function SourceReviewPanel({
           <label>
             Conclusion de la relecture
             <textarea
+              disabled={locked}
               required
               maxLength={4000}
               value={conclusion}
               onChange={(e) => setConclusion(e.target.value)}
             />
           </label>
-          {error && <p role="alert">{error}</p>}
+          {error && (
+            <p role="alert" ref={focusRow} tabIndex={-1}>
+              {error}
+            </p>
+          )}
           <div className="matter-work-actions">
             <button
               type="button"
               className="secondary"
               disabled={busy}
-              onClick={() => setEditing(false)}
+              onClick={() => {
+                setDestination("return");
+                setEditing(false);
+              }}
             >
               Annuler
             </button>
             <button
               className="primary"
               disabled={
-                !draft.ready ||
-                busy ||
-                (source !== "other" && article?.id !== source)
+                locked || (source !== "other" && article?.id !== source)
               }
             >
               Enregistrer la relecture
