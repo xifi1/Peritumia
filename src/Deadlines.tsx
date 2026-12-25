@@ -524,7 +524,9 @@ export function DeadlinePanel({
     return true;
   });
   const [done, setDone] = useState(false);
+  const [arrivalId, setArrivalId] = useState(focusId);
   useEffect(() => {
+    setArrivalId(focusId);
     if (focusId) setDone(false);
   }, [focusId]);
   const [busy, setBusy] = useState(false);
@@ -638,7 +640,12 @@ export function DeadlinePanel({
           <select
             ref={filter}
             value={done ? "done" : "open"}
-            onChange={(e) => setDone(e.target.value === "done")}
+            onChange={(e) => {
+              // A filter change must not replay the original reminder link
+              // when the same deadline reappears in another list.
+              setArrivalId(undefined);
+              setDone(e.target.value === "done");
+            }}
           >
             <option value="open">À traiter</option>
             <option value="done">Traitées</option>
@@ -686,7 +693,7 @@ export function DeadlinePanel({
             key={r.matterId + r.id}
             tabIndex={-1}
             data-deadline-id={r.id}
-            ref={focusId === r.id ? focusRow : undefined}
+            ref={arrivalId === r.id ? focusRow : undefined}
           >
             <small>
               {r.completed

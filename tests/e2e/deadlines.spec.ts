@@ -174,6 +174,9 @@ test("Fixer une échéance depuis une décision, retrouver le rappel et le trait
   await filter.selectOption("done");
   await expect(agenda).toContainText("Confirmer le recours");
   await expect(agenda).not.toContainText("Rappel pour");
+  // Let any request to focus the newly mounted row run before pressing Enter.
+  await page.evaluate(() => new Promise(requestAnimationFrame));
+  await expect(filter).toBeFocused();
   await agenda
     .getByRole("button", { name: "Rouvrir l’échéance" })
     .press("Enter");
