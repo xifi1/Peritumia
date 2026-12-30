@@ -141,7 +141,9 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
     page.waitForResponse(
       (r) =>
         r.request().method() === "POST" &&
-        /^\/api\/office\/sessions\/[^/]+\/save$/.test(new URL(r.url()).pathname),
+        /^\/api\/office\/sessions\/[^/]+\/save$/.test(
+          new URL(r.url()).pathname,
+        ),
       { timeout: 60000 },
     ),
     page.getByRole("button", { name: "Enregistrer", exact: true }).click(),
@@ -180,6 +182,24 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
       (d: any) => d.id === draft.id,
     ),
   ).toBeTruthy();
+  // The API can be ready while the editor is still starting. Verify that
+  // backup restarted Word before asking Compose to stop the stack again.
+  await expect
+    .poll(
+      async () => {
+        const status = await api.get("/api/office/status", { headers });
+        return status.ok() && (await status.json()).ready;
+      },
+      {
+        message: "Disponibilité d’Euro-Office après la sauvegarde",
+        intervals: [1000, 2000, 3000],
+        timeout: 120000,
+      },
+    )
+    .toBe(true);
+  await openDocument(baseURL!);
+  expect(await exportedWord()).toContain("Texte saisi dans Docker.");
+  await page.goto("about:blank");
   await maintenance(originalEnv!, "stop");
   const kit = process.env.PERITUMIA_RECOVERY_FILE!;
   await maintenance(originalEnv!, "recovery-check", kit);

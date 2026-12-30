@@ -33,6 +33,14 @@ if ! grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
 fi
 npx playwright test --config playwright.docker.config.ts --forbid-only --output="$TEST_DIR/results"
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" ./scripts/peritumia.sh stop
+for project in "$PROJECT" "$PROJECT-restored"; do
+  editor=$(docker ps -aq --filter "label=com.docker.compose.project=$project" --filter "label=com.docker.compose.service=editor")
+  state=$(docker inspect --format '{{.State.Status}} {{.State.ExitCode}}' "$editor")
+  case "$state" in
+    'exited 0'|'exited 143') ;;
+    *) printf 'Arrêt anormal d’Euro-Office (%s) : %s\n' "$project" "$state" >&2; exit 1 ;;
+  esac
+done
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh drill "$DOCKER_TEST_BACKUP" "$PERITUMIA_RECOVERY_FILE"
 if [ "${GITHUB_ACTIONS:-}" = true ] && [ -n "${GITHUB_OUTPUT:-}" ]; then
   if grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
