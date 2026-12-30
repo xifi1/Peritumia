@@ -1,4 +1,6 @@
-# Contrôles d’accès — audit du 30 septembre 2026
+# Contrôles d’accès
+
+La matrice tient compte des droits applicables depuis la [RC3](../rc3.md#avant-de-changer-de-version). Les cinq constats ci-dessous décrivent l’audit du 30 septembre 2026. La [fiche de recette RC4](../recette-rc4.md) précise les vérifications à refaire lors d’une restauration.
 
 ## Périmètre et architecture
 
@@ -12,13 +14,16 @@ Les requêtes de lecture, d’historique et de suppression sont bornées par `wo
 
 | Ressource / action | Individuel | Administrateur du cabinet | Éditeur du cabinet | Lecteur du cabinet |
 | --- | --- | --- | --- | --- |
-| Dossier privé ou travail sans dossier | Son propriétaire | Son propriétaire seulement | Son propriétaire seulement | Son propriétaire seulement, en lecture |
-| Dossier partagé, pièces, conversations, documents | Sans partage avec d’autres comptes | Lecture et modification | Lecture et modification | Lecture et export |
+| Dossier privé, pièce ou document sans dossier | Son propriétaire | Son propriétaire seulement | Son propriétaire seulement | Son propriétaire seulement, en lecture |
+| Dossier partagé, pièces et documents | Sans partage avec d’autres comptes | Lecture et modification selon habilitation | Lecture et modification selon habilitation | Lecture et export selon habilitation |
+| Conversations de l’assistant IA | Ses conversations | Selon les droits sur le dossier ou la conversation sans dossier | Selon les droits sur le dossier ou la conversation sans dossier | Refus, y compris les titres, l’historique et les résultats de recherche |
 | Versions / DOCX natif | Droits du document et de la version | Droits du document et de la version | Droits du document et de la version | Lecture et export des versions autorisées, aucune restauration |
 | Gérer les clés IA / Openlegi | Ses propres accès | Accès du cabinet | Refus | Refus |
-| Utiliser les accès du cabinet | Aucun repli vers un cabinet | Autorisé | Autorisé | Recherches en lecture ; aucune écriture persistante |
+| Utiliser les accès du cabinet | Aucun repli vers un cabinet | Selon les règles de l’espace | Selon les règles de l’espace | Recherches Openlegi autorisées en lecture, aucun envoi à l’assistant |
 | Invitations et rôles | Créer un cabinet pour inviter | Autorisé, dernier administrateur protégé | Refus | Refus |
 | Autre espace non rejoint | Refus | Refus | Refus | Refus |
+
+Pour un lecteur, le serveur exclut toutes les conversations des [données de l’espace](../../server/store.ts) et des [résultats de recherche](../../server/workspace-search.ts). Cette restriction reste valable si le lecteur a créé la conversation avant un changement de rôle. Les textes déjà copiés dans un document partagé suivent les droits de ce document.
 
 Le choix d’espace vient de la session vérifiée. Un champ `scope`, un identifiant de propriétaire ou un identifiant d’espace forgé dans une requête ne sélectionne pas les accès d’un tiers. Les clés ne sont pas renvoyées par l’API. Les membres d’un cabinet n’utilisent jamais une clé personnelle de repli.
 
@@ -46,7 +51,7 @@ npm run test:e2e
 
 ## Limites explicites
 
-Cet audit porte sur ces contrôles et ces scénarios ; il ne certifie pas l’absence de toute vulnérabilité. Le processus serveur et le propriétaire de la machine peuvent toujours lire la base directement. Le module `db` reste réservé aux opérations internes de confiance (migrations, authentification et coffre de connexions) ; un SQL brut contournerait les politiques applicatives. Les documents ne sont pas chiffrés dans SQLite, et la clé de chiffrement des accès est conservée sur cette machine.
+Ces scénarios ne certifient pas l’absence de toute vulnérabilité. [SQLCipher protège la base au repos](chiffrement.md). Une fois la base ouverte, le processus serveur peut en lire le contenu. Les requêtes directes du module `db`, réservé aux opérations internes de confiance, ne passent pas par les règles d’accès du stockage applicatif. Protégez aussi l’hôte, les moyens de déverrouillage, les exports et le [cache d’Euro-Office](office-storage.md).
 
 Les capacités de téléchargement Euro-Office sont des secrets temporaires ; son serveur possède son propre cache. Les contrôles Peritumia ne peuvent pas retirer un document déjà téléchargé. Aucun fichier privé ne doit être placé dans `public/`, dont les fichiers sont destinés à la publication.
 

@@ -63,7 +63,9 @@ Sur un hôte de confiance, préparez un [projet vierge](../installation.md#resta
 ./scripts/peritumia.sh up
 ```
 
-`check-backup` vérifie le kit, l’authenticité et le contenu sans installer la base. `restore` refuse un volume occupé, génère une nouvelle clé de base et conserve le kit associé à l’archive. Spécifiez `--manual` pour définir une nouvelle phrase ou `--automatic` pour permettre un redémarrage autonome. Ce choix est obligatoire pour une archive issue du mode manuel. Prévoyez de l’espace pour deux copies temporaires de la base sur la destination. Contrôlez les documents et remettez le kit hors ligne.
+`check-backup` vérifie le kit, l’authenticité et le contenu sans installer la base. `restore` refuse un volume occupé, génère une nouvelle clé de base et conserve le kit associé à l’archive. Spécifiez `--manual` pour définir une nouvelle phrase ou `--automatic` pour permettre un redémarrage autonome. Ce choix est obligatoire pour une archive issue du mode manuel. Prévoyez de l’espace pour deux copies temporaires de la base sur la destination. Remettez le kit hors ligne après vérification.
+
+Gardez la copie isolée jusqu’au contrôle des [fichiers originaux](../installation.md#stockage-et-sauvegarde) et des [retraits d’accès intervenus depuis la sauvegarde](../installation.md#contrôler-les-accès-après-restauration). Le renouvellement de la clé de la base ne retire pas les droits enregistrés dans le cliché.
 
 ## Récupérer l’accès et renouveler les clés
 

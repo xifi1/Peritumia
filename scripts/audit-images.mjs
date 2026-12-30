@@ -112,6 +112,47 @@ export function checkScannerXml(sbom) {
   );
 }
 
+// Check the versions in the binary inventory independently of the Dockerfile
+// pins. The daily workflow runs without npm dependencies. Both floors end in
+// .0, so only the major and minor components of stable versions need comparing.
+export function checkCaddy(sbom) {
+  const { packages } = sbom;
+  assert.ok(
+    packages.some((p) => p.name === "github.com/caddyserver/caddy/v2"),
+    "Inventaire Caddy : module principal absent",
+  );
+  for (const name of ["curl", "libcurl"]) {
+    assert.ok(
+      !packages.some((p) => p.name === name),
+      "Inventaire Caddy : paquet indésirable " + name,
+    );
+  }
+  for (const exporter of [
+    "otlplog/otlploggrpc",
+    "otlplog/otlploghttp",
+    "otlpmetric/otlpmetricgrpc",
+    "otlpmetric/otlpmetrichttp",
+    "otlptrace",
+    "otlptrace/otlptracegrpc",
+    "otlptrace/otlptracehttp",
+  ]) {
+    const name = "go.opentelemetry.io/otel/exporters/otlp/" + exporter;
+    const found = packages.filter((p) => p.name === name);
+    const [major, minor] = exporter.startsWith("otlplog/") ? [0, 24] : [1, 48];
+    const raw = found[0]?.versionInfo;
+    const version = /^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
+      .exec(typeof raw === "string" ? raw : "")
+      ?.slice(1)
+      .map(Number);
+    assert.ok(
+      found.length === 1 &&
+        version?.every(Number.isSafeInteger) &&
+        (version[0] > major || (version[0] === major && version[1] >= minor)),
+      `Inventaire Caddy : ${exporter} absent, ambigu ou antérieur à v${major}.${minor}.0`,
+    );
+  }
+}
+
 // Upstream installs the ClamAV binaries outside the Debian package database.
 // Include the executable's version even when Syft only found OS packages.
 export function includeClamAV(sbom, reference, output) {
@@ -195,14 +236,12 @@ export function scan(name, image, reference, dir) {
       "--version",
     ]);
     includeClamAV(sbom, reference, output);
+  } else if (name === "caddy") {
+    checkCaddy(sbom);
   } else {
-    const component =
-      name === "caddy"
-        ? "github.com/caddyserver/caddy/v2"
-        : "euro-office-documentserver";
     assert.ok(
-      sbom.packages.some((p) => p.name === component),
-      "Inventaire incomplet pour " + component,
+      sbom.packages.some((p) => p.name === "euro-office-documentserver"),
+      "Inventaire incomplet pour euro-office-documentserver",
     );
   }
   if (name === "runtime" || name === "clamav") {

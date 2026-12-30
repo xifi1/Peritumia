@@ -19,24 +19,38 @@ RUN set -eu; \
         -require=github.com/go-chi/chi/v5@v5.5.0 \
         -require=go.opentelemetry.io/otel/sdk@v1.48.0 \
         -require=go.opentelemetry.io/otel/sdk/log@v1.48.0; \
+    otlp=go.opentelemetry.io/otel/exporters/otlp; \
+    for spec in otlplog/otlploggrpc@v0.24.0 otlplog/otlploghttp@v0.24.0 \
+        otlpmetric/otlpmetricgrpc@v1.48.0 otlpmetric/otlpmetrichttp@v1.48.0 \
+        otlptrace@v1.48.0 otlptrace/otlptracegrpc@v1.48.0 otlptrace/otlptracehttp@v1.48.0; do \
+        go mod edit -require="$otlp/$spec"; \
+        echo "$otlp/$spec" >> otlp.expected; \
+    done; \
     go mod download "$module"; \
     grep -Fx "$module $(upstream-caddy version)" go.sum; \
     cp "$GOPATH/pkg/mod/$module@$version/cmd/caddy/main.go" .; \
     cp "$GOPATH/pkg/mod/$module@$version/LICENSE" .; \
     go list -mod=mod -tags=nobadger,nomysql,nopgx -deps . >/dev/null; \
     go mod verify
-# Check linked dependencies for go-jose v3 (GHSA-mgcc-cww5-fp2q).
+# Check the binary itself for go-jose v3 and the exact set of OTLP exporters.
 RUN set -eu; \
     GOPROXY=off go build -mod=readonly -trimpath -tags=nobadger,nomysql,nopgx -ldflags="-s -w" -o caddy .; \
     go version -m ./caddy > linked; \
     awk '$2 == "github.com/go-jose/go-jose/v3" { exit 1 }' linked; \
+    awk '$1 == "dep" && index($2, "go.opentelemetry.io/otel/exporters/otlp/") == 1 {print $2 "@" $3}' linked | sort > otlp.actual; \
+    sort -o otlp.expected otlp.expected; \
+    diff -u otlp.expected otlp.actual; \
     test "$(./caddy version)" = "$(upstream-caddy version)"; \
     upstream-caddy list-modules > expected; \
     ./caddy list-modules > actual; \
     diff -u expected actual
 
 FROM upstream AS runtime
-RUN apk upgrade --no-cache
+# HTTPS probes run outside the proxy. Keep the official CA bundle and libcap.
+RUN apk del --no-network curl \
+    && apk upgrade --no-cache \
+    && test ! -e /usr/bin/curl && test ! -e /usr/lib/libcurl.so.4 \
+    && test -s /etc/ssl/certs/ca-certificates.crt
 COPY --from=build /build/LICENSE /usr/share/licenses/caddy/LICENSE
 COPY --from=build /build/caddy /usr/bin/caddy
 RUN setcap cap_net_bind_service=+p /usr/bin/caddy \

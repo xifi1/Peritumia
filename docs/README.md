@@ -2,13 +2,15 @@
 
 [Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [RC1](rc1.md) · [Bêta 11](beta11.md) · [Bêta 10.2](beta10.md)
 
+**RC4 en préparation** · [Construire la RC4 depuis les sources](rc4.md) · [Tester la reprise du cabinet](recette-rc4.md)
+
 **0.1.0-rc.3 · Troisième version candidate** · [Installer la RC3 et vérifier les accès](rc3.md) · [Fiche de recette RC3](recette-rc3.md)
 
 **0.1.0-rc.2 · Deuxième version candidate** · [Tester la RC2 et la reprise](rc2.md) · [Consigner les essais des pilotes et du praticien](recette-rc2.md)
 
 ## Pour commencer
 
-Cette documentation couvre la **RC3, la RC2, la RC1 et les bêtas 10 et 11**. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
+Pour une première installation, utilisez la **RC3 publiée**. La RC4 est en préparation. Pour une installation antérieure, retrouvez les guides de la [bêta 9.1](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.9.1/docs), de la [bêta 8](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.8/docs), de la [bêta 7](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.7/docs), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6/docs) ou de la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/installation.md). Si vous avez déjà une base en clair ou une archive de la bêta 5, [préparez la migration sur une copie](installation.md#migrer-depuis-la-bêta-5) avant tout démarrage.
 
 1. Vérifiez les [prérequis du poste](installation.md#prérequis), puis essayez la RC3 sur des données fictives avec le [kit Compose RC3](docker-hub.md) ou depuis [les sources du tag GitHub](rc3.md#essayer-la-révision-candidate). Vérifiez et mettez à l’abri le kit de secours.
 2. [Créez votre espace et votre premier document](premiers-pas.md). Vous pouvez passer les étapes de connexion aux services externes.
@@ -41,6 +43,7 @@ Cette documentation couvre la **RC3, la RC2, la RC1 et les bêtas 10 et 11**. Po
 ## Administrer une installation
 
 - [Dépôt Docker Hub](https://hub.docker.com/r/xifi1/peritumia) · [Image publiée, kit Compose et empreintes](docker-hub.md)
+- [Essai sur une copie de la RC3 et retour arrière](rc4.md#passer-de-la-rc3-à-la-rc4) · [Droits du lecteur](security/access-control.md#matrice-appliquée) · [Révocations après restauration](installation.md#contrôler-les-accès-après-restauration)
 - [Passage de la RC2 à la RC3 et retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
 - [Passage de la RC1 à la RC2 et retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière)
 - [Passage de la bêta 11 à la RC1 et retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière)

@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Réservez les versions candidates aux essais sur données fictives. Pour passer de la [RC2](rc2.md) à la RC3, [répétez la mise à niveau et le retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
+Réservez les versions candidates aux essais sur données fictives. La [RC3](rc3.md) reste la préversion publiée. Pour préparer la [RC4](rc4.md), répétez la mise à niveau et le retour arrière sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
@@ -24,7 +24,7 @@ Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au
 
 Avec le [kit Compose RC3](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
 
-Pour **construire la RC3** sur un serveur neuf, placez-vous à la racine des [sources RC3](rc3.md#essayer-la-révision-candidate). Omettez `--docker-hub` pour construire l’image. Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante pour préparer la construction depuis les sources.
+Pour **construire depuis les sources** sur un serveur neuf, placez-vous à la racine de la [RC3 publiée](rc3.md#essayer-la-révision-candidate) ou de la [RC4 en préparation](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante sans l’option `--docker-hub`.
 
 ```sh
 ./scripts/peritumia-server.sh init
@@ -138,6 +138,7 @@ Le script arrête le proxy, Euro-Office et l’application, vérifie la base pui
 
 - Copiez **`data.ptbackup`** hors du serveur. L’archive chiffrée et authentifiée contient la base SQLCipher et son enveloppe de récupération. Notez la date, la provenance, la révision des sources et l’empreinte publique du kit dans un registre indépendant.
 - Conservez séparément et sous protection **`.env.server`**, les réglages DNS, le secret Euro-Office et les identifiants SMTP. Ces éléments, les volumes Caddy et Euro-Office, la clé de démarrage et le kit privé sont exclus de la sauvegarde. Consultez le [périmètre détaillé](installation.md#stockage-et-sauvegarde).
+- Conservez les originaux des pièces importées uniquement sous forme de texte. Une empreinte permet de vérifier un fichier retrouvé. Elle ne contient pas les octets du fichier.
 - Vérifiez régulièrement la restauration sur une destination isolée. Testez aussi la délivrance d’une invitation fictive vers une boîte que vous contrôlez. Évitez les envois réels et les tâches de veille externes sur une copie de travail.
 
 Pour une mise à jour, vérifiez la sauvegarde et testez sa restauration avant de poursuivre. Suspendez les saisies jusqu’à la fin des contrôles. Avec le lanceur actuel, arrêtez le serveur.
@@ -186,7 +187,9 @@ Comparez la date et l’empreinte annoncées au registre indépendant. Une archi
 
 Avec `--manual`, fournissez une nouvelle phrase de démarrage. Pour autoriser le démarrage automatique, fournissez la clé externe et choisissez `--automatic`. Le profil serveur impose ce choix explicite quelle que soit l’origine de l’archive. Une base existante ne sera pas remplacée. La destination conserve sa configuration, y compris son secret Euro-Office. Retirez le kit du serveur après utilisation.
 
-Les clés d’accès sont liées au nom DNS de l’application. Conservez `APP_DOMAIN` pour une reprise de service. Pour tester une restauration complète, utilisez une infrastructure isolée, un DNS de test privé, des certificats adaptés et un relais SMTP fictif. Ne modifiez pas le DNS de production pendant cet exercice. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, les rôles, les dossiers, les pièces, l’éditeur et les exports. Ne basculez le trafic des utilisateurs qu’après validation. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
+Les clés d’accès sont liées au nom DNS de l’application. Conservez `APP_DOMAIN` pour une reprise de service. Pour tester une restauration complète, utilisez une infrastructure isolée, un DNS de test privé, des certificats adaptés et un relais SMTP fictif. Ne modifiez pas le DNS de production pendant cet exercice. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, la reconnexion, les rôles, les dossiers, les originaux rattachés, l’éditeur et les exports. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
+
+Avant de rouvrir le service, [réappliquez les révocations postérieures au cliché](installation.md#contrôler-les-accès-après-restauration) et contrôlez les refus après redémarrage. Chronométrez la reprise jusqu’à l’utilisation du cabinet. La [fiche de recette RC4](recette-rc4.md) distingue la restauration de la base du rétablissement du service complet.
 
 ## Récupérer ou renouveler les clés
 
@@ -209,7 +212,7 @@ Caddy n’active pas de journal d’accès dans ce profil. Euro-Office et l’in
 
 ## Tests reproductibles
 
-Installez les [prérequis du développement](developpement.md), Docker et OpenSSL. Utilisez Node.js 24.19+ ou 26.7+.
+Installez les [prérequis du développement](developpement.md), Docker et OpenSSL. Utilisez Node.js 24 à partir de la version 24.24.0 ou Node.js 26 à partir de la version 26.7.0.
 
 ```sh
 npm ci --ignore-scripts
@@ -218,8 +221,12 @@ npm test
 npm run test:server
 ```
 
-Le test du [cycle de sauvegarde et de restauration](installation.md#reproduire-la-validation-dinstallation) se lance séparément avec `npm run test:docker`.
+Le [test serveur de la RC4](../scripts/test-server.ts) utilise deux projets Docker temporaires et les ports de boucle locale 18444 et 18445. Il emploie des clés d’accès virtuelles, un relais SMTP TLS fictif et des certificats locaux. Il ne modifie pas la confiance TLS du système et n’envoie aucun courrier réel.
 
-`test:server` crée un projet et des volumes propres, un SMTP TLS fictif et un Caddy à certificats locaux, sur les ports de boucle locale 18444/18445. Il n’utilise aucun domaine public, aucune autorité ACME distante et n’envoie aucun vrai e-mail. Il vérifie le premier compte, la vérification d’adresse, l’invitation, le cookie Secure, la récupération sur mobile et Euro-Office derrière HTTPS. Il détruit exclusivement les conteneurs et volumes de son projet ; les diagnostics privés éventuels sont conservés sous `.data/server-validation-*`. Les certificats de test ne sont acceptés que par le navigateur de test ; aucune confiance TLS globale n’est modifiée. Le job Docker de la CI exécute aussi ce test pour les demandes de fusion, les publications sur main, les tags de version et les contrôles périodiques.
+1. Sur le premier projet, le test crée les comptes, vérifie l’adresse, l’invitation, le cookie Secure et la récupération sur mobile. Il ouvre un document dans Euro-Office, conserve le DOCX de référence et révoque une invitation.
+2. Après arrêt du premier projet, il sauvegarde la base et la restaure sur des volumes neufs. Il contrôle l’intégrité de la base et le kit avant de démarrer la copie.
+3. Le test vérifie le refus des anciennes sessions, la reconnexion de l’administrateur et du lecteur, les rôles, la révocation de l’invitation et la réception d’un nouveau message fictif. Il compare les octets du DOCX privé avant et après restauration, vérifie le refus de lecture par le tiers et rouvre Word.
+
+Le script nettoie ses projets et son répertoire temporaire en fin d’essai. En cas d’interruption, vérifiez les ressources restantes avant de relancer. Consignez séparément les résultats du [profil local](installation.md#reproduire-la-validation-dinstallation) avec `npm run test:docker` et ceux de la [reprise fonctionnelle](recette-rc4.md), notamment les révocations postérieures au cliché.
 
 Sources : [HTTPS automatique Caddy](https://caddyserver.com/docs/automatic-https), [Express derrière un proxy](https://expressjs.com/en/guide/behind-proxies.html), [configuration SMTP Nodemailer](https://nodemailer.com/smtp), [récupération de mot de passe OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html).

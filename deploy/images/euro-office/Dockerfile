@@ -12,7 +12,8 @@ RUN set -eu; \
     test "$(editor_version)" = "$editor"; \
     installed="$(dpkg-query -W -f='${db:Status-Status} ${source:Package} ${binary:Package}\n')"; \
     packages() { printf '%s\n' "$installed" | awk -v source="$1" '$1=="installed" && $2==source {print $3}'; }; \
-    for spec in dbus:1.14.10-4ubuntu4.2 glibc:2.39-0ubuntu8.13 nginx:1.24.0-2ubuntu7.20 shadow:1:4.13+dfsg1-4ubuntu3.4; do \
+    for spec in curl:8.5.0-2ubuntu10.18 dbus:1.14.10-4ubuntu4.2 glibc:2.39-0ubuntu8.13 \
+        nginx:1.24.0-2ubuntu7.20 shadow:1:4.13+dfsg1-4ubuntu3.4 sudo:1.9.15p5-3ubuntu5.24.04.6; do \
       family="$(packages "${spec%%:*}")"; test -n "$family"; \
       for package in $family; do \
         dpkg --compare-versions "$(dpkg-query -W -f='${Version}' "$package")" ge "${spec#*:}"; \

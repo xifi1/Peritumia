@@ -4,6 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
+- **RC4 en préparation.** Utilisez les [sources de la RC4](rc4.md#essayer-la-rc4-depuis-les-sources) sur un banc isolé. L’option `--docker-hub` de cette branche sélectionne la RC3 publiée.
 - **RC3 · `0.1.0-rc.3`.** [Installez la RC3 depuis son kit ou ses sources](#installation-locale-de-la-rc3). Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
 - **RC1 · `0.1.0-rc.1`.** Sur un poste vierge, [installez l’image depuis Docker Hub ou construisez la version candidate depuis les sources](rc1.md#essayer-la-révision-candidate). Pour une installation existante, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie.
@@ -75,7 +76,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
-- **Sources de la RC3, de la RC2 ou de la RC1** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la version candidate.
+- **Sources d’une version candidate** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la révision choisie.
 - **Image de la RC3** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC3.
 - **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
 - **Image de la RC1** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose de la RC1.
@@ -222,6 +223,8 @@ En mode manuel, le lanceur demande la phrase de démarrage. Il arrête Euro-Offi
 - **Conservez séparément** la configuration privée, les originaux des pièces dont seul le texte a été importé et les exports nécessaires. Les caches, journaux et volumes Euro-Office, les modèles OCR, les travaux temporaires et les modifications non enregistrées sont hors archive.
 - **Dans un coffre hors ligne**, conservez le kit privé correspondant aux archives encore utiles. La clé de démarrage et le kit ne sont jamais ajoutés au fichier de sauvegarde.
 
+**Vérifiez les fichiers originaux avant la sauvegarde.** Le texte et l’empreinte d’une pièce ne permettent pas de reconstituer son fichier. Dans [Remises et dépôts](dossiers.md#remise-et-clôture), vérifiez la disponibilité de chaque original à remettre. Si le fichier manque, rattachez l’original correspondant à l’empreinte ou conservez une copie distincte sous protection. Après restauration, comparez le fichier récupéré à celui de départ.
+
 Copiez l’archive hors de l’hôte. Consignez sa date, sa provenance, la version des sources et l’empreinte publique du kit dans un registre indépendant. Une ancienne archive valide peut être présentée comme récente. Contrôlez ces informations avant chaque restauration.
 
 ## Restaurer dans une installation neuve
@@ -246,7 +249,15 @@ PERITUMIA_PROJECT=peritumia-restauration PERITUMIA_APP_PORT=9190 \
 
 La destination conserve sa propre configuration et son secret Euro-Office. L’archive ne contient aucun `compose.env`. Après vérification, retirez le kit de l’hôte de restauration et lancez `./scripts/peritumia.sh up`.
 
-Dans un profil de navigateur distinct, connectez-vous avec un compte sauvegardé sur **http://127.0.0.1:9190/app**. Ouvrez un dossier, vérifiez ses pièces et les versions d’un document, testez un export et contrôlez **Paramètres → Sécurité**. Les sessions ne sont pas restaurées. En fin d’exercice, arrêtez la copie avec `./scripts/peritumia.sh stop` avant de fermer le terminal dédié.
+Dans un profil de navigateur distinct, connectez-vous avec un compte sauvegardé sur **http://127.0.0.1:9190/app**. Ouvrez un dossier, vérifiez ses pièces et les versions d’un document, testez un export et contrôlez **Paramètres → Sécurité**. Vérifiez ensuite les droits ci-dessous. En fin d’exercice, arrêtez la copie avec `./scripts/peritumia.sh stop` avant de fermer le terminal dédié.
+
+### Contrôler les accès après restauration
+
+**Les sessions ne sont pas restaurées. Un lien révoqué après la sauvegarde peut redevenir utilisable.** Gardez le projet isolé et limitez l’accès aux responsables de la reprise jusqu’à la fin des vérifications.
+
+1. Rapprochez les membres, les rôles, les clés d’accès, les invitations et les partages du registre des changements conservé hors de l’installation. Identifiez les décisions prises après la date du cliché.
+2. Réappliquez les retraits d’accès sur la copie. Si vous ne pouvez pas établir la liste des liens concernés, suspendez la réouverture et examinez les options de révocation dans le [centre de sécurité](security/centre.md).
+3. Redémarrez, reconnectez les comptes de test et vérifiez les refus. Contrôlez également qu’un accès encore autorisé fonctionne. Consignez la date, le résultat et les écarts sans enregistrer de jeton ni d’adresse de partage.
 
 ## Vérifier le kit et récupérer un accès
 

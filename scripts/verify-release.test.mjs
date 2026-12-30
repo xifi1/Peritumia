@@ -30,6 +30,20 @@ test("Une reconstruction après le test d’installation ne peut pas remplacer l
 });
 
 const now = Date.parse("2026-12-15T10:00:00Z");
+function proxyPackages() {
+  const prefix = "go.opentelemetry.io/otel/exporters/otlp/";
+  return [
+    { name: "github.com/caddyserver/caddy/v2", versionInfo: "v2.11.9" },
+    { name: prefix + "otlptrace", versionInfo: "v1.48.0" },
+    ...["otlplog", "otlpmetric", "otlptrace"].flatMap((kind) =>
+      ["grpc", "http"].map((transport) => ({
+        name: prefix + kind + "/" + kind + transport,
+        versionInfo: kind === "otlplog" ? "v0.24.0" : "v1.48.0",
+      })),
+    ),
+  ];
+}
+
 function fixture(t) {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-evidence-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -84,7 +98,9 @@ function fixture(t) {
               versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1",
             },
           ]
-        : runtimePackages;
+        : name === "caddy"
+          ? proxyPackages()
+          : runtimePackages;
     const sbom = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
     put(name + ".spdx.json", sbom);
     put(name + ".grype.json", results);
@@ -128,6 +144,14 @@ function fixture(t) {
     build,
     put,
     save,
+    verifyInventory(name, packages) {
+      const inventory = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
+      put(name + ".spdx.json", inventory);
+      images[name].inventorySha256 = hash(inventory);
+      images[name].packages = packages.length;
+      save();
+      verifyAudit(dir, build, now);
+    },
     verify: () => verifyPackage(dir, build.commit, build.version, tar),
   };
 }
@@ -151,7 +175,7 @@ test("Rattache chaque rapport et l’inventaire distribué à la compilation", (
 });
 
 test("Refuse une image ClamAV sans le correctif XML même si les empreintes concordent", (t) => {
-  const { dir, build, put, save } = fixture(t);
+  const { verifyInventory } = fixture(t);
   const unpatched = {
     name: "libxml2",
     versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
@@ -167,13 +191,36 @@ test("Refuse une image ClamAV sans le correctif XML même si les empreintes conc
     [root, engine, unpatched],
     [root, engine, patched, unpatched],
   ]) {
-    const inventory = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
-    put("clamav.spdx.json", inventory);
-    build.audit.images.clamav.inventorySha256 = hash(inventory);
-    build.audit.images.clamav.packages = packages.length;
-    save();
-    assert.throws(() => verifyAudit(dir, build, now), /libxml2/);
+    assert.throws(() => verifyInventory("clamav", packages), /libxml2/);
   }
+});
+
+test("Vérifie les sept exporteurs OTLP et le retrait de curl même avec des empreintes recalculées", (t) => {
+  const { verifyInventory } = fixture(t);
+  const verifyProxy = (packages) => verifyInventory("caddy", packages);
+  const [caddy, ...exporters] = proxyPackages();
+  for (const name of ["curl", "libcurl"]) {
+    assert.throws(() => verifyProxy([caddy, ...exporters, { name }]), /curl/);
+  }
+  for (const item of exporters) {
+    const rest = [caddy, ...exporters.filter((p) => p !== item)];
+    const older = item.name.includes("otlplog") ? "v0.23.9" : "v1.47.10";
+    assert.throws(() => verifyProxy(rest), /Inventaire Caddy/);
+    assert.throws(
+      () => verifyProxy([...rest, { ...item, versionInfo: older }]),
+      /Inventaire Caddy/,
+    );
+  }
+  const [trace, ...rest] = exporters;
+  for (const versionInfo of ["v1.48.0-rc.1", "unknown", "1.5.0", "0.99.0"]) {
+    assert.throws(
+      () => verifyProxy([caddy, ...rest, { ...trace, versionInfo }]),
+      /otlptrace/,
+    );
+  }
+  assert.throws(() => verifyProxy([caddy, ...exporters, trace]), /ambigu/);
+  verifyProxy([caddy, ...rest, { ...trace, versionInfo: "v1.48.1" }]);
+  verifyProxy([caddy, ...rest, { ...trace, versionInfo: "1.49.0" }]);
 });
 
 test("Recalcule les alertes et refuse une base périmée même si le bilan indique un succès", (t) => {
