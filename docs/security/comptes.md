@@ -6,7 +6,7 @@ En mode serveur, **tous les membres** utilisent leur mot de passe puis une clé 
 
 Avant la bascule, vérifiez l’envoi et la réception des courriels sur des comptes de test. Vérifiez aussi que chaque utilisateur dispose d’un navigateur et d’un appareil compatibles, avec vérification par code PIN, déverrouillage local ou biométrie. Organisez une seconde clé sur un autre support et prévoyez au moins deux administrateurs nominatifs dans le cabinet. Une clé physique compatible FIDO2 avec vérification de l’utilisateur convient.
 
-Les mots de passe existants restent utilisables. Le serveur migre les empreintes historiques à la connexion avec le bon mot de passe. La version précédente de l’application ne lit pas le nouveau format. Testez la restauration d’une sauvegarde antérieure dans un projet distinct avant la mise à jour. Une restauration d’archive peut rétablir d’anciens moyens de connexion. Réexaminez les révocations avant de rouvrir le service.
+Les mots de passe existants restent utilisables. Le serveur migre les empreintes historiques à la connexion avec le bon mot de passe. Pour revenir à une version antérieure, restaurez son propre cliché dans un projet distinct. Une sauvegarde peut rétablir d’anciens moyens de connexion. [Réappliquez les retraits d’accès](../installation.md#contrôler-les-accès-après-restauration) avant de rouvrir le service.
 
 ## Première connexion sur le serveur
 

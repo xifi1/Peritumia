@@ -16,11 +16,12 @@ import { createServer } from "node:net";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
+import JSZip from "jszip";
 import { sourceFile } from "./bundle-sources.mjs";
 import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 const source = resolve(import.meta.dirname, "..");
-const defaultVersion = "0.1.0-rc.2";
+const defaultVersion = "0.1.0-rc.3";
 const archive =
   process.argv[2] ??
   join(
@@ -34,6 +35,8 @@ const archive =
 // version to prevent the same release from satisfying multiple runs.
 const expectedVersion = process.argv[2] ? process.argv[3] : defaultVersion;
 const digests = {
+  "0.1.0-rc.3":
+    "00a3c3bf41343301a9d5beb24d7d8d30f1369c4290668de3f412292799d45f8c",
   "0.1.0-rc.2":
     "dfbb72b11c0637d5636d4899d6d06ae31752be4d4bc1fdcb2740371f67e77f8a",
   "0.1.0-rc.1":
@@ -62,7 +65,7 @@ function check(ok, message) {
 function prepare() {
   check(
     process.argv.length <= 4 && existsSync(archive),
-    "Indiquez le chemin de l’archive source de la RC2, de la RC1 ou de la bêta 11.",
+    "Indiquez le chemin de l’archive source de la RC3, de la RC2, de la RC1 ou de la bêta 11.",
   );
   const bytes = readFileSync(archive);
   const digest = sha256(bytes);
@@ -261,7 +264,7 @@ function api(origin) {
         .getSetCookie()
         .map((s) => s.split(";")[0])
         .join("; ");
-    return path.endsWith("/file")
+    return path.endsWith("/file") || path.includes("/delivery/files/")
       ? Buffer.from(await response.arrayBuffer())
       : response.json();
   };
@@ -317,6 +320,19 @@ async function seed(request) {
     "preuve.md",
   );
   const piece = await request("/import", owner, form);
+  // An import stores the text and hash. Pair it with its original explicitly.
+  const endpoint = `/matters/${matter.id}/delivery/pieces/${piece.id}/original`;
+  async function attach(content, status) {
+    const data = new FormData();
+    data.append(
+      "file",
+      new Blob([content], { type: "text/markdown" }),
+      "preuve.md",
+    );
+    return request(endpoint, owner, data, [status]);
+  }
+  await attach(marker + "-different", 409);
+  check((await attach(marker, 200)).ok, "Rattachement de l’original refusé.");
   const draft = await request("/drafts", owner, {
     matterId: matter.id,
     title: "Courrier fictif",
@@ -380,6 +396,29 @@ async function revoke(request, f) {
   await request(f.deposits + "/" + f.deposit.id + "/revoke", owner, {});
 }
 
+async function verifyExports(request, f) {
+  const delivery = `/matters/${f.matter.id}/delivery`;
+  const { sources } = await request(delivery, owner);
+  const piece = sources.find((file) => file.id === f.piece.id);
+  const letter = sources.find((file) => file.id === f.draft.id);
+  check(piece?.state === "attached" && letter, "Original ou courrier absent.");
+  async function download(file) {
+    const revision = encodeURIComponent(file.revision);
+    const url = `${delivery}/files/${file.id}?revision=${revision}`;
+    await request(url, outsider, undefined, [403, 404]);
+    return request(url, owner);
+  }
+  check(
+    (await download(piece)).equals(Buffer.from(marker)),
+    "Original modifié.",
+  );
+  const word = await JSZip.loadAsync(await download(letter), {
+    checkCRC32: true,
+  });
+  const xml = await word.file("word/document.xml")?.async("string");
+  check(xml?.includes(marker), "Contenu du courrier Word modifié.");
+}
+
 async function verify(request, f, { login = true, links = true, note } = {}) {
   if (login)
     for (const user of [owner, outsider]) await identify(request, user);
@@ -436,6 +475,7 @@ async function verify(request, f, { login = true, links = true, note } = {}) {
       "Note interne proposée au partage.",
     );
   }
+  await verifyExports(request, f);
   const other = await request("/state", outsider);
   check(
     ["matters", "pieces", "drafts"].every((k) => other[k].length === 0),
@@ -544,7 +584,7 @@ async function run() {
     verify(request, f, { links: false, note }),
   );
   console.log(
-    "Mise à niveau, redémarrage et restauration cible · note interne conservée, accès révoqués en 404.",
+    "Mise à niveau, redémarrage et restauration cible · original et DOCX relus, exports refusés au tiers, note interne conservée, accès révoqués en 404.",
   );
   // A rollback uses only the old snapshot on a fresh volume, never the upgraded
   // volume. Its two live links must be revoked again before any reopening.

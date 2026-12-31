@@ -63,9 +63,11 @@ export function openDatabase(
     // silently accepts unknown PRAGMAs, so check both engine and compilation.
     db.pragma('key = "' + secret + '"');
     if (
-      db.pragma("cipher_version", { simple: true }) !== "4.21.0 community" ||
+      db.pragma("cipher_version", { simple: true }) !== "4.22.0 community" ||
       !db
-        .prepare("SELECT sqlite_compileoption_used('TEMP_STORE=3') AS ok")
+        .prepare(
+          "SELECT sqlite_version()='3.55.0' AND sqlite_compileoption_used('TEMP_STORE=3') AND sqlite_compileoption_used('ENABLE_FTS5') AS ok",
+        )
         .get().ok
     )
       throw new Error("Moteur SQLCipher non conforme.");

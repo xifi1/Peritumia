@@ -83,7 +83,7 @@ test("Le guide de récupération ne demande aucun secret et ne modifie pas le se
 }) => {
   const fixture: StorageStatus = {
     encrypted: true,
-    engine: "SQLCipher 4.21.0 · AES-256",
+    engine: "SQLCipher 4.22.0 · AES-256",
     profile: "ML-KEM-1024 + P-384 · AES-256-GCM",
     recoveryId: "abc123".repeat(16),
     initializedAt: "2026-10-12T12:00:00Z",

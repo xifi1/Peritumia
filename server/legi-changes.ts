@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
-import { DatabaseSync } from "node:sqlite";
+import type { DatabaseSync } from "node:sqlite";
+import { pathToFileURL } from "node:url";
 import { legiExportDate, type LegiArticle } from "../shared/legi";
 
 // This table travels with the public corpus only. Document references and
@@ -16,7 +17,9 @@ export function compareLegiImport(
     successors TEXT NOT NULL, PRIMARY KEY(article_id, change_id)
   )`);
   if (!existsSync(previousPath)) return;
-  db.prepare("ATTACH DATABASE ? AS prior").run(previousPath);
+  const previous = pathToFileURL(previousPath);
+  previous.searchParams.set("mode", "ro");
+  db.prepare("ATTACH DATABASE ? AS prior").run(previous.href);
   const previousDate = String(
     db.prepare("SELECT value FROM prior.meta WHERE key='exportDate'").get()
       ?.value ?? legiExportDate,

@@ -54,12 +54,17 @@ export function inspectRuntime(image, sbom) {
         "const binding='./node_modules/better-sqlite3/build/Release/peritumia-sqlcipher-'+process.versions.modules+'.node';",
         "const db=require('better-sqlite3')(':memory:',{nativeBinding:require('node:path').resolve(binding)});",
         "const sha256=require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync(binding)).digest('hex');",
-        "console.log(JSON.stringify({version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sha256,node:process.version,platform:process.platform,arch:process.arch}));",
+        "const legi=new (require('node:sqlite').DatabaseSync)(':memory:');",
+        "const probe=engine=>engine.prepare(\"SELECT sqlite_version() AS version, sqlite_compileoption_used('ENABLE_FTS5') AS fts5\").get();",
+        "const sqlite={cabinet:probe(db),legi:probe(legi)};",
+        "console.log(JSON.stringify({version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sqlite,sha256,node:process.version,platform:process.platform,arch:process.arch}));",
+        "db.close();legi.close();",
       ].join(""),
     ),
   );
   const sqlSource = read("scripts/build-sqlcipher.mjs");
   assert.match(native.version, /^\d+\.\d+\.\d+$/);
+  checkDatabaseEngines(native);
   assert.ok(sqlSource.includes('const version = "' + native.version + '"'));
   const digest = sqlSource.match(/const digest =\s*"([a-f0-9]{64})"/)[1];
   const sql = "SPDXRef-Peritumia-SQLCipher";
@@ -90,6 +95,17 @@ export function inspectRuntime(image, sbom) {
   });
 
   return { dockerId, native };
+}
+
+export function checkDatabaseEngines(native) {
+  assert.equal(native.version, "4.22.0", "Version SQLCipher inattendue");
+  assert.deepEqual(
+    native.sqlite?.cabinet,
+    { version: "3.55.0", fts5: 1 },
+    "SQLite du cabinet non conforme",
+  );
+  assert.equal(native.sqlite?.legi?.fts5, 1, "FTS5 absent de SQLite pour LEGI");
+  assert.match(native.sqlite.legi.version, /^3\.\d+\.\d+$/);
 }
 
 // Assemble the same scoped tree for packaging and independent comparison.
@@ -219,11 +235,13 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "docs/rc1.md",
     "docs/rc2.md",
     "docs/rc3.md",
+    "docs/rc4.md",
     "docs/connexions-ia.md",
     "docs/recette-prompt-cabinet.md",
     "docs/recette-rc1.md",
     "docs/recette-rc2.md",
     "docs/recette-rc3.md",
+    "docs/recette-rc4.md",
     "docs/cabinet.md",
     "docs/import-et-commentaires.md",
     "docs/analyse-dossier.md",
@@ -245,6 +263,8 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "scripts/upgrade-dependencies.mjs",
     "tests/helpers/upgrade-offline.mjs",
     "scripts/audit-images.mjs",
+    "scripts/check-image-components.mjs",
+    "scripts/image-vex.mjs",
     "scripts/image-sources.mjs",
     "scripts/validate-vex.mjs",
     "compose.docker-hub.yaml",

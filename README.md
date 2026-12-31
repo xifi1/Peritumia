@@ -58,6 +58,10 @@
 - **[Préparer un acte](docs/modeles-word.md)** — Partez de l’un des 45 modèles, insérez les clauses du cabinet et exportez en DOCX ou PDF.
 - **[Échanger avec le client](docs/espace-client.md)** — Partagez une version précise, demandez les pièces manquantes et recueillez les instructions du client.
 
+## Préparer la RC4
+
+La [RC4 en préparation](docs/rc4.md) porte sur les mises à jour de sécurité du proxy et d’Euro-Office, la restauration et les droits d’accès. Pour l’essayer sur une installation isolée, construisez cette branche depuis les sources avec `./scripts/peritumia.sh install` et suivez la [fiche de recette RC4](docs/recette-rc4.md). L’option `--docker-hub` et les liens de téléchargement ci-dessous restent associés à la RC3 publiée.
+
 ## Ce que vous pouvez vérifier dans la RC3
 
 - **Accès au dossier.** Partagez un dossier fictif avec un lecteur. Il peut relire les documents partagés. Le serveur exclut désormais les conversations IA des données qu’il reçoit. [Vérifier les accès après la RC2](docs/rc3.md#avant-de-changer-de-version)

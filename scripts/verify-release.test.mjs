@@ -1,11 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
+import { imageFixture } from "../tests/helpers/image-components.mjs";
 import { summarize } from "./audit-images.mjs";
+import { imageVex } from "./image-vex.mjs";
 import { packageRelease } from "./release-evidence.mjs";
 import { verifyAudit, verifyPackage } from "./verify-release.mjs";
 
@@ -30,6 +32,20 @@ test("Une reconstruction après le test d’installation ne peut pas remplacer l
 });
 
 const now = Date.parse("2026-12-15T10:00:00Z");
+function proxyPackages() {
+  const prefix = "go.opentelemetry.io/otel/exporters/otlp/";
+  return [
+    { name: "github.com/caddyserver/caddy/v2", versionInfo: "v2.11.9" },
+    { name: prefix + "otlptrace", versionInfo: "v1.48.0" },
+    ...["otlplog", "otlpmetric", "otlptrace"].flatMap((kind) =>
+      ["grpc", "http"].map((transport) => ({
+        name: prefix + kind + "/" + kind + transport,
+        versionInfo: kind === "otlplog" ? "v0.24.0" : "v1.48.0",
+      })),
+    ),
+  ];
+}
+
 function fixture(t) {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-evidence-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -44,22 +60,27 @@ function fixture(t) {
       platform: "linux",
       arch: "x64",
       node: "v24.24.0",
-      version: "4.21.0",
+      version: "4.22.0",
+      sqlite: {
+        cabinet: { version: "3.55.0", fts5: 1 },
+        legi: { version: "3.54.1", fts5: 1 },
+      },
     },
     audit: { eligible: true, images },
   };
   const runtimePackages = [
     { name: "node", versionInfo: "24.24.0" },
-    { name: "sqlcipher", versionInfo: "4.21.0" },
+    { name: "sqlcipher", versionInfo: "4.22.0" },
   ];
-  const inventory = JSON.stringify({
-    spdxVersion: "SPDX-2.3",
-    packages: runtimePackages,
-  });
+  let inventory;
+  const base = {};
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
     const image = name + ":local";
+    const id = "sha256:" + hash(name);
+    const probe =
+      name === "euro-office" ? null : imageFixture(name, "amd64", id);
     const report = {
-      source: { target: { userInput: image } },
+      source: { target: probe?.target ?? { userInput: image } },
       descriptor: {
         name: "grype",
         version: "test",
@@ -77,22 +98,24 @@ function fixture(t) {
     const results = JSON.stringify(report);
     const packages =
       name === "clamav"
-        ? [
-            { name: "clamav", versionInfo: "1.5.5" },
-            {
-              name: "libxml2",
-              versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1",
-            },
-          ]
-        : runtimePackages;
-    const sbom = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
+        ? [{ name: "clamav", versionInfo: "1.5.5" }]
+        : name === "caddy"
+          ? proxyPackages()
+          : runtimePackages;
+    base[name] = {
+      spdxVersion: "SPDX-2.3",
+      ...(probe?.sbom ?? { packages: [] }),
+    };
+    const combined = [...base[name].packages, ...packages];
+    const sbom = JSON.stringify({ ...base[name], packages: combined });
+    if (name === "runtime") inventory = sbom;
     put(name + ".spdx.json", sbom);
     put(name + ".grype.json", results);
-    const id = "sha256:" + hash(name);
     images[name] = {
       image,
       id,
-      packages: packages.length,
+      ...(probe ? { components: probe.collect() } : {}),
+      packages: combined.length,
       inventorySha256: hash(sbom),
       reportSha256: hash(results),
       ...summarize(report, now),
@@ -128,6 +151,19 @@ function fixture(t) {
     build,
     put,
     save,
+    verifyInventory(name, packages) {
+      const original = base[name];
+      packages = [
+        ...original.packages.filter((p) => p.name !== "libxml2"),
+        ...packages,
+      ];
+      const inventory = JSON.stringify({ ...original, packages });
+      put(name + ".spdx.json", inventory);
+      images[name].inventorySha256 = hash(inventory);
+      images[name].packages = packages.length;
+      save();
+      verifyAudit(dir, build, now);
+    },
     verify: () => verifyPackage(dir, build.commit, build.version, tar),
   };
 }
@@ -151,7 +187,7 @@ test("Rattache chaque rapport et l’inventaire distribué à la compilation", (
 });
 
 test("Refuse une image ClamAV sans le correctif XML même si les empreintes concordent", (t) => {
-  const { dir, build, put, save } = fixture(t);
+  const { verifyInventory } = fixture(t);
   const unpatched = {
     name: "libxml2",
     versionInfo: "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
@@ -160,20 +196,48 @@ test("Refuse une image ClamAV sans le correctif XML même si les empreintes conc
   const root = { name: "scanner" };
   const patched = {
     name: "libxml2",
-    versionInfo: unpatched.versionInfo + "+peritumia1",
+    versionInfo: unpatched.versionInfo + "+peritumia2",
   };
   for (const packages of [
     [root, engine],
     [root, engine, unpatched],
+    [
+      root,
+      engine,
+      { ...unpatched, versionInfo: unpatched.versionInfo + "+peritumia1" },
+    ],
     [root, engine, patched, unpatched],
   ]) {
-    const inventory = JSON.stringify({ spdxVersion: "SPDX-2.3", packages });
-    put("clamav.spdx.json", inventory);
-    build.audit.images.clamav.inventorySha256 = hash(inventory);
-    build.audit.images.clamav.packages = packages.length;
-    save();
-    assert.throws(() => verifyAudit(dir, build, now), /libxml2/);
+    assert.throws(() => verifyInventory("clamav", packages), /libxml2/);
   }
+});
+
+test("Vérifie les sept exporteurs OTLP et le retrait de curl même avec des empreintes recalculées", (t) => {
+  const { verifyInventory } = fixture(t);
+  const verifyProxy = (packages) => verifyInventory("caddy", packages);
+  const [caddy, ...exporters] = proxyPackages();
+  for (const name of ["curl", "libcurl"]) {
+    assert.throws(() => verifyProxy([caddy, ...exporters, { name }]), /curl/);
+  }
+  for (const item of exporters) {
+    const rest = [caddy, ...exporters.filter((p) => p !== item)];
+    const older = item.name.includes("otlplog") ? "v0.23.9" : "v1.47.10";
+    assert.throws(() => verifyProxy(rest), /Inventaire Caddy/);
+    assert.throws(
+      () => verifyProxy([...rest, { ...item, versionInfo: older }]),
+      /Inventaire Caddy/,
+    );
+  }
+  const [trace, ...rest] = exporters;
+  for (const versionInfo of ["v1.48.0-rc.1", "unknown", "1.5.0", "0.99.0"]) {
+    assert.throws(
+      () => verifyProxy([caddy, ...rest, { ...trace, versionInfo }]),
+      /otlptrace/,
+    );
+  }
+  assert.throws(() => verifyProxy([caddy, ...exporters, trace]), /ambigu/);
+  verifyProxy([caddy, ...rest, { ...trace, versionInfo: "v1.48.1" }]);
+  verifyProxy([caddy, ...rest, { ...trace, versionInfo: "1.49.0" }]);
 });
 
 test("Recalcule les alertes et refuse une base périmée même si le bilan indique un succès", (t) => {
@@ -185,4 +249,66 @@ test("Recalcule les alertes et refuse une base périmée même si le bilan indiq
   build.audit.images.clamav.blocking.push({ id: "TEST" });
   save();
   assert.throws(() => verifyAudit(dir, build, now), /bloquante/);
+});
+
+test("Exige le projet OpenVEX attendu et le recalcule même si son empreinte a été modifiée", (t) => {
+  const { dir, build, save, put } = fixture(t);
+  const read = (file) => JSON.parse(readFileSync(join(dir, file), "utf8"));
+  const item = build.audit.images.runtime;
+  const sbom = read("runtime.spdx.json");
+  const report = read("runtime.grype.json");
+  const pkg = sbom.packages.find((p) => p.name === "perl-base");
+  report.matches.push({
+    vulnerability: {
+      id: "CVE-2026-151128",
+      severity: "High",
+      fix: { state: "not-fixed", versions: [] },
+    },
+    artifact: {
+      name: pkg.name,
+      version: pkg.versionInfo,
+      purl: pkg.externalRefs[0].referenceLocator,
+    },
+  });
+  const raw = JSON.stringify(report);
+  put("runtime.grype.json", raw);
+  Object.assign(item, summarize(report, now), { reportSha256: hash(raw) });
+  const draft = imageVex("runtime", item.id, sbom, report, item.components);
+  const file = "runtime.openvex.json";
+  const verify = () => {
+    item.vexSha256 = hash(JSON.stringify(draft));
+    save();
+    verifyAudit(dir, build, now);
+  };
+  assert.throws(verify, /runtime\.openvex\.json/);
+  put(file, JSON.stringify(draft));
+  verify();
+  assert.equal(item.counts.High, 1);
+  draft.statements[0].status = "fixed";
+  assert.throws(verify, /Empreinte OpenVEX/);
+  put(file, JSON.stringify(draft));
+  assert.throws(verify, /Projet OpenVEX incohérent/);
+});
+
+test("Vérifie les deux moteurs, le relevé des composants et les projets VEX supplémentaires", (t) => {
+  const { dir, build, save, put } = fixture(t);
+  const verify = () => {
+    save();
+    verifyAudit(dir, build, now);
+  };
+  const { cabinet, legi } = build.native.sqlite;
+  cabinet.version = "3.54.1";
+  assert.throws(verify, /SQLite du cabinet/);
+  cabinet.version = "3.55.0";
+  legi.fts5 = 0;
+  assert.throws(verify, /FTS5/);
+  legi.fts5 = 1;
+  const proxy = build.audit.images.caddy;
+  const proof = proxy.components;
+  delete proxy.components;
+  assert.throws(verify, /Preuves/);
+  proxy.components = proof;
+  verify();
+  put("extra.openvex.json", "{}");
+  assert.throws(verify, /OpenVEX inattendus/);
 });

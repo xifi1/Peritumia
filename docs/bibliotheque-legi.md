@@ -10,9 +10,15 @@ Le [corpus XML](../legi/README.md) du dépôt correspond à l’export du **13 j
 
 Si vous avez suivi le [clonage léger](../README.md#lancer), lancez `git sparse-checkout disable` depuis le dépôt pour récupérer le corpus avant de construire l’index. Prévoyez 9,51 Go pour le corpus en plus de celui de l’index.
 
-Le répertoire `legi/` peut compléter Openlegi. Il contient les XML de référence ;
-la recherche utilise un index SQLite/FTS5 distinct des données des dossiers.
-Avec Node.js 24 ou ultérieur, lancez ces commandes à la racine du dépôt.
+Le répertoire `legi/` contient les XML de référence. La recherche utilise FTS5
+avec [SQLite intégré à Node.js](https://nodejs.org/api/sqlite.html). Cet index
+est distinct de la base chiffrée des dossiers. La commande
+`node -p "process.versions.sqlite"` indique la version du moteur utilisée
+par le Node.js courant. Vérifiez-la aussi dans le conteneur si l’import et
+la consultation se font sur des machines différentes.
+
+Utilisez une [version de Node.js prise en charge](developpement.md) et lancez
+ces commandes à la racine du dépôt.
 
 ```sh
 npm ci
@@ -26,6 +32,13 @@ métadonnées des textes en vigueur et hors vigueur ; il ignore les alias ELI et
 les fichiers de structure sans contenu d’article. Les chemins de classement,
 versions, notes et références croisées présents dans chaque article sont
 conservés. Les doublons d’identifiant d’article sont dédupliqués.
+
+Construisez l’index depuis les XML d’une source de confiance. Réservez les
+droits d’écriture sur son répertoire au compte qui lance l’import. Ne montez
+pas de fichier SQLite fourni par un tiers et ne reprenez que vos propres
+imports. L’application consulte cet index en lecture seule. La consultation
+et l’import désactivent le chargement d’extensions et la [confiance implicite
+dans le schéma SQLite](https://www.sqlite.org/pragma.html#pragma_trusted_schema).
 
 ## Actualiser les textes
 
@@ -54,8 +67,11 @@ du rédacteur.
 
 ### Reprendre un import interrompu
 
-L’ancien index reste consultable et n’est remplacé qu’après les contrôles. Les
-erreurs XML empêchent la publication d’un nouvel index incomplet. La progression
+L’ancien index reste consultable et n’est remplacé qu’après les contrôles.
+La [vérification FTS5](https://www.sqlite.org/fts5.html#the_integrity_check_command)
+relit les articles pour contrôler leur correspondance avec l’index plein texte.
+Cette étape peut prendre du temps sur un export complet. Une incohérence ou
+une erreur XML empêche la publication du nouvel index. La progression
 est affichée dans l’application. Après un arrêt forcé, vérifier que le PID indiqué
 dans `legi.sqlite.lock` n’est plus actif, supprimer ce verrou abandonné puis
 relancer la commande ; le fichier temporaire sera reconstruit. Ne pas retirer le

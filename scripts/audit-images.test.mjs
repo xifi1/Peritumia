@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
+  checkCaddy,
   checkFilters,
   eligible,
   includeClamAV,
@@ -11,6 +12,17 @@ import {
 const now = Date.parse("2026-12-12T12:00:00Z");
 const database = "2026-12-12T06:00:00Z";
 const names = ["runtime", "clamav", "caddy", "euro-office"];
+test("Le contrôle du proxy exige Caddy et refuse les paquets curl et libcurl", () => {
+  const caddy = { name: "github.com/caddyserver/caddy/v2" };
+  assert.throws(() => checkCaddy({ packages: [] }), /module principal/);
+  for (const name of ["curl", "libcurl"]) {
+    assert.throws(
+      () => checkCaddy({ packages: [caddy, { name }] }),
+      new RegExp("paquet indésirable " + name),
+    );
+  }
+});
+
 test("Refus des règles locales qui masqueraient une alerte avant le calcul du seuil", () => {
   const config = "ignore: []\nexclude: []\nvex-documents: []";
   checkFilters(config);

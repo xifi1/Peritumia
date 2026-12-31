@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import {
   mkdirSync,
+  existsSync,
   mkdtempSync,
   readFileSync,
   rmSync,
@@ -33,6 +35,40 @@ test("La construction et l’exécution utilisent des bases Debian compatibles e
 
 test("Les images fournisseurs correspondent aux attestations et aux notices", () => {
   check(process.cwd());
+});
+
+test("ClamAV ne retient que les sources Ubuntu dont l’empreinte est conforme, même en cas de repli", (t) => {
+  const file = readFileSync("deploy/images/clamav/Dockerfile", "utf8");
+  const block = file
+    .replaceAll("\r\n", "\n")
+    .split("RUN <<'NOBLE'\n")[1]
+    .split("\nNOBLE\n")[0];
+  const hash = createHash("sha256").update("archive").digest("hex");
+  const dir = mkdtempSync(join(tmpdir(), "peritumia-xml-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  // Simulate a failed transfer, a corrupt response, then the pinned content.
+  const script = `
+curl() {
+  for url do :; done
+  case "$url" in
+    https://archive.ubuntu.com/*) printf archive; return 22 ;;
+    https://security.ubuntu.com/*) printf invalid ;;
+    https://snapshot.ubuntu.com/*) printf %s "$LAST" ;;
+    *) return 1 ;;
+  esac
+}
+${block.replace(/^sha=[a-f0-9]{64}$/m, "sha=" + hash)}`;
+  const run = (last: string) =>
+    execFileSync("sh", ["-c", script], {
+      cwd: dir,
+      env: { PATH: process.env.PATH, LAST: last },
+      stdio: "pipe",
+    });
+  const archive = join(dir, "noble.tar.xz");
+  assert.throws(() => run("invalid"));
+  assert.equal(existsSync(archive), false);
+  run("archive");
+  assert.equal(readFileSync(archive, "utf8"), "archive");
 });
 
 test("Les profils Compose utilisent exclusivement les dérivés locaux attendus", () => {
@@ -96,7 +132,8 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
   const clamav = "deploy/images/clamav/Dockerfile";
   rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
   rejected(clamav, /FROM upstream AS runtime/, "FROM build AS runtime");
-  rejected(clamav, /ADD --checksum=sha256:[a-f0-9]{64}/, "ADD");
+  rejected(clamav, /^sha=[a-f0-9]{64}$/m, "sha=");
+  rejected(clamav, /sha256sum -c -; then/, "cat; then");
   rejected(
     "deploy/images/caddy/Dockerfile",
     /(caddy:\S+?)@sha256:[a-f0-9]{64}/,

@@ -3,12 +3,18 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { lstatSync, readFileSync } from "node:fs";
+import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { gunzipSync } from "node:zlib";
-import { archiveArgs } from "./release-evidence.mjs";
-import { checkScannerXml, eligible, summarize } from "./audit-images.mjs";
+import { archiveArgs, checkDatabaseEngines } from "./release-evidence.mjs";
+import { imageVex } from "./image-vex.mjs";
+import {
+  checkCaddy,
+  checkScannerXml,
+  eligible,
+  summarize,
+} from "./audit-images.mjs";
 
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 function read(dir, name) {
@@ -27,6 +33,8 @@ export function verifyAudit(dir, build, now = Date.now()) {
   assert.match(build.native.sha256, /^[a-f0-9]{64}$/);
   assert.equal(build.native.platform, "linux");
   assert.ok(["arm64", "x64"].includes(build.native.arch));
+  checkDatabaseEngines(build.native);
+  const drafts = [];
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
     const item = images[name];
     assert.match(item.id, /^sha256:[a-f0-9]{64}$/);
@@ -39,6 +47,7 @@ export function verifyAudit(dir, build, now = Date.now()) {
     assert.ok(sbom.packages.length > 1);
     assert.equal(sbom.packages.length, item.packages);
     if (name === "clamav") checkScannerXml(sbom);
+    if (name === "caddy") checkCaddy(sbom);
     if (name === "runtime") {
       for (const [component, version] of [
         ["node", build.native.node.slice(1)],
@@ -58,6 +67,25 @@ export function verifyAudit(dir, build, now = Date.now()) {
       );
     }
     const report = JSON.parse(results);
+    if (name !== "euro-office") {
+      const vex = imageVex(name, item.id, sbom, report, item.components);
+      assert.equal(
+        item.components.arch,
+        build.native.arch === "x64" ? "amd64" : "arm64",
+        "Architecture différente",
+      );
+      if (vex) {
+        const file = name + ".openvex.json";
+        const bytes = read(dir, file);
+        assert.equal(
+          sha(bytes),
+          item.vexSha256,
+          "Empreinte OpenVEX différente",
+        );
+        assert.deepEqual(JSON.parse(bytes), vex, "Projet OpenVEX incohérent");
+        drafts.push(file);
+      } else assert.equal(item.vexSha256, undefined);
+    }
     assert.equal(
       report.source.target.userInput,
       item.image,
@@ -71,6 +99,13 @@ export function verifyAudit(dir, build, now = Date.now()) {
       );
     }
   }
+  assert.deepEqual(
+    readdirSync(dir)
+      .filter((f) => f.endsWith(".openvex.json"))
+      .sort(),
+    drafts.sort(),
+    "Projets OpenVEX inattendus",
+  );
 }
 
 export function verifyPackage(dir, commit, version, expectedTar) {
