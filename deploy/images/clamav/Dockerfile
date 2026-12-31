@@ -9,12 +9,26 @@ RUN set -eu; \
     sed -i 's/^Types: deb$/Types: deb deb-src/' /etc/apt/sources.list.d/debian.sources; \
     apt-get -o APT::Update::Error-Mode=any update; \
     DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-      build-essential debhelper liblzma-dev pkg-config rename zlib1g-dev; \
+      build-essential ca-certificates curl debhelper liblzma-dev pkg-config rename zlib1g-dev; \
     apt-get source --only-source libxml2=2.12.7+dfsg+really2.9.14-2.1+deb13u3; \
     echo "4fe913dec8b1ab89d13b489b419a8203176ea39e931eaa0d25b17eafb9c279e9  libxml2_2.12.7+dfsg+really2.9.14.orig.tar.xz" | sha256sum -c -; \
     echo "3b6d265f482d6a8fbe3c056d2006fb3b563b4a838f7258b388ac5f0b29206921  libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3.debian.tar.xz" | sha256sum -c -
-ADD --checksum=sha256:d2d821830eb60edbcfcbe30e2827420e9e439e98c85c812352969cdda764d60b \
-    https://snapshot.ubuntu.com/ubuntu/20261015T000000Z/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3ubuntu3.10.debian.tar.xz /build/noble.tar.xz
+# Mirrors may drop superseded releases. Keep the dated snapshot as a fallback.
+RUN <<'NOBLE'
+set -eu
+sha=d2d821830eb60edbcfcbe30e2827420e9e439e98c85c812352969cdda764d60b
+file=pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3ubuntu3.10.debian.tar.xz
+for mirror in https://archive.ubuntu.com/ubuntu https://security.ubuntu.com/ubuntu https://snapshot.ubuntu.com/ubuntu/20261015T000000Z; do
+    if curl -fsSL --proto '=https' --proto-redir '=https' --connect-timeout 10 --max-time 45 \
+        --max-filesize 1048576 "$mirror/$file" > noble.tar.xz.part &&
+        echo "$sha  noble.tar.xz.part" | sha256sum -c -; then
+        mv noble.tar.xz.part noble.tar.xz
+        exit 0
+    fi
+    echo "Missing or invalid libxml2 source at $mirror" >&2
+done
+exit 1
+NOBLE
 RUN --network=none <<'BUILD'
 set -eu
 cd libxml2-2.12.7+dfsg+really2.9.14

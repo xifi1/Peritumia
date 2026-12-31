@@ -27,7 +27,12 @@ function reference(service, pattern) {
   if (clamav) {
     assert.equal(stages[1], "FROM upstream AS build");
     assert.equal(stages[2], "FROM upstream AS runtime");
-    assert.match(read(file), /^ADD --checksum=sha256:[a-f0-9]{64} /m);
+    const source = read(file);
+    assert.match(source, /^sha=[a-f0-9]{64}$/m);
+    assert.match(
+      source,
+      /echo "\$sha  noble\.tar\.xz\.part" \| sha256sum -c -; then/,
+    );
   }
   if (caddy) {
     assert.match(
