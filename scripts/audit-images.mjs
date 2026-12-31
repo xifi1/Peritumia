@@ -11,6 +11,8 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { checkImageComponents } from "./check-image-components.mjs";
+import { imageVex } from "./image-vex.mjs";
 import { serviceImages } from "./image-sources.mjs";
 import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
 
@@ -107,8 +109,8 @@ export function checkScannerXml(sbom) {
     .map((p) => p.versionInfo);
   assert.deepEqual(
     versions,
-    ["2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1"],
-    "Inventaire ClamAV : correctif libxml2 de CVE-2026-6653 absent ou ambigu",
+    ["2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia2"],
+    "Inventaire ClamAV : paquet libxml2 avec les huit correctifs absent ou ambigu",
   );
 }
 
@@ -256,7 +258,13 @@ export function scan(name, image, reference, dir) {
     run("docker", ["image", "inspect", "--format", "{{.Id}}", image]),
     id,
   );
-  const result = summarize(JSON.parse(readFileSync(results, "utf8")));
+  const report = JSON.parse(readFileSync(results, "utf8"));
+  assert.equal(
+    report.source.target.userInput,
+    image,
+    "Image analysée par Grype",
+  );
+  const result = summarize(report);
   const summary = {
     image,
     reference,
@@ -266,6 +274,15 @@ export function scan(name, image, reference, dir) {
     reportSha256: sha256(results),
     ...result,
   };
+  if (name !== "euro-office") {
+    summary.components = checkImageComponents(name, id, sbom);
+    const vex = imageVex(name, id, sbom, report, summary.components);
+    if (vex) {
+      const file = join(dir, name + ".openvex.json");
+      writeFileSync(file, JSON.stringify(vex, null, 2) + "\n");
+      summary.vexSha256 = sha256(file);
+    }
+  }
   return { summary, runtime };
 }
 
@@ -301,6 +318,7 @@ export function markdown({ images, eligible: ready }) {
   lines.push(
     "",
     "Les inventaires SPDX, rapports Grype et détails des blocages figurent dans l’artefact image-audit.",
+    "Les projets OpenVEX sont produits après analyse et ne retirent aucune alerte. Les contrôles des fichiers et des fonctions BusyBox figurent dans audit.json.",
   );
   return lines.join("\n") + "\n";
 }

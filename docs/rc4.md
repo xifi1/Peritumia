@@ -1,6 +1,6 @@
 # Peritumia 0.1.0-rc.4 · Quatrième version candidate en préparation
 
-La RC4 prépare la mise à jour des dépendances du proxy Caddy et d’Euro-Office ainsi que les essais de reprise du cabinet. La [RC3](rc3.md) reste la préversion publiée. Réservez ces essais aux données fictives.
+La RC4 actualise les dépendances de Caddy et d’Euro-Office, applique huit correctifs XML dans ClamAV et met à niveau le moteur du cabinet vers SQLCipher 4.22.0. La recherche LEGI utilise le moteur SQLite de Node. La reconstruction vérifie la cohérence de l’index de recherche avant de remplacer la version précédente. Les [contrôles des images](security/images.md) conservent les alertes brutes et produisent des preuves par architecture. La [RC3](rc3.md) reste la préversion publiée. Réservez ces essais aux données fictives.
 
 ## Essayer la RC4 depuis les sources
 

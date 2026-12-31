@@ -63,6 +63,11 @@ npm test
 for dependency in dom-serializer@3.1.1 domutils@4.0.2 hono@4.13.24 semver@7.8.5; do
   npm cache add "$dependency" --ignore-scripts
 done
+# Chaque version de départ recompile son propre moteur SQLCipher hors ligne.
+mkdir -p releases
+export PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE="$PWD/releases/sqlcipher-4.21.0.tar.gz"
+curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 180 \
+  https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v4.21.0 -o "$PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE"
 # Utiliser les archives sources publiées. Le script contrôle leurs empreintes.
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.3-source.tar.gz 0.1.0-rc.3
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.2-source.tar.gz 0.1.0-rc.2

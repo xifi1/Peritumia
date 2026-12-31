@@ -2,7 +2,7 @@ import "dotenv/config";
 import { z } from "zod";
 import { legiExportDate } from "../shared/legi";
 import { compareLegiImport } from "./legi-changes";
-import { DatabaseSync } from "node:sqlite";
+import type { DatabaseSync } from "node:sqlite";
 import {
   closeSync,
   existsSync,
@@ -20,6 +20,7 @@ import {
   LegiIndex,
   legiDbPath,
   numberKey,
+  openLegiDatabase,
 } from "./legi-index";
 import { parseLegiText, parseLegiXml } from "./legi-xml";
 
@@ -46,7 +47,7 @@ export async function importLegi(
   // progress report intact when an operator accidentally selects an older export.
   try {
     if (existsSync(destination)) {
-      const current = new DatabaseSync(destination, { readOnly: true });
+      const current = openLegiDatabase(destination, "read");
       try {
         const publishedDate = new LegiIndex(current).status().exportDate;
         if (exportDate < publishedDate)
@@ -80,7 +81,7 @@ export async function importLegi(
   try {
     const resume = process.env.LEGI_RESUME === "1" && existsSync(temp);
     if (!resume) rmSync(temp, { force: true });
-    db = new DatabaseSync(temp);
+    db = openLegiDatabase(temp, "build");
     db.exec(
       "PRAGMA journal_mode=DELETE; PRAGMA synchronous=OFF; PRAGMA cache_size=-64000",
     );
@@ -233,6 +234,20 @@ export async function importLegi(
     }))
       meta.run(key, value);
     db.exec("ANALYZE; PRAGMA optimize");
+    // quick_check alone does not compare the FTS5 index with its external
+    // content. rank=1 verifies each article before the atomic replacement.
+    progress.phase = "Vérification de la recherche plein texte";
+    update();
+    try {
+      db.exec(
+        "INSERT INTO article_search(article_search,rank) VALUES('integrity-check',1)",
+      );
+    } catch (cause) {
+      throw new Error(
+        "Échec de la vérification FTS5 de l’index temporaire. L’index en service reste inchangé.",
+        { cause },
+      );
+    }
     if (db.prepare("PRAGMA quick_check").get()!.quick_check !== "ok")
       throw new Error("Échec du contrôle de l’index.");
     db.close();

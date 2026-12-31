@@ -15,9 +15,9 @@ import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import Database from "better-sqlite3";
 
-const version = "4.21.0";
+const version = "4.22.0";
 const digest =
-  "d5dbdde14020dcfaf30467b76481d3ea69abfd587197ada3faa56da85749895e";
+  "da37fa00352b7f95fbea49edbe564bceb6279ba780fe011caf6c3bf4d9807089";
 const driver = dirname(
   createRequire(import.meta.url).resolve("better-sqlite3/package.json"),
 );
@@ -35,7 +35,9 @@ function check(nativeBinding) {
       db.pragma("cipher_version", { simple: true }) !==
         version + " community" ||
       !db
-        .prepare("SELECT sqlite_compileoption_used('TEMP_STORE=3') AS ok")
+        .prepare(
+          "SELECT sqlite_version()='3.55.0' AND sqlite_compileoption_used('TEMP_STORE=3') AND sqlite_compileoption_used('ENABLE_FTS5') AS ok",
+        )
         .get().ok
     )
       throw new Error("Compilation SQLCipher non conforme.");
@@ -164,9 +166,17 @@ if (!darwin && process.platform !== "linux") {
     "Compilez SQLCipher sous macOS ou Linux, ou utilisez Docker sous WSL2.",
   );
 }
-if (existsSync(binding) && !process.argv.includes("--force")) {
-  check(binding);
-} else {
+// A Node ABI can outlive a SQLCipher upgrade. Build into a distinct file
+// and replace the old module only after the new one has passed its checks.
+let rebuild = process.argv.includes("--force") || !existsSync(binding);
+if (!rebuild) {
+  try {
+    check(binding);
+  } catch {
+    rebuild = true;
+  }
+}
+if (rebuild) {
   mkdirSync(out, { recursive: true });
   const work = mkdtempSync(join(out, ".build-"));
   try {

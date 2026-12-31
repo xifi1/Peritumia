@@ -4,6 +4,7 @@ import { DatabaseSync } from "node:sqlite";
 import {
   mkdtempSync,
   readFileSync,
+  renameSync,
   rmSync,
   writeFileSync,
   mkdirSync,
@@ -12,7 +13,13 @@ import {
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { importLegi } from "../server/legi-import";
-import { LegiIndex, searchSchema } from "../server/legi-index";
+import {
+  LegiIndex,
+  legiStatus,
+  localLegi,
+  requireLegi,
+  searchSchema,
+} from "../server/legi-index";
 import { parseLegiXml } from "../server/legi-xml";
 import { legiCitation } from "../shared/legi";
 const fixture = resolve("tests/fixtures/legi");
@@ -20,6 +27,96 @@ const xml = readFileSync(
   join(fixture, "article/LEGIARTI000000000002.xml"),
   "utf8",
 );
+test("LEGI : SQLite de Node en lecture seule, ancien index et renouvellement du cache", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "legi-local-")),
+    path = join(dir, "références #100%.sqlite"),
+    original = process.env.LEGI_INDEX_PATH;
+  process.env.LEGI_INDEX_PATH = path;
+  try {
+    assert.equal(legiStatus().ready, false);
+    await importLegi(fixture, path, () => {}, "2025-07-13");
+    // The first published schema did not have exportDate or citation history.
+    const legacy = new DatabaseSync(path);
+    try {
+      legacy.exec(
+        "DELETE FROM meta WHERE key='exportDate'; DROP TABLE article_changes",
+      );
+    } finally {
+      legacy.close();
+    }
+    const index = requireLegi();
+    assert.equal(index.status().exportDate, "2025-07-13");
+    assert.equal(
+      index.db.prepare("SELECT sqlite_version() version").get()?.version,
+      process.versions.sqlite,
+    );
+    assert.equal(
+      index.db.prepare("PRAGMA trusted_schema").get()?.trusted_schema,
+      0,
+    );
+    assert.equal(index.db.prepare("PRAGMA query_only").get()?.query_only, 1);
+    assert.throws(() => index.db.enableLoadExtension(true));
+    assert.throws(() => index.db.exec("CREATE TABLE write_test(id INTEGER)"));
+    assert.deepEqual(
+      index.search({ query: "responsabilite deuxieme" }).items.map((a) => a.id),
+      ["LEGIARTI000000000002"],
+    );
+
+    await importLegi(fixture, path, () => {}, "2026-10-15");
+    assert.equal(legiStatus().exportDate, "2026-10-15");
+    assert.equal(index.db.isOpen, false);
+    const current = requireLegi();
+    assert.equal(current.search({ query: "responsabilité" }).items.length, 2);
+
+    // A missing mount or a different SQLite file cannot keep the old results live.
+    const saved = join(dir, "saved.sqlite");
+    renameSync(path, saved);
+    assert.equal(legiStatus().ready, false);
+    assert.equal(current.db.isOpen, false);
+    new DatabaseSync(path).close();
+    assert.equal(legiStatus().ready, false);
+    assert.throws(() => requireLegi(), { status: 503, message: /illisible/ });
+    renameSync(saved, path);
+    assert.equal(requireLegi().status().exportDate, "2026-10-15");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+    localLegi();
+    if (original === undefined) delete process.env.LEGI_INDEX_PATH;
+    else process.env.LEGI_INDEX_PATH = original;
+  }
+});
+test("LEGI : un décalage entre FTS5 et les articles conserve la version publiée", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "legi-fts-")),
+    path = join(dir, "index.sqlite");
+  try {
+    await importLegi(fixture, path, () => {}, "2025-07-13");
+    const published = readFileSync(path);
+    // Simulate an edit to a fixture after the full-text rebuild. SQLite's
+    // structural quick_check alone accepts this inconsistent external content.
+    function editAfterRebuild(phase: string) {
+      if (!phase.startsWith("Comparaison des versions")) return;
+      const work = new DatabaseSync(`${path}.building`);
+      try {
+        work.exec("UPDATE articles SET content='Texte de remplacement'");
+        assert.equal(
+          work.prepare("PRAGMA quick_check").get()?.quick_check,
+          "ok",
+        );
+      } finally {
+        work.close();
+      }
+    }
+    await assert.rejects(
+      importLegi(fixture, path, editAfterRebuild, "2026-10-15"),
+      /vérification FTS5/,
+    );
+    assert.deepEqual(readFileSync(path), published);
+    const rebuilt = await importLegi(fixture, path, () => {}, "2026-10-15");
+    assert.equal(rebuilt.articles, 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
 test("LEGI : XML, paragraphes, dates, versions et référence traçable", () => {
   const a = parseLegiXml(xml)!;
   assert.match(a.content, /fictive & test\.\nDeuxième/);

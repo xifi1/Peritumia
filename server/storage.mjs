@@ -30,7 +30,7 @@ import { openKey, sealKey, validateRecovery } from "./hybrid.mjs";
 
 export const dbName = "peritumia.sqlite";
 const profile = "ML-KEM-1024 + P-384 · AES-256-GCM";
-const engine = "SQLCipher 4.21.0 · AES-256";
+const engine = "SQLCipher 4.22.0 · AES-256";
 let status;
 const badKey =
   "Déverrouillage impossible. Vérifiez la clé ou utilisez le kit de secours.";

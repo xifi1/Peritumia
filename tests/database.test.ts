@@ -65,9 +65,13 @@ test("SQLCipher chiffre les pages de données et du WAL, y compris les versions 
   const { key, file } = temporary(t);
   const db = openDatabase(file, key, { create: true });
   try {
+    assert.equal(
+      db.prepare("SELECT sqlite_version() AS version").get()?.version,
+      "3.55.0",
+    );
     assert.match(
       String(db.prepare("PRAGMA cipher_version").get()?.cipher_version),
-      /^4\.21\.0 community$/,
+      /^4\.22\.0 community$/,
     );
     assert.equal(
       db

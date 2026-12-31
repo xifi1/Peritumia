@@ -45,11 +45,13 @@ Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Le
 
 Pour la [RC4 en préparation](../rc4.md), reconstruisez les images sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc4.md) avec ces images. Une analyse actualisée des inventaires de la RC3 décrit uniquement les composants de la RC3.
 
-### Correctif XML de l’antivirus
+### Correctifs XML de l’antivirus
 
-L’image de ClamAV utilise la branche 2.9.14 de libxml2 fournie par Debian 13. Pour [CVE-2026-6653](https://security-tracker.debian.org/tracker/CVE-2026-6653), la construction applique aux sources Debian le [correctif rétroporté par Canonical](https://ubuntu.com/security/notices/USN-8456-1). Elle vérifie les empreintes des archives et du correctif, contrôle son application sans tolérance de contexte puis reconstruit le paquet Debian hors réseau pour l’architecture native. Seul le paquet d’exécution rejoint l’image finale. Aucun dépôt Ubuntu n’est ajouté au système.
+L’image de ClamAV utilise la branche 2.9.14 de libxml2 fournie par Debian 13. Elle reprend huit correctifs de Canonical pour CVE-2026-6653, 86140, 74860, 76781, 86138, 86142, 86143 et 86144. Consultez les avis [USN-8456-1](https://ubuntu.com/security/notices/USN-8456-1), [USN-8787-1](https://ubuntu.com/security/notices/USN-8787-1) et [USN-8910-1](https://ubuntu.com/security/notices/USN-8910-1). Cette liste se limite aux correctifs repris de l’archive Noble `2.9.14+dfsg-1.3ubuntu3.10`.
 
-L’audit et la vérification des livrables exigent une seule entrée `libxml2` de version `2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia1` dans l’inventaire SPDX du scanner. Grype peut encore signaler la version Debian d’origine. Conservez les résultats bruts et les traces de compilation. Cette révision locale traite uniquement cet avis.
+La [construction](../../deploy/images/clamav/Dockerfile) vérifie les empreintes des archives, l’ordre et les empreintes des huit correctifs. Pour CVE-2026-76781, Debian a déjà supprimé une ligne de contexte dans `catalog.c`. La recette lui substitue la ligne suivante et vérifie aussi l’empreinte du correctif adapté. Elle exige une correspondance sans relâcher le contexte et reconstruit le paquet hors réseau. Seul le paquet d’exécution rejoint l’image finale. Les bibliothèques chargées par `clamd` et `freshclam` sont comparées au paquet reconstruit.
+
+L’audit et la vérification des livrables exigent une seule entrée `libxml2` de version `2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia2` dans l’inventaire SPDX du scanner. Grype peut encore signaler la version Debian d’origine. Conservez les résultats bruts et les traces de compilation.
 
 Si Debian remplace le paquet source ou change la version candidate, la construction s’arrête. Vérifiez le suivi Debian. Quand le correctif est intégré au paquet officiel, retirez le rétroportage et adaptez ensemble le contrôle de version, l’inventaire attendu et ses tests. Si la mise à jour reste vulnérable, réexaminez la compatibilité du correctif avant de mettre à jour les empreintes. Dans les deux cas, revalidez le moteur et FreshClam sur AMD64 et ARM64.
 
@@ -63,6 +65,7 @@ L’artefact `image-audit` de chaque analyse contient les éléments suivants.
 
 - `SUMMARY.md` donne les totaux par gravité et disponibilité du correctif. Une alerte correspond à un couple paquet et avis de sécurité. Un avis peut donc être compté plusieurs fois.
 - `audit.json` indique l’identifiant de chaque image, les empreintes des fichiers, la date de la base Grype et les avis bloquants avec les versions installées et corrigées.
+- Le relevé `components` de l’application, de ClamAV et de Caddy décrit les contrôles d’absence. Les [projets OpenVEX](vex/README.md#projets-de-la-ci) `*.openvex.json` sont générés uniquement pour les correspondances étayées. Leur vérification recalcule les déclarations à partir des relevés et des deux inventaires. Grype ne reçoit aucune exclusion.
 - Les quatre fichiers `*.spdx.json` recensent les composants détectés par Syft et les ajouts contrôlés. Les quatre fichiers `*.grype.json` permettent de traiter aussi les avis sans correctif, les états inconnus et les éventuelles correspondances ignorées par le moteur.
 
 La préparation des fichiers de publication et leur attestation exigent quatre analyses réussies avec la même base Grype valide datant de moins de 48 heures. **Toute alerte élevée ou critique pour laquelle Grype connaît un correctif interrompt le contrôle.** Le rapport reste disponible si le seuil est franchi. Les avis sans correctif demandent une analyse d’exposition, une décision documentée et un nouvel examen lors des mises à jour. Le registre [OpenVEX](vex/README.md) fournit des justifications liées à une image et un composant précis. Il ne sert pas de liste d’exclusion.

@@ -1,6 +1,6 @@
 import { PublicError } from "./public-error";
 import { DatabaseSync } from "node:sqlite";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { z } from "zod";
 import {
@@ -34,6 +34,24 @@ export const searchSchema = z.object({
   offset: z.coerce.number().int().min(0).max(100000).default(0),
   limit: z.coerce.number().int().min(1).max(50).default(20),
 });
+// Both the published index and the temporary import use Node's own SQLite.
+// Only the importer writes, and only to its separate working file.
+export function openLegiDatabase(path: string, mode: "read" | "build") {
+  const db = new DatabaseSync(resolve(path), {
+    readOnly: mode === "read",
+    defensive: true,
+    allowExtension: false,
+  });
+  try {
+    db.exec("PRAGMA trusted_schema=OFF");
+    if (mode === "read")
+      db.exec("PRAGMA query_only=ON; PRAGMA cache_size=-16000");
+    return db;
+  } catch (error) {
+    db.close();
+    throw error;
+  }
+}
 export function createLegiSchema(db: DatabaseSync) {
   db.exec(`
     CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -160,30 +178,61 @@ export class LegiIndex {
   }
 }
 let cached: { signature: string; index: LegiIndex } | undefined;
+function closeCachedIndex() {
+  cached?.index.db.close();
+  cached = undefined;
+}
 export function localLegi(): LegiIndex | undefined {
   const path = legiDbPath();
-  if (!existsSync(path)) return;
-  const stat = statSync(path),
-    signature = `${path}:${stat.ino}:${stat.mtimeMs}`;
+  const stat = statSync(path, { throwIfNoEntry: false });
+  if (!stat) {
+    closeCachedIndex();
+    return;
+  }
+  const signature = `${path}:${stat.ino}:${stat.mtimeMs}`;
   if (cached?.signature !== signature) {
-    cached?.index.db.close();
-    const db = new DatabaseSync(path, { readOnly: true });
-    db.exec("PRAGMA query_only=ON; PRAGMA cache_size=-16000");
-    cached = { signature, index: new LegiIndex(db) };
+    closeCachedIndex();
+    cached = {
+      signature,
+      index: new LegiIndex(openLegiDatabase(path, "read")),
+    };
   }
   return cached.index;
 }
+// The optional library must not block opening a cabinet while its mount is
+// unavailable. Retry from disk on the next request, without serving stale data.
+function readLocalIndex() {
+  try {
+    const index = localLegi();
+    return { index, status: index?.status() };
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException).code;
+    if (
+      !code?.startsWith("ERR_SQLITE_") &&
+      code !== "EACCES" &&
+      code !== "EPERM"
+    )
+      throw error;
+    closeCachedIndex();
+    return undefined;
+  }
+}
 export function requireLegi() {
-  const index = localLegi();
-  if (!index?.status().ready)
+  const current = readLocalIndex();
+  if (!current)
+    throw new PublicError(
+      "L’index LEGI local est illisible. Vérifiez le fichier et ses droits d’accès sur le serveur.",
+      503,
+    );
+  if (!current.index || !current.status?.ready)
     throw new PublicError(
       "Le corpus LEGI n’est pas encore indexé. Lancez npm run legi:import sur le serveur.",
       503,
     );
-  return index;
+  return current.index;
 }
 export function legiStatus(): LegiStatus {
-  const status = localLegi()?.status() || {
+  const status = readLocalIndex()?.status || {
     ready: false,
     exportDate: legiExportDate,
   };
