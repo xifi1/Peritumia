@@ -40,12 +40,15 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · 0.1.0-rc.3");
+  await expect(release).toContainText("Préversion · 0.1.0-rc.4");
+  await expect(release).toContainText(
+    "Restaurez une sauvegarde sur une copie isolée, vérifiez les accès du lecteur et rouvrez un courrier dans Word.",
+  );
   await expect(
-    release.getByRole("link", { name: "Guide de la RC3" }),
+    release.getByRole("link", { name: "Guide de la RC4" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/rc3.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc4.md",
   );
   await expect(page.locator(".lp-providers")).toContainText(
     "Aucun modèle n’est présélectionné",
@@ -57,25 +60,25 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     release.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · RC3" }),
+    release.getByRole("link", { name: "Image Docker Hub · RC4" }),
   ).toHaveAttribute(
     "href",
-    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.3",
+    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.4",
   );
   await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   const kit =
-    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.3/peritumia-0.1.0-rc.3-compose.tar.gz";
+    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.4/peritumia-0.1.0-rc.4-compose.tar.gz";
   await expect(
-    page.getByRole("link", { name: "kit Compose RC3", exact: true }),
+    page.getByRole("link", { name: "kit Compose RC4", exact: true }),
   ).toHaveAttribute("href", kit);
   await expect(
     page.getByRole("link", { name: "empreinte SHA-256", exact: true }),
   ).toHaveAttribute("href", kit + ".sha256");
   await expect(page.locator(".lp-install-options")).toContainText(
-    "Dans l’archive source du tag v0.1.0-rc.3, omettez --docker-hub pour construire la RC3. Cette option y sélectionne encore la RC2.",
+    "Dans l’archive source du tag v0.1.0-rc.4, omettez --docker-hub pour construire la RC4. Cette option y sélectionne encore la RC3.",
   );
   await expect(
     page.getByRole("link", { name: "Guide d’installation locale" }),

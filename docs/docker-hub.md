@@ -1,21 +1,21 @@
 # Installer Peritumia depuis Docker Hub
 
-[**xifi1/peritumia**](https://hub.docker.com/r/xifi1/peritumia) propose la RC3 pour Linux AMD64 et ARM64. Utilisez des données fictives. Pour une installation existante, consultez la [procédure de mise à jour](#configuration-et-mises-à-jour) avant tout démarrage.
+[**xifi1/peritumia**](https://hub.docker.com/r/xifi1/peritumia) propose la RC4 pour Linux AMD64 et ARM64. Utilisez des données fictives. Pour une installation existante, consultez la [procédure de mise à jour](#configuration-et-mises-à-jour) avant tout démarrage.
 
-Dans les [sources du tag GitHub `v0.1.0-rc.3`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3), l’option `--docker-hub` sélectionne la RC2. L’empreinte de l’image RC3 a été calculée après la création du tag. Pour [construire la RC3 depuis ces sources](rc3.md#essayer-la-révision-candidate), omettez cette option.
+Dans les [sources du tag GitHub `v0.1.0-rc.4`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.4), l’option `--docker-hub` sélectionne la RC3. L’empreinte de l’image RC4 a été calculée après la création du tag. Pour [construire la RC4 depuis ces sources](rc4.md#essayer-la-rc4-depuis-les-sources), omettez cette option.
 
 | [Tags Docker Hub](https://hub.docker.com/r/xifi1/peritumia/tags) | Contenu | Empreinte de l’index multiarchitecture |
 | --- | --- | --- |
-| `0.1.0-rc.3` | Application, traitement des documents et maintenance | `sha256:0a317a10a1a7de07d517c4a67f64826a4fe5480f81f27157092c889b483565f1` |
-| `0.1.0-rc.3-sources` | Kit Compose, sources, notices et revue des licences | `sha256:d29f0c77d779c7793ef23752710a65ac3418986bfa8f2e31d30478c852d474fa` |
+| `0.1.0-rc.4` | Application, traitement des documents et maintenance | `sha256:e314f2a0b15bfb90234d843205c700bf9f10df62977054d4daf9f0a6f39ddea8` |
+| `0.1.0-rc.4-sources` | Kit Compose, sources, notices et revue des licences | `sha256:6de85215b1873b51031328854f7791248f65175582000110b94227908017682a` |
 
-La RC3 ne reçoit pas de tag `latest`. Un simple `docker pull` télécharge l’image. Le lanceur prépare aussi les secrets, les volumes, la base chiffrée et l’éditeur Euro-Office. Le [profil serveur](serveur-cabinet.md) construit en plus ClamAV et Caddy. Le premier démarrage nécessite donc un accès réseau.
+La RC4 ne reçoit pas de tag `latest`. Un simple `docker pull` télécharge l’image. Le lanceur prépare aussi les secrets, les volumes, la base chiffrée et l’éditeur Euro-Office. Le [profil serveur](serveur-cabinet.md) construit en plus ClamAV et Caddy. Le premier démarrage nécessite donc un accès réseau.
 
 Pour un [essai local](installation.md), prévoyez Docker avec Compose récent (2.24.4 ou plus recommandé), 6 Go de mémoire et 15 Go libres. Utilisez un terminal POSIX, sous WSL2 pour Windows. Choisissez des ports libres avant l’initialisation. Si 8090 ou 8091 est occupé, définissez `PERITUMIA_APP_PORT` ou `PERITUMIA_OFFICE_PORT`.
 
 ## Installation avec le kit Compose
 
-Depuis le kit Compose RC3 ou la [branche principale](../README.md#lancer), vérifiez que [compose.docker-hub.yaml](../compose.docker-hub.yaml) indique bien l’empreinte de la RC3 ci-dessus, puis lancez cette commande une seule fois pour une installation locale neuve. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
+Depuis le kit Compose RC4 ou la [branche principale](../README.md#lancer), vérifiez que [compose.docker-hub.yaml](../compose.docker-hub.yaml) indique bien l’empreinte de la RC4 ci-dessus, puis lancez cette commande une seule fois pour une installation locale neuve. Pour choisir une phrase secrète, ajoutez `--manual` à la fin de la commande dès le premier lancement.
 
 ```sh
 ./scripts/peritumia.sh install --docker-hub
@@ -23,7 +23,7 @@ Depuis le kit Compose RC3 ou la [branche principale](../README.md#lancer), véri
 
 Le lanceur lit l’empreinte dans [compose.docker-hub.yaml](../compose.docker-hub.yaml) et l’enregistre dans `.env.docker`. Il applique automatiquement cette configuration aux trois services Peritumia. Pour un serveur, commencez par `./scripts/peritumia-server.sh init --docker-hub`, puis suivez le [guide du cabinet](serveur-cabinet.md#configurer-linstallation) pour les domaines, la messagerie et le déverrouillage.
 
-Pour installer l’image RC3 depuis l’archive source GitHub du tag, indiquez explicitement son empreinte avec `PERITUMIA_APP_IMAGE` comme ci-dessous. Le kit Compose de la RC3 intègre cette empreinte.
+Pour installer l’image RC4 depuis l’archive source GitHub du tag, indiquez explicitement son empreinte avec `PERITUMIA_APP_IMAGE` comme ci-dessous. Le kit Compose de la RC4 intègre cette empreinte.
 
 ## Installation sans Git
 
@@ -31,16 +31,16 @@ Dans un dossier vide, extrayez les fichiers du tag de sources sans exécuter le 
 
 ```sh
 set -eu
-ref=docker.io/xifi1/peritumia@sha256:d29f0c77d779c7793ef23752710a65ac3418986bfa8f2e31d30478c852d474fa
+ref=docker.io/xifi1/peritumia@sha256:6de85215b1873b51031328854f7791248f65175582000110b94227908017682a
 cid=$(docker container create --network none "$ref" /sources)
 docker container cp "$cid:/sources/." .
 docker container rm "$cid"
 shasum -a 256 -c SHA256SUMS
-tar xzf peritumia-0.1.0-rc.3-compose.tar.gz
-cd peritumia-0.1.0-rc.3-compose
+tar xzf peritumia-0.1.0-rc.4-compose.tar.gz
+cd peritumia-0.1.0-rc.4-compose
 ```
 
-Pour un **poste local neuf**, lancez cette commande depuis le kit Compose de la RC3. Ajoutez `--manual` à la fin de la commande pour choisir une phrase secrète.
+Pour un **poste local neuf**, lancez cette commande depuis le kit Compose de la RC4. Ajoutez `--manual` à la fin de la commande pour choisir une phrase secrète.
 
 ```sh
 ./scripts/peritumia.sh install --docker-hub
@@ -49,14 +49,14 @@ Pour un **poste local neuf**, lancez cette commande depuis le kit Compose de la 
 Pour **indiquer vous-même l’empreinte** sur un poste neuf, par exemple depuis les sources du tag GitHub, remplacez la commande précédente par les deux commandes suivantes.
 
 ```sh
-PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:0a317a10a1a7de07d517c4a67f64826a4fe5480f81f27157092c889b483565f1 ./scripts/peritumia.sh init
+PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:e314f2a0b15bfb90234d843205c700bf9f10df62977054d4daf9f0a6f39ddea8 ./scripts/peritumia.sh init
 ./scripts/peritumia.sh up
 ```
 
 Pour un **serveur neuf**, utilisez uniquement cette initialisation puis [renseignez le fichier privé et vérifiez le serveur](serveur-cabinet.md#configurer-linstallation).
 
 ```sh
-PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:0a317a10a1a7de07d517c4a67f64826a4fe5480f81f27157092c889b483565f1 ./scripts/peritumia-server.sh init
+PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:e314f2a0b15bfb90234d843205c700bf9f10df62977054d4daf9f0a6f39ddea8 ./scripts/peritumia-server.sh init
 ```
 
 Le dossier d’extraction contient aussi la revue des licences tierces (`REVUE-LICENCES.md`), l’archive source et les sources complémentaires. Conservez ces fichiers et les notices avec l’image.
@@ -69,14 +69,14 @@ Ouvrez [Peritumia](http://127.0.0.1:8090/app) et créez le premier compte. Pour 
 
 ## Configuration et mises à jour
 
-Avant la migration, [vérifiez les droits du lecteur et les intégrations](rc3.md#avant-de-changer-de-version). Pour passer de la RC2 à la RC3, travaillez sur une copie isolée et mettez à jour l’empreinte enregistrée. Ni `install` ni `init` ne conviennent à une installation existante.
+Avant la migration, [préparez les comptes et les données de test](recette-rc4.md). Pour passer de la RC3 à la RC4, travaillez sur une copie isolée et mettez à jour l’empreinte enregistrée. Ni `install` ni `init` ne conviennent à une installation existante.
 
-1. Fermez les documents, [sauvegardez avec la version installée et testez le retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière). Pour la bêta 5, [migrez d’abord une copie](installation.md#migrer-depuis-la-bêta-5).
+1. Fermez les documents, [sauvegardez avec la version installée et testez le retour arrière](rc4.md#passer-de-la-rc3-à-la-rc4). Pour la bêta 5, [migrez d’abord une copie](installation.md#migrer-depuis-la-bêta-5).
 2. Arrêtez les services avec le lanceur de l’installation. Conservez le nom du projet Compose, le fichier privé, les clés et les volumes. Utilisez le lanceur compatible avec la version cible. Ne relancez pas `init` pour faire une mise à jour.
-3. Vérifiez l’empreinte de l’index de la version cible. Modifiez ou ajoutez **une seule** ligne dans `.env.docker` ou `.env.server`, sans espaces ni guillemets. Pour la RC3, la ligne complète est
+3. Vérifiez l’empreinte de l’index de la version cible. Modifiez ou ajoutez **une seule** ligne dans `.env.docker` ou `.env.server`, sans espaces ni guillemets. Pour la RC4, la ligne complète est
 
    ```dotenv
-   PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:0a317a10a1a7de07d517c4a67f64826a4fe5480f81f27157092c889b483565f1
+   PERITUMIA_APP_IMAGE=docker.io/xifi1/peritumia@sha256:e314f2a0b15bfb90234d843205c700bf9f10df62977054d4daf9f0a6f39ddea8
    ```
 
 4. Terminez la [mise à jour locale](installation.md#mettre-à-jour) ou la [mise à jour du serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes). Contrôlez la connexion et l’export d’un document. Une mise à jour du dépôt seule ne remplace jamais l’empreinte enregistrée.
@@ -89,15 +89,19 @@ Si vous disposez de l’export multiarchitecture de l’application et de son ki
 
 ```sh
 set -eu
-shasum -a 256 -c peritumia-0.1.0-rc.3-linux.tar.gz.sha256
-shasum -a 256 -c peritumia-0.1.0-rc.3-compose.tar.gz.sha256
-docker image load -i peritumia-0.1.0-rc.3-linux.tar.gz
-tar xzf peritumia-0.1.0-rc.3-compose.tar.gz
-cd peritumia-0.1.0-rc.3-compose
-image=$(docker image inspect --format '{{.Id}}' xifi1/peritumia:0.1.0-rc.3)
-PERITUMIA_APP_IMAGE="$image" PERITUMIA_PROJECT=peritumia-essai-rc3 ./scripts/peritumia.sh init
+shasum -a 256 -c peritumia-0.1.0-rc.4-linux.tar.gz.sha256
+shasum -a 256 -c peritumia-0.1.0-rc.4-compose.tar.gz.sha256
+docker image load -i peritumia-0.1.0-rc.4-linux.tar.gz
+tar xzf peritumia-0.1.0-rc.4-compose.tar.gz
+cd peritumia-0.1.0-rc.4-compose
+image=$(docker image inspect --format '{{.Id}}' xifi1/peritumia:0.1.0-rc.4)
+PERITUMIA_APP_IMAGE="$image" PERITUMIA_PROJECT=peritumia-essai-rc4 ./scripts/peritumia.sh init
 ./scripts/peritumia.sh up
 ```
+
+## Retrouver la RC3
+
+Le [guide du kit RC3](https://github.com/xifi1/Peritumia/blob/e95d799473fca2712b0fc4181b230c708858b507/docs/docker-hub.md#installation-sans-git) conserve les empreintes des index et les instructions de cette version. Dans les [sources du tag v0.1.0-rc.3](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.3), `--docker-hub` sélectionne la RC2. Pour un retour arrière, [restaurez le cliché initial](rc4.md#revenir-à-la-rc3) avec la RC3 sur des volumes vides, puis vérifiez les droits du lecteur et réappliquez les révocations avant de rouvrir les accès.
 
 ## Retrouver la RC2
 

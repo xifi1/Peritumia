@@ -2,7 +2,7 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Réservez les versions candidates aux essais sur données fictives. La [RC3](rc3.md) reste la préversion publiée. Pour préparer la [RC4](rc4.md), répétez la mise à niveau et le retour arrière sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
+Réservez les versions candidates aux essais sur données fictives. Pour [passer de la RC3 à la RC4](rc4.md#passer-de-la-rc3-à-la-rc4), répétez la mise à niveau et le retour arrière sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
@@ -22,15 +22,15 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
 
-Avec le [kit Compose RC3](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
+Avec le [kit Compose RC4](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
 
-Pour **construire depuis les sources** sur un serveur neuf, placez-vous à la racine de la [RC3 publiée](rc3.md#essayer-la-révision-candidate) ou de la [RC4 en préparation](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante sans l’option `--docker-hub`.
+Pour **construire depuis les sources** sur un serveur neuf, placez-vous à la racine des [sources du tag RC4](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante sans l’option `--docker-hub`.
 
 ```sh
 ./scripts/peritumia-server.sh init
 ```
 
-Dans les sources du tag `v0.1.0-rc.3`, l’option `--docker-hub` sélectionne la [RC2](docker-hub.md#retrouver-la-rc2). Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionne la **RC1**. Pour réinstaller celle-ci, utilisez le [kit Compose RC1](docker-hub.md#retrouver-la-rc1) et son empreinte.
+Dans les sources du tag `v0.1.0-rc.4`, l’option `--docker-hub` sélectionne la [RC3](docker-hub.md#retrouver-la-rc3). Dans les sources du tag `v0.1.0-rc.3`, l’option `--docker-hub` sélectionne la [RC2](docker-hub.md#retrouver-la-rc2). Dans les sources du tag `v0.1.0-rc.2`, l’option `--docker-hub` sélectionne la **RC1**. Pour réinstaller celle-ci, utilisez le [kit Compose RC1](docker-hub.md#retrouver-la-rc1) et son empreinte.
 
 La commande crée `.env.server` avec des permissions `0600`, un secret Euro-Office et un **code d’installation aléatoire** `SETUP_TOKEN`. Pour un autre projet, exportez un chemin absolu distinct dans `PERITUMIA_ENV_FILE` avant `init` et conservez ce réglage pour les commandes du projet. Ouvrez le fichier sur le serveur et remplacez les valeurs d’exemple.
 
@@ -147,10 +147,10 @@ Pour une mise à jour, vérifiez la sauvegarde et testez sa restauration avant d
 ./scripts/peritumia-server.sh stop
 ```
 
-Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes, ses domaines, son mode de déverrouillage et ses secrets. Ne relancez pas `init`.** Conservez les éventuels réglages de collecte des journaux.
+Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes, ses domaines, son mode de déverrouillage et ses secrets. Ne relancez pas `init`.** Adaptez les commandes au chemin du fichier privé et aux éventuels fichiers Compose supplémentaires pour les secrets et la collecte des journaux.
 
-- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.server` avec cette référence complète. Le changement de version reste manuel. Passez directement à `check` sans reconstruire `app`.
-- **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les quatre images sans cache. Adaptez le chemin du fichier privé et les éventuels fichiers Compose supplémentaires pour les secrets et les journaux.
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.server` avec cette référence complète. Le changement de version reste manuel. Pour la RC4, [reconstruisez les services auxiliaires](security/images.md#corriger-et-revérifier) avec `docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache editor scanner-updates proxy` avant de lancer `check`. Le lanceur récupère l’image de `app` si nécessaire.
+- **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les quatre images sans cache.
 
 ```sh
 # Uniquement pour la construction depuis les sources

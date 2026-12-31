@@ -22,7 +22,7 @@ import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-rc.3";
+const releaseTag = "v0.1.0-rc.4";
 const candidateDocs = `${repositoryUrl}/blob/main/docs`;
 const composeKit = `${repositoryUrl}/releases/download/${releaseTag}/peritumia-${releaseTag.slice(1)}-compose.tar.gz`;
 const publicSite = import.meta.env.MODE === "public-site";
@@ -555,45 +555,46 @@ export default function Landing() {
               className="lp-release-note"
               aria-label="Disponibilité du code"
             >
-              <p className="lp-eyebrow">Préversion · 0.1.0-rc.3</p>
-              <h3>Essayez la RC3 sur un dossier fictif</h3>
+              <p className="lp-eyebrow">Préversion · 0.1.0-rc.4</p>
+              <h3>Essayez la RC4 sur un dossier fictif</h3>
               <p>
-                Installez la RC3 avec le kit Compose ou depuis les sources.
-                Vérifiez les accès du lecteur, reprenez un brouillon et relisez
-                les pièces retenues par l’assistant. La saisie des versements
-                reste réservée au cabinet d’essai. Sans installation,{" "}
+                Installez la RC4 avec le kit Compose ou depuis les sources.
+                Restaurez une sauvegarde sur une copie isolée, vérifiez les
+                accès du lecteur et rouvrez un courrier dans Word. La saisie
+                des versements reste réservée au cabinet d’essai. Sans
+                installation,{" "}
                 <a href="/demo#parcours">explorez les onze simulations</a>. Le
                 code original est sous licence AGPL-3.0-only.
               </p>
               <div className="lp-release-links">
-                <a className="lp-text-link" href={`${candidateDocs}/rc3.md`}>
-                  Guide de la RC3
+                <a className="lp-text-link" href={`${candidateDocs}/rc4.md`}>
+                  Guide de la RC4
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
                   href={`https://hub.docker.com/r/xifi1/peritumia/tags?name=${releaseTag.slice(1)}`}
                 >
-                  Image Docker Hub · RC3
+                  Image Docker Hub · RC4
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
                   href={`${repositoryUrl}/releases/tag/${releaseTag}`}
                 >
-                  Sources RC3 et empreinte SHA-256
+                  Sources RC4 et empreinte SHA-256
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${candidateDocs}/recette-rc3.md`}
+                  href={`${candidateDocs}/recette-rc4.md`}
                 >
-                  Fiche d’essai RC3
+                  Fiche d’essai RC4
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
                   className="lp-text-link"
-                  href={`${candidateDocs}/rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière`}
+                  href={`${candidateDocs}/rc4.md#passer-de-la-rc3-à-la-rc4`}
                 >
                   Guide de migration
                   <ArrowUpRight size={17} aria-hidden="true" />
@@ -634,7 +635,7 @@ export default function Landing() {
                 Pour une installation neuve, préparez Docker avec Compose
                 (2.24.4 ou plus récent recommandé). Téléchargez le{" "}
                 <a className="lp-text-link" href={composeKit}>
-                  kit Compose RC3
+                  kit Compose RC4
                 </a>
                 , vérifiez son{" "}
                 <a className="lp-text-link" href={`${composeKit}.sha256`}>
@@ -649,8 +650,8 @@ export default function Landing() {
               </p>
               <p>
                 Dans l’archive source du tag <code>{releaseTag}</code>, omettez{" "}
-                <code>--docker-hub</code> pour construire la RC3. Cette option y
-                sélectionne encore la RC2.
+                <code>--docker-hub</code> pour construire la RC4. Cette option y
+                sélectionne encore la RC3.
               </p>
               {installation === "local" ? (
                 <article aria-labelledby="local-install-title">

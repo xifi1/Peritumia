@@ -162,6 +162,47 @@ test("Cabinet public · de l’écart à la pièce, puis au document et à ses s
   );
 });
 
+test("Cabinet public · premier clic sur Question suivante avec JavaScript différé", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  let release!: () => void;
+  const scripts = new Promise<void>((resolve) => (release = resolve));
+  await page.route("**/assets/*.js", async (route) => {
+    await scripts;
+    await route.continue();
+  });
+  const next = page.getByRole("button", { name: "Question suivante" });
+  const previous = page.getByRole("button", { name: "Question précédente" });
+  const question = page.getByRole("heading", { name: /article 145/ });
+  try {
+    await page.goto("/demo", { waitUntil: "commit" });
+    await expect(question).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: "Lire l’analyse", exact: true }),
+    ).toHaveAttribute("href", "#brumes/assistant/1");
+    await expect(next).toBeDisabled();
+    await expect(previous).toBeDisabled();
+    await expect(
+      page.locator(".visit-feature button:enabled, .visit-top button:enabled"),
+    ).toHaveCount(0);
+  } finally {
+    release();
+  }
+  // Click as soon as the control is actionable, without waiting for page load.
+  await next.click();
+  await expect(
+    page.getByRole("heading", { name: /plafond de responsabilité/ }),
+  ).toBeVisible();
+  await previous.click();
+  await expect(question).toBeVisible();
+  await expect(
+    page.locator(".visit-feature button:disabled, .visit-top button:disabled"),
+  ).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
 test("Cabinet public · navigation, recherche locale et modèles sans écriture ni appel externe", async ({
   page,
   baseURL,
