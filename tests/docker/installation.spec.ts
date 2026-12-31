@@ -2,6 +2,7 @@ import { test, expect } from "@playwright/test";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { randomUUID } from "node:crypto";
+import manifest from "../../package.json" with { type: "json" };
 import { readFile } from "node:fs/promises";
 import mammoth from "mammoth";
 
@@ -28,6 +29,34 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
       timeout: 600000,
       maxBuffer: 4 * 1024 * 1024,
     });
+  // The published image selected by --docker-hub can predate this checkout.
+  if (!/^PERITUMIA_APP_IMAGE=/m.test(await readFile(originalEnv!, "utf8"))) {
+    await page.goto("/#installation");
+    const release = page.getByRole("complementary", {
+      name: "Version et sources",
+    });
+    await expect(release).toContainText(
+      `Version installée · ${manifest.version}`,
+    );
+    for (const file of [
+      "peritumia-sources.zip",
+      "peritumia-sources.zip.sha256",
+    ]) {
+      await expect(release.locator(`a[href="/${file}"][download]`)).toHaveCount(
+        1,
+      );
+    }
+    await expect(
+      page.locator(
+        'a[href*="/releases/"], a[href*="hub.docker.com"], .analytics-consent',
+      ),
+    ).toHaveCount(0);
+    await page
+      .locator("#installation")
+      .getByRole("link", { name: "Ouvrir l’application" })
+      .click();
+    await expect(page).toHaveURL(/\/app$/);
+  }
   const api = context.request;
   const initial = await api.get("/api/auth/me", { headers });
   expect(initial.status()).toBe(401);

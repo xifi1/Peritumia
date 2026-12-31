@@ -16,18 +16,16 @@ const refreshHint =
 
 // Compose uses local derivatives. Their upstream references live only in
 // the corresponding Dockerfiles so Dependabot can refresh each pin once.
-function reference(service, pattern) {
+function reference(service, pattern, dockerfile) {
   const file = "deploy/images/" + service + "/Dockerfile";
-  const stages = read(file)
-    .split("\n")
-    .filter((line) => /^\s*FROM\s/i.test(line));
+  const source = dockerfile ?? read(file);
+  const stages = source.split("\n").filter((line) => /^\s*FROM\s/i.test(line));
   const caddy = service === "caddy";
   const clamav = service === "clamav";
   assert.equal(stages.length, caddy || clamav ? 3 : 1, file);
   if (clamav) {
     assert.equal(stages[1], "FROM upstream AS build");
     assert.equal(stages[2], "FROM upstream AS runtime");
-    const source = read(file);
     assert.match(source, /^sha=[a-f0-9]{64}$/m);
     assert.match(
       source,
@@ -53,14 +51,20 @@ function reference(service, pattern) {
   return match[1] + "@" + match[2];
 }
 
+// Release verification can target a different Git revision than the checkout.
+export function officeReference(dockerfile) {
+  return reference(
+    "euro-office",
+    /^ghcr\.io\/euro-office\/documentserver:v9\.\d+\.\d+$/,
+    dockerfile,
+  );
+}
+
 export function serviceImages() {
   return {
     caddy: reference("caddy", /^caddy:2\.\d+\.\d+-alpine$/),
     clamav: reference("clamav", /^clamav\/clamav:1\.\d+\.\d+-debian$/),
-    "euro-office": reference(
-      "euro-office",
-      /^ghcr\.io\/euro-office\/documentserver:v9\.\d+\.\d+$/,
-    ),
+    "euro-office": officeReference(),
   };
 }
 

@@ -11,6 +11,12 @@ test("Site public : installation sans compte ni appel API", async ({
   });
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
+  await expect(
+    page.locator('a[href="/app"], a[href^="/peritumia-sources.zip"]'),
+  ).toHaveCount(0);
+  await expect(
+    page.getByRole("complementary", { name: "Version et sources" }),
+  ).toHaveCount(0);
   await page.getByRole("button", { name: "Refuser", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "dans votre environnement.",

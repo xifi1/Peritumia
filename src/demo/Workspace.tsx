@@ -345,7 +345,9 @@ export default function DemoWorkspace() {
         </a>
         <a href="/#installation">
           <ArrowUpRight size={18} />
-          Installer Peritumia
+          {import.meta.env.MODE === "public-site"
+            ? "Installer Peritumia"
+            : "Votre installation"}
         </a>
         <a href="/licence">
           <BookOpen size={18} />

@@ -13,7 +13,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { checkImageComponents } from "./check-image-components.mjs";
 import { imageVex } from "./image-vex.mjs";
-import { serviceImages } from "./image-sources.mjs";
+import { officeReference, serviceImages } from "./image-sources.mjs";
 import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
 
 const names = ["runtime", "clamav", "caddy", "euro-office"];
@@ -34,7 +34,7 @@ export function checkFilters(config) {
 }
 
 export function summarize(report, now = Date.now()) {
-  const { descriptor, matches } = report;
+  const { descriptor, matches, ignoredMatches = [] } = report;
   assert.equal(descriptor.name, "grype");
   assert.equal(descriptor.db.status.valid, true);
   const age = now - Date.parse(descriptor.db.status.built);
@@ -49,6 +49,10 @@ export function summarize(report, now = Date.now()) {
   assert.deepEqual(config["vex-documents"], []);
   assert.deepEqual(config.exclude, []);
   assert.ok(Array.isArray(matches));
+  assert.ok(
+    Array.isArray(ignoredMatches),
+    "Liste ignoredMatches Grype invalide",
+  );
   const counts = Object.fromEntries(levels.map((level) => [level, 0]));
   const fixes = { available: 0, unavailable: 0, unknown: 0 };
   const blocking = [];
@@ -78,7 +82,7 @@ export function summarize(report, now = Date.now()) {
     counts,
     fixes,
     blocking,
-    suppressed: report.ignoredMatches?.length ?? 0,
+    suppressed: ignoredMatches.length,
   };
 }
 
@@ -86,6 +90,7 @@ export function eligible(images) {
   return names.every(
     (name) =>
       images[name]?.blocking?.length === 0 &&
+      images[name].suppressed === 0 &&
       images[name].database &&
       images[name].database === images.runtime.database,
   );
@@ -153,6 +158,30 @@ export function checkCaddy(sbom) {
       `Inventaire Caddy : ${exporter} absent, ambigu ou antérieur à v${major}.${minor}.0`,
     );
   }
+}
+
+export function checkEuroOffice(sbom, reference, dockerfile) {
+  const pinned = officeReference(dockerfile);
+  assert.equal(
+    reference,
+    pinned,
+    "Référence Euro-Office différente du Dockerfile",
+  );
+  // The reviewed upstream Debian package uses the tag version and revision 0.
+  const version = pinned.split(":v")[1].split("@")[0] + "-0";
+  const packages = sbom.packages.filter(
+    (p) => p.name === "euro-office-documentserver",
+  );
+  assert.equal(
+    packages.length,
+    1,
+    "Inventaire Euro-Office : euro-office-documentserver absent ou ambigu",
+  );
+  assert.equal(
+    packages[0].versionInfo,
+    version,
+    "Inventaire Euro-Office : version attendue " + version,
+  );
 }
 
 // Upstream installs the ClamAV binaries outside the Debian package database.
@@ -241,10 +270,7 @@ export function scan(name, image, reference, dir) {
   } else if (name === "caddy") {
     checkCaddy(sbom);
   } else {
-    assert.ok(
-      sbom.packages.some((p) => p.name === "euro-office-documentserver"),
-      "Inventaire incomplet pour euro-office-documentserver",
-    );
+    checkEuroOffice(sbom, reference);
   }
   if (name === "runtime" || name === "clamav") {
     writeFileSync(inventory, JSON.stringify(sbom, null, 2) + "\n");
@@ -292,8 +318,8 @@ export function markdown({ images, eligible: ready }) {
     "",
     "Les colonnes de gravité incluent aussi les alertes sans correctif. Chaque ligne du rapport Grype correspond à un couple paquet et avis.",
     "",
-    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Bloquantes |",
-    "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Bloquantes | Ignorées |",
+    "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
   ];
   for (const name of names) {
     const item = images[name];
@@ -311,6 +337,7 @@ export function markdown({ images, eligible: ready }) {
           fixes.unavailable,
           fixes.unknown,
           blocking.length,
+          item.suppressed,
         ].join(" | ") +
         " |",
     );
@@ -318,6 +345,7 @@ export function markdown({ images, eligible: ready }) {
   lines.push(
     "",
     "Les inventaires SPDX, rapports Grype et détails des blocages figurent dans l’artefact image-audit.",
+    "Une correspondance ignorée par Grype bloque la publication. Elle est comptée séparément des totaux par gravité.",
     "Les projets OpenVEX sont produits après analyse et ne retirent aucune alerte. Les contrôles des fichiers et des fonctions BusyBox figurent dans audit.json.",
   );
   return lines.join("\n") + "\n";

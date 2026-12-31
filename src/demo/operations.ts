@@ -592,7 +592,7 @@ export const operations = {
         note: "Camille ouvre la trame dans Mes documents et teste l’éditeur avant de créer un dossier partagé.",
       },
     ],
-    link: { label: "Voir les options d’installation", href: "/#installation" },
+    link: { label: "Premiers pas avec Peritumia", href: "/#installation" },
   },
   espaces: {
     context:

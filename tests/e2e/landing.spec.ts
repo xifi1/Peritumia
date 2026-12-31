@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import manifest from "../../package.json" with { type: "json" };
 
 test("Landing : présentation sans données privées, onglets et accès au pilote", async ({
   page,
@@ -29,66 +30,46 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     path: "test-results/landing-light-desktop.png",
     fullPage: true,
   });
-  await page
-    .locator(".lp-hero-aside")
-    .getByRole("link", { name: "Installer Peritumia" })
-    .click();
-  await expect(page).toHaveURL(/#installation$/);
+  const actions = page.locator(".lp-hero-aside");
   await expect(
-    page.getByRole("heading", { name: "Installez votre espace de travail." }),
-  ).toBeInViewport();
-  const release = page.getByRole("complementary", {
-    name: "Disponibilité du code",
-  });
-  await expect(release).toContainText("Préversion · 0.1.0-rc.4");
-  await expect(release).toContainText(
-    "Restaurez une sauvegarde sur une copie isolée, vérifiez les accès du lecteur et rouvrez un courrier dans Word.",
+    actions.getByRole("link", { name: "Ouvrir l’application" }),
+  ).toHaveAttribute("href", "/app");
+  await expect(
+    actions.getByRole("link", { name: "Explorer la démo" }),
+  ).toHaveAttribute("href", "/demo");
+  await expect(page.locator(".lp-hero .lp-eyebrow")).toContainText(
+    `Version ${manifest.version}`,
   );
   await expect(
-    release.getByRole("link", { name: "Guide de la RC4" }),
-  ).toHaveAttribute(
-    "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/rc4.md",
-  );
+    page.locator(
+      '.analytics-consent, a[href*="/releases/"], a[href*="hub.docker.com"], a[href^="/peritumia-sources.zip"]',
+    ),
+  ).toHaveCount(0);
   await expect(page.locator(".lp-providers")).toContainText(
     "Aucun modèle n’est présélectionné",
   );
+  await page
+    .getByRole("navigation", { name: "Navigation du site" })
+    .getByRole("link", { name: "Premiers pas", exact: true })
+    .click();
+  await expect(page).toHaveURL(/#installation$/);
+  const section = page.locator("#installation");
+  await expect(section.getByRole("heading", { level: 2 })).toBeInViewport();
+  await expect(section.getByRole("radio")).toHaveCount(0);
+  await expect(section).not.toContainText("--docker-hub");
+  const release = section.getByRole("complementary", {
+    name: "Version et sources",
+  });
   await expect(release).toContainText(
-    "Le code original est sous licence AGPL-3.0-only",
+    `Version installée · ${manifest.version}`,
   );
+  await expect(release).toContainText("AGPL-3.0-only");
   await expect(
-    release.getByRole("link", { name: "Dépôt GitHub" }),
-  ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
+    release.getByRole("link", { name: "Licence et notices" }),
+  ).toHaveAttribute("href", "/licence");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · RC4" }),
-  ).toHaveAttribute(
-    "href",
-    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.4",
-  );
-  await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
-  await expect(
-    page.getByRole("link", { name: "clonage léger" }),
-  ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
-  const kit =
-    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.4/peritumia-0.1.0-rc.4-compose.tar.gz";
-  await expect(
-    page.getByRole("link", { name: "kit Compose RC4", exact: true }),
-  ).toHaveAttribute("href", kit);
-  await expect(
-    page.getByRole("link", { name: "empreinte SHA-256", exact: true }),
-  ).toHaveAttribute("href", kit + ".sha256");
-  await expect(page.locator(".lp-install-options")).toContainText(
-    "Dans l’archive source du tag v0.1.0-rc.4, omettez --docker-hub pour construire la RC4. Cette option y sélectionne encore la RC3.",
-  );
-  await expect(
-    page.getByRole("link", { name: "Guide d’installation locale" }),
-  ).toHaveAttribute(
-    "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/installation.md",
-  );
-  await expect(page.getByLabel("Commandes d’installation")).toHaveText(
-    "./scripts/peritumia.sh install --docker-hub",
-  );
+    section.getByRole("link", { name: "Ouvrir l’application" }),
+  ).toHaveAttribute("href", "/app");
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: "Tout le fil de votre travail." }),
@@ -154,13 +135,13 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
     .getByRole("navigation", { name: "Navigation du site" })
-    .getByRole("link", { name: "Installation", exact: true })
+    .getByRole("link", { name: "Premiers pas", exact: true })
     .click();
   await expect(
     page.getByRole("navigation", { name: "Navigation du site" }),
   ).toBeHidden();
   await expect(
-    page.getByRole("heading", { name: "Installez votre espace de travail." }),
+    page.getByRole("heading", { name: "Accédez à votre espace de travail." }),
   ).toBeInViewport();
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
@@ -233,4 +214,23 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "dans votre environnement.",
   );
+});
+
+test("Depuis la démo, les premiers pas ramènent à la version de cette installation", async ({
+  page,
+}) => {
+  await page.goto("/demo");
+  await expect(page.locator('a[href="/app"]')).toHaveCount(0);
+  await page
+    .getByRole("link", { name: "Votre installation", exact: true })
+    .click();
+  await expect(page).toHaveURL(/\/#installation$/);
+  const section = page.locator("#installation");
+  await expect(section.getByRole("heading", { level: 2 })).toBeInViewport();
+  await expect(section).toContainText(
+    `Version installée · ${manifest.version}`,
+  );
+  await section.getByRole("link", { name: "Ouvrir l’application" }).click();
+  await expect(page).toHaveURL(/\/app$/);
+  await expect(page.getByRole("heading", { name: "Bienvenue" })).toBeVisible();
 });

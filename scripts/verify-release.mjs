@@ -11,6 +11,7 @@ import { archiveArgs, checkDatabaseEngines } from "./release-evidence.mjs";
 import { imageVex } from "./image-vex.mjs";
 import {
   checkCaddy,
+  checkEuroOffice,
   checkScannerXml,
   eligible,
   summarize,
@@ -23,7 +24,7 @@ function read(dir, name) {
   return readFileSync(file);
 }
 
-export function verifyAudit(dir, build, now = Date.now()) {
+export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
   const audit = JSON.parse(read(dir, "audit.json"));
   assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
   const { images } = audit;
@@ -48,6 +49,8 @@ export function verifyAudit(dir, build, now = Date.now()) {
     assert.equal(sbom.packages.length, item.packages);
     if (name === "clamav") checkScannerXml(sbom);
     if (name === "caddy") checkCaddy(sbom);
+    if (name === "euro-office")
+      checkEuroOffice(sbom, item.reference, officeDockerfile);
     if (name === "runtime") {
       for (const [component, version] of [
         ["node", build.native.node.slice(1)],
@@ -166,7 +169,11 @@ if (
     version,
     git(...archiveArgs(commit, version)),
   );
-  verifyAudit(reports, build);
+  const officeDockerfile = git(
+    "show",
+    commit + ":deploy/images/euro-office/Dockerfile",
+  ).toString();
+  verifyAudit(reports, build, Date.now(), officeDockerfile);
   console.log(
     version,
     commit,

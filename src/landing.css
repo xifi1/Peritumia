@@ -289,9 +289,8 @@ body:has(.analytics-consent) .lp-skip-consent {
   font-size: 12px;
   max-width: 750px;
 }
-.lp-start .lp-installed {
-  font-size: 13px;
-  margin-bottom: 0;
+.lp-install-heading .lp-button {
+  margin-top: 24px;
 }
 .lp-showcase {
   position: relative;

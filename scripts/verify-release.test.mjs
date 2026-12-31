@@ -7,6 +7,7 @@ import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 import { imageFixture } from "../tests/helpers/image-components.mjs";
 import { summarize } from "./audit-images.mjs";
+import { officeReference } from "./image-sources.mjs";
 import { imageVex } from "./image-vex.mjs";
 import { packageRelease } from "./release-evidence.mjs";
 import { verifyAudit, verifyPackage } from "./verify-release.mjs";
@@ -32,6 +33,11 @@ test("Une reconstruction après le test d’installation ne peut pas remplacer l
 });
 
 const now = Date.parse("2026-12-15T10:00:00Z");
+const office = officeReference();
+const editor = {
+  name: "euro-office-documentserver",
+  versionInfo: office.match(/:v([\d.]+)@/)[1] + "-0",
+};
 function proxyPackages() {
   const prefix = "go.opentelemetry.io/otel/exporters/otlp/";
   return [
@@ -68,10 +74,15 @@ function fixture(t) {
     },
     audit: { eligible: true, images },
   };
-  const runtimePackages = [
-    { name: "node", versionInfo: "24.24.0" },
-    { name: "sqlcipher", versionInfo: "4.22.0" },
-  ];
+  const packages = {
+    runtime: [
+      { name: "node", versionInfo: "24.24.0" },
+      { name: "sqlcipher", versionInfo: "4.22.0" },
+    ],
+    clamav: [{ name: "clamav", versionInfo: "1.5.5" }],
+    caddy: proxyPackages(),
+    "euro-office": [{ name: "root" }, editor],
+  };
   let inventory;
   const base = {};
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
@@ -96,17 +107,11 @@ function fixture(t) {
       matches: [],
     };
     const results = JSON.stringify(report);
-    const packages =
-      name === "clamav"
-        ? [{ name: "clamav", versionInfo: "1.5.5" }]
-        : name === "caddy"
-          ? proxyPackages()
-          : runtimePackages;
     base[name] = {
       spdxVersion: "SPDX-2.3",
       ...(probe?.sbom ?? { packages: [] }),
     };
-    const combined = [...base[name].packages, ...packages];
+    const combined = [...base[name].packages, ...packages[name]];
     const sbom = JSON.stringify({ ...base[name], packages: combined });
     if (name === "runtime") inventory = sbom;
     put(name + ".spdx.json", sbom);
@@ -122,7 +127,8 @@ function fixture(t) {
     };
     if (name === "runtime") build.dockerId = id;
     else {
-      images[name].reference = name + "@" + id;
+      images[name].reference =
+        name === "euro-office" ? office : name + "@" + id;
       build.images.push(images[name].reference);
     }
   }
@@ -186,6 +192,29 @@ test("Rattache chaque rapport et l’inventaire distribué à la compilation", (
   assert.throws(verify);
 });
 
+test("Revérifie Euro-Office malgré des empreintes et une liste d’images recalculées", (t) => {
+  const { dir, build, save, verifyInventory } = fixture(t);
+  const root = { name: "root" };
+  const older = { ...editor, versionInfo: "9.0.0-0" };
+  for (const packages of [
+    [root, { name: "other" }],
+    [root, older],
+    [root, editor, older],
+  ]) {
+    assert.throws(
+      () => verifyInventory("euro-office", packages),
+      /Inventaire Euro-Office/,
+    );
+  }
+  verifyInventory("euro-office", [root, editor]);
+  const changed = office.replace(/@sha256:.+/, "@sha256:" + "b".repeat(64));
+  build.audit.images["euro-office"].reference = changed;
+  build.images[build.images.indexOf(office)] = changed;
+  save();
+  assert.throws(() => verifyAudit(dir, build, now), /Référence Euro-Office/);
+  verifyAudit(dir, build, now, "FROM " + changed + "\n");
+});
+
 test("Refuse une image ClamAV sans le correctif XML même si les empreintes concordent", (t) => {
   const { verifyInventory } = fixture(t);
   const unpatched = {
@@ -238,6 +267,25 @@ test("Vérifie les sept exporteurs OTLP et le retrait de curl même avec des emp
   assert.throws(() => verifyProxy([caddy, ...exporters, trace]), /ambigu/);
   verifyProxy([caddy, ...rest, { ...trace, versionInfo: "v1.48.1" }]);
   verifyProxy([caddy, ...rest, { ...trace, versionInfo: "1.49.0" }]);
+});
+
+test("Une exclusion Grype bloque l’attestation même avec des empreintes recalculées", (t) => {
+  const { dir, build, save, put } = fixture(t);
+  const item = build.audit.images["euro-office"];
+  const file = "euro-office.grype.json";
+  const report = JSON.parse(readFileSync(join(dir, file), "utf8"));
+  report.ignoredMatches = [{ vulnerability: { id: "CVE-TEST" } }];
+  const raw = JSON.stringify(report);
+  put(file, raw);
+  item.reportSha256 = hash(raw);
+  save();
+  assert.throws(
+    () => verifyAudit(dir, build, now),
+    /incohérente euro-office · suppressed/,
+  );
+  item.suppressed = 1;
+  save();
+  assert.throws(() => verifyAudit(dir, build, now), /bloquante/);
 });
 
 test("Recalcule les alertes et refuse une base périmée même si le bilan indique un succès", (t) => {

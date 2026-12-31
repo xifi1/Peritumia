@@ -20,6 +20,7 @@ import "./landing.css";
 import SiteHeader, { SiteShortcuts } from "./SiteHeader";
 import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
+import { version } from "../package.json";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const releaseTag = "v0.1.0-rc.4";
@@ -137,10 +138,9 @@ const questions = [
   ],
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
-    (publicSite
-      ? "Les parcours utilisent des dossiers fictifs et des analyses préparées à l’avance. La démo ne fournit pas de consultation personnalisée. Elle ne signe aucun document et ne déclenche aucun envoi ni paiement. Le site public ne permet pas de déposer vos documents et il ne propose pas de compte en ligne. "
-      : "Cette installation donne accès à l’application en mode test. ") +
-      "Vous pouvez installer Peritumia avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
+    publicSite
+      ? "Les parcours utilisent des dossiers fictifs et des analyses préparées à l’avance. La démo ne fournit pas de consultation personnalisée. Elle ne signe aucun document et ne déclenche aucun envoi ni paiement. Le site public ne permet pas de déposer vos documents et il ne propose pas de compte en ligne. Vous pouvez installer Peritumia avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test."
+      : "Cette installation donne accès à l’application en mode test. Ouvrez l’application pour vous connecter ou explorez la démo sans compte. Utilisez uniquement des données fictives.",
   ],
   [
     "Que faut-il prévoir pour un serveur de cabinet ?",
@@ -381,9 +381,6 @@ function ProductTour() {
 }
 
 export default function Landing() {
-  const [installation, setInstallation] = useState<"local" | "server" | null>(
-    null,
-  );
   useInitialAnchor();
   return (
     <div className="lp">
@@ -393,7 +390,11 @@ export default function Landing() {
       <main id="contenu" tabIndex={-1}>
         <section className="lp-hero" aria-labelledby="hero-title">
           <div className="lp-hero-text">
-            <p className="lp-eyebrow">Droit français · Projet open source</p>
+            <p className="lp-eyebrow">
+              {publicSite
+                ? "Droit français · Projet open source"
+                : `Peritumia · Version ${version}`}
+            </p>
             <h1 id="hero-title">
               L’IA juridique,
               <br />
@@ -406,15 +407,21 @@ export default function Landing() {
                 le serveur de votre cabinet.
               </p>
               <div className="lp-hero-actions">
-                <a href="/demo" className="lp-button">
-                  Explorer Peritumia <ArrowRight size={18} aria-hidden="true" />
+                <a href={publicSite ? "/demo" : "/app"} className="lp-button">
+                  {publicSite ? "Explorer Peritumia" : "Ouvrir l’application"}{" "}
+                  <ArrowRight size={18} aria-hidden="true" />
                 </a>
-                <a href="#installation" className="lp-text-link">
-                  Installer Peritumia
+                <a
+                  href={publicSite ? "#installation" : "/demo"}
+                  className="lp-text-link"
+                >
+                  {publicSite ? "Installer Peritumia" : "Explorer la démo"}
                 </a>
               </div>
               <span className="lp-hero-note">
-                11 parcours interactifs · Dossiers fictifs · Sans compte
+                {publicSite
+                  ? "11 parcours interactifs · Dossiers fictifs · Sans compte"
+                  : "Version d’essai · Données fictives uniquement"}
               </span>
             </div>
           </div>
@@ -542,178 +549,7 @@ export default function Landing() {
           id="installation"
           aria-labelledby="install-title"
         >
-          <div className="lp-install-heading">
-            <div>
-              <p className="lp-eyebrow">Prendre en main le projet</p>
-              <h2 id="install-title">Installez votre espace de travail.</h2>
-              <p className="lp-intro">
-                Choisissez où vous souhaitez utiliser Peritumia pour afficher
-                les prérequis, les commandes et le guide correspondant.
-              </p>
-            </div>
-            <aside
-              className="lp-release-note"
-              aria-label="Disponibilité du code"
-            >
-              <p className="lp-eyebrow">Préversion · 0.1.0-rc.4</p>
-              <h3>Essayez la RC4 sur un dossier fictif</h3>
-              <p>
-                Installez la RC4 avec le kit Compose ou depuis les sources.
-                Restaurez une sauvegarde sur une copie isolée, vérifiez les
-                accès du lecteur et rouvrez un courrier dans Word. La saisie
-                des versements reste réservée au cabinet d’essai. Sans
-                installation,{" "}
-                <a href="/demo#parcours">explorez les onze simulations</a>. Le
-                code original est sous licence AGPL-3.0-only.
-              </p>
-              <div className="lp-release-links">
-                <a className="lp-text-link" href={`${candidateDocs}/rc4.md`}>
-                  Guide de la RC4
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a
-                  className="lp-text-link"
-                  href={`https://hub.docker.com/r/xifi1/peritumia/tags?name=${releaseTag.slice(1)}`}
-                >
-                  Image Docker Hub · RC4
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a
-                  className="lp-text-link"
-                  href={`${repositoryUrl}/releases/tag/${releaseTag}`}
-                >
-                  Sources RC4 et empreinte SHA-256
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a
-                  className="lp-text-link"
-                  href={`${candidateDocs}/recette-rc4.md`}
-                >
-                  Fiche d’essai RC4
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a
-                  className="lp-text-link"
-                  href={`${candidateDocs}/rc4.md#passer-de-la-rc3-à-la-rc4`}
-                >
-                  Guide de migration
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-                <a className="lp-text-link" href={repositoryUrl}>
-                  Dépôt GitHub
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </a>
-              </div>
-            </aside>
-          </div>
-          <fieldset className="lp-install-choice">
-            <legend>Où souhaitez-vous installer Peritumia ?</legend>
-            <div>
-              <label>
-                <input
-                  type="radio"
-                  name="installation"
-                  checked={installation === "local"}
-                  onChange={() => setInstallation("local")}
-                />
-                Sur mon ordinateur
-              </label>
-              <label>
-                <input
-                  type="radio"
-                  name="installation"
-                  checked={installation === "server"}
-                  onChange={() => setInstallation("server")}
-                />
-                Sur le serveur du cabinet
-              </label>
-            </div>
-          </fieldset>
-          {installation && (
-            <div className="lp-install-options">
-              <p>
-                Pour une installation neuve, préparez Docker avec Compose
-                (2.24.4 ou plus récent recommandé). Téléchargez le{" "}
-                <a className="lp-text-link" href={composeKit}>
-                  kit Compose RC4
-                </a>
-                , vérifiez son{" "}
-                <a className="lp-text-link" href={`${composeKit}.sha256`}>
-                  empreinte SHA-256
-                </a>{" "}
-                puis décompressez-le. Vous pouvez aussi effectuer le{" "}
-                <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
-                  clonage léger
-                </a>{" "}
-                de la branche <code>main</code>. À la racine du kit ou du dépôt,
-                exécutez une seule fois les commandes du profil choisi.
-              </p>
-              <p>
-                Dans l’archive source du tag <code>{releaseTag}</code>, omettez{" "}
-                <code>--docker-hub</code> pour construire la RC4. Cette option y
-                sélectionne encore la RC3.
-              </p>
-              {installation === "local" ? (
-                <article aria-labelledby="local-install-title">
-                  <h3 id="local-install-title">Découvrir à votre rythme.</h3>
-                  <p>
-                    Prévoyez au moins 6 Go de RAM et 15 Go d’espace libre pour
-                    Docker. L’accès reste limité à votre machine. Sur Windows,
-                    utilisez WSL2.
-                  </p>
-                  <pre aria-label="Commandes d’installation">
-                    <code>./scripts/peritumia.sh install --docker-hub</code>
-                  </pre>
-                  <p className="lp-install-address">
-                    Conservez le kit de secours hors ligne, séparément des
-                    sauvegardes. Ouvrez <code>http://127.0.0.1:8090/app</code>.
-                  </p>
-                  <a
-                    className="lp-text-link"
-                    href={`${repositoryUrl}/blob/main/docs/installation.md`}
-                  >
-                    Guide d’installation locale
-                    <ArrowUpRight size={17} aria-hidden="true" />
-                  </a>
-                </article>
-              ) : (
-                <article aria-labelledby="server-install-title">
-                  <h3 id="server-install-title">Réunir votre équipe.</h3>
-                  <p>
-                    Préparez un serveur Linux, deux sous-domaines et un service
-                    SMTP. Nous recommandons 10 Go de RAM et 20 Go d’espace libre
-                    pour ce premier essai avec l’antivirus.
-                  </p>
-                  <pre aria-label="Initialisation du serveur">
-                    <code>./scripts/peritumia-server.sh init --docker-hub</code>
-                  </pre>
-                  <p>
-                    Renseignez vos domaines et les paramètres SMTP dans le
-                    fichier privé <code>.env.server</code>. Pour le kit de
-                    secours, montez un support chiffré distinct des sauvegardes.
-                    Adaptez le chemin ci-dessous pour créer un nouveau fichier
-                    sur ce support.
-                  </p>
-                  <pre aria-label="Vérification et démarrage du serveur">
-                    <code>{`./scripts/peritumia-server.sh check
-export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
-./scripts/peritumia-server.sh up --manual`}</code>
-                  </pre>
-                  <p>
-                    Saisissez votre phrase secrète à chaque démarrage. Vérifiez
-                    le kit de secours et rangez-le hors ligne.
-                  </p>
-                  <a
-                    className="lp-text-link"
-                    href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
-                  >
-                    Guide serveur
-                    <ArrowUpRight size={17} aria-hidden="true" />
-                  </a>
-                </article>
-              )}
-            </div>
-          )}
+          {publicSite ? <PublicInstallation /> : <InstalledWorkspace />}
           <h3 className="lp-onboarding-title">
             Vos premiers pas, accompagnés.
           </h3>
@@ -789,22 +625,245 @@ export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
             <br />
             Votre prochain dossier.
           </h2>
-          <p>Préparez votre installation et configurez vos propres services.</p>
-          <a href="#installation" className="lp-button">
-            Préparer l’installation <ArrowRight size={18} aria-hidden="true" />
+          <p>
+            {publicSite
+              ? "Préparez votre installation et configurez vos propres services."
+              : "Connectez-vous pour retrouver vos dossiers et vos documents."}
+          </p>
+          <a href={publicSite ? "#installation" : "/app"} className="lp-button">
+            {publicSite ? "Préparer l’installation" : "Ouvrir l’application"}{" "}
+            <ArrowRight size={18} aria-hidden="true" />
           </a>
-          {!publicSite && (
-            <p className="lp-installed">
-              Déjà sur votre installation ?{" "}
-              <a className="lp-text-link" href="/app">
-                Ouvrir l’application
-              </a>
-            </p>
-          )}
         </section>
       </main>
 
       <SiteFooter />
     </div>
+  );
+}
+
+function InstalledWorkspace() {
+  return (
+    <div className="lp-install-heading">
+      <div>
+        <p className="lp-eyebrow">Votre installation</p>
+        <h2 id="install-title">Accédez à votre espace de travail.</h2>
+        <p className="lp-intro">
+          Peritumia est déjà installé. Connectez-vous pour ouvrir votre espace
+          ou découvrez les fonctionnalités sur des dossiers fictifs dans la
+          démo.
+        </p>
+        <a href="/app" className="lp-button">
+          Ouvrir l’application <ArrowRight size={18} aria-hidden="true" />
+        </a>
+      </div>
+      <aside className="lp-release-note" aria-label="Version et sources">
+        <p className="lp-eyebrow">Version installée · {version}</p>
+        <h3>Code source et licence</h3>
+        <p>Le code original de Peritumia est sous licence AGPL-3.0-only.</p>
+        <div className="lp-release-links">
+          {import.meta.env.MODE === "production" && (
+            <>
+              <a
+                className="lp-text-link"
+                href="/peritumia-sources.zip"
+                download
+              >
+                Sources de cette installation (ZIP)
+              </a>
+              <a
+                className="lp-text-link"
+                href="/peritumia-sources.zip.sha256"
+                download
+              >
+                Empreinte SHA-256
+              </a>
+            </>
+          )}
+          <a className="lp-text-link" href="/licence">
+            Licence et notices
+          </a>
+        </div>
+      </aside>
+    </div>
+  );
+}
+
+// Only the public site advertises the latest downloadable release.
+// Its tag can differ from the build that serves a self-hosted workspace.
+function PublicInstallation() {
+  const [installation, setInstallation] = useState<"local" | "server" | null>(
+    null,
+  );
+  return (
+    <>
+      <div className="lp-install-heading">
+        <div>
+          <p className="lp-eyebrow">Prendre en main le projet</p>
+          <h2 id="install-title">Installez votre espace de travail.</h2>
+          <p className="lp-intro">
+            Choisissez où vous souhaitez utiliser Peritumia pour afficher les
+            prérequis, les commandes et le guide correspondant.
+          </p>
+        </div>
+        <aside className="lp-release-note" aria-label="Disponibilité du code">
+          <p className="lp-eyebrow">Préversion · 0.1.0-rc.4</p>
+          <h3>Essayez la RC4 sur un dossier fictif</h3>
+          <p>
+            Installez la RC4 avec le kit Compose ou depuis les sources.
+            Restaurez une sauvegarde sur une copie isolée, vérifiez les accès du
+            lecteur et rouvrez un courrier dans Word. La saisie des versements
+            reste réservée au cabinet d’essai. Sans installation,{" "}
+            <a href="/demo#parcours">explorez les onze simulations</a>. Le code
+            original est sous licence AGPL-3.0-only.
+          </p>
+          <div className="lp-release-links">
+            <a className="lp-text-link" href={`${candidateDocs}/rc4.md`}>
+              Guide de la RC4
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a
+              className="lp-text-link"
+              href={`https://hub.docker.com/r/xifi1/peritumia/tags?name=${releaseTag.slice(1)}`}
+            >
+              Image Docker Hub · RC4
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a
+              className="lp-text-link"
+              href={`${repositoryUrl}/releases/tag/${releaseTag}`}
+            >
+              Sources RC4 et empreinte SHA-256
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a
+              className="lp-text-link"
+              href={`${candidateDocs}/recette-rc4.md`}
+            >
+              Fiche d’essai RC4
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a
+              className="lp-text-link"
+              href={`${candidateDocs}/rc4.md#passer-de-la-rc3-à-la-rc4`}
+            >
+              Guide de migration
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a className="lp-text-link" href={repositoryUrl}>
+              Dépôt GitHub
+              <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+          </div>
+        </aside>
+      </div>
+      <fieldset className="lp-install-choice">
+        <legend>Où souhaitez-vous installer Peritumia ?</legend>
+        <div>
+          <label>
+            <input
+              type="radio"
+              name="installation"
+              checked={installation === "local"}
+              onChange={() => setInstallation("local")}
+            />
+            Sur mon ordinateur
+          </label>
+          <label>
+            <input
+              type="radio"
+              name="installation"
+              checked={installation === "server"}
+              onChange={() => setInstallation("server")}
+            />
+            Sur le serveur du cabinet
+          </label>
+        </div>
+      </fieldset>
+      {installation && (
+        <div className="lp-install-options">
+          <p>
+            Pour une installation neuve, préparez Docker avec Compose (2.24.4 ou
+            plus récent recommandé). Téléchargez le{" "}
+            <a className="lp-text-link" href={composeKit}>
+              kit Compose RC4
+            </a>
+            , vérifiez son{" "}
+            <a className="lp-text-link" href={`${composeKit}.sha256`}>
+              empreinte SHA-256
+            </a>{" "}
+            puis décompressez-le. Vous pouvez aussi effectuer le{" "}
+            <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+              clonage léger
+            </a>{" "}
+            de la branche <code>main</code>. À la racine du kit ou du dépôt,
+            exécutez une seule fois les commandes du profil choisi.
+          </p>
+          <p>
+            Dans l’archive source du tag <code>{releaseTag}</code>, omettez{" "}
+            <code>--docker-hub</code> pour construire la RC4. Cette option y
+            sélectionne encore la RC3.
+          </p>
+          {installation === "local" ? (
+            <article aria-labelledby="local-install-title">
+              <h3 id="local-install-title">Découvrir à votre rythme.</h3>
+              <p>
+                Prévoyez au moins 6 Go de RAM et 15 Go d’espace libre pour
+                Docker. L’accès reste limité à votre machine. Sur Windows,
+                utilisez WSL2.
+              </p>
+              <pre aria-label="Commandes d’installation">
+                <code>./scripts/peritumia.sh install --docker-hub</code>
+              </pre>
+              <p className="lp-install-address">
+                Conservez le kit de secours hors ligne, séparément des
+                sauvegardes. Ouvrez <code>http://127.0.0.1:8090/app</code>.
+              </p>
+              <a
+                className="lp-text-link"
+                href={`${repositoryUrl}/blob/main/docs/installation.md`}
+              >
+                Guide d’installation locale
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </article>
+          ) : (
+            <article aria-labelledby="server-install-title">
+              <h3 id="server-install-title">Réunir votre équipe.</h3>
+              <p>
+                Préparez un serveur Linux, deux sous-domaines et un service
+                SMTP. Nous recommandons 10 Go de RAM et 20 Go d’espace libre
+                pour ce premier essai avec l’antivirus.
+              </p>
+              <pre aria-label="Initialisation du serveur">
+                <code>./scripts/peritumia-server.sh init --docker-hub</code>
+              </pre>
+              <p>
+                Renseignez vos domaines et les paramètres SMTP dans le fichier
+                privé <code>.env.server</code>. Pour le kit de secours, montez
+                un support chiffré distinct des sauvegardes. Adaptez le chemin
+                ci-dessous pour créer un nouveau fichier sur ce support.
+              </p>
+              <pre aria-label="Vérification et démarrage du serveur">
+                <code>{`./scripts/peritumia-server.sh check
+export PERITUMIA_RECOVERY_FILE=/support-prive/installation.recovery.key
+./scripts/peritumia-server.sh up --manual`}</code>
+              </pre>
+              <p>
+                Saisissez votre phrase secrète à chaque démarrage. Vérifiez le
+                kit de secours et rangez-le hors ligne.
+              </p>
+              <a
+                className="lp-text-link"
+                href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
+              >
+                Guide serveur
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </article>
+          )}
+        </div>
+      )}
+    </>
   );
 }
