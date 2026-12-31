@@ -4,7 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
-- **RC4 en préparation.** Utilisez les [sources de la RC4](rc4.md#essayer-la-rc4-depuis-les-sources) sur un banc isolé. L’option `--docker-hub` de cette branche sélectionne la RC3 publiée.
+- **RC4 · `0.1.0-rc.4`.** [Installez la RC4 depuis son kit ou ses sources](#installation-locale-de-la-rc4). Pour une installation existante, [répétez la migration et le retour arrière sur une copie de la RC3](rc4.md#passer-de-la-rc3-à-la-rc4).
 - **RC3 · `0.1.0-rc.3`.** [Installez la RC3 depuis son kit ou ses sources](#installation-locale-de-la-rc3). Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
 - **RC1 · `0.1.0-rc.1`.** Sur un poste vierge, [installez l’image depuis Docker Hub ou construisez la version candidate depuis les sources](rc1.md#essayer-la-révision-candidate). Pour une installation existante, [répétez la mise à niveau et le retour arrière](rc1.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie.
@@ -26,9 +26,18 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
+## Installation locale de la RC4
+
+Sur un poste vierge, choisissez une seule des deux méthodes.
+
+- **Image Docker Hub.** [Vérifiez les empreintes du kit et de l’image](docker-hub.md), puis lancez `./scripts/peritumia.sh install --docker-hub` à la racine du kit Compose RC4.
+- **Construction depuis les sources.** Récupérez les [sources du tag RC4](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement et du fichier de configuration du projet. Lancez `./scripts/peritumia.sh doctor`, puis `./scripts/peritumia.sh install`. Dans les sources du tag `v0.1.0-rc.4`, l’option `--docker-hub` sélectionne encore la RC3.
+
+Pour choisir une phrase secrète, ajoutez `--manual` à la commande d’installation dès le premier lancement. Gardez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [votre installation](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC4](recette-rc4.md).
+
 ## Installation locale de la RC3
 
-Pour un poste vierge, [vérifiez l’empreinte de la RC3](docker-hub.md) puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC3. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
+Pour un poste vierge, [vérifiez l’empreinte de la RC3](docker-hub.md#retrouver-la-rc3) puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC3. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.
 
 Pour construire la RC3 depuis les [sources du tag GitHub](rc3.md#essayer-la-révision-candidate), vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez `./scripts/peritumia.sh doctor` puis `./scripts/peritumia.sh install`. Dans les sources du tag `v0.1.0-rc.3`, l’option `--docker-hub` sélectionne la RC2.
 
@@ -77,6 +86,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
 - **Sources d’une version candidate** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la révision choisie.
+- **Image de la RC4** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC4.
 - **Image de la RC3** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC3.
 - **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
 - **Image de la RC1** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose de la RC1.
@@ -286,7 +296,7 @@ Pour une installation déjà chiffrée, lisez les notes de version, enregistrez 
 
 Après un essai de restauration réussi, retirez le kit. Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes et ses secrets. Ne relancez pas `init`.**
 
-- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.docker` avec cette référence complète. Le changement de version reste manuel. Passez directement au redémarrage sans reconstruire `app`.
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.docker` avec cette référence complète. Le changement de version reste manuel. Pour la RC4, reconstruisez Euro-Office avec `docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache editor` avant le redémarrage. L’image de `app` sera téléchargée par le lanceur si nécessaire.
 - **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les images sans cache.
 
 ```sh
@@ -303,7 +313,7 @@ Dans les deux cas, redémarrez puis contrôlez les services.
 
 Vérifiez la connexion, l’ouverture d’un document et son export. Les volumes, le nom du projet et `.env.docker` sont conservés.
 
-Pour un [retour arrière](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
+Pour un [retour arrière](rc4.md#revenir-à-la-rc3), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
 
 N’utilisez pas `docker compose down -v` pour une mise à jour. L’option `-v` supprime définitivement les volumes. `stop` conserve les données.
 

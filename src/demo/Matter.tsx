@@ -498,14 +498,24 @@ export function MatterPage({
 
 type Authority = NonNullable<DemoQuestion["reasoning"][number]["source"]>;
 
-export function LawReference({ source }: { source: Authority }) {
+export function LawReference({
+  source,
+  disabled = false,
+}: {
+  source: Authority;
+  disabled?: boolean;
+}) {
   const [visible, show] = useState(false);
   const publisher = source.url.startsWith("https://eur-lex.europa.eu/")
     ? "EUR-Lex"
     : "Légifrance";
   return (
     <>
-      <button aria-haspopup="dialog" onClick={() => show(true)}>
+      <button
+        aria-haspopup="dialog"
+        disabled={disabled}
+        onClick={() => show(true)}
+      >
         {source.url.includes("/juri/") ? (
           <Scales size={15} />
         ) : (

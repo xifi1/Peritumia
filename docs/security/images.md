@@ -6,13 +6,13 @@ Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi
 
 Le [kit Compose](../docker-hub.md) permet d’essayer l’image de l’application. Les images auxiliaires gardent leur propre cycle de construction. Les commandes suivantes nécessitent le dépôt avec le tag de version, Buildx avec le [stockage multiarchitecture](https://docs.docker.com/build/building/multi-platform/), une machine capable d’exécuter les deux architectures, Node.js et les [outils d’analyse du projet](../../scripts/install-image-tools.sh) dans le `PATH`. Utilisez un contexte Docker de test. Chaque construction remplace son tag local dans ce contexte.
 
-Pour la RC3, travaillez à partir des sources du tag `v0.1.0-rc.3` et de son archive vérifiée. Après les contrôles de la [CI de publication](../../.github/workflows/ci.yml), vérifiez la révision, les attestations et les empreintes des fichiers. Placez les fichiers vérifiés dans `releases/v0.1.0-rc.3/publication/`. La construction utilise uniquement cette archive.
+Pour la RC4, travaillez à partir des sources du tag `v0.1.0-rc.4` et de son archive vérifiée. Après les contrôles de la [CI de publication](../../.github/workflows/ci.yml), vérifiez la révision, les attestations et les empreintes des fichiers. Placez les fichiers vérifiés dans `releases/v0.1.0-rc.4/publication/`. La construction utilise uniquement cette archive.
 
 ```sh
 set -eu
-src=releases/v0.1.0-rc.3/publication/peritumia-0.1.0-rc.3-source.tar.gz
+src=releases/v0.1.0-rc.4/publication/peritumia-0.1.0-rc.4-source.tar.gz
 sha=$(awk 'NR == 1 {print $1}' "$src.sha256")
-out=releases/dockerhub-0.1.0-rc.3
+out=releases/dockerhub-0.1.0-rc.4
 mkdir -p "$out"
 grype db update
 for arch in arm64 amd64; do
@@ -20,9 +20,9 @@ for arch in arm64 amd64; do
   SYFT_PLATFORM="linux/$arch" node scripts/audit-dockerhub.mjs "$arch" "$out/$arch"
 done
 sh scripts/build-dockerhub.sh "$src" "$sha" multi
-tag=xifi1/peritumia:0.1.0-rc.3
-docker image save -o "$out/peritumia-0.1.0-rc.3-linux.tar" "$tag"
-gzip -n -2 "$out/peritumia-0.1.0-rc.3-linux.tar"
+tag=xifi1/peritumia:0.1.0-rc.4
+docker image save -o "$out/peritumia-0.1.0-rc.4-linux.tar" "$tag"
+gzip -n -2 "$out/peritumia-0.1.0-rc.4-linux.tar"
 PERITUMIA_APP_IMAGE="$(docker image inspect --format '{{.Id}}' "$tag")" npm run test:docker
 ```
 
@@ -30,7 +30,7 @@ Les dossiers d’analyse doivent être neufs. Le contrôle réutilise le seuil d
 
 Avant diffusion, vérifiez que les digests des deux manifestes du dernier build correspondent aux images analysées et que les deux rapports portent sur la même base Grype. En cas de divergence, refaites les contrôles sur les variantes finales. Conservez les sources et notices décrites dans le [guide de distribution](../legal/licensing.md), les inventaires SPDX, le kit d’installation, les empreintes et le résultat des essais. Gardez les rapports Grype bruts en interne car ils peuvent contenir des chemins locaux.
 
-Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumia-version` et `x-peritumia-release` dans le fichier `compose.docker-hub.yaml` du kit Compose. Utilisez l’empreinte de l’index multiarchitecture. Testez le kit avant d’actualiser le dépôt, le site et le [guide Docker Hub](../docker-hub.md). Conservez le tag Git des sources intact.
+Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumia-version` et `x-peritumia-release` dans le fichier `compose.docker-hub.yaml` du kit Compose. Utilisez l’empreinte de l’index multiarchitecture. Testez le kit avant d’actualiser le dépôt, le site et le [guide Docker Hub](../docker-hub.md). Conservez le tag Git des sources intact. Dans le tag `v0.1.0-rc.4`, le lanceur avec `--docker-hub` conserve l’empreinte de la [RC3](../docker-hub.md#retrouver-la-rc3).
 
 ## Ce qui est contrôlé
 
@@ -43,7 +43,7 @@ Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumi
 
 Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Les paquets système peuvent évoluer entre deux constructions. Conserver les identifiants des images finales et les inventaires de la construction examinée. Les vérifications GitHub s’exécutent sur Linux AMD64. Pour une installation ARM64, contrôler séparément les images construites sur cette architecture.
 
-Pour la [RC4 en préparation](../rc4.md), reconstruisez les images sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc4.md) avec ces images. Une analyse actualisée des inventaires de la RC3 décrit uniquement les composants de la RC3.
+Pour la [RC4](../rc4.md), reconstruisez les services auxiliaires sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc4.md) avec ces images. Une analyse actualisée des inventaires de la RC3 décrit uniquement les composants de la RC3.
 
 ### Correctifs XML de l’antivirus
 

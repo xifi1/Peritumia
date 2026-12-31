@@ -1,4 +1,4 @@
-Peritumia · 0.1.0-rc.4 · Quatrième version candidate en préparation
+Peritumia · 0.1.0-rc.4 · Quatrième version candidate
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
@@ -27,16 +27,21 @@ Nouvelle installation locale avec Docker Compose v2
 Prévoyez 6 Go de mémoire pour Docker, 15 Go libres et une connexion Internet.
 Utilisez de préférence Compose 2.24.4 ou plus.
 
-Pour essayer la RC4 depuis ces sources, vérifiez que PERITUMIA_APP_IMAGE
-est absente de l’environnement et du fichier de configuration du projet
-d’essai. Omettez --docker-hub, qui sélectionne encore la RC3 publiée.
+Depuis le kit Compose RC4 ou la branche main, vérifiez la version et
+l’empreinte de l’image dans compose.docker-hub.yaml et docs/docker-hub.md.
+Sur un poste neuf, lancez la commande suivante.
+
+    ./scripts/peritumia.sh install --docker-hub
+
+Pour construire la RC4 depuis les sources du tag v0.1.0-rc.4, vérifiez que
+PERITUMIA_APP_IMAGE est absente de l’environnement et de la configuration
+du projet. Dans ces sources, --docker-hub sélectionne encore la RC3.
+Sur un poste neuf, lancez la commande suivante sans cette option.
 
     ./scripts/peritumia.sh install
 
 Le lanceur vérifie le poste, installe Peritumia puis construit Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
-Pour une image publiée, vérifiez la version et l’empreinte dans
-docs/docker-hub.md avant de lancer l’installation.
 Pour un déverrouillage manuel, ajoutez --manual à la fin de la commande
 d’installation dès le premier lancement.
 Gardez le kit de secours hors ligne, séparément des archives.

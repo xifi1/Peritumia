@@ -314,3 +314,13 @@ La [fiche de recette RC3](docs/recette-rc3.md) réunit les contrôles d’accès
 - [x] Ajouter à la CI la migration depuis la RC2 et répéter la reprise depuis la RC2, la RC1 et la bêta 11.
 - [ ] Faire relire les parcours et les livrables par les pilotes et un praticien.
 - [ ] Vérifier les images de diffusion, leurs empreintes et les attestations sur la révision retenue pour publication.
+
+## 16. Quatrième version candidate · [RC4](docs/rc4.md) · 0.1.0-rc.4
+
+La [fiche de recette RC4](docs/recette-rc4.md) décrit les contrôles à répéter sur un cabinet fictif après mise à niveau, restauration et retour arrière.
+
+- [x] Mettre à niveau SQLCipher et contrôler l’index LEGI avant son remplacement.
+- [x] Actualiser les dépendances des images auxiliaires et vérifier les correctifs XML de ClamAV.
+- [x] Ajouter à la CI la migration depuis la RC3, la réouverture d’un document Word et la reprise HTTPS sur des volumes neufs.
+- [x] Vérifier les inventaires des images et produire des projets OpenVEX sans retirer d’alerte.
+- [ ] Faire examiner les résultats par les pilotes et un praticien avant de décider du passage à la version stable.

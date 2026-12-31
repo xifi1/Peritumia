@@ -64,7 +64,7 @@ function subscribe(onChange: () => void) {
   return () => window.removeEventListener("hashchange", onChange);
 }
 
-function Home({ open }: { open: Open }) {
+function Home({ open, ready }: { open: Open; ready: boolean }) {
   const [index, select] = useState(0);
   const matter = matters[index];
   const item = matter.questions[0];
@@ -104,8 +104,8 @@ function Home({ open }: { open: Open }) {
           <h2>{item.question}</h2>
           <p>{item.answer}</p>
           <div className="visit-citations">
-            {law && <LawReference source={law} />}
-            {decision && <LawReference source={decision} />}
+            {law && <LawReference source={law} disabled={!ready} />}
+            {decision && <LawReference source={decision} disabled={!ready} />}
           </div>
         </div>
         <div className="visit-feature-actions">
@@ -114,6 +114,7 @@ function Home({ open }: { open: Open }) {
             <ArrowRight size={16} />
           </a>
           <button
+            disabled={!ready}
             className="visit-link"
             onClick={() =>
               open({ matter, kind: "works", index: item.work - 1 })
@@ -125,6 +126,7 @@ function Home({ open }: { open: Open }) {
           </button>
           <div>
             <button
+              disabled={!ready}
               aria-label="Question précédente"
               onClick={() =>
                 select((index + matters.length - 1) % matters.length)
@@ -134,6 +136,7 @@ function Home({ open }: { open: Open }) {
             </button>
             {index + 1} / {matters.length}
             <button
+              disabled={!ready}
               aria-label="Question suivante"
               onClick={() => select((index + 1) % matters.length)}
             >
@@ -241,7 +244,9 @@ export default function DemoWorkspace() {
   const [menu, setMenu] = useState(false);
   const [collapsed, collapse] = useState(false);
   const [finder, search] = useState(false);
-  const [shortcut, setShortcut] = useState("");
+  const [ready, setReady] = useState(false);
+  const shortcut =
+    ready && (/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K");
   const [reading, open] = useState<Reading>();
   const main = useRef<HTMLElement>(null);
 
@@ -253,8 +258,9 @@ export default function DemoWorkspace() {
       }
     }
     window.addEventListener("keydown", onKey);
-    // The static page is visible before hydration. Show the shortcut only once it works.
-    setShortcut(/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K");
+    // Keep native links usable in the static page. Enable buttons and show
+    // the shortcut only once React and the keyboard listener are ready.
+    setReady(true);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
   useEffect(() => {
@@ -378,6 +384,7 @@ export default function DemoWorkspace() {
       <main className="main" id="visit-main" ref={main} tabIndex={-1}>
         <header className="visit-top">
           <button
+            disabled={!ready}
             className="visit-desktop"
             aria-expanded={!collapsed}
             aria-label={collapsed ? "Développer le menu" : "Réduire le menu"}
@@ -386,6 +393,7 @@ export default function DemoWorkspace() {
             <SidebarSimple size={20} />
           </button>
           <button
+            disabled={!ready}
             className="visit-mobile"
             aria-label="Ouvrir le menu"
             aria-haspopup="dialog"
@@ -398,6 +406,7 @@ export default function DemoWorkspace() {
             Peritumia<small>Démo</small>
           </a>
           <button
+            disabled={!ready}
             className="visit-search"
             aria-label="Recherche dans tout l’espace"
             title={shortcut ? `Rechercher · ${shortcut}` : "Rechercher"}
@@ -427,7 +436,7 @@ export default function DemoWorkspace() {
           </a>
         </header>
         {page === "accueil" ? (
-          <Home open={open} />
+          <Home open={open} ready={ready} />
         ) : matter && page === "dossiers" ? (
           <MatterPage
             key={matter.id + "/" + section}
