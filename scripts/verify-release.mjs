@@ -7,7 +7,11 @@ import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { gunzipSync } from "node:zlib";
-import { archiveArgs, checkDatabaseEngines } from "./release-evidence.mjs";
+import {
+  archiveArgs,
+  checkApplicationVersion,
+  checkDatabaseEngines,
+} from "./release-evidence.mjs";
 import { imageVex } from "./image-vex.mjs";
 import {
   checkCaddy,
@@ -52,6 +56,7 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
     if (name === "euro-office")
       checkEuroOffice(sbom, item.reference, officeDockerfile);
     if (name === "runtime") {
+      checkApplicationVersion(sbom, build.version);
       for (const [component, version] of [
         ["node", build.native.node.slice(1)],
         ["sqlcipher", build.native.version],

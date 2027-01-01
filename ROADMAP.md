@@ -324,3 +324,14 @@ La [fiche de recette RC4](docs/recette-rc4.md) décrit les contrôles à répét
 - [x] Ajouter à la CI la migration depuis la RC3, la réouverture d’un document Word et la reprise HTTPS sur des volumes neufs.
 - [x] Vérifier les inventaires des images et produire des projets OpenVEX sans retirer d’alerte.
 - [ ] Faire examiner les résultats par les pilotes et un praticien avant de décider du passage à la version stable.
+
+## 17. Cinquième version candidate · [RC5](docs/rc5.md) · 0.1.0-rc.5
+
+La [fiche de recette RC5](docs/recette-rc5.md) distingue les essais de l’installation, de la vitrine et de la reprise du cabinet sur données fictives.
+
+- [x] Afficher sur l’installation la version et les sources de sa propre construction, indépendamment de la préversion publiée.
+- [x] Activer les commandes de navigation de la démo dès que leur premier clic peut être traité.
+- [x] Ajouter à la CI la migration depuis la RC4 en conservant les quatre trajets précédents.
+- [x] Vérifier les versions de Peritumia et d’Euro-Office dans les inventaires et refuser un rapport Grype qui écarte des alertes.
+- [ ] Qualifier les nouvelles images sur AMD64 et ARM64, vérifier la restauration HTTPS et examiner les alertes restantes.
+- [ ] Faire relire les résultats par les pilotes et un praticien avant le passage à la version stable.

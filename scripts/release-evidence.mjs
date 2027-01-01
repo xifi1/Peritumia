@@ -10,6 +10,25 @@ const exec = (file, ...args) =>
 const read = (name) => readFileSync(name, "utf8");
 const { version } = JSON.parse(read("package.json"));
 assert.match(version, /^\d+\.\d+\.\d+(?:-[a-zA-Z0-9.]+)?$/);
+
+export function checkApplicationVersion(sbom, expected) {
+  assert.match(expected, /^\d+\.\d+\.\d+(?:-[a-zA-Z0-9.]+)?$/);
+  const apps = sbom.packages.filter(
+    (p) => p.name === "peritumia" && p.primaryPackagePurpose !== "CONTAINER",
+  );
+  assert.equal(apps.length, 1, "Paquet Peritumia absent ou ambigu");
+  const [app] = apps;
+  assert.equal(app.versionInfo, expected, "Version de Peritumia incohérente");
+  const purls = (app.externalRefs ?? [])
+    .filter((ref) => ref.referenceType === "purl")
+    .map((ref) => ref.referenceLocator);
+  assert.deepEqual(
+    purls,
+    ["pkg:npm/peritumia@" + expected],
+    "Identifiant npm de Peritumia incohérent",
+  );
+}
+
 export function inspectRuntime(image, sbom) {
   assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
   const dependency = (s) => sbom.packages.find(({ name }) => name === s);
@@ -35,7 +54,7 @@ export function inspectRuntime(image, sbom) {
     image,
   );
   assert.match(dockerId, /^sha256:[a-f0-9]{64}$/);
-  const native = JSON.parse(
+  const { appVersion, ...native } = JSON.parse(
     exec(
       "docker",
       "run",
@@ -57,11 +76,14 @@ export function inspectRuntime(image, sbom) {
         "const legi=new (require('node:sqlite').DatabaseSync)(':memory:');",
         "const probe=engine=>engine.prepare(\"SELECT sqlite_version() AS version, sqlite_compileoption_used('ENABLE_FTS5') AS fts5\").get();",
         "const sqlite={cabinet:probe(db),legi:probe(legi)};",
-        "console.log(JSON.stringify({version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sqlite,sha256,node:process.version,platform:process.platform,arch:process.arch}));",
+        "const appVersion=require('./package.json').version;",
+        "console.log(JSON.stringify({appVersion,version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sqlite,sha256,node:process.version,platform:process.platform,arch:process.arch}));",
         "db.close();legi.close();",
       ].join(""),
     ),
   );
+  // A standalone audit may inspect an older image than the checkout.
+  checkApplicationVersion(sbom, appVersion);
   const sqlSource = read("scripts/build-sqlcipher.mjs");
   assert.match(native.version, /^\d+\.\d+\.\d+$/);
   checkDatabaseEngines(native);
@@ -175,6 +197,7 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     process.env.PERITUMIA_TESTED_IMAGE_ID,
     "L’image analysée diffère de celle du test d’installation",
   );
+  checkApplicationVersion(JSON.parse(sbom), version);
   const commit = exec("git", "rev-parse", "HEAD");
   if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
   if (process.env.GITHUB_REF_TYPE === "tag") {
@@ -236,12 +259,14 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "docs/rc2.md",
     "docs/rc3.md",
     "docs/rc4.md",
+    "docs/rc5.md",
     "docs/connexions-ia.md",
     "docs/recette-prompt-cabinet.md",
     "docs/recette-rc1.md",
     "docs/recette-rc2.md",
     "docs/recette-rc3.md",
     "docs/recette-rc4.md",
+    "docs/recette-rc5.md",
     "docs/cabinet.md",
     "docs/import-et-commentaires.md",
     "docs/analyse-dossier.md",

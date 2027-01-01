@@ -43,7 +43,7 @@ Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumi
 
 Les empreintes SHA-256 des images de base sont inscrites dans les Dockerfile. Les paquets système peuvent évoluer entre deux constructions. Conserver les identifiants des images finales et les inventaires de la construction examinée. Les vérifications GitHub s’exécutent sur Linux AMD64. Pour une installation ARM64, contrôler séparément les images construites sur cette architecture.
 
-Pour la [RC4](../rc4.md), reconstruisez les services auxiliaires sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc4.md) avec ces images. Une analyse actualisée des inventaires de la RC3 décrit uniquement les composants de la RC3.
+Pour la [RC5](../rc5.md), reconstruisez les services auxiliaires sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc5.md) avec ces images. Conservez les résultats des versions antérieures séparément.
 
 ### Correctifs XML de l’antivirus
 
@@ -58,6 +58,8 @@ Si Debian remplace le paquet source ou change la version candidate, la construct
 ## Lire le rapport
 
 La [CI de publication](../../.github/workflows/ci.yml) teste l’installation, la reprise et le serveur HTTPS avant de scanner les images locales. Le [contrôle quotidien](../../.github/workflows/image-audit.yml) reconstruit les quatre images sans cache à 04 h 17 UTC sur la branche par défaut. Il peut aussi être lancé manuellement depuis GitHub Actions. Il ne modifie aucun déploiement.
+
+L’inventaire SPDX doit contenir un seul paquet applicatif `peritumia`. Sa version et son identifiant npm `pkg:npm/peritumia@<version>` doivent correspondre au `package.json` de l’image. L’entrée du conteneur est distincte. Pour une livraison, le contrôle exige aussi la concordance avec la version des sources et celle du manifeste de construction.
 
 La CI relève l’identifiant du conteneur applicatif dès le premier démarrage et conserve son image avec l’étiquette locale `:tested`. Les commandes de maintenance peuvent reconstruire `:local` pendant les essais. L’identifiant analysé doit rester celui de l’installation vérifiée. Avant de conserver les fichiers de livraison, `npm run release:verify -- evidence image-audit` compare l’archive à la révision Git, contrôle les empreintes des inventaires et recalcule les résultats des quatre rapports.
 

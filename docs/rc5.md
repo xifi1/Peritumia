@@ -1,0 +1,31 @@
+# Peritumia 0.1.0-rc.5 · Cinquième version candidate
+
+La RC5 est en préparation. **Utilisez les sources locales et des données fictives.** Le [kit Compose et l’image Docker Hub](docker-hub.md) restent en RC4. Pour tester une installation existante, commencez par [préparer une copie isolée](#passer-de-la-rc4-à-la-rc5).
+
+Dans la RC5, l’accueil d’une installation affiche sa propre version, ouvre l’application et donne accès aux sources de la construction Docker. Dans la démo, les commandes de navigation entre les questions s’activent une fois les scripts prêts. La vitrine publique conserve les instructions de la dernière version disponible.
+
+Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) rapprochent la version de Peritumia et son identifiant npm de l’image et des sources. Ils vérifient la référence exacte d’Euro-Office et la présence d’un seul paquet de l’éditeur à la version attendue. Toute correspondance ignorée par Grype bloque la publication. Les alertes sans correctif restent à examiner.
+
+## Essayer la RC5 depuis les sources
+
+À la racine de la copie à tester, vérifiez que `package.json` indique `0.1.0-rc.5`. Relevez la révision et vérifiez que `PERITUMIA_APP_IMAGE` est absente de l’environnement et du fichier privé d’essai. **Omettez `--docker-hub`** pour construire la RC5.
+
+- **Poste neuf.** Vérifiez les [prérequis](installation.md#prérequis), puis exécutez `./scripts/peritumia.sh doctor` et `./scripts/peritumia.sh install --manual`. Choisissez une phrase secrète et rangez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [l’accueil local](http://127.0.0.1:8090/) et contrôlez la version dans « Premiers pas ».
+- **Serveur HTTPS neuf.** Lancez `./scripts/peritumia-server.sh init` et suivez le [guide serveur](serveur-cabinet.md#configurer-linstallation) avec des domaines privés, des certificats de test et un relais SMTP fictif. Pour une [restauration](serveur-cabinet.md#restaurer-une-sauvegarde-chiffrée), restaurez la sauvegarde avant le premier démarrage.
+
+## Passer de la RC4 à la RC5
+
+1. Préparez les comptes et les données de la [fiche de recette](recette-rc5.md) en RC4. Enregistrez les documents, fermez Word et suspendez les saisies. Conservez les sources et images de départ, la configuration privée, les [originaux des pièces](installation.md#stockage-et-sauvegarde) et le registre des révocations.
+2. Créez la sauvegarde A avec la RC4. Vérifiez-la et restaurez-la avec cette même version sur un projet vide. Contrôlez les accès et les documents. Poursuivez uniquement sur cette copie isolée.
+3. Arrêtez la copie. Utilisez les sources locales de la RC5 avec le projet Compose, les volumes et les secrets de la copie. Ne relancez pas `init`. Retirez `PERITUMIA_APP_IMAGE` du fichier privé de la copie et de l’environnement. Suivez la partie « Construction depuis les sources » du [guide local](installation.md#mettre-à-jour) ou du [guide serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes) pour reconstruire les images sans cache et redémarrer.
+4. Vérifiez la version affichée, reconnectez les deux comptes et poursuivez la [recette](recette-rc5.md) jusqu’à la restauration de la sauvegarde B et au retour arrière.
+
+Pour la RC3, la RC2, la RC1 et la bêta 11, répétez l’exercice séparément en utilisant les sources, les sauvegardes et le kit de secours de chaque version de départ. Les [essais automatisés](developpement.md#vérification) contrôlent chaque trajet depuis son archive. Pour une base en clair, consultez d’abord le [guide de migration](installation.md#migrer-depuis-la-bêta-5).
+
+## Revenir à la RC4
+
+Restaurez **la sauvegarde A avec la version de départ sur un autre projet vide**. Ne démarrez jamais cette version sur la base migrée. Recensez les changements intervenus depuis A et [réappliquez les retraits d’accès](installation.md#contrôler-les-accès-après-restauration). Vérifiez les refus après redémarrage avant de rouvrir les accès.
+
+## Décider de la suite
+
+Suspendez la diffusion en cas de perte de données, de fuite entre rôles ou dossiers, d’envoi non confirmé, de reprise incomplète ou de contrôle d’image bloquant. Joignez les résultats par révision et par architecture à la revue. Le [passage à la première version stable](security/cabinet.md#passage-à-la-première-version-stable-de-production) prévoit aussi une vérification indépendante.

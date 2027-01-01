@@ -7,7 +7,7 @@ import { isDeepStrictEqual } from "node:util";
 
 const driver = "node_modules/better-sqlite3";
 const builder = "scripts/build-sqlcipher.mjs";
-// The four signed-off source archives all ship this 4.21.0 builder. It
+// The four archives from beta 11 through RC3 ship this 4.21.0 builder. It
 // independently checks the source tarball before extraction and compilation.
 const legacyBuilder =
   "bbae09cc7408a7ee3445a5d433073484192fef874c34b9ade0564cc21fc91882";

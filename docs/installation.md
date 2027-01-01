@@ -4,6 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
+- **RC5 en préparation · `0.1.0-rc.5`.** [Construisez la RC5 depuis les sources](rc5.md#essayer-la-rc5-depuis-les-sources) sans `--docker-hub`. Pour [tester une migration depuis la RC4](rc5.md#passer-de-la-rc4-à-la-rc5), utilisez une copie isolée.
 - **RC4 · `0.1.0-rc.4`.** [Installez la RC4 depuis son kit ou ses sources](#installation-locale-de-la-rc4). Pour une installation existante, [répétez la migration et le retour arrière sur une copie de la RC3](rc4.md#passer-de-la-rc3-à-la-rc4).
 - **RC3 · `0.1.0-rc.3`.** [Installez la RC3 depuis son kit ou ses sources](#installation-locale-de-la-rc3). Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
@@ -315,7 +316,7 @@ Dans les deux cas, redémarrez puis contrôlez les services.
 
 Vérifiez la connexion, l’ouverture d’un document et son export. Les volumes, le nom du projet et `.env.docker` sont conservés.
 
-Pour un [retour arrière](rc4.md#revenir-à-la-rc3), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
+Pour un retour arrière [depuis la RC5](rc5.md#revenir-à-la-rc4) ou [depuis la RC4](rc4.md#revenir-à-la-rc3), restaurez la sauvegarde avec la version d’origine dans **un nouveau projet Docker sur des volumes vides**. Ne lancez pas l’ancienne version sur une base migrée. La restauration peut réactiver des accès retirés après la sauvegarde. Réappliquez ces révocations et vérifiez les refus après redémarrage avant de rouvrir le service.
 
 N’utilisez pas `docker compose down -v` pour une mise à jour. L’option `-v` supprime définitivement les volumes. `stop` conserve les données.
 

@@ -1,12 +1,12 @@
-Peritumia · 0.1.0-rc.4 · Quatrième version candidate
+Peritumia · 0.1.0-rc.5 · Cinquième version candidate
 Essais sur données fictives uniquement
 
 Mise à jour d’une installation existante
 ----------------------------------------
-Lisez docs/rc4.md avant le premier démarrage. Gardez une copie restaurable
+Lisez docs/rc5.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis les RC1 à RC3 ou les bêtas 8 à 11, fermez les documents, sauvegardez et
+Depuis les RC1 à RC4 ou les bêtas 8 à 11, fermez les documents, sauvegardez et
 vérifiez la restauration avec l’ancienne version avant de changer d’image
 ou de reconstruire les sources. Si PERITUMIA_APP_IMAGE est enregistré dans
 votre configuration, le lanceur continue d’utiliser cette image. Suivez
@@ -27,18 +27,14 @@ Nouvelle installation locale avec Docker Compose v2
 Prévoyez 6 Go de mémoire pour Docker, 15 Go libres et une connexion Internet.
 Utilisez de préférence Compose 2.24.4 ou plus.
 
-Depuis le kit Compose RC4 ou la branche main, vérifiez la version et
-l’empreinte de l’image dans compose.docker-hub.yaml et docs/docker-hub.md.
-Sur un poste neuf, lancez la commande suivante.
-
-    ./scripts/peritumia.sh install --docker-hub
-
-Pour construire la RC4 depuis les sources du tag v0.1.0-rc.4, vérifiez que
-PERITUMIA_APP_IMAGE est absente de l’environnement et de la configuration
-du projet. Dans ces sources, --docker-hub sélectionne encore la RC3.
-Sur un poste neuf, lancez la commande suivante sans cette option.
+Vérifiez que package.json indique 0.1.0-rc.5 et que PERITUMIA_APP_IMAGE
+est absente de l’environnement et de la configuration du projet.
+Sur un poste neuf, construisez la RC5 depuis ces sources.
 
     ./scripts/peritumia.sh install
+
+L’option --docker-hub installe encore la RC4. Pour cette version publiée,
+utilisez le kit et les empreintes décrits dans docs/docker-hub.md.
 
 Le lanceur vérifie le poste, installe Peritumia puis construit Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».
@@ -52,8 +48,9 @@ Les nouveaux règlements et provisions sont réservés aux essais
 fictifs. L’adresse /app existe uniquement sur votre installation.
 L’IA est facultative. L’utilisateur ou l’administrateur choisit le modèle.
 Consultez docs/connexions-ia.md avant le premier envoi à un fournisseur.
-Suivez docs/rc4.md pour vérifier les accès et les sauvegardes, puis notez
-vos essais dans docs/recette-rc4.md. Les sources sont accessibles depuis
+Vérifiez que « Premiers pas » affiche 0.1.0-rc.5 sur la page d’accueil.
+Suivez docs/rc5.md pour vérifier les accès et les sauvegardes, puis notez
+vos essais dans docs/recette-rc5.md. Les sources sont accessibles depuis
 Compte & équipe après installation.
 Pour arrêter les services sans supprimer les données, exécutez
 « ./scripts/peritumia.sh stop ».

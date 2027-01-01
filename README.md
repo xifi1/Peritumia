@@ -28,6 +28,8 @@
   <a href="docs/images/dossier-mobile.png">Voir sur mobile</a>
 </p>
 
+> **[RC5 en préparation](docs/rc5.md)** · Pour tester ces sources, vérifiez que `package.json` indique `0.1.0-rc.5`. [Construisez la RC5 sans `--docker-hub`](docs/rc5.md#essayer-la-rc5-depuis-les-sources) et [testez la migration depuis la RC4](docs/recette-rc5.md) sur une copie isolée. Le kit et l’image publiés restent en RC4.
+
 > **[RC4 en préversion](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.4)** · [Installez la RC4](#lancer) et [testez la restauration du cabinet, les droits du lecteur et la réouverture des documents](docs/recette-rc4.md) sur des dossiers fictifs. L’IA reste facultative. Vous ou l’administrateur du cabinet choisissez le modèle. Les règlements et provisions restent réservés au cabinet d’essai.
 
 ## Du dossier au courrier

@@ -38,6 +38,16 @@ const editor = {
   name: "euro-office-documentserver",
   versionInfo: office.match(/:v([\d.]+)@/)[1] + "-0",
 };
+const application = (versionInfo) => ({
+  name: "peritumia",
+  versionInfo,
+  externalRefs: [
+    {
+      referenceType: "purl",
+      referenceLocator: "pkg:npm/peritumia@" + versionInfo,
+    },
+  ],
+});
 function proxyPackages() {
   const prefix = "go.opentelemetry.io/otel/exporters/otlp/";
   return [
@@ -76,6 +86,7 @@ function fixture(t) {
   };
   const packages = {
     runtime: [
+      application(build.version),
       { name: "node", versionInfo: "24.24.0" },
       { name: "sqlcipher", versionInfo: "4.22.0" },
     ],
@@ -163,9 +174,10 @@ function fixture(t) {
         ...original.packages.filter((p) => p.name !== "libxml2"),
         ...packages,
       ];
-      const inventory = JSON.stringify({ ...original, packages });
-      put(name + ".spdx.json", inventory);
-      images[name].inventorySha256 = hash(inventory);
+      const updated = JSON.stringify({ ...original, packages });
+      if (name === "runtime") inventory = updated;
+      put(name + ".spdx.json", updated);
+      images[name].inventorySha256 = hash(updated);
       images[name].packages = packages.length;
       save();
       verifyAudit(dir, build, now);
@@ -190,6 +202,32 @@ test("Rattache chaque rapport et l’inventaire distribué à la compilation", (
   assert.throws(() => verifyAudit(dir, build, now), /Rapport euro-office/);
   put("runtime.spdx.json", "{}");
   assert.throws(verify);
+});
+
+test("Rattache le paquet npm de Peritumia à la version livrée malgré des empreintes recalculées", (t) => {
+  const { build, verifyInventory } = fixture(t);
+  const current = application(build.version);
+  const other = application("1.0.0-beta.1");
+  const container = { ...current, primaryPackagePurpose: "CONTAINER" };
+  const check = (...apps) =>
+    verifyInventory("runtime", [
+      { name: "node", versionInfo: build.native.node.slice(1) },
+      { name: "sqlcipher", versionInfo: build.native.version },
+      ...apps,
+    ]);
+  assert.throws(() => check(), /Peritumia absent/);
+  assert.throws(() => check(container), /Peritumia absent/);
+  assert.throws(() => check(other), /Version de Peritumia/);
+  assert.throws(() => check(current, other), /ambigu/);
+  assert.throws(() => check(current, current), /ambigu/);
+  for (const externalRefs of [
+    undefined,
+    other.externalRefs,
+    [...current.externalRefs, ...other.externalRefs],
+  ]) {
+    assert.throws(() => check({ ...current, externalRefs }), /Identifiant npm/);
+  }
+  check(container, current);
 });
 
 test("Revérifie Euro-Office malgré des empreintes et une liste d’images recalculées", (t) => {
