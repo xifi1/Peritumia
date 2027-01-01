@@ -17,6 +17,21 @@ PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" PERITUMIA_PROJECT="$PROJECT" PERITUMIA_APP
 PERITUMIA_ENV_FILE="$DOCKER_RESTORE_ENV" PERITUMIA_PROJECT="$PROJECT-restored" PERITUMIA_APP_PORT=18092 PERITUMIA_OFFICE_PORT=18093 ./scripts/peritumia.sh init "$@"
 printf 'Données de test isolées : %s\n' "$TEST_DIR"
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh up
+# Check the running editor database, independently of its build metadata.
+# Use peer authentication over its private socket, without reading a secret.
+editor=$(docker ps -q --filter "label=com.docker.compose.project=$PROJECT" --filter "label=com.docker.compose.service=editor")
+verified=$(docker exec -i --user postgres "$editor" psql -XAtw -h /run/postgresql -d eurooffice -v ON_ERROR_STOP=1 <<'SQL'
+SELECT current_setting('server_version_num') = '190000'
+   AND current_setting('listen_addresses') = 'localhost'
+   AND current_setting('server_encoding') = 'UTF8'
+   AND to_regclass('public.task_result') IS NOT NULL
+   AND to_regclass('public.doc_changes') IS NOT NULL
+   AND rolcanlogin AND NOT rolsuper AND NOT rolcreatedb AND NOT rolcreaterole
+   AND rolpassword LIKE 'SCRAM-SHA-256$%'
+FROM pg_authid WHERE rolname = 'eurooffice';
+SQL
+)
+[ "$verified" = t ] || { echo "Configuration PostgreSQL d’Euro-Office inattendue." >&2; exit 1; }
 # A published image may correspond to a different revision than this checkout.
 if ! grep -q '^PERITUMIA_APP_IMAGE=' "$DOCKER_TEST_ENV"; then
   # Maintenance can rebuild :local. Keep the exact running image available
@@ -38,7 +53,7 @@ for project in "$PROJECT" "$PROJECT-restored"; do
   state=$(docker inspect --format '{{.State.Status}} {{.State.ExitCode}}' "$editor")
   case "$state" in
     'exited 0'|'exited 143') ;;
-    *) printf 'Arrêt anormal d’Euro-Office (%s) : %s\n' "$project" "$state" >&2; exit 1 ;;
+    *) printf "Arrêt anormal d’Euro-Office (%s) : %s\n" "$project" "$state" >&2; exit 1 ;;
   esac
 done
 PERITUMIA_ENV_FILE="$DOCKER_TEST_ENV" ./scripts/peritumia.sh drill "$DOCKER_TEST_BACKUP" "$PERITUMIA_RECOVERY_FILE"

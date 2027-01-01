@@ -25,12 +25,12 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   const source = join(dir, "source");
   const previous = join(dir, "previous");
   const target = join(dir, "target");
-  const baseline = "0.1.0-rc.3";
+  const baseline = "0.1.0-rc.4";
   const driver = "node_modules/better-sqlite3";
   const binding = join(
     driver,
     "build/Release",
-    "peritumia-sqlcipher-" + process.versions.modules + ".node",
+    "peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
   );
   const write = (cwd, file, value) =>
     writeFileSync(join(cwd, file), JSON.stringify(value));
@@ -71,12 +71,12 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   mkdirSync(join(source, driver, "build/Release"), { recursive: true });
   write(source, driver + "/package.json", { version: native.version });
   write(source, binding, "pilote");
-  function project(cwd, version, dependency) {
+  function project(cwd, version, dependency, sqliteDriver = native) {
     const pkg = {
       name: "test",
       version,
       dependencies: {
-        "better-sqlite3": native.resolved,
+        "better-sqlite3": sqliteDriver.resolved,
         semver: dependency.resolved,
       },
     };
@@ -88,7 +88,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
       lockfileVersion: 3,
       packages: {
         "": pkg,
-        [driver]: native,
+        [driver]: sqliteDriver,
         "node_modules/semver": dependency,
       },
     });
@@ -96,12 +96,15 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   const old = pack("semver", "7.8.5");
   const current = pack("semver", "7.8.6");
   project(previous, "0.1.0-rc.1", old);
-  project(target, "0.1.0-rc.4", current);
+  project(target, "0.1.0-rc.5", current);
   assert.throws(prepare, /Version source inattendue/);
   project(previous, baseline, old);
   project(target, baseline, current);
   assert.throws(prepare, /distincte de la version de départ/);
-  project(target, "0.1.0-rc.4", current);
+  project(target, "0.1.0-rc.5", current);
+  project(previous, baseline, old, pack("better-sqlite3", "0.9.0"));
+  assert.throws(prepare, /SQLCipher différents/);
+  project(previous, baseline, old);
   prepare();
   for (const [cwd, expected] of [
     [previous, old],
@@ -130,20 +133,22 @@ test("Une archive source inconnue est refusée avant extraction et sans fuite da
   const dir = sandbox(t);
   const file = join(dir, "archive.tar.gz");
   writeFileSync(file, "contenu à ne pas afficher");
-  const result = spawnSync(
-    process.execPath,
-    [join(import.meta.dirname, "test-upgrade.mjs"), file],
-    {
-      env: { TMPDIR: dir },
-      encoding: "utf8",
-    },
-  );
-  assert.equal(result.status, 1);
-  assert.match(result.stderr, /Empreinte SHA-256/);
-  assert.doesNotMatch(
-    result.stdout + result.stderr,
-    /contenu à ne pas afficher|archive\.tar\.gz/,
-  );
+  for (const args of [[], ["0.1.0-rc.4", "--cache-only"]]) {
+    const result = spawnSync(
+      process.execPath,
+      [join(import.meta.dirname, "test-upgrade.mjs"), file, ...args],
+      {
+        env: { TMPDIR: dir },
+        encoding: "utf8",
+      },
+    );
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /Empreinte SHA-256/);
+    assert.doesNotMatch(
+      result.stdout + result.stderr,
+      /contenu à ne pas afficher|archive\.tar\.gz/,
+    );
+  }
   assert.deepEqual(readdirSync(dir), ["archive.tar.gz"]);
 });
 

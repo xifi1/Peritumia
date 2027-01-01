@@ -20,10 +20,7 @@ if (
 const corrections = {
   "busboy@1.6.0": "MIT",
   "streamsearch@1.1.0": "MIT",
-  "png-js@2.0.0": "MIT",
   "duck@0.1.12": "BSD-2-Clause",
-  "expand-template@2.0.3": "MIT",
-  "rc@1.2.8": "MIT",
 };
 const allowed = new Set([
   "MIT",
@@ -43,7 +40,18 @@ const packages = Object.entries(lock.packages)
   .map(([path, value]) => {
     const name = path.split("node_modules/").at(-1);
     const license = corrections[`${name}@${value.version}`] || value.license;
-    if (!allowed.has(license) && !(license === "MPL-2.0" && value.dev))
+    // The reviewed Mammoth dependency distributes PSF-2.0 with the package.
+    const argparse =
+      name === "argparse" &&
+      value.version === "3.0.5" &&
+      license === "PSF-2.0" &&
+      value.integrity ===
+        "sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==";
+    if (
+      !allowed.has(license) &&
+      !argparse &&
+      !(license === "MPL-2.0" && value.dev)
+    )
       throw new Error(
         `Licence à examiner : ${name}@${value.version} (${license || "absente"})`,
       );
@@ -203,6 +211,12 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
         null,
         2,
       ) + "\n";
+    if (
+      entry.reviewedLicense === "PSF-2.0" &&
+      hash(read(join(entry.path, "LICENSE"))) !==
+        "ab745c5061d1dea43a3885e5b4b6befc7e983954954775c5736debeefcdfd89b"
+    )
+      throw new Error("Licence PSF modifiée dans " + entry.path);
     if (entry.name === "@pdf-lib/standard-fonts")
       notices += "\n" + metricNotices(entry.path) + "\n";
     if (paths.length)
@@ -223,7 +237,8 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
         for (const item of files)
           notices += `\n--- ${item.name} ---\n${item.text}\n`;
       }
-    else if (supplements.packages[entry.name + "@" + entry.version]) {
+    // Fontkit ships its own MIT text alongside third-party attributions.
+    if (supplements.packages[entry.name + "@" + entry.version]) {
       const id = entry.name + "@" + entry.version;
       const { files } = supplements.packages[id];
       notices +=
@@ -234,7 +249,7 @@ if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
         if (!credits.has(file)) credits.set(file, new Set());
         credits.get(file).add(id);
       }
-    } else {
+    } else if (!paths.length) {
       // Outside the reviewed Linux targets, refer to the parent package
       // only for its own license and only when its installed version matches.
       const parent = entry.name.startsWith("@esbuild/")

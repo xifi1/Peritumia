@@ -10,18 +10,24 @@ Le [corpus XML](../legi/README.md) du dépôt correspond à l’export du **13 j
 
 Si vous avez suivi le [clonage léger](../README.md#lancer), lancez `git sparse-checkout disable` depuis le dépôt pour récupérer le corpus avant de construire l’index. Prévoyez 9,51 Go pour le corpus en plus de celui de l’index.
 
-Le répertoire `legi/` contient les XML de référence. La recherche utilise FTS5
-avec [SQLite intégré à Node.js](https://nodejs.org/api/sqlite.html). Cet index
-est distinct de la base chiffrée des dossiers. La commande
-`node -p "process.versions.sqlite"` indique la version du moteur utilisée
-par le Node.js courant. Vérifiez-la aussi dans le conteneur si l’import et
-la consultation se font sur des machines différentes.
+Le répertoire `legi/` contient les XML de référence. Depuis la RC5, l’import et
+la recherche plein texte FTS5 utilisent SQLite 3.55.0 dans le [module SQLCipher
+4.22.0 de Peritumia](../scripts/build-sqlcipher.mjs), révision `r2` avec
+[cinq correctifs FTS5](../third-party/patches/sqlite-fts5.patch). Ce module
+ouvre le corpus public sans clé. Le fichier de recherche reste au format SQLite
+standard et les index des versions précédentes restent lisibles. Les données
+privées du cabinet restent dans leur propre base chiffrée.
+
+La commande `npm run legi:import` vérifie le module natif et le compile si
+nécessaire. Prévoyez les [prérequis de compilation](developpement.md) sur
+la machine d’import. L’image Docker de l’application contient déjà le module
+compilé pour son architecture.
 
 Utilisez une [version de Node.js prise en charge](developpement.md) et lancez
 ces commandes à la racine du dépôt.
 
 ```sh
-npm ci
+npm ci --ignore-scripts
 npm run legi:import
 ```
 
@@ -120,7 +126,8 @@ dans cet index. Le site public Vercel ne contient ni ce corpus ni l’index.
 Ces vérifications fonctionnent sans télécharger le corpus complet.
 
 ```sh
-node --import tsx --test tests/legi.test.ts
+npm run db:build
+node --import tsx --test tests/legi.test.ts tests/legi-watch.test.ts
 PERITUMIA_TEST_LEGI=1 npx playwright test tests/e2e/legi.spec.ts
 ```
 

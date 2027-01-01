@@ -29,7 +29,7 @@ Si un kit de secours a été exposé, traitez toutes les sauvegardes associées 
 
 ## Contrôle des images Docker
 
-La [procédure de contrôle](docs/security/images.md) couvre Peritumia, ClamAV, Caddy et Euro-Office. Un contrôle incomplet ou une alerte élevée ou critique avec correctif disponible bloque la préparation des fichiers de publication. Les analyses [OpenVEX](docs/security/vex/README.md) documentent les conclusions applicables à une image précise et ne retirent aucune alerte du contrôle.
+La [procédure de contrôle](docs/security/images.md) couvre Peritumia, ClamAV, Caddy et Euro-Office. Dès la RC5, un contrôle incomplet ou une seule détection Grype bloque la préparation des fichiers de publication. Toutes les gravités comptent, y compris les alertes ignorées et celles sans correctif. Les analyses [OpenVEX](docs/security/vex/README.md) documentent les conclusions applicables à une image précise et ne retirent aucune alerte du contrôle.
 
 ## Limites de l’installation actuelle
 

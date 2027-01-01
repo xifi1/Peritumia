@@ -1,7 +1,8 @@
 import { PublicError } from "./public-error";
-import { DatabaseSync } from "node:sqlite";
+import { createRequire } from "node:module";
+import type { DatabaseSync, StatementSync } from "node:sqlite";
 import { readFileSync, statSync } from "node:fs";
-import { resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { z } from "zod";
 import {
   legiExportDate,
@@ -34,25 +35,76 @@ export const searchSchema = z.object({
   offset: z.coerce.number().int().min(0).max(100000).default(0),
   limit: z.coerce.number().int().min(1).max(50).default(20),
 });
-// Both the published index and the temporary import use Node's own SQLite.
-// Only the importer writes, and only to its separate working file.
-export function openLegiDatabase(path: string, mode: "read" | "build") {
-  const db = new DatabaseSync(resolve(path), {
-    readOnly: mode === "read",
-    defensive: true,
-    allowExtension: false,
+// Only expose the operations needed for the public index. In particular, a
+// better-sqlite3 statement normally exposes its entire connection via .database.
+export type LegiDatabase = Pick<DatabaseSync, "isOpen" | "exec" | "close"> & {
+  prepare(sql: string): Pick<StatementSync, "get" | "all" | "run">;
+};
+
+const require = createRequire(import.meta.url);
+const LegiDriver = require("better-sqlite3") as new (
+  file: string,
+  options: { nativeBinding: string; readonly: boolean; fileMustExist: boolean },
+) => Omit<LegiDatabase, "isOpen"> & { readonly open: boolean };
+const legiBinding = join(
+  dirname(require.resolve("better-sqlite3/package.json")),
+  "build/Release/peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
+);
+
+// No key is supplied for this public corpus. The patched driver writes standard
+// SQLite files. The encrypted cabinet never uses this entry point.
+export function openLegiDatabase(
+  path: string,
+  mode: "read" | "build",
+): LegiDatabase {
+  const file = resolve(path);
+  if (file !== file.trim()) throw new Error("Chemin d’index LEGI invalide.");
+  const db = new LegiDriver(file, {
+    nativeBinding: legiBinding,
+    readonly: mode === "read",
+    fileMustExist: mode === "read",
   });
   try {
     db.exec("PRAGMA trusted_schema=OFF");
     if (mode === "read")
       db.exec("PRAGMA query_only=ON; PRAGMA cache_size=-16000");
-    return db;
+    if (
+      db.prepare("PRAGMA cipher_version").get()?.cipher_version !==
+        "4.22.0 community" ||
+      !db
+        .prepare(
+          "SELECT sqlite_version()='3.55.0' AND sqlite_compileoption_used('ENABLE_FTS5') AS ok",
+        )
+        .get()?.ok
+    )
+      throw new Error("Moteur de recherche LEGI non conforme.");
+    // Keep the driver's defensive defaults. Neither native extension loading
+    // nor unsafeMode is part of this interface. SQL load_extension stays off.
+    return {
+      get isOpen() {
+        return db.open;
+      },
+      close() {
+        db.close();
+      },
+      exec(sql) {
+        db.exec(sql);
+      },
+      prepare(sql) {
+        const statement = db.prepare(sql);
+        return {
+          get: statement.get.bind(statement),
+          all: statement.all.bind(statement),
+          run: statement.run.bind(statement),
+        };
+      },
+    };
   } catch (error) {
     db.close();
     throw error;
   }
 }
-export function createLegiSchema(db: DatabaseSync) {
+export function createLegiSchema(db: LegiDatabase) {
   db.exec(`
     CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
     CREATE TABLE texts(id TEXT PRIMARY KEY, title TEXT NOT NULL, nature TEXT NOT NULL, state TEXT NOT NULL);
@@ -71,7 +123,7 @@ export const numberKey = (s: string) =>
     .replace(/[.\s]/g, "")
     .toUpperCase();
 export class LegiIndex {
-  constructor(public db: DatabaseSync) {}
+  constructor(public db: LegiDatabase) {}
   status(): LegiStatus {
     const meta = Object.fromEntries(
       this.db
@@ -207,11 +259,7 @@ function readLocalIndex() {
     return { index, status: index?.status() };
   } catch (error) {
     const code = (error as NodeJS.ErrnoException).code;
-    if (
-      !code?.startsWith("ERR_SQLITE_") &&
-      code !== "EACCES" &&
-      code !== "EPERM"
-    )
+    if (!code?.startsWith("SQLITE_") && code !== "EACCES" && code !== "EPERM")
       throw error;
     closeCachedIndex();
     return undefined;

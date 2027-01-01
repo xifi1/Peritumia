@@ -12,12 +12,23 @@ import {
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { checkImageComponents } from "./check-image-components.mjs";
-import { imageVex } from "./image-vex.mjs";
-import { officeReference, serviceImages } from "./image-sources.mjs";
-import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
+import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
+import { eligible, levels, names } from "./image-policy.mjs";
+import { imageVex, rootProduct } from "./image-vex.mjs";
+import {
+  officeReference,
+  officeUsesWolfi,
+  serviceImages,
+} from "./image-sources.mjs";
+import { enrichOffice, officeSources } from "./office-inventory.mjs";
+import { checkPostgresFiles } from "./pg-files.mjs";
+import {
+  inspectRuntime,
+  packageRelease,
+  usesWolfi,
+} from "./release-evidence.mjs";
 
-const names = ["runtime", "clamav", "caddy", "euro-office"];
-const levels = ["Critical", "High", "Medium", "Low", "Negligible", "Unknown"];
+export { eligible };
 const states = ["fixed", "not-fixed", "wont-fix", "unknown", ""];
 
 // Check the effective user configuration before Grype adds its built-in
@@ -34,9 +45,12 @@ export function checkFilters(config) {
 }
 
 export function summarize(report, now = Date.now()) {
+  // Grype omits ignoredMatches when there are no ignored matches.
   const { descriptor, matches, ignoredMatches = [] } = report;
   assert.equal(descriptor.name, "grype");
+  assert.match(descriptor.version, /\S/, "Version Grype absente");
   assert.equal(descriptor.db.status.valid, true);
+  assert.equal(typeof descriptor.db.status.built, "string");
   const age = now - Date.parse(descriptor.db.status.built);
   assert.ok(
     age >= -300_000 && age <= 48 * 3600_000,
@@ -60,21 +74,17 @@ export function summarize(report, now = Date.now()) {
     assert.ok(v.id && artifact.name && levels.includes(v.severity));
     assert.ok(states.includes(v.fix.state), "État de correction Grype inconnu");
     counts[v.severity]++;
-    if (v.fix.state !== "fixed") {
-      if (!v.fix.state || v.fix.state === "unknown") fixes.unknown++;
-      else fixes.unavailable++;
-      continue;
-    }
-    fixes.available++;
-    if (v.severity === "High" || v.severity === "Critical") {
-      blocking.push({
-        id: v.id,
-        severity: v.severity,
-        package: artifact.name,
-        installed: artifact.version,
-        fixedIn: v.fix.versions,
-      });
-    }
+    if (v.fix.state === "fixed") fixes.available++;
+    else if (!v.fix.state || v.fix.state === "unknown") fixes.unknown++;
+    else fixes.unavailable++;
+    blocking.push({
+      id: v.id,
+      severity: v.severity,
+      package: artifact.name,
+      installed: artifact.version,
+      fixState: v.fix.state,
+      fixedIn: v.fix.versions,
+    });
   }
   return {
     grype: descriptor.version,
@@ -84,16 +94,6 @@ export function summarize(report, now = Date.now()) {
     blocking,
     suppressed: ignoredMatches.length,
   };
-}
-
-export function eligible(images) {
-  return names.every(
-    (name) =>
-      images[name]?.blocking?.length === 0 &&
-      images[name].suppressed === 0 &&
-      images[name].database &&
-      images[name].database === images.runtime.database,
-  );
 }
 
 function run(cmd, args, options = {}) {
@@ -116,6 +116,16 @@ export function checkScannerXml(sbom) {
     versions,
     ["2.12.7+dfsg+really2.9.14-2.1+deb13u3+peritumia2"],
     "Inventaire ClamAV : paquet libxml2 avec les huit correctifs absent ou ambigu",
+  );
+}
+
+export function checkScannerCurl(sbom) {
+  assert.deepEqual(
+    sbom.packages
+      .filter((p) => p.name === "libcurl4t64")
+      .map((p) => p.versionInfo),
+    ["8.24.0-1~deb13+peritumia1"],
+    "Inventaire ClamAV : rétroportage libcurl absent ou ambigu",
   );
 }
 
@@ -182,6 +192,22 @@ export function checkEuroOffice(sbom, reference, dockerfile) {
     version,
     "Inventaire Euro-Office : version attendue " + version,
   );
+  const refs = (packages[0].externalRefs ?? []).filter(
+    (ref) => ref.referenceType === "purl",
+  );
+  assert.equal(refs.length, 1, "PURL Euro-Office absente ou ambiguë");
+  const locator = refs[0].referenceLocator;
+  assert.equal(
+    locator.split("?")[0],
+    "pkg:deb/ubuntu/euro-office-documentserver@" + version,
+    "PURL Euro-Office incohérente",
+  );
+  const arch = new URL(locator).searchParams.getAll("arch");
+  assert.ok(
+    arch.length === 1 && ["amd64", "arm64"].includes(arch[0]),
+    "Architecture du paquet Euro-Office absente ou ambiguë",
+  );
+  return arch[0];
 }
 
 // Upstream installs the ClamAV binaries outside the Debian package database.
@@ -225,32 +251,101 @@ export function includeClamAV(sbom, reference, output) {
   });
 }
 
+// Read the exact image by ID, never a tag or the editor's live volumes.
+// Keep the final newline for comparison with the hashes Syft collected.
+function officeFile(id, path) {
+  return execFileSync(
+    "docker",
+    [
+      "run",
+      "--rm",
+      "--pull=never",
+      "--network=none",
+      "--read-only",
+      "--cap-drop=ALL",
+      "--security-opt=no-new-privileges",
+      "--user=65534:65534",
+      "--entrypoint=/usr/bin/cat",
+      id,
+      path,
+    ],
+    { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] },
+  );
+}
+
+export function collectOfficeSources(sbom, arch, readInside) {
+  // Require Syft's association with the real executable before supplementing
+  // the binary entry with the version and checksum of its source tarball.
+  checkPostgresFiles(sbom);
+  enrichOffice(sbom, arch, readInside);
+  return officeSources(
+    sbom,
+    arch,
+    readInside("/usr/share/peritumia/wolfi.tsv"),
+  );
+}
+
 export function scan(name, image, reference, dir) {
   const inventory = join(dir, name + ".spdx.json");
   const results = join(dir, name + ".grype.json");
-  const id = run("docker", ["image", "inspect", "--format", "{{.Id}}", image]);
-  assert.match(id, /^sha256:[a-f0-9]{64}$/);
-  run("syft", [
-    "scan",
-    "docker:" + image,
-    "-q",
-    "-o",
-    "spdx-json=" + inventory,
+  const identity = run("docker", [
+    "image",
+    "inspect",
+    "--format",
+    "{{.Id}} {{.Os}} {{.Architecture}}",
+    image,
   ]);
+  assert.match(identity, /^sha256:[a-f0-9]{64} linux (amd64|arm64)$/);
+  const [id, , arch] = identity.split(" ");
+  // Include loose binaries and build evidence. Syft's default Docker
+  // cataloguers do not read ClamAV's vendored Rust lockfile.
+  const wolfi =
+    name === "euro-office"
+      ? officeUsesWolfi()
+      : (name === "runtime" || name === "clamav") &&
+        usesWolfi(
+          readFileSync(
+            name === "runtime"
+              ? "Dockerfile"
+              : "deploy/images/clamav/Dockerfile",
+            "utf8",
+          ),
+        );
+  run(
+    "syft",
+    [
+      "scan",
+      "docker:" + image,
+      ...(wolfi && name === "clamav"
+        ? ["--select-catalogers", "+rust-cargo-lock-cataloger"]
+        : []),
+      "-q",
+      "-o",
+      "spdx-json=" + inventory,
+    ],
+    name === "caddy" || wolfi
+      ? { env: { ...process.env, SYFT_FILE_METADATA_SELECTION: "all" } }
+      : {},
+  );
   const sbom = JSON.parse(readFileSync(inventory, "utf8"));
   assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
   assert.ok(sbom.packages.length > 1, "Inventaire vide");
-  let runtime;
+  let runtime, editorSources;
   if (name === "runtime") {
-    runtime = inspectRuntime(image, sbom);
+    runtime = inspectRuntime(image, sbom, wolfi);
     assert.equal(runtime.dockerId, id);
+    assert.equal(runtime.native.platform, "linux");
+    assert.equal(runtime.native.arch, arch === "amd64" ? "x64" : "arm64");
     assert.ok(
       sbom.packages.some(
         (p) => p.name === "node" && "v" + p.versionInfo === runtime.native.node,
       ),
     );
   } else if (name === "clamav") {
-    checkScannerXml(sbom);
+    if (!wolfi) {
+      checkScannerXml(sbom);
+      checkScannerCurl(sbom);
+    }
     const output = run("docker", [
       "run",
       "--rm",
@@ -270,9 +365,17 @@ export function scan(name, image, reference, dir) {
   } else if (name === "caddy") {
     checkCaddy(sbom);
   } else {
-    checkEuroOffice(sbom, reference);
+    if (wolfi)
+      editorSources = collectOfficeSources(sbom, arch, (path) =>
+        officeFile(id, path),
+      );
+    assert.equal(
+      checkEuroOffice(sbom, reference),
+      arch,
+      "Architecture du paquet Euro-Office différente de Docker",
+    );
   }
-  if (name === "runtime" || name === "clamav") {
+  if (name === "runtime" || name === "clamav" || editorSources) {
     writeFileSync(inventory, JSON.stringify(sbom, null, 2) + "\n");
   }
   // No --only-fixed, --ignore-* or automatic VEX exemptions. Use the same
@@ -300,8 +403,44 @@ export function scan(name, image, reference, dir) {
     reportSha256: sha256(results),
     ...result,
   };
-  if (name !== "euro-office") {
+  if (name === "euro-office") {
+    if (wolfi) {
+      assert.equal(report.distro?.name, "wolfi", "Distribution Grype absente");
+      summary.sources = editorSources;
+    }
+    rootProduct(sbom, report, arch);
+  } else {
     summary.components = checkImageComponents(name, id, sbom);
+    assert.equal(summary.components.arch, arch);
+    if (name === "runtime" || name === "clamav") {
+      assert.equal(summary.components.layout, "minimal", "Image non minimale");
+      assert.equal(
+        summary.components.distribution,
+        wolfi ? "wolfi" : undefined,
+        "Distribution différente de la recette de construction",
+      );
+      if (wolfi)
+        assert.equal(
+          report.distro?.name,
+          "wolfi",
+          "Distribution Grype absente",
+        );
+    }
+    if (name === "clamav" && wolfi) {
+      summary.sources = verifiedClamavSources(
+        sbom,
+        report,
+        summary.components,
+        readFileSync("deploy/images/clamav/Dockerfile", "utf8"),
+      );
+    } else if (name === "clamav") {
+      summary.backports = verifiedFixes(
+        sbom,
+        report,
+        summary.components,
+        readFileSync("deploy/images/clamav/Dockerfile", "utf8"),
+      );
+    }
     const vex = imageVex(name, id, sbom, report, summary.components);
     if (vex) {
       const file = join(dir, name + ".openvex.json");
@@ -309,16 +448,17 @@ export function scan(name, image, reference, dir) {
       summary.vexSha256 = sha256(file);
     }
   }
-  return { summary, runtime };
+  return { summary, runtime, arch };
 }
 
-export function markdown({ images, eligible: ready }) {
+export function markdown({ images, eligible: approved }) {
+  const ready = approved === true && eligible(images);
   const lines = [
     "## Images Docker · " + (ready ? "contrôle réussi" : "publication bloquée"),
     "",
-    "Les colonnes de gravité incluent aussi les alertes sans correctif. Chaque ligne du rapport Grype correspond à un couple paquet et avis.",
+    "La livraison exige zéro détection sur les quatre images. Chaque couple paquet et avis bloque la publication, quelle que soit sa gravité et même sans correctif.",
     "",
-    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Bloquantes | Ignorées |",
+    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Détections | Ignorées |",
     "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
   ];
   for (const name of names) {
@@ -346,8 +486,16 @@ export function markdown({ images, eligible: ready }) {
     "",
     "Les inventaires SPDX, rapports Grype et détails des blocages figurent dans l’artefact image-audit.",
     "Une correspondance ignorée par Grype bloque la publication. Elle est comptée séparément des totaux par gravité.",
-    "Les projets OpenVEX sont produits après analyse et ne retirent aucune alerte. Les contrôles des fichiers et des fonctions BusyBox figurent dans audit.json.",
+    "Les vérifications des composants et les projets OpenVEX ne retirent aucune alerte.",
   );
+  if (images.clamav?.backports?.length) {
+    lines.push(
+      "",
+      "Le rapport brut inclut " +
+        images.clamav.backports.length +
+        " avis curl et libxml2 associés à des correctifs vérifiés. Les sources et les empreintes des bibliothèques figurent dans `images.clamav.backports` de `audit.json`.",
+    );
+  }
   return lines.join("\n") + "\n";
 }
 
@@ -374,6 +522,12 @@ function main() {
       const local =
         name === "runtime" ? image : project + "-" + name + ":local";
       const result = scan(name, local, refs[name], dir);
+      if (images.runtime)
+        assert.equal(
+          result.arch,
+          images.runtime.components.arch,
+          "Architecture différente de celle de l’application",
+        );
       images[name] = result.summary;
       if (name === "runtime") runtime = result.runtime;
     } catch (error) {

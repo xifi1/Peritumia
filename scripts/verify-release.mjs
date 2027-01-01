@@ -7,11 +7,21 @@ import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { gunzipSync } from "node:zlib";
-import { archiveArgs, checkDatabaseEngines } from "./release-evidence.mjs";
-import { imageVex } from "./image-vex.mjs";
+import {
+  archiveArgs,
+  checkApplicationVersion,
+  checkDatabaseEngines,
+  usesWolfi,
+} from "./release-evidence.mjs";
+import { imageVex, rootProduct } from "./image-vex.mjs";
+import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
+import { clamavReference, officeUsesWolfi } from "./image-sources.mjs";
+import { officeSources } from "./office-inventory.mjs";
+import { names } from "./image-policy.mjs";
 import {
   checkCaddy,
   checkEuroOffice,
+  checkScannerCurl,
   checkScannerXml,
   eligible,
   summarize,
@@ -24,20 +34,29 @@ function read(dir, name) {
   return readFileSync(file);
 }
 
-export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
+export function verifyAudit(
+  dir,
+  build,
+  now = Date.now(),
+  officeDockerfile,
+  requirements = {},
+) {
   const audit = JSON.parse(read(dir, "audit.json"));
   assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
   const { images } = audit;
   assert.equal(audit.eligible, true);
-  assert.equal(eligible(images), true, "Analyse incomplète ou bloquante");
+  assert.ok(images?.runtime, "Analyse incomplète");
   assert.equal(images.runtime.id, build.dockerId);
   assert.match(build.native.sha256, /^[a-f0-9]{64}$/);
   assert.equal(build.native.platform, "linux");
   assert.ok(["arm64", "x64"].includes(build.native.arch));
-  checkDatabaseEngines(build.native);
+  const arch = build.native.arch === "x64" ? "amd64" : "arm64";
+  checkDatabaseEngines(build.native, build.version, requirements.runtimeWolfi);
   const drafts = [];
-  for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
+  const clamavWolfi = usesWolfi(requirements.clamavDockerfile ?? "");
+  for (const name of names) {
     const item = images[name];
+    assert.ok(item, "Analyse incomplète " + name);
     assert.match(item.id, /^sha256:[a-f0-9]{64}$/);
     const inventory = read(dir, name + ".spdx.json");
     const results = read(dir, name + ".grype.json");
@@ -47,11 +66,21 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
     assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
     assert.ok(sbom.packages.length > 1);
     assert.equal(sbom.packages.length, item.packages);
-    if (name === "clamav") checkScannerXml(sbom);
-    if (name === "caddy") checkCaddy(sbom);
-    if (name === "euro-office")
-      checkEuroOffice(sbom, item.reference, officeDockerfile);
+    if (name === "clamav" && !clamavWolfi) {
+      checkScannerXml(sbom);
+      if (requirements.curlBackport) checkScannerCurl(sbom);
+    }
+    if (name === "caddy") {
+      checkCaddy(sbom);
+      if (requirements.scratch)
+        assert.equal(
+          item.components?.layout,
+          "scratch",
+          "Image Caddy non minimale",
+        );
+    }
     if (name === "runtime") {
+      checkApplicationVersion(sbom, build.version);
       for (const [component, version] of [
         ["node", build.native.node.slice(1)],
         ["sqlcipher", build.native.version],
@@ -70,13 +99,68 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
       );
     }
     const report = JSON.parse(results);
-    if (name !== "euro-office") {
-      const vex = imageVex(name, item.id, sbom, report, item.components);
+    if (requirements.minimal && (name === "runtime" || name === "clamav")) {
+      assert.equal(item.components?.layout, "minimal", "Image non minimale");
       assert.equal(
-        item.components.arch,
-        build.native.arch === "x64" ? "amd64" : "arm64",
-        "Architecture différente",
+        item.components.distribution,
+        (name === "runtime" ? requirements.runtimeWolfi : clamavWolfi)
+          ? "wolfi"
+          : undefined,
+        "Distribution différente de la révision vérifiée",
       );
+      if (item.components.distribution === "wolfi")
+        assert.equal(
+          report.distro?.name,
+          "wolfi",
+          "Distribution Grype absente",
+        );
+    }
+    if (name === "clamav" && clamavWolfi) {
+      assert.equal(
+        item.reference,
+        clamavReference(requirements.clamavDockerfile),
+      );
+      assert.deepEqual(
+        item.sources,
+        verifiedClamavSources(
+          sbom,
+          report,
+          item.components,
+          requirements.clamavDockerfile,
+        ),
+        "Sources ClamAV incohérentes",
+      );
+    } else if (name === "euro-office" && officeUsesWolfi(officeDockerfile)) {
+      assert.equal(report.distro?.name, "wolfi", "Distribution Grype absente");
+      assert.deepEqual(
+        item.sources,
+        officeSources(sbom, arch, item.sources?.wolfiManifest),
+        "Sources Euro-Office incohérentes",
+      );
+    } else assert.equal(item.sources, undefined);
+    if (name === "clamav" && requirements.minimal && !clamavWolfi) {
+      assert.deepEqual(
+        item.backports,
+        verifiedFixes(
+          sbom,
+          report,
+          item.components,
+          requirements.clamavDockerfile,
+          requirements.ledger,
+        ),
+        "Correctifs ClamAV incohérents",
+      );
+    } else assert.equal(item.backports, undefined);
+    if (name === "euro-office") {
+      assert.equal(
+        checkEuroOffice(sbom, item.reference, officeDockerfile),
+        arch,
+        "Architecture du paquet Euro-Office différente de l’application",
+      );
+      rootProduct(sbom, report, arch);
+    } else {
+      const vex = imageVex(name, item.id, sbom, report, item.components);
+      assert.equal(item.components.arch, arch, "Architecture différente");
       if (vex) {
         const file = name + ".openvex.json";
         const bytes = read(dir, file);
@@ -109,6 +193,8 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
     drafts.sort(),
     "Projets OpenVEX inattendus",
   );
+  // Even a valid VEX draft or a verified backport cannot remove a match.
+  assert.ok(eligible(images), "Analyse incomplète ou bloquante");
 }
 
 export function verifyPackage(dir, commit, version, expectedTar) {
@@ -173,7 +259,26 @@ if (
     "show",
     commit + ":deploy/images/euro-office/Dockerfile",
   ).toString();
-  verifyAudit(reports, build, Date.now(), officeDockerfile);
+  // Earlier releases used Alpine for Caddy and the stock Debian libcurl.
+  // Derive the required checks from the verified commit, never the report.
+  const dockerfile = (service) =>
+    git(
+      "show",
+      commit + ":deploy/images/" + service + "/Dockerfile",
+    ).toString();
+  const clamavDockerfile = dockerfile("clamav");
+  const minimal = /^FROM scratch AS runtime$/m.test(clamavDockerfile);
+  verifyAudit(reports, build, Date.now(), officeDockerfile, {
+    runtimeWolfi: usesWolfi(git("show", commit + ":Dockerfile").toString()),
+    scratch: /^FROM scratch AS runtime$/m.test(dockerfile("caddy")),
+    curlBackport: clamavDockerfile.includes("/build/libcurl.deb"),
+    minimal,
+    ledger:
+      minimal && !usesWolfi(clamavDockerfile)
+        ? JSON.parse(git("show", commit + ":scripts/image-fixes.json"))
+        : undefined,
+    clamavDockerfile,
+  });
   console.log(
     version,
     commit,

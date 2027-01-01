@@ -36,7 +36,7 @@ Les archives chiffrées contiennent la base et son enveloppe de récupération. 
 
 ## Euro-Office
 
-`npm run office:setup` crée une configuration privée dans `.data/euro-office.json`, génère un secret JWT aléatoire et démarre une [image construite localement](../deploy/images/euro-office/Dockerfile) à partir de l’image officielle épinglée, avec les mises à jour de sécurité du système. L’éditeur écoute sur **http://127.0.0.1:8085**. Son premier démarrage peut prendre quelques minutes : `curl http://127.0.0.1:8085/healthcheck` doit répondre `true`.
+`npm run office:setup` crée une configuration privée dans `.data/euro-office.json`, génère un secret JWT aléatoire et démarre une [image construite localement](../deploy/images/euro-office/Dockerfile). En RC5, elle associe les binaires officiels d’Euro-Office à Wolfi et initialise [sa propre base PostgreSQL](rc5.md#stockage-de-léditeur). L’éditeur écoute sur **http://127.0.0.1:8085**. Son premier démarrage peut prendre quelques minutes. Vérifiez que `curl http://127.0.0.1:8085/healthcheck` répond `true`.
 
 Avec l’installation Docker Compose complète, ces adresses sont configurées automatiquement. Les indications suivantes concernent uniquement le développement avec Node sur l’hôte. Sur la machine de développement initiale, Docker utilise Colima. L’adresse de rappel est `http://host.lima.internal:3001`. Avec Docker Desktop, adapter `callbackBase` dans la configuration privée à `http://host.docker.internal:3001`. `url` doit être accessible au navigateur ET au serveur Peritumia. Redémarrer l’API après modification. Le secret partagé ne doit jamais être exposé dans le client ou versionné.
 

@@ -18,19 +18,42 @@ import Database from "better-sqlite3";
 const version = "4.22.0";
 const digest =
   "da37fa00352b7f95fbea49edbe564bceb6279ba780fe011caf6c3bf4d9807089";
+// SQLite's FTS5 fixes from 2026-12-15 to 2026-12-18. Drop these
+// backports and change the binding revision when updating SQLCipher.
+const patch = resolve(
+  import.meta.dirname,
+  "../third-party/patches/sqlite-fts5.patch",
+);
+const patchDigest =
+  "12dfa206018f0ca3da2b20fe7ee121046d669f6e5990d328923bfc61d23a89f0";
+const sha256 = (path) =>
+  createHash("sha256").update(readFileSync(path)).digest("hex");
+if (sha256(patch) !== patchDigest)
+  throw new Error("Empreinte invalide des correctifs SQLite FTS5.");
 const driver = dirname(
   createRequire(import.meta.url).resolve("better-sqlite3/package.json"),
 );
 const out = join(driver, "build/Release");
 const binding = join(
   out,
-  "peritumia-sqlcipher-" + process.versions.modules + ".node",
+  "peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
 );
 const darwin = process.platform === "darwin";
+const wolfi =
+  process.platform === "linux" && process.env.PERITUMIA_WOLFI === "1";
 
 function check(nativeBinding) {
   const db = new Database(":memory:", { nativeBinding });
   try {
+    if (wolfi) {
+      db.pragma("key = 'build-time in-memory test'");
+      if (
+        !/^OpenSSL 4\.0\.5\b/.test(
+          db.pragma("cipher_provider_version", { simple: true }),
+        )
+      )
+        throw new Error("Fournisseur OpenSSL inattendu pour SQLCipher.");
+    }
     if (
       db.pragma("cipher_version", { simple: true }) !==
         version + " community" ||
@@ -41,6 +64,19 @@ function check(nativeBinding) {
         .get().ok
     )
       throw new Error("Compilation SQLCipher non conforme.");
+    // A cached r1 build has the same SQLite version. r2 passes a typed
+    // pointer to auxiliary functions and no longer exposes an integer in SQL.
+    db.exec(
+      "CREATE VIRTUAL TABLE docs USING fts5(title); INSERT INTO docs VALUES ('recette')",
+    );
+    if (
+      !db
+        .prepare(
+          "SELECT typeof(docs)='null' AND bm25(docs)<0 AS ok FROM docs WHERE docs MATCH 'recette'",
+        )
+        .get()?.ok
+    )
+      throw new Error("Révision FTS5 inattendue.");
   } finally {
     db.close();
   }
@@ -93,9 +129,7 @@ function build(work) {
       { stdio: "inherit" },
     );
   }
-  if (
-    createHash("sha256").update(readFileSync(archive)).digest("hex") !== digest
-  )
+  if (sha256(archive) !== digest)
     throw new Error(
       "Empreinte invalide de l’archive SQLCipher. Compilation annulée.",
     );
@@ -116,6 +150,24 @@ function build(work) {
       cwd: source,
       stdio: ["ignore", "ignore", "inherit"],
     });
+  run("patch", ["-f", "-F", "0", "-p1", "-i", patch]);
+  for (const [file, expected] of Object.entries({
+    "fts5Int.h":
+      "feec7cac35969e1614c154f71865b5206efe804c9932aa573240e16a495bd21c",
+    "fts5_buffer.c":
+      "9179e2f6e9b2faf3466c072e9f83da0f68811a21e05fb0d503c4b617bf10eb75",
+    "fts5_config.c":
+      "5af01ac83d1eccb04bab4713b7fbdcaebf1349f50245e9b632051defc6dcb049",
+    "fts5_expr.c":
+      "e73efb77ceedeecb251067e643e78bafd974f9f7e3045e2887e0061d1030cf26",
+    "fts5_main.c":
+      "488ea0e9a1e50344071db20abd9866b671b9d1ef151b5903c343400e2efd77ff",
+    "fts5_index.c":
+      "47ddfb98f4af7e8a0bd663ba202f6a1e50037813c0739e50448f87dcf9f4880f",
+  })) {
+    if (sha256(join(source, "ext/fts5", file)) !== expected)
+      throw new Error("Source SQLite FTS5 non conforme après correction.");
+  }
   run("./configure", [
     "--with-tempstore=always",
     "--enable-fts5",
@@ -148,12 +200,31 @@ function build(work) {
       : ["-shared", "-Wl,-Bsymbolic"]),
     "-I" + headers,
     "-I" + work,
+    "-I" +
+      dirname(
+        createRequire(join(driver, "package.json")).resolve(
+          "node-addon-api/package.json",
+        ),
+      ),
+    "-DNAPI_VERSION=10",
+    "-DNAPI_DISABLE_CPP_EXCEPTIONS",
+    "-DNODE_API_SWALLOW_UNTHROWABLE_EXCEPTIONS",
     "-DNODE_GYP_MODULE_NAME=better_sqlite3",
     "-DBUILDING_NODE_EXTENSION",
     "-DNDEBUG",
     join(driver, "src/better_sqlite3.cpp"),
     "cipher.o",
-    ...libs,
+    ...(darwin ? [] : ["-ldl"]),
+    // Node exports its own OpenSSL symbols. Bind the Wolfi provider locally
+    // and keep it private to the SQLCipher addon.
+    ...(wolfi
+      ? [
+          "-Wl,--exclude-libs=libcrypto.a",
+          "/usr/lib/libcrypto.a",
+          "-l:libbrotlienc.so.1",
+          "-l:libbrotlidec.so.1",
+        ]
+      : libs),
     "-o",
     target,
   ]);

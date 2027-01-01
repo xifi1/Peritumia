@@ -2,15 +2,15 @@
 
 Cette installation utilise **les domaines et la messagerie choisis par chaque exploitant**. Aucun domaine Peritumia, compte SMTP ou accès IA/Openlegi n’est fourni. Le mode serveur utilise `compose.server.yaml` et le script `peritumia-server.sh`. Le profil [local](installation.md) reste réservé à la boucle locale.
 
-Réservez les versions candidates aux essais sur données fictives. Pour [passer de la RC3 à la RC4](rc4.md#passer-de-la-rc3-à-la-rc4), répétez la mise à niveau et le retour arrière sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
+Réservez les versions candidates aux essais sur données fictives. Pour [passer de la RC4 à la RC5](rc5.md#passer-de-la-rc4-à-la-rc5) ou [de la RC3 à la RC4](rc4.md#passer-de-la-rc3-à-la-rc4), répétez la mise à niveau et le retour arrière sur une copie isolée. Avant toute [mise à jour](#exploitation-mises-à-jour-et-sauvegardes), sauvegardez et testez la restauration. Conservez les volumes, le nom DNS de l’application et le kit de secours de votre installation chiffrée.
 
 Si vous venez de la bêta 6, préparez avec les membres du cabinet le [passage aux clés d’accès obligatoire depuis la bêta 7](beta7.md#avant-de-changer-de-version). Pour la [bêta 5](https://github.com/xifi1/Peritumia/blob/v0.1.0-beta.5/docs/serveur-cabinet.md), les dossiers et les sauvegardes restent en clair. Si vous avez déjà une archive, consultez la [migration](#migrer-un-cabinet-depuis-la-bêta-5) ou la [restauration](#restaurer-une-sauvegarde-chiffrée) avant le premier démarrage.
 
 ## Prérequis
 
 - Un serveur Linux AMD64 ou ARM64 avec Docker et Compose v2 récent. Pour l’image Docker Hub, nous recommandons **Compose 2.24.4 ou plus récent**. Pour dimensionner un premier essai avec l’antivirus, nous conseillons 10 Go de RAM et 20 Go libres. Mesurez la charge réelle des imports et de l’éditeur. Prévoyez de l’espace supplémentaire pour les copies de migration et de restauration.
-- Prévoyez l’accès à Docker Hub pour l’application. La [construction locale d’Euro-Office, de ClamAV et de Caddy](security/images.md) utilise les registres Docker Hub et GHCR, les dépôts Debian (sources comprises), Ubuntu et Alpine, ainsi que `archive.ubuntu.com`, `security.ubuntu.com`, `snapshot.ubuntu.com`, `proxy.golang.org` et `sum.golang.org`. Pour les correctifs XML de ClamAV, les trois serveurs Ubuntu sont essayés dans cet ordre jusqu’à réception de l’archive conforme à l’empreinte prévue. Si vous compilez aussi Peritumia depuis les sources, autorisez GitHub et npm. Cette opération peut prendre plusieurs minutes.
-- Des volumes sur disque chiffré, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
+- Pour la **RC5**, prévoyez les [accès nécessaires à la construction locale](installation.md#prérequis). Pour ClamAV et Caddy, ajoutez `www.clamav.net`, `static.crates.io`, les dépôts Alpine, `proxy.golang.org` et `sum.golang.org`. Pour la **RC4**, conservez les [prérequis du tag publié](https://github.com/xifi1/Peritumia/blob/v0.1.0-rc.4/docs/serveur-cabinet.md#prérequis).
+- Un stockage Docker chiffré, y compris la [base interne d’Euro-Office](rc5.md#stockage-de-léditeur) et les volumes, un stockage distant pour les sauvegardes et un coffre séparé hors serveur pour le kit de secours. Désignez les personnes habilitées à lancer une récupération.
 - Deux noms DNS distincts, par exemple `juridique.votre-cabinet.fr` et `office.votre-cabinet.fr`, avec des enregistrements A et, si utilisé, AAAA pointant vers le serveur. Ne publiez pas d’AAAA vers une machine inaccessible.
 - Les ports entrants TCP **80 et 443**, et éventuellement UDP 443 pour HTTP/3. Seul Caddy les publie. Express et Euro-Office restent sur le réseau interne.
 - Un service SMTP autorisant l’expéditeur choisi. Configurez les enregistrements SPF/DKIM/DMARC selon sa documentation. Les sorties vers SMTP, les autorités de certificats, les mises à jour ClamAV et les services IA/MCP choisis doivent être autorisées selon la [matrice des flux](security/exploitation.md).
@@ -21,6 +21,10 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 ## Configurer l’installation
 
 Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
+
+En cas d’extraction privée de l’archive, vérifiez que les services peuvent lire les fichiers publics montés directement depuis l’hôte (`deploy/clamd.conf`, `deploy/freshclam.conf` et `deploy/Caddyfile`). Conservez les droits privés des fichiers de configuration contenant des secrets.
+
+Pour essayer la [RC5 depuis les sources](rc5.md#essayer-la-rc5-depuis-les-sources) sur un serveur neuf, vérifiez que `package.json` indique `0.1.0-rc.5`. Laissez `PERITUMIA_APP_IMAGE` indéfinie et lancez `./scripts/peritumia-server.sh init`. L’option `--docker-hub` sélectionne encore la RC4.
 
 Avec le [kit Compose RC4](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
 
@@ -221,12 +225,12 @@ npm test
 npm run test:server
 ```
 
-Le [test serveur de la RC4](../scripts/test-server.ts) utilise deux projets Docker temporaires et les ports de boucle locale 18444 et 18445. Il emploie des clés d’accès virtuelles, un relais SMTP TLS fictif et des certificats locaux. Il ne modifie pas la confiance TLS du système et n’envoie aucun courrier réel.
+Le [test serveur](../scripts/test-server.ts) utilise deux projets Docker temporaires et les ports de boucle locale 18444 et 18445. Il emploie des clés d’accès virtuelles, un relais SMTP TLS fictif et des certificats locaux. Il ne modifie pas la confiance TLS du système et n’envoie aucun courrier réel.
 
 1. Sur le premier projet, le test crée les comptes, vérifie l’adresse, l’invitation, le cookie Secure et la récupération sur mobile. Il ouvre un document dans Euro-Office, conserve le DOCX de référence et révoque une invitation.
 2. Après arrêt du premier projet, il sauvegarde la base et la restaure sur des volumes neufs. Il contrôle l’intégrité de la base et le kit avant de démarrer la copie.
 3. Le test vérifie le refus des anciennes sessions, la reconnexion de l’administrateur et du lecteur, les rôles, la révocation de l’invitation et la réception d’un nouveau message fictif. Il compare les octets du DOCX privé avant et après restauration, vérifie le refus de lecture par le tiers et rouvre Word.
 
-Le script nettoie ses projets et son répertoire temporaire en fin d’essai. En cas d’interruption, vérifiez les ressources restantes avant de relancer. Consignez séparément les résultats du [profil local](installation.md#reproduire-la-validation-dinstallation) avec `npm run test:docker` et ceux de la [reprise fonctionnelle](recette-rc4.md), notamment les révocations postérieures au cliché.
+Le script nettoie ses projets et son répertoire temporaire en fin d’essai. En cas d’interruption, vérifiez les ressources restantes avant de relancer. Consignez séparément les résultats du [profil local](installation.md#reproduire-la-validation-dinstallation) avec `npm run test:docker` et ceux de la [reprise fonctionnelle de la RC5](recette-rc5.md), notamment les révocations postérieures au cliché.
 
 Sources : [HTTPS automatique Caddy](https://caddyserver.com/docs/automatic-https), [Express derrière un proxy](https://expressjs.com/en/guide/behind-proxies.html), [configuration SMTP Nodemailer](https://nodemailer.com/smtp), [récupération de mot de passe OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html).

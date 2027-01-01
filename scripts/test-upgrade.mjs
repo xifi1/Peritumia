@@ -21,7 +21,7 @@ import { sourceFile } from "./bundle-sources.mjs";
 import { prepareUpgradeDependencies } from "./upgrade-dependencies.mjs";
 
 const source = resolve(import.meta.dirname, "..");
-const defaultVersion = "0.1.0-rc.3";
+const defaultVersion = "0.1.0-rc.4";
 const archive =
   process.argv[2] ??
   join(
@@ -35,6 +35,8 @@ const archive =
 // version to prevent the same release from satisfying multiple runs.
 const expectedVersion = process.argv[2] ? process.argv[3] : defaultVersion;
 const digests = {
+  "0.1.0-rc.4":
+    "10a0b63a059d7526e326a99efe6c879f483b861d145f95221079c9ed80961f03",
   "0.1.0-rc.3":
     "00a3c3bf41343301a9d5beb24d7d8d30f1369c4290668de3f412292799d45f8c",
   "0.1.0-rc.2":
@@ -62,10 +64,12 @@ class Failure extends Error {}
 function check(ok, message) {
   if (!ok) throw new Failure(message);
 }
-function prepare() {
+function extractBaseline() {
   check(
-    process.argv.length <= 4 && existsSync(archive),
-    "Indiquez le chemin de l’archive source de la RC3, de la RC2, de la RC1 ou de la bêta 11.",
+    (process.argv.length <= 4 ||
+      (process.argv.length === 5 && process.argv[4] === "--cache-only")) &&
+      existsSync(archive),
+    "Indiquez le chemin de l’archive source de la RC4, de la RC3, de la RC2, de la RC1 ou de la bêta 11.",
   );
   const bytes = readFileSync(archive);
   const digest = sha256(bytes);
@@ -83,6 +87,23 @@ function prepare() {
     env: { PATH: process.env.PATH },
     stdio: ["pipe", "ignore", "pipe"],
   });
+  return baseline;
+}
+
+// This separate CI step only fetches the published, pinned dependencies.
+// Never run package scripts, database setup or a migration in this step.
+function warmCache() {
+  const baseline = extractBaseline();
+  execFileSync(
+    "npm",
+    ["ci", "--ignore-scripts", "--omit=dev", "--prefer-offline", "--no-audit", "--no-fund"],
+    { cwd: previous, stdio: "inherit", timeout: 180_000 },
+  );
+  console.log(`Cache npm préparé pour ${baseline}.`);
+}
+
+function prepare() {
+  const baseline = extractBaseline();
   const files = readFileSync(
     sourceFile(source, "scripts/application-sources.txt"),
     "utf8",
@@ -609,7 +630,8 @@ async function run() {
   );
 }
 try {
-  await run();
+  if (process.argv[4] === "--cache-only") warmCache();
+  else await run();
 } catch (error) {
   console.error(
     "Échec de la qualification.",

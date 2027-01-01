@@ -14,7 +14,7 @@ import {
   PageNumber,
 } from "docx";
 import JSZip from "jszip";
-import { DOMParser } from "@xmldom/xmldom";
+import { DOMParser, type Document as XmlDocument } from "@xmldom/xmldom";
 import {
   inspectWordTemplate,
   renderWordTemplate,
@@ -90,7 +90,7 @@ async function readPart(zip: JSZip, name: string) {
   const data = await zip.file(name)!.async("string");
   return new DOMParser().parseFromString(data, "application/xml");
 }
-function wordText(doc: globalThis.Document) {
+function wordText(doc: XmlDocument) {
   return Array.from(
     doc.getElementsByTagNameNS(ns, "t"),
     (el) => el.textContent,
@@ -213,6 +213,12 @@ test("Validation du format, du repère de contenu et des ressources du document"
   const source = await stationery();
   await assert.rejects(inspectWordTemplate(Buffer.from("texte")), /DOCX/);
   for (const [file, replace, reason] of [
+    ["word/document.xml", () => '<?xml version="1.0"?>', /DOCX/],
+    [
+      "word/document.xml",
+      (s: string) => s.replace("</w:document>", "</w:document extra>"),
+      /DOCX/,
+    ],
     [
       "word/document.xml",
       (s: string) => s.replace("{{Contenu}}", "Avant {{Contenu}}"),
@@ -385,6 +391,7 @@ test("Un papier à en-tête sans listes reçoit la partie de numérotation néce
   assert.ok(result.file("word/numbering.xml"));
   const relationships = (await readPart(result, "word/_rels/document.xml.rels"))
     .documentElement;
+  assert.ok(relationships);
   const links = Array.from(relationships.getElementsByTagName("Relationship"));
   assert.equal(
     links.filter((rel) => rel.getAttribute("Type")?.endsWith("/numbering"))
@@ -396,6 +403,7 @@ test("Un papier à en-tête sans listes reçoit la partie de numérotation néce
     links.length,
   );
   const types = (await readPart(result, "[Content_Types].xml")).documentElement;
+  assert.ok(types);
   assert.equal(
     Array.from(types.getElementsByTagName("Override")).filter(
       (o) => o.getAttribute("PartName") === "/word/numbering.xml",

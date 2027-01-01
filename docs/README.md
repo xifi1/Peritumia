@@ -2,6 +2,8 @@
 
 [Retour au projet](../README.md) · [Démo sans compte](https://peritumia.fr/demo) · [RC1](rc1.md) · [Bêta 11](beta11.md) · [Bêta 10.2](beta10.md)
 
+**0.1.0-rc.5 · En préparation** · [Construire la RC5 et migrer une copie de la RC4](rc5.md) · [Fiche de recette RC5](recette-rc5.md)
+
 **0.1.0-rc.4 · Quatrième version candidate** · [Installer la RC4 et préparer la mise à jour](rc4.md) · [Tester la reprise du cabinet](recette-rc4.md)
 
 **0.1.0-rc.3 · Troisième version candidate** · [Installer la RC3 et vérifier les accès](rc3.md) · [Fiche de recette RC3](recette-rc3.md)

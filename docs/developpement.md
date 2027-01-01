@@ -8,13 +8,17 @@ Exécutez les commandes depuis la racine du [dépôt cloné](../README.md#lancer
 
 ## Développement avec Node sur l’hôte
 
-Ces instructions s’appliquent aux sources de la [RC4](rc4.md) (`0.1.0-rc.4`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [RC3](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.3), de la [RC2](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.2), de la [RC1](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.1), de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
+Ces instructions s’appliquent aux sources de la [RC5](rc5.md) (`0.1.0-rc.5`). Pour travailler sur une version antérieure, utilisez les sources correspondantes de la [RC4](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.4), de la [RC3](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.3), de la [RC2](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.2), de la [RC1](https://github.com/xifi1/Peritumia/tree/v0.1.0-rc.1), de la [bêta 11](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.11), de la [bêta 6](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.6) ou de la [bêta 5](https://github.com/xifi1/Peritumia/tree/v0.1.0-beta.5). Avant de reprendre une base en clair, consultez le [guide de chiffrement et de migration](security/chiffrement.md).
 
 La CI utilise Node.js 24 à partir de la version 24.24.0. Un arrêt du module natif SQLCipher a été reproduit sous Node 24.19.0 sur macOS ARM64. Pour les essais locaux, utilisez la même branche que la CI ou Node 26 à partir de la version 26.7. Docker et Docker Compose servent à lancer Euro-Office. Le module SQLCipher est compilé sur votre machine.
 
-- Sur Debian ou Ubuntu, installez `build-essential`, `libssl-dev`, `tcl`, `curl` et `ca-certificates`.
+- Sur Debian ou Ubuntu, installez `build-essential`, `libssl-dev`, `tcl`, `curl`, `patch` et `ca-certificates`.
 - Sur macOS, installez les outils de développement Xcode, Tcl et OpenSSL 3. Le script reconnaît les emplacements habituels de Homebrew pour `openssl@3`.
 - Si nécessaire, indiquez le dossier contenant `node.h` dans `NODE_HEADERS` et le préfixe d’OpenSSL 3 dans `OPENSSL_PREFIX`.
+
+Depuis la RC5, le cabinet et la recherche LEGI utilisent le [module SQLCipher](../scripts/build-sqlcipher.mjs) compilé avec les [cinq correctifs FTS5](../third-party/patches/sqlite-fts5.patch) publiés du 15 au 18 décembre 2026. La compilation vérifie l’archive, les correctifs et les six sources modifiées. Elle contrôle aussi le classement des résultats et le type de curseur FTS5. Le nom du binaire comprend la révision `r2` pour éviter de réutiliser un ancien module. Les connexions restent séparées. Le cabinet exige sa clé et l’index LEGI conserve son format SQLite public. La RC4 utilisait le moteur intégré à Node pour la recherche.
+
+Le [contrôle de livraison](../scripts/probe-databases.cjs) ouvre un index LEGI fictif en lecture seule après sa création, puis un cabinet chiffré temporaire. Il relève les empreintes des modules utilisés, les versions de SQLite et les versions d’OpenSSL. Le moteur intégré à Node reste inventorié séparément.
 
 Pour une installation neuve avec des données fictives, lancez les commandes suivantes.
 
@@ -28,7 +32,7 @@ npm run dev
 
 Ouvrez **http://127.0.0.1:5173/app**. L’API de développement écoute sur `127.0.0.1:3001`. Les données de `.data/` restent séparées des volumes de l’installation Docker complète. Mettez le kit privé de secours à l’abri hors de la machine, séparément des sauvegardes.
 
-L’option `--ignore-scripts` évite notamment de télécharger le pilote précompilé pour SQLite ordinaire. `npm run db:build` vérifie l’empreinte des sources de SQLCipher Community, compile le module natif pour la version active de Node et contrôle le moteur obtenu. Pour fournir l’archive source depuis un cache, utilisez `PERITUMIA_SQLCIPHER_ARCHIVE`. Le contrôle d’empreinte reste actif.
+L’option `--ignore-scripts` empêche l’exécution automatique des scripts des paquets npm. `npm run db:build` vérifie l’empreinte des sources de SQLCipher Community, compile le module natif pour la version active de Node et contrôle le moteur obtenu. Pour fournir l’archive source depuis un cache, utilisez `PERITUMIA_SQLCIPHER_ARCHIVE`. Le contrôle d’empreinte reste actif.
 
 Les commandes `npm run db`, `npm run dev`, `npm start` et `npm test` préparent le module si nécessaire. Au premier lancement, `npm run dev` demande aussi l’initialisation. Une ancienne base en clair nécessite une migration explicite.
 
@@ -54,21 +58,26 @@ Pour les revues de code et les essais de sécurité, consultez la [grille de vé
 
 ```sh
 npm run licenses:check
-npm audit --audit-level=high
+npm audit --audit-level=low
 node --test scripts/*.test.mjs
 npm run build
 node scripts/verify-source-archive.mjs dist
 npm test
-# Préparer les paquets des anciens verrous avant les installations hors ligne.
-for dependency in dom-serializer@3.1.1 domutils@4.0.2 hono@4.13.24 semver@7.8.5; do
-  npm cache add "$dependency" --ignore-scripts
+# Préparer le cache après contrôle de chaque archive, sans exécuter ses scripts.
+for version in 0.1.0-rc.4 0.1.0-rc.3 0.1.0-rc.2 0.1.0-rc.1 0.1.0-beta.11; do
+  node scripts/test-upgrade.mjs "/chemin/peritumia-$version-source.tar.gz" "$version" --cache-only
 done
-# Chaque version de départ recompile son propre moteur SQLCipher hors ligne.
+# Les archives historiques utilisent leur propre pilote et leur propre moteur.
+# Recompiler hors ligne la 4.21.0 de la bêta 11 à la RC3 et la 4.22.0 de la RC4.
 mkdir -p releases
 export PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE="$PWD/releases/sqlcipher-4.21.0.tar.gz"
 curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 180 \
   https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v4.21.0 -o "$PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE"
+export PERITUMIA_RC4_SQLCIPHER_ARCHIVE="$PWD/releases/sqlcipher-4.22.0.tar.gz"
+curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 180 \
+  https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v4.22.0 -o "$PERITUMIA_RC4_SQLCIPHER_ARCHIVE"
 # Utiliser les archives sources publiées. Le script contrôle leurs empreintes.
+npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.4-source.tar.gz 0.1.0-rc.4
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.3-source.tar.gz 0.1.0-rc.3
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.2-source.tar.gz 0.1.0-rc.2
 npm run test:upgrade -- /chemin/peritumia-0.1.0-rc.1-source.tar.gz 0.1.0-rc.1
@@ -88,7 +97,7 @@ npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
 
-Pour la [recette RC4](recette-rc4.md), distinguez la migration depuis une archive antérieure, la restauration sur le profil local et la reprise sur le serveur HTTPS. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
+Pour la [recette RC5](recette-rc5.md), distinguez la migration depuis une archive antérieure, la restauration sur le profil local et la reprise sur le serveur HTTPS. Les essais du serveur nécessitent les images épinglées, les signatures ClamAV et les ports locaux 18444 et 18445. Le test d’installation utilise les ports 18090 à 18093 et conserve ses deux projets pour inspection. Après vérification, utilisez les commandes de nettoyage affichées par le test pour ces deux projets uniquement. Conservez les journaux de diagnostic et les fichiers privés hors de Git. Les quatre tests du stockage objet utilisent des réponses simulées.
 
 Une erreur destinée à l’écran doit utiliser `PublicError` avec un texte rédigé par l’application. Les diagnostics d’une bibliothèque, les corps de réponse et les valeurs fournies par les utilisateurs ne doivent pas être recopiés dans ce texte. Les autres erreurs reçoivent une référence d’incident. Contrôlez les refus dans `tests/security-center.test.ts` et le parcours administrateur dans `tests/e2e/security-center.spec.ts`.
 

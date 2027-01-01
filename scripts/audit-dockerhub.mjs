@@ -4,6 +4,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { checkFilters, scan } from "./audit-images.mjs";
+import { zeroFindings } from "./image-policy.mjs";
 
 const run = (binary, ...args) =>
   execFileSync(binary, args, { encoding: "utf8" }).trim();
@@ -51,7 +52,7 @@ inImage(
   "sh",
   "-ec",
   `
-  test "$(id -u)" = 1000
+  test "$(node -p 'process.getuid()')" = 1000
   for file in LICENSE NOTICE THIRD_PARTY_NOTICES.md dist/third-party-notices.txt /usr/local/share/doc/node/LICENSE; do
     test -s "$file"
   done
@@ -64,25 +65,29 @@ assert.equal(
   inImage("node", "-p", "require('./package.json').version"),
   version,
 );
-const packages = inImage(
-  "dpkg-query",
-  "-W",
-  "-f",
-  "${binary:Package}\\t${Version}\\t${source:Package}\\t${source:Version}\\n",
-);
-writeFileSync(
-  join(dir, "debian.tsv"),
-  "binary\tversion\tsource\tsource_version\n" + packages + "\n",
-);
 const { summary, runtime } = scan("runtime", image, label("url"), dir);
+const wolfi = summary.components.distribution === "wolfi";
+const inventory = wolfi ? "wolfi.tsv" : "debian.tsv";
+const packages = inImage("cat", "/usr/share/peritumia/" + inventory);
+const header = wolfi
+  ? "binary\tversion\tsource\trevision\tlicense"
+  : "binary\tversion\tsource\tsource_version";
+writeFileSync(join(dir, inventory), header + "\n" + packages + "\n");
 assert.equal(summary.id, info.Id);
 assert.equal(runtime.native.platform, "linux");
 assert.equal(runtime.native.arch, arch === "amd64" ? "x64" : "arm64");
-const report = { version, revision, arch, ...summary, native: runtime.native };
+const eligible = zeroFindings(summary);
+const report = {
+  version,
+  revision,
+  arch,
+  ...summary,
+  native: runtime.native,
+  eligible,
+};
 writeFileSync(join(dir, "audit.json"), JSON.stringify(report, null, 2) + "\n");
 console.log(report);
-assert.equal(
-  summary.blocking.length,
-  0,
-  "Correctifs élevés ou critiques disponibles",
+assert.ok(
+  eligible,
+  "Docker Hub exige une analyse complète sans détection ni correspondance ignorée",
 );

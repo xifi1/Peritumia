@@ -1,6 +1,11 @@
 FROM caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 AS upstream
+RUN apk upgrade --no-cache ca-certificates ca-certificates-bundle mailcap \
+    && test -s /etc/ssl/certs/ca-certificates.crt \
+    && test -s /etc/mime.types \
+    && test "$(stat -c %a /data/caddy)" = 1777 \
+    && test "$(stat -c %a /config/caddy)" = 1777
 
-# Keep Caddy's official entry point and standard modules. The release binary
+# Keep Caddy's official command and standard modules. The release binary
 # identifies both the source version and its Go module checksum.
 FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 ENV CGO_ENABLED=0 GOTOOLCHAIN=local GOMAXPROCS=2 \
@@ -12,10 +17,10 @@ RUN set -eu; \
     version="$(upstream-caddy version | cut -d ' ' -f1)"; \
     go mod init caddy; \
     go mod edit -require="$module@$version" \
-        -require=github.com/klauspost/compress@v1.20.5 \
+        -require=github.com/klauspost/compress@v1.21.0 \
         -require=golang.org/x/net@v0.65.0 \
         -require=github.com/smallstep/certificates@v0.31.0 \
-        -require=go.step.sm/crypto@v0.96.0 \
+        -require=go.step.sm/crypto@v0.96.1 \
         -require=github.com/go-chi/chi/v5@v5.5.0 \
         -require=go.opentelemetry.io/otel/sdk@v1.48.0 \
         -require=go.opentelemetry.io/otel/sdk/log@v1.48.0; \
@@ -45,13 +50,20 @@ RUN set -eu; \
     ./caddy list-modules > actual; \
     diff -u expected actual
 
-FROM upstream AS runtime
-# HTTPS probes run outside the proxy. Keep the official CA bundle and libcap.
-RUN apk del --no-network curl \
-    && apk upgrade --no-cache \
-    && test ! -e /usr/bin/curl && test ! -e /usr/lib/libcurl.so.4 \
-    && test -s /etc/ssl/certs/ca-certificates.crt
+# Only the static server and its resources. Compose grants NET_BIND_SERVICE
+# for the standard ports. No Alpine tools or shared libraries are needed.
+FROM scratch AS runtime
+ENV CADDY_VERSION=v2.11.9 XDG_CONFIG_HOME=/config XDG_DATA_HOME=/data
+LABEL org.opencontainers.image.licenses=Apache-2.0
+COPY --from=upstream /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+COPY --from=upstream /etc/mime.types /etc/mime.types
+COPY --from=upstream /etc/caddy/Caddyfile /etc/caddy/Caddyfile
+COPY --from=upstream /usr/share/caddy/index.html /usr/share/caddy/index.html
+COPY --from=upstream /config/ /config/
+COPY --from=upstream /data/ /data/
 COPY --from=build /build/LICENSE /usr/share/licenses/caddy/LICENSE
 COPY --from=build /build/caddy /usr/bin/caddy
-RUN setcap cap_net_bind_service=+p /usr/bin/caddy \
-    && test "$(caddy version | cut -d ' ' -f1)" = "$CADDY_VERSION"
+RUN ["/usr/bin/caddy", "version"]
+EXPOSE 80 443 443/udp 2019
+WORKDIR /srv
+CMD ["caddy", "run", "--config", "/etc/caddy/Caddyfile", "--adapter", "caddyfile"]
