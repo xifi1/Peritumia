@@ -24,9 +24,12 @@ Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au
 
 En cas d’extraction privée de l’archive, vérifiez que les services peuvent lire les fichiers publics montés directement depuis l’hôte (`deploy/clamd.conf`, `deploy/freshclam.conf` et `deploy/Caddyfile`). Conservez les droits privés des fichiers de configuration contenant des secrets.
 
-Pour essayer la [RC5 depuis les sources](rc5.md#essayer-la-rc5-depuis-les-sources) sur un serveur neuf, vérifiez que `package.json` indique `0.1.0-rc.5`. Laissez `PERITUMIA_APP_IMAGE` indéfinie et lancez `./scripts/peritumia-server.sh init`. L’option `--docker-hub` sélectionne encore la RC4.
+Sur un serveur neuf, choisissez le kit ou les sources de la RC5.
 
-Avec le [kit Compose RC4](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
+- **Kit Compose RC5.** Vérifiez la [version et l’empreinte de l’image](docker-hub.md) puis exécutez `./scripts/peritumia-server.sh init --docker-hub` depuis le kit.
+- **Sources du tag RC5.** Vérifiez [l’archive](rc5.md#essayer-la-rc5-depuis-les-sources) puis la version `0.1.0-rc.5` dans `package.json`. Laissez `PERITUMIA_APP_IMAGE` indéfinie et lancez `./scripts/peritumia-server.sh init`. Dans cette archive, `--docker-hub` sélectionne encore la RC4.
+
+Pour rester sur la RC4 avec le [kit Compose RC4](docker-hub.md#retrouver-la-rc4), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
 
 Pour **construire depuis les sources** sur un serveur neuf, placez-vous à la racine des [sources du tag RC4](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement. Lancez la commande suivante sans l’option `--docker-hub`.
 
@@ -153,7 +156,7 @@ Pour une mise à jour, vérifiez la sauvegarde et testez sa restauration avant d
 
 Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes, ses domaines, son mode de déverrouillage et ses secrets. Ne relancez pas `init`.** Adaptez les commandes au chemin du fichier privé et aux éventuels fichiers Compose supplémentaires pour les secrets et la collecte des journaux.
 
-- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.server` avec cette référence complète. Le changement de version reste manuel. Pour la RC4, [reconstruisez les services auxiliaires](security/images.md#corriger-et-revérifier) avec `docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache editor scanner-updates proxy` avant de lancer `check`. Le lanceur récupère l’image de `app` si nécessaire.
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.server` avec cette référence complète. Le changement de version reste manuel. Pour les RC4 et RC5, [reconstruisez les services auxiliaires](security/images.md#corriger-et-revérifier) avec `docker compose --env-file .env.server -f compose.server.yaml build --pull --no-cache editor scanner-updates proxy` avant de lancer `check`. Le lanceur récupère l’image de `app` si nécessaire.
 - **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les quatre images sans cache.
 
 ```sh
@@ -193,7 +196,7 @@ Avec `--manual`, fournissez une nouvelle phrase de démarrage. Pour autoriser le
 
 Les clés d’accès sont liées au nom DNS de l’application. Conservez `APP_DOMAIN` pour une reprise de service. Pour tester une restauration complète, utilisez une infrastructure isolée, un DNS de test privé, des certificats adaptés et un relais SMTP fictif. Ne modifiez pas le DNS de production pendant cet exercice. Démarrez avec `./scripts/peritumia-server.sh up` puis contrôlez les certificats, la reconnexion, les rôles, les dossiers, les originaux rattachés, l’éditeur et les exports. Les certificats Caddy peuvent être réémis par ACME selon les limites de l’autorité.
 
-Avant de rouvrir le service, [réappliquez les révocations postérieures au cliché](installation.md#contrôler-les-accès-après-restauration) et contrôlez les refus après redémarrage. Chronométrez la reprise jusqu’à l’utilisation du cabinet. La [fiche de recette RC4](recette-rc4.md) distingue la restauration de la base du rétablissement du service complet.
+Avant de rouvrir le service, [réappliquez les révocations postérieures au cliché](installation.md#contrôler-les-accès-après-restauration) et contrôlez les refus après redémarrage. Chronométrez la reprise jusqu’à l’utilisation du cabinet. La [fiche de recette RC5](recette-rc5.md) distingue la restauration de la base du rétablissement du service complet.
 
 ## Récupérer ou renouveler les clés
 

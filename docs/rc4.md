@@ -6,7 +6,7 @@ Réservez la RC4 aux données fictives. Consultez le [bilan des alertes de sécu
 
 ## Installer l’image de la RC4
 
-Sur un poste neuf, récupérez le [kit Compose RC4 et son empreinte](docker-hub.md#installation-sans-git). Vérifiez l’archive avant de la décompresser, puis contrôlez la version et l’empreinte de l’image dans `compose.docker-hub.yaml`. Dans le kit, choisissez la procédure correspondant à votre installation.
+Sur un poste neuf, récupérez le [kit Compose RC4 et son empreinte](docker-hub.md#retrouver-la-rc4). Vérifiez l’archive avant de la décompresser, puis contrôlez la version et l’empreinte de l’image dans `compose.docker-hub.yaml`. Dans le kit, choisissez la procédure correspondant à votre installation.
 
 - **Poste local.** Exécutez `./scripts/peritumia.sh install --docker-hub`. Ajoutez `--manual` dès le premier lancement pour choisir une phrase secrète. Conservez le kit de secours hors ligne, séparément des sauvegardes.
 - **Serveur HTTPS.** Sur un serveur neuf, exécutez `./scripts/peritumia-server.sh init --docker-hub`. Suivez le [guide du serveur](serveur-cabinet.md#configurer-linstallation). Si vous restaurez une sauvegarde, faites-le avant le premier démarrage.
@@ -31,7 +31,7 @@ Vérifiez que `package.json` indique `0.1.0-rc.4`. **Dans les sources du tag `v0
 1. Sur le banc RC3, préparez les deux comptes et les données de la [fiche de recette](recette-rc4.md). Enregistrez les documents, fermez Word et suspendez les saisies. Conservez les sources et images RC3, la configuration privée, les [originaux](installation.md#stockage-et-sauvegarde) et le registre des révocations.
 2. Créez une sauvegarde RC3 et restaurez-la avec la RC3 sur un autre projet vide. Contrôlez les rôles et les documents. Poursuivez uniquement sur cette copie isolée.
 3. Arrêtez la copie et passez aux fichiers du kit Compose ou aux sources de la RC4. Gardez le projet, les volumes et les secrets de la copie. Ne relancez pas `init`. Suivez la [mise à jour locale](installation.md#mettre-à-jour) ou [serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes).
-   - **Image publiée.** Indiquez [l’empreinte de la RC4](docker-hub.md#configuration-et-mises-à-jour) dans la configuration privée de la copie. Reconstruisez [les services auxiliaires](security/images.md#corriger-et-revérifier) sans cache.
+   - **Image publiée.** Indiquez [l’empreinte de la RC4](docker-hub.md#retrouver-la-rc4) dans la configuration privée de la copie. Reconstruisez [les services auxiliaires](security/images.md#corriger-et-revérifier) sans cache.
    - **Construction depuis les sources.** Retirez `PERITUMIA_APP_IMAGE` de la configuration de la copie et de son environnement. Reconstruisez les images sans cache.
 4. Reconnectez les deux comptes. Suivez la [fiche de recette](recette-rc4.md) jusqu’au redémarrage, à la restauration d’une nouvelle sauvegarde RC4 et au retour arrière. Relevez les résultats par révision et par architecture.
 

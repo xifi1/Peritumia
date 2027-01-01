@@ -33,19 +33,19 @@ test("Site public : installation sans compte ni appel API", async ({
   const release = page.getByRole("complementary", {
     name: "Disponibilité du code",
   });
-  await expect(release).toContainText("Préversion · 0.1.0-rc.4");
+  await expect(release).toContainText("Préversion · 0.1.0-rc.5");
   await expect(release).toContainText(
-    "Restaurez une sauvegarde sur une copie isolée, vérifiez les accès du lecteur et rouvrez un courrier dans Word.",
+    "Sur une copie isolée, vérifiez les accès du lecteur et rouvrez une lettre dans Word après restauration.",
   );
-  await expect(release).toContainText("Essayez la RC4 sur un dossier fictif");
+  await expect(release).toContainText("Essayez la RC5 sur un dossier fictif");
   await expect(release).toContainText(
-    "Installez la RC4 avec le kit Compose ou depuis les sources.",
+    "Installez la RC5 avec le kit Compose ou depuis les sources.",
   );
   await expect(
-    release.getByRole("link", { name: "Guide de la RC4" }),
+    release.getByRole("link", { name: "Guide de la RC5" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/rc4.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc5.md",
   );
   await expect(release).toContainText(
     "La saisie des versements reste réservée au cabinet d’essai",
@@ -54,28 +54,28 @@ test("Site public : installation sans compte ni appel API", async ({
     release.getByRole("link", { name: "explorez les onze simulations" }),
   ).toHaveAttribute("href", "/demo#parcours");
   await expect(
-    release.getByRole("link", { name: "Image Docker Hub · RC4" }),
+    release.getByRole("link", { name: "Image Docker Hub · RC5" }),
   ).toHaveAttribute(
     "href",
-    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.4",
+    "https://hub.docker.com/r/xifi1/peritumia/tags?name=0.1.0-rc.5",
   );
   await expect(
-    release.getByRole("link", { name: "Fiche d’essai RC4" }),
+    release.getByRole("link", { name: "Fiche d’essai RC5" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc4.md",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/recette-rc5.md",
   );
   await expect(
     release.getByRole("link", { name: "Guide de migration" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/blob/main/docs/rc4.md#passer-de-la-rc3-à-la-rc4",
+    "https://github.com/xifi1/Peritumia/blob/main/docs/rc5.md#passer-de-la-rc4-à-la-rc5",
   );
   await expect(
-    release.getByRole("link", { name: "Sources RC4 et empreinte SHA-256" }),
+    release.getByRole("link", { name: "Sources RC5 et empreinte SHA-256" }),
   ).toHaveAttribute(
     "href",
-    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.4",
+    "https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.5",
   );
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
@@ -404,15 +404,18 @@ test("Démo publique : entrée depuis la vitrine et choix d’installation", asy
     page.getByRole("link", { name: "clonage léger" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   const kit =
-    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.4/peritumia-0.1.0-rc.4-compose.tar.gz";
+    "https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.5/peritumia-0.1.0-rc.5-compose.tar.gz";
   await expect(
-    page.getByRole("link", { name: "kit Compose RC4", exact: true }),
+    page.getByRole("link", { name: "kit Compose RC5", exact: true }),
   ).toHaveAttribute("href", kit);
   await expect(
     page.getByRole("link", { name: "empreinte SHA-256", exact: true }),
   ).toHaveAttribute("href", kit + ".sha256");
   await expect(page.locator(".lp-install-options")).toContainText(
-    "Dans l’archive source du tag v0.1.0-rc.4, omettez --docker-hub pour construire la RC4. Cette option y sélectionne encore la RC3.",
+    "Le kit fixe l’empreinte de l’image RC5.",
+  );
+  await expect(page.locator(".lp-install-options")).toContainText(
+    "Dans l’archive source du tag v0.1.0-rc.5, omettez --docker-hub pour construire la RC5. Cette option y sélectionne encore la RC4.",
   );
   await expect(page.getByLabel("Initialisation du serveur")).toHaveText(
     "./scripts/peritumia-server.sh init --docker-hub",

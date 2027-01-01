@@ -4,7 +4,7 @@ Cette installation exécute Peritumia et Euro-Office sur votre machine. Utilisez
 
 **Choisissez le parcours correspondant à votre version.**
 
-- **RC5 en préparation · `0.1.0-rc.5`.** [Construisez la RC5 depuis les sources](rc5.md#essayer-la-rc5-depuis-les-sources) sans `--docker-hub`. Pour [tester une migration depuis la RC4](rc5.md#passer-de-la-rc4-à-la-rc5), utilisez une copie isolée.
+- **RC5 · `0.1.0-rc.5`.** [Installez la RC5 depuis son kit ou ses sources](#installation-locale-de-la-rc5). Pour [tester une migration depuis la RC4](rc5.md#passer-de-la-rc4-à-la-rc5), utilisez une copie isolée.
 - **RC4 · `0.1.0-rc.4`.** [Installez la RC4 depuis son kit ou ses sources](#installation-locale-de-la-rc4). Pour une installation existante, [répétez la migration et le retour arrière sur une copie de la RC3](rc4.md#passer-de-la-rc3-à-la-rc4).
 - **RC3 · `0.1.0-rc.3`.** [Installez la RC3 depuis son kit ou ses sources](#installation-locale-de-la-rc3). Pour une installation existante, [répétez la migration sur une copie de la RC2](rc3.md#répéter-une-mise-à-niveau-et-un-retour-arrière).
 - **RC2 · `0.1.0-rc.2`.** [Installez la RC2 depuis son kit ou ses sources](#installation-locale-de-la-rc2). Pour tester une migration, [répétez la mise à niveau et le retour arrière](rc2.md#répéter-une-mise-à-niveau-et-un-retour-arrière) sur une copie de la RC1.
@@ -23,16 +23,25 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Docker Engine ou Docker Desktop avec Docker Compose v2 ou supérieur. Pour l’image Docker Hub, nous recommandons **Compose 2.24.4 ou plus récent**. Le script accepte aussi la commande autonome `docker-compose`.
 - macOS, Linux, ou Windows avec Docker Desktop et un terminal **WSL2**. Les scripts s’exécutent dans un shell POSIX, pas directement dans PowerShell.
 - Prévoir **6 Go de RAM pour Docker** et **15 Go d’espace libre**, davantage pour les documents et sauvegardes. Euro-Office seul demande au moins 4 Go de RAM ; sa première initialisation peut prendre plusieurs minutes.
-- Pour la **RC5 depuis les sources**, prévoyez Docker Hub, GHCR, les registres et dépôts Wolfi (`cgr.dev`, `apk.cgr.dev`), GitHub et ses téléchargements, GitLab, npm et `ftp.postgresql.org` en HTTPS. La [construction d’Euro-Office](security/images.md#éditeur-euro-office) compile PostgreSQL localement.
+- Pour la **RC5**, prévoyez Docker Hub, GHCR, les registres et dépôts Wolfi (`cgr.dev`, `apk.cgr.dev`), GitHub et ses téléchargements et `ftp.postgresql.org` en HTTPS. La [construction d’Euro-Office](security/images.md#éditeur-euro-office) compile PostgreSQL localement, y compris avec le kit Compose. Pour construire aussi l’application, prévoyez GitLab et npm.
 - Pour la **RC4**, prévoyez Docker Hub, GHCR et les dépôts Ubuntu. Une compilation de l’application RC4 depuis les sources utilise aussi GitHub, Debian et npm.
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
 - Un disque chiffré pour le stockage Docker, y compris les couches inscriptibles, les volumes, les caches et les journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
+
+## Installation locale de la RC5
+
+Choisissez une seule méthode sur un poste neuf.
+
+- **Image Docker Hub.** Téléchargez le [kit Compose RC5 et son empreinte](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.5). Vérifiez `shasum -a 256 -c peritumia-0.1.0-rc.5-compose.tar.gz.sha256` avant de décompresser l’archive. Après [contrôle de l’empreinte de l’image](docker-hub.md), exécutez `./scripts/peritumia.sh install --docker-hub` à la racine du kit.
+- **Construction depuis les sources.** Récupérez et vérifiez les [sources du tag RC5](rc5.md#essayer-la-rc5-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de l’environnement et du fichier de configuration. Lancez `./scripts/peritumia.sh doctor` puis `./scripts/peritumia.sh install`. Dans les sources du tag `v0.1.0-rc.5`, `--docker-hub` sélectionne encore la RC4.
+
+Pour choisir une phrase secrète, ajoutez `--manual` à la commande d’installation dès le premier lancement. Conservez le kit de secours hors ligne, séparément des sauvegardes. Dans [votre installation](http://127.0.0.1:8090/), vérifiez la version `0.1.0-rc.5` sous « Premiers pas », puis ouvrez [le cabinet](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC5](recette-rc5.md).
 
 ## Installation locale de la RC4
 
 Sur un poste vierge, choisissez une seule des deux méthodes.
 
-- **Image Docker Hub.** [Vérifiez les empreintes du kit et de l’image](docker-hub.md), puis lancez `./scripts/peritumia.sh install --docker-hub` à la racine du kit Compose RC4.
+- **Image Docker Hub.** [Vérifiez les empreintes du kit et de l’image](docker-hub.md#retrouver-la-rc4), puis lancez `./scripts/peritumia.sh install --docker-hub` à la racine du kit Compose RC4.
 - **Construction depuis les sources.** Récupérez les [sources du tag RC4](rc4.md#essayer-la-rc4-depuis-les-sources). Vérifiez que `PERITUMIA_APP_IMAGE` est absente de votre environnement et du fichier de configuration du projet. Lancez `./scripts/peritumia.sh doctor`, puis `./scripts/peritumia.sh install`. Dans les sources du tag `v0.1.0-rc.4`, l’option `--docker-hub` sélectionne encore la RC3.
 
 Pour choisir une phrase secrète, ajoutez `--manual` à la commande d’installation dès le premier lancement. Gardez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [votre installation](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC4](recette-rc4.md).
@@ -90,6 +99,7 @@ Lisez la [procédure de mise à jour](beta11.md#avant-de-changer-de-version) ava
 Si vous avez déjà lancé `install`, passez directement à l’ouverture de l’application. Pour préparer une **installation neuve** en deux étapes, choisissez une seule commande d’initialisation.
 
 - **Sources d’une version candidate** · Exécutez `./scripts/peritumia.sh init` sans définir `PERITUMIA_APP_IMAGE`. Le premier démarrage construira la révision choisie.
+- **Image de la RC5** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC5.
 - **Image de la RC4** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC4.
 - **Image de la RC3** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC3.
 - **Image de la RC2** · Exécutez `./scripts/peritumia.sh init --docker-hub` depuis le kit Compose RC2.
@@ -300,7 +310,7 @@ Pour une installation déjà chiffrée, lisez les notes de version, enregistrez 
 
 Après un essai de restauration réussi, retirez le kit. Dans un clonage Git, exécutez `git pull --ff-only`. Avec une archive, vérifiez son empreinte avant de l’extraire dans un nouveau dossier et reprenez le fichier privé existant. **Gardez le même projet Compose, ses volumes et ses secrets. Ne relancez pas `init`.**
 
-- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.docker` avec cette référence complète. Le changement de version reste manuel. Pour la RC4, reconstruisez Euro-Office avec `docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache editor` avant le redémarrage. L’image de `app` sera téléchargée par le lanceur si nécessaire.
+- **Image Docker Hub.** Pour changer de version ou passer des sources à l’image avec un lanceur compatible, vérifiez la [référence de la version cible](docker-hub.md). Modifiez ou ajoutez une seule ligne `PERITUMIA_APP_IMAGE` dans `.env.docker` avec cette référence complète. Le changement de version reste manuel. Pour les RC4 et RC5, reconstruisez Euro-Office avec `docker compose --env-file .env.docker -f compose.yaml build --pull --no-cache editor` avant le redémarrage. L’image de `app` sera téléchargée par le lanceur si nécessaire.
 - **Construction depuis les sources.** Si `PERITUMIA_APP_IMAGE` est absent et que vous souhaitez conserver ce mode, reconstruisez les images sans cache.
 
 ```sh

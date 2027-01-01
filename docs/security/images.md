@@ -6,13 +6,13 @@ Pour installer [l’image publiée sur Docker Hub](https://hub.docker.com/r/xifi
 
 Le [kit Compose](../docker-hub.md) permet d’essayer l’image de l’application. Les images auxiliaires gardent leur propre cycle de construction. Les commandes suivantes nécessitent le dépôt avec le tag de version, Buildx avec le [stockage multiarchitecture](https://docs.docker.com/build/building/multi-platform/), une machine capable d’exécuter les deux architectures, Node.js et les [outils d’analyse du projet](../../scripts/install-image-tools.sh) dans le `PATH`. Utilisez un contexte Docker de test. Chaque construction remplace son tag local dans ce contexte.
 
-Pour la RC4, travaillez à partir des sources du tag `v0.1.0-rc.4` et de son archive vérifiée. Après les contrôles de la [CI de publication](../../.github/workflows/ci.yml), vérifiez la révision, les attestations et les empreintes des fichiers. Placez les fichiers vérifiés dans `releases/v0.1.0-rc.4/publication/`. La construction utilise uniquement cette archive.
+Pour la RC5, travaillez à partir des sources du tag `v0.1.0-rc.5` et de son archive vérifiée. Après les contrôles de la [CI de publication](../../.github/workflows/ci.yml), vérifiez la révision, les attestations et les empreintes des fichiers. Placez les fichiers vérifiés dans `releases/v0.1.0-rc.5/publication/`. La construction utilise uniquement cette archive.
 
 ```sh
 set -eu
-src=releases/v0.1.0-rc.4/publication/peritumia-0.1.0-rc.4-source.tar.gz
+src=releases/v0.1.0-rc.5/publication/peritumia-0.1.0-rc.5-source.tar.gz
 sha=$(awk 'NR == 1 {print $1}' "$src.sha256")
-out=releases/dockerhub-0.1.0-rc.4
+out=releases/dockerhub-0.1.0-rc.5
 mkdir -p "$out"
 grype db update
 for arch in arm64 amd64; do
@@ -20,17 +20,17 @@ for arch in arm64 amd64; do
   SYFT_PLATFORM="linux/$arch" node scripts/audit-dockerhub.mjs "$arch" "$out/$arch"
 done
 sh scripts/build-dockerhub.sh "$src" "$sha" multi
-tag=xifi1/peritumia:0.1.0-rc.4
-docker image save -o "$out/peritumia-0.1.0-rc.4-linux.tar" "$tag"
-gzip -n -2 "$out/peritumia-0.1.0-rc.4-linux.tar"
+tag=xifi1/peritumia:0.1.0-rc.5
+docker image save -o "$out/peritumia-0.1.0-rc.5-linux.tar" "$tag"
+gzip -n -2 "$out/peritumia-0.1.0-rc.5-linux.tar"
 PERITUMIA_APP_IMAGE="$(docker image inspect --format '{{.Id}}' "$tag")" npm run test:docker
 ```
 
 Les dossiers d’analyse doivent être neufs. Le contrôle local Docker Hub applique le seuil de zéro détection à chaque variante de l’application. La CI exige en plus trois analyses sans détection pour ClamAV, Caddy et Euro-Office. L’export local désactive les attestations Buildx et ne déclenche aucun envoi. Les attestations GitHub de l’archive source ne couvrent pas ces nouveaux binaires.
 
-Avant diffusion, vérifiez que les digests des deux manifestes du dernier build correspondent aux images analysées et que les deux rapports portent sur la même base Grype. En cas de divergence, refaites les contrôles sur les variantes finales. Conservez les sources et notices décrites dans le [guide de distribution](../legal/licensing.md), les inventaires SPDX, le kit d’installation, les empreintes et le résultat des essais. Gardez les rapports Grype bruts en interne car ils peuvent contenir des chemins locaux.
+Avant diffusion, vérifiez que les digests des deux manifestes du dernier build correspondent aux images analysées et que les deux rapports portent sur la même base Grype. En cas de divergence, refaites les contrôles sur les variantes finales. Conservez les sources et notices décrites dans le [guide de distribution](../legal/licensing.md), les inventaires SPDX, le kit d’installation, les empreintes et le résultat des essais. Gardez les rapports Grype des constructions locales en interne. Avant toute diffusion de rapports issus de la CI, contrôlez les chemins et les métadonnées pour éviter la publication de données privées.
 
-Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumia-version` et `x-peritumia-release` dans le fichier `compose.docker-hub.yaml` du kit Compose. Utilisez l’empreinte de l’index multiarchitecture. Testez le kit avant d’actualiser le dépôt, le site et le [guide Docker Hub](../docker-hub.md). Conservez le tag Git des sources intact. Dans le tag `v0.1.0-rc.4`, le lanceur avec `--docker-hub` conserve l’empreinte de la [RC3](../docker-hub.md#retrouver-la-rc3).
+Une fois les deux architectures vérifiées, mettez à jour ensemble `x-peritumia-version` et `x-peritumia-release` dans le fichier `compose.docker-hub.yaml` du kit Compose. Utilisez l’empreinte de l’index multiarchitecture. Testez le kit avant d’actualiser le dépôt, le site et le [guide Docker Hub](../docker-hub.md). Conservez le tag Git des sources intact. Dans le tag `v0.1.0-rc.5`, le lanceur avec `--docker-hub` conserve l’empreinte de la [RC4](../docker-hub.md#retrouver-la-rc4).
 
 ## Ce qui est contrôlé
 
