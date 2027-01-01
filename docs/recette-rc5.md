@@ -12,6 +12,7 @@ Créez deux liens de dépôt et révoquez le premier. Tenez un registre des rév
 
 | Contrôle | Résultat attendu |
 | --- | --- |
+| Construction Docker | Dans une copie jetable, limitez `server/vendor` et `server/vendor/office-plugins.js` au propriétaire (modes `0700` et `0600`). Construisez depuis cette copie. Le compte `node` peut lire le connecteur Word dans l’image sans pouvoir le modifier. Les modes de la copie restent inchangés. |
 | Accueil de l’installation Docker | « Premiers pas » affiche la version installée `0.1.0-rc.5`. L’empreinte SHA-256 du ZIP téléchargé correspond au fichier fourni. Le ZIP contient les sources de la révision testée. Aucune commande Docker Hub n’apparaît. |
 | Démo de l’installation | À 320 et 1 440 px de large, « Votre installation » ramène à la bonne section sans débordement horizontal. « Ouvrir l’application » mène à `/app`. |
 | Droits | Le lecteur voit le document partagé. Le dossier privé, le titre de la conversation et son repère sont absents des données reçues et de la recherche du lecteur. L’administrateur retrouve son échange. |

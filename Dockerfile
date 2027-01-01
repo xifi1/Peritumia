@@ -37,6 +37,11 @@ COPY third-party ./third-party
 COPY server ./server
 COPY shared ./shared
 COPY scripts/data-maintenance.mjs scripts/start-encrypted.mjs scripts/check-server.ts ./scripts/
+# A private checkout can have 0700 directories and 0600 files. Keep the
+# published application root-owned and readable by the unprivileged runtime.
+RUN chmod -R u=rwX,go=rX package.json LICENSE NOTICE THIRD_PARTY_NOTICES.md \
+    third-party server shared scripts dist
 USER node
+RUN test -r server/vendor/office-plugins.js && test ! -w server/vendor/office-plugins.js
 EXPOSE 3001
 CMD ["node", "--import", "tsx", "scripts/start-encrypted.mjs"]

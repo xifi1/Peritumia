@@ -179,6 +179,10 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npx playwright install --with-deps chromium
       - run: ./scripts/check-isolation.sh
+      - name: Reproduce a private source extraction before building the application
+        run: |
+          chmod 700 server/vendor
+          chmod 600 server/vendor/office-plugins.js
       - name: Test Docker installation, served sources, backup and restore
         run: npm run test:docker
         id: installation

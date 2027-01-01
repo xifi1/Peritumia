@@ -4,7 +4,9 @@ La RC5 est en préparation. **Utilisez les sources locales et des données ficti
 
 Dans la RC5, l’accueil d’une installation affiche sa propre version, ouvre l’application et donne accès aux sources de la construction Docker. Dans la démo, les commandes de navigation entre les questions s’activent une fois les scripts prêts. La vitrine publique conserve les instructions de la dernière version disponible.
 
-Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) rapprochent la version de Peritumia et son identifiant npm de l’image et des sources. Ils vérifient la référence exacte d’Euro-Office et la présence d’un seul paquet de l’éditeur à la version attendue. Toute correspondance ignorée par Grype bloque la publication. Les alertes sans correctif restent à examiner.
+L’image rend le code de l’application lisible par le compte de service, même lorsque les sources du connecteur Word ont été extraites avec des droits réservés au propriétaire. Les droits du dossier hôte et des volumes de données restent inchangés.
+
+Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) vérifient que le paquet npm de Peritumia correspond à la version des sources et de l’image. Ils vérifient la référence exacte d’Euro-Office et la présence d’un seul paquet de l’éditeur à la version attendue. Toute correspondance ignorée par Grype bloque la publication. Les alertes sans correctif restent à examiner.
 
 ## Essayer la RC5 depuis les sources
 

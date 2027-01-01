@@ -22,6 +22,8 @@ Pour un réseau privé sans DNS public ni ports accessibles à l’autorité de 
 
 Le démarrage attend que les signatures ClamAV datent de moins de sept jours. Au premier lancement, FreshClam peut devoir actualiser celles de l’image. Si le service reste indisponible, contrôlez l’heure du serveur, l’accès au miroir et les journaux de `scanner-updates`. Conservez le contrôle d’âge du moteur.
 
+En cas d’extraction privée de l’archive, vérifiez que les services peuvent lire les fichiers publics montés directement depuis l’hôte (`deploy/clamd.conf`, `deploy/freshclam.conf` et `deploy/Caddyfile`). Conservez les droits privés des fichiers de configuration contenant des secrets.
+
 Pour essayer la [RC5 depuis les sources](rc5.md#essayer-la-rc5-depuis-les-sources) sur un serveur neuf, vérifiez que `package.json` indique `0.1.0-rc.5`. Laissez `PERITUMIA_APP_IMAGE` indéfinie et lancez `./scripts/peritumia-server.sh init`. L’option `--docker-hub` sélectionne encore la RC4.
 
 Avec le [kit Compose RC4](docker-hub.md), vérifiez la version et l’empreinte, puis lancez `./scripts/peritumia-server.sh init --docker-hub` sur un serveur neuf.
