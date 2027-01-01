@@ -85,9 +85,10 @@ export function checkPublicHtml(
 export function checkSitemap(xml: string) {
   const fail = (message: string) => assert.fail(message);
   const doc = new DOMParser({
-    errorHandler: { warning: fail, error: fail, fatalError: fail },
+    onError: (_level, message) => fail(message),
   }).parseFromString(xml, "text/xml");
   const namespace = "http://www.sitemaps.org/schemas/sitemap/0.9";
+  assert.ok(doc.documentElement);
   assert.equal(doc.documentElement.localName, "urlset");
   assert.equal(doc.documentElement.namespaceURI, namespace);
   const urls = Array.from(doc.getElementsByTagNameNS(namespace, "url"));

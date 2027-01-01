@@ -4,6 +4,7 @@ import {
   checkCaddy,
   checkEuroOffice,
   checkFilters,
+  checkScannerCurl,
   eligible,
   includeClamAV,
   markdown,
@@ -13,6 +14,14 @@ import {
 const now = Date.parse("2026-12-12T12:00:00Z");
 const database = "2026-12-12T06:00:00Z";
 const names = ["runtime", "clamav", "caddy", "euro-office"];
+test("FreshClam exige exactement le rétroportage libcurl vérifié", () => {
+  const pkg = { name: "libcurl4t64", versionInfo: "8.24.0-1~deb13+peritumia1" };
+  const old = { ...pkg, versionInfo: "8.14.1-2+deb13u7" };
+  checkScannerCurl({ packages: [pkg] });
+  for (const packages of [[], [old], [old, pkg], [pkg, pkg]])
+    assert.throws(() => checkScannerCurl({ packages }), /libcurl/);
+});
+
 test("Le contrôle du proxy exige Caddy et refuse les paquets curl et libcurl", () => {
   const caddy = { name: "github.com/caddyserver/caddy/v2" };
   assert.throws(() => checkCaddy({ packages: [] }), /module principal/);
@@ -177,13 +186,42 @@ test("Euro-Office exige le paquet unique de la version et de l’image épinglé
   const ref =
     "ghcr.io/euro-office/documentserver:v9.12.34@sha256:" + "a".repeat(64);
   const source = "FROM " + ref + "\n";
+  const purl = "pkg:deb/ubuntu/euro-office-documentserver@9.12.34-0";
+  const packageRef = (query) => ({
+    referenceType: "purl",
+    referenceLocator: purl + "?" + query,
+  });
   const editor = {
     name: "euro-office-documentserver",
     versionInfo: "9.12.34-0",
+    externalRefs: [packageRef("arch=amd64&distro=ubuntu-24.04")],
   };
   const check = (packages, reference = ref) =>
     checkEuroOffice({ packages }, reference, source);
-  check([{ name: "other" }, editor]);
+  assert.equal(check([{ name: "other" }, editor]), "amd64");
+  assert.equal(
+    check([
+      {
+        ...editor,
+        externalRefs: [packageRef("distro=ubuntu-24.04&arch=arm64")],
+      },
+    ]),
+    "arm64",
+  );
+  for (const externalRefs of [
+    undefined,
+    [],
+    [packageRef("arch=arm64"), packageRef("arch=amd64")],
+    [packageRef("arch=x86_64")],
+    [packageRef("distro=ubuntu-24.04")],
+    [packageRef("arch=amd64&arch=amd64")],
+    [packageRef("arch=amd64&arch=arm64")],
+    [{ referenceType: "purl", referenceLocator: purl + "~rc1?arch=amd64" }],
+  ])
+    assert.throws(
+      () => check([{ ...editor, externalRefs }]),
+      /PURL Euro-Office|Architecture du paquet Euro-Office/,
+    );
   for (const packages of [
     [],
     [{ name: editor.name + "-other" }],

@@ -64,9 +64,11 @@ class Failure extends Error {}
 function check(ok, message) {
   if (!ok) throw new Failure(message);
 }
-function prepare() {
+function extractBaseline() {
   check(
-    process.argv.length <= 4 && existsSync(archive),
+    (process.argv.length <= 4 ||
+      (process.argv.length === 5 && process.argv[4] === "--cache-only")) &&
+      existsSync(archive),
     "Indiquez le chemin de l’archive source de la RC4, de la RC3, de la RC2, de la RC1 ou de la bêta 11.",
   );
   const bytes = readFileSync(archive);
@@ -85,6 +87,23 @@ function prepare() {
     env: { PATH: process.env.PATH },
     stdio: ["pipe", "ignore", "pipe"],
   });
+  return baseline;
+}
+
+// This separate CI step only fetches the published, pinned dependencies.
+// Never run package scripts, database setup or a migration in this step.
+function warmCache() {
+  const baseline = extractBaseline();
+  execFileSync(
+    "npm",
+    ["ci", "--ignore-scripts", "--omit=dev", "--prefer-offline", "--no-audit", "--no-fund"],
+    { cwd: previous, stdio: "inherit", timeout: 180_000 },
+  );
+  console.log(`Cache npm préparé pour ${baseline}.`);
+}
+
+function prepare() {
+  const baseline = extractBaseline();
   const files = readFileSync(
     sourceFile(source, "scripts/application-sources.txt"),
     "utf8",
@@ -611,7 +630,8 @@ async function run() {
   );
 }
 try {
-  await run();
+  if (process.argv[4] === "--cache-only") warmCache();
+  else await run();
 } catch (error) {
   console.error(
     "Échec de la qualification.",

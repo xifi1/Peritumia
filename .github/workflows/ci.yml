@@ -20,7 +20,7 @@ concurrency:
 jobs:
   tests:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,7 +29,7 @@ jobs:
             /*
             !/legi/
           sparse-checkout-cone-mode: false
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.CI_NODE_VERSION }}
           cache: npm
@@ -48,25 +48,24 @@ jobs:
         run: npm test
       - name: Test upgrades from RC4, RC3, RC2, RC1 and beta 11, encrypted restore and rollback
         run: |
-          # Older lockfiles need these exact tarballs during offline restores.
-          for dependency in dom-serializer@3.1.1 domutils@4.0.2 hono@4.13.24 semver@7.8.5; do
-            npm cache add "$dependency" --ignore-scripts
-          done
-          # Only beta 11 through RC3 need this older engine. RC4 shares the
-          # current SQLCipher binding after driver and builder verification.
+          # Recompile each older release against its own driver and source.
           export PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE="$RUNNER_TEMP/sqlcipher-4.21.0.tar.gz"
           curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 180 \
             https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v4.21.0 -o "$PERITUMIA_PREVIOUS_SQLCIPHER_ARCHIVE"
+          export PERITUMIA_RC4_SQLCIPHER_ARCHIVE="$RUNNER_TEMP/sqlcipher-4.22.0.tar.gz"
+          curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 180 \
+            https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v4.22.0 -o "$PERITUMIA_RC4_SQLCIPHER_ARCHIVE"
           for version in 0.1.0-rc.4 0.1.0-rc.3 0.1.0-rc.2 0.1.0-rc.1 0.1.0-beta.11; do
             file="peritumia-$version-source.tar.gz"
             curl --fail --silent --show-error --location --proto '=https' --retry 3 --max-time 120 \
               "https://github.com/xifi1/Peritumia/releases/download/v$version/$file" -o "$RUNNER_TEMP/$file"
+            node scripts/test-upgrade.mjs "$RUNNER_TEMP/$file" "$version" --cache-only
             npm run test:upgrade -- "$RUNNER_TEMP/$file" "$version"
           done
       - run: npx playwright install --with-deps chromium
       - name: Test the public site, consent, catalogue and demo across six viewports
         run: npm run test:site -- --forbid-only --output=test-results/site
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: failure()
         with:
           name: public-site-screenshots
@@ -92,7 +91,7 @@ jobs:
             /*
             !/legi/
           sparse-checkout-cone-mode: false
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.CI_NODE_VERSION }}
           cache: npm
@@ -128,7 +127,7 @@ jobs:
             echo "::endgroup::"
           done
           exit "$status"
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: failure()
         with:
           name: application-journeys-${{ matrix.shard }}
@@ -172,7 +171,7 @@ jobs:
             /*
             !/legi/global/
           sparse-checkout-cone-mode: false
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.CI_NODE_VERSION }}
           cache: npm
@@ -204,7 +203,7 @@ jobs:
         run: npm run release:verify -- evidence image-audit
       - name: Retain the tested source package and inventory
         if: steps.audit.outputs.eligible == 'true'
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: peritumia-release
           path: evidence/

@@ -1,4 +1,4 @@
-FROM clamav/clamav:1.5.5-debian@sha256:486d0e5f2f54efe773304043ea26b74b1e4d64d7d22c54b32e596ad3634c58fd AS upstream
+FROM clamav/clamav:1.5.5-debian@sha256:e5e9d956ed5e67841bb82c082f65ffd0057b15d70cbcf3a4524ce2f2ce8fd72e AS upstream
 
 # Trixie's libxml2.so.2 is still based on 2.9.14. Rebuild the native Debian
 # package with Canonical's backports (USN-8456-1, USN-8787-1, USN-8910-1).
@@ -13,6 +13,61 @@ RUN set -eu; \
     apt-get source --only-source libxml2=2.12.7+dfsg+really2.9.14-2.1+deb13u3; \
     echo "4fe913dec8b1ab89d13b489b419a8203176ea39e931eaa0d25b17eafb9c279e9  libxml2_2.12.7+dfsg+really2.9.14.orig.tar.xz" | sha256sum -c -; \
     echo "3b6d265f482d6a8fbe3c056d2006fb3b563b4a838f7258b388ac5f0b29206921  libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3.debian.tar.xz" | sha256sum -c -
+# Build the Debian curl source on trixie. Never enable a testing/unstable
+# binary repository. Keep the Debian SONAME and symbol versioning that
+# FreshClam links to. The pool can discard a superseded source release.
+RUN <<'CURL_SOURCE'
+set -eu
+while read -r file sha snapshot; do
+    verified=0
+    for url in "https://deb.debian.org/debian/pool/main/c/curl/$file" \
+               "https://snapshot.debian.org/file/$snapshot"; do
+        if curl -fsSL --proto '=https' --retry 2 --max-time 120 -o "$file.part" "$url" &&
+           echo "$sha  $file.part" | sha256sum -c -; then
+            mv "$file.part" "$file"
+            verified=1
+            break
+        fi
+    done
+    test "$verified" = 1
+done <<'SOURCES'
+curl_8.24.0-1.dsc 385d98a3d2bf5acc2412f6f3dfb47b6b0580891cf9df7b862cbeab52faa3f654 93f18d20c626bb1bed2d050856a9910273afae0c
+curl_8.24.0.orig.tar.gz 879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4 d2761afde3874cb4b756d5692eff5120630f3b62
+curl_8.24.0.orig.tar.gz.asc 4ea7ca97fb13b041ba29feaa635584d4b44827075bb8849dd0bb91cd87f3fac1 b286c65c7216175678e23dafb573cb19e7d9b3ac
+curl_8.24.0-1.debian.tar.xz f9f9c94af8e10821081b32dc2940243ecd0c25ec37d34bb62e34a2d01569ea20 89fbcd2f6cd4df52e3f3482afc24e1a372cab1ae
+SOURCES
+dpkg-source -x curl_8.24.0-1.dsc
+cd curl-8.24.0
+# HTTP/3 needs newer ngtcp2 and nghttp3 than stable provides. Keep HTTP/2
+# and HTTPS, and let dpkg-shlibdeps compute dependencies on the actual ABI.
+grep -q -- '--with-ngtcp2 --with-nghttp3' debian/rules
+sed -i 's/--with-ngtcp2 --with-nghttp3/--without-ngtcp2 --without-nghttp3/' debian/rules
+sed -i -e '/^ *libngtcp2-/d' -e '/^ *libnghttp3-dev/d' \
+       -e 's/^Depends: libnghttp3-9 .*,$/Depends:/' debian/control
+DEBIAN_FRONTEND=noninteractive apt-get -y --no-install-recommends build-dep -Pnocheck .
+CURL_SOURCE
+RUN --network=none <<'CURL_BUILD'
+set -eu
+cd curl-8.24.0
+test "$(dpkg-parsechangelog -SVersion)" = 8.24.0-1
+# FreshClam fetches its databases using HTTP(S). No directory service,
+# delegated credentials or SSH transfers are needed by this image.
+sed -i -e 's/--with-gssapi=\/usr/--without-gssapi/' \
+       -e 's/--with-lber-lib=lber/--disable-ldap --disable-ldaps/' \
+       -e 's/--with-libssh2/--without-libssh2/' debian/rules
+{
+    echo "curl (8.24.0-1~deb13+peritumia1) trixie; urgency=high"
+    echo
+    echo "  * Backport for FreshClam without HTTP/3, LDAP, GSSAPI or SSH."
+    echo
+    echo " -- Peritumia <build@peritumia.invalid>  Fri, 01 Jan 2027 00:00:00 +0000"
+    echo
+    cat debian/changelog
+} > ../curl-changelog
+mv ../curl-changelog debian/changelog
+DEB_BUILD_OPTIONS=nocheck dpkg-buildpackage -B -Pnocheck -us -uc -j3
+mv ../libcurl4t64_*_"$(dpkg --print-architecture)".deb /build/libcurl.deb
+CURL_BUILD
 # Mirrors may drop superseded releases. Keep the dated snapshot as a fallback.
 RUN <<'NOBLE'
 set -eu
@@ -86,6 +141,7 @@ FROM upstream AS runtime
 # Upgrade glibc, shadow and zstd (DSA-6657-1). Inherit ClamAV's users,
 # signatures, entrypoint and ownership of /var/lib/clamav from upstream.
 RUN --mount=type=bind,from=build,source=/build/libxml2.deb,target=/tmp/libxml2.deb \
+    --mount=type=bind,from=build,source=/build/libcurl.deb,target=/tmp/libcurl.deb \
     set -eu; \
     . /etc/os-release; test "$VERSION_CODENAME" = trixie; \
     apt-get -o APT::Update::Error-Mode=any update; \
@@ -94,9 +150,32 @@ RUN --mount=type=bind,from=build,source=/build/libxml2.deb,target=/tmp/libxml2.d
     candidate="$(LC_ALL=C apt-cache policy libxml2 | awk '/Candidate:/ {print $2}')"; \
     test "$candidate" = "${version%+peritumia2}" || { echo "Review libxml2 backports for Debian $candidate" >&2; exit 1; }; \
     dpkg --compare-versions "$version" gt "$(dpkg-query -W -f='${Version}' libxml2)"; \
+    curl_version=8.24.0-1~deb13+peritumia1; \
+    test "$(dpkg-deb -f /tmp/libcurl.deb Version)" = "$curl_version"; \
+    candidate="$(LC_ALL=C apt-cache policy libcurl4t64 | awk '/Candidate:/ {print $2}')"; \
+    test "$candidate" = 8.14.1-2+deb13u7 || { echo "Review libcurl backport for Debian $candidate" >&2; exit 1; }; \
+    DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --with-new-pkgs --no-install-recommends --no-remove; \
     DEBIAN_FRONTEND=noninteractive apt-get install -y \
       -o Dpkg::Options::=--path-include=/usr/share/doc/libxml2/changelog.Debian.gz \
-      --only-upgrade --no-install-recommends --no-remove libc6 libc-bin login.defs passwd libzstd1 /tmp/libxml2.deb; \
+      --only-upgrade --no-install-recommends --no-remove /tmp/libcurl.deb /tmp/libxml2.deb; \
+    test "$(dpkg-query -W -f='${Version}' libcurl4t64)" = "$curl_version"; \
+    # Limit removal to unneeded dependencies of the old curl package.
+    unused="$(LC_ALL=C apt-get -s autoremove | awk '$1=="Remv" {print $2}')"; \
+    for pkg in $unused; do \
+      case "$pkg" in \
+        krb5-locales|libgssapi-krb5-2|libkrb5-3|libcom-err2|librtmp1|libgnutls30t64|libp11-kit0|libffi8|libk5crypto3|libkeyutils1|libkrb5support0|libldap-common|libldap2|libnghttp3-9|libsasl2-2|libsasl2-modules|libsasl2-modules-db|libssh2-1t64|libtasn1-6|libsqlite3-0) ;; \
+        *) echo "Review unused dependency: $pkg" >&2; exit 1 ;; \
+      esac; \
+    done; \
+    DEBIAN_FRONTEND=noninteractive apt-get -y autoremove; \
+    dpkg-deb -x /tmp/libcurl.deb /tmp/rebuilt; \
+    curl_lib="$(ldd "$(command -v freshclam)" | awk '$1 == "libcurl.so.4" {print $3}')"; \
+    test -f "$curl_lib"; \
+    cmp "$curl_lib" "/tmp/rebuilt$(readlink -f "$curl_lib")"; \
+    for engine in freshclam clamd clamscan clamdscan sigtool; do \
+      LD_BIND_NOW=1 "$engine" --version; \
+    done; \
+    if ldd "$(command -v freshclam)" | grep -Eq 'lib(ldap|gssapi|krb5|sasl|ssh)|not found'; then exit 1; fi; \
     test "$(dpkg-query -W -f='${Version}' libxml2)" = "$version"; \
     test -s /usr/share/doc/libxml2/copyright; \
     test "$(zcat /usr/share/doc/libxml2/changelog.Debian.gz | sed '/^ -- /q' | grep -c '^    - CVE-2026-')" = 8; \

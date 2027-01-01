@@ -64,36 +64,40 @@ export function inspectRuntime(image, sbom) {
       "--read-only",
       "--cap-drop",
       "ALL",
+      "--tmpfs",
+      "/tmp:rw,noexec,nosuid,nodev,size=32m,mode=1777",
       dockerId,
       "node",
+      "--import",
+      "tsx",
       "-e",
-      [
-        "const fs=require('node:fs');",
-        "for(const tool of ['npm','npx','corepack','yarn','yarnpkg'])for(const dir of process.env.PATH.split(':'))if(fs.existsSync(dir+'/'+tool))throw Error('Unexpected '+tool);",
-        "const binding='./node_modules/better-sqlite3/build/Release/peritumia-sqlcipher-'+process.versions.modules+'.node';",
-        "const db=require('better-sqlite3')(':memory:',{nativeBinding:require('node:path').resolve(binding)});",
-        "const sha256=require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync(binding)).digest('hex');",
-        "const legi=new (require('node:sqlite').DatabaseSync)(':memory:');",
-        "const probe=engine=>engine.prepare(\"SELECT sqlite_version() AS version, sqlite_compileoption_used('ENABLE_FTS5') AS fts5\").get();",
-        "const sqlite={cabinet:probe(db),legi:probe(legi)};",
-        "const appVersion=require('./package.json').version;",
-        "console.log(JSON.stringify({appVersion,version:db.pragma('cipher_version',{simple:true}).split(' ')[0],sqlite,sha256,node:process.version,platform:process.platform,arch:process.arch}));",
-        "db.close();legi.close();",
-      ].join(""),
+      read("scripts/probe-databases.cjs"),
     ),
   );
   // A standalone audit may inspect an older image than the checkout.
   checkApplicationVersion(sbom, appVersion);
   const sqlSource = read("scripts/build-sqlcipher.mjs");
   assert.match(native.version, /^\d+\.\d+\.\d+$/);
-  checkDatabaseEngines(native);
+  checkDatabaseEngines(native, appVersion);
   assert.ok(sqlSource.includes('const version = "' + native.version + '"'));
   const digest = sqlSource.match(/const digest =\s*"([a-f0-9]{64})"/)[1];
+  let sourceInfo;
+  if (appVersion !== "0.1.0-rc.4") {
+    const hash = native.fts5PatchSha256;
+    assert.ok(
+      sqlSource.includes('"' + hash + '"'),
+      "Correctifs FTS5 inattendus",
+    );
+    sourceInfo =
+      "SQLCipher r1 with SQLite FTS5 backports for CVE-2026-154739 and CVE-2026-154740. Patch SHA256 " +
+      hash;
+  }
   const sql = "SPDXRef-Peritumia-SQLCipher";
   sbom.packages.push({
     SPDXID: sql,
     name: "sqlcipher",
     versionInfo: native.version,
+    sourceInfo,
     downloadLocation:
       "https://codeload.github.com/sqlcipher/sqlcipher/tar.gz/refs/tags/v" +
       native.version,
@@ -119,7 +123,7 @@ export function inspectRuntime(image, sbom) {
   return { dockerId, native };
 }
 
-export function checkDatabaseEngines(native) {
+export function checkDatabaseEngines(native, appVersion = version) {
   assert.equal(native.version, "4.22.0", "Version SQLCipher inattendue");
   assert.deepEqual(
     native.sqlite?.cabinet,
@@ -128,6 +132,40 @@ export function checkDatabaseEngines(native) {
   );
   assert.equal(native.sqlite?.legi?.fts5, 1, "FTS5 absent de SQLite pour LEGI");
   assert.match(native.sqlite.legi.version, /^3\.\d+\.\d+$/);
+  // Published RC4 records predate the shared r1 binding and OpenSSL evidence.
+  if (appVersion === "0.1.0-rc.4") return;
+  assert.deepEqual(
+    native.sqlite.legi,
+    native.sqlite.cabinet,
+    "Moteur SQLite de LEGI inattendu",
+  );
+  assert.match(native.sha256, /^[a-f0-9]{64}$/);
+  assert.equal(
+    native.legiBindingSha256,
+    native.sha256,
+    "Module LEGI différent du cabinet",
+  );
+  assert.match(
+    native.sqlite.node ?? "",
+    /^3\.\d+\.\d+$/,
+    "Version SQLite de Node absente",
+  );
+  const patch = readFileSync("third-party/patches/sqlite-fts5.patch");
+  assert.equal(
+    native.fts5PatchSha256,
+    createHash("sha256").update(patch).digest("hex"),
+    "Empreinte des correctifs FTS5 incohérente",
+  );
+  assert.match(
+    native.openssl?.node ?? "",
+    /^3\.\d+\.\d+\b/,
+    "Version OpenSSL de Node absente",
+  );
+  assert.match(
+    native.openssl?.cabinet ?? "",
+    /^OpenSSL 3\.\d+\.\d+\b/,
+    "Version OpenSSL du cabinet absente",
+  );
 }
 
 // Assemble the same scoped tree for packaging and independent comparison.
@@ -280,6 +318,9 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "scripts/bundle-sources.mjs",
     "docs/security/images.md",
     "scripts/install-image-tools.sh",
+    "scripts/probe-databases.cjs",
+    "scripts/build-sqlcipher.mjs",
+    "third-party/patches/sqlite-fts5.patch",
     "scripts/peritumia.sh",
     "scripts/backup-cabinet.mjs",
     "scripts/release-evidence.mjs",

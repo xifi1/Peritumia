@@ -1,4 +1,4 @@
-// Private application data only. The optional public LEGI corpus stays on node:sqlite.
+// Keyed databases for private data. LEGI uses a separate, unkeyed connection.
 import Database from "better-sqlite3";
 import { closeSync, existsSync, lstatSync, openSync, rmSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -10,7 +10,7 @@ const nativeBinding = join(
   dirname(
     createRequire(import.meta.url).resolve("better-sqlite3/package.json"),
   ),
-  "build/Release/peritumia-sqlcipher-" + process.versions.modules + ".node",
+  "build/Release/peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
 );
 
 function rawKey(key) {

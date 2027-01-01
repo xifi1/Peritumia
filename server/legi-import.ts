@@ -2,7 +2,6 @@ import "dotenv/config";
 import { z } from "zod";
 import { legiExportDate } from "../shared/legi";
 import { compareLegiImport } from "./legi-changes";
-import type { DatabaseSync } from "node:sqlite";
 import {
   closeSync,
   existsSync,
@@ -17,6 +16,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import {
   createLegiSchema,
+  type LegiDatabase,
   LegiIndex,
   legiDbPath,
   numberKey,
@@ -64,7 +64,7 @@ export async function importLegi(
   }
   const temp = `${destination}.building`,
     progressPath = `${destination}.progress.json`;
-  let db: DatabaseSync | undefined;
+  let db: LegiDatabase | undefined;
   const progress = {
     phase: "Indexation des articles",
     articles: 0,

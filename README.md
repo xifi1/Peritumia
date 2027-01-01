@@ -65,7 +65,7 @@
 - **Reprise du cabinet.** [Passez de la RC3 à la RC4](docs/rc4.md#passer-de-la-rc3-à-la-rc4) sur une copie isolée. Restaurez une sauvegarde chiffrée, puis vérifiez les accès et les liens révoqués. Pour revenir en arrière, restaurez la sauvegarde initiale avec la RC3 sur des volumes vides.
 - **Documents et pièces.** Enregistrez une lettre dans Word, rouvrez-la et comparez ses exports DOCX et PDF. [Vérifiez aussi l’original d’une pièce](docs/recette-rc4.md#vérifier-les-résultats) et les limites d’accès d’un lecteur.
 - **Sécurité des images.** La RC4 met à jour SQLCipher et les dépendances de Caddy et d’Euro-Office. L’antivirus intègre huit correctifs XML. [Consultez les contrôles par image](docs/security/images.md) avant de mettre à jour votre installation.
-- **Recherche juridique.** La [bibliothèque LEGI locale](docs/bibliotheque-legi.md) utilise le moteur SQLite de Node. Lors d’une reconstruction, Peritumia vérifie le nouvel index de recherche avant de remplacer le précédent.
+- **Recherche juridique.** La [bibliothèque LEGI locale](docs/bibliotheque-legi.md) utilise le moteur SQLite corrigé du module SQLCipher. Son index public reste au format SQLite standard, séparé de la base chiffrée du cabinet. Lors d’une reconstruction, Peritumia vérifie le nouvel index de recherche avant de remplacer le précédent.
 
 [Onze simulations sans installation](https://peritumia.fr/demo#parcours) · [Douze parcours sans clé IA](docs/recette-rc1.md) · [Revue des parcours et précautions](docs/legal/revue-globale.md)
 

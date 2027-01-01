@@ -32,7 +32,9 @@ function purl(pkg) {
     "PURL",
   ).referenceLocator;
 }
-function rootProduct(sbom, report, arch) {
+// Euro-Office has no OpenVEX rules. Its OCI identity still has to match
+// the platform and the Grype manifest, just like the other images.
+export function rootProduct(sbom, report, arch) {
   const edge = one(
     sbom.relationships.filter(
       (r) =>

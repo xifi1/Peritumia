@@ -96,6 +96,48 @@ test("Les profils Compose utilisent exclusivement les dérivés locaux attendus"
   service(server, "scanner-updates", "clamav");
 });
 
+test("Les quatre archives Debian de curl exigent une empreinte vérifiée, même sur le miroir de secours", (t) => {
+  const fetch = readFileSync("deploy/images/clamav/Dockerfile", "utf8")
+    .replaceAll("\r\n", "\n")
+    .split("RUN <<'CURL_SOURCE'\n")[1]
+    .split("\ndpkg-source -x ")[0];
+  const files = fetch
+    .split("done <<'SOURCES'\n")[1]
+    .split("\nSOURCES")[0]
+    .split("\n")
+    .map((line) => line.split(" ")[0]);
+  assert.equal(files.length, 4);
+  const digest = createHash("sha256").update("verified").digest("hex");
+  const script = `
+curl() {
+  while [ "$1" != "-o" ]; do shift; done
+  case "$3" in
+    https://deb.debian.org/*) printf corrupt > "$2" ;;
+    https://snapshot.debian.org/*)
+      if [ "$2" = "$BAD.part" ]; then printf invalid > "$2"
+      else printf verified > "$2"; fi ;;
+    *) return 1 ;;
+  esac
+}
+${fetch.replace(/ [a-f0-9]{64} /g, " " + digest + " ")}
+`;
+  const run = (bad = "") => {
+    const dir = mkdtempSync(join(tmpdir(), "peritumia-curl-"));
+    t.after(() => rmSync(dir, { recursive: true, force: true }));
+    // If both mirrors fail, a stale non-empty file must not count as a success.
+    if (bad) writeFileSync(join(dir, bad), "stale");
+    execFileSync("sh", ["-c", script], {
+      cwd: dir,
+      env: { PATH: process.env.PATH, BAD: bad },
+      stdio: "pipe",
+    });
+    for (const file of files)
+      assert.equal(readFileSync(join(dir, file), "utf8"), "verified");
+  };
+  run();
+  for (const file of files) assert.throws(() => run(file), /Command failed/);
+});
+
 test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-images-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -133,7 +175,27 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
   rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
   rejected(clamav, /FROM upstream AS runtime/, "FROM build AS runtime");
   rejected(clamav, /^sha=[a-f0-9]{64}$/m, "sha=");
-  rejected(clamav, /sha256sum -c -; then/, "cat; then");
+  rejected(
+    clamav,
+    /noble\.tar\.xz\.part" \| sha256sum -c -; then/,
+    'noble.tar.xz.part" | cat; then',
+  );
+  rejected(
+    clamav,
+    /\$file\.part" \| sha256sum -c -; then/,
+    '$file.part" | cat; then',
+  );
+  rejected(clamav, /\.dsc [a-f0-9]{64} /, ".dsc ");
+  rejected(clamav, /\.orig\.tar\.gz\.asc /, ".orig.tar.gz ");
+  rejected(
+    clamav,
+    /dpkg-source -x curl_\S+/,
+    "dpkg-source -x curl_4.2.0-1.dsc",
+  );
+  const proxy = "deploy/images/caddy/Dockerfile";
+  rejected(proxy, /FROM scratch AS runtime/, "FROM upstream AS runtime");
+  rejected(proxy, /CGO_ENABLED=0/, "CGO_ENABLED=1");
+  rejected(proxy, /CADDY_VERSION=v[\d.]+/, "CADDY_VERSION=v2.0.0");
   rejected(
     "deploy/images/caddy/Dockerfile",
     /(caddy:\S+?)@sha256:[a-f0-9]{64}/,

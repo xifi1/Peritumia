@@ -12,10 +12,11 @@ import {
   checkApplicationVersion,
   checkDatabaseEngines,
 } from "./release-evidence.mjs";
-import { imageVex } from "./image-vex.mjs";
+import { imageVex, rootProduct } from "./image-vex.mjs";
 import {
   checkCaddy,
   checkEuroOffice,
+  checkScannerCurl,
   checkScannerXml,
   eligible,
   summarize,
@@ -28,7 +29,9 @@ function read(dir, name) {
   return readFileSync(file);
 }
 
-export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
+export function verifyAudit(
+  dir, build, now = Date.now(), officeDockerfile, requirements = {},
+) {
   const audit = JSON.parse(read(dir, "audit.json"));
   assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
   const { images } = audit;
@@ -38,7 +41,8 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
   assert.match(build.native.sha256, /^[a-f0-9]{64}$/);
   assert.equal(build.native.platform, "linux");
   assert.ok(["arm64", "x64"].includes(build.native.arch));
-  checkDatabaseEngines(build.native);
+  const arch = build.native.arch === "x64" ? "amd64" : "arm64";
+  checkDatabaseEngines(build.native, build.version);
   const drafts = [];
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
     const item = images[name];
@@ -51,10 +55,15 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
     assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
     assert.ok(sbom.packages.length > 1);
     assert.equal(sbom.packages.length, item.packages);
-    if (name === "clamav") checkScannerXml(sbom);
-    if (name === "caddy") checkCaddy(sbom);
-    if (name === "euro-office")
-      checkEuroOffice(sbom, item.reference, officeDockerfile);
+    if (name === "clamav") {
+      checkScannerXml(sbom);
+      if (requirements.curlBackport) checkScannerCurl(sbom);
+    }
+    if (name === "caddy") {
+      checkCaddy(sbom);
+      if (requirements.scratch)
+        assert.equal(item.components?.layout, "scratch", "Image Caddy non minimale");
+    }
     if (name === "runtime") {
       checkApplicationVersion(sbom, build.version);
       for (const [component, version] of [
@@ -75,13 +84,16 @@ export function verifyAudit(dir, build, now = Date.now(), officeDockerfile) {
       );
     }
     const report = JSON.parse(results);
-    if (name !== "euro-office") {
-      const vex = imageVex(name, item.id, sbom, report, item.components);
+    if (name === "euro-office") {
       assert.equal(
-        item.components.arch,
-        build.native.arch === "x64" ? "amd64" : "arm64",
-        "Architecture différente",
+        checkEuroOffice(sbom, item.reference, officeDockerfile),
+        arch,
+        "Architecture du paquet Euro-Office différente de l’application",
       );
+      rootProduct(sbom, report, arch);
+    } else {
+      const vex = imageVex(name, item.id, sbom, report, item.components);
+      assert.equal(item.components.arch, arch, "Architecture différente");
       if (vex) {
         const file = name + ".openvex.json";
         const bytes = read(dir, file);
@@ -178,7 +190,14 @@ if (
     "show",
     commit + ":deploy/images/euro-office/Dockerfile",
   ).toString();
-  verifyAudit(reports, build, Date.now(), officeDockerfile);
+  // Earlier releases used Alpine for Caddy and the stock Debian libcurl.
+  // Derive the required checks from the verified commit, never the report.
+  const dockerfile = (service) =>
+    git("show", commit + ":deploy/images/" + service + "/Dockerfile").toString();
+  verifyAudit(reports, build, Date.now(), officeDockerfile, {
+    scratch: /^FROM scratch AS runtime$/m.test(dockerfile("caddy")),
+    curlBackport: dockerfile("clamav").includes("/build/libcurl.deb"),
+  });
   console.log(
     version,
     commit,

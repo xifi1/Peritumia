@@ -14,6 +14,33 @@ const notices = "THIRD_PARTY_NOTICES.md";
 const refreshHint =
   "Exécuter node scripts/image-sources.mjs --refresh et vérifier le diff.";
 
+function curlSources(source) {
+  const fetch = /^RUN <<'CURL_SOURCE'\n([\s\S]*?)^CURL_SOURCE$/m.exec(
+    source,
+  )?.[1];
+  assert.ok(fetch, "Sources curl absentes");
+  assert.match(fetch, /echo "\$sha  \$file\.part" \| sha256sum -c -; then/);
+  const lines = /^done <<'SOURCES'\n([\s\S]*?)\nSOURCES$/m.exec(fetch)?.[1];
+  assert.ok(lines, "Inventaire des sources curl absent");
+  const names = lines.split("\n").map((line) => {
+    const entry = /^(curl_[\w.~-]+) [a-f0-9]{64} [a-f0-9]{40}$/.exec(line);
+    assert.ok(
+      entry,
+      "Fichier, empreinte SHA-256 ou référence Debian curl invalide",
+    );
+    return entry[1];
+  });
+  const dsc = /^dpkg-source -x curl_(\d+\.\d+\.\d+)-(\d+)\.dsc$/m.exec(fetch);
+  assert.ok(dsc, "Version source de curl absente");
+  const [, version, revision] = dsc;
+  assert.deepEqual(names, [
+    `curl_${version}-${revision}.dsc`,
+    `curl_${version}.orig.tar.gz`,
+    `curl_${version}.orig.tar.gz.asc`,
+    `curl_${version}-${revision}.debian.tar.xz`,
+  ]);
+}
+
 // Compose uses local derivatives. Their upstream references live only in
 // the corresponding Dockerfiles so Dependabot can refresh each pin once.
 function reference(service, pattern, dockerfile) {
@@ -31,13 +58,19 @@ function reference(service, pattern, dockerfile) {
       source,
       /echo "\$sha  noble\.tar\.xz\.part" \| sha256sum -c -; then/,
     );
+    curlSources(source);
   }
   if (caddy) {
     assert.match(
       stages[1],
       /^FROM golang:1\.\d+\.\d+-alpine\d+\.\d+@sha256:[a-f0-9]{64} AS build$/,
     );
-    assert.equal(stages[2], "FROM upstream AS runtime");
+    assert.equal(stages[2], "FROM scratch AS runtime");
+    assert.match(source, /^ENV CGO_ENABLED=0 /m);
+    assert.match(
+      source,
+      /^COPY --from=build \/build\/caddy \/usr\/bin\/caddy$/m,
+    );
   }
   const match = /^FROM ([^@\s]+)@(sha256:[a-f0-9]{64})( AS upstream)?$/.exec(
     stages[0],
@@ -48,6 +81,17 @@ function reference(service, pattern, dockerfile) {
   );
   assert.match(match[1], pattern);
   assert.equal(Boolean(match[3]), caddy || clamav);
+  if (caddy) {
+    const version = match[1].slice("caddy:".length).split("-")[0];
+    const runtime = source.split("\nFROM scratch AS runtime\n")[1];
+    assert.equal(
+      runtime.split("\n")[0],
+      "ENV CADDY_VERSION=v" +
+        version +
+        " XDG_CONFIG_HOME=/config XDG_DATA_HOME=/data",
+      "Version ou chemins de Caddy incohérents",
+    );
+  }
   return match[1] + "@" + match[2];
 }
 

@@ -550,5 +550,6 @@ third-party/licenses/afm-MIT.txt
 third-party/licenses/base64-arraybuffer.txt
 third-party/npm-inventory.json
 third-party/npm-notices.json
+third-party/patches/sqlite-fts5.patch
 tsconfig.json
 vite.config.ts

@@ -15,6 +15,7 @@ import { join, resolve } from "node:path";
 import { importLegi } from "../server/legi-import";
 import {
   LegiIndex,
+  openLegiDatabase,
   legiStatus,
   localLegi,
   requireLegi,
@@ -27,7 +28,7 @@ const xml = readFileSync(
   join(fixture, "article/LEGIARTI000000000002.xml"),
   "utf8",
 );
-test("LEGI : SQLite de Node en lecture seule, ancien index et renouvellement du cache", async () => {
+test("LEGI : SQLite standard en lecture seule, ancien index et renouvellement du cache", async () => {
   const dir = mkdtempSync(join(tmpdir(), "legi-local-")),
     path = join(dir, "références #100%.sqlite"),
     original = process.env.LEGI_INDEX_PATH;
@@ -35,11 +36,19 @@ test("LEGI : SQLite de Node en lecture seule, ancien index et renouvellement du 
   try {
     assert.equal(legiStatus().ready, false);
     await importLegi(fixture, path, () => {}, "2025-07-13");
+    assert.equal(
+      readFileSync(path).subarray(0, 16).toString(),
+      "SQLite format 3\0",
+    );
     // The first published schema did not have exportDate or citation history.
     const legacy = new DatabaseSync(path);
     try {
       legacy.exec(
         "DELETE FROM meta WHERE key='exportDate'; DROP TABLE article_changes",
+      );
+      // Rebuild the postings with the previous engine and query them with r1.
+      legacy.exec(
+        "INSERT INTO article_search(article_search) VALUES('rebuild')",
       );
     } finally {
       legacy.close();
@@ -48,14 +57,21 @@ test("LEGI : SQLite de Node en lecture seule, ancien index et renouvellement du 
     assert.equal(index.status().exportDate, "2025-07-13");
     assert.equal(
       index.db.prepare("SELECT sqlite_version() version").get()?.version,
-      process.versions.sqlite,
+      "3.55.0",
     );
     assert.equal(
       index.db.prepare("PRAGMA trusted_schema").get()?.trusted_schema,
       0,
     );
     assert.equal(index.db.prepare("PRAGMA query_only").get()?.query_only, 1);
-    assert.throws(() => index.db.enableLoadExtension(true));
+    assert.equal("loadExtension" in index.db, false);
+    assert.equal("enableLoadExtension" in index.db, false);
+    assert.equal("unsafeMode" in index.db, false);
+    assert.equal("database" in index.db.prepare("SELECT 1"), false);
+    assert.throws(
+      () => index.db.prepare("SELECT load_extension(NULL)").get(),
+      /not authorized/,
+    );
     assert.throws(() => index.db.exec("CREATE TABLE write_test(id INTEGER)"));
     assert.deepEqual(
       index.search({ query: "responsabilite deuxieme" }).items.map((a) => a.id),
@@ -85,6 +101,94 @@ test("LEGI : SQLite de Node en lecture seule, ancien index et renouvellement du 
     else process.env.LEGI_INDEX_PATH = original;
   }
 });
+test("LEGI : mode défensif à la construction et lecture seule au niveau du fichier", () => {
+  const dir = mkdtempSync(join(tmpdir(), "legi-mode-"));
+  const path = join(dir, "public.sqlite");
+  try {
+    assert.throws(() => openLegiDatabase(path, "read"));
+    const db = openLegiDatabase(path, "build");
+    try {
+      assert.equal(
+        db.prepare("PRAGMA cipher_version").get()?.cipher_version,
+        "4.22.0 community",
+      );
+      assert.equal(
+        db.prepare("PRAGMA trusted_schema").get()?.trusted_schema,
+        0,
+      );
+      db.exec("PRAGMA writable_schema=ON");
+      assert.equal(
+        db.prepare("PRAGMA writable_schema").get()?.writable_schema,
+        0,
+      );
+      assert.throws(
+        () => db.prepare("SELECT load_extension(NULL)").get(),
+        /not authorized/,
+      );
+      db.exec("CREATE TABLE corpus(id TEXT PRIMARY KEY)");
+    } finally {
+      db.close();
+    }
+    const reader = openLegiDatabase(path, "read");
+    try {
+      reader.exec("PRAGMA query_only=OFF");
+      assert.throws(() => reader.exec("INSERT INTO corpus VALUES('lecture')"), {
+        code: "SQLITE_READONLY",
+      });
+    } finally {
+      reader.close();
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("LEGI : les changements et les retours d’articles traversent plusieurs lots", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "legi-lots-"));
+  const path = join(dir, "public.sqlite"),
+    root = join(dir, "xml");
+  const ids = Array.from(
+    { length: 261 },
+    (_, i) => "LEGIARTI" + String(i + 100).padStart(12, "0"),
+  );
+  try {
+    mkdirSync(root);
+    for (const id of ids)
+      writeFileSync(
+        join(root, id + ".xml"),
+        xml.replaceAll("LEGIARTI000000000002", id),
+      );
+    const run = (date: string) => importLegi(root, path, () => {}, date);
+    await run("2025-10-01");
+    for (const id of ids.slice(1)) rmSync(join(root, id + ".xml"));
+    await run("2025-11-01");
+    for (const id of ids.slice(1))
+      writeFileSync(
+        join(root, id + ".xml"),
+        xml.replaceAll("LEGIARTI000000000002", id),
+      );
+    await run("2025-12-01");
+    const db = openLegiDatabase(path, "read");
+    try {
+      assert.deepEqual(
+        db
+          .prepare(
+            "SELECT export_date, count(distinct article_id) n, count(after_json) present FROM article_changes GROUP BY export_date ORDER BY export_date",
+          )
+          .all(),
+        [
+          { export_date: "2025-11-01", n: 260, present: 0 },
+          { export_date: "2025-12-01", n: 260, present: 260 },
+        ],
+      );
+    } finally {
+      db.close();
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test("LEGI : un décalage entre FTS5 et les articles conserve la version publiée", async () => {
   const dir = mkdtempSync(join(tmpdir(), "legi-fts-")),
     path = join(dir, "index.sqlite");

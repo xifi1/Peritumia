@@ -12,7 +12,7 @@ import {
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { checkImageComponents } from "./check-image-components.mjs";
-import { imageVex } from "./image-vex.mjs";
+import { imageVex, rootProduct } from "./image-vex.mjs";
 import { officeReference, serviceImages } from "./image-sources.mjs";
 import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
 
@@ -119,6 +119,16 @@ export function checkScannerXml(sbom) {
   );
 }
 
+export function checkScannerCurl(sbom) {
+  assert.deepEqual(
+    sbom.packages
+      .filter((p) => p.name === "libcurl4t64")
+      .map((p) => p.versionInfo),
+    ["8.24.0-1~deb13+peritumia1"],
+    "Inventaire ClamAV : rétroportage libcurl absent ou ambigu",
+  );
+}
+
 // Check the versions in the binary inventory independently of the Dockerfile
 // pins. The daily workflow runs without npm dependencies. Both floors end in
 // .0, so only the major and minor components of stable versions need comparing.
@@ -182,6 +192,22 @@ export function checkEuroOffice(sbom, reference, dockerfile) {
     version,
     "Inventaire Euro-Office : version attendue " + version,
   );
+  const refs = (packages[0].externalRefs ?? []).filter(
+    (ref) => ref.referenceType === "purl",
+  );
+  assert.equal(refs.length, 1, "PURL Euro-Office absente ou ambiguë");
+  const locator = refs[0].referenceLocator;
+  assert.equal(
+    locator.split("?")[0],
+    "pkg:deb/ubuntu/euro-office-documentserver@" + version,
+    "PURL Euro-Office incohérente",
+  );
+  const arch = new URL(locator).searchParams.getAll("arch");
+  assert.ok(
+    arch.length === 1 && ["amd64", "arm64"].includes(arch[0]),
+    "Architecture du paquet Euro-Office absente ou ambiguë",
+  );
+  return arch[0];
 }
 
 // Upstream installs the ClamAV binaries outside the Debian package database.
@@ -228,15 +254,24 @@ export function includeClamAV(sbom, reference, output) {
 export function scan(name, image, reference, dir) {
   const inventory = join(dir, name + ".spdx.json");
   const results = join(dir, name + ".grype.json");
-  const id = run("docker", ["image", "inspect", "--format", "{{.Id}}", image]);
-  assert.match(id, /^sha256:[a-f0-9]{64}$/);
-  run("syft", [
-    "scan",
-    "docker:" + image,
-    "-q",
-    "-o",
-    "spdx-json=" + inventory,
+  const identity = run("docker", [
+    "image",
+    "inspect",
+    "--format",
+    "{{.Id}} {{.Os}} {{.Architecture}}",
+    image,
   ]);
+  assert.match(identity, /^sha256:[a-f0-9]{64} linux (amd64|arm64)$/);
+  const [id, , arch] = identity.split(" ");
+  // The scratch proxy has no OS package manager. Inventory the loose files
+  // too, so their checksums can be compared against the complete export.
+  run(
+    "syft",
+    ["scan", "docker:" + image, "-q", "-o", "spdx-json=" + inventory],
+    name === "caddy"
+      ? { env: { ...process.env, SYFT_FILE_METADATA_SELECTION: "all" } }
+      : {},
+  );
   const sbom = JSON.parse(readFileSync(inventory, "utf8"));
   assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
   assert.ok(sbom.packages.length > 1, "Inventaire vide");
@@ -244,6 +279,8 @@ export function scan(name, image, reference, dir) {
   if (name === "runtime") {
     runtime = inspectRuntime(image, sbom);
     assert.equal(runtime.dockerId, id);
+    assert.equal(runtime.native.platform, "linux");
+    assert.equal(runtime.native.arch, arch === "amd64" ? "x64" : "arm64");
     assert.ok(
       sbom.packages.some(
         (p) => p.name === "node" && "v" + p.versionInfo === runtime.native.node,
@@ -251,6 +288,7 @@ export function scan(name, image, reference, dir) {
     );
   } else if (name === "clamav") {
     checkScannerXml(sbom);
+    checkScannerCurl(sbom);
     const output = run("docker", [
       "run",
       "--rm",
@@ -270,7 +308,11 @@ export function scan(name, image, reference, dir) {
   } else if (name === "caddy") {
     checkCaddy(sbom);
   } else {
-    checkEuroOffice(sbom, reference);
+    assert.equal(
+      checkEuroOffice(sbom, reference),
+      arch,
+      "Architecture du paquet Euro-Office différente de Docker",
+    );
   }
   if (name === "runtime" || name === "clamav") {
     writeFileSync(inventory, JSON.stringify(sbom, null, 2) + "\n");
@@ -300,8 +342,11 @@ export function scan(name, image, reference, dir) {
     reportSha256: sha256(results),
     ...result,
   };
-  if (name !== "euro-office") {
+  if (name === "euro-office") {
+    rootProduct(sbom, report, arch);
+  } else {
     summary.components = checkImageComponents(name, id, sbom);
+    assert.equal(summary.components.arch, arch);
     const vex = imageVex(name, id, sbom, report, summary.components);
     if (vex) {
       const file = join(dir, name + ".openvex.json");
@@ -309,7 +354,7 @@ export function scan(name, image, reference, dir) {
       summary.vexSha256 = sha256(file);
     }
   }
-  return { summary, runtime };
+  return { summary, runtime, arch };
 }
 
 export function markdown({ images, eligible: ready }) {
@@ -374,6 +419,12 @@ function main() {
       const local =
         name === "runtime" ? image : project + "-" + name + ":local";
       const result = scan(name, local, refs[name], dir);
+      if (images.runtime)
+        assert.equal(
+          result.arch,
+          images.runtime.components.arch,
+          "Architecture différente de celle de l’application",
+        );
       images[name] = result.summary;
       if (name === "runtime") runtime = result.runtime;
     } catch (error) {

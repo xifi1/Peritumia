@@ -9,7 +9,7 @@ import { imageFixture } from "../tests/helpers/image-components.mjs";
 import { summarize } from "./audit-images.mjs";
 import { officeReference } from "./image-sources.mjs";
 import { imageVex } from "./image-vex.mjs";
-import { packageRelease } from "./release-evidence.mjs";
+import { checkDatabaseEngines, packageRelease } from "./release-evidence.mjs";
 import { verifyAudit, verifyPackage } from "./verify-release.mjs";
 
 const hash = (data) => createHash("sha256").update(data).digest("hex");
@@ -34,10 +34,18 @@ test("Une reconstruction après le test d’installation ne peut pas remplacer l
 
 const now = Date.parse("2026-12-15T10:00:00Z");
 const office = officeReference();
-const editor = {
+const editorVersion = office.match(/:v([\d.]+)@/)[1] + "-0";
+const editorPackage = (arch) => ({
   name: "euro-office-documentserver",
-  versionInfo: office.match(/:v([\d.]+)@/)[1] + "-0",
-};
+  versionInfo: editorVersion,
+  externalRefs: [
+    {
+      referenceType: "purl",
+      referenceLocator: `pkg:deb/ubuntu/euro-office-documentserver@${editorVersion}?arch=${arch}&distro=ubuntu-24.04`,
+    },
+  ],
+});
+const editor = editorPackage("amd64");
 const application = (versionInfo) => ({
   name: "peritumia",
   versionInfo,
@@ -62,7 +70,7 @@ function proxyPackages() {
   ];
 }
 
-function fixture(t) {
+function fixture(t, arch = "amd64") {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-evidence-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const put = (file, bytes) => writeFileSync(join(dir, file), bytes);
@@ -73,13 +81,19 @@ function fixture(t) {
     images: [],
     native: {
       sha256: hash("binding"),
+      legiBindingSha256: hash("binding"),
+      fts5PatchSha256: hash(
+        readFileSync("third-party/patches/sqlite-fts5.patch"),
+      ),
       platform: "linux",
-      arch: "x64",
+      arch: arch === "amd64" ? "x64" : "arm64",
       node: "v24.24.0",
       version: "4.22.0",
+      openssl: { node: "3.5.10", cabinet: "OpenSSL 3.5.10" },
       sqlite: {
+        node: "3.54.1",
         cabinet: { version: "3.55.0", fts5: 1 },
-        legi: { version: "3.54.1", fts5: 1 },
+        legi: { version: "3.55.0", fts5: 1 },
       },
     },
     audit: { eligible: true, images },
@@ -92,17 +106,20 @@ function fixture(t) {
     ],
     clamav: [{ name: "clamav", versionInfo: "1.5.5" }],
     caddy: proxyPackages(),
-    "euro-office": [{ name: "root" }, editor],
+    "euro-office": [editorPackage(arch)],
   };
   let inventory;
   const base = {};
   for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
     const image = name + ":local";
     const id = "sha256:" + hash(name);
-    const probe =
-      name === "euro-office" ? null : imageFixture(name, "amd64", id);
+    const probe = imageFixture(name, arch, id);
+    if (name === "euro-office")
+      probe.sbom.packages = probe.sbom.packages.filter(
+        (pkg) => pkg.SPDXID === "SPDXRef-Root",
+      );
     const report = {
-      source: { target: probe?.target ?? { userInput: image } },
+      source: { target: probe.target },
       descriptor: {
         name: "grype",
         version: "test",
@@ -120,7 +137,7 @@ function fixture(t) {
     const results = JSON.stringify(report);
     base[name] = {
       spdxVersion: "SPDX-2.3",
-      ...(probe?.sbom ?? { packages: [] }),
+      ...probe.sbom,
     };
     const combined = [...base[name].packages, ...packages[name]];
     const sbom = JSON.stringify({ ...base[name], packages: combined });
@@ -130,7 +147,7 @@ function fixture(t) {
     images[name] = {
       image,
       id,
-      ...(probe ? { components: probe.collect() } : {}),
+      ...(name === "euro-office" ? {} : { components: probe.collect() }),
       packages: combined.length,
       inventorySha256: hash(sbom),
       reportSha256: hash(results),
@@ -253,6 +270,61 @@ test("Revérifie Euro-Office malgré des empreintes et une liste d’images reca
   verifyAudit(dir, build, now, "FROM " + changed + "\n");
 });
 
+test("Euro-Office doit correspondre à la plateforme du cabinet et au manifeste OCI analysé", (t) => {
+  for (const arch of ["amd64", "arm64"]) {
+    const { dir, build, save, put, verifyInventory } = fixture(t, arch);
+    const other = arch === "amd64" ? "arm64" : "amd64";
+    const verify = () => verifyAudit(dir, build, now);
+    verify();
+    assert.throws(
+      () => verifyInventory("euro-office", [editorPackage(other)]),
+      /Architecture du paquet Euro-Office/,
+    );
+    verifyInventory("euro-office", [editorPackage(arch)]);
+    const item = build.audit.images["euro-office"];
+    const read = (name) => JSON.parse(readFileSync(join(dir, name), "utf8"));
+    const change = (file, field, edit) => {
+      const value = read(file);
+      edit(value);
+      const bytes = JSON.stringify(value);
+      put(file, bytes);
+      item[field] = hash(bytes);
+      save();
+    };
+    const changeRoot = (from, to) =>
+      change("euro-office.spdx.json", "inventorySha256", (sbom) => {
+        const root = sbom.packages.find((pkg) => pkg.SPDXID === "SPDXRef-Root");
+        const ref = root.externalRefs[0];
+        ref.referenceLocator = ref.referenceLocator.replace(
+          "arch=" + from,
+          "arch=" + to,
+        );
+      });
+    changeRoot(arch, other);
+    assert.throws(verify, /Architecture OCI incohérente/);
+    changeRoot(other, arch);
+    verify();
+    change("euro-office.grype.json", "reportSha256", (report) => {
+      report.source.target.manifestDigest = "sha256:" + hash("autre image");
+    });
+    assert.throws(verify, /Manifeste Grype/);
+  }
+});
+
+test("Une image valide de l’autre plateforme bloque la livraison des quatre services", (t) => {
+  const other = fixture(t, "arm64");
+  for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
+    const { dir, build, save, put } = fixture(t, "amd64");
+    for (const suffix of [".spdx.json", ".grype.json"]) {
+      const file = name + suffix;
+      put(file, readFileSync(join(other.dir, file)));
+    }
+    build.audit.images[name] = other.build.audit.images[name];
+    save();
+    assert.throws(() => verifyAudit(dir, build, now), /Architecture/);
+  }
+});
+
 test("Refuse une image ClamAV sans le correctif XML même si les empreintes concordent", (t) => {
   const { verifyInventory } = fixture(t);
   const unpatched = {
@@ -326,6 +398,18 @@ test("Une exclusion Grype bloque l’attestation même avec des empreintes recal
   assert.throws(() => verifyAudit(dir, build, now), /bloquante/);
 });
 
+test("Les images historiques ne remplacent pas les nouvelles images minimales et corrigées", (t) => {
+  const { dir, build } = fixture(t);
+  assert.throws(
+    () => verifyAudit(dir, build, now, undefined, { curlBackport: true }),
+    /libcurl/,
+  );
+  assert.throws(
+    () => verifyAudit(dir, build, now, undefined, { scratch: true }),
+    /Caddy non minimale/,
+  );
+});
+
 test("Recalcule les alertes et refuse une base périmée même si le bilan indique un succès", (t) => {
   const { dir, build, save } = fixture(t);
   assert.throws(() => verifyAudit(dir, build, now + 49 * 3600_000), /périmée/);
@@ -376,6 +460,43 @@ test("Exige le projet OpenVEX attendu et le recalcule même si son empreinte a �
   assert.throws(verify, /Projet OpenVEX incohérent/);
 });
 
+test("Accepte les preuves SQLite historiques de la RC4 uniquement pour la RC4", () => {
+  const previous = {
+    version: "4.22.0",
+    sqlite: {
+      cabinet: { version: "3.55.0", fts5: 1 },
+      legi: { version: "3.54.1", fts5: 1 },
+    },
+  };
+  checkDatabaseEngines(previous, "0.1.0-rc.4");
+  assert.throws(
+    () => checkDatabaseEngines(previous, "0.1.0-rc.5"),
+    /SQLite de LEGI/,
+  );
+  previous.sqlite.legi.fts5 = 0;
+  assert.throws(() => checkDatabaseEngines(previous, "0.1.0-rc.4"), /FTS5/);
+});
+
+test("Refuse de confondre le pilote LEGI, le moteur de Node et le module r1", (t) => {
+  const { dir, build, save } = fixture(t);
+  const verify = () => {
+    save();
+    verifyAudit(dir, build, now);
+  };
+  const { native } = build;
+  native.legiBindingSha256 = hash("autre pilote");
+  assert.throws(verify, /Module LEGI/);
+  native.legiBindingSha256 = native.sha256;
+  native.sqlite.legi.version = native.sqlite.node;
+  assert.throws(verify, /SQLite de LEGI/);
+  native.sqlite.legi.version = native.sqlite.cabinet.version;
+  native.sqlite.node = "";
+  assert.throws(verify, /SQLite de Node/);
+  native.sqlite.node = "3.54.1";
+  native.fts5PatchSha256 = hash("autre correctif");
+  assert.throws(verify, /correctifs FTS5/);
+});
+
 test("Vérifie les deux moteurs, le relevé des composants et les projets VEX supplémentaires", (t) => {
   const { dir, build, save, put } = fixture(t);
   const verify = () => {
@@ -383,6 +504,12 @@ test("Vérifie les deux moteurs, le relevé des composants et les projets VEX su
     verifyAudit(dir, build, now);
   };
   const { cabinet, legi } = build.native.sqlite;
+  const openssl = build.native.openssl;
+  delete build.native.openssl;
+  assert.throws(verify, /OpenSSL de Node/);
+  build.native.openssl = { node: openssl.node };
+  assert.throws(verify, /OpenSSL du cabinet/);
+  build.native.openssl = openssl;
   cabinet.version = "3.54.1";
   assert.throws(verify, /SQLite du cabinet/);
   cabinet.version = "3.55.0";

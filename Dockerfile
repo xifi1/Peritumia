@@ -1,4 +1,4 @@
-FROM node:24-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7 AS base
+FROM node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 AS base
 FROM base AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -8,14 +8,18 @@ RUN apt-get -o APT::Update::Error-Mode=any update \
     && rm -rf /var/lib/apt/lists/*
 RUN npm ci --ignore-scripts
 COPY scripts/build-sqlcipher.mjs ./scripts/
+COPY third-party/patches/sqlite-fts5.patch ./third-party/patches/
 RUN npm run db:build
 COPY . .
 RUN npm run build
-RUN npm prune --omit=dev --ignore-scripts && npm run db:build
+# Only the verified SQLCipher build is used, never the bundled SQLite addons.
+RUN npm prune --omit=dev --ignore-scripts \
+    && rm -rf node_modules/better-sqlite3/prebuilds \
+    && npm run db:build
 
 # Start from the same Debian release as the builder. Copying just Node keeps
 # npm, npx, Corepack and Yarn out of every layer of the distributed image.
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS runtime
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS runtime
 ENV NODE_ENV=production DATA_DIR=/data PORT=3001 BIND_HOST=0.0.0.0
 WORKDIR /app
 RUN apt-get -o APT::Update::Error-Mode=any update \

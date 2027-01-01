@@ -2,3 +2,5 @@
 server/vendor/office-plugins.js -whitespace
 # Preserve upstream notice files verbatim.
 third-party/licenses/Adobe-AFM.txt -text -whitespace
+# Preserve the exact upstream SQLite patch bytes, including diff context.
+third-party/patches/sqlite-fts5.patch -text -whitespace

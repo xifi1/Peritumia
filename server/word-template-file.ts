@@ -2,7 +2,14 @@ import { PublicError } from "./public-error";
 import { posix } from "node:path";
 import type JSZip from "jszip";
 import { openCheckedZip, wordZipLimits, readZipPart } from "./document-zip";
-import { DOMImplementation, DOMParser, XMLSerializer } from "@xmldom/xmldom";
+import {
+  DOMImplementation,
+  DOMParser,
+  XMLSerializer,
+  type Document,
+  type Element,
+  type Node,
+} from "@xmldom/xmldom";
 import { invalidWordCharacter } from "../shared/workflows";
 
 const word = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
@@ -29,6 +36,13 @@ const isWord = (el: Element, local: string) =>
   (el.namespaceURI === word || el.namespaceURI === strictWord) &&
   el.localName === local;
 
+type WordDocument = Document & { readonly documentElement: Element };
+
+function requireRoot(doc: Document): WordDocument {
+  if (!doc.documentElement) throw unsupported();
+  return doc as WordDocument;
+}
+
 function parseXml(bytes: Buffer) {
   let source: string;
   try {
@@ -45,14 +59,12 @@ function parseXml(bytes: Buffer) {
   if (/<!DOCTYPE|<!ENTITY/i.test(source)) throw active();
   if (invalidWordCharacter.test(source)) throw unsupported();
   const parser = new DOMParser({
-    errorHandler: () => {
+    onError: () => {
       throw unsupported();
     },
   });
   try {
-    const doc = parser.parseFromString(source, "application/xml");
-    if (!doc.documentElement) throw unsupported();
-    return doc;
+    return requireRoot(parser.parseFromString(source, "application/xml"));
   } catch {
     throw unsupported();
   }
@@ -79,7 +91,7 @@ function* elements(
     }
   }
 }
-function validatePart(doc: Document, filename: string) {
+function validatePart(doc: WordDocument, filename: string) {
   const root = doc.documentElement;
   if (
     filename.endsWith(".rels") &&
@@ -96,6 +108,7 @@ function validatePart(doc: Document, filename: string) {
       throw active();
   };
   for (const el of elements(root)) {
+    if (!el.localName) throw unsupported();
     if (el.namespaceURI === pkg && el.localName === "Relationship") {
       const type = el.getAttribute("Type") ?? "";
       const target = (el.getAttribute("Target") ?? "").trim();
@@ -158,6 +171,7 @@ function validatePart(doc: Document, filename: string) {
         throw active();
       for (const attr of Array.from(el.attributes))
         if (
+          !attr.localName ||
           /^on/i.test(attr.localName) ||
           (attr.localName === "href" &&
             !/^(?:#|data:image\/(?:png|jpeg|gif|webp);base64,)/i.test(
@@ -190,8 +204,8 @@ async function openPackage(
   const entries = Object.values(zip.files);
   if (entries.length > 2000) throw tooLarge();
   const budget = { remaining: wordZipLimits.total };
-  const stories = new Map<string, Document>();
-  let manifest: Document | undefined;
+  const stories = new Map<string, WordDocument>();
+  let manifest: WordDocument | undefined;
   let main = "";
   for (const entry of entries) {
     if (entry.dir) continue;
@@ -291,6 +305,7 @@ export async function inspectTransmissionWord(buffer: Buffer) {
     )) {
       if (el.namespaceURI !== word && el.namespaceURI !== strictWord) continue;
       const name = el.localName;
+      if (!name) throw unsupported();
       if (
         /^(comment|commentReference|commentRangeStart|commentRangeEnd)$/.test(
           name,
@@ -500,7 +515,7 @@ function writeXml(zip: JSZip, name: string, doc: Document) {
   const source = serializer
     .serializeToString(doc)
     .replace(/^(<\?xml\s[^?]*?\bencoding=["'])[^"']+/i, "$1UTF-8");
-  zip.file(name, source);
+  zip.file(name, source, { createFolders: false });
 }
 function inNamespace(el: Element, ns: string) {
   if (el.namespaceURI === ns) return el;
@@ -542,7 +557,7 @@ async function targetNumbering(file: Package) {
   const dom = new DOMImplementation();
   const rels = existing
     ? parseXml(await existing.async("nodebuffer"))
-    : dom.createDocument(pkg, "Relationships", null);
+    : requireRoot(dom.createDocument(pkg, "Relationships", null));
   const relationships = Array.from(
     rels.getElementsByTagNameNS(pkg, "Relationship"),
   );
@@ -593,7 +608,10 @@ async function targetNumbering(file: Package) {
       "application/vnd.openxmlformats-package.relationships+xml",
     );
   writeXml(file.zip, "[Content_Types].xml", file.manifest);
-  return { path, doc: dom.createDocument(ns, "w:numbering", null) };
+  return {
+    path,
+    doc: requireRoot(dom.createDocument(ns, "w:numbering", null)),
+  };
 }
 
 async function mergeLists(
@@ -922,10 +940,8 @@ export async function renderClientLetterhead(
       // never enter the output package, even as unreferenced components.
       if (used.size) {
         const originalRels = await readXml(file.zip, relPath(path));
-        const newRels = new DOMImplementation().createDocument(
-          pkg,
-          "Relationships",
-          null,
+        const newRels = requireRoot(
+          new DOMImplementation().createDocument(pkg, "Relationships", null),
         );
         for (const id of used) {
           const r = links(originalRels).find(

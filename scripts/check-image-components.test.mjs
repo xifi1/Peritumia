@@ -1,5 +1,16 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import {
+  chmodSync,
+  mkdirSync,
+  mkdtempSync,
+  rmSync,
+  symlinkSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
 import { imageFixture as fixture } from "../tests/helpers/image-components.mjs";
 import test from "node:test";
 import {
@@ -10,6 +21,166 @@ import {
 const hash = (s) => createHash("sha256").update(s).digest("hex");
 const id = "sha256:" + hash("image");
 const container = hash("temporary");
+
+function scratch(t, arch = "arm64") {
+  const dir = mkdtempSync(join(tmpdir(), "caddy-scratch-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const { sbom } = fixture("caddy", arch);
+  const version = "v2.11.9";
+  const name = "github.com/caddyserver/caddy/v2";
+  const sum = hash("caddy module");
+  const answer = version + " h1:" + Buffer.from(sum, "hex").toString("base64");
+  sbom.packages[0] = {
+    name,
+    versionInfo: version,
+    externalRefs: [
+      {
+        referenceType: "purl",
+        referenceLocator: "pkg:golang/" + name + "@" + version,
+      },
+    ],
+    checksums: [{ algorithm: "SHA256", checksumValue: sum }],
+  };
+  for (const path of ["srv", "config/caddy", "data/caddy"]) {
+    mkdirSync(join(dir, path), { recursive: true });
+    if (path !== "srv") chmodSync(join(dir, path), 0o1777);
+  }
+  sbom.files = [
+    "usr/bin/caddy",
+    "etc/ssl/certs/ca-certificates.crt",
+    "etc/mime.types",
+    "etc/caddy/Caddyfile",
+    "usr/share/caddy/index.html",
+    "usr/share/licenses/caddy/LICENSE",
+  ].map((fileName) => {
+    const path = join(dir, fileName);
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, fileName);
+    chmodSync(
+      path,
+      fileName === "usr/bin/caddy"
+        ? 0o755
+        : fileName.endsWith("LICENSE")
+          ? 0o444
+          : 0o644,
+    );
+    return {
+      fileName,
+      checksums: [{ algorithm: "SHA256", checksumValue: hash(fileName) }],
+    };
+  });
+  writeFileSync(join(dir, ".dockerenv"), "");
+  mkdirSync(join(dir, "dev/pts"), { recursive: true });
+  writeFileSync(join(dir, "dev/console"), "");
+  symlinkSync("/proc/mounts", join(dir, "etc/mtab"));
+  const calls = [];
+  const check = (output = answer) =>
+    checkImageComponents("caddy", id, sbom, (cmd, ...args) => {
+      assert.equal(cmd, "docker");
+      calls.push(args);
+      if (args[0] === "image") return id + " linux " + arch;
+      assert.equal(args[0], "container");
+      if (args[1] === "create") {
+        assert.ok(
+          args.includes("--read-only") && args.includes("--network=none"),
+        );
+        assert.deepEqual(args.slice(-3), [
+          "--entrypoint=/usr/bin/caddy",
+          id,
+          "version",
+        ]);
+        return container;
+      }
+      assert.equal(args.at(-1), container);
+      if (args[1] === "export") {
+        assert.equal(args[2], "--output");
+        execFileSync("tar", ["-cf", args[3], "-C", dir, "."], {
+          env: { PATH: process.env.PATH, COPYFILE_DISABLE: "1" },
+        });
+      } else if (args[1] === "start") return output;
+      else if (args[1] === "inspect") return id + " exited 0";
+      else assert.equal(args[1], "rm");
+    });
+  return { sbom, check, dir, calls };
+}
+
+test("Caddy scratch doit concorder avec le module Go, les six fichiers exportés et leur inventaire", (t) => {
+  for (const arch of ["amd64", "arm64"]) {
+    const { sbom, check, calls } = scratch(t, arch);
+    const proof = check();
+    assert.equal(proof.layout, "scratch");
+    assert.equal(Object.keys(proof.files).length, 6);
+    assert.equal(calls.at(-1)[1], "rm");
+    validateImageComponents("caddy", id, sbom, proof);
+    assert.throws(() => check("v2.11.9 h1:errone"), /module Caddy/);
+    assert.throws(() =>
+      validateImageComponents("caddy", id, sbom, { ...proof, files: {} }),
+    );
+    sbom.packages.push({
+      name: "libcrypto3",
+      externalRefs: [
+        {
+          referenceType: "purl",
+          referenceLocator: "pkg:apk/alpine/libcrypto3@3",
+        },
+      ],
+    });
+    assert.throws(() => check(), /Paquet inattendu/);
+    sbom.packages.pop();
+    sbom.files.pop();
+    assert.throws(() => check(), /LICENSE/);
+  }
+});
+
+test("Caddy scratch accepte uniquement les répertoires de montage vides de BuildKit", (t) => {
+  const { sbom, check, dir } = scratch(t);
+  for (const fileName of ["dev", "proc", "sys"]) {
+    mkdirSync(join(dir, fileName), { recursive: true });
+    sbom.files.push({
+      fileName,
+      fileTypes: ["OTHER"],
+      checksums: [{ algorithm: "SHA1", checksumValue: "0".repeat(40) }],
+    });
+  }
+  const proof = check();
+  validateImageComponents("caddy", id, sbom, proof);
+  const mount = sbom.files.at(-1);
+  mount.checksums[0].checksumValue = "1".repeat(40);
+  assert.throws(() => check());
+  mount.checksums[0].checksumValue = "0".repeat(40);
+  mount.fileName = "dev/unexpected";
+  assert.throws(() => check(), /Chemin SPDX inattendu/);
+  mount.fileName = "sys";
+  writeFileSync(join(dir, "sys/extra"), "unexpected");
+  assert.throws(() => check(), /Fichier inattendu/);
+});
+
+test("Caddy scratch refuse les outils cachés, liens, empreintes ou droits incohérents avant démarrage", (t) => {
+  const { dir, check, calls } = scratch(t);
+  const file = join(dir, "etc/mime.types");
+  writeFileSync(file, "other");
+  assert.throws(() => check(), /Empreinte incorrecte/);
+  writeFileSync(file, "etc/mime.types");
+  chmodSync(join(dir, "config/caddy"), 0o755);
+  assert.throws(() => check(), /config\/caddy/);
+  chmodSync(join(dir, "config/caddy"), 0o1777);
+  const extra = join(dir, "usr/bin/ssl_client");
+  writeFileSync(extra, "tool");
+  assert.throws(() => check(), /inattendu/);
+  rmSync(extra);
+  writeFileSync(join(dir, "dev/console"), "unexpected");
+  assert.throws(() => check(), /dev\/console/);
+  writeFileSync(join(dir, "dev/console"), "");
+  rmSync(join(dir, "etc/mtab"));
+  symlinkSync("/proc/version", join(dir, "etc/mtab"));
+  assert.throws(() => check(), /etc\/mtab/);
+  rmSync(join(dir, "etc/mtab"));
+  rmSync(file);
+  symlinkSync("caddy/Caddyfile", file);
+  assert.throws(() => check(), /non régulier/);
+  assert.ok(!calls.some((a) => a[1] === "start"));
+  assert.equal(calls.filter((a) => a[1] === "rm").length, 6);
+});
 
 test("La preuve hors ligne exige l’image, l’architecture et les empreintes exactes", () => {
   for (const arch of ["amd64", "arm64"])

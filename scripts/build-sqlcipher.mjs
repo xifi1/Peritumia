@@ -18,13 +18,25 @@ import Database from "better-sqlite3";
 const version = "4.22.0";
 const digest =
   "da37fa00352b7f95fbea49edbe564bceb6279ba780fe011caf6c3bf4d9807089";
+// SQLite's FTS5 fixes from 2026-12-16, in upstream order. Drop these
+// backports and change the binding revision when updating SQLCipher.
+const patch = resolve(
+  import.meta.dirname,
+  "../third-party/patches/sqlite-fts5.patch",
+);
+const patchDigest =
+  "13f195cb3e9d798fa9b963e54c6002879295397ef5f6b1dcefd616afa94b130f";
+const sha256 = (path) =>
+  createHash("sha256").update(readFileSync(path)).digest("hex");
+if (sha256(patch) !== patchDigest)
+  throw new Error("Empreinte invalide des correctifs SQLite FTS5.");
 const driver = dirname(
   createRequire(import.meta.url).resolve("better-sqlite3/package.json"),
 );
 const out = join(driver, "build/Release");
 const binding = join(
   out,
-  "peritumia-sqlcipher-" + process.versions.modules + ".node",
+  "peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
 );
 const darwin = process.platform === "darwin";
 
@@ -93,9 +105,7 @@ function build(work) {
       { stdio: "inherit" },
     );
   }
-  if (
-    createHash("sha256").update(readFileSync(archive)).digest("hex") !== digest
-  )
+  if (sha256(archive) !== digest)
     throw new Error(
       "Empreinte invalide de l’archive SQLCipher. Compilation annulée.",
     );
@@ -116,6 +126,22 @@ function build(work) {
       cwd: source,
       stdio: ["ignore", "ignore", "inherit"],
     });
+  run("patch", ["-f", "-F", "0", "-p1", "-i", patch]);
+  for (const [file, expected] of Object.entries({
+    "fts5Int.h":
+      "feec7cac35969e1614c154f71865b5206efe804c9932aa573240e16a495bd21c",
+    "fts5_buffer.c":
+      "9179e2f6e9b2faf3466c072e9f83da0f68811a21e05fb0d503c4b617bf10eb75",
+    "fts5_config.c":
+      "5af01ac83d1eccb04bab4713b7fbdcaebf1349f50245e9b632051defc6dcb049",
+    "fts5_expr.c":
+      "e73efb77ceedeecb251067e643e78bafd974f9f7e3045e2887e0061d1030cf26",
+    "fts5_index.c":
+      "47ddfb98f4af7e8a0bd663ba202f6a1e50037813c0739e50448f87dcf9f4880f",
+  })) {
+    if (sha256(join(source, "ext/fts5", file)) !== expected)
+      throw new Error("Source SQLite FTS5 non conforme après correction.");
+  }
   run("./configure", [
     "--with-tempstore=always",
     "--enable-fts5",
@@ -148,11 +174,21 @@ function build(work) {
       : ["-shared", "-Wl,-Bsymbolic"]),
     "-I" + headers,
     "-I" + work,
+    "-I" +
+      dirname(
+        createRequire(join(driver, "package.json")).resolve(
+          "node-addon-api/package.json",
+        ),
+      ),
+    "-DNAPI_VERSION=10",
+    "-DNAPI_DISABLE_CPP_EXCEPTIONS",
+    "-DNODE_API_SWALLOW_UNTHROWABLE_EXCEPTIONS",
     "-DNODE_GYP_MODULE_NAME=better_sqlite3",
     "-DBUILDING_NODE_EXTENSION",
     "-DNDEBUG",
     join(driver, "src/better_sqlite3.cpp"),
     "cipher.o",
+    ...(darwin ? [] : ["-ldl"]),
     ...libs,
     "-o",
     target,

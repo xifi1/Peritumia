@@ -34,6 +34,7 @@ test("Les sources distribuées incluent les éléments de reconstruction et éca
     "scripts/bundle-sources.mjs",
     "scripts/peritumia.sh",
     "scripts/build-sqlcipher.mjs",
+    "third-party/patches/sqlite-fts5.patch",
     "compose.yaml",
     "compose.server.yaml",
     "docs/beta11.md",

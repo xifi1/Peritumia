@@ -106,3 +106,20 @@ test("Les variantes Linux sans fichier LICENSE restent liées aux textes des arc
   writeFileSync(file, JSON.stringify({ packages, documents }));
   assert.match(run().stderr, /Notice complémentaire absente ou altérée/);
 });
+
+test("Les textes fournis et complémentaires des bibliothèques de conversion restent associés", (t) => {
+  const { path, copy, run } = fixture(t);
+  for (const pkg of ["argparse", "fontkit"]) {
+    copy("node_modules/" + pkg + "/package.json");
+    copy("node_modules/" + pkg + "/LICENSE");
+  }
+  const result = run();
+  assert.equal(result.status, 0, result.stderr);
+  const notices = read(path("public/third-party-notices.txt"));
+  assert.ok(notices.includes(read("node_modules/fontkit/LICENSE")));
+  assert.ok(notices.includes(read("node_modules/argparse/LICENSE")));
+  const { documents } = JSON.parse(read("third-party/npm-notices.json"));
+  assert.ok(notices.includes(documents["fontkit/HarfBuzz-COPYING"].text));
+  writeFileSync(path("node_modules/argparse/LICENSE"), "altéré");
+  assert.match(run().stderr, /Licence PSF modifiée/);
+});
