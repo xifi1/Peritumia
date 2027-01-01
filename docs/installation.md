@@ -35,6 +35,8 @@ Sur un poste vierge, choisissez une seule des deux méthodes.
 
 Pour choisir une phrase secrète, ajoutez `--manual` à la commande d’installation dès le premier lancement. Gardez le kit de secours hors ligne, séparément des sauvegardes. Ouvrez [votre installation](http://127.0.0.1:8090/app) et suivez la [fiche de recette RC4](recette-rc4.md).
 
+La page d’accueil `/` embarquée dans la [RC4 publiée](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.4) présente encore les liens de la RC3. Pour accéder au cabinet, ouvrez directement `/app` sur votre installation. Les versions construites avec le correctif suivant la RC4 affichent leur propre version dans « Premiers pas ».
+
 ## Installation locale de la RC3
 
 Pour un poste vierge, [vérifiez l’empreinte de la RC3](docker-hub.md#retrouver-la-rc3) puis lancez `./scripts/peritumia.sh install --docker-hub` depuis le kit Compose RC3. Ajoutez `--manual` dès la première installation pour choisir une phrase secrète.

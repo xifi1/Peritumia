@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   checkCaddy,
+  checkEuroOffice,
   checkFilters,
   eligible,
   includeClamAV,
@@ -105,9 +106,38 @@ test("Les alertes sans correction, indéterminées ou de gravité inférieure re
   assert.equal(eligible(images), true);
   assert.ok(
     markdown({ images, eligible: true }).includes(
-      "| clamav | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 0 |",
+      "| clamav | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 0 | 0 |",
     ),
   );
+});
+
+test("Une correspondance ignorée bloque chaque image même sans alerte corrigible", () => {
+  for (const name of names) {
+    const images = clean();
+    const raw = report();
+    raw.ignoredMatches = [];
+    images[name] = summarize(raw, now);
+    assert.equal(eligible(images), true);
+    raw.ignoredMatches = report(["Low", "not-fixed"]).matches;
+    images[name] = summarize(raw, now);
+    assert.equal(images[name].suppressed, 1);
+    assert.equal(eligible(images), false);
+    const summary = markdown({ images, eligible: eligible(images) });
+    assert.match(summary, /publication bloquée/);
+    assert.ok(
+      summary.includes(
+        `| ${name} | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |`,
+      ),
+    );
+    delete images[name].suppressed;
+    assert.equal(eligible(images), false);
+  }
+  for (const ignoredMatches of [null, "", { length: 0 }]) {
+    assert.throws(
+      () => summarize({ ...report(), ignoredMatches }, now),
+      /ignoredMatches/,
+    );
+  }
 });
 
 test("Un contrôle absent ou utilisant une autre base interdit la livraison", () => {
@@ -141,6 +171,47 @@ test("Une base non valide, trop ancienne ou des résultats filtrés sont refusé
   assert.throws(() => summarize(report(["High", "invalid"]), now));
   assert.throws(() => summarize(report(["Urgent", "fixed"]), now));
   assert.throws(() => summarize({ ...report(), matches: null }, now));
+});
+
+test("Euro-Office exige le paquet unique de la version et de l’image épinglées", () => {
+  const ref =
+    "ghcr.io/euro-office/documentserver:v9.12.34@sha256:" + "a".repeat(64);
+  const source = "FROM " + ref + "\n";
+  const editor = {
+    name: "euro-office-documentserver",
+    versionInfo: "9.12.34-0",
+  };
+  const check = (packages, reference = ref) =>
+    checkEuroOffice({ packages }, reference, source);
+  check([{ name: "other" }, editor]);
+  for (const packages of [
+    [],
+    [{ name: editor.name + "-other" }],
+    [editor, editor],
+    [editor, { ...editor, versionInfo: "9.12.33-0" }],
+  ]) {
+    assert.throws(() => check(packages), /absent ou ambigu/);
+  }
+  for (const versionInfo of [
+    undefined,
+    "9.12.3-0",
+    "9.12.340-0",
+    "9.12.34",
+    "9.12.34-1",
+    "9.12.34-0~rc1",
+  ]) {
+    assert.throws(
+      () => check([{ ...editor, versionInfo }]),
+      /version attendue/,
+    );
+  }
+  assert.throws(
+    () => check([editor], ref.slice(0, -1) + "b"),
+    /Référence Euro-Office/,
+  );
+  assert.throws(() =>
+    checkEuroOffice({ packages: [editor] }, ref, source + source),
+  );
 });
 
 test("La version réelle de ClamAV complète le SPDX et doit correspondre à l’image épinglée", () => {

@@ -124,6 +124,8 @@ Le [guide de licence et de diffusion](legal/licensing.md) décrit le périmètre
 
 ## Site public sur Vercel
 
+L’accueil de l’application et la vitrine ont deux calendriers de publication. Dans l’application, « Premiers pas » conserve l’ancre `#installation`, affiche la version du `package.json` compilé et dirige vers `/app`. Les téléchargements locaux du ZIP et de son empreinte sont réservés au mode `production`. Dans le mode `public-site`, le même emplacement présente le dernier kit publié. Mettez à jour ces liens après vérification de la préversion et des images sur le registre. Avant chaque tag, vérifiez les deux rendus avec des versions distinctes.
+
 Le projet Vercel `peritumia` publie uniquement la présentation et les instructions d’installation. `vercel.json` sélectionne `npm run build:site` et le répertoire `dist-site`. Cette compilation exclut l’espace connecté et remplace les liens de connexion par un accès à l’installation. Les anciennes URL `/app` et `/app/...` redirigent temporairement vers `/#installation`. Les routes `/api/*` ne sont pas déployées et renvoient 404.
 
 Le domaine canonique est `https://peritumia.fr`. Les domaines `www.peritumia.fr`, `peritumia.eu`, `www.peritumia.eu` et `peritumia.vercel.app` redirigent vers le même chemin sur ce domaine. La compilation génère le contenu HTML, le titre, la description et l’URL canonique de chaque page à partir du catalogue de routes de `src/PublicPages.tsx`. Le sitemap est annoncé dans `robots.txt`. Après publication, son adresse à soumettre dans la propriété `peritumia.fr` de Google Search Console est `https://peritumia.fr/sitemap.xml`.
