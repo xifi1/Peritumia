@@ -1,5 +1,11 @@
 import { useState, type ReactNode } from "react";
-import { focusRow, Modal } from "./components";
+import { Modal } from "./components";
+
+// Let showModal() focus Cancel synchronously. A later animation frame could
+// otherwise move focus back after the user has already tabbed to Confirm.
+function focusOnOpen(button: HTMLButtonElement | null) {
+  if (button) button.autofocus = true;
+}
 
 export default function RemovalButton({
   children,
@@ -37,7 +43,7 @@ export default function RemovalButton({
             <button
               type="button"
               className="secondary"
-              ref={focusRow}
+              ref={focusOnOpen}
               onClick={() => setOpen(false)}
             >
               Annuler

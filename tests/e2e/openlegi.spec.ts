@@ -262,6 +262,7 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
     await expect(
       other.getByText("Connexion établie", { exact: true }),
     ).toBeVisible();
+    await expect(other.getByRole("alert")).toBeFocused();
     const disconnect = other.getByRole("button", {
       name: "Supprimer ma connexion",
     });
@@ -277,10 +278,36 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
     await expect(
       other.getByText("Connexion établie", { exact: true }),
     ).toBeVisible();
+    // Reach Confirm before the next paint and verify that the initial
+    // focus does not return to Cancel between Tab and Enter.
+    const now = new Date();
+    await other.clock.install({ time: now });
+    await other.clock.pauseAt(new Date(now.getTime() + 1000));
     await disconnect.press("Enter");
-    await confirm
-      .getByRole("button", { name: "Confirmer la suppression" })
-      .press("Enter");
+    await expect(
+      confirm.getByRole("button", { name: "Annuler" }),
+    ).toBeFocused();
+    await other.keyboard.press("Tab");
+    const remove = confirm.getByRole("button", {
+      name: "Confirmer la suppression",
+    });
+    await expect(remove).toBeFocused();
+    await other.clock.runFor(32);
+    await expect(remove).toBeFocused();
+    await other.clock.resume();
+    const [deletion] = await Promise.all([
+      other.waitForResponse(
+        (response) =>
+          response.request().method() === "DELETE" &&
+          new URL(response.url()).pathname === "/api/openlegi/config",
+      ),
+      other.keyboard.press("Enter"),
+    ]);
+    expect(deletion.ok()).toBe(true);
+    expect(await deletion.json()).toMatchObject({
+      configured: false,
+      connected: false,
+    });
     await expect(
       other.getByText("Aucune connexion configurée", { exact: true }),
     ).toBeVisible();
