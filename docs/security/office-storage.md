@@ -13,6 +13,8 @@ Le chiffrement de la base Peritumia couvre les documents enregistrés dans SQLit
 | `office-logs` | Protéger les journaux applicatifs, qui peuvent contenir des URL temporaires. Définir leur durée de conservation et contrôler leurs copies. |
 | Stockage Docker et containerd | Inclure la couche inscriptible du conteneur, ses bases internes, ses journaux Docker et les instantanés de la machine. |
 
+En [RC5](../rc5.md#stockage-de-léditeur), PostgreSQL 19.0 peut conserver des modifications en cours sous `/var/lib/postgresql/data`. Ce répertoire se trouve dans la couche inscriptible du conteneur, hors des trois volumes de l’éditeur et de la sauvegarde SQLCipher du cabinet. Le lancement refuse une base d’une autre version majeure. Si vous avez monté votre propre répertoire de données, conservez-le à part et prévoyez une [migration PostgreSQL distincte](https://www.postgresql.org/docs/19/release-19.html) pour le récupérer.
+
 Les trois configurations Compose de Peritumia gardent les volumes existants. Le répertoire `/tmp` de l’éditeur utilise désormais un montage en mémoire de 1 Gio maximum, vidé à l’arrêt du conteneur. [Docker précise que ces pages peuvent passer sur le disque par le swap](https://docs.docker.com/engine/storage/tmpfs/). Chiffrez aussi cet espace d’échange. Les caches des anciennes installations peuvent encore exister dans des volumes, des instantanés ou des sauvegardes.
 
 Les configurations demandent à Docker de limiter ses journaux à trois fichiers de 10 Mo par service avec un [pilote compatible](https://docs.docker.com/engine/logging/drivers/json-file/). Les fichiers internes du volume `office-logs` ont leur propre cycle de vie.

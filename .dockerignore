@@ -55,6 +55,10 @@ deploy/*
 !deploy/images/clamav/minimal-rootfs.sh
 !deploy/images/clamav/vendor.py
 !deploy/images/euro-office/Dockerfile
+!deploy/images/euro-office/nginx.conf
+!deploy/images/euro-office/session.c
+!deploy/images/euro-office/setup.sh
+!deploy/images/euro-office/start.sh
 !deploy/images/runtime/wolfi.sh
 !scripts/application-sources.txt
 !scripts/bundle-sources.mjs

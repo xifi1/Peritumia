@@ -15,7 +15,13 @@ import { checkImageComponents } from "./check-image-components.mjs";
 import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
 import { eligible, levels, names } from "./image-policy.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
-import { officeReference, serviceImages } from "./image-sources.mjs";
+import {
+  officeReference,
+  officeUsesWolfi,
+  serviceImages,
+} from "./image-sources.mjs";
+import { enrichOffice, officeSources } from "./office-inventory.mjs";
+import { checkPostgresFiles } from "./pg-files.mjs";
 import {
   inspectRuntime,
   packageRelease,
@@ -245,6 +251,40 @@ export function includeClamAV(sbom, reference, output) {
   });
 }
 
+// Read the exact image by ID, never a tag or the editor's live volumes.
+// Keep the final newline for comparison with the hashes Syft collected.
+function officeFile(id, path) {
+  return execFileSync(
+    "docker",
+    [
+      "run",
+      "--rm",
+      "--pull=never",
+      "--network=none",
+      "--read-only",
+      "--cap-drop=ALL",
+      "--security-opt=no-new-privileges",
+      "--user=65534:65534",
+      "--entrypoint=/usr/bin/cat",
+      id,
+      path,
+    ],
+    { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] },
+  );
+}
+
+export function collectOfficeSources(sbom, arch, readInside) {
+  // Require Syft's association with the real executable before supplementing
+  // the binary entry with the version and checksum of its source tarball.
+  checkPostgresFiles(sbom);
+  enrichOffice(sbom, arch, readInside);
+  return officeSources(
+    sbom,
+    arch,
+    readInside("/usr/share/peritumia/wolfi.tsv"),
+  );
+}
+
 export function scan(name, image, reference, dir) {
   const inventory = join(dir, name + ".spdx.json");
   const results = join(dir, name + ".grype.json");
@@ -260,13 +300,17 @@ export function scan(name, image, reference, dir) {
   // Include loose binaries and build evidence. Syft's default Docker
   // cataloguers do not read ClamAV's vendored Rust lockfile.
   const wolfi =
-    (name === "runtime" || name === "clamav") &&
-    usesWolfi(
-      readFileSync(
-        name === "runtime" ? "Dockerfile" : "deploy/images/clamav/Dockerfile",
-        "utf8",
-      ),
-    );
+    name === "euro-office"
+      ? officeUsesWolfi()
+      : (name === "runtime" || name === "clamav") &&
+        usesWolfi(
+          readFileSync(
+            name === "runtime"
+              ? "Dockerfile"
+              : "deploy/images/clamav/Dockerfile",
+            "utf8",
+          ),
+        );
   run(
     "syft",
     [
@@ -286,7 +330,7 @@ export function scan(name, image, reference, dir) {
   const sbom = JSON.parse(readFileSync(inventory, "utf8"));
   assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
   assert.ok(sbom.packages.length > 1, "Inventaire vide");
-  let runtime;
+  let runtime, editorSources;
   if (name === "runtime") {
     runtime = inspectRuntime(image, sbom, wolfi);
     assert.equal(runtime.dockerId, id);
@@ -321,13 +365,17 @@ export function scan(name, image, reference, dir) {
   } else if (name === "caddy") {
     checkCaddy(sbom);
   } else {
+    if (wolfi)
+      editorSources = collectOfficeSources(sbom, arch, (path) =>
+        officeFile(id, path),
+      );
     assert.equal(
       checkEuroOffice(sbom, reference),
       arch,
       "Architecture du paquet Euro-Office différente de Docker",
     );
   }
-  if (name === "runtime" || name === "clamav") {
+  if (name === "runtime" || name === "clamav" || editorSources) {
     writeFileSync(inventory, JSON.stringify(sbom, null, 2) + "\n");
   }
   // No --only-fixed, --ignore-* or automatic VEX exemptions. Use the same
@@ -356,6 +404,10 @@ export function scan(name, image, reference, dir) {
     ...result,
   };
   if (name === "euro-office") {
+    if (wolfi) {
+      assert.equal(report.distro?.name, "wolfi", "Distribution Grype absente");
+      summary.sources = editorSources;
+    }
     rootProduct(sbom, report, arch);
   } else {
     summary.components = checkImageComponents(name, id, sbom);

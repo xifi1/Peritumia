@@ -23,9 +23,10 @@ Exécutez les commandes une à une. En cas d’erreur, gardez les volumes et arr
 - Docker Engine ou Docker Desktop avec Docker Compose v2 ou supérieur. Pour l’image Docker Hub, nous recommandons **Compose 2.24.4 ou plus récent**. Le script accepte aussi la commande autonome `docker-compose`.
 - macOS, Linux, ou Windows avec Docker Desktop et un terminal **WSL2**. Les scripts s’exécutent dans un shell POSIX, pas directement dans PowerShell.
 - Prévoir **6 Go de RAM pour Docker** et **15 Go d’espace libre**, davantage pour les documents et sauvegardes. Euro-Office seul demande au moins 4 Go de RAM ; sa première initialisation peut prendre plusieurs minutes.
-- Accès à Docker Hub pour l’image de Peritumia, à GHCR et aux dépôts Ubuntu pour la construction locale d’Euro-Office. Pour compiler aussi Peritumia depuis les sources, prévoyez l’accès à GitHub pour SQLCipher, aux dépôts Debian et à npm. Node.js est fourni par l’image finale. Consultez le [guide des images](security/images.md) pour appliquer les correctifs.
+- Pour la **RC5 depuis les sources**, prévoyez Docker Hub, GHCR, les registres et dépôts Wolfi (`cgr.dev`, `apk.cgr.dev`), GitHub et ses téléchargements, GitLab, npm et `ftp.postgresql.org` en HTTPS. La [construction d’Euro-Office](security/images.md#éditeur-euro-office) compile PostgreSQL localement.
+- Pour la **RC4**, prévoyez Docker Hub, GHCR et les dépôts Ubuntu. Une compilation de l’application RC4 depuis les sources utilise aussi GitHub, Debian et npm.
 - Images compatibles Linux AMD64 et ARM64. Consultez les [essais du nouveau format de stockage](security/chiffrement.md#vérifications-du-12-décembre-2026) et les [résultats historiques](installation-validation.md).
-- Un disque chiffré pour les volumes, y compris les caches et journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
+- Un disque chiffré pour le stockage Docker, y compris les couches inscriptibles, les volumes, les caches et les journaux Euro-Office, et un coffre séparé pour le kit de secours. Prévoyez de l’espace supplémentaire pour la migration et les essais de restauration.
 
 ## Installation locale de la RC4
 
@@ -233,7 +234,7 @@ Enregistrez les documents et fermez l’éditeur. Pour une sauvegarde, choisisse
 En mode manuel, le lanceur demande la phrase de démarrage. Il arrête Euro-Office et l’application, vérifie la base et tente de redémarrer les services précédemment actifs. Vérifiez `status` et reconnectez-vous. Une interruption peut laisser un fichier `.partial`. Seule une commande réussie produit l’archive finale `data.ptbackup`.
 
 - **L’archive contient** la base SQLCipher et son enveloppe de récupération. Les comptes, versions enregistrées, textes extraits et fichiers rattachés au dossier sont inclus. L’archive utilise AES-256-GCM et un contrôle HMAC-SHA-384.
-- **Conservez séparément** la configuration privée, les originaux des pièces dont seul le texte a été importé et les exports nécessaires. Les caches, journaux et volumes Euro-Office, les modèles OCR, les travaux temporaires et les modifications non enregistrées sont hors archive.
+- **Conservez séparément** la configuration privée, les originaux des pièces dont seul le texte a été importé et les exports nécessaires. Les caches, journaux et volumes Euro-Office, la [base interne de l’éditeur en RC5](rc5.md#stockage-de-léditeur), les modèles OCR, les travaux temporaires et les modifications non enregistrées sont hors archive.
 - **Dans un coffre hors ligne**, conservez le kit privé correspondant aux archives encore utiles. La clé de démarrage et le kit ne sont jamais ajoutés au fichier de sauvegarde.
 
 **Vérifiez les fichiers originaux avant la sauvegarde.** Le texte et l’empreinte d’une pièce ne permettent pas de reconstituer son fichier. Dans [Remises et dépôts](dossiers.md#remise-et-clôture), vérifiez la disponibilité de chaque original à remettre. Si le fichier manque, rattachez l’original correspondant à l’empreinte ou conservez une copie distincte sous protection. Après restauration, comparez le fichier récupéré à celui de départ.

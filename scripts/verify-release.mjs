@@ -15,7 +15,8 @@ import {
 } from "./release-evidence.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
 import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
-import { clamavReference } from "./image-sources.mjs";
+import { clamavReference, officeUsesWolfi } from "./image-sources.mjs";
+import { officeSources } from "./office-inventory.mjs";
 import { names } from "./image-policy.mjs";
 import {
   checkCaddy,
@@ -128,6 +129,13 @@ export function verifyAudit(
           requirements.clamavDockerfile,
         ),
         "Sources ClamAV incohérentes",
+      );
+    } else if (name === "euro-office" && officeUsesWolfi(officeDockerfile)) {
+      assert.equal(report.distro?.name, "wolfi", "Distribution Grype absente");
+      assert.deepEqual(
+        item.sources,
+        officeSources(sbom, arch, item.sources?.wolfiManifest),
+        "Sources Euro-Office incohérentes",
       );
     } else assert.equal(item.sources, undefined);
     if (name === "clamav" && requirements.minimal && !clamavWolfi) {

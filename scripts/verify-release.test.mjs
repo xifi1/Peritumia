@@ -6,11 +6,15 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 import { imageFixture } from "../tests/helpers/image-components.mjs";
-import { summarize } from "./audit-images.mjs";
+import { collectOfficeSources, summarize } from "./audit-images.mjs";
+import { officeFixture } from "./office-inventory.fixture.mjs";
 import { officeReference } from "./image-sources.mjs";
 import { imageVex } from "./image-vex.mjs";
 import { checkDatabaseEngines, packageRelease } from "./release-evidence.mjs";
-import { verifyAudit, verifyPackage } from "./verify-release.mjs";
+import {
+  verifyAudit as verifyRevisionAudit,
+  verifyPackage,
+} from "./verify-release.mjs";
 
 const hash = (data) => createHash("sha256").update(data).digest("hex");
 test("Une reconstruction après le test d’installation ne peut pas remplacer l’image qualifiée", () => {
@@ -34,6 +38,11 @@ test("Une reconstruction après le test d’installation ne peut pas remplacer l
 
 const now = Date.parse("2026-12-15T10:00:00Z");
 const office = officeReference();
+// The historical fixtures predate the change of distribution. Always
+// supply their original single-stage recipe, even from a Wolfi checkout.
+const legacyOffice = "FROM " + office + "\n";
+const verifyAudit = (dir, build, time, source = legacyOffice, options) =>
+  verifyRevisionAudit(dir, build, time, source, options);
 const editorVersion = office.match(/:v([\d.]+)@/)[1] + "-0";
 const editorPackage = (arch) => ({
   name: "euro-office-documentserver",
@@ -308,6 +317,71 @@ test("Euro-Office doit correspondre à la plateforme du cabinet et au manifeste 
       report.source.target.manifestDigest = "sha256:" + hash("autre image");
     });
     assert.throws(verify, /Manifeste Grype/);
+  }
+});
+
+test("La recette Euro-Office Wolfi impose toutes les preuves à la relecture", (t) => {
+  const source = readFileSync("deploy/images/euro-office/Dockerfile", "utf8");
+  for (const arch of ["amd64", "arm64"]) {
+    const { dir, build, save, put } = fixture(t, arch);
+    const item = build.audit.images["euro-office"];
+    const read = (file) => JSON.parse(readFileSync(join(dir, file), "utf8"));
+    const inventory = "euro-office.spdx.json";
+    const results = "euro-office.grype.json";
+    const report = read(results);
+    const root = read(inventory).packages.find(
+      (pkg) => pkg.SPDXID === "SPDXRef-Root",
+    );
+    const { sbom, readInside } = officeFixture(arch, root);
+    sbom.spdxVersion = "SPDX-2.3";
+    const sources = collectOfficeSources(sbom, arch, readInside);
+    report.distro = { name: "wolfi" };
+    const verify = () => verifyRevisionAudit(dir, build, now, source);
+    // The pinned upstream did not change. The new recipe must still reject
+    // the older inventory that only contains a Debian editor record.
+    assert.throws(verify, /Distribution Grype/);
+    function replace(s, metadata, analysis = report) {
+      const data = JSON.stringify(s);
+      const findings = JSON.stringify(analysis);
+      put(inventory, data);
+      put(results, findings);
+      item.inventorySha256 = hash(data);
+      item.reportSha256 = hash(findings);
+      item.packages = s.packages.length;
+      if (metadata === undefined) delete item.sources;
+      else item.sources = metadata;
+      save();
+    }
+    replace(sbom, sources);
+    verify();
+    assert.throws(() => verifyRevisionAudit(dir, build, now, legacyOffice));
+    replace(sbom, undefined);
+    assert.throws(verify, /Manifeste Wolfi/);
+    replace(sbom, sources, { ...report, distro: { name: "ubuntu" } });
+    assert.throws(verify, /Distribution Grype/);
+    replace(sbom, { ...sources, packages: sources.packages + 1 });
+    assert.throws(verify, /Sources Euro-Office/);
+    for (const file of [
+      "opt/pgsql/bin/postgres",
+      "opt/rabbitmq/applications.tsv",
+      "usr/share/peritumia/office.tsv",
+    ]) {
+      const modified = structuredClone(sbom);
+      modified.files = modified.files.filter((f) => f.fileName !== file);
+      replace(modified, sources);
+      assert.throws(verify, file);
+    }
+    for (const name of [
+      "postgresql",
+      "rabbitmq-server",
+      "euro-office-documentserver",
+      "erlang-29",
+    ]) {
+      const modified = structuredClone(sbom);
+      modified.packages = modified.packages.filter((p) => p.name !== name);
+      replace(modified, sources);
+      assert.throws(verify, name);
+    }
   }
 });
 

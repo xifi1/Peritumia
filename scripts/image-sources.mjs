@@ -7,6 +7,8 @@ import { pathToFileURL } from "node:url";
 
 const read = (file) => readFileSync(file, "utf8").replaceAll("\r\n", "\n");
 const office = "ghcr.io/euro-office/documentserver";
+const officeIndex =
+  "sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486";
 const upstream = "https://github.com/Euro-Office/DocumentServer";
 const digest = /^sha256:[a-f0-9]{64}$/;
 const ledger = "third-party/euro-office-source.json";
@@ -155,13 +157,158 @@ function reference(service, pattern, dockerfile) {
   return match[1] + "@" + match[2];
 }
 
+// Only PostgreSQL and RabbitMQ fetch archives directly. Verify their complete
+// acquisition, verification and extraction instructions, including the shell
+// heredocs. Merely looking up a URL and a checksum would also accept a build
+// which executed the checks too late or ignored the result.
+function checkOfficeDownloads(postgres, rabbit) {
+  for (const [label, body, expected] of [
+    [
+      "PostgreSQL 19.0",
+      postgres,
+      "8da2e63d12b0fa360978fe0e5113783d16314dcdf90f02a90689175b7f6eaaa8",
+    ],
+    [
+      "RabbitMQ 4.4.2",
+      rabbit,
+      "ebdd639550fbcf76be5cd9dca6749affe455cde63eed84a1a45eb320950e7174",
+    ],
+  ]) {
+    assert.equal(
+      createHash("sha256").update(body).digest("hex"),
+      expected,
+      "Vérifier la source, les empreintes et la construction de " + label,
+    );
+  }
+}
+
 // Release verification can target a different Git revision than the checkout.
-export function officeReference(dockerfile) {
-  return reference(
-    "euro-office",
-    /^ghcr\.io\/euro-office\/documentserver:v9\.\d+\.\d+$/,
-    dockerfile,
+// Validate the full recipe before allowing it to select an inventory format.
+function officeRecipe(
+  dockerfile = read("deploy/images/euro-office/Dockerfile"),
+) {
+  const source = dockerfile.replaceAll("\r\n", "\n");
+  assert.doesNotMatch(source, /^\s*#\s*(?:syntax|escape)\s*=/im);
+  const lines = source.split("\n").filter((line) => !/^\s*(#|$)/.test(line));
+  const stages = lines.filter((line) => /^\s*FROM\b/i.test(line));
+  assert.equal(lines[0], stages[0], "Source initiale Euro-Office inattendue");
+  if (stages.length === 1) {
+    // Historical releases used a single Ubuntu-based upstream stage.
+    assert.doesNotMatch(
+      source,
+      /^\s*(?:ADD|COPY|ONBUILD)\b|--mount=|wolfi-base/im,
+    );
+    return {
+      reference: reference(
+        "euro-office",
+        /^ghcr\.io\/euro-office\/documentserver:v9\.\d+\.\d+$/,
+        source,
+      ),
+      wolfi: false,
+    };
+  }
+  const pinned = office + ":v9.3.10@" + officeIndex;
+  const base =
+    "cgr.dev/chainguard/wolfi-base@sha256:b21adfae7b9dbb0d111b082ad484b38ec007d86b3bdc5b67b2bdeafbeebb82d1";
+  assert.deepEqual(
+    stages,
+    [
+      "FROM " + pinned + " AS upstream",
+      "FROM " + base + " AS pg-build",
+      "FROM scratch AS pg",
+      "FROM " + base + " AS rabbit",
+      "FROM " + base + " AS system",
+      "FROM pg-build AS utilities",
+      "FROM scratch AS runtime",
+    ],
+    "Étapes ou empreintes Euro-Office inattendues",
   );
+  const positions = stages.map((stage) => lines.indexOf(stage));
+  const bodies = positions.map((start, i) =>
+    lines.slice(start + 1, positions[i + 1]).join("\n"),
+  );
+  const [editor, pgBuild, pg, rabbit, system, utilities, runtime] = bodies;
+  checkOfficeDownloads(pgBuild, rabbit);
+  assert.equal(pg, "COPY --from=pg-build /bundle/opt/pgsql/ /opt/pgsql/");
+  assert.ok(
+    editor.includes(
+      "dpkg-query -W -f='${Package}\\t${Version}\\t${Architecture}\\n' euro-office-documentserver > /proof/office.tsv;",
+    ),
+  );
+  assert.ok(editor.includes('test "$(cut -f2 /proof/office.tsv)" = 9.3.10-0;'));
+  assert.ok(
+    editor.includes(
+      "cp /var/lib/dpkg/info/euro-office-documentserver.list /proof/office.list;",
+    ),
+  );
+  assert.ok(
+    editor.includes(
+      "cp /var/lib/dpkg/info/euro-office-documentserver.md5sums /proof/office.md5sums;",
+    ),
+  );
+  // Only install named packages from the repositories and signing keys of
+  // the pinned Wolfi base. Exclude local APKs and alternate repository flags.
+  const instructions = (part) => part.replaceAll(/\\\n[ \t]*/g, "");
+  const install = instructions(system);
+  const prefix =
+    "RUN mkdir -p /r/etc/apk /r/usr/bin && ln -s dash /r/usr/bin/sh && cp -a /etc/apk/keys /etc/apk/repositories /r/etc/apk/ && apk add --initdb --no-cache --root /r ";
+  assert.ok(install.startsWith(prefix), "Source APK Euro-Office inattendue");
+  const packages = install.slice(prefix.length).split(" ");
+  assert.equal(packages[0], "wolfi-baselayout");
+  assert.ok(packages.includes("erlang-29=29.2.1-r0"));
+  for (const pkg of packages)
+    assert.match(pkg, /^[a-zA-Z0-9][a-zA-Z0-9.+_-]*(?:=[a-zA-Z0-9.+_-]+)?$/);
+  // Local configuration files may evolve independently. Only the reviewed
+  // stages can supply binaries or other cross-stage inputs.
+  for (const part of [editor, utilities, runtime].map(instructions)) {
+    assert.doesNotMatch(part, /^\s*(?:ADD|ONBUILD)\b|--mount\b|:\/\//im);
+    for (const line of part.split("\n"))
+      if (/^\s*RUN\b/i.test(line))
+        assert.match(line, /^RUN --network=none [a-z]/);
+  }
+  assert.doesNotMatch(instructions(editor), /^\s*COPY\b/im);
+  assert.match(
+    utilities,
+    /^RUN --network=none cc .* -o \/office-session \/session\.c$/m,
+  );
+  const copies = (part) =>
+    instructions(part)
+      .split("\n")
+      .filter((line) => /^\s*COPY\b|--from\b/i.test(line));
+  assert.deepEqual(copies(utilities), ["COPY session.c /session.c"]);
+  assert.deepEqual(
+    copies(runtime),
+    [
+      "COPY --from=system /r/ /",
+      ...[
+        "/var/www/euro-office/documentserver/",
+        "/var/lib/euro-office/documentserver/",
+        "/etc/euro-office/documentserver/",
+        "/etc/nginx/includes/",
+        "/usr/share/doc/euro-office-documentserver/",
+        "/usr/local/lib/euro-office/",
+      ].map((path) => "COPY --from=upstream " + path + " " + path),
+      "COPY --from=upstream /usr/bin/documentserver-prepare4shutdown.sh /usr/bin/documentserver-generate-allfonts.sh /usr/bin/documentserver-flush-cache.sh /usr/bin/documentserver-pluginsmanager.sh /usr/bin/",
+      "COPY --from=upstream /proof/ /usr/share/peritumia/",
+      "COPY --from=upstream /configure-office /usr/local/lib/euro-office/configure",
+      "COPY --from=pg /opt/pgsql/ /opt/pgsql/",
+      "COPY --from=rabbit /opt/rabbitmq/ /opt/rabbitmq/",
+      "COPY --from=utilities /office-session /usr/local/bin/office-session",
+      "COPY nginx.conf /etc/nginx/nginx.conf",
+      "COPY setup.sh /usr/local/lib/euro-office/setup.sh",
+      "COPY --chmod=755 start.sh /usr/local/bin/start-office",
+    ],
+    "Provenance des fichiers Euro-Office incohérente",
+  );
+  return { reference: pinned, wolfi: true };
+}
+
+export function officeReference(dockerfile) {
+  return officeRecipe(dockerfile).reference;
+}
+
+export function officeUsesWolfi(dockerfile) {
+  return officeRecipe(dockerfile).wolfi;
 }
 
 export function serviceImages() {
@@ -188,11 +335,7 @@ async function json(url, headers = {}, expected) {
 // before recording BUILD_COMMITS. Accept only the reviewed Git and build SHAs
 // for this index. All other submodules must match Git on both platforms.
 function reviewedSubmodules(indexDigest, sha, gitModules) {
-  if (
-    indexDigest !==
-    "sha256:cf72abbbd8a1b2ab0516eb5f5a486c826debe763e1b73cf287d332443d03e486"
-  )
-    return { submodules: gitModules };
+  if (indexDigest !== officeIndex) return { submodules: gitModules };
   assert.equal(sha, "97b6f07887597602553b40d33b3c7914fbde897f");
   const tagSubmoduleDifferences = {
     dictionaries: "0020f5ed5174e2a213171c4c7da9ec06ca140869",

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   checkCaddy,
   checkEuroOffice,
+  collectOfficeSources,
   checkFilters,
   checkScannerCurl,
   eligible,
@@ -11,10 +12,76 @@ import {
   summarize,
 } from "./audit-images.mjs";
 import { zeroFindings } from "./image-policy.mjs";
+import { officeFixture } from "./office-inventory.fixture.mjs";
+import { officeSources } from "./office-inventory.mjs";
 
 const now = Date.parse("2026-12-12T12:00:00Z");
 const database = "2026-12-12T06:00:00Z";
 const names = ["runtime", "clamav", "caddy", "euro-office"];
+
+for (const arch of ["amd64", "arm64"]) {
+  test(
+    "Euro-Office Wolfi relie les paquets aux fichiers de l’image " + arch,
+    () => {
+      const { sbom, readInside } = officeFixture(arch);
+      const proof = collectOfficeSources(sbom, arch, readInside);
+      assert.equal(proof.packages, 5);
+      assert.equal(proof.postgresql.files, 11);
+      const before = structuredClone(sbom);
+      assert.deepEqual(officeSources(sbom, arch, proof.wolfiManifest), proof);
+      assert.deepEqual(sbom, before);
+      assert.throws(() =>
+        officeSources(sbom, arch, proof.wolfiManifest + "\n"),
+      );
+      for (const path of [
+        "usr/lib/apk/db/installed",
+        "usr/share/peritumia/office.list",
+        "usr/share/peritumia/office.md5sums",
+        "usr/share/peritumia/office.tsv",
+        "usr/share/peritumia/wolfi.tsv",
+        "usr/share/peritumia/rabbit.sha256",
+        "usr/share/peritumia/pg.sha256",
+        "opt/pgsql/bin/postgres",
+        "opt/rabbitmq/plugins/rabbit-4.4.2/ebin/rabbit.beam",
+        "var/www/euro-office/documentserver/server/DocService/docservice",
+        "var/www/euro-office/documentserver/server/FileConverter/converter",
+      ]) {
+        const damaged = structuredClone(sbom);
+        damaged.files = damaged.files.filter((f) => f.fileName !== path);
+        assert.throws(
+          () => officeSources(damaged, arch, proof.wolfiManifest),
+          path,
+        );
+      }
+    },
+  );
+}
+
+test("Euro-Office ne remplace ni les preuves du binaire ni les APK manquants", () => {
+  for (const modify of [
+    (s) => s.packages.splice(0, 1),
+    (s) => s.packages.pop(),
+    (s) => s.packages.push(structuredClone(s.packages.at(-1))),
+    (s) =>
+      s.packages.push({
+        externalRefs: [
+          { referenceType: "purl", referenceLocator: "pkg:deb/ubuntu/autre@1" },
+        ],
+      }),
+    (s) => {
+      const ref = s.packages.at(-1).externalRefs[0];
+      ref.referenceLocator = ref.referenceLocator.replace("x86_64", "aarch64");
+    },
+    (s) => {
+      const ref = s.packages.at(-1).externalRefs[0];
+      ref.referenceLocator = ref.referenceLocator.replace("gcc", "other");
+    },
+  ]) {
+    const { sbom, readInside } = officeFixture("amd64");
+    modify(sbom);
+    assert.throws(() => collectOfficeSources(sbom, "amd64", readInside));
+  }
+});
 test("FreshClam exige exactement le rétroportage libcurl vérifié", () => {
   const pkg = { name: "libcurl4t64", versionInfo: "8.24.0-1~deb13+peritumia1" };
   const old = { ...pkg, versionInfo: "8.14.1-2+deb13u7" };
