@@ -6,7 +6,8 @@ Mise à jour d’une installation existante
 Lisez docs/rc5.md avant le premier démarrage. Gardez une copie restaurable
 de la version précédente, sa configuration privée et le kit correspondant.
 Depuis la bêta 5, migrez une copie en suivant docs/installation.md.
-Depuis les RC1 à RC4 ou les bêtas 8 à 11, fermez les documents, sauvegardez et
+Depuis les RC1 à RC4 ou les bêtas 8 à 11, enregistrez les documents dans
+Peritumia, attendez la confirmation, fermez Word, sauvegardez et
 vérifiez la restauration avec l’ancienne version avant de changer d’image
 ou de reconstruire les sources. Si PERITUMIA_APP_IMAGE est enregistré dans
 votre configuration, le lanceur continue d’utiliser cette image. Suivez
@@ -29,12 +30,18 @@ Utilisez de préférence Compose 2.24.4 ou plus.
 
 Vérifiez que package.json indique 0.1.0-rc.5 et que PERITUMIA_APP_IMAGE
 est absente de l’environnement et de la configuration du projet.
-Sur un poste neuf, construisez la RC5 depuis ces sources.
+Sur un poste neuf, choisissez une seule méthode.
+
+Depuis le kit Compose RC5, vérifiez l’empreinte de l’image dans
+compose.docker-hub.yaml avec docs/docker-hub.md, puis lancez
+
+    ./scripts/peritumia.sh install --docker-hub
+
+Depuis l’archive source du tag v0.1.0-rc.5, construisez la RC5 avec
 
     ./scripts/peritumia.sh install
 
-L’option --docker-hub installe encore la RC4. Pour cette version publiée,
-utilisez le kit et les empreintes décrits dans docs/docker-hub.md.
+Dans cette archive source, l’option --docker-hub sélectionne la RC4.
 
 Le lanceur vérifie le poste, installe Peritumia puis construit Euro-Office.
 Pour le diagnostic seul, utilisez « ./scripts/peritumia.sh doctor ».

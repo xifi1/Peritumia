@@ -6,7 +6,7 @@ Réservez un environnement isolé aux données fictives. Utilisez un relais SMTP
 
 Dans deux profils de navigateur, connectez un administrateur et un lecteur du même cabinet. Créez un dossier privé et un dossier partagé. Dans le second, placez un document Word, une conversation IA de l’administrateur avec un repère unique et deux pièces. [Rattachez l’original](dossiers.md#remise-et-clôture) de la première et conservez le second fichier à part. Relevez leurs empreintes.
 
-Créez deux liens de dépôt et révoquez le premier. Tenez un registre des révocations hors de l’installation, sans jeton. Créez la sauvegarde A et vérifiez sa restauration avec la version de départ. Mettez la copie à niveau depuis les sources locales de la RC5. Ajoutez une note identifiable, révoquez le second lien et redémarrez avant de créer la sauvegarde B.
+Créez deux liens de dépôt et révoquez le premier. Tenez un registre des révocations hors de l’installation, sans jeton. Créez la sauvegarde A et vérifiez sa restauration avec la version de départ. Mettez la copie à niveau avec le kit Compose ou les sources de la RC5. Notez la méthode retenue. Ajoutez une note identifiable, révoquez le second lien et redémarrez avant de créer la sauvegarde B.
 
 ## Vérifier la RC5 et la reprise
 
@@ -25,7 +25,7 @@ Créez deux liens de dépôt et révoquez le premier. Tenez un registre des rév
 
 ## Contrôler séparément la vitrine et les images
 
-- **Vitrine.** Vérifiez que le site public propose la RC4 tant qu’elle reste la version publiée. Sur le déploiement public, `/app`, `/app/` et `/app/documents` redirigent vers `/#installation`. Aucun lien vers le ZIP de l’instance privée ne doit apparaître. Dans la démo, retardez le chargement des scripts. « Question suivante » reste indisponible pendant le chargement puis avance dès le premier clic. « Question précédente » ramène à la question initiale.
+- **Vitrine.** Vérifiez que le site public propose le kit Compose, les sources et les guides de la RC5. Sur le déploiement public, `/app`, `/app/` et `/app/documents` redirigent vers `/#installation`. Aucun lien vers le ZIP de l’instance privée ne doit apparaître. Dans la démo, retardez le chargement des scripts. « Question suivante » reste indisponible pendant le chargement puis avance dès le premier clic. « Question précédente » ramène à la question initiale.
 - **Images.** Pour chaque architecture testée, vérifiez qu’un seul paquet applicatif `peritumia` figure dans l’inventaire et que son identifiant est `pkg:npm/peritumia@0.1.0-rc.5`. Rapprochez la référence et l’empreinte d’Euro-Office de son Dockerfile. Contrôlez la version et l’unicité des entrées de l’éditeur, de PostgreSQL et de RabbitMQ dans son inventaire. Dans le [rapport d’analyse](security/images.md#lire-le-rapport), vérifiez que les colonnes « Détections » et « Ignorées » valent zéro pour chacune des quatre images. Consignez les alertes restantes et les limites de l’analyse.
 
 ## Consigner la décision

@@ -1,6 +1,6 @@
 # Peritumia 0.1.0-rc.5 · Cinquième version candidate
 
-La RC5 est en préparation. **Utilisez les sources locales et des données fictives.** Le [kit Compose et l’image Docker Hub](docker-hub.md) restent en RC4. Pour tester une installation existante, commencez par [préparer une copie isolée](#passer-de-la-rc4-à-la-rc5).
+**Réservez cette préversion aux essais sur données fictives.** Consultez le [bilan des analyses](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.5/ALERTES.md) et les [résultats des essais](https://github.com/xifi1/Peritumia/releases/download/v0.1.0-rc.5/VALIDATION.md). Pour tester une installation existante, commencez par [préparer une copie isolée](#passer-de-la-rc4-à-la-rc5).
 
 Dans la RC5, l’accueil d’une installation affiche sa propre version, ouvre l’application et donne accès aux sources de la construction Docker. Dans la démo, les commandes de navigation entre les questions s’activent une fois les scripts prêts. La vitrine publique conserve les instructions de la dernière version disponible.
 
@@ -16,7 +16,16 @@ Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) vérifient
 
 Avant le remplacement, enregistrez les documents dans Peritumia, attendez la confirmation et fermez Word. Conservez les volumes Compose `office-data`, `office-private` et `office-logs` de la copie. Ils sont [hors sauvegarde](installation.md#stockage-et-sauvegarde), tout comme la base interne. Ne montez pas un ancien répertoire PostgreSQL dans le nouveau conteneur. Si votre installation utilise un montage personnalisé, isolez-le et préparez sa migration séparément.
 
+## Installer l’image de la RC5
+
+Sur un poste neuf, vérifiez les [prérequis et le kit Compose RC5](installation.md#installation-locale-de-la-rc5). Contrôlez l’empreinte de l’image dans `compose.docker-hub.yaml` à l’aide du [guide Docker Hub](docker-hub.md).
+
+- **Poste local.** Dans le kit, exécutez `./scripts/peritumia.sh install --docker-hub`. Pour définir une phrase secrète, ajoutez `--manual` dès l’installation.
+- **Serveur HTTPS.** Depuis le kit, exécutez `./scripts/peritumia-server.sh init --docker-hub`, puis suivez le [guide du serveur](serveur-cabinet.md#configurer-linstallation). Restaurez toute sauvegarde avant le premier démarrage.
+
 ## Essayer la RC5 depuis les sources
+
+Téléchargez et vérifiez l’[archive source du tag `v0.1.0-rc.5`](https://github.com/xifi1/Peritumia/releases/tag/v0.1.0-rc.5). **Dans cette archive, `--docker-hub` sélectionne la [RC4](docker-hub.md#retrouver-la-rc4).**
 
 À la racine de la copie à tester, vérifiez que `package.json` indique `0.1.0-rc.5`. Relevez la révision et vérifiez que `PERITUMIA_APP_IMAGE` est absente de l’environnement et du fichier privé d’essai. **Omettez `--docker-hub`** pour construire la RC5.
 
@@ -27,7 +36,9 @@ Avant le remplacement, enregistrez les documents dans Peritumia, attendez la con
 
 1. Préparez les comptes et les données de la [fiche de recette](recette-rc5.md) en RC4. Enregistrez les documents, fermez Word et suspendez les saisies. Conservez les sources et images de départ, la configuration privée, les [originaux des pièces](installation.md#stockage-et-sauvegarde) et le registre des révocations.
 2. Créez la sauvegarde A avec la RC4. Vérifiez-la et restaurez-la avec cette même version sur un projet vide. Contrôlez les accès et les documents. Poursuivez uniquement sur cette copie isolée.
-3. Arrêtez la copie. Utilisez les sources locales de la RC5 avec le projet Compose, les volumes et les secrets de la copie. Ne relancez pas `init`. Retirez `PERITUMIA_APP_IMAGE` du fichier privé de la copie et de l’environnement. Suivez la partie « Construction depuis les sources » du [guide local](installation.md#mettre-à-jour) ou du [guide serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes) pour reconstruire les images sans cache et redémarrer.
+3. Arrêtez la copie. Passez au kit Compose ou aux sources de la RC5 en conservant le projet Compose, les volumes et les secrets de la copie. Ne relancez pas `init`. Suivez la [mise à jour locale](installation.md#mettre-à-jour) ou [serveur](serveur-cabinet.md#exploitation-mises-à-jour-et-sauvegardes).
+   - **Image publiée.** Indiquez [l’empreinte de la RC5](docker-hub.md#configuration-et-mises-à-jour) dans la configuration privée de la copie. [Reconstruisez les services auxiliaires](security/images.md#corriger-et-revérifier) sans cache avant le redémarrage.
+   - **Depuis les sources.** Retirez `PERITUMIA_APP_IMAGE` du fichier privé de la copie et de l’environnement, puis reconstruisez les images sans cache.
 4. Vérifiez la version affichée, reconnectez les deux comptes et poursuivez la [recette](recette-rc5.md) jusqu’à la restauration de la sauvegarde B et au retour arrière.
 
 Pour la RC3, la RC2, la RC1 et la bêta 11, répétez l’exercice séparément en utilisant les sources, les sauvegardes et le kit de secours de chaque version de départ. Les [essais automatisés](developpement.md#vérification) contrôlent chaque trajet depuis son archive. Pour une base en clair, consultez d’abord le [guide de migration](installation.md#migrer-depuis-la-bêta-5).

@@ -1,6 +1,6 @@
 # Contrôles d’accès
 
-La matrice tient compte des droits applicables depuis la [RC3](../rc3.md#avant-de-changer-de-version). Les cinq constats ci-dessous décrivent l’audit du 30 septembre 2026. La [fiche de recette RC4](../recette-rc4.md) précise les vérifications à refaire lors d’une restauration.
+La matrice tient compte des droits applicables depuis la [RC3](../rc3.md#avant-de-changer-de-version). Les cinq constats ci-dessous décrivent l’audit du 30 septembre 2026. La [fiche de recette RC5](../recette-rc5.md) précise les vérifications à refaire lors d’une restauration.
 
 ## Périmètre et architecture
 

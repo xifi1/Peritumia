@@ -143,6 +143,14 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await expect(
     page.getByRole("heading", { name: "Accédez à votre espace de travail." }),
   ).toBeInViewport();
+  const installation = page.locator("#installation");
+  await expect(installation).toContainText(
+    `Version installée · ${manifest.version}`,
+  );
+  await expect(installation).not.toContainText("kit Compose");
+  await expect(
+    installation.getByRole("link", { name: "Ouvrir l’application" }),
+  ).toHaveAttribute("href", "/app");
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
     .getByRole("link", { name: "Questions fréquentes", exact: true })

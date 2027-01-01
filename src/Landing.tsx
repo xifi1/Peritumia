@@ -23,7 +23,7 @@ import SiteFooter from "./SiteFooter";
 import { version } from "../package.json";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
-const releaseTag = "v0.1.0-rc.4";
+const releaseTag = "v0.1.0-rc.5";
 const candidateDocs = `${repositoryUrl}/blob/main/docs`;
 const composeKit = `${repositoryUrl}/releases/download/${releaseTag}/peritumia-${releaseTag.slice(1)}-compose.tar.gz`;
 const publicSite = import.meta.env.MODE === "public-site";
@@ -707,45 +707,45 @@ function PublicInstallation() {
           </p>
         </div>
         <aside className="lp-release-note" aria-label="Disponibilité du code">
-          <p className="lp-eyebrow">Préversion · 0.1.0-rc.4</p>
-          <h3>Essayez la RC4 sur un dossier fictif</h3>
+          <p className="lp-eyebrow">Préversion · {releaseTag.slice(1)}</p>
+          <h3>Essayez la RC5 sur un dossier fictif</h3>
           <p>
-            Installez la RC4 avec le kit Compose ou depuis les sources.
-            Restaurez une sauvegarde sur une copie isolée, vérifiez les accès du
-            lecteur et rouvrez un courrier dans Word. La saisie des versements
-            reste réservée au cabinet d’essai. Sans installation,{" "}
+            Installez la RC5 avec le kit Compose ou depuis les sources. Sur une
+            copie isolée, vérifiez les accès du lecteur et rouvrez une lettre
+            dans Word après restauration. La saisie des versements reste
+            réservée au cabinet d’essai. Sans installation,{" "}
             <a href="/demo#parcours">explorez les onze simulations</a>. Le code
             original est sous licence AGPL-3.0-only.
           </p>
           <div className="lp-release-links">
-            <a className="lp-text-link" href={`${candidateDocs}/rc4.md`}>
-              Guide de la RC4
+            <a className="lp-text-link" href={`${candidateDocs}/rc5.md`}>
+              Guide de la RC5
               <ArrowUpRight size={17} aria-hidden="true" />
             </a>
             <a
               className="lp-text-link"
               href={`https://hub.docker.com/r/xifi1/peritumia/tags?name=${releaseTag.slice(1)}`}
             >
-              Image Docker Hub · RC4
+              Image Docker Hub · RC5
               <ArrowUpRight size={17} aria-hidden="true" />
             </a>
             <a
               className="lp-text-link"
               href={`${repositoryUrl}/releases/tag/${releaseTag}`}
             >
-              Sources RC4 et empreinte SHA-256
+              Sources RC5 et empreinte SHA-256
               <ArrowUpRight size={17} aria-hidden="true" />
             </a>
             <a
               className="lp-text-link"
-              href={`${candidateDocs}/recette-rc4.md`}
+              href={`${candidateDocs}/recette-rc5.md`}
             >
-              Fiche d’essai RC4
+              Fiche d’essai RC5
               <ArrowUpRight size={17} aria-hidden="true" />
             </a>
             <a
               className="lp-text-link"
-              href={`${candidateDocs}/rc4.md#passer-de-la-rc3-à-la-rc4`}
+              href={`${candidateDocs}/rc5.md#passer-de-la-rc4-à-la-rc5`}
             >
               Guide de migration
               <ArrowUpRight size={17} aria-hidden="true" />
@@ -786,7 +786,7 @@ function PublicInstallation() {
             Pour une installation neuve, préparez Docker avec Compose (2.24.4 ou
             plus récent recommandé). Téléchargez le{" "}
             <a className="lp-text-link" href={composeKit}>
-              kit Compose RC4
+              kit Compose RC5
             </a>
             , vérifiez son{" "}
             <a className="lp-text-link" href={`${composeKit}.sha256`}>
@@ -796,13 +796,14 @@ function PublicInstallation() {
             <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
               clonage léger
             </a>{" "}
-            de la branche <code>main</code>. À la racine du kit ou du dépôt,
-            exécutez une seule fois les commandes du profil choisi.
+            de la branche <code>main</code>. Le kit fixe l’empreinte de l’image
+            RC5. À la racine du kit ou du dépôt, exécutez une seule fois les
+            commandes du profil choisi.
           </p>
           <p>
             Dans l’archive source du tag <code>{releaseTag}</code>, omettez{" "}
-            <code>--docker-hub</code> pour construire la RC4. Cette option y
-            sélectionne encore la RC3.
+            <code>--docker-hub</code> pour construire la RC5. Cette option y
+            sélectionne encore la RC4.
           </p>
           {installation === "local" ? (
             <article aria-labelledby="local-install-title">
