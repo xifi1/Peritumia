@@ -531,7 +531,7 @@ test("Accepte les preuves SQLite historiques de la RC4 uniquement pour la RC4", 
   assert.throws(() => checkDatabaseEngines(previous, "0.1.0-rc.4"), /FTS5/);
 });
 
-test("Refuse de confondre le pilote LEGI, le moteur de Node et le module r1", (t) => {
+test("Refuse de confondre le pilote LEGI, le moteur de Node et le module r2", (t) => {
   const { dir, build, save } = fixture(t);
   const verify = () => {
     save();

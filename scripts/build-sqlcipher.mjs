@@ -18,14 +18,14 @@ import Database from "better-sqlite3";
 const version = "4.22.0";
 const digest =
   "da37fa00352b7f95fbea49edbe564bceb6279ba780fe011caf6c3bf4d9807089";
-// SQLite's FTS5 fixes from 2026-12-16, in upstream order. Drop these
+// SQLite's FTS5 fixes from 2026-12-15 to 2026-12-18. Drop these
 // backports and change the binding revision when updating SQLCipher.
 const patch = resolve(
   import.meta.dirname,
   "../third-party/patches/sqlite-fts5.patch",
 );
 const patchDigest =
-  "13f195cb3e9d798fa9b963e54c6002879295397ef5f6b1dcefd616afa94b130f";
+  "12dfa206018f0ca3da2b20fe7ee121046d669f6e5990d328923bfc61d23a89f0";
 const sha256 = (path) =>
   createHash("sha256").update(readFileSync(path)).digest("hex");
 if (sha256(patch) !== patchDigest)
@@ -36,7 +36,7 @@ const driver = dirname(
 const out = join(driver, "build/Release");
 const binding = join(
   out,
-  "peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
+  "peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
 );
 const darwin = process.platform === "darwin";
 const wolfi =
@@ -64,6 +64,19 @@ function check(nativeBinding) {
         .get().ok
     )
       throw new Error("Compilation SQLCipher non conforme.");
+    // A cached r1 build has the same SQLite version. r2 passes a typed
+    // pointer to auxiliary functions and no longer exposes an integer in SQL.
+    db.exec(
+      "CREATE VIRTUAL TABLE docs USING fts5(title); INSERT INTO docs VALUES ('recette')",
+    );
+    if (
+      !db
+        .prepare(
+          "SELECT typeof(docs)='null' AND bm25(docs)<0 AS ok FROM docs WHERE docs MATCH 'recette'",
+        )
+        .get()?.ok
+    )
+      throw new Error("Révision FTS5 inattendue.");
   } finally {
     db.close();
   }
@@ -147,6 +160,8 @@ function build(work) {
       "5af01ac83d1eccb04bab4713b7fbdcaebf1349f50245e9b632051defc6dcb049",
     "fts5_expr.c":
       "e73efb77ceedeecb251067e643e78bafd974f9f7e3045e2887e0061d1030cf26",
+    "fts5_main.c":
+      "488ea0e9a1e50344071db20abd9866b671b9d1ef151b5903c343400e2efd77ff",
     "fts5_index.c":
       "47ddfb98f4af7e8a0bd663ba202f6a1e50037813c0739e50448f87dcf9f4880f",
   })) {

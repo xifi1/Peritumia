@@ -30,7 +30,7 @@ test("La migration isole les verrous npm et refuse de partager un pilote incompa
   const binding = join(
     driver,
     "build/Release",
-    "peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
+    "peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
   );
   const write = (cwd, file, value) =>
     writeFileSync(join(cwd, file), JSON.stringify(value));

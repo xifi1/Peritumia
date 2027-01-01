@@ -82,7 +82,7 @@ export function prepareUpgradeDependencies({
     );
   }
   const binding =
-    "peritumia-sqlcipher-r1-" + process.versions.modules + ".node";
+    "peritumia-sqlcipher-r2-" + process.versions.modules + ".node";
   const release = join(driver, "build/Release");
   for (const cwd of [previous, target]) {
     const result = spawnSync(

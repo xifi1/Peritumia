@@ -12,8 +12,8 @@ Si vous avez suivi le [clonage léger](../README.md#lancer), lancez `git sparse-
 
 Le répertoire `legi/` contient les XML de référence. Depuis la RC5, l’import et
 la recherche plein texte FTS5 utilisent SQLite 3.55.0 dans le [module SQLCipher
-4.22.0 de Peritumia](../scripts/build-sqlcipher.mjs), révision `r1` avec
-[deux correctifs FTS5](../third-party/patches/sqlite-fts5.patch). Ce module
+4.22.0 de Peritumia](../scripts/build-sqlcipher.mjs), révision `r2` avec
+[cinq correctifs FTS5](../third-party/patches/sqlite-fts5.patch). Ce module
 ouvre le corpus public sans clé. Le fichier de recherche reste au format SQLite
 standard et les index des versions précédentes restent lisibles. Les données
 privées du cabinet restent dans leur propre base chiffrée.

@@ -101,7 +101,7 @@ export function inspectRuntime(
       "Correctifs FTS5 inattendus",
     );
     sourceInfo =
-      "SQLCipher r1 with SQLite FTS5 backports for CVE-2026-154739 and CVE-2026-154740. Patch SHA256 " +
+      "SQLCipher r2 with SQLite FTS5 backports for CVE-2026-152923, CVE-2026-154739, CVE-2026-154740, CVE-2026-154741 and CVE-2026-154742, including follow-up ba0c2b9d. Patch SHA256 " +
       hash;
   }
   const sql = "SPDXRef-Peritumia-SQLCipher";
@@ -157,7 +157,7 @@ export function checkDatabaseEngines(
   );
   assert.equal(native.sqlite?.legi?.fts5, 1, "FTS5 absent de SQLite pour LEGI");
   assert.match(native.sqlite.legi.version, /^3\.\d+\.\d+$/);
-  // Published RC4 records predate the shared r1 binding and OpenSSL evidence.
+  // Published RC4 records predate the shared binding and OpenSSL evidence.
   if (appVersion === "0.1.0-rc.4") return;
   assert.deepEqual(
     native.sqlite.legi,

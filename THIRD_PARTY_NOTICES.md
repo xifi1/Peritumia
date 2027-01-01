@@ -28,7 +28,7 @@ Le [registre des notices complémentaires](third-party/npm-notices.json) rattach
 
 Le serveur compile [SQLCipher Community Edition 4.22.0](https://github.com/sqlcipher/sqlcipher/tree/v4.22.0) sous [licence BSD à trois clauses](third-party/licenses/SQLCipher.txt) avec OpenSSL 4.0.5 dans l’image Wolfi. La compilation native hors Docker conserve les bibliothèques de l’hôte. Le module natif utilise le pilote `better-sqlite3`. La bibliothèque `hpke` assure la protection hybride des clés.
 
-La révision `r1` embarque [deux correctifs de SQLite FTS5](third-party/patches/sqlite-fts5.patch) issus des révisions [2e21a28](https://github.com/sqlite/sqlite/commit/2e21a28e8d6f579abceae3e995797a866e83356e) et [2f98790](https://github.com/sqlite/sqlite/commit/2f98790dd224128726c92a5771334d50fbab5f3a). Le script de compilation contrôle les empreintes des sources, des correctifs et des fichiers corrigés.
+La révision `r2` embarque [cinq correctifs de SQLite FTS5](third-party/patches/sqlite-fts5.patch) issus des révisions [3504ed0](https://github.com/sqlite/sqlite/commit/3504ed01978e059f6cdc1610d91e6ce77b59cd2b), [2e21a28](https://github.com/sqlite/sqlite/commit/2e21a28e8d6f579abceae3e995797a866e83356e), [2f98790](https://github.com/sqlite/sqlite/commit/2f98790dd224128726c92a5771334d50fbab5f3a), [028c36f](https://github.com/sqlite/sqlite/commit/028c36f0c9d947aae67fe00aa37b7464c6596d7a) et [ba0c2b9](https://github.com/sqlite/sqlite/commit/ba0c2b9d4a8f3a74f72b5b6ba05bfc3b711740ed). Le script de compilation contrôle les empreintes des sources, des correctifs et des fichiers corrigés.
 
 ## Données juridiques LEGI
 

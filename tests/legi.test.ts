@@ -46,7 +46,7 @@ test("LEGI : SQLite standard en lecture seule, ancien index et renouvellement du
       legacy.exec(
         "DELETE FROM meta WHERE key='exportDate'; DROP TABLE article_changes",
       );
-      // Rebuild the postings with the previous engine and query them with r1.
+      // Rebuild the postings with the previous engine and query them with r2.
       legacy.exec(
         "INSERT INTO article_search(article_search) VALUES('rebuild')",
       );
@@ -64,6 +64,23 @@ test("LEGI : SQLite standard en lecture seule, ancien index et renouvellement du
       0,
     );
     assert.equal(index.db.prepare("PRAGMA query_only").get()?.query_only, 1);
+    // r2 passes a typed cursor to auxiliary functions, including on an
+    // external-content index rebuilt by the previous engine.
+    const rows = index.db
+      .prepare(
+        `SELECT typeof(article_search) AS cursorType, bm25(article_search) AS score,
+                highlight(article_search, 2, '[', ']') AS excerpt
+         FROM article_search WHERE article_search MATCH ? ORDER BY rank`,
+      )
+      .all("responsabilite");
+    assert.equal(rows.length, 2);
+    for (const row of rows) {
+      assert.equal(row.cursorType, "null");
+      assert.ok(Number(row.score) < 0);
+    }
+    assert.ok(
+      rows.some((row) => /\[responsabilité\]/iu.test(String(row.excerpt))),
+    );
     assert.equal("loadExtension" in index.db, false);
     assert.equal("enableLoadExtension" in index.db, false);
     assert.equal("unsafeMode" in index.db, false);

@@ -17,7 +17,7 @@ const previous = appVersion === "0.1.0-rc.4";
 const binding = path.resolve(
   "node_modules/better-sqlite3/build/Release",
   "peritumia-sqlcipher-" +
-    (previous ? "" : "r1-") +
+    (previous ? "" : "r2-") +
     process.versions.modules +
     ".node",
 );

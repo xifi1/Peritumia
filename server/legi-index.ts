@@ -48,7 +48,7 @@ const LegiDriver = require("better-sqlite3") as new (
 ) => Omit<LegiDatabase, "isOpen"> & { readonly open: boolean };
 const legiBinding = join(
   dirname(require.resolve("better-sqlite3/package.json")),
-  "build/Release/peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
+  "build/Release/peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
 );
 
 // No key is supplied for this public corpus. The patched driver writes standard

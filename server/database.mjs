@@ -10,7 +10,7 @@ const nativeBinding = join(
   dirname(
     createRequire(import.meta.url).resolve("better-sqlite3/package.json"),
   ),
-  "build/Release/peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
+  "build/Release/peritumia-sqlcipher-r2-" + process.versions.modules + ".node",
 );
 
 function rawKey(key) {
