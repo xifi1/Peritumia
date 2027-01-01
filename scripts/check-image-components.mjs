@@ -19,6 +19,38 @@ const packages = {
   clamav: ["perl-base", "libcurl4t64", "libxml2"],
   caddy: ["busybox"],
 };
+const sslPackages = ["libssl3t64", "openssl", "openssl-provider-legacy"];
+const excluded = [
+  "perl-base",
+  "libsqlite3-0",
+  "liblastlog2-2",
+  "libacl1",
+  "acl",
+  "libtinfo6",
+  "libncurses6",
+  "ncurses-base",
+  "ncurses-bin",
+  "libmount1",
+  "libblkid1",
+  "libuuid1",
+  "libsmartcols1",
+  "util-linux",
+  "bsdutils",
+  "mount",
+  "dpkg",
+  "apt",
+];
+function checkMinimalPaths(paths) {
+  for (const path of paths) {
+    assert.doesNotMatch(
+      path,
+      /(^|\/)(?:perl|localedef|nsenter|unshare|u?mount|infocmp|setfacl|getfacl|chacl|sqlite3|locale-archive|CP125[58](?:\.gz)?|lib(?:acl|sqlite3|lastlog2|mount|blkid|uuid|smartcols|tinfo|ncursesw?)\.so(?:\.\d+)*)$/,
+      "Composant inattendu dans l’image minimale : " + path,
+    );
+    if (path.endsWith("/LC_CTYPE"))
+      assert.equal(path, "usr/lib/locale/C.utf8/LC_CTYPE", "Locale inattendue");
+  }
+}
 const hex = /^[a-f0-9]{64}$/;
 const sha256 = (value) => createHash("sha256").update(value).digest("hex");
 const proxyFiles = [
@@ -101,6 +133,33 @@ function checksum(item, path) {
   return checksumValue;
 }
 
+// Compare the complete selection made by dpkg-query at build time with
+// Syft's independent reading of the final Debian status database.
+function debianRows(sbom, arch) {
+  const rows = [];
+  for (const pkg of sbom.packages) {
+    for (const ref of pkg.externalRefs ?? []) {
+      const url = ref.referenceLocator;
+      if (ref.referenceType !== "purl" || !url.startsWith("pkg:deb/debian/"))
+        continue;
+      assert.equal(
+        decodeURIComponent(url.split("?")[0]),
+        "pkg:deb/debian/" + pkg.name + "@" + pkg.versionInfo,
+      );
+      const params = new URL(url).searchParams;
+      assert.ok(
+        [arch, "all"].includes(unique(params.getAll("arch"), pkg.name)),
+      );
+      const [source, version = pkg.versionInfo] = (
+        params.get("upstream") ?? pkg.name
+      ).split("@");
+      rows.push([pkg.name, pkg.versionInfo, source, version].join("\t"));
+    }
+  }
+  assert.ok(rows.length, "Inventaire Debian absent");
+  return rows.sort();
+}
+
 function scratchInventory(sbom, proof, requireFile) {
   let roots = 0;
   for (const pkg of sbom.packages) {
@@ -150,7 +209,21 @@ function inventory(name, id, sbom, arch) {
   const versions = {};
   const scratch =
     name === "caddy" && !sbom.packages.some((p) => p.name === "busybox");
-  for (const pkg of scratch ? [] : packages[name]) {
+  // Keep the historical perl-base inventories verifiable. New releases
+  // additionally require the minimal layout in the audit and release gates.
+  const minimal =
+    name !== "caddy" && !sbom.packages.some((p) => p.name === "perl-base");
+  const required = minimal
+    ? [
+        ...packages[name].filter((p) => p !== "perl-base"),
+        "libc6",
+        "libc-bin",
+        "libgcc-s1",
+        "libstdc++6",
+        ...sslPackages,
+      ]
+    : packages[name];
+  for (const pkg of scratch ? [] : required) {
     const { versionInfo } = unique(
       sbom.packages.filter((p) => p.name === pkg),
       pkg,
@@ -159,12 +232,32 @@ function inventory(name, id, sbom, arch) {
     versions[pkg] = versionInfo;
   }
   const files = {};
-  function requireFile(path) {
+  function requireFile(path, owner) {
     const file = unique(
       sbom.files.filter((f) => f.fileName === path),
       path,
     );
     files[path] = checksum(file, path);
+    if (owner) {
+      const pkg = unique(
+        sbom.packages.filter((p) => p.name === owner),
+        owner,
+      );
+      assert.ok(pkg.SPDXID && file.SPDXID, "Identifiants SPDX absents");
+      const edge = unique(
+        sbom.relationships.filter(
+          (r) =>
+            r.relationshipType === "CONTAINS" &&
+            r.relatedSpdxElement === file.SPDXID,
+        ),
+        path,
+      );
+      assert.equal(
+        edge.spdxElementId,
+        pkg.SPDXID,
+        "Propriétaire SPDX incorrect : " + path,
+      );
+    }
   }
   const proof = { id, os: "linux", arch, versions, files };
   const has = (pattern) => sbom.packages.some((p) => pattern.test(p.name));
@@ -177,16 +270,45 @@ function inventory(name, id, sbom, arch) {
     proof.absent = ["httpd"];
   } else {
     assert.ok(!has(/^perl-modules(?:-|$)/), "Paquet de modules Perl présent");
-    requireFile("usr/bin/perl");
     const pm = modules(paths);
-    for (const file of ["strict.pm", "warnings.pm"])
-      assert.ok(
-        pm.includes(lib + "perl-base/" + file),
-        "Inventaire Perl incomplet",
+    if (minimal) {
+      proof.layout = "minimal";
+      checkMinimalPaths(paths);
+      assert.equal(pm.length, 0, "Module Perl inattendu");
+      for (const pkg of sbom.packages)
+        assert.ok(
+          !excluded.includes(pkg.name),
+          "Paquet indésirable : " + pkg.name,
+        );
+      for (const pkg of sslPackages)
+        assert.equal(
+          versions[pkg],
+          "3.5.10-1~deb13u1+peritumia1",
+          "Rétroportage OpenSSL absent",
+        );
+      proof.debianSha256 = sha256(debianRows(sbom, arch).join("\n"));
+      requireFile(lib + "libc.so.6", "libc6");
+      requireFile(lib + "libcrypto.so.3", "libssl3t64");
+      requireFile(lib + "libssl.so.3", "libssl3t64");
+      requireFile("usr/lib/locale/C.utf8/LC_CTYPE");
+      requireFile(
+        unique(
+          paths.filter((p) => p.startsWith(lib + "libstdc++.so.6.0.")),
+          "libstdc++",
+        ),
+        "libstdc++6",
       );
+    } else {
+      requireFile("usr/bin/perl");
+      for (const file of ["strict.pm", "warnings.pm"])
+        assert.ok(
+          pm.includes(lib + "perl-base/" + file),
+          "Inventaire Perl incomplet",
+        );
+    }
     proof.perlModules = pm.length;
     proof.perlModulesSha256 = sha256(pm.join("\n") + "\n");
-    proof.absent = [...perl];
+    proof.absent = minimal ? [...perl, ...excluded] : [...perl];
     if (name === "runtime") requireFile("usr/local/bin/node");
     else {
       assert.ok(
@@ -244,6 +366,7 @@ export function collectImageComponents(name, id, sbom, arch, paths, output) {
   const proof = inventory(name, id, sbom, arch);
   assert.notEqual(proof.layout, "scratch", "Export complet de Caddy requis");
   checkPaths(name, paths);
+  if (proof.layout === "minimal") checkMinimalPaths(paths);
   const lines = output.trimEnd().split("\n");
   for (const [file, hash] of Object.entries(proof.files)) {
     assert.ok(paths.includes(file), "Fichier absent de l’export : " + file);
@@ -255,7 +378,16 @@ export function collectImageComponents(name, id, sbom, arch, paths, output) {
   }
   if (name === "caddy") checkApplets(proof, lines);
   else {
-    assert.equal(lines.length, 0, "Sortie de contrôle inattendue");
+    if (proof.layout === "minimal") {
+      const rows = lines.map((row) =>
+        row.replace(new RegExp(":" + arch + "\\t"), "\t"),
+      );
+      assert.equal(
+        sha256(rows.sort().join("\n")),
+        proof.debianSha256,
+        "Inventaire Debian différent de SPDX",
+      );
+    } else assert.equal(lines.length, 0, "Sortie de contrôle inattendue");
     assert.equal(
       sha256(modules(paths).join("\n") + "\n"),
       proof.perlModulesSha256,
@@ -361,8 +493,15 @@ export function checkImageComponents(name, id, sbom, exec = run) {
   assert.equal(inspect, id + " linux " + arch);
   const proof = inventory(name, id, sbom, arch);
   const scratch = proof.layout === "scratch";
+  const locale =
+    proof.layout === "minimal"
+      ? 'test "$LANG" = C.UTF-8 && test "$LC_ALL" = C.UTF-8 && test -z "${NLSPATH-}${LOCPATH-}${GCONV_PATH-}" || exit 1\n'
+      : "";
   const commands =
-    'sha256sum "$@"' + (name === "caddy" ? "\n/bin/busybox --list" : "");
+    locale +
+    'sha256sum "$@"' +
+    (name === "caddy" ? "\n/bin/busybox --list" : "") +
+    (proof.layout === "minimal" ? "\ncat /usr/share/peritumia/debian.tsv" : "");
   const container = exec(
     "docker",
     "container",
@@ -401,9 +540,9 @@ export function checkImageComponents(name, id, sbom, exec = run) {
         "probe",
         container,
       );
-      paths = listing
-        .split("\n")
-        .map((p) => p.replace(/^\.\//, "").replace(/\/$/, ""));
+      // tar appends a slash to directories. A directory such as Hono's
+      // middleware/mount/ is not a mount executable. Keep files and links.
+      paths = listing.split("\n").map((p) => p.replace(/^\.\//, ""));
     }
     const output = exec("docker", "container", "start", "-a", container);
     assert.equal(

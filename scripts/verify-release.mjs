@@ -13,6 +13,7 @@ import {
   checkDatabaseEngines,
 } from "./release-evidence.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
+import { verifiedFixes } from "./image-fixes.mjs";
 import {
   checkCaddy,
   checkEuroOffice,
@@ -30,7 +31,11 @@ function read(dir, name) {
 }
 
 export function verifyAudit(
-  dir, build, now = Date.now(), officeDockerfile, requirements = {},
+  dir,
+  build,
+  now = Date.now(),
+  officeDockerfile,
+  requirements = {},
 ) {
   const audit = JSON.parse(read(dir, "audit.json"));
   assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
@@ -62,7 +67,11 @@ export function verifyAudit(
     if (name === "caddy") {
       checkCaddy(sbom);
       if (requirements.scratch)
-        assert.equal(item.components?.layout, "scratch", "Image Caddy non minimale");
+        assert.equal(
+          item.components?.layout,
+          "scratch",
+          "Image Caddy non minimale",
+        );
     }
     if (name === "runtime") {
       checkApplicationVersion(sbom, build.version);
@@ -84,6 +93,26 @@ export function verifyAudit(
       );
     }
     const report = JSON.parse(results);
+    if (requirements.minimal && (name === "runtime" || name === "clamav")) {
+      assert.equal(
+        item.components?.layout,
+        "minimal",
+        "Image Debian non minimale",
+      );
+    }
+    if (name === "clamav" && requirements.minimal) {
+      assert.deepEqual(
+        item.backports,
+        verifiedFixes(
+          sbom,
+          report,
+          item.components,
+          requirements.clamavDockerfile,
+          requirements.ledger,
+        ),
+        "Correctifs ClamAV incohérents",
+      );
+    } else assert.equal(item.backports, undefined);
     if (name === "euro-office") {
       assert.equal(
         checkEuroOffice(sbom, item.reference, officeDockerfile),
@@ -193,10 +222,20 @@ if (
   // Earlier releases used Alpine for Caddy and the stock Debian libcurl.
   // Derive the required checks from the verified commit, never the report.
   const dockerfile = (service) =>
-    git("show", commit + ":deploy/images/" + service + "/Dockerfile").toString();
+    git(
+      "show",
+      commit + ":deploy/images/" + service + "/Dockerfile",
+    ).toString();
+  const clamavDockerfile = dockerfile("clamav");
+  const minimal = /^FROM scratch AS runtime$/m.test(clamavDockerfile);
   verifyAudit(reports, build, Date.now(), officeDockerfile, {
     scratch: /^FROM scratch AS runtime$/m.test(dockerfile("caddy")),
-    curlBackport: dockerfile("clamav").includes("/build/libcurl.deb"),
+    curlBackport: clamavDockerfile.includes("/build/libcurl.deb"),
+    minimal,
+    ledger: minimal
+      ? JSON.parse(git("show", commit + ":scripts/image-fixes.json"))
+      : undefined,
+    clamavDockerfile,
   });
   console.log(
     version,

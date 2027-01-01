@@ -338,7 +338,12 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "deploy/clamd.conf",
     "deploy/images/caddy/Dockerfile",
     "deploy/images/clamav/Dockerfile",
+    "deploy/images/clamav/build-openssl.sh",
     "deploy/images/clamav/check-signatures.sh",
+    "deploy/images/clamav/install-openssl.sh",
+    "deploy/images/clamav/minimal-rootfs.sh",
+    "scripts/image-fixes.mjs",
+    "scripts/image-fixes.json",
     "deploy/images/euro-office/Dockerfile",
     "legi/README.md",
   ])

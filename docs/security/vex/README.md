@@ -4,13 +4,15 @@ Chaque déclaration [OpenVEX 0.2.0](https://github.com/openvex/spec/blob/main/OP
 
 ## Projets de la CI
 
-Dans la RC5, la nouvelle image Caddy part de `scratch`. L’audit vérifie la liste des fichiers, leurs empreintes et le binaire Go. L’absence de BusyBox dans cette construction ne justifie aucune déclaration concernant les images antérieures.
+Dans la RC5, les images minimales de l’application et de ClamAV ne contiennent plus Perl. La vérification refuse tout retour des modules ou du paquet. Elle conserve les règles antérieures pour relire les preuves des anciennes images.
+
+La nouvelle image Caddy part de `scratch`. L’audit vérifie la liste des fichiers, leurs empreintes et le binaire Go. L’absence de BusyBox dans cette construction ne justifie aucune déclaration concernant les images antérieures.
 
 À partir de la RC4, l’[audit des images](../images.md#lire-le-rapport) peut produire des fichiers `*.openvex.json` à relire. Le contrôle compare les chemins exportés du conteneur et les fichiers SPDX, vérifie les empreintes des binaires et rapproche les paquets des correspondances Grype. Les preuves figurent dans `audit.json`, sous `images.<nom>.components` pour la CI et sous `components` pour l’analyse locale d’une image Docker Hub.
 
 | Image et composant | Périmètre du constat d’absence |
 | --- | --- |
-| Application et ClamAV, `perl-base` | Les modules [Module::Load](https://security-tracker.debian.org/tracker/CVE-2026-151128) et ses [chemins de chargement](https://security-tracker.debian.org/tracker/CVE-2026-151129), [CPAN::Meta::YAML](https://security-tracker.debian.org/tracker/CVE-2026-148636), [Pod::Text](https://security-tracker.debian.org/tracker/CVE-2026-82560) et [Archive::Tar](https://security-tracker.debian.org/tracker/CVE-2026-9538) sont recherchés séparément. Le contrôle exige que les listes de modules Perl concordent. |
+| Anciennes images de l’application et de ClamAV avec `perl-base` | Les modules [Module::Load](https://security-tracker.debian.org/tracker/CVE-2026-151128) et ses [chemins de chargement](https://security-tracker.debian.org/tracker/CVE-2026-151129), [CPAN::Meta::YAML](https://security-tracker.debian.org/tracker/CVE-2026-148636), [Pod::Text](https://security-tracker.debian.org/tracker/CVE-2026-82560) et [Archive::Tar](https://security-tracker.debian.org/tracker/CVE-2026-9538) sont recherchés séparément. Le contrôle exige que les listes de modules Perl concordent. |
 | ClamAV, `libcurl4t64` | Seuls les avis visant le client en ligne de commande [111951](https://curl.se/docs/CVE-2026-111951.html), [86410](https://curl.se/docs/CVE-2026-86410.html), [92390](https://curl.se/docs/CVE-2026-92390.html) et [12064](https://curl.se/docs/CVE-2026-12064.html) sont concernés. La bibliothèque reste présente. |
 | ClamAV, `libxml2` | Le contrôle recherche les liaisons Python concernées par [CVE-2026-74860](https://security-tracker.debian.org/tracker/CVE-2026-74860). La présence des [correctifs XML](../images.md#correctifs-xml-de-lantivirus) est contrôlée séparément. |
 | Anciennes images Caddy sur Alpine, `busybox` | Pour [CVE-2026-157324](https://nvd.nist.gov/vuln/detail/CVE-2026-157324), le contrôle vérifie aussi que le binaire BusyBox ne propose pas la commande `httpd`. La déclaration reste limitée au paquet `busybox`. |

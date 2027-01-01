@@ -17,7 +17,10 @@ deploy/clamd.conf
 deploy/freshclam.conf
 deploy/images/caddy/Dockerfile
 deploy/images/clamav/Dockerfile
+deploy/images/clamav/build-openssl.sh
 deploy/images/clamav/check-signatures.sh
+deploy/images/clamav/install-openssl.sh
+deploy/images/clamav/minimal-rootfs.sh
 deploy/images/euro-office/Dockerfile
 docs/beta11.md
 docs/connexions-ia.md

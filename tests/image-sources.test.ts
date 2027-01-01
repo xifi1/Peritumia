@@ -21,7 +21,7 @@ test("La construction et l’exécution utilisent des bases Debian compatibles e
   const stages = readFileSync("Dockerfile", "utf8")
     .split(/\r?\n/)
     .filter((line) => /^\s*FROM\s/i.test(line));
-  assert.equal(stages.length, 3);
+  assert.equal(stages.length, 5);
   assert.match(
     stages[0],
     /^FROM node:24-trixie-slim@sha256:[a-f0-9]{64} AS base$/,
@@ -29,7 +29,14 @@ test("La construction et l’exécution utilisent des bases Debian compatibles e
   assert.equal(stages[1], "FROM base AS build");
   assert.match(
     stages[2],
-    /^FROM debian:trixie-slim@sha256:[a-f0-9]{64} AS runtime$/,
+    /^FROM debian:trixie-slim@sha256:[a-f0-9]{64} AS ssl$/,
+  );
+  assert.equal(stages[3], stages[2].replace(/ AS ssl$/, " AS system"));
+  assert.equal(stages[4], "FROM scratch AS runtime");
+  assert.ok(
+    readFileSync("deploy/images/clamav/Dockerfile", "utf8")
+      .split(/\r?\n/)
+      .includes(stages[2]),
   );
 });
 
@@ -173,7 +180,9 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
   );
   const clamav = "deploy/images/clamav/Dockerfile";
   rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
-  rejected(clamav, /FROM upstream AS runtime/, "FROM build AS runtime");
+  rejected(clamav, /FROM upstream AS system/, "FROM build AS system");
+  rejected(clamav, /FROM scratch AS runtime/, "FROM upstream AS runtime");
+  rejected(clamav, /FROM debian:trixie-slim@\S+/, "FROM debian:latest");
   rejected(clamav, /^sha=[a-f0-9]{64}$/m, "sha=");
   rejected(
     clamav,
@@ -235,4 +244,52 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     '"tagSubmoduleDifferences": {"core": "' + "f".repeat(40) + '",',
   );
   rejected("THIRD_PARTY_NOTICES.md", /Caddy 2\.\d+\.\d+/, "Caddy 2.0.0");
+});
+
+test("OpenSSL exige les quatre sources Debian et les deux correctifs officiels intacts", (t) => {
+  const script = readFileSync(
+    "deploy/images/clamav/build-openssl.sh",
+    "utf8",
+  ).replaceAll("\r\n", "\n");
+  const section = /\n(    while read -r sha file; do[\s\S]+?\nPATCHES)\n}/.exec(
+    script,
+  );
+  assert.ok(section);
+  const files: string[] = [];
+  const block = section[1].replace(
+    /^[a-f0-9]{64} (?:([a-f0-9]{40}) )?(\S+)$/gm,
+    (_, commit: string | undefined, file: string) => {
+      files.push(file);
+      const content = commit ? "From " + commit + " verified" : file;
+      const hash = createHash("sha256").update(content).digest("hex");
+      return hash + " " + (commit ? commit + " " : "") + file;
+    },
+  );
+  assert.equal(files.length, 6);
+  assert.deepEqual(files.slice(-2), [
+    "CVE-2026-120664.patch",
+    "CVE-2026-72896.patch",
+  ]);
+  const dir = mkdtempSync(join(tmpdir(), "peritumia-openssl-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  // Exercise the real read loops without invoking apt or the network.
+  const run = (bad: string) =>
+    execFileSync(
+      "sh",
+      [
+        "-ec",
+        `
+    curl() {
+      if test "$file" = "$BAD"; then printf corrupt > "$file"
+      elif test -n "\${commit:-}"; then printf 'From %s verified' "$commit" > "$file"
+      else printf '%s' "$file" > "$file"; fi
+    }
+    sha256sum() { shasum -a 256 "$@"; }
+    ${block}
+  `,
+      ],
+      { cwd: dir, env: { PATH: process.env.PATH, BAD: bad }, stdio: "pipe" },
+    );
+  run("");
+  for (const file of files) assert.throws(() => run(file), /Command failed/);
 });

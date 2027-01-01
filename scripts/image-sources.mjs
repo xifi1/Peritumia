@@ -49,10 +49,17 @@ function reference(service, pattern, dockerfile) {
   const stages = source.split("\n").filter((line) => /^\s*FROM\s/i.test(line));
   const caddy = service === "caddy";
   const clamav = service === "clamav";
-  assert.equal(stages.length, caddy || clamav ? 3 : 1, file);
+  assert.equal(stages.length, clamav ? 5 : caddy ? 3 : 1, file);
   if (clamav) {
     assert.equal(stages[1], "FROM upstream AS build");
-    assert.equal(stages[2], "FROM upstream AS runtime");
+    assert.match(
+      stages[2],
+      /^FROM debian:trixie-slim@sha256:[a-f0-9]{64} AS ssl$/,
+    );
+    assert.equal(stages[3], "FROM upstream AS system");
+    assert.equal(stages[4], "FROM scratch AS runtime");
+    assert.match(source, /^COPY --from=system \/rootfs\/ \/$/m);
+    assert.match(source, /^RUN --network=none sh \/build-openssl\.sh build$/m);
     assert.match(source, /^sha=[a-f0-9]{64}$/m);
     assert.match(
       source,

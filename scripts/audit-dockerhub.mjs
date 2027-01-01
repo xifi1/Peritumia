@@ -51,7 +51,7 @@ inImage(
   "sh",
   "-ec",
   `
-  test "$(id -u)" = 1000
+  test "$(node -p 'process.getuid()')" = 1000
   for file in LICENSE NOTICE THIRD_PARTY_NOTICES.md dist/third-party-notices.txt /usr/local/share/doc/node/LICENSE; do
     test -s "$file"
   done
@@ -64,12 +64,7 @@ assert.equal(
   inImage("node", "-p", "require('./package.json').version"),
   version,
 );
-const packages = inImage(
-  "dpkg-query",
-  "-W",
-  "-f",
-  "${binary:Package}\\t${Version}\\t${source:Package}\\t${source:Version}\\n",
-);
+const packages = inImage("cat", "/usr/share/peritumia/debian.tsv");
 writeFileSync(
   join(dir, "debian.tsv"),
   "binary\tversion\tsource\tsource_version\n" + packages + "\n",

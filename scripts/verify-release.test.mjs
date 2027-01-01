@@ -401,6 +401,10 @@ test("Une exclusion Grype bloque l’attestation même avec des empreintes recal
 test("Les images historiques ne remplacent pas les nouvelles images minimales et corrigées", (t) => {
   const { dir, build } = fixture(t);
   assert.throws(
+    () => verifyAudit(dir, build, now, undefined, { minimal: true }),
+    /Debian non minimale/,
+  );
+  assert.throws(
     () => verifyAudit(dir, build, now, undefined, { curlBackport: true }),
     /libcurl/,
   );

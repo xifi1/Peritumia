@@ -12,6 +12,7 @@ import {
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { checkImageComponents } from "./check-image-components.mjs";
+import { verifiedFixes } from "./image-fixes.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
 import { officeReference, serviceImages } from "./image-sources.mjs";
 import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
@@ -347,6 +348,21 @@ export function scan(name, image, reference, dir) {
   } else {
     summary.components = checkImageComponents(name, id, sbom);
     assert.equal(summary.components.arch, arch);
+    if (name === "runtime" || name === "clamav") {
+      assert.equal(
+        summary.components.layout,
+        "minimal",
+        "Image Debian non minimale",
+      );
+    }
+    if (name === "clamav") {
+      summary.backports = verifiedFixes(
+        sbom,
+        report,
+        summary.components,
+        readFileSync("deploy/images/clamav/Dockerfile", "utf8"),
+      );
+    }
     const vex = imageVex(name, id, sbom, report, summary.components);
     if (vex) {
       const file = join(dir, name + ".openvex.json");
@@ -393,6 +409,14 @@ export function markdown({ images, eligible: ready }) {
     "Une correspondance ignorée par Grype bloque la publication. Elle est comptée séparément des totaux par gravité.",
     "Les projets OpenVEX sont produits après analyse et ne retirent aucune alerte. Les contrôles des fichiers et des fonctions BusyBox figurent dans audit.json.",
   );
+  if (images.clamav?.backports?.length) {
+    lines.push(
+      "",
+      "Le rapport brut inclut " +
+        images.clamav.backports.length +
+        " avis curl et libxml2 associés à des correctifs vérifiés. Les sources et les empreintes des bibliothèques figurent dans `images.clamav.backports` de `audit.json`.",
+    );
+  }
   return lines.join("\n") + "\n";
 }
 

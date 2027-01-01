@@ -47,6 +47,22 @@ Chaque analyse doit couvrir quatre images Linux de même architecture. Le contr�
 
 Pour la [RC5](../rc5.md), reconstruisez les services auxiliaires sans cache et contrôlez les inventaires de la nouvelle construction. Relancez la [recette du serveur](../recette-rc5.md) avec ces images. Conservez les résultats des versions antérieures séparément.
 
+### Images minimales de l’application et de ClamAV
+
+Les deux images finales partent de `scratch`. Le [script commun](../../deploy/images/clamav/minimal-rootfs.sh) copie les fichiers nécessaires, les notices et les métadonnées des paquets Debian retenus. Les outils de montage, Perl, les utilitaires de terminal, les bibliothèques ACL et le SQLite de Debian ne sont plus livrés. Le shell et quelques commandes restent nécessaires aux contrôles de santé et à la restauration. Le fichier `/usr/share/peritumia/debian.tsv` donne les versions binaires et source. La reconstruction est nécessaire pour mettre à jour le système.
+
+Le contrôle compare les fichiers SPDX et l’export de chaque conteneur. Il vérifie les empreintes des bibliothèques, les versions des paquets et l’absence des composants retirés. Les contrôles de l’application distinguent toujours les moteurs SQLite du cabinet, de LEGI et de Node. Retirer le paquet Debian ne met pas à jour la version interne de Node.
+
+#### OpenSSL
+
+Le [script de compilation](../../deploy/images/clamav/build-openssl.sh) applique les deux correctifs officiels de la branche 3.5 publiés le [22 décembre](https://openssl-library.org/news/secadv/20261222.txt) et le [29 décembre 2026](https://openssl-library.org/news/secadv/20261229.txt). Les sources et les correctifs sont épinglés par SHA-256. La compilation et les tests Debian se déroulent sans réseau. L’[installation](../../deploy/images/clamav/install-openssl.sh) exige le candidat Debian examiné et compare les bibliothèques installées aux paquets reconstruits. Retirer le rétroportage dès que le paquet officiel couvre les deux avis, après un contrôle des deux architectures. **OpenSSL intégré dans Node.js reste à vérifier séparément.**
+
+#### Avis glibc et GCC à suivre
+
+- [CVE-2026-146837](https://security-tracker.debian.org/tracker/CVE-2026-146837) et [CVE-2026-146838](https://security-tracker.debian.org/tracker/CVE-2026-146838). Les images fixent la locale à `C.UTF-8`. Le contrôle refuse les chemins de recherche personnalisés, la présence de locales supplémentaires et les tables de caractères concernées. Ces restrictions ne remplacent pas une mise à jour de glibc.
+- [CVE-2026-102010](https://security-tracker.debian.org/tracker/CVE-2026-102010). Le compilateur refuse l’en-tête concerné lors de la construction locale des modules natifs. Cette vérification ne couvre pas les composants fournis déjà compilés.
+- [CVE-2026-95619](https://security-tracker.debian.org/tracker/CVE-2026-95619). La construction de l’application vérifie que l’allocateur de la bibliothèque C++ passe par `posix_memalign` et compare son empreinte dans l’image finale. Cette preuve concerne uniquement la bibliothèque vérifiée.
+
 ### Mises à jour des signatures de l’antivirus
 
 La RC5 reconstruit [libcurl 8.24.0](https://curl.se/docs/security.html) sur Debian 13 à partir des [sources Debian](https://tracker.debian.org/pkg/curl). Les empreintes SHA-256 des quatre fichiers sont vérifiées, y compris sur le miroir de secours. Seuls les paquets de construction de Debian stable sont utilisés. Le paquet local garde HTTP/2 et HTTPS. HTTP/3 est désactivé car il demanderait des dépendances plus récentes.
@@ -76,6 +92,7 @@ La CI relève l’identifiant du conteneur applicatif dès le premier démarrage
 L’artefact `image-audit` de chaque analyse contient les éléments suivants.
 
 - `SUMMARY.md` donne les totaux par gravité et disponibilité du correctif. La colonne « Ignorées » compte séparément les correspondances écartées par le moteur. Une alerte correspond à un couple paquet et avis de sécurité. Un avis peut donc être compté plusieurs fois.
+- `images.clamav.backports` dans `audit.json` relie les avis curl et libxml2 aux versions, aux correctifs et aux empreintes des bibliothèques. Un même avis peut aussi apparaître dans un projet OpenVEX. Compter une seule fois son identifiant.
 - `audit.json` indique l’identifiant de chaque image, les empreintes des fichiers, la date de la base Grype et les avis bloquants avec les versions installées et corrigées.
 - Le relevé `components` de l’application, de ClamAV et de Caddy décrit les contrôles d’absence. Les [projets OpenVEX](vex/README.md#projets-de-la-ci) `*.openvex.json` sont générés uniquement pour les correspondances étayées. Leur vérification recalcule les déclarations à partir des relevés et des deux inventaires. Grype ne reçoit aucune exclusion.
 - Les quatre fichiers `*.spdx.json` recensent les composants détectés par Syft et les ajouts contrôlés. Les quatre fichiers `*.grype.json` permettent de traiter aussi les avis sans correctif, les états inconnus et les éventuelles correspondances ignorées par le moteur.

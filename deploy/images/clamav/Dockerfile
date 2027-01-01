@@ -136,10 +136,15 @@ dpkg-buildpackage -B -Pnopython -us -uc -j2
 mv ../libxml2_*_"$(dpkg --print-architecture)".deb /build/libxml2.deb
 BUILD
 
-FROM upstream AS runtime
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS ssl
+COPY build-openssl.sh /build-openssl.sh
+RUN sh /build-openssl.sh prepare
+RUN --network=none sh /build-openssl.sh build
+
+FROM upstream AS system
 
 # Upgrade glibc, shadow and zstd (DSA-6657-1). Inherit ClamAV's users,
-# signatures, entrypoint and ownership of /var/lib/clamav from upstream.
+# signatures and ownership of /var/lib/clamav from upstream.
 RUN --mount=type=bind,from=build,source=/build/libxml2.deb,target=/tmp/libxml2.deb \
     --mount=type=bind,from=build,source=/build/libcurl.deb,target=/tmp/libcurl.deb \
     set -eu; \
@@ -195,5 +200,28 @@ RUN --mount=type=bind,from=build,source=/build/libxml2.deb,target=/tmp/libxml2.d
     done; \
     rm -rf /var/lib/apt/lists/*
 
-# The health check runs as clamav, even when the build context has a strict umask.
-COPY --chmod=0644 check-signatures.sh /usr/local/bin/check-signatures.sh
+RUN --mount=type=bind,from=ssl,source=/build,target=/ssl \
+    --mount=type=bind,source=install-openssl.sh,target=/install-openssl.sh \
+    sh /install-openssl.sh
+# COPY --chmod=0644 can also make newly created parent directories 0644.
+# Create traversable parents, then verify access as the service account.
+RUN --network=none --mount=type=bind,source=minimal-rootfs.sh,target=/minimal-rootfs.sh \
+    --mount=type=bind,source=check-signatures.sh,target=/check-signatures.sh \
+    sh /minimal-rootfs.sh clamav \
+    && install -D -m 0644 /check-signatures.sh /rootfs/usr/local/bin/check-signatures.sh
+
+FROM scratch AS runtime
+ENV LANG=C.UTF-8 LC_ALL=C.UTF-8
+COPY --from=system /rootfs/ /
+USER clamav
+# The RAR plug-ins are loaded on demand, outside clamd's startup dependency tree.
+RUN --network=none set -eu; \
+    loader=/lib/ld-linux-aarch64.so.1; \
+    if test ! -x "$loader"; then loader=/lib64/ld-linux-x86-64.so.2; fi; \
+    for lib in /usr/lib/libclamunrar.so /usr/lib/libclamunrar_iface.so; do \
+        "$loader" --list "$lib"; \
+    done
+RUN --network=none LD_BIND_NOW=1 clamd --version && clamdscan --version \
+    && freshclam --version && date -u && test -w /var/lib/clamav \
+    && sh -n /usr/local/bin/check-signatures.sh
+CMD ["clamd", "--config-file=/etc/clamav/clamd.conf"]

@@ -348,3 +348,117 @@ test("Un tag mutable ou une identité Docker incohérente ne peut jamais lancer 
   assert.throws(() => checkImageComponents("runtime", id, sbom, fake));
   assert.equal(calls, 1);
 });
+
+test("Les images minimales vérifient les bibliothèques et refusent les composants réintroduits", () => {
+  for (const arch of ["amd64", "arm64"])
+    for (const name of ["runtime", "clamav"]) {
+      const { sbom, collect } = fixture(name, arch);
+      const lib =
+        "usr/lib/" + (arch === "amd64" ? "x86_64" : "aarch64") + "-linux-gnu/";
+      sbom.packages.shift();
+      for (const pkg of ["libc6", "libc-bin", "libgcc-s1", "libstdc++6"])
+        sbom.packages.push({ name: pkg, versionInfo: "1.0" });
+      for (const pkg of ["libssl3t64", "openssl", "openssl-provider-legacy"])
+        sbom.packages.push({
+          name: pkg,
+          versionInfo: "3.5.10-1~deb13u1+peritumia1",
+        });
+      const paths = [
+        lib + "libc.so.6",
+        lib + "libcrypto.so.3",
+        lib + "libssl.so.3",
+        "usr/lib/locale/C.utf8/LC_CTYPE",
+        lib + "libstdc++.so.6.0.33",
+        ...(name === "runtime"
+          ? ["usr/local/bin/node"]
+          : [lib + "libcurl.so.4.8.0", lib + "libxml2.so.2.9.14"]),
+      ];
+      const rows = [];
+      for (const pkg of sbom.packages.filter((p) => p.versionInfo)) {
+        pkg.SPDXID = "package-" + pkg.name;
+        pkg.externalRefs = [
+          {
+            referenceType: "purl",
+            referenceLocator:
+              "pkg:deb/debian/" +
+              encodeURIComponent(pkg.name) +
+              "@" +
+              encodeURIComponent(pkg.versionInfo) +
+              "?arch=" +
+              arch,
+          },
+        ];
+        rows.push(
+          [
+            pkg.name + ":" + arch,
+            pkg.versionInfo,
+            pkg.name,
+            pkg.versionInfo,
+          ].join("\t"),
+        );
+      }
+      sbom.files = paths.map((fileName, i) => ({
+        SPDXID: "file-" + i,
+        fileName,
+        checksums: [{ algorithm: "SHA256", checksumValue: hash(fileName) }],
+      }));
+      for (const [i, owner] of [
+        [0, "libc6"],
+        [1, "libssl3t64"],
+        [2, "libssl3t64"],
+        [4, "libstdc++6"],
+      ])
+        sbom.relationships.push({
+          relationshipType: "CONTAINS",
+          spdxElementId: "package-" + owner,
+          relatedSpdxElement: "file-" + i,
+        });
+      const output =
+        paths.map((p) => hash(p) + "  /" + p + "\n").join("") + rows.join("\n");
+      const proof = collect(paths, output);
+      assert.equal(proof.layout, "minimal");
+      assert.throws(
+        () => collect(paths, output + "\n" + rows[0]),
+        /Inventaire Debian/,
+      );
+      const edge = sbom.relationships.pop();
+      assert.throws(() => collect(paths, output), /libstdc/);
+      sbom.relationships.push(edge);
+      assert.deepEqual(
+        collect(
+          [...paths, "app/node_modules/hono/dist/middleware/mount/"],
+          output,
+        ),
+        proof,
+      );
+      validateImageComponents(name, id, sbom, proof);
+      assert.throws(
+        () =>
+          collect(
+            paths,
+            output.replace(hash(lib + "libcrypto.so.3"), hash("other")),
+          ),
+        /Empreinte incorrecte/,
+      );
+      for (const file of [
+        "opt/lib/libsqlite3.so.0.8.6",
+        "usr/bin/infocmp",
+        "usr/bin/nsenter",
+        "sbin/mount",
+        "lib/libacl.so.1",
+        "usr/bin/perl",
+        "opt/locale/yi_US/LC_CTYPE",
+        "usr/share/i18n/charmaps/CP1255.gz",
+      ]) {
+        assert.throws(() => collect([...paths, file], output), /inattendu/);
+        sbom.files.push({ fileName: file });
+        assert.throws(() => collect(paths, output), /inattendu/);
+        sbom.files.pop();
+      }
+      sbom.packages.push({ name: "libmount1" });
+      assert.throws(() => collect(paths, output), /indésirable/);
+      sbom.packages.pop();
+      sbom.packages.at(-1).versionInfo = "3.5.10-1~deb13u1";
+      assert.throws(() => collect(paths, output), /Rétroportage OpenSSL/);
+    }
+});
