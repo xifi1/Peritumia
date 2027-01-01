@@ -4,6 +4,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { eligible } from "./image-policy.mjs";
 
 const exec = (file, ...args) =>
   execFileSync(file, args, { encoding: "utf8" }).trim();
@@ -29,14 +30,25 @@ export function checkApplicationVersion(sbom, expected) {
   );
 }
 
-export function inspectRuntime(image, sbom) {
+export function usesWolfi(dockerfile) {
+  return /^FROM cgr\.dev\/chainguard\/wolfi-base@sha256:[a-f0-9]{64} AS \w+$/m.test(
+    dockerfile,
+  );
+}
+
+export function inspectRuntime(
+  image,
+  sbom,
+  wolfi = usesWolfi(read("Dockerfile")),
+) {
   assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
   const dependency = (s) => sbom.packages.find(({ name }) => name === s);
   for (const name of [
     "better-sqlite3",
     "express",
-    "libssl3t64",
-    "tesseract-ocr-fra",
+    ...(wolfi
+      ? ["openssl-4.0-libcrypto", "tesseract-fra", "tesseract-eng"]
+      : ["libssl3t64", "tesseract-ocr-fra"]),
   ])
     assert.ok(dependency(name), "Missing package " + name);
   for (const name of ["npm", "npx", "corepack", "yarn"]) {
@@ -78,7 +90,7 @@ export function inspectRuntime(image, sbom) {
   checkApplicationVersion(sbom, appVersion);
   const sqlSource = read("scripts/build-sqlcipher.mjs");
   assert.match(native.version, /^\d+\.\d+\.\d+$/);
-  checkDatabaseEngines(native, appVersion);
+  checkDatabaseEngines(native, appVersion, wolfi);
   assert.ok(sqlSource.includes('const version = "' + native.version + '"'));
   const digest = sqlSource.match(/const digest =\s*"([a-f0-9]{64})"/)[1];
   let sourceInfo;
@@ -114,6 +126,15 @@ export function inspectRuntime(image, sbom) {
       },
     ],
   });
+  if (wolfi) {
+    // The Wolfi runtime also ships the shared library for coreutils. Make
+    // the private static copy inside the SQLite addon explicit in SPDX.
+    sbom.relationships.push({
+      spdxElementId: sql,
+      relationshipType: "STATIC_LINK",
+      relatedSpdxElement: dependency("openssl-4.0-libcrypto").SPDXID,
+    });
+  }
   sbom.relationships.push({
     spdxElementId: dependency("better-sqlite3").SPDXID,
     relationshipType: "STATIC_LINK",
@@ -123,7 +144,11 @@ export function inspectRuntime(image, sbom) {
   return { dockerId, native };
 }
 
-export function checkDatabaseEngines(native, appVersion = version) {
+export function checkDatabaseEngines(
+  native,
+  appVersion = version,
+  wolfi = false,
+) {
   assert.equal(native.version, "4.22.0", "Version SQLCipher inattendue");
   assert.deepEqual(
     native.sqlite?.cabinet,
@@ -163,7 +188,7 @@ export function checkDatabaseEngines(native, appVersion = version) {
   );
   assert.match(
     native.openssl?.cabinet ?? "",
-    /^OpenSSL 3\.\d+\.\d+\b/,
+    wolfi ? /^OpenSSL 4\.0\.5\b/ : /^OpenSSL 3\.\d+\.\d+\b/,
     "Version OpenSSL du cabinet absente",
   );
 }
@@ -235,13 +260,14 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     process.env.PERITUMIA_TESTED_IMAGE_ID,
     "L’image analysée diffère de celle du test d’installation",
   );
+  assert.equal(audit.eligible, true);
+  assert.ok(eligible(audit.images), "Analyse incomplète ou bloquante");
   checkApplicationVersion(JSON.parse(sbom), version);
   const commit = exec("git", "rev-parse", "HEAD");
   if (process.env.GITHUB_SHA) assert.equal(process.env.GITHUB_SHA, commit);
   if (process.env.GITHUB_REF_TYPE === "tag") {
     assert.equal(process.env.GITHUB_REF_NAME, "v" + version);
   }
-  assert.equal(audit.eligible, true);
   assert.equal(audit.images.runtime.id, dockerId);
   assert.equal(
     exec("docker", "image", "inspect", "--format", "{{.Id}}", image),
@@ -329,6 +355,7 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "scripts/upgrade-dependencies.mjs",
     "tests/helpers/upgrade-offline.mjs",
     "scripts/audit-images.mjs",
+    "scripts/image-policy.mjs",
     "scripts/check-image-components.mjs",
     "scripts/image-vex.mjs",
     "scripts/image-sources.mjs",
@@ -340,11 +367,14 @@ export function packageRelease(image, out, sbom, { dockerId, native }, audit) {
     "deploy/images/clamav/Dockerfile",
     "deploy/images/clamav/build-openssl.sh",
     "deploy/images/clamav/check-signatures.sh",
+    "deploy/images/clamav/fetch-sources.sh",
     "deploy/images/clamav/install-openssl.sh",
     "deploy/images/clamav/minimal-rootfs.sh",
+    "deploy/images/clamav/vendor.py",
     "scripts/image-fixes.mjs",
     "scripts/image-fixes.json",
     "deploy/images/euro-office/Dockerfile",
+    "deploy/images/runtime/wolfi.sh",
     "legi/README.md",
   ])
     assert.ok(inventory.includes(root + "/" + file), "Missing " + file);

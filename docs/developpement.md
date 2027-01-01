@@ -58,7 +58,7 @@ Pour les revues de code et les essais de sécurité, consultez la [grille de vé
 
 ```sh
 npm run licenses:check
-npm audit --audit-level=high
+npm audit --audit-level=low
 node --test scripts/*.test.mjs
 npm run build
 node scripts/verify-source-archive.mjs dist

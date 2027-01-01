@@ -19,9 +19,12 @@ deploy/images/caddy/Dockerfile
 deploy/images/clamav/Dockerfile
 deploy/images/clamav/build-openssl.sh
 deploy/images/clamav/check-signatures.sh
+deploy/images/clamav/fetch-sources.sh
 deploy/images/clamav/install-openssl.sh
 deploy/images/clamav/minimal-rootfs.sh
+deploy/images/clamav/vendor.py
 deploy/images/euro-office/Dockerfile
+deploy/images/runtime/wolfi.sh
 docs/beta11.md
 docs/connexions-ia.md
 docs/docker-hub.md

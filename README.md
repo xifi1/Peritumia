@@ -115,7 +115,7 @@ Dans les [fichiers de la RC4](https://github.com/xifi1/Peritumia/releases/tag/v0
 
 ## Sécurité du cabinet
 
-Un [contrôle quotidien](docs/security/images.md) reconstruit les images de Peritumia, Euro-Office, ClamAV et Caddy et signale les vulnérabilités détectées. Pour appliquer un correctif, [mettez à jour l’empreinte de l’image publiée ou reconstruisez les services concernés](docs/security/images.md).
+Un [contrôle quotidien](docs/security/images.md) reconstruit les images de Peritumia, Euro-Office, ClamAV et Caddy et signale les vulnérabilités détectées. Dès la RC5, la CI bloque la publication si une seule des quatre images présente une alerte, même sans correctif disponible. Pour appliquer un correctif, [mettez à jour l’empreinte de l’image publiée ou reconstruisez les services concernés](docs/security/images.md).
 
 La [bêta 7](docs/beta7.md) a introduit les clés d’accès WebAuthn, un centre de sécurité, un mode confidentiel par dossier et l’analyse locale des fichiers sur le serveur de cabinet. Le [plan de contrôle](docs/security/centre.md) permet de suivre les 42 mesures de l’ANSSI et de consulter leurs correspondances NIST.
 

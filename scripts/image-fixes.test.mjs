@@ -3,12 +3,26 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { imageFixture } from "../tests/helpers/image-components.mjs";
 import ledger from "./image-fixes.json" with { type: "json" };
-import { verifiedFixes } from "./image-fixes.mjs";
+import {
+  cargoInventory,
+  verifiedClamavSources,
+  verifiedFixes,
+} from "./image-fixes.mjs";
 
-const dockerfile = readFileSync(
-  new URL("../deploy/images/clamav/Dockerfile", import.meta.url),
-  "utf8",
-);
+// Older release archives used these Debian backports. Keep their tests
+// independent of the current Wolfi build recipe.
+const dockerfile = [
+  "curl_version=" + ledger.curl.version + "; \\",
+  "version=" + ledger.libxml2.version + "; \\",
+  "done <<'SOURCES'",
+  "curl_8.24.0.orig.tar.gz " + ledger.curl.archiveSha256,
+  "SOURCES",
+  "cat > ../noble.sha256 <<'PATCHES'",
+  ...Object.values(ledger.libxml2.advisories).map(
+    (fix) => fix.sha256 + "  " + fix.patch,
+  ),
+  "PATCHES",
+].join("\n");
 
 function fixture(arch = "amd64") {
   const { sbom, target, collect } = imageFixture("clamav", arch);
@@ -151,4 +165,47 @@ test("Refuse une recette modifiée même si le rapport ne cite plus les avis", (
   } finally {
     entry.fixed = fixed;
   }
+});
+
+test("L’inventaire Cargo lie chaque version à son verrou et refuse les doublons", () => {
+  const lock = { SPDXID: "cargo-lock" };
+  const names = ["uuid", "onenote_parser"];
+  const packages = names.map((name) => ({
+    name,
+    versionInfo: "1.0",
+    SPDXID: "pkg-" + name,
+    externalRefs: [
+      { referenceType: "purl", referenceLocator: "pkg:cargo/" + name + "@1.0" },
+    ],
+  }));
+  const relationships = packages.map((pkg) => ({
+    relationshipType: "OTHER",
+    comment: "evident-by: Cargo.lock",
+    spdxElementId: pkg.SPDXID,
+    relatedSpdxElement: lock.SPDXID,
+  }));
+  const read = () => cargoInventory({ packages, relationships }, lock);
+  const a = read();
+  assert.equal(a.packages, 2);
+  assert.match(a.sha256, /^[a-f0-9]{64}$/);
+  packages.reverse();
+  assert.deepEqual(read(), a);
+  packages.push(packages[0]);
+  assert.throws(read, /en double/);
+  packages.pop();
+  packages[0].versionInfo = "2.0";
+  assert.throws(read, /incohérente/);
+  packages[0].externalRefs[0].referenceLocator = "pkg:cargo/onenote_parser@2.0";
+  assert.notEqual(read().sha256, a.sha256);
+  relationships[0].relatedSpdxElement = "other";
+  assert.throws(read, /sans lien/);
+});
+
+test("Un ancien inventaire Debian ne prouve pas les sources du moteur recompilé", () => {
+  const source = readFileSync("deploy/images/clamav/Dockerfile", "utf8");
+  const { sbom, report, components } = fixture();
+  const verify = () => verifiedClamavSources(sbom, report, components, source);
+  assert.throws(verify, /hors Wolfi/);
+  components.distribution = "wolfi";
+  assert.throws(verify, /incohérentes/);
 });

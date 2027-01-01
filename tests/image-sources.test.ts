@@ -17,65 +17,99 @@ const script = resolve("scripts/image-sources.mjs");
 const check = (cwd: string) =>
   execFileSync(process.execPath, [script], { cwd, stdio: "pipe" });
 
-test("La construction et l’exécution utilisent des bases Debian compatibles et épinglées", () => {
-  const stages = readFileSync("Dockerfile", "utf8")
-    .split(/\r?\n/)
-    .filter((line) => /^\s*FROM\s/i.test(line));
-  assert.equal(stages.length, 5);
-  assert.match(
-    stages[0],
-    /^FROM node:24-trixie-slim@sha256:[a-f0-9]{64} AS base$/,
-  );
-  assert.equal(stages[1], "FROM base AS build");
-  assert.match(
-    stages[2],
-    /^FROM debian:trixie-slim@sha256:[a-f0-9]{64} AS ssl$/,
-  );
-  assert.equal(stages[3], stages[2].replace(/ AS ssl$/, " AS system"));
-  assert.equal(stages[4], "FROM scratch AS runtime");
-  assert.ok(
-    readFileSync("deploy/images/clamav/Dockerfile", "utf8")
-      .split(/\r?\n/)
-      .includes(stages[2]),
-  );
+test("Node et Wolfi sont épinglés pour la compilation et le système minimal", () => {
+  const dockerfile = readFileSync("Dockerfile", "utf8");
+  const stages = dockerfile.split(/\r?\n/).filter((line) => /^\s*FROM\s/i.test(line));
+  assert.equal(stages.length, 7);
+  assert.match(stages[0], /^FROM node:24-trixie-slim@sha256:[a-f0-9]{64} AS base$/);
+  assert.match(stages[1], /^FROM cgr\.dev\/chainguard\/wolfi-base@sha256:[a-f0-9]{64} AS wolfi$/);
+  assert.deepEqual(stages.slice(2), [
+    "FROM wolfi AS toolchain",
+    "FROM toolchain AS build",
+    "FROM toolchain AS notices",
+    "FROM wolfi AS system",
+    "FROM scratch AS runtime",
+  ]);
+  assert.match(dockerfile, /PERITUMIA_WOLFI=1/);
+  assert.match(dockerfile, /COPY --from=base \/usr\/local\/bin\/node /);
 });
 
 test("Les images fournisseurs correspondent aux attestations et aux notices", () => {
   check(process.cwd());
 });
 
-test("ClamAV ne retient que les sources Ubuntu dont l’empreinte est conforme, même en cas de repli", (t) => {
-  const file = readFileSync("deploy/images/clamav/Dockerfile", "utf8");
-  const block = file
-    .replaceAll("\r\n", "\n")
-    .split("RUN <<'NOBLE'\n")[1]
-    .split("\nNOBLE\n")[0];
-  const hash = createHash("sha256").update("archive").digest("hex");
-  const dir = mkdtempSync(join(tmpdir(), "peritumia-xml-"));
+test("ClamAV vérifie son archive et chacune des quatre dépendances Rust avant utilisation", (t) => {
+  const script = readFileSync(
+    "deploy/images/clamav/fetch-sources.sh",
+    "utf8",
+  ).replaceAll("\r\n", "\n");
+  const files = [
+    "clamav-1.5.5.tar.gz",
+    "onenote_parser-1.1.1.crate",
+    "uuid-1.23.1.crate",
+    "sanitise-file-name-1.0.0.crate",
+    "enum-primitive-derive-0.3.0.crate",
+  ];
+  // Exercise the real workflow with small offline fixtures. Fail if a
+  // protocol is relaxed, a digest is ignored, or a corrupt file is promoted.
+  const hash = (file: string) =>
+    createHash("sha256").update(file).digest("hex");
+  const body = script
+    .replace("mkdir -p /src /crates", "mkdir -p src crates")
+    .replace("cd /src", "cd src")
+    .replace("cd /crates", "cd ../crates")
+    .replace(/^sha=[a-f0-9]{64}$/m, "sha=" + hash(files[0]))
+    .replace(
+      /^[a-f0-9]{64}  (\S+\.crate)$/gm,
+      (_, file: string) => hash(file) + "  " + file,
+    );
+  const dir = mkdtempSync(join(tmpdir(), "peritumia-clamav-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
-  // Simulate a failed transfer, a corrupt response, then the pinned content.
-  const script = `
-curl() {
-  for url do :; done
-  case "$url" in
-    https://archive.ubuntu.com/*) printf archive; return 22 ;;
-    https://security.ubuntu.com/*) printf invalid ;;
-    https://snapshot.ubuntu.com/*) printf %s "$LAST" ;;
-    *) return 1 ;;
-  esac
-}
-${block.replace(/^sha=[a-f0-9]{64}$/m, "sha=" + hash)}`;
-  const run = (last: string) =>
-    execFileSync("sh", ["-c", script], {
-      cwd: dir,
-      env: { PATH: process.env.PATH, LAST: last },
-      stdio: "pipe",
-    });
-  const archive = join(dir, "noble.tar.xz");
-  assert.throws(() => run("invalid"));
-  assert.equal(existsSync(archive), false);
-  run("archive");
-  assert.equal(readFileSync(archive, "utf8"), "archive");
+  const exercise = (bad: string) => {
+    const root = mkdtempSync(join(dir, "source-"));
+    const result = () =>
+      execFileSync(
+        "sh",
+        [
+          "-c",
+          `
+    sha256sum() { shasum -a 256 "$@"; }
+    curl() {
+      case "$*" in
+        *"--proto =https --proto-redir =https "*) ;;
+        *) exit 20;;
+      esac
+      while test "$1" != --output; do shift; done
+      file="\${2%.part}"
+      case "$3" in
+        "https://www.clamav.net/downloads/production/clamav-1.5.5.tar.gz") ;;
+        "https://static.crates.io/crates/\${file%-[0-9]*}/$file") ;;
+        *) exit 21;;
+      esac
+      if test "$BAD" = "$file"; then printf corrupt > "$2"
+      else printf '%s' "$file" > "$2"; fi
+    }
+    ${body}`,
+        ],
+        {
+          env: { PATH: process.env.PATH, BAD: bad },
+          cwd: root,
+          stdio: "pipe",
+        },
+      );
+    const output = (file: string) =>
+      join(root, file.endsWith(".crate") ? "crates" : "src", file);
+    if (bad) {
+      assert.throws(result, /Command failed/);
+      assert.equal(existsSync(output(bad)), false);
+    } else {
+      result();
+      for (const file of files)
+        assert.equal(readFileSync(output(file), "utf8"), file);
+    }
+  };
+  exercise("");
+  for (const file of files) exercise(file);
 });
 
 test("Les profils Compose utilisent exclusivement les dérivés locaux attendus", () => {
@@ -103,54 +137,14 @@ test("Les profils Compose utilisent exclusivement les dérivés locaux attendus"
   service(server, "scanner-updates", "clamav");
 });
 
-test("Les quatre archives Debian de curl exigent une empreinte vérifiée, même sur le miroir de secours", (t) => {
-  const fetch = readFileSync("deploy/images/clamav/Dockerfile", "utf8")
-    .replaceAll("\r\n", "\n")
-    .split("RUN <<'CURL_SOURCE'\n")[1]
-    .split("\ndpkg-source -x ")[0];
-  const files = fetch
-    .split("done <<'SOURCES'\n")[1]
-    .split("\nSOURCES")[0]
-    .split("\n")
-    .map((line) => line.split(" ")[0]);
-  assert.equal(files.length, 4);
-  const digest = createHash("sha256").update("verified").digest("hex");
-  const script = `
-curl() {
-  while [ "$1" != "-o" ]; do shift; done
-  case "$3" in
-    https://deb.debian.org/*) printf corrupt > "$2" ;;
-    https://snapshot.debian.org/*)
-      if [ "$2" = "$BAD.part" ]; then printf invalid > "$2"
-      else printf verified > "$2"; fi ;;
-    *) return 1 ;;
-  esac
-}
-${fetch.replace(/ [a-f0-9]{64} /g, " " + digest + " ")}
-`;
-  const run = (bad = "") => {
-    const dir = mkdtempSync(join(tmpdir(), "peritumia-curl-"));
-    t.after(() => rmSync(dir, { recursive: true, force: true }));
-    // If both mirrors fail, a stale non-empty file must not count as a success.
-    if (bad) writeFileSync(join(dir, bad), "stale");
-    execFileSync("sh", ["-c", script], {
-      cwd: dir,
-      env: { PATH: process.env.PATH, BAD: bad },
-      stdio: "pipe",
-    });
-    for (const file of files)
-      assert.equal(readFileSync(join(dir, file), "utf8"), "verified");
-  };
-  run();
-  for (const file of files) assert.throws(() => run(file), /Command failed/);
-});
-
 test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-images-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   for (const file of [
     "deploy/images/caddy/Dockerfile",
     "deploy/images/clamav/Dockerfile",
+    "deploy/images/clamav/fetch-sources.sh",
+    "deploy/images/clamav/vendor.py",
     "deploy/images/euro-office/Dockerfile",
     "third-party/euro-office-source.json",
     "THIRD_PARTY_NOTICES.md",
@@ -179,28 +173,38 @@ test("Une mise à jour partielle ou sans empreinte est refusée", (t) => {
     "clamav:latest",
   );
   const clamav = "deploy/images/clamav/Dockerfile";
-  rejected(clamav, /FROM upstream AS build/, "FROM debian:latest AS build");
-  rejected(clamav, /FROM upstream AS system/, "FROM build AS system");
+  rejected(
+    clamav,
+    /FROM cgr\.dev\/\S+ AS builder/,
+    "FROM wolfi:latest AS builder",
+  );
   rejected(clamav, /FROM scratch AS runtime/, "FROM upstream AS runtime");
-  rejected(clamav, /FROM debian:trixie-slim@\S+/, "FROM debian:latest");
-  rejected(clamav, /^sha=[a-f0-9]{64}$/m, "sha=");
+  rejected(clamav, /--from=upstream --chown=1000:1000/, "--from=builder");
   rejected(
     clamav,
-    /noble\.tar\.xz\.part" \| sha256sum -c -; then/,
-    'noble.tar.xz.part" | cat; then',
+    /--from=upstream \/usr\/share\/common-licenses\//,
+    "--from=upstream /usr/bin/",
   );
+  rejected(clamav, /CARGO_NET_OFFLINE=true/, "CARGO_NET_OFFLINE=false");
+  rejected(clamav, /RUN --network=none cmake/, "RUN cmake");
+  rejected(clamav, /[a-f0-9]{64}  Cargo\.lock/, "bad  Cargo.lock");
+  rejected(clamav, /[a-f0-9]{64}  \/vendor\.py/, "bad  /vendor.py");
   rejected(
     clamav,
-    /\$file\.part" \| sha256sum -c -; then/,
-    '$file.part" | cat; then',
+    /\/fetch-sources\.sh' \| sha256sum -c -/,
+    "/fetch-sources.sh' | cat",
   );
-  rejected(clamav, /\.dsc [a-f0-9]{64} /, ".dsc ");
-  rejected(clamav, /\.orig\.tar\.gz\.asc /, ".orig.tar.gz ");
   rejected(
-    clamav,
-    /dpkg-source -x curl_\S+/,
-    "dpkg-source -x curl_4.2.0-1.dsc",
+    "deploy/images/clamav/fetch-sources.sh",
+    /sha=[a-f0-9]{64}/,
+    "sha=" + "a".repeat(64),
   );
+  rejected(
+    "deploy/images/clamav/fetch-sources.sh",
+    /onenote_parser-1\.1\.1/,
+    "onenote_parser-0.3.1",
+  );
+  rejected("deploy/images/clamav/vendor.py", /"=1\.1\.1"/, '"=0.3.1"');
   const proxy = "deploy/images/caddy/Dockerfile";
   rejected(proxy, /FROM scratch AS runtime/, "FROM upstream AS runtime");
   rejected(proxy, /CGO_ENABLED=0/, "CGO_ENABLED=1");

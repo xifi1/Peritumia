@@ -12,13 +12,17 @@ import {
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { checkImageComponents } from "./check-image-components.mjs";
-import { verifiedFixes } from "./image-fixes.mjs";
+import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
+import { eligible, levels, names } from "./image-policy.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
 import { officeReference, serviceImages } from "./image-sources.mjs";
-import { inspectRuntime, packageRelease } from "./release-evidence.mjs";
+import {
+  inspectRuntime,
+  packageRelease,
+  usesWolfi,
+} from "./release-evidence.mjs";
 
-const names = ["runtime", "clamav", "caddy", "euro-office"];
-const levels = ["Critical", "High", "Medium", "Low", "Negligible", "Unknown"];
+export { eligible };
 const states = ["fixed", "not-fixed", "wont-fix", "unknown", ""];
 
 // Check the effective user configuration before Grype adds its built-in
@@ -35,9 +39,12 @@ export function checkFilters(config) {
 }
 
 export function summarize(report, now = Date.now()) {
+  // Grype omits ignoredMatches when there are no ignored matches.
   const { descriptor, matches, ignoredMatches = [] } = report;
   assert.equal(descriptor.name, "grype");
+  assert.match(descriptor.version, /\S/, "Version Grype absente");
   assert.equal(descriptor.db.status.valid, true);
+  assert.equal(typeof descriptor.db.status.built, "string");
   const age = now - Date.parse(descriptor.db.status.built);
   assert.ok(
     age >= -300_000 && age <= 48 * 3600_000,
@@ -61,21 +68,17 @@ export function summarize(report, now = Date.now()) {
     assert.ok(v.id && artifact.name && levels.includes(v.severity));
     assert.ok(states.includes(v.fix.state), "État de correction Grype inconnu");
     counts[v.severity]++;
-    if (v.fix.state !== "fixed") {
-      if (!v.fix.state || v.fix.state === "unknown") fixes.unknown++;
-      else fixes.unavailable++;
-      continue;
-    }
-    fixes.available++;
-    if (v.severity === "High" || v.severity === "Critical") {
-      blocking.push({
-        id: v.id,
-        severity: v.severity,
-        package: artifact.name,
-        installed: artifact.version,
-        fixedIn: v.fix.versions,
-      });
-    }
+    if (v.fix.state === "fixed") fixes.available++;
+    else if (!v.fix.state || v.fix.state === "unknown") fixes.unknown++;
+    else fixes.unavailable++;
+    blocking.push({
+      id: v.id,
+      severity: v.severity,
+      package: artifact.name,
+      installed: artifact.version,
+      fixState: v.fix.state,
+      fixedIn: v.fix.versions,
+    });
   }
   return {
     grype: descriptor.version,
@@ -85,16 +88,6 @@ export function summarize(report, now = Date.now()) {
     blocking,
     suppressed: ignoredMatches.length,
   };
-}
-
-export function eligible(images) {
-  return names.every(
-    (name) =>
-      images[name]?.blocking?.length === 0 &&
-      images[name].suppressed === 0 &&
-      images[name].database &&
-      images[name].database === images.runtime.database,
-  );
 }
 
 function run(cmd, args, options = {}) {
@@ -264,12 +257,29 @@ export function scan(name, image, reference, dir) {
   ]);
   assert.match(identity, /^sha256:[a-f0-9]{64} linux (amd64|arm64)$/);
   const [id, , arch] = identity.split(" ");
-  // The scratch proxy has no OS package manager. Inventory the loose files
-  // too, so their checksums can be compared against the complete export.
+  // Include loose binaries and build evidence. Syft's default Docker
+  // cataloguers do not read ClamAV's vendored Rust lockfile.
+  const wolfi =
+    (name === "runtime" || name === "clamav") &&
+    usesWolfi(
+      readFileSync(
+        name === "runtime" ? "Dockerfile" : "deploy/images/clamav/Dockerfile",
+        "utf8",
+      ),
+    );
   run(
     "syft",
-    ["scan", "docker:" + image, "-q", "-o", "spdx-json=" + inventory],
-    name === "caddy"
+    [
+      "scan",
+      "docker:" + image,
+      ...(wolfi && name === "clamav"
+        ? ["--select-catalogers", "+rust-cargo-lock-cataloger"]
+        : []),
+      "-q",
+      "-o",
+      "spdx-json=" + inventory,
+    ],
+    name === "caddy" || wolfi
       ? { env: { ...process.env, SYFT_FILE_METADATA_SELECTION: "all" } }
       : {},
   );
@@ -278,7 +288,7 @@ export function scan(name, image, reference, dir) {
   assert.ok(sbom.packages.length > 1, "Inventaire vide");
   let runtime;
   if (name === "runtime") {
-    runtime = inspectRuntime(image, sbom);
+    runtime = inspectRuntime(image, sbom, wolfi);
     assert.equal(runtime.dockerId, id);
     assert.equal(runtime.native.platform, "linux");
     assert.equal(runtime.native.arch, arch === "amd64" ? "x64" : "arm64");
@@ -288,8 +298,10 @@ export function scan(name, image, reference, dir) {
       ),
     );
   } else if (name === "clamav") {
-    checkScannerXml(sbom);
-    checkScannerCurl(sbom);
+    if (!wolfi) {
+      checkScannerXml(sbom);
+      checkScannerCurl(sbom);
+    }
     const output = run("docker", [
       "run",
       "--rm",
@@ -349,13 +361,27 @@ export function scan(name, image, reference, dir) {
     summary.components = checkImageComponents(name, id, sbom);
     assert.equal(summary.components.arch, arch);
     if (name === "runtime" || name === "clamav") {
+      assert.equal(summary.components.layout, "minimal", "Image non minimale");
       assert.equal(
-        summary.components.layout,
-        "minimal",
-        "Image Debian non minimale",
+        summary.components.distribution,
+        wolfi ? "wolfi" : undefined,
+        "Distribution différente de la recette de construction",
       );
+      if (wolfi)
+        assert.equal(
+          report.distro?.name,
+          "wolfi",
+          "Distribution Grype absente",
+        );
     }
-    if (name === "clamav") {
+    if (name === "clamav" && wolfi) {
+      summary.sources = verifiedClamavSources(
+        sbom,
+        report,
+        summary.components,
+        readFileSync("deploy/images/clamav/Dockerfile", "utf8"),
+      );
+    } else if (name === "clamav") {
       summary.backports = verifiedFixes(
         sbom,
         report,
@@ -373,13 +399,14 @@ export function scan(name, image, reference, dir) {
   return { summary, runtime, arch };
 }
 
-export function markdown({ images, eligible: ready }) {
+export function markdown({ images, eligible: approved }) {
+  const ready = approved === true && eligible(images);
   const lines = [
     "## Images Docker · " + (ready ? "contrôle réussi" : "publication bloquée"),
     "",
-    "Les colonnes de gravité incluent aussi les alertes sans correctif. Chaque ligne du rapport Grype correspond à un couple paquet et avis.",
+    "La livraison exige zéro détection sur les quatre images. Chaque couple paquet et avis bloque la publication, quelle que soit sa gravité et même sans correctif.",
     "",
-    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Bloquantes | Ignorées |",
+    "| Image | Critiques | Élevées | Moyennes | Faibles | Négligeables | Gravité inconnue | Avec correctif | Sans correctif | Correctif inconnu | Détections | Ignorées |",
     "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
   ];
   for (const name of names) {
@@ -407,7 +434,7 @@ export function markdown({ images, eligible: ready }) {
     "",
     "Les inventaires SPDX, rapports Grype et détails des blocages figurent dans l’artefact image-audit.",
     "Une correspondance ignorée par Grype bloque la publication. Elle est comptée séparément des totaux par gravité.",
-    "Les projets OpenVEX sont produits après analyse et ne retirent aucune alerte. Les contrôles des fichiers et des fonctions BusyBox figurent dans audit.json.",
+    "Les vérifications des composants et les projets OpenVEX ne retirent aucune alerte.",
   );
   if (images.clamav?.backports?.length) {
     lines.push(

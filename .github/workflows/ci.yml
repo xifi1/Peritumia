@@ -40,7 +40,7 @@ jobs:
         run: node --test scripts/*.test.mjs
       - run: node scripts/image-sources.mjs
       - run: node scripts/validate-vex.mjs
-      - run: npm audit --audit-level=high
+      - run: npm audit --audit-level=low
       - run: npm run build
       - name: Verify the source ZIP, checksum and contents against the checkout
         run: node scripts/verify-source-archive.mjs dist

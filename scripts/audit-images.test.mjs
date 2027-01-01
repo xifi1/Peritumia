@@ -10,6 +10,7 @@ import {
   markdown,
   summarize,
 } from "./audit-images.mjs";
+import { zeroFindings } from "./image-policy.mjs";
 
 const now = Date.parse("2026-12-12T12:00:00Z");
 const database = "2026-12-12T06:00:00Z";
@@ -70,30 +71,44 @@ function report(...pairs) {
 const clean = () =>
   Object.fromEntries(names.map((n) => [n, summarize(report(), now)]));
 
-test("Toute image bloque une livraison si un avis élevé ou critique dispose d’un correctif", () => {
+test("Chaque image bloque la livraison dès la première détection, avec ou sans correctif", () => {
+  const images = clean();
+  assert.equal(eligible(images), true);
+  assert.match(markdown({ images, eligible: true }), /contrôle réussi/);
   for (const name of names) {
-    for (const severity of ["High", "Critical"]) {
-      const images = clean();
-      images[name] = summarize(report([severity, "fixed"]), now);
-      assert.equal(eligible(images), false);
-      assert.deepEqual(images[name].blocking, [
-        {
-          id: "CVE-TEST-0",
-          severity,
-          package: "pkg-0",
-          installed: "1.0",
-          fixedIn: ["2.0"],
-        },
-      ]);
-      assert.match(
-        markdown({ images, eligible: false }),
-        /publication bloquée/,
-      );
+    for (const severity of [
+      "Critical",
+      "High",
+      "Medium",
+      "Low",
+      "Negligible",
+      "Unknown",
+    ]) {
+      for (const state of ["fixed", "wont-fix", "not-fixed", "unknown", ""]) {
+        const item = summarize(report([severity, state]), now);
+        const changed = { ...images, [name]: item };
+        assert.equal(zeroFindings(item), false);
+        assert.equal(eligible(changed), false);
+        assert.deepEqual(item.blocking, [
+          {
+            id: "CVE-TEST-0",
+            severity,
+            package: "pkg-0",
+            installed: "1.0",
+            fixState: state,
+            fixedIn: state === "fixed" ? ["2.0"] : [],
+          },
+        ]);
+        assert.match(
+          markdown({ images: changed, eligible: true }),
+          /publication bloquée/,
+        );
+      }
     }
   }
 });
 
-test("Les alertes sans correction, indéterminées ou de gravité inférieure restent dénombrées", () => {
+test("Le bilan conserve chaque détection et distingue les corrections disponibles", () => {
   const images = clean();
   images.clamav = summarize(
     report(
@@ -112,24 +127,26 @@ test("Les alertes sans correction, indéterminées ou de gravité inférieure re
     unavailable: 3,
     unknown: 2,
   });
-  assert.equal(eligible(images), true);
+  assert.equal(eligible(images), false);
   assert.ok(
-    markdown({ images, eligible: true }).includes(
-      "| clamav | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 0 | 0 |",
+    markdown({ images, eligible: false }).includes(
+      "| clamav | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 7 | 0 |",
     ),
   );
 });
 
-test("Une correspondance ignorée bloque chaque image même sans alerte corrigible", () => {
+test("Une correspondance ignorée bloque aussi la publication Docker Hub", () => {
   for (const name of names) {
     const images = clean();
     const raw = report();
     raw.ignoredMatches = [];
     images[name] = summarize(raw, now);
+    assert.equal(zeroFindings(images[name]), true);
     assert.equal(eligible(images), true);
     raw.ignoredMatches = report(["Low", "not-fixed"]).matches;
     images[name] = summarize(raw, now);
     assert.equal(images[name].suppressed, 1);
+    assert.equal(zeroFindings(images[name]), false);
     assert.equal(eligible(images), false);
     const summary = markdown({ images, eligible: eligible(images) });
     assert.match(summary, /publication bloquée/);
@@ -149,9 +166,40 @@ test("Une correspondance ignorée bloque chaque image même sans alerte corrigib
   }
 });
 
-test("Un contrôle absent ou utilisant une autre base interdit la livraison", () => {
+test("Les bilans incomplets ou conformes à l’ancien seuil ne valent jamais zéro", () => {
+  const images = clean();
+  const { counts, fixes } = images.runtime;
+  for (const field of Object.keys(images.runtime)) {
+    const item = { ...images.runtime };
+    delete item[field];
+    assert.equal(zeroFindings(item), false, field);
+  }
+  for (const patch of [
+    { counts: {} },
+    { counts: { ...counts, Unknown: 1 } },
+    { counts: { ...counts, Low: "0" } },
+    { counts: { ...counts, Other: 1 } },
+    { fixes: {} },
+    { fixes: { ...fixes, unavailable: 1 } },
+    { blocking: { length: 0 } },
+    { blocking: [{ id: "CVE-TEST" }] },
+    { database: "invalide" },
+    { grype: "" },
+  ]) {
+    const item = { ...images.runtime, ...patch };
+    assert.equal(zeroFindings(item), false);
+    assert.equal(eligible({ ...images, runtime: item }), false);
+  }
+  assert.equal(eligible(undefined), false);
+  assert.equal(eligible({ ...images, unexpected: images.runtime }), false);
+});
+
+test("Un contrôle absent ou utilisant une autre base ou version de Grype interdit la livraison", () => {
   for (const name of names) {
     const images = clean();
+    images[name].grype = "autre";
+    assert.equal(eligible(images), false);
+    images[name].grype = "test";
     images[name].database = "2026-12-11T08:00:00Z";
     assert.equal(eligible(images), false);
     delete images[name];

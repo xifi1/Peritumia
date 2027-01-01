@@ -379,6 +379,52 @@ test("Vérifie les sept exporteurs OTLP et le retrait de curl même avec des emp
   verifyProxy([caddy, ...rest, { ...trace, versionInfo: "1.49.0" }]);
 });
 
+test("L’archive et l’attestation exigent zéro détection même si le bilan annonce un succès", (t) => {
+  const previous = process.env.PERITUMIA_TESTED_IMAGE_ID;
+  t.after(() => {
+    if (previous === undefined) delete process.env.PERITUMIA_TESTED_IMAGE_ID;
+    else process.env.PERITUMIA_TESTED_IMAGE_ID = previous;
+  });
+  for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
+    const { dir, build, save, put } = fixture(t);
+    const item = build.audit.images[name];
+    const file = name + ".grype.json";
+    const report = JSON.parse(readFileSync(join(dir, file), "utf8"));
+    report.matches.push({
+      artifact: { name: "test", version: "1.0" },
+      vulnerability: {
+        id: "CVE-TEST",
+        severity: "Negligible",
+        fix: { state: "wont-fix", versions: [] },
+      },
+    });
+    const raw = JSON.stringify(report);
+    put(file, raw);
+    item.reportSha256 = hash(raw);
+    save();
+    const verify = () => verifyAudit(dir, build, now);
+    assert.throws(verify, /incohérente .* · counts/);
+    Object.assign(item, summarize(report, now));
+    save();
+    assert.throws(verify, /bloquante/);
+    process.env.PERITUMIA_TESTED_IMAGE_ID = build.dockerId;
+    const prepare = () =>
+      packageRelease(
+        "peritumia-test-1-2-app:tested",
+        "",
+        null,
+        build,
+        build.audit,
+      );
+    assert.throws(prepare, /bloquante/);
+    // Older reports could have non-zero counters with an empty blocking list.
+    item.blocking = [];
+    save();
+    assert.throws(verify, /incohérente .* · blocking/);
+    assert.throws(prepare, /bloquante/);
+  }
+});
+
 test("Une exclusion Grype bloque l’attestation même avec des empreintes recalculées", (t) => {
   const { dir, build, save, put } = fixture(t);
   const item = build.audit.images["euro-office"];
@@ -402,7 +448,7 @@ test("Les images historiques ne remplacent pas les nouvelles images minimales et
   const { dir, build } = fixture(t);
   assert.throws(
     () => verifyAudit(dir, build, now, undefined, { minimal: true }),
-    /Debian non minimale/,
+    /Image non minimale/,
   );
   assert.throws(
     () => verifyAudit(dir, build, now, undefined, { curlBackport: true }),
@@ -420,12 +466,16 @@ test("Recalcule les alertes et refuse une base périmée même si le bilan indiq
   build.audit.images.caddy.counts.High++;
   save();
   assert.throws(() => verifyAudit(dir, build, now), /incohérente caddy/);
+  build.audit.images.caddy.counts.High--;
   build.audit.images.clamav.blocking.push({ id: "TEST" });
   save();
-  assert.throws(() => verifyAudit(dir, build, now), /bloquante/);
+  assert.throws(
+    () => verifyAudit(dir, build, now),
+    /incohérente clamav · blocking/,
+  );
 });
 
-test("Exige le projet OpenVEX attendu et le recalcule même si son empreinte a été modifiée", (t) => {
+test("Vérifie le projet OpenVEX et maintient le blocage même si le projet est conforme", (t) => {
   const { dir, build, save, put } = fixture(t);
   const read = (file) => JSON.parse(readFileSync(join(dir, file), "utf8"));
   const item = build.audit.images.runtime;
@@ -456,7 +506,7 @@ test("Exige le projet OpenVEX attendu et le recalcule même si son empreinte a �
   };
   assert.throws(verify, /runtime\.openvex\.json/);
   put(file, JSON.stringify(draft));
-  verify();
+  assert.throws(verify, /bloquante/);
   assert.equal(item.counts.High, 1);
   draft.statements[0].status = "fixed";
   assert.throws(verify, /Empreinte OpenVEX/);

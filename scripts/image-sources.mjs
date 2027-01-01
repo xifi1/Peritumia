@@ -14,31 +14,102 @@ const notices = "THIRD_PARTY_NOTICES.md";
 const refreshHint =
   "Exécuter node scripts/image-sources.mjs --refresh et vérifier le diff.";
 
-function curlSources(source) {
-  const fetch = /^RUN <<'CURL_SOURCE'\n([\s\S]*?)^CURL_SOURCE$/m.exec(
-    source,
-  )?.[1];
-  assert.ok(fetch, "Sources curl absentes");
-  assert.match(fetch, /echo "\$sha  \$file\.part" \| sha256sum -c -; then/);
-  const lines = /^done <<'SOURCES'\n([\s\S]*?)\nSOURCES$/m.exec(fetch)?.[1];
-  assert.ok(lines, "Inventaire des sources curl absent");
-  const names = lines.split("\n").map((line) => {
-    const entry = /^(curl_[\w.~-]+) [a-f0-9]{64} [a-f0-9]{40}$/.exec(line);
-    assert.ok(
-      entry,
-      "Fichier, empreinte SHA-256 ou référence Debian curl invalide",
+// ClamAV is compiled from source. Its signatures and standard licence texts come
+// from the official image. Keep the hashes checked by BuildKit anchored to
+// this review even when the verifier reads a Dockerfile from another commit.
+export const clamavVersion = "1.5.5";
+export const clamavArchiveSha256 =
+  "90284644e5568732c15fc4f4312fd0f09ac14c14e5b29fba3909d4da4e281b1e";
+export const cargoLockSha256 =
+  "3153fd3c5c1683587cfca06ee52d9d4dd535d65d34cb43831193c648936f0f12";
+const helpers = {
+  "fetch-sources.sh":
+    "5e9d8f034df6522e6a1b403ec2ca32ab246bb0c6a4419afb9e49d6c07e74936b",
+  "vendor.py":
+    "6af091181a43bf3f59d60942e7640e625e0d1ef138ba1c105f9ea5e239306666",
+};
+
+export function clamavReference(dockerfile) {
+  const dir = "deploy/images/clamav/";
+  if (dockerfile === undefined) {
+    dockerfile = read(dir + "Dockerfile");
+    const fetch = read(dir + "fetch-sources.sh").split("\n");
+    assert.ok(fetch.includes("archive=clamav-" + clamavVersion + ".tar.gz"));
+    assert.ok(fetch.includes("sha=" + clamavArchiveSha256));
+    for (const [file, hash] of Object.entries(helpers)) {
+      assert.equal(
+        createHash("sha256")
+          .update(read(dir + file))
+          .digest("hex"),
+        hash,
+        "Source ClamAV modifiée " + file,
+      );
+    }
+  }
+  const lines = dockerfile.replaceAll("\r\n", "\n").split("\n");
+  const stages = lines.filter((line) => /^\s*FROM\s/i.test(line));
+  const upstream =
+    /^FROM (clamav\/clamav:([\d.]+)-debian@sha256:[a-f0-9]{64}) AS upstream$/.exec(
+      stages[0],
     );
-    return entry[1];
-  });
-  const dsc = /^dpkg-source -x curl_(\d+\.\d+\.\d+)-(\d+)\.dsc$/m.exec(fetch);
-  assert.ok(dsc, "Version source de curl absente");
-  const [, version, revision] = dsc;
-  assert.deepEqual(names, [
-    `curl_${version}-${revision}.dsc`,
-    `curl_${version}.orig.tar.gz`,
-    `curl_${version}.orig.tar.gz.asc`,
-    `curl_${version}-${revision}.debian.tar.xz`,
+  assert.equal(
+    upstream?.[2],
+    clamavVersion,
+    "Référence de signatures ClamAV inattendue",
+  );
+  const wolfi =
+    /^FROM (cgr\.dev\/chainguard\/wolfi-base@sha256:[a-f0-9]{64}) AS sources$/.exec(
+      stages[1],
+    );
+  assert.ok(wolfi, "Source Wolfi de ClamAV absente");
+  assert.deepEqual(stages, [
+    stages[0],
+    ...["sources", "builder", "system"].map(
+      (stage) => "FROM " + wolfi[1] + " AS " + stage,
+    ),
+    "FROM scratch AS runtime",
   ]);
+  assert.deepEqual(
+    lines.filter((line) => line.includes("--from=upstream")),
+    [
+      "COPY --from=upstream /usr/share/common-licenses/ /usr/share/common-licenses/",
+      "COPY --from=upstream --chown=1000:1000 /var/lib/clamav/ /var/lib/clamav/",
+    ],
+  );
+  // Validate order too: pin both helpers before execution and verify Cargo.lock
+  // on either side of the offline build. Cargo must not fetch dependencies.
+  const verify = (file, hash) =>
+    "echo '" + hash + "  " + file + "' | sha256sum -c -";
+  const lock = "    && " + verify("Cargo.lock", cargoLockSha256);
+  let index = 0;
+  for (const line of [
+    "COPY fetch-sources.sh /fetch-sources.sh",
+    "RUN --network=none " +
+      verify("/fetch-sources.sh", helpers["fetch-sources.sh"]),
+    "RUN sh /fetch-sources.sh",
+    stages[2],
+    "COPY --from=sources /src/clamav-" + clamavVersion + ".tar.gz .",
+    "COPY --from=sources /crates /crates",
+    "COPY vendor.py /vendor.py",
+    "ENV CARGO_NET_OFFLINE=true CARGO_BUILD_JOBS=2",
+    "RUN --network=none " + verify("/vendor.py", helpers["vendor.py"]) + " \\",
+    "    && python3.14 /vendor.py \\",
+    "    && cargo metadata --format-version 1 --offline >/dev/null \\",
+    lock,
+    "RUN --network=none cmake -S . -B /build -D CMAKE_BUILD_TYPE=Release \\",
+    "    && cmake --build /build --parallel 2 && DESTDIR=/m cmake --install /build \\",
+    lock,
+    "cp -a /m/etc/clamav/certs /bundle/etc/clamav/",
+    stages[3],
+    "COPY --from=builder /bundle/ /r/",
+    stages[4],
+    "COPY --from=system /r/ /",
+    "USER clamav",
+  ]) {
+    index = lines.indexOf(line, index) + 1;
+    assert.ok(index, "Étape ClamAV manquante ou déplacée " + line);
+  }
+  return upstream[1];
 }
 
 // Compose uses local derivatives. Their upstream references live only in
@@ -48,25 +119,7 @@ function reference(service, pattern, dockerfile) {
   const source = dockerfile ?? read(file);
   const stages = source.split("\n").filter((line) => /^\s*FROM\s/i.test(line));
   const caddy = service === "caddy";
-  const clamav = service === "clamav";
-  assert.equal(stages.length, clamav ? 5 : caddy ? 3 : 1, file);
-  if (clamav) {
-    assert.equal(stages[1], "FROM upstream AS build");
-    assert.match(
-      stages[2],
-      /^FROM debian:trixie-slim@sha256:[a-f0-9]{64} AS ssl$/,
-    );
-    assert.equal(stages[3], "FROM upstream AS system");
-    assert.equal(stages[4], "FROM scratch AS runtime");
-    assert.match(source, /^COPY --from=system \/rootfs\/ \/$/m);
-    assert.match(source, /^RUN --network=none sh \/build-openssl\.sh build$/m);
-    assert.match(source, /^sha=[a-f0-9]{64}$/m);
-    assert.match(
-      source,
-      /echo "\$sha  noble\.tar\.xz\.part" \| sha256sum -c -; then/,
-    );
-    curlSources(source);
-  }
+  assert.equal(stages.length, caddy ? 3 : 1, file);
   if (caddy) {
     assert.match(
       stages[1],
@@ -87,7 +140,7 @@ function reference(service, pattern, dockerfile) {
     file + " doit épingler une image par son empreinte SHA-256.",
   );
   assert.match(match[1], pattern);
-  assert.equal(Boolean(match[3]), caddy || clamav);
+  assert.equal(Boolean(match[3]), caddy);
   if (caddy) {
     const version = match[1].slice("caddy:".length).split("-")[0];
     const runtime = source.split("\nFROM scratch AS runtime\n")[1];
@@ -114,7 +167,7 @@ export function officeReference(dockerfile) {
 export function serviceImages() {
   return {
     caddy: reference("caddy", /^caddy:2\.\d+\.\d+-alpine$/),
-    clamav: reference("clamav", /^clamav\/clamav:1\.\d+\.\d+-debian$/),
+    clamav: clamavReference(),
     "euro-office": officeReference(),
   };
 }

@@ -36,7 +36,7 @@ jobs:
           for name in clamav caddy euro-office; do
             docker build --pull --no-cache -t "pt-daily-$name:local" "deploy/images/$name"
           done
-      - name: Scan all severities and require high and critical fixes
+      - name: Require zero findings across all severities and all four images
         uses: ./.github/actions/image-audit
         with:
           image: pt-daily-app:local

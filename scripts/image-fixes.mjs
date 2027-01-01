@@ -1,6 +1,13 @@
 // Evidence for the rebuilt ClamAV libraries. Keep the unmodified scanner
 // results, including findings that overlap with component absence evidence.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import {
+  cargoLockSha256,
+  clamavArchiveSha256,
+  clamavReference,
+  clamavVersion,
+} from "./image-sources.mjs";
 import { validateImageComponents } from "./check-image-components.mjs";
 import currentLedger from "./image-fixes.json" with { type: "json" };
 import { rootProduct } from "./image-vex.mjs";
@@ -155,4 +162,125 @@ export function verifiedFixes(
     }
   }
   return fixes.sort((a, b) => a.id.localeCompare(b.id, "en"));
+}
+
+// Syft's Rust lockfile cataloguer must see the complete reviewed graph,
+// including transitive dependencies and packages for other build targets.
+// Every PURL must be tied to the same lockfile shipped with the engine.
+export function cargoInventory(sbom, lock) {
+  assert.ok(lock.SPDXID, "Identifiant Cargo.lock absent");
+  const sources = new Set(
+    sbom.relationships
+      .filter(
+        (r) =>
+          r.relatedSpdxElement === lock.SPDXID &&
+          r.relationshipType === "OTHER" &&
+          r.comment?.startsWith("evident-by:"),
+      )
+      .map((r) => r.spdxElementId),
+  );
+  const purls = new Set();
+  for (const pkg of sbom.packages) {
+    const refs = (pkg.externalRefs ?? []).filter(
+      (r) => r.referenceType === "purl",
+    );
+    if (!refs.some((r) => r.referenceLocator.startsWith("pkg:cargo/")))
+      continue;
+    const url = one(refs, "PURL Cargo").referenceLocator;
+    assert.ok(!purls.has(url), "PURL Cargo en double");
+    assert.equal(
+      decodeURIComponent(url),
+      "pkg:cargo/" + pkg.name + "@" + pkg.versionInfo,
+      "Dépendance Cargo incohérente",
+    );
+    assert.ok(
+      pkg.SPDXID && sources.delete(pkg.SPDXID),
+      "Dépendance sans lien avec Cargo.lock",
+    );
+    purls.add(url);
+  }
+  const packages = purls.size;
+  const sha256 = createHash("sha256")
+    .update([...purls].sort().join("\n") + "\n")
+    .digest("hex");
+  return { packages, sha256 };
+}
+
+// Reconcile the rebuilt engine with the reviewed archive, Wolfi packages and Cargo graph.
+export function verifiedClamavSources(sbom, report, components, dockerfile) {
+  const signatures = clamavReference(dockerfile);
+  assert.equal(
+    components.distribution,
+    "wolfi",
+    "Inventaire ClamAV hors Wolfi",
+  );
+  validateImageComponents("clamav", components.id, sbom, components);
+  rootProduct(sbom, report, components.arch);
+
+  const pkg = (name, version) => {
+    const entry = one(
+      sbom.packages.filter((p) => p.name === name),
+      name,
+    );
+    assert.equal(entry.versionInfo, version, "Version différente pour " + name);
+    return one(
+      entry.externalRefs.filter((r) => r.referenceType === "purl"),
+      name,
+    ).referenceLocator;
+  };
+  const engine = pkg("clamav", clamavVersion);
+  assert.equal(engine, "pkg:github/Cisco-Talos/clamav@" + clamavVersion);
+  const binary = "usr/bin/clamd";
+  assert.match(
+    components.files[binary],
+    /^[a-f0-9]{64}$/,
+    "Empreinte clamd absente",
+  );
+  const libraries = [];
+  for (const [name, version, upstream, path] of [
+    ["libcurl-minimal", "8.24.0-r0", "curl", "usr/lib/libcurl.so.4.8.0"],
+    ["libxml2-16", "2.15.4-r6", "libxml2", "usr/lib/libxml2.so.16.1.4"],
+  ]) {
+    const purl = pkg(name, version);
+    assert.equal(
+      components.versions[name],
+      version,
+      "Version non vérifiée de " + name,
+    );
+    assert.deepEqual(new URL(purl).searchParams.getAll("upstream"), [upstream]);
+    assert.match(components.files[path], /^[a-f0-9]{64}$/);
+    libraries.push({ purl, path, sha256: components.files[path] });
+  }
+  const lock = one(
+    sbom.files.filter(
+      (f) => f.fileName === "usr/share/peritumia/clamav/Cargo.lock",
+    ),
+    "Cargo.lock",
+  );
+  assert.equal(
+    components.files[lock.fileName],
+    cargoLockSha256,
+    "Cargo.lock différent de la compilation",
+  );
+  const cargo = cargoInventory(sbom, lock);
+  assert.deepEqual(
+    cargo,
+    {
+      packages: 290,
+      sha256:
+        "2b40e316be8219f4c2d0053cb19401a75ac94e2f001dd453c8a3fc4d59fe0c83",
+    },
+    "Dépendances Cargo différentes du verrou examiné",
+  );
+  return {
+    signatures,
+    engine: {
+      version: clamavVersion,
+      archiveSha256: clamavArchiveSha256,
+      path: binary,
+      sha256: components.files[binary],
+    },
+    libraries,
+    cargo: { lockSha256: cargoLockSha256, ...cargo },
+  };
 }

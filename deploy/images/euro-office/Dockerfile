@@ -21,6 +21,23 @@ RUN set -eu; \
     done; \
     rm -rf /var/lib/apt/lists/*
 
+# The upstream standalone image ships a debugger. Only remove it and
+# dependencies APT confirms have no other consumers on this architecture.
+RUN --network=none set -eu; \
+    plan="$(LC_ALL=C apt-get -s --auto-remove purge gdb)"; \
+    removed="$(printf '%s\n' "$plan" | awk '/^(Purg|Remv) / {print $2}')"; \
+    test -n "$removed"; \
+    for package in $removed; do \
+      case "${package%%:*}" in \
+        gdb|libbabeltrace1|libdebuginfod-common|libdebuginfod1t64|libdw1t64|libipt2|libmpfr6|libpython3.12t64|libsource-highlight-common|libsource-highlight4t64) ;; \
+        *) echo "Unexpected dependency removal: $package" >&2; exit 1 ;; \
+      esac; \
+    done; \
+    DEBIAN_FRONTEND=noninteractive apt-get -y --auto-remove purge gdb; \
+    test ! -e /usr/bin/gdb; \
+    test "$(dpkg-query -W -f='${db:Status-Status}' euro-office-documentserver)" = installed; \
+    apt-get check
+
 # The empty Safari wheel handler is blocked by script-src-attr 'none' in the
 # host page. Keep the listener passive and patch the startup template as well.
 RUN set -eu; \

@@ -6,9 +6,9 @@ Dans la RC5, l’accueil d’une installation affiche sa propre version, ouvre l
 
 L’image rend le code de l’application lisible par le compte de service, même lorsque les sources du connecteur Word ont été extraites avec des droits réservés au propriétaire. Les droits du dossier hôte et des volumes de données restent inchangés.
 
-La RC5 actualise les dépendances de l’application et applique deux correctifs au moteur de recherche en texte intégral. L’antivirus utilise une version de libcurl reconstruite pour Debian 13. L’image Caddy embarque uniquement le serveur statique et ses ressources. Les scripts de migration recompilent le pilote historique de chaque version avant les essais de restauration.
+La RC5 actualise les dépendances de l’application et applique deux correctifs au moteur de recherche en texte intégral. L’application et l’antivirus utilisent Wolfi. La compilation de ClamAV 1.5.5 inclut la mise à jour du lecteur OneNote. L’image Caddy embarque uniquement le serveur statique et ses ressources. Les scripts de migration recompilent le pilote historique de chaque version avant les essais de restauration.
 
-Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) vérifient que le paquet npm de Peritumia correspond à la version des sources et de l’image. Ils vérifient la référence exacte d’Euro-Office et la présence d’un seul paquet de l’éditeur à la version attendue. Toute correspondance ignorée par Grype bloque la publication. Les alertes sans correctif restent à examiner.
+Les [contrôles des images](security/images.md#ce-qui-est-contrôlé) vérifient que le paquet npm de Peritumia correspond à la version des sources et de l’image. Ils vérifient la référence exacte d’Euro-Office et la présence d’un seul paquet de l’éditeur à la version attendue. La publication exige zéro détection Grype sur chacune des quatre images. Toute correspondance bloque la livraison, même si sa gravité est inconnue, si Grype l’ignore ou si aucun correctif n’est disponible.
 
 ## Essayer la RC5 depuis les sources
 

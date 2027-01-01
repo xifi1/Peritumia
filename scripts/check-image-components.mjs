@@ -40,8 +40,25 @@ const excluded = [
   "dpkg",
   "apt",
 ];
-function checkMinimalPaths(paths) {
+const wolfiExcluded = excluded.filter((name) => name !== "libacl1");
+const wolfiRequired = [
+  "wolfi-baselayout",
+  "glibc-2.44",
+  "glibc-2.44-locale-posix",
+  "libgcc",
+  "libstdc++",
+  "libacl1",
+  "openssl-4.0-libcrypto",
+  "ca-certificates-bundle",
+  "coreutils",
+  "dash",
+];
+function checkMinimalPaths(paths, wolfi) {
   for (const path of paths) {
+    // Wolfi coreutils links to the ACL library. Keep the ACL tools excluded.
+    if (wolfi && /^usr\/lib\/libacl\.so\.1(?:\.\d+)*$/.test(path)) continue;
+    if (wolfi)
+      assert.doesNotMatch(path, /(^|\/)(?:apk|lib(?:ssl|crypto)\.so\.3)$/);
     assert.doesNotMatch(
       path,
       /(^|\/)(?:perl|localedef|nsenter|unshare|u?mount|infocmp|setfacl|getfacl|chacl|sqlite3|locale-archive|CP125[58](?:\.gz)?|lib(?:acl|sqlite3|lastlog2|mount|blkid|uuid|smartcols|tinfo|ncursesw?)\.so(?:\.\d+)*)$/,
@@ -160,6 +177,91 @@ function debianRows(sbom, arch) {
   return rows.sort();
 }
 
+// Syft reads APK's installed database independently of the manifest assembled
+// at build time. Keep the upstream name when validating split Wolfi packages.
+function wolfiRows(sbom, arch) {
+  const rows = new Map();
+  for (const pkg of sbom.packages) {
+    const purls = (pkg.externalRefs ?? [])
+      .filter((r) => r.referenceType === "purl")
+      .map((r) => r.referenceLocator);
+    for (const url of purls) {
+      assert.ok(!url.startsWith("pkg:deb/"), "Paquet Debian dans Wolfi");
+      if (!url.startsWith("pkg:apk/")) continue;
+      assert.equal(purls.length, 1, "Identifiant APK ambigu");
+      assert.equal(
+        decodeURIComponent(url.split("?")[0]),
+        "pkg:apk/wolfi/" + pkg.name + "@" + pkg.versionInfo,
+      );
+      const params = new URL(url).searchParams;
+      assert.deepEqual(params.getAll("distro"), ["wolfi-20230201"]);
+      assert.deepEqual(params.getAll("arch"), [
+        arch === "amd64" ? "x86_64" : "aarch64",
+      ]);
+      assert.ok(!rows.has(pkg.name), "Paquet Wolfi en double");
+      assert.ok(params.getAll("upstream").length <= 1);
+      const source = params.get("upstream") ?? pkg.name;
+      rows.set(pkg.name, [pkg.name, pkg.versionInfo, source].join("\t"));
+    }
+  }
+  return rows;
+}
+
+function checkWolfi(name, sbom, proof, requireFile) {
+  const rows = wolfiRows(sbom, proof.arch);
+  const versions = proof.versions;
+  for (const pkg of Object.keys(versions))
+    assert.ok(rows.has(pkg), "Identifiant Wolfi absent pour " + pkg);
+  assert.equal(versions["glibc-2.44-locale-posix"], versions["glibc-2.44"]);
+  assert.equal(versions.libgcc, versions["libstdc++"]);
+  assert.equal(
+    versions["openssl-4.0-libcrypto"],
+    "4.0.5_git20261229-r0",
+    "Révision OpenSSL Wolfi non vérifiée",
+  );
+  for (const pkg of rows.keys())
+    assert.doesNotMatch(pkg, /^(?:apk-tools|busybox|openssl-3\.|perl(?:-|$))/);
+  proof.distribution = "wolfi";
+  proof.wolfiSha256 = sha256([...rows.values()].sort().join("\n"));
+  requireFile("usr/lib/apk/db/installed");
+  requireFile("usr/lib/libc.so.6", "glibc-2.44");
+  requireFile("usr/lib/libgcc_s.so.1", "libgcc");
+  requireFile("usr/lib/libcrypto.so.4", "openssl-4.0-libcrypto");
+  if (name === "runtime") {
+    const sql = unique(
+      sbom.packages.filter((p) => p.name === "sqlcipher"),
+      "SQLCipher",
+    );
+    const crypto = sbom.packages.find(
+      (p) => p.name === "openssl-4.0-libcrypto",
+    );
+    assert.ok(sql.SPDXID && crypto.SPDXID);
+    unique(
+      sbom.relationships.filter(
+        (edge) =>
+          edge.relationshipType === "STATIC_LINK" &&
+          edge.spdxElementId === sql.SPDXID &&
+          edge.relatedSpdxElement === crypto.SPDXID,
+      ),
+      "Lien statique SQLCipher vers OpenSSL",
+    );
+    requireFile("usr/share/peritumia/libcrypto.a.sha256");
+    requireFile("usr/share/peritumia/openssl-4.0-dev.spdx.json");
+    requireFile("usr/share/tessdata/fra.traineddata", "tesseract-fra");
+    requireFile("usr/share/tessdata/eng.traineddata", "tesseract-eng");
+    requireFile("usr/share/fonts/ttf-dejavu/DejaVuSans.ttf", "ttf-dejavu");
+  } else {
+    assert.equal(
+      versions["openssl-4.0-libssl"],
+      versions["openssl-4.0-libcrypto"],
+    );
+    requireFile("usr/lib/libssl.so.4", "openssl-4.0-libssl");
+    requireFile("usr/share/peritumia/clamav/Cargo.lock");
+    requireFile("usr/bin/clamd");
+    requireFile("usr/bin/freshclam");
+  }
+}
+
 function scratchInventory(sbom, proof, requireFile) {
   let roots = 0;
   for (const pkg of sbom.packages) {
@@ -202,9 +304,29 @@ function scratchInventory(sbom, proof, requireFile) {
 function inventory(name, id, sbom, arch) {
   checkIdentity(name, id);
   assert.ok(arch === "amd64" || arch === "arm64", "Architecture non contrôlée");
-  const lib =
-    "usr/lib/" + (arch === "amd64" ? "x86_64" : "aarch64") + "-linux-gnu/";
-  const paths = sbom.files.map(({ fileName }) => fileName);
+  const wolfi =
+    name !== "caddy" &&
+    sbom.packages.some((p) => p.name === "wolfi-baselayout");
+  const unwanted = wolfi ? wolfiExcluded : excluded;
+  const lib = wolfi
+    ? "usr/lib/"
+    : "usr/lib/" + (arch === "amd64" ? "x86_64" : "aarch64") + "-linux-gnu/";
+  // With file selection "all", Syft records directories as OTHER with a
+  // zero SHA1. Match Docker export's trailing slash for these placeholders.
+  // Leave their original paths in the SBOM. The export independently checks
+  // every regular file and symlink, including ones outside the package DB.
+  const paths = sbom.files.map((file) => {
+    if (
+      wolfi &&
+      file.fileTypes?.length === 1 &&
+      file.fileTypes[0] === "OTHER" &&
+      file.checksums?.length === 1 &&
+      file.checksums[0].algorithm === "SHA1" &&
+      file.checksums[0].checksumValue === "0".repeat(40)
+    )
+      return file.fileName + "/";
+    return file.fileName;
+  });
   checkPaths(name, paths);
   const versions = {};
   const scratch =
@@ -213,22 +335,44 @@ function inventory(name, id, sbom, arch) {
   // additionally require the minimal layout in the audit and release gates.
   const minimal =
     name !== "caddy" && !sbom.packages.some((p) => p.name === "perl-base");
-  const required = minimal
+  if (wolfi) assert.ok(minimal, "Wolfi non minimal");
+  const required = wolfi
     ? [
-        ...packages[name].filter((p) => p !== "perl-base"),
-        "libc6",
-        "libc-bin",
-        "libgcc-s1",
-        "libstdc++6",
-        ...sslPackages,
+        ...wolfiRequired,
+        ...(name === "runtime"
+          ? [
+              "libatomic",
+              "ttf-dejavu",
+              "tesseract-eng",
+              "tesseract-fra",
+              "tzdata",
+            ]
+          : [
+              "libcurl-minimal",
+              "libxml2-16",
+              "openssl-4.0-libssl",
+              "libbz2-1",
+            ]),
       ]
-    : packages[name];
+    : minimal
+      ? [
+          ...packages[name].filter((p) => p !== "perl-base"),
+          "libc6",
+          "libc-bin",
+          "libgcc-s1",
+          "libstdc++6",
+          ...sslPackages,
+        ]
+      : packages[name];
   for (const pkg of scratch ? [] : required) {
     const { versionInfo } = unique(
       sbom.packages.filter((p) => p.name === pkg),
       pkg,
     );
-    assert.match(versionInfo, /^[0-9][a-zA-Z0-9.+:~-]*$/);
+    assert.match(
+      versionInfo,
+      wolfi ? /^[0-9][a-zA-Z0-9._+~-]*$/ : /^[0-9][a-zA-Z0-9.+:~-]*$/,
+    );
     versions[pkg] = versionInfo;
   }
   const files = {};
@@ -273,30 +417,35 @@ function inventory(name, id, sbom, arch) {
     const pm = modules(paths);
     if (minimal) {
       proof.layout = "minimal";
-      checkMinimalPaths(paths);
+      checkMinimalPaths(paths, wolfi);
       assert.equal(pm.length, 0, "Module Perl inattendu");
       for (const pkg of sbom.packages)
         assert.ok(
-          !excluded.includes(pkg.name),
+          !unwanted.includes(pkg.name),
           "Paquet indésirable : " + pkg.name,
         );
-      for (const pkg of sslPackages)
-        assert.equal(
-          versions[pkg],
-          "3.5.10-1~deb13u1+peritumia1",
-          "Rétroportage OpenSSL absent",
-        );
-      proof.debianSha256 = sha256(debianRows(sbom, arch).join("\n"));
-      requireFile(lib + "libc.so.6", "libc6");
-      requireFile(lib + "libcrypto.so.3", "libssl3t64");
-      requireFile(lib + "libssl.so.3", "libssl3t64");
+      if (wolfi) checkWolfi(name, sbom, proof, requireFile);
+      else {
+        for (const pkg of sslPackages)
+          assert.equal(
+            versions[pkg],
+            "3.5.10-1~deb13u1+peritumia1",
+            "Rétroportage OpenSSL absent",
+          );
+        proof.debianSha256 = sha256(debianRows(sbom, arch).join("\n"));
+        requireFile(lib + "libc.so.6", "libc6");
+        requireFile(lib + "libcrypto.so.3", "libssl3t64");
+        requireFile(lib + "libssl.so.3", "libssl3t64");
+      }
       requireFile("usr/lib/locale/C.utf8/LC_CTYPE");
       requireFile(
         unique(
-          paths.filter((p) => p.startsWith(lib + "libstdc++.so.6.0.")),
+          paths.filter(
+            (p) => p.startsWith(lib + "libstdc++.so.6.0.") && /\.\d+$/.test(p),
+          ),
           "libstdc++",
         ),
-        "libstdc++6",
+        wolfi ? "libstdc++" : "libstdc++6",
       );
     } else {
       requireFile("usr/bin/perl");
@@ -308,7 +457,7 @@ function inventory(name, id, sbom, arch) {
     }
     proof.perlModules = pm.length;
     proof.perlModulesSha256 = sha256(pm.join("\n") + "\n");
-    proof.absent = minimal ? [...perl, ...excluded] : [...perl];
+    proof.absent = minimal ? [...perl, ...unwanted] : [...perl];
     if (name === "runtime") requireFile("usr/local/bin/node");
     else {
       assert.ok(
@@ -326,6 +475,11 @@ function inventory(name, id, sbom, arch) {
             ),
             library,
           ),
+          wolfi
+            ? library === "libcurl"
+              ? "libcurl-minimal"
+              : "libxml2-16"
+            : undefined,
         );
       }
       proof.absent.push("curl", "libxml2.py", "libxml2mod", "pycurl");
@@ -366,7 +520,8 @@ export function collectImageComponents(name, id, sbom, arch, paths, output) {
   const proof = inventory(name, id, sbom, arch);
   assert.notEqual(proof.layout, "scratch", "Export complet de Caddy requis");
   checkPaths(name, paths);
-  if (proof.layout === "minimal") checkMinimalPaths(paths);
+  const wolfi = proof.distribution === "wolfi";
+  if (proof.layout === "minimal") checkMinimalPaths(paths, wolfi);
   const lines = output.trimEnd().split("\n");
   for (const [file, hash] of Object.entries(proof.files)) {
     assert.ok(paths.includes(file), "Fichier absent de l’export : " + file);
@@ -378,7 +533,20 @@ export function collectImageComponents(name, id, sbom, arch, paths, output) {
   }
   if (name === "caddy") checkApplets(proof, lines);
   else {
-    if (proof.layout === "minimal") {
+    if (wolfi) {
+      const rows = lines.map((row) => {
+        const fields = row.split("\t");
+        assert.equal(fields.length, 5, "Ligne Wolfi incomplète");
+        assert.match(fields[3], /^[0-9a-f]{40}$/);
+        assert.match(fields[4], /\S/);
+        return fields.slice(0, 3).join("\t");
+      });
+      assert.equal(
+        sha256(rows.sort().join("\n")),
+        proof.wolfiSha256,
+        "Inventaire Wolfi différent de SPDX",
+      );
+    } else if (proof.layout === "minimal") {
       const rows = lines.map((row) =>
         row.replace(new RegExp(":" + arch + "\\t"), "\t"),
       );
@@ -501,7 +669,11 @@ export function checkImageComponents(name, id, sbom, exec = run) {
     locale +
     'sha256sum "$@"' +
     (name === "caddy" ? "\n/bin/busybox --list" : "") +
-    (proof.layout === "minimal" ? "\ncat /usr/share/peritumia/debian.tsv" : "");
+    (proof.distribution === "wolfi"
+      ? "\ncat /usr/share/peritumia/wolfi.tsv"
+      : proof.layout === "minimal"
+        ? "\ncat /usr/share/peritumia/debian.tsv"
+        : "");
   const container = exec(
     "docker",
     "container",

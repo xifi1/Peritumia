@@ -15,6 +15,7 @@ import { imageFixture as fixture } from "../tests/helpers/image-components.mjs";
 import test from "node:test";
 import {
   checkImageComponents,
+  collectImageComponents,
   validateImageComponents,
 } from "./check-image-components.mjs";
 
@@ -461,4 +462,112 @@ test("Les images minimales vérifient les bibliothèques et refusent les composa
       sbom.packages.at(-1).versionInfo = "3.5.10-1~deb13u1";
       assert.throws(() => collect(paths, output), /Rétroportage OpenSSL/);
     }
+});
+
+test("Wolfi rapproche les paquets APK de l’export, de l’architecture et de SQLCipher", () => {
+  for (const arch of ["amd64", "arm64"]) {
+    const cpu = arch === "amd64" ? "x86_64" : "aarch64";
+    const names = [
+      "wolfi-baselayout",
+      "glibc-2.44",
+      "glibc-2.44-locale-posix",
+      "libgcc",
+      "libstdc++",
+      "libacl1",
+      "openssl-4.0-libcrypto",
+      "ca-certificates-bundle",
+      "coreutils",
+      "dash",
+      "libatomic",
+      "ttf-dejavu",
+      "tesseract-eng",
+      "tesseract-fra",
+      "tzdata",
+    ];
+    const manifest = [];
+    const packages = names.map((name) => {
+      const versionInfo =
+        name === "openssl-4.0-libcrypto" ? "4.0.5_git20261229-r0" : "1.0-r1";
+      const source = name === "libstdc++" ? "gcc" : name;
+      manifest.push(
+        [name, versionInfo, source, "a".repeat(40), "MIT"].join("\t"),
+      );
+      return {
+        name,
+        versionInfo,
+        SPDXID: name,
+        externalRefs: [
+          {
+            referenceType: "purl",
+            referenceLocator:
+              "pkg:apk/wolfi/" +
+              encodeURIComponent(name) +
+              "@" +
+              versionInfo +
+              "?arch=" +
+              cpu +
+              "&distro=wolfi-20230201&upstream=" +
+              encodeURIComponent(source),
+          },
+        ],
+      };
+    });
+    packages.push({ name: "sqlcipher", SPDXID: "sqlcipher" });
+    const owners = {
+      "usr/lib/apk/db/installed": null,
+      "usr/lib/libc.so.6": "glibc-2.44",
+      "usr/lib/libgcc_s.so.1": "libgcc",
+      "usr/lib/libcrypto.so.4": "openssl-4.0-libcrypto",
+      "usr/share/peritumia/libcrypto.a.sha256": null,
+      "usr/share/peritumia/openssl-4.0-dev.spdx.json": null,
+      "usr/share/tessdata/fra.traineddata": "tesseract-fra",
+      "usr/share/tessdata/eng.traineddata": "tesseract-eng",
+      "usr/share/fonts/ttf-dejavu/DejaVuSans.ttf": "ttf-dejavu",
+      "usr/lib/locale/C.utf8/LC_CTYPE": "glibc-2.44-locale-posix",
+      "usr/lib/libstdc++.so.6.0.36": "libstdc++",
+      "usr/local/bin/node": null,
+    };
+    const paths = Object.keys(owners);
+    const files = paths.map((fileName) => ({
+      fileName,
+      SPDXID: fileName,
+      checksums: [{ algorithm: "SHA256", checksumValue: hash(fileName) }],
+    }));
+    const relationships = paths.map((file) => ({
+      relationshipType: "CONTAINS",
+      spdxElementId: owners[file],
+      relatedSpdxElement: file,
+    }));
+    relationships.push({
+      relationshipType: "STATIC_LINK",
+      spdxElementId: "sqlcipher",
+      relatedSpdxElement: "openssl-4.0-libcrypto",
+    });
+    const sbom = { packages, files, relationships };
+    const output = [
+      ...paths.map((path) => hash(path) + "  /" + path),
+      ...manifest,
+    ].join("\n");
+    const check = (entries = paths, proof = output) =>
+      collectImageComponents("runtime", id, sbom, arch, entries, proof);
+    const result = check([...paths, "usr/lib/libacl.so.1.2.2400"]);
+    assert.equal(result.distribution, "wolfi");
+    validateImageComponents("runtime", id, sbom, result);
+    assert.throws(() => check([...paths, "usr/lib/libcrypto.so.3"]));
+    assert.throws(() => check([...paths, "usr/bin/infocmp"]));
+    assert.throws(
+      () => check(paths, output.replace("\tgcc\t", "\tother\t")),
+      /Inventaire Wolfi/,
+    );
+    assert.throws(() =>
+      check(paths, output.replace("a".repeat(40), "unknown")),
+    );
+    const ref = packages[0].externalRefs[0];
+    const original = ref.referenceLocator;
+    ref.referenceLocator = original.replace(cpu, "other");
+    assert.throws(() => check());
+    ref.referenceLocator = original;
+    relationships.pop();
+    assert.throws(() => check(), /Lien statique/);
+  }
 });

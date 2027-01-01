@@ -39,10 +39,21 @@ const binding = join(
   "peritumia-sqlcipher-r1-" + process.versions.modules + ".node",
 );
 const darwin = process.platform === "darwin";
+const wolfi =
+  process.platform === "linux" && process.env.PERITUMIA_WOLFI === "1";
 
 function check(nativeBinding) {
   const db = new Database(":memory:", { nativeBinding });
   try {
+    if (wolfi) {
+      db.pragma("key = 'build-time in-memory test'");
+      if (
+        !/^OpenSSL 4\.0\.5\b/.test(
+          db.pragma("cipher_provider_version", { simple: true }),
+        )
+      )
+        throw new Error("Fournisseur OpenSSL inattendu pour SQLCipher.");
+    }
     if (
       db.pragma("cipher_version", { simple: true }) !==
         version + " community" ||
@@ -189,7 +200,16 @@ function build(work) {
     join(driver, "src/better_sqlite3.cpp"),
     "cipher.o",
     ...(darwin ? [] : ["-ldl"]),
-    ...libs,
+    // Node exports its own OpenSSL symbols. Bind the Wolfi provider locally
+    // and keep it private to the SQLCipher addon.
+    ...(wolfi
+      ? [
+          "-Wl,--exclude-libs=libcrypto.a",
+          "/usr/lib/libcrypto.a",
+          "-l:libbrotlienc.so.1",
+          "-l:libbrotlidec.so.1",
+        ]
+      : libs),
     "-o",
     target,
   ]);

@@ -11,9 +11,12 @@ import {
   archiveArgs,
   checkApplicationVersion,
   checkDatabaseEngines,
+  usesWolfi,
 } from "./release-evidence.mjs";
 import { imageVex, rootProduct } from "./image-vex.mjs";
-import { verifiedFixes } from "./image-fixes.mjs";
+import { verifiedFixes, verifiedClamavSources } from "./image-fixes.mjs";
+import { clamavReference } from "./image-sources.mjs";
+import { names } from "./image-policy.mjs";
 import {
   checkCaddy,
   checkEuroOffice,
@@ -41,16 +44,18 @@ export function verifyAudit(
   assert.deepEqual(audit, build.audit, "Rapport différent de build.json");
   const { images } = audit;
   assert.equal(audit.eligible, true);
-  assert.equal(eligible(images), true, "Analyse incomplète ou bloquante");
+  assert.ok(images?.runtime, "Analyse incomplète");
   assert.equal(images.runtime.id, build.dockerId);
   assert.match(build.native.sha256, /^[a-f0-9]{64}$/);
   assert.equal(build.native.platform, "linux");
   assert.ok(["arm64", "x64"].includes(build.native.arch));
   const arch = build.native.arch === "x64" ? "amd64" : "arm64";
-  checkDatabaseEngines(build.native, build.version);
+  checkDatabaseEngines(build.native, build.version, requirements.runtimeWolfi);
   const drafts = [];
-  for (const name of ["runtime", "clamav", "caddy", "euro-office"]) {
+  const clamavWolfi = usesWolfi(requirements.clamavDockerfile ?? "");
+  for (const name of names) {
     const item = images[name];
+    assert.ok(item, "Analyse incomplète " + name);
     assert.match(item.id, /^sha256:[a-f0-9]{64}$/);
     const inventory = read(dir, name + ".spdx.json");
     const results = read(dir, name + ".grype.json");
@@ -60,7 +65,7 @@ export function verifyAudit(
     assert.match(sbom.spdxVersion, /^SPDX-2\.[23]$/);
     assert.ok(sbom.packages.length > 1);
     assert.equal(sbom.packages.length, item.packages);
-    if (name === "clamav") {
+    if (name === "clamav" && !clamavWolfi) {
       checkScannerXml(sbom);
       if (requirements.curlBackport) checkScannerCurl(sbom);
     }
@@ -94,13 +99,38 @@ export function verifyAudit(
     }
     const report = JSON.parse(results);
     if (requirements.minimal && (name === "runtime" || name === "clamav")) {
+      assert.equal(item.components?.layout, "minimal", "Image non minimale");
       assert.equal(
-        item.components?.layout,
-        "minimal",
-        "Image Debian non minimale",
+        item.components.distribution,
+        (name === "runtime" ? requirements.runtimeWolfi : clamavWolfi)
+          ? "wolfi"
+          : undefined,
+        "Distribution différente de la révision vérifiée",
       );
+      if (item.components.distribution === "wolfi")
+        assert.equal(
+          report.distro?.name,
+          "wolfi",
+          "Distribution Grype absente",
+        );
     }
-    if (name === "clamav" && requirements.minimal) {
+    if (name === "clamav" && clamavWolfi) {
+      assert.equal(
+        item.reference,
+        clamavReference(requirements.clamavDockerfile),
+      );
+      assert.deepEqual(
+        item.sources,
+        verifiedClamavSources(
+          sbom,
+          report,
+          item.components,
+          requirements.clamavDockerfile,
+        ),
+        "Sources ClamAV incohérentes",
+      );
+    } else assert.equal(item.sources, undefined);
+    if (name === "clamav" && requirements.minimal && !clamavWolfi) {
       assert.deepEqual(
         item.backports,
         verifiedFixes(
@@ -155,6 +185,8 @@ export function verifyAudit(
     drafts.sort(),
     "Projets OpenVEX inattendus",
   );
+  // Even a valid VEX draft or a verified backport cannot remove a match.
+  assert.ok(eligible(images), "Analyse incomplète ou bloquante");
 }
 
 export function verifyPackage(dir, commit, version, expectedTar) {
@@ -229,12 +261,14 @@ if (
   const clamavDockerfile = dockerfile("clamav");
   const minimal = /^FROM scratch AS runtime$/m.test(clamavDockerfile);
   verifyAudit(reports, build, Date.now(), officeDockerfile, {
+    runtimeWolfi: usesWolfi(git("show", commit + ":Dockerfile").toString()),
     scratch: /^FROM scratch AS runtime$/m.test(dockerfile("caddy")),
     curlBackport: clamavDockerfile.includes("/build/libcurl.deb"),
     minimal,
-    ledger: minimal
-      ? JSON.parse(git("show", commit + ":scripts/image-fixes.json"))
-      : undefined,
+    ledger:
+      minimal && !usesWolfi(clamavDockerfile)
+        ? JSON.parse(git("show", commit + ":scripts/image-fixes.json"))
+        : undefined,
     clamavDockerfile,
   });
   console.log(

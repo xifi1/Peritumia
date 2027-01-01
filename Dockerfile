@@ -1,25 +1,31 @@
 FROM node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 AS base
-FROM base AS build
+FROM cgr.dev/chainguard/wolfi-base@sha256:b21adfae7b9dbb0d111b082ad484b38ec007d86b3bdc5b67b2bdeafbeebb82d1 AS wolfi
+
+# Use the same signed Wolfi distribution for all native dependencies. The
+# pinned Node stage supplies Node 24, its headers and the build-only npm CLI.
+FROM wolfi AS toolchain
+RUN apk add --no-cache build-base openssl-4.0-dev=4.0.5_git20261229-r0 \
+        tcl curl patch binutils coreutils gzip
+COPY --from=base /usr/local/ /usr/local/
+
+FROM toolchain AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
-RUN apt-get -o APT::Update::Error-Mode=any update \
-    && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --with-new-pkgs --no-install-recommends \
-    && apt-get install -y --no-install-recommends build-essential libssl-dev tcl curl ca-certificates \
-    && rm -rf /var/lib/apt/lists/*
-RUN npm ci --ignore-scripts
-# Block use of the affected GCC 14 policy-based heap in local native builds
-# (CVE-2026-102010). This guard cannot cover precompiled third-party code.
+RUN node --version && npm ci --ignore-scripts
+# Prevent use of the PBDS heap (CVE-2026-102010) during our own compilation.
+# Check the actual aligned allocator (CVE-2026-95619) on each architecture.
+# The files below must match byte for byte in the runtime root.
 RUN --network=none set -eu; \
-    header=/usr/include/c++/14/ext/pb_ds/detail/binary_heap_/erase_fn_imps.hpp; \
+    header=$(find /usr/include/c++ -name erase_fn_imps.hpp | grep '/pb_ds/detail/binary_heap_/erase_fn_imps.hpp$'); \
     test -f "$header"; \
     echo '#error Unreviewed PBDS binary heap (CVE-2026-102010)' > "$header"; \
-    grep -Ex '#define _GLIBCXX_HAVE_POSIX_MEMALIGN 1' /usr/include/*/c++/14/bits/c++config.h; \
-    cd /; \
-    objdump -d --disassemble=_ZnwmSt11align_val_t usr/lib/*-linux-gnu/libstdc++.so.6 \
-      | grep -F '<posix_memalign@plt>'; \
-    sha256sum usr/lib/*-linux-gnu/libstdc++.so.6 > /tmp/checked-libstdcxx
+    grep -Ex '#define _GLIBCXX_HAVE_POSIX_MEMALIGN 1' /usr/include/c++/*/*/bits/c++config.h; \
+    objdump -d --disassemble=_ZnwmSt11align_val_t /usr/lib/libstdc++.so.6 | grep -F '<posix_memalign@plt>'; \
+    cd /; sha256sum usr/lib/libstdc++.so.6 usr/lib/libcrypto.so.4 > /tmp/checked-libs
 COPY scripts/build-sqlcipher.mjs ./scripts/
 COPY third-party/patches/sqlite-fts5.patch ./third-party/patches/
+# Keep Node's own OpenSSL symbols out of SQLCipher's provider.
+ENV PERITUMIA_WOLFI=1
 RUN npm run db:build
 COPY . .
 RUN npm run build \
@@ -30,37 +36,34 @@ RUN npm run build \
 RUN npm prune --omit=dev --ignore-scripts \
     && rm -rf node_modules/better-sqlite3/prebuilds node_modules/better-sqlite3/deps/sqlite3 \
     && npm run db:build
+RUN --network=none --mount=type=bind,source=deploy/images/runtime/wolfi.sh,target=/wolfi.sh \
+    sh /wolfi.sh binding
 
-# Start from the same Debian release as the builder. Copying just Node keeps
-# npm, npx, Corepack and Yarn out of every layer of the distributed image.
-FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS ssl
-COPY deploy/images/clamav/build-openssl.sh /build-openssl.sh
-RUN sh /build-openssl.sh prepare
-RUN --network=none sh /build-openssl.sh build
+FROM toolchain AS notices
+COPY --from=base /usr/share/common-licenses/ /notices/common-licenses/
+RUN --mount=type=bind,source=deploy/images/runtime/wolfi.sh,target=/wolfi.sh \
+    sh /wolfi.sh notices
 
-FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS system
-RUN apt-get -o APT::Update::Error-Mode=any update \
-    && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --with-new-pkgs --no-install-recommends \
-    && apt-get install -y --no-install-recommends libstdc++6 libatomic1 libssl3t64 ca-certificates \
-        fonts-dejavu-core tesseract-ocr-fra tesseract-ocr-eng \
-    && rm -rf /var/lib/apt/lists/* \
-    && groupadd --gid 1000 node \
-    && useradd --uid 1000 --gid node --create-home --shell /usr/sbin/nologin node \
-    && mkdir /data /unlock /run/peritumia-documents \
-    && chown node:node /data /unlock /run/peritumia-documents && chmod 700 /data /unlock
-RUN --mount=type=bind,from=ssl,source=/build,target=/ssl \
-    --mount=type=bind,source=deploy/images/clamav/install-openssl.sh,target=/install-openssl.sh \
-    sh /install-openssl.sh
-RUN --network=none --mount=type=bind,source=deploy/images/clamav/minimal-rootfs.sh,target=/minimal-rootfs.sh \
-    sh /minimal-rootfs.sh app
-# CVE-2026-95619 concerns the fallback allocator. Require the exact library
-# checked above in the application, even if an APT mirror changed mid-build.
-RUN --network=none --mount=type=bind,from=build,source=/tmp/checked-libstdcxx,target=/checked-libstdcxx \
-    cd /rootfs && sha256sum -c /checked-libstdcxx
+FROM wolfi AS system
+# The glibc APK post-commit hook uses /bin/sh to run ldconfig. Supply the
+# shell link before the transaction since no BusyBox trigger will create it.
+RUN mkdir -p /rootfs/etc/apk /rootfs/usr/bin \
+    && ln -s dash /rootfs/usr/bin/sh \
+    && cp -a /etc/apk/keys /etc/apk/repositories /rootfs/etc/apk/ \
+    && apk --root /rootfs --initdb add --no-cache glibc-2.44 libstdc++ libgcc libatomic dash coreutils \
+        ca-certificates-bundle tzdata ttf-dejavu tesseract-fra tesseract-eng \
+        openssl-4.0-libcrypto=4.0.5_git20261229-r0 \
+    && test -s /rootfs/etc/ld.so.cache
+RUN --network=none --mount=type=bind,source=deploy/images/runtime/wolfi.sh,target=/wolfi.sh \
+    sh /wolfi.sh runtime
+RUN --network=none --mount=type=bind,from=build,source=/tmp/checked-libs,target=/checked-libs \
+    cd /rootfs && sha256sum -c /checked-libs
 
 FROM scratch AS runtime
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8
 COPY --from=system /rootfs/ /
+COPY --from=notices /notices/ /usr/share/
+COPY --from=build /binding/ /usr/share/peritumia/
 ENV NODE_ENV=production DATA_DIR=/data PORT=3001 BIND_HOST=0.0.0.0
 WORKDIR /app
 COPY --from=base /usr/local/bin/node /usr/local/bin/node
